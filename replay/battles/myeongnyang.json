@@ -1,0 +1,1593 @@
+{
+ "id": "myeongnyang",
+ "title": "Myeongnyang, 1597",
+ "summary": "Yi used 13 ships and a racing tidal strait to stop a fleet many times larger.",
+ "date": "26 October 1597",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Myeongnyang Strait, south-west Korea",
+  "text": "A channel about 300 m wide between the mainland and Jindo Island. The tide races through it and turns every few hours.",
+  "note": "The strait is certain. Some historians think that part of the fight was in the wider water to the north.",
+  "at": [
+   34.5735,
+   126.304
+  ],
+  "label": "Myeongnyang",
+  "views": [
+   [
+    "Region",
+    34.5735,
+    126.304,
+    2.4
+   ],
+   [
+    "Battlefield",
+    34.5735,
+    126.304,
+    91.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/myeongnyang-region.jpg",
+    "x": 0.841094970703125,
+    "y": 0.388946533203125,
+    "w": 0.019439697265625,
+    "h": 0.016876220703125
+   },
+   {
+    "file": "maps/myeongnyang-field.jpg",
+    "x": 0.8506948947906494,
+    "y": 0.3974294662475586,
+    "w": 0.0002987384796142578,
+    "h": 0.00022125244140625
+   }
+  ],
+  "places": [
+   [
+    "Busan",
+    35.105,
+    129.035,
+    "city",
+    1,
+    "The main Japanese base"
+   ],
+   [
+    "Hansan",
+    34.79,
+    128.5,
+    "city",
+    1,
+    "Where the Korean fleet had been destroyed two months earlier, further east at Chilcheollyang"
+   ]
+  ]
+ },
+ "terrain": "battles/myeongnyang-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 0.6,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.6 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 135.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Korea",
+   "short": "Korea",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Yi Sun-sin",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Japan",
+   "short": "Japan",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Tōdō Takatora",
+     "",
+     ""
+    ],
+    [
+     "Kurushima Michifusa",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "13 warships",
+    "About 130 warships and 200 or more transports"
+   ],
+   [
+    "Losses",
+    "Very light, no ships lost",
+    "About 30 warships"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13 and 133. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 1559,
+   "hills": 81
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "09:00",
+   "end": "10:15",
+   "play": 19,
+   "title": "Thirteen ships",
+   "text": "The Korean fleet has been destroyed while Yi Sun-sin was in prison. He is admiral again and has 13 ships left. He blocks the northern end of the strait. Some 130 warships come up from the south.",
+   "sure": [
+    [
+     "attested",
+     "The 13 ships and Yi's move to the north of the strait."
+    ],
+    [
+     "disputed",
+     "The Japanese numbers, from 120 to 330."
+    ]
+   ],
+   "camera": {
+    "r": 136,
+    "f": 606,
+    "dist": 2475,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "10:15",
+   "end": "11:30",
+   "play": 15,
+   "title": "Alone",
+   "text": "The current runs against Yi. His captains hang back in fear. For a long time his flagship holds the strait nearly alone.",
+   "sure": [
+    [
+     "attested",
+     "Yi's own diary says that the other ships stayed behind at first."
+    ]
+   ],
+   "camera": {
+    "r": 117,
+    "f": 50,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "play": 16,
+   "title": "The others come",
+   "text": "An Wi's ship comes up first, then Kim Ŭngham's, then the rest. The body of the Japanese commander Kurushima Michifusa is pulled from the water.",
+   "sure": [
+    [
+     "attested",
+     "The order in which the ships joined, and Kurushima's death."
+    ]
+   ],
+   "camera": {
+    "r": 96,
+    "f": -26,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "13:45",
+   "play": 15,
+   "title": "The tide turns",
+   "text": "The current changes direction and pushes the crowded Japanese ships into one another. The Koreans row in with cannon and rams.",
+   "sure": [
+    [
+     "attested",
+     "The turning tide and the collisions."
+    ],
+    [
+     "disputed",
+     "Iron chains across the strait, which Yi's diary does not mention."
+    ]
+   ],
+   "camera": {
+    "r": 138,
+    "f": 432,
+    "dist": 664,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "play": 48,
+   "title": "Nobody expected this",
+   "text": "About 31 ships are smashed, and Japan's fleet turns back. Not one Korean ship is lost.",
+   "sure": [
+    [
+     "attested",
+     "The 31 ships and the Korean fleet without a loss."
+    ]
+   ],
+   "camera": {
+    "r": 150,
+    "f": 1175,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "k_f",
+   "side": "a",
+   "kind": "ship",
+   "label": "Yi Sun-sin's flagship",
+   "men": 1,
+   "led": "Yi Sun-sin",
+   "about": "A heavy two-decked warship with cannon.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:12",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:32",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     80.0,
+     -450.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     80.0,
+     -450.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     80.0,
+     -200.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     80.0,
+     -200.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     80.0,
+     -200.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     100.0,
+     -60.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:30",
+     100.0,
+     -60.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:33",
+     100.0,
+     -60.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:18",
+     100.0,
+     -20.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:30",
+     100.0,
+     -20.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:34",
+     100.0,
+     -20.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:30",
+     120.0,
+     120.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     120.0,
+     120.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:48",
+     120.0,
+     120.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:33",
+     120.0,
+     300.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     120.0,
+     300.0,
+     0.0,
+     40.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_2",
+   "side": "a",
+   "kind": "ship",
+   "label": "An Wi and Kim Ŭngham",
+   "men": 2,
+   "led": "Yi Sun-sin",
+   "about": "The first captains to come forward.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     80.0,
+     -800.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     80.0,
+     -800.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     80.0,
+     -650.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     80.0,
+     -650.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     80.0,
+     -650.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     80.0,
+     -560.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     80.0,
+     -560.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     80.0,
+     -560.0,
+     0.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     80.0,
+     -110.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:30",
+     80.0,
+     -110.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:34",
+     80.0,
+     -110.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:30",
+     120.0,
+     60.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     120.0,
+     60.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:48",
+     120.0,
+     60.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:33",
+     120.0,
+     230.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     120.0,
+     230.0,
+     0.0,
+     180.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_r",
+   "side": "a",
+   "kind": "ship",
+   "label": "The other ships",
+   "men": 10,
+   "led": "Yi Sun-sin",
+   "about": "They kept their distance in the first hours.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:27",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     -1050.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     -1050.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     50.0,
+     -850.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     50.0,
+     -850.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     50.0,
+     -850.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     60.0,
+     -800.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     60.0,
+     -800.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     60.0,
+     -800.0,
+     0.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     60.0,
+     -230.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:34",
+     60.0,
+     -230.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:30",
+     100.0,
+     -60.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     100.0,
+     -60.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:48",
+     100.0,
+     -60.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:33",
+     120.0,
+     120.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     120.0,
+     120.0,
+     0.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_v",
+   "side": "b",
+   "kind": "ship",
+   "label": "Kurushima's vanguard",
+   "men": 31,
+   "led": "Tōdō Takatora, Kurushima Michifusa",
+   "about": "The first ships into the narrows.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:12",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:32",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     150.0,
+     900.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     150.0,
+     900.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     150.0,
+     380.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     150.0,
+     380.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     150.0,
+     380.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     120.0,
+     70.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.982,
+     0.25
+    ],
+    [
+     "11:30",
+     120.0,
+     70.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "11:33",
+     120.0,
+     70.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "12:18",
+     120.0,
+     110.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.883,
+     0.25
+    ],
+    [
+     "12:30",
+     120.0,
+     110.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "12:34",
+     120.0,
+     110.0,
+     180.0,
+     240.0,
+     320.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "13:30",
+     150.0,
+     350.0,
+     180.0,
+     240.0,
+     350.0,
+     0,
+     0,
+     0.555,
+     0.25
+    ],
+    [
+     "13:45",
+     150.0,
+     350.0,
+     180.0,
+     240.0,
+     350.0,
+     0,
+     0,
+     0.1,
+     0.25
+    ],
+    [
+     "14:45",
+     150.0,
+     350.0,
+     180.0,
+     240.0,
+     350.0,
+     0,
+     0,
+     0.03,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_m",
+   "side": "b",
+   "kind": "ship",
+   "label": "Tōdō Takatora's ships",
+   "men": 60,
+   "led": "Tōdō Takatora, Kurushima Michifusa",
+   "about": "Only a few at a time could reach the front.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     170.0,
+     1500.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     170.0,
+     1500.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     150.0,
+     780.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     150.0,
+     780.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     150.0,
+     780.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     150.0,
+     480.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     150.0,
+     480.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     150.0,
+     480.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     150.0,
+     520.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     150.0,
+     520.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     150.0,
+     520.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     150.0,
+     800.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "13:45",
+     150.0,
+     800.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "13:48",
+     150.0,
+     800.0,
+     180.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "14:10",
+     150.0,
+     800.0,
+     0.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ],
+    [
+     "14:33",
+     150.0,
+     1300.0,
+     0.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ],
+    [
+     "14:45",
+     150.0,
+     1300.0,
+     0.0,
+     250.0,
+     650.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_r",
+   "side": "b",
+   "kind": "ship",
+   "label": "Rear squadrons",
+   "men": 42,
+   "led": "Tōdō Takatora, Kurushima Michifusa",
+   "about": "Under Katō Yoshiaki, Wakizaka Yasuharu and others.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "09:00",
+     200.0,
+     2450.0,
+     180.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     200.0,
+     2450.0,
+     180.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     170.0,
+     1700.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     170.0,
+     1700.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     170.0,
+     1700.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     150.0,
+     1250.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     150.0,
+     1250.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     150.0,
+     1250.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     150.0,
+     1250.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     170.0,
+     1650.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:45",
+     170.0,
+     1650.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     170.0,
+     1650.0,
+     180.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:10",
+     170.0,
+     1650.0,
+     0.0,
+     250.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:33",
+     300.0,
+     2700.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     300.0,
+     2700.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Myeongnyang, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

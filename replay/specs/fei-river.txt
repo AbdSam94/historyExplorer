@@ -1,0 +1,36 @@
+# dead 5000 130000
+at 32.5800 116.8080
+bearing 270
+scale 2
+exag 1.5
+cover fields
+river 70 -6000,150 -2500,0 0,0 2500,-50 6000,100 Fei River :: The river of 383 is gone. This line follows a small river of today.
+where Near Shou County, Anhui, China :: Low, wet land where the small river Fei ran into the Huai. :: The river has vanished, so the exact field is not known.
+city Chang'an 34.265 108.940 Capital of Former Qin
+city Jiankang 32.060 118.790 Capital of Eastern Jin, now Nanjing
+place town -56 1173 Shouyang :: Taken by the Qin army weeks earlier.
+place hill 2558 281 Bagong Hills :: Fu Jiān is said to have mistaken the bushes on them for soldiers.
+phase 120 08:00 The north comes south :: Fu Jiān rules all of northern China. He marches on the south with an army said to number 870,000. Only the first part of it has arrived. Xie Xuan has 80,000 men across the river. :: attested=Xie Xuan's 80,000. ; disputed=The 870,000. Some historians think that even the battle itself was much smaller than told.
+phase 90 Five thousand by night :: Zhu Xu, a captured southern officer, tells his old friends to strike before the rest arrives. Liu Laozhi attacks an advance camp with 5,000 men and destroys it. :: attested=Zhu Xu's advice and the raid with 5,000 men. ; approximate=The raid took place further east.
+phase 60 Give us room to cross :: Xie Xuan sends a strange request: move back a little, so that we can cross and fight. Fu Jiān agrees. He plans to strike while they are still in the water. :: attested=The request and Fu Jiān's answer.
+phase 45 We are beaten! :: The huge army turns round to step back. Zhu Xu shouts from the rear that the battle is lost. Men who cannot see the front believe him and run. :: attested=The withdrawal and Zhu Xu's shout.
+phase 60 Panic :: The southern cavalry crosses and charges. Fu Rong rides among his men to stop them, but his horse falls and he is killed. :: attested=The death of Fu Rong.
+phase 150 The wind and the cranes :: The rout goes on for days. Men take the sound of wind and cranes for pursuers. Fu Jiān's empire breaks up within two years, and the south stays free. :: attested=The break-up of Former Qin after the battle. ; disputed=Losses of seven or eight in every ten men.
+unit j_x a foot 34000 chinese-ancient -550,-900,0,1300,110 Xie Xuan's main force :: Soldiers of the Beifu army, many of them refugees from the north.
+-550,-300 | . | -550,-120 | !-520,350 @0.3-1 *0.9761 | !-450,1150 *0.9402 | -300,2300
+unit j_y a foot 30000 chinese-ancient 850,-900,0,1200,110 Xie Yan and Huan Yi :: The other half of the southern army.
+850,-300 | . | 850,-120 | !830,350 @0.3-1 *0.9761 | !700,1150 *0.9402 | 500,2200
+unit j_c a horse 8000 han-rider 100,-1100,0,900,100 Southern cavalry :: The first across the river.
+100,-450 | . | 100,-220 | !100,500 *0.9641 | !150,1500 *0.9282 | !200,3000
+unit j_l a foot 5000 han-foot -1700,-800,0,420,90 Liu Laozhi's raiders :: Picked men.
+. | !-1750,500,0 *0.9282 | -1500,-300 | -1500,300,20 | !-1200,1200,10 *0.8804 | -900,2300
+unit q_a b foot 15000 levy -1800,750,180,700,110 Advance camp :: Placed to block the southern army.
+. | !~-1700,1500,0 *0.3145 | . | ~-1500,2300 *0.2166 | ~-1400,3200 | *0.1186
+unit q_1 b foot 60000 chinese-ancient -650,380,180,1400,200 Fu Rong's army, right :: Drawn up right along the river bank.
+. | . | . | ~-650,850,0 *0.9217 | !~-600,1900,0 *0.6083 | ~-500,3700 *0.3145
+unit q_2 b foot 60000 levy 900,380,180,1400,200 Fu Rong's army, left :: Men from many peoples, brought together by force.
+. | . | . | ~900,850,0 *0.9217 | !~850,1900,0 *0.6083 | ~700,3700 *0.3145
+unit q_c b horse 25000 zhao-rider 100,900,180,1500,150 Northern cavalry :: Horsemen of the Di and Xianbei peoples.
+. | . | . | ~100,1500,0 *0.951 | ~100,2700,0 *0.7552 | ~100,4200 *0.5593
+unit q_f b foot 40000 levy 100,1500,180,1600,220 The rear :: They heard the shout and ran first.
+. | . | . | ~100,2300,0 @0.1-1 *0.9706 | ~100,3400,0 *0.7062 | ~100,4600 *0.4124

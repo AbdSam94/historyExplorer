@@ -1,0 +1,42 @@
+# dead 3000 21000
+at 31.7790 35.2340
+bearing 180
+scale 0.7
+exag 1.3
+cover mediterranean
+clock days
+where The old city of Jerusalem :: Valleys guard the city on the east, south and west. The Romans came at it from the north, where the ground is level. :: The line of the Third Wall is still argued about. It is drawn here along today's northern wall.
+city Caesarea 32.500 34.892 Titus's base on the coast
+city Masada 31.315 35.354 The last fortress to fall, three years later
+wall 13 865,397 784,1239 270,1541 -203,1350 -419,508 First Wall :: The oldest line, round the Upper and Lower City.
+wall 13 865,397 1027,-79 649,-842 -68,-747 -351,-349 Third Wall :: Built in a hurry against the Romans.
+wall 11 744,397 379,-79 27,-254 Second Wall :: Its exact line is not known.
+wall 16 27,-254 -324,-318 -419,508 -135,508 27,-254 Temple Mount :: Herod's great platform.
+place town -189 159 The Temple :: Rebuilt by Herod and still new.
+place town -27 -286 Antonia fortress :: It looked down into the Temple courts.
+place hill -1487 127 Mount of Olives :: Camp of the Tenth Legion.
+place water -703 -159 Kidron valley :: Too steep for siege machines.
+phase 150 06:00 A crowded city :: Titus arrives in April with four legions, while the city is full of people for Passover. Inside, three rebel groups have been fighting each other. The attack makes them work together. :: attested=The three groups under Simon bar Giora, John of Gischala and Eleazar ben Simon. ; disputed=Josephus says over a million people were inside. Historians think far fewer.
+phase 150 The Third Wall falls :: Rams and towers work on the northern wall. After 15 days the Romans break through. The next wall follows within days. :: attested=The Third Wall was breached after 15 days.
+phase 150 Ramps and hunger :: The Romans raise ramps against the Antonia fortress, and the defenders dig under them. A wall is built round the whole city, and people inside starve. :: attested=The ramps against the Antonia took 17 days. ; approximate=The wall round the city is told by Josephus and is not drawn here.
+phase 120 The Antonia is taken :: In early summer the fortress falls after a fight in the night. The daily sacrifice in the Temple stops. The front is now the Temple itself. :: attested=The fall of the Antonia and the end of the daily sacrifice in the summer.
+phase 120 The Temple burns :: The gates are set alight, and in August the Temple goes up in flames. Jews still mourn its loss every year on the Ninth of Av. :: attested=The burning of the Temple in August 70. ; disputed=Josephus says it burned against Titus's orders. Other writers say he ordered it.
+phase 120 The last quarter :: Simon's men hold the Upper City for another month. In September it falls too. Survivors are sold as slaves, and the Temple's treasures are carried through Rome. :: attested=The final assault in September. ; approximate=The dead are put at 20,000 to 30,000 by some modern historians.
+unit r_5 a foot 10000 legionary 135,-1827,0,900,90 Fifth and Fifteenth Legions :: They came from the camp on Mount Scopus.
+406,-1144,0,700,90 | !297,-874,0,560,80 *0.9674 | !203,-508,-20,420,90 *0.9239 | !27,-397,-10,300,120 *0.8913 | !-68,-238,-15,300,120 *0.8587 | !203,286,20,420,100 *0.8261
+unit r_12 a foot 5000 legionary 946,-1827,0,500,90 Twelfth Legion :: Beaten by the rebels four years earlier, and keen to make up for it.
+1054,-1144,-20,420,90 | !771,-874,-20,360,80 *0.9674 | 541,-238,0,300,90 *0.9457 | . | . | !676,286,0,320,90 *0.8913
+unit r_10 a foot 5000 legionary -1419,79,90,600,80 Tenth Legion :: On the Mount of Olives. It stayed on as the garrison.
+!. *0.9783 | . | . | . | . | .
+unit r_au a foot 14000 roman-imperial 541,-2224,0,1000,90 Auxiliaries :: Archers, slingers and light foot from many provinces.
+541,-1509 | !406,-1144,0,800,80 *0.9783 | 406,-953 | 270,-715,0,600,80 | !68,-508,-10,420,90 *0.9565 | 406,-159,0,500,90
+unit r_al a foot 10200 persian-archer 1690,-159,270,900,90 Allied kings' men :: Sent by Agrippa II and other kings under Rome.
+. | . | . | . | . | 1149,349,270,420,90
+unit r_cv a horse 4000 eques -135,-2383,0,700,100 Cavalry :: They hunted people who left the city to look for food.
+. | . | -676,-1430,30 | . | . | .
+unit j_s b foot 15000 hoplite 406,-604,180,700,90 Simon bar Giora's men :: The largest rebel group, in the Upper and Lower City.
+. | !406,-635 *0.9012 | !500,32,180,460,90 *0.753 | 541,604,180,460,110 *0.6542 | . *0.6047 | !~406,1080 *0.1107
+unit j_j b foot 6000 hoplite -108,-286,170,260,80 John of Gischala's men :: They held the Temple Mount.
+. | !. *0.9506 | !-81,-254 *0.8024 | !-162,-79 *0.5553 | !~-216,286 *0.2589 | !~-135,874 *0.1107
+unit j_e b foot 2400 hoplite -189,159,180,160,80 Eleazar ben Simon's men :: They held the inner Temple.
+. | . | -216,0 *0.8518 | !-270,32 *0.5553 | !-270,238 *0.0613 | *0.0316

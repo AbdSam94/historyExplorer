@@ -1,0 +1,1940 @@
+{
+ "id": "red-cliffs",
+ "title": "Red Cliffs, 208",
+ "summary": "The southern allies sent fire ships into Cao Cao's fleet on the Yangtze.",
+ "date": "Winter of 208 to 209",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Yangtze, south-west of Wuhan, China",
+  "text": "The southern bank has a red rock face. Across the water lies Wulin, where Cao Cao camped.",
+  "note": "The place is still argued about. This replay uses the site near today's Chibi.",
+  "at": [
+   29.885,
+   113.615
+  ],
+  "label": "Red Cliffs",
+  "views": [
+   [
+    "Region",
+    29.885,
+    113.615,
+    2.4
+   ],
+   [
+    "Battlefield",
+    29.885,
+    113.615,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/red-cliffs-region.jpg",
+    "x": 0.80584716796875,
+    "y": 0.404815673828125,
+    "w": 0.019439697265625,
+    "h": 0.016021728515625
+   },
+   {
+    "file": "maps/red-cliffs-field.jpg",
+    "x": 0.8151235580444336,
+    "y": 0.41259288787841797,
+    "w": 0.000946044921875,
+    "h": 0.0006999969482421875
+   }
+  ],
+  "places": [
+   [
+    "Jiangling",
+    30.35,
+    112.19,
+    "city",
+    1,
+    "Cao Cao's base, also called Nan Commandery"
+   ],
+   [
+    "Xiakou",
+    30.55,
+    114.28,
+    "city",
+    1,
+    "Where Liu Bei's men had gathered"
+   ]
+  ]
+ },
+ "terrain": "battles/red-cliffs-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 315.0
+ },
+ "figure": {
+  "men": 77,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Sun Quan and Liu Bei",
+   "short": "Sun Quan and Liu Bei",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Zhou Yu",
+     "",
+     ""
+    ],
+    [
+     "Liu Bei",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Cao Cao",
+   "short": "Cao Cao",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Cao Cao",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 50,000",
+    "About 220,000 (Zhou Yu's estimate)"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Heavy, much of it from disease"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 50,200 and 170,300."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 1950,
+   "hills": 12
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "14:00",
+   "end": "15:30",
+   "play": 19,
+   "title": "The first clash",
+   "text": "Cao Cao rules northern China and comes down the Yangtze with a huge army. Sun Quan and Liu Bei join forces and sail up to meet him. After a short fight Cao Cao pulls back to the northern bank.",
+   "sure": [
+    [
+     "attested",
+     "The first skirmish and the move to Wulin."
+    ],
+    [
+     "disputed",
+     "Cao Cao claimed 800,000 men. Zhou Yu counted on 220,000 to 240,000."
+    ]
+   ],
+   "camera": {
+    "r": -24,
+    "f": 1192,
+    "dist": 2679,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "17:30",
+   "play": 16,
+   "title": "Sick men and chained ships",
+   "text": "Many of Cao Cao's northern soldiers fall ill, and they are not used to boats. He has the ships tied together to stop the rolling.",
+   "sure": [
+    [
+     "attested",
+     "The sickness and the ships chained together."
+    ]
+   ],
+   "camera": {
+    "r": -112,
+    "f": -105,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "17:30",
+   "end": "18:30",
+   "play": 16,
+   "title": "A false surrender",
+   "text": "Huang Gai, an officer of Zhou Yu, writes that he wants to change sides. His boats come over under sail, full of dry reeds and oil.",
+   "sure": [
+    [
+     "attested",
+     "Huang Gai's false surrender with boats made ready to burn."
+    ]
+   ],
+   "camera": {
+    "r": 400,
+    "f": 0,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "18:30",
+   "end": "19:30",
+   "play": 16,
+   "title": "Fire on the south-east wind",
+   "text": "Near the enemy the crews light the boats and jump off. The wind drives them into the chained fleet. The fire spreads to the camp on the bank.",
+   "sure": [
+    [
+     "attested",
+     "The fire ships and the strong wind from the south-east."
+    ]
+   ],
+   "camera": {
+    "r": 131,
+    "f": 150,
+    "dist": 1189,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "19:30",
+   "end": "21:00",
+   "play": 55,
+   "title": "Zhou Yu crosses",
+   "text": "The allies land and attack in the smoke. Men and horses burn or drown.",
+   "sure": [
+    [
+     "attested",
+     "The attack after the fire."
+    ]
+   ],
+   "camera": {
+    "r": -1200,
+    "f": 1700,
+    "dist": 945,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "21:00",
+   "end": "23:30",
+   "play": 55,
+   "title": "The muddy road",
+   "text": "Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms.",
+   "sure": [
+    [
+     "attested",
+     "The retreat by the Huarong road and the pursuit."
+    ]
+   ],
+   "camera": {
+    "r": -1500,
+    "f": 1500,
+    "dist": 878,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "z_f",
+   "side": "a",
+   "kind": "ship",
+   "label": "Zhou Yu's fleet",
+   "men": 180,
+   "led": "Zhou Yu, Liu Bei",
+   "about": "Sailors who had grown up on the river.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ],
+    [
+     "20:38",
+     "20:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     -200.0,
+     -150.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:04",
+     -200.0,
+     -150.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:12",
+     -150.0,
+     -30.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9981,
+     0.25
+    ],
+    [
+     "15:30",
+     -150.0,
+     -30.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.25
+    ],
+    [
+     "15:36",
+     -150.0,
+     -30.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.25
+    ],
+    [
+     "17:06",
+     -100.0,
+     -130.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "17:30",
+     -100.0,
+     -130.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "18:30",
+     -100.0,
+     -130.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "18:33",
+     -100.0,
+     -130.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "19:18",
+     -100.0,
+     -160.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "19:30",
+     -100.0,
+     -160.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "19:34",
+     -100.0,
+     -160.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9938,
+     0.05
+    ],
+    [
+     "20:42",
+     0.0,
+     70.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9919,
+     0.25
+    ],
+    [
+     "21:00",
+     0.0,
+     70.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9876,
+     0.25
+    ],
+    [
+     "21:08",
+     0.0,
+     70.0,
+     0.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9876,
+     0.25
+    ],
+    [
+     "23:00",
+     -900.0,
+     60.0,
+     300.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9876,
+     0.05
+    ],
+    [
+     "23:30",
+     -900.0,
+     60.0,
+     300.0,
+     1500.0,
+     60.0,
+     0,
+     0,
+     0.9876,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "z_h",
+   "side": "a",
+   "kind": "ship",
+   "label": "Huang Gai's fire boats",
+   "men": 20,
+   "led": "Zhou Yu, Liu Bei",
+   "about": "Ten or more boats, the first ones full of reeds and oil.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fire-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "19:15",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     700.0,
+     -60.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     700.0,
+     -60.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     700.0,
+     -60.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:42",
+     700.0,
+     -60.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:30",
+     300.0,
+     20.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:33",
+     300.0,
+     20.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:18",
+     250.0,
+     190.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.8322,
+     0.25
+    ],
+    [
+     "19:30",
+     250.0,
+     190.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.4407,
+     0.25
+    ],
+    [
+     "21:00",
+     250.0,
+     190.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.391,
+     0.05
+    ],
+    [
+     "23:30",
+     250.0,
+     190.0,
+     0.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.391,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "z_a",
+   "side": "a",
+   "kind": "foot",
+   "label": "Zhou Yu's soldiers",
+   "men": 30000,
+   "led": "Zhou Yu, Liu Bei",
+   "about": "They crossed once the camp was burning.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "20:21",
+     "20:59",
+     "front"
+    ],
+    [
+     "22:54",
+     "23:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     -500.0,
+     -900.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -500.0,
+     -900.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -500.0,
+     -900.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:30",
+     -500.0,
+     -900.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:33",
+     -500.0,
+     -900.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:18",
+     -500.0,
+     -520.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:30",
+     -500.0,
+     -520.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "20:24",
+     -400.0,
+     560.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     0.9925,
+     0.25
+    ],
+    [
+     "21:00",
+     -400.0,
+     560.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     0.9751,
+     0.25
+    ],
+    [
+     "21:08",
+     -400.0,
+     560.0,
+     0.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     0.9751,
+     0.25
+    ],
+    [
+     "23:00",
+     -1500.0,
+     1500.0,
+     310.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     0.9677,
+     0.25
+    ],
+    [
+     "23:30",
+     -1500.0,
+     1500.0,
+     310.0,
+     1300.0,
+     140.0,
+     0,
+     0,
+     0.9503,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "z_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Liu Bei's soldiers",
+   "men": 20000,
+   "led": "Zhou Yu, Liu Bei",
+   "about": "With his sworn companions Guan Yu and Zhang Fei.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "20:21",
+     "20:59",
+     "front"
+    ],
+    [
+     "22:54",
+     "23:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     1200.0,
+     -950.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     1200.0,
+     -950.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     1200.0,
+     -950.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:30",
+     1200.0,
+     -950.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:33",
+     1200.0,
+     -950.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:18",
+     1100.0,
+     -560.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:30",
+     1100.0,
+     -560.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "20:24",
+     900.0,
+     560.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9925,
+     0.25
+    ],
+    [
+     "21:00",
+     900.0,
+     560.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9751,
+     0.25
+    ],
+    [
+     "21:08",
+     900.0,
+     560.0,
+     0.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9751,
+     0.25
+    ],
+    [
+     "23:00",
+     -200.0,
+     1500.0,
+     300.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9677,
+     0.25
+    ],
+    [
+     "23:30",
+     -200.0,
+     1500.0,
+     300.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9503,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "k_f",
+   "side": "b",
+   "kind": "ship",
+   "label": "Cao Cao's fleet",
+   "men": 300,
+   "led": "Cao Cao",
+   "about": "Taken over from the navy of Jing Province.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ],
+    [
+     "18:32",
+     "19:29",
+     "front"
+    ],
+    [
+     "19:34",
+     "20:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     100.0,
+     190.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:04",
+     100.0,
+     190.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:12",
+     100.0,
+     120.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.993,
+     0.25
+    ],
+    [
+     "15:30",
+     100.0,
+     120.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.9766,
+     0.25
+    ],
+    [
+     "15:36",
+     100.0,
+     120.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.9766,
+     0.25
+    ],
+    [
+     "17:06",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.9766,
+     0.05
+    ],
+    [
+     "17:30",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.9766,
+     0.05
+    ],
+    [
+     "18:30",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.9766,
+     0.05
+    ],
+    [
+     "19:30",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.2967,
+     0.25
+    ],
+    [
+     "21:00",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "23:30",
+     100.0,
+     140.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern infantry",
+   "men": 80000,
+   "led": "Cao Cao",
+   "about": "Worn out by long marches.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "20:38",
+     "20:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.9414,
+     0.05
+    ],
+    [
+     "18:30",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.9414,
+     0.05
+    ],
+    [
+     "19:30",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.8828,
+     0.05
+    ],
+    [
+     "19:34",
+     -900.0,
+     1050.0,
+     180.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.8828,
+     0.05
+    ],
+    [
+     "20:08",
+     -900.0,
+     1050.0,
+     330.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.8828,
+     0.85
+    ],
+    [
+     "20:42",
+     -1200.0,
+     1700.0,
+     330.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.8195,
+     0.85
+    ],
+    [
+     "21:00",
+     -1200.0,
+     1700.0,
+     330.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.6718,
+     0.85
+    ],
+    [
+     "21:08",
+     -1200.0,
+     1700.0,
+     330.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.6718,
+     0.85
+    ],
+    [
+     "23:00",
+     -3000.0,
+     3000.0,
+     300.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.6366,
+     0.85
+    ],
+    [
+     "23:30",
+     -3000.0,
+     3000.0,
+     300.0,
+     1400.0,
+     250.0,
+     0,
+     0,
+     0.4374,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "k_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men of Jing Province",
+   "men": 70000,
+   "led": "Cao Cao",
+   "about": "They had only just surrendered to Cao Cao.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "20:38",
+     "20:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "14:00",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "18:30",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "19:30",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.8593,
+     0.05
+    ],
+    [
+     "19:34",
+     900.0,
+     1100.0,
+     180.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.8593,
+     0.05
+    ],
+    [
+     "20:08",
+     900.0,
+     1100.0,
+     330.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.8593,
+     0.85
+    ],
+    [
+     "20:42",
+     700.0,
+     1800.0,
+     330.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.789,
+     0.85
+    ],
+    [
+     "21:00",
+     700.0,
+     1800.0,
+     330.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.6249,
+     0.85
+    ],
+    [
+     "21:08",
+     700.0,
+     1800.0,
+     330.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.6249,
+     0.85
+    ],
+    [
+     "23:00",
+     -1400.0,
+     3200.0,
+     300.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.5897,
+     0.85
+    ],
+    [
+     "23:30",
+     -1400.0,
+     3200.0,
+     300.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.3905,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "k_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "Cao Cao's cavalry",
+   "men": 20000,
+   "led": "Cao Cao",
+   "about": "The best horsemen in China, of little use here.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "14:00",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9648,
+     0.05
+    ],
+    [
+     "18:30",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9648,
+     0.05
+    ],
+    [
+     "19:30",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9648,
+     0.05
+    ],
+    [
+     "19:34",
+     0.0,
+     1650.0,
+     180.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9648,
+     0.05
+    ],
+    [
+     "20:08",
+     0.0,
+     1650.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9648,
+     0.85
+    ],
+    [
+     "20:42",
+     -800.0,
+     2300.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.9525,
+     0.85
+    ],
+    [
+     "21:00",
+     -800.0,
+     2300.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.8828,
+     0.85
+    ],
+    [
+     "21:08",
+     -800.0,
+     2300.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.8828,
+     0.85
+    ],
+    [
+     "23:00",
+     -3400.0,
+     3700.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.8476,
+     0.85
+    ],
+    [
+     "23:30",
+     -3400.0,
+     3700.0,
+     300.0,
+     1200.0,
+     150.0,
+     0,
+     0,
+     0.6484,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Zhou Yu's camp",
+   "kind": "camp",
+   "r": 0.0,
+   "f": -900.0,
+   "note": "On the southern bank."
+  },
+  {
+   "name": "Cao Cao's camp at Wulin",
+   "kind": "camp",
+   "r": 0.0,
+   "f": 900.0,
+   "note": "On the northern bank."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Sun Quan and Liu Bei",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Cao Cao",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Red Cliffs, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Yangtze River",
+  "note": "About 1 km wide here. Its exact banks in 208 are not known. Its old course is approximate.",
+  "width": 560,
+  "line": [
+   [
+    -6901,
+    745
+   ],
+   [
+    -6603,
+    700
+   ],
+   [
+    -6302,
+    683
+   ],
+   [
+    -6001,
+    692
+   ],
+   [
+    -5697,
+    679
+   ],
+   [
+    -5397,
+    641
+   ],
+   [
+    -5100,
+    583
+   ],
+   [
+    -4801,
+    532
+   ],
+   [
+    -4500,
+    503
+   ],
+   [
+    -4196,
+    487
+   ],
+   [
+    -3895,
+    455
+   ],
+   [
+    -3598,
+    393
+   ],
+   [
+    -3303,
+    319
+   ],
+   [
+    -3004,
+    262
+   ],
+   [
+    -2702,
+    245
+   ],
+   [
+    -2400,
+    240
+   ],
+   [
+    -2099,
+    220
+   ],
+   [
+    -1800,
+    176
+   ],
+   [
+    -1502,
+    130
+   ],
+   [
+    -1201,
+    107
+   ],
+   [
+    -898,
+    105
+   ],
+   [
+    -596,
+    100
+   ],
+   [
+    -296,
+    67
+   ],
+   [
+    -1,
+    8
+   ],
+   [
+    302,
+    11
+   ],
+   [
+    602,
+    39
+   ],
+   [
+    900,
+    87
+   ],
+   [
+    1199,
+    128
+   ],
+   [
+    1500,
+    146
+   ],
+   [
+    1803,
+    153
+   ],
+   [
+    2104,
+    175
+   ],
+   [
+    2401,
+    227
+   ],
+   [
+    2698,
+    291
+   ],
+   [
+    3006,
+    337
+   ],
+   [
+    3304,
+    274
+   ],
+   [
+    3600,
+    200
+   ],
+   [
+    3898,
+    141
+   ],
+   [
+    4201,
+    104
+   ],
+   [
+    4501,
+    58
+   ],
+   [
+    4797,
+    -16
+   ],
+   [
+    5087,
+    -127
+   ],
+   [
+    5385,
+    -192
+   ],
+   [
+    5687,
+    -226
+   ],
+   [
+    5998,
+    -236
+   ],
+   [
+    6300,
+    -227
+   ],
+   [
+    6600,
+    -245
+   ],
+   [
+    6898,
+    -283
+   ],
+   [
+    7198,
+    -314
+   ],
+   [
+    7499,
+    -321
+   ]
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+at 19.4370 -99.1350
+bearing 0
+scale 2
+exag 1
+cover fields
+clock days
+level outline
+where Tenochtitlan, today the centre of Mexico City :: An island city of perhaps 200,000 people in Lake Texcoco, joined to the shore by long stone causeways. :: The lake has been drained. The shores, the island and the causeways are redrawn from old maps and are approximate.
+city Texcoco 19.512 -98.882 Cortés's base, where the ships were built
+city Tlaxcala 19.318 -98.238 City of his main allies
+flood -2700,-4300 -2600,-1500 -2900,300 -2500,2300 -900,3000 900,2900 2300,5600 5600,5600 5600,-4600 1500,-4900 -600,-4200
+island -950,-900 -250,-1300 500,-1200 950,-500 900,500 600,1150 -100,1300 -650,1050 -1000,300
+island -2900,320 -900,40 -900,-120 -2900,160
+island 20,-1200 180,-1200 380,-4900 220,-4900
+island -80,1200 80,1200 180,3100 20,3100
+place town 190 -130 Sacred square :: The Great Temple stood here.
+place city -330 -560 Moyotlan :: The south-western quarter.
+place city 520 -560 Teopan :: The south-eastern quarter.
+place city 480 250 Atzacoalco :: The north-eastern quarter.
+place city -480 200 Cuepopan :: The north-western quarter.
+view 1 0,-200,3200,-30,32
+view 2 1300,0,1300,40,24
+view 3 -300,-300,2200,-50,28
+place city -60 800 Tlatelolco :: The sister city with the great market, where the last fight took place.
+place camp -3100 260 Alvarado's camp at Tlacopan :: 
+place camp 100 3300 Sandoval's camp at Tepeyac :: 
+place camp 420 -5100 Olid's camp :: On the southern shore.
+side a #a8322c
+side b #2f8f6a
+phase 60 06:00 Cutting the water :: A year after his flight Cortés is back, with some 900 Spaniards and tens of thousands of allies who want to be free of the Mexica. Smallpox has already killed much of the city. The first act is to break the pipe that brings fresh water. :: attested=The three Spanish camps and the cut water supply. ; disputed=The number of allies, from 50,000 to 200,000.
+phase 60 Ships on the lake :: Thirteen small warships have been built in the mountains and carried to the lake in pieces. A wind comes up, and they run down hundreds of canoes. :: attested=The 13 ships and their victory over the canoes.
+phase 75 Along the causeways :: Every day the attackers fight along the causeways and fill the gaps with rubble. Every night the Mexica open them again. :: attested=The daily fight for the gaps.
+phase 60 Cortés nearly taken :: At the end of June the Spanish push too far into the city. Dozens are captured and sacrificed, and Cortés himself is only just pulled free. Many allies go home. :: attested=The defeat, the captives and the narrow escape.
+phase 90 House by house :: The allies return. Now the attackers pull down every house they take, so that nobody can shoot from the roofs. Inside, people starve. :: attested=The destruction of the city and the hunger.
+phase 60 The last emperor :: On 13 August Cuauhtémoc is caught in a canoe on the lake. The city that ruled Mexico is a ruin, and Mexico City is built on top of it. :: attested=The date and the capture on the water.
+unit s_al a foot 180 conquistador -2950,240,90,60,120 Alvarado's Spaniards :: From Tlacopan, on the western causeway.
+. | !-1900,130 *0.98 | !-1050,-20 *0.95 | !-700,150,80 *0.8 | !-250,650,60 *0.75 | -150,750
+unit s_at a foot 16000 tlaxcalan -3150,260,90,220,350 Tlaxcalans :: Old enemies of the Mexica, and the largest group in the attack.
+. | -2200,170,90,90,700 | !-1250,20,90,90,700 *0.97 | !-1000,40,90,90,800 *0.93 | !-420,480,60,700,300 *0.85 | !-260,620 *0.84
+unit s_ol a foot 400 conquistador 370,-4950,-3,60,150 Olid's and Cortés's Spaniards :: On the southern causeway.
+. | !200,-2600 *0.99 | !110,-1250 *0.95 | !60,-350 *0.75 | !30,350 *0.7 | 0,550
+unit s_os a foot 20000 tlaxcalan 420,-5200,-3,300,300 Allies from Chalco and Huexotzinco :: 
+. | 260,-3300,-3,90,900 | !130,-1600,-3,90,900 *0.97 | !80,-900,0,300,500 *0.93 | !50,100,0,900,300 *0.86 | !20,380 *0.85
+unit s_sa a foot 200 conquistador 120,3250,180,60,120 Sandoval's Spaniards :: He closed the northern causeway, the last way out.
+. | !80,2300 *0.99 | !20,1550 *0.97 | !20,1450 *0.9 | !-20,1150 *0.88 | -20,1050
+unit s_sn a foot 15000 tlaxcalan 140,3450,180,250,300 Allies in the north :: 
+. | 110,2700,180,90,700 | !50,1900 *0.98 | !40,1700 *0.96 | !-40,1320,180,300,300 *0.91 | .
+unit s_b a ship 13 brigantine 3600,500,-90,600,60 Brigantines :: Small ships with sails, oars and a gun in the bow. Cortés led them himself at first.
+. | !1500,-300,-90 | !1150,300,-90,1000,60 | !1150,500 | !850,1050,-120,700,60 | !300,1500,-150
+unit m_c b ship 400 canoe 1700,100,90,1700,300 Canoes :: They carried food by night as well as warriors by day.
+. | !1450,200,90 *0.55 | 1350,950,90,900,200 *0.45 | !1300,700 *0.4 | !800,1350,120 *0.2 | -300,1600,0,300,200 *0.05
+unit m_w b foot 20000 aztec -600,20,-90,500,350 Warriors, west :: 
+. | !-1000,-20,-90,120,500 *0.97 | !-850,-20,-90,300,350 *0.87 | !-520,80,-100 *0.76 | !-60,600,-120,500,300 *0.3 | *0.08
+unit m_s b foot 25000 aztec 80,-700,180,700,350 Warriors, south :: 
+. | !90,-1100,180,300,400 *0.97 | !80,-900,180,500,350 *0.87 | !60,-250,180 *0.76 | !30,480,180,700,250 *0.3 | *0.08
+unit m_n b foot 20000 aztec -20,900,0,600,300 Warriors of Tlatelolco :: They took over the lead in the last weeks.
+. | . *0.98 | !0,1150,0,300,300 *0.92 | !. *0.84 | !-20,1000,0,500,250 *0.4 | *0.1
+unit m_r b foot 14600 aztec 200,100,180,700,300 Young men and reserves :: 
+. | . *0.95 | . *0.85 | !150,-150 *0.76 | !0,650,180,500,200 *0.35 | *0.1
+doubt disputed The dead :: Estimates start at 100,000 for the Mexica, most of them civilians who died of hunger and disease. The bar counts fighters only.

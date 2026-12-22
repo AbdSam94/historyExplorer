@@ -1,0 +1,2207 @@
+{
+ "id": "tours",
+ "title": "Tours, 732",
+ "summary": "Frankish infantry stood firm against cavalry charges until the Umayyad commander fell.",
+ "date": "10 October 732",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Between Tours and Poitiers, western France",
+  "text": "Wooded, rolling country between two rivers, the Clain and the Vienne.",
+  "note": "The field has never been found. This replay uses the area of Moussais-la-Bataille.",
+  "at": [
+   46.747,
+   0.525
+  ],
+  "label": "Tours",
+  "views": [
+   [
+    "Region",
+    46.747,
+    0.525,
+    2.4
+   ],
+   [
+    "Battlefield",
+    46.747,
+    0.525,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/tours-region.jpg",
+    "x": 0.491729736328125,
+    "y": 0.34234619140625,
+    "w": 0.019439697265625,
+    "h": 0.020263671875
+   },
+   {
+    "file": "maps/tours-field.jpg",
+    "x": 0.5010089874267578,
+    "y": 0.35242128372192383,
+    "w": 0.0008974075317382812,
+    "h": 0.0006647109985351562
+   }
+  ],
+  "places": [
+   [
+    "Tours",
+    47.394,
+    0.685,
+    "city",
+    1,
+    "Its rich abbey of Saint Martin was the target"
+   ],
+   [
+    "Poitiers",
+    46.58,
+    0.34,
+    "city",
+    1,
+    "A church outside its walls had just been burned"
+   ],
+   [
+    "Bordeaux",
+    44.838,
+    -0.579,
+    "city",
+    1,
+    "Sacked by the raiders that summer"
+   ]
+  ]
+ },
+ "terrain": "battles/tours-terrain.json",
+ "exaggeration": 1.8,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 11,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Franks and Aquitaine",
+   "short": "Franks and Aquitaine",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Charles Martel",
+     "",
+     ""
+    ],
+    [
+     "Odo the Great",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Umayyads",
+   "short": "Umayyads",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Abd al-Rahman al-Ghafiqi",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "15,000 to 30,000",
+    "20,000 to 30,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Unknown; the commander was killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,000 and 24,000."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 1800,
+   "hills": 60
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "08:00",
+   "end": "10:00",
+   "play": 20,
+   "title": "Seven days of waiting",
+   "text": "Abd al-Rahman, governor of al-Andalus, has raided deep into France. Charles, the most powerful man among the Franks, blocks the road with his army on wooded high ground. For about a week neither side attacks.",
+   "sure": [
+    [
+     "attested",
+     "The wait of about seven days with small fights."
+    ],
+    [
+     "disputed",
+     "The year (732 or 733), the place and the size of both armies."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": 126,
+    "dist": 2335,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "11:30",
+   "play": 14,
+   "title": "Horsemen uphill",
+   "text": "At last the Umayyad cavalry charges. The Franks stand on foot, shoulder to shoulder, with shields and axes.",
+   "sure": [
+    [
+     "attested",
+     "The Frankish infantry in close order, and repeated cavalry charges."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -366,
+    "dist": 986,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:00",
+   "play": 18,
+   "title": "Like a wall of ice",
+   "text": "Again and again the horsemen come back. Some break into the square, but it closes again. A chronicler of the time writes that the northerners stood as still as a wall.",
+   "sure": [
+    [
+     "attested",
+     "The comparison with a wall is from the Chronicle of 754."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -342,
+    "dist": 986,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:00",
+   "play": 36,
+   "title": "Trouble in the camp",
+   "text": "Word spreads that Franks are robbing the camp. Part of the cavalry turns back to save its loot.",
+   "sure": [
+    [
+     "disputed",
+     "This is told by later Arab writers."
+    ]
+   ],
+   "camera": {
+    "r": -88,
+    "f": -325,
+    "dist": 996,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 29,
+   "title": "The governor falls",
+   "text": "Abd al-Rahman tries to stop his men and is killed. Darkness ends the fighting.",
+   "sure": [
+    [
+     "attested",
+     "The death of Abd al-Rahman and the end at nightfall."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -372,
+    "dist": 864,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "17:00",
+   "play": 55,
+   "title": "Empty tents",
+   "text": "At dawn the Franks form up again, but nobody comes. The tents are standing and the army has gone.",
+   "sure": [
+    [
+     "attested",
+     "The empty camp in the morning."
+    ],
+    [
+     "disputed",
+     "Whether this battle saved Christian Europe, as older books say, or ended a large raid."
+    ]
+   ],
+   "camera": {
+    "r": 5,
+    "f": 3039,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "f_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Austrasian Franks",
+   "men": 9000,
+   "led": "Charles Martel, Odo the Great",
+   "about": "Charles's own veterans, who had fought with him for years.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "housecarl",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:34",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9835,
+     0.25
+    ],
+    [
+     "13:00",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "14:00",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:03",
+     0.0,
+     -420.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:48",
+     0.0,
+     -360.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9472,
+     0.25
+    ],
+    [
+     "15:00",
+     0.0,
+     -360.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "15:06",
+     0.0,
+     -360.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "16:36",
+     0.0,
+     -100.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ],
+    [
+     "17:00",
+     0.0,
+     -100.0,
+     0.0,
+     620.0,
+     110.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Burgundians and Neustrians",
+   "men": 4500,
+   "led": "Charles Martel, Odo the Great",
+   "about": "From the west and south of the Frankish lands.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fyrd",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:34",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9835,
+     0.25
+    ],
+    [
+     "13:00",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "14:00",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:03",
+     480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:48",
+     470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9472,
+     0.25
+    ],
+    [
+     "15:00",
+     470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "15:06",
+     470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "16:36",
+     450.0,
+     -120.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ],
+    [
+     "17:00",
+     450.0,
+     -120.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men from beyond the Rhine",
+   "men": 4500,
+   "led": "Charles Martel, Odo the Great",
+   "about": "Alemanni, Bavarians, Thuringians and Frisians.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "viking",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:34",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9835,
+     0.25
+    ],
+    [
+     "13:00",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "14:00",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:03",
+     -480.0,
+     -440.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9505,
+     0.25
+    ],
+    [
+     "14:48",
+     -470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9472,
+     0.25
+    ],
+    [
+     "15:00",
+     -470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "15:06",
+     -470.0,
+     -380.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "16:36",
+     -450.0,
+     -120.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ],
+    [
+     "17:00",
+     -450.0,
+     -120.0,
+     0.0,
+     340.0,
+     100.0,
+     0,
+     0,
+     0.9394,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_o",
+   "side": "a",
+   "kind": "horse",
+   "label": "Odo of Aquitaine",
+   "men": 2000,
+   "led": "Charles Martel, Odo the Great",
+   "about": "Beaten at Bordeaux, he had asked his old rival Charles for help.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:57",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     1300.0,
+     -650.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     1300.0,
+     -650.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1300.0,
+     -650.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     1300.0,
+     -650.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     1400.0,
+     300.0,
+     10.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     1400.0,
+     300.0,
+     10.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     1400.0,
+     300.0,
+     10.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     500.0,
+     1750.0,
+     -40.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.25
+    ],
+    [
+     "14:03",
+     500.0,
+     1750.0,
+     -40.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.25
+    ],
+    [
+     "14:48",
+     1200.0,
+     900.0,
+     -20.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.05
+    ],
+    [
+     "15:00",
+     1200.0,
+     900.0,
+     -20.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.05
+    ],
+    [
+     "15:06",
+     1200.0,
+     900.0,
+     -20.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.05
+    ],
+    [
+     "16:36",
+     700.0,
+     900.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.05
+    ],
+    [
+     "17:00",
+     700.0,
+     900.0,
+     0.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.945,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_1",
+   "side": "b",
+   "kind": "horse",
+   "label": "Berber cavalry",
+   "men": 6000,
+   "led": "Abd al-Rahman al-Ghafiqi",
+   "about": "Light horsemen from North Africa.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:08",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:34",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -520.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -520.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9807,
+     0.25
+    ],
+    [
+     "11:30",
+     -420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9357,
+     0.25
+    ],
+    [
+     "12:06",
+     -420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9357,
+     0.25
+    ],
+    [
+     "13:00",
+     -420.0,
+     -250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "13:03",
+     -420.0,
+     -250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "13:48",
+     -420.0,
+     -150.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8618,
+     0.25
+    ],
+    [
+     "14:00",
+     -420.0,
+     -150.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8393,
+     0.25
+    ],
+    [
+     "14:03",
+     -420.0,
+     -150.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8393,
+     0.25
+    ],
+    [
+     "14:25",
+     -420.0,
+     -150.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8393,
+     0.85
+    ],
+    [
+     "14:48",
+     -350.0,
+     900.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8281,
+     0.85
+    ],
+    [
+     "15:00",
+     -350.0,
+     900.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.7643,
+     0.85
+    ],
+    [
+     "15:06",
+     -350.0,
+     900.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.7643,
+     0.85
+    ],
+    [
+     "16:36",
+     -300.0,
+     3600.0,
+     1.1,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.7579,
+     0.85
+    ],
+    [
+     "17:00",
+     -300.0,
+     3600.0,
+     1.1,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.7214,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "u_2",
+   "side": "b",
+   "kind": "horse",
+   "label": "Arab cavalry",
+   "men": 6000,
+   "led": "Abd al-Rahman al-Ghafiqi",
+   "about": "Among them Abd al-Rahman.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:08",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:34",
+     "12:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     520.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     520.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     480.0,
+     250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9807,
+     0.25
+    ],
+    [
+     "11:30",
+     420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9357,
+     0.25
+    ],
+    [
+     "12:06",
+     420.0,
+     -270.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.9357,
+     0.25
+    ],
+    [
+     "13:00",
+     420.0,
+     -250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "13:12",
+     420.0,
+     -250.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "13:29",
+     420.0,
+     -250.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.85
+    ],
+    [
+     "14:00",
+     350.0,
+     1500.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.85,
+     0.85
+    ],
+    [
+     "14:03",
+     350.0,
+     1500.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.85,
+     0.85
+    ],
+    [
+     "14:26",
+     350.0,
+     1500.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "14:48",
+     300.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.7986,
+     0.25
+    ],
+    [
+     "15:00",
+     300.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.6786,
+     0.25
+    ],
+    [
+     "15:06",
+     300.0,
+     900.0,
+     180.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.6786,
+     0.25
+    ],
+    [
+     "15:29",
+     300.0,
+     900.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.6786,
+     0.85
+    ],
+    [
+     "16:36",
+     250.0,
+     3700.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.6722,
+     0.85
+    ],
+    [
+     "17:00",
+     250.0,
+     3700.0,
+     0.0,
+     620.0,
+     100.0,
+     0,
+     0,
+     0.6357,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "u_3",
+   "side": "b",
+   "kind": "horse",
+   "label": "Second line",
+   "men": 4000,
+   "led": "Abd al-Rahman al-Ghafiqi",
+   "about": "Fresh horses for the later charges.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:38",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     0.0,
+     1100.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     0.0,
+     1100.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     0.0,
+     450.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     450.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     450.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     0.0,
+     450.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     0.0,
+     -240.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.9743,
+     0.25
+    ],
+    [
+     "13:00",
+     0.0,
+     -240.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.9143,
+     0.25
+    ],
+    [
+     "13:03",
+     0.0,
+     -240.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.9143,
+     0.25
+    ],
+    [
+     "13:48",
+     0.0,
+     -150.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.9014,
+     0.25
+    ],
+    [
+     "14:00",
+     0.0,
+     -150.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "14:03",
+     0.0,
+     -150.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.25
+    ],
+    [
+     "14:22",
+     0.0,
+     -150.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.8714,
+     0.85
+    ],
+    [
+     "14:48",
+     50.0,
+     1000.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.8553,
+     0.85
+    ],
+    [
+     "15:00",
+     50.0,
+     1000.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.7643,
+     0.85
+    ],
+    [
+     "15:06",
+     50.0,
+     1000.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.7643,
+     0.85
+    ],
+    [
+     "16:36",
+     50.0,
+     3500.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.7579,
+     0.85
+    ],
+    [
+     "17:00",
+     50.0,
+     3500.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.7214,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "u_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Infantry and archers",
+   "men": 8000,
+   "led": "Abd al-Rahman al-Ghafiqi",
+   "about": "They guarded the camp.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     0.0,
+     1900.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     0.0,
+     1900.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:03",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:48",
+     100.0,
+     1450.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9775,
+     0.25
+    ],
+    [
+     "15:00",
+     100.0,
+     1450.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "15:06",
+     100.0,
+     1450.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "15:39",
+     100.0,
+     1450.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.925,
+     0.85
+    ],
+    [
+     "16:36",
+     0.0,
+     3900.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.917,
+     0.85
+    ],
+    [
+     "17:00",
+     0.0,
+     3900.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.8714,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Umayyad camp",
+   "kind": "camp",
+   "r": 200.0,
+   "f": 2300.0,
+   "note": "Full of loot from the south."
+  },
+  {
+   "name": "Higher ground",
+   "kind": "hill",
+   "r": 0.0,
+   "f": -500.0,
+   "note": "Charles chose it for his line."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.8 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Franks and Aquitaine",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Umayyads",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Tours, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Tours"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Vienne",
+  "note": "Drawn along today's course. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    -797,
+    -5431
+   ],
+   [
+    -747,
+    -5134
+   ],
+   [
+    -725,
+    -4835
+   ],
+   [
+    -732,
+    -4534
+   ],
+   [
+    -742,
+    -4232
+   ],
+   [
+    -737,
+    -3931
+   ],
+   [
+    -714,
+    -3622
+   ],
+   [
+    -694,
+    -3313
+   ],
+   [
+    -687,
+    -3002
+   ],
+   [
+    -688,
+    -2691
+   ],
+   [
+    -670,
+    -2382
+   ],
+   [
+    -620,
+    -2081
+   ],
+   [
+    -720,
+    -1783
+   ],
+   [
+    -825,
+    -1487
+   ],
+   [
+    -952,
+    -1203
+   ],
+   [
+    -1098,
+    -972
+   ],
+   [
+    -1091,
+    -660
+   ],
+   [
+    -1081,
+    -348
+   ],
+   [
+    -1058,
+    -38
+   ],
+   [
+    -1048,
+    274
+   ],
+   [
+    -1052,
+    587
+   ],
+   [
+    -1051,
+    867
+   ],
+   [
+    -1119,
+    1167
+   ],
+   [
+    -1146,
+    1478
+   ],
+   [
+    -1175,
+    1789
+   ],
+   [
+    -1221,
+    2095
+   ],
+   [
+    -1311,
+    2419
+   ],
+   [
+    -1478,
+    2659
+   ],
+   [
+    -1619,
+    2920
+   ],
+   [
+    -1758,
+    3181
+   ],
+   [
+    -1918,
+    3427
+   ],
+   [
+    -2108,
+    3650
+   ],
+   [
+    -2305,
+    3867
+   ],
+   [
+    -2492,
+    4092
+   ],
+   [
+    -2664,
+    4328
+   ],
+   [
+    -2843,
+    4569
+   ],
+   [
+    -3050,
+    4788
+   ],
+   [
+    -3271,
+    4996
+   ],
+   [
+    -3481,
+    5214
+   ],
+   [
+    -3662,
+    5453
+   ]
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   19.82
+  ],
+  [
+   21.42,
+   10.13
+  ],
+  [
+   32.35,
+   5.99
+  ],
+  [
+   39.15,
+   11.16
+  ],
+  [
+   51.1,
+   11.86
+  ],
+  [
+   63.77,
+   14.4
+  ]
+ ],
+ "lines": [
+  "August, three seventy-eight. The Goths came into the empire as refugees. They were starved and cheated, and they rebelled. The emperor Valens will not wait for help from the west. His men march for hours, in armour, under the summer sun. When they find the Goths, behind a ring of wagons, they are thirsty, and they have not eaten.",
+  "Fritigern, the leader of the Goths, plays for time. His horsemen are away, looking for food. He sends envoys. And he sets the dry fields on fire.",
+  "Some of the Roman guardsmen attack without an order. They are thrown back, and the talks are over.",
+  "The Roman left fights its way right up to the wagons. But there is nobody behind it to help. And at this moment, the horsemen of the Goths come back. They strike like lightning.",
+  "The Roman cavalry flees. The infantry is left alone, with enemies on every side. The men are pushed together, tighter and tighter, until many of them cannot even lift their swords.",
+  "It goes on until dark. Two thirds of the army are dead. Somewhere among them is Valens himself. His body is never found. The Goths will not leave the empire again. A hundred years later, there will be no emperor in the west."
+ ]
+}

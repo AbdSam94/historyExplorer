@@ -1,0 +1,50 @@
+# dead 400 8000
+at 33.2700 35.2010
+bearing 285
+scale 0.7
+exag 1.5
+sea
+cover mediterranean
+clock days
+where Southern Lebanon :: Tyre stood on an island about 1 km from the shore, with walls straight out of the sea. :: Alexander's causeway caught sand and became the neck of land you see here. In 332 BC there was open water on both sides of it. The replay shows the finished causeway from the start.
+city Sidon 33.560 35.370 Gave Alexander its ships
+city Byblos 34.120 35.650 Also sent ships
+flood -2600,-560 2600,-560 2600,420 700,420 -700,420 -2600,420
+island -75,-640 95,-640 90,460 -70,460
+island -640,440 -330,400 -40,400 260,400 600,440 640,900 420,1250 -420,1250 -660,900
+wall 14 520,520 260,430 -40,430 -330,480 -560,620 Walls of Tyre :: Up to 45 m high on the side facing the land, says Arrian.
+place town 0 850 Tyre :: The island city.
+place water 620 560 Sidonian harbour :: The northern harbour.
+place water -700 560 Egyptian harbour :: The southern harbour.
+place camp 100 -1500 Alexander's camp :: On the mainland by Old Tyre. Position approximate.
+phase 120 06:00 January 332 BC: a road into the sea :: Tyre will not let Alexander in and kills his envoys. He has no fleet, so he orders a causeway built to the island from the stones and timber of the old town. :: attested=The murdered envoys and the causeway.
+phase 120 Two towers at its end :: Near the walls the water is deep and arrows rain down on the workers. Alexander pushes two siege towers, 50 m high, with catapults to the end of the causeway. :: attested=The towers and catapults. ; approximate=Their height.
+phase 90 The fire ship :: The Tyrians fill an old horse transport with pitch and sulphur and sail it burning into the causeway. Both towers go up in flames. :: attested=The fire ship destroyed the towers.
+phase 120 Alexander finds a fleet :: Sidon, Byblos, Arwad and Cyprus send him some 220 ships. Now it is Tyre that is shut in, with both harbours closed. :: attested=80 ships from Phoenicia and 120 from Cyprus.
+phase 120 Rams on ships :: Machines are mounted on ships and beat along the walls. Tyrian divers cut the anchor ropes until chains replace them. A Tyrian raid on the blockading ships fails. :: attested=The ship-borne rams, the divers and the chains.
+phase 90 July: the wall falls :: After six months the wall cracks on the south side. Alexander's guards rush over bridges from the ships while his fleet breaks into both harbours. :: attested=The breach in the south wall. ; disputed=One writer, Polyaenus, tells it quite differently.
+phase 90 The end of Tyre :: Thousands are killed, 2,000 men are executed on the beach and up to 30,000 people sold as slaves. The king, who had fled to the temple of Melqart, is spared. :: disputed=The numbers differ between Arrian, Diodorus and Curtius.
+unit m_hyp a foot 3000 hypaspist -100,-1250,0,240,50 Hypaspists :: The guards who went in first.
+. | . | . | . | -500,-650 | !-350,470,0,120,50 @0.1-0.8 *0.9736 | !-60,800,0,240,60 *0.9649
+unit m_ph a foot 9000 phalangite 250,-1450,0,520,80 Phalanx infantry :: Soldiers who also dug and carried stone.
+150,-900,0,160,220 | 20,-330,0,60,420 | . *0.9956 | 20,-250 | 20,-60 | !0,300,0,60,420 *0.9868 | !150,720,0,300,120 *0.9824
+unit m_wk a foot 6000 levy -250,-1000,0,300,120 Builders :: Local men pressed into the work.
+0,-420,0,70,380 | 0,-120 | !0,-240 *0.9824 | 0,-60,0,110,420 | 0,150 | . | .
+unit m_tw a gun 30 siege-tower:.3,catapult:.7 0,-700,0,60,60 Siege towers and catapults :: Covered with raw hides against fire.
+0,-250 | !0,150 | !*0.2105 | 0,-100 | !0,230 | !0,330 | .
+unit m_fl1 a ship 80 trireme 2600,-300,250,500,200 Phoenician ships :: They changed sides when Alexander took their home towns.
+. | . | . | 1350,800,250,260,320 | !1120,800,240 | !1020,760,230 *0.9736 | .
+unit m_fl2 a ship 120 trireme 2900,200,250,500,250 Ships of Cyprus :: Sent by the kings of the island.
+. | . | . | -1250,500,60,300,250 | !-1050,650,60 | !-960,700,60 *0.9736 | .
+unit m_rs a ship 23 ram-ship 2700,-700,250,200,120 Ram ships :: Old galleys lashed together to carry rams.
+. | . | . | -900,250,30,220,60 | !-860,420,60 | !-840,470,60 *0.9123 | .
+unit t_inf b foot 8000 phoenician 0,600,180,760,60 Tyrian soldiers :: On the walls facing the causeway.
+. | !*0.9909 | . | . | !*0.9727 | !-120,640 *0.8177 | !~0,950,180,400,200 *0.3164
+unit t_cit b foot 6000 levy 0,1000,180,500,250 Citizens :: The people of the city, who all helped.
+. | . | . | . | . *0.9909 | !*0.9544 | !~50,1050 *0.5898
+unit t_shn b ship 45 trireme 840,650,60,180,100 Tyrian ships, north :: In the Sidonian harbour.
+. | . | . | . | !900,760,60 *0.7266 | !*0.4531 | *0.1341
+unit t_shs b ship 35 trireme -850,600,250,160,100 Tyrian ships, south :: In the Egyptian harbour.
+. | !-560,200,80 *0.98 | -850,600,250 | . | . | !*0.5443 | *0.1341
+unit t_fs b ship 1 fire-ship -820,520,90,40,20 Fire ship :: An old horse transport full of pitch.
+. | . | !-450,-40,120 *0.1068 | . | . | . | .

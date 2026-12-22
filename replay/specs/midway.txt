@@ -1,0 +1,57 @@
+at 30.0 -177.9
+bearing 0
+scale 45
+exag 1
+sea
+cover sea
+level outline
+count a ships and aircraft
+count b ships and aircraft
+where Pacific Ocean, north-west of Hawaii :: The open ocean around Midway Atoll, two tiny islands with an American airfield, about 2,100 km north-west of Oahu. :: The fleets never saw each other. Their positions are approximate, and the ships are drawn far larger than the map.
+city Midway 28.208 -177.375 The atoll and its airfield
+city Honolulu 21.307 -157.858 Base of the American fleet
+place town 1140 -4420 Midway Atoll :: Two small islands with an airfield.
+place water 3200 2500 Point Luck :: The code name for the place where the American carriers waited.
+view 1 1140,-4350,900,-30,20
+view 2 -2250,1500,1000,30,20
+view 3 -1700,1400,900,-40,18
+view 4 -1750,1300,900,35,18
+view 5 2950,2750,1000,-40,20
+view 6 -1500,1800,1000,30,18
+view 7 3050,2600,1500,-20,26
+side a #1668a8
+side b #b8232f
+phase 120 04:30 Midway is bombed :: Admiral Nagumo's four carriers send 108 aircraft against the island. He does not know that the Americans have read Japanese codes and that three American carriers are waiting to the north-east. :: attested=The launch at 04:30, about 108 aircraft, and the broken codes.
+phase 90 Attacks from the island :: Bombers from Midway attack the Japanese ships and hit nothing. Nagumo has his second wave re-armed to bomb the island again. Then a scout reports American ships, and he changes his mind. :: attested=The attacks without a hit, and the changed orders at 07:15 and 07:40. ; disputed=How far the re-arming had got, and whether he should have launched at once.
+phase 135 The torpedo bombers :: Three squadrons of slow American torpedo bombers come in one after another without fighter cover. Most are shot down and none hits. But they keep the defenders busy, low over the water. :: attested=All 15 aircraft of Hornet's squadron, 9 of 14 from Enterprise and 10 of 12 from Yorktown were lost.
+phase 30 Five minutes :: At 10:22 dive bombers from Enterprise and Yorktown arrive high above. In about five minutes they set the Akagi, the Kaga and the Sōryū on fire. Bombs and fuel in their hangars do the rest. :: attested=The three carriers were hit between 10:22 and 10:25. All three sank later that day or the next morning. ; disputed=How many bombs hit the Akagi.
+phase 225 The Hiryū hits back :: One Japanese carrier is left. Its dive bombers follow the Americans home and hit the Yorktown at about noon. Its torpedo aircraft hit her again two hours later, and her crew has to leave. :: attested=The two attacks, with 24 and 16 aircraft.
+phase 165 The last carrier :: In the late afternoon 24 dive bombers from the Enterprise find the Hiryū and set her on fire. She sinks the next morning. :: attested=The launch at 15:30 and the hits at about 17:00.
+phase 60 The days after :: Yamamoto calls off the invasion. A Japanese submarine sinks the damaged Yorktown and the destroyer beside her, and American aircraft sink a heavy cruiser. Japan has lost four of the six carriers that attacked Pearl Harbor. :: attested=The Yorktown sank on 7 June, the cruiser Mikuma on 6 June.
+unit u_big a ship 2 carrier 3500,2700,-120,300,200 Enterprise and Hornet :: Two carriers under Raymond Spruance.
+3400,2650 | 3250,2550 | 3100,2450 | . | 3150,2600 | 3050,2500 | 3300,2300
+unit u_york a ship 1 carrier 3300,3150,-120,100,150 Yorktown :: Frank Jack Fletcher's flagship. She had been patched up at Pearl Harbor in three days.
+3200,3050 | 3050,2900 | 2950,2800 | . | . | . | *0.02
+unit u_esc a ship 23 steam 3450,2900,-120,1000,700 American cruisers and destroyers :: They guarded the three carriers.
+3330,2820 | 3180,2700 | 3050,2600 | . | . | . | . *0.96
+unit u_isl a plane 52 bomber,plane-blue 1140,-4300,-30,500,300 Aircraft from Midway :: Torpedo planes, dive bombers and B-17s that flew from the island.
+- | !-2300,1500 @0-0.7 *0.67 | 900,-4200,150 @0-1 *0.67 | - | - | - | -
+unit u_tor a plane 41 plane-blue 3000,2500,-115,400,200 Torpedo squadrons :: Devastator aircraft, slow and out of date.
+- | . | !-1700,1450 @0.1-0.75 *0.17 | ~600,2100,70 | - | - | -
+unit u_div a plane 47 plane-blue 2950,2650,-115,500,250 Dive bombers :: Dauntless aircraft from Enterprise and Yorktown.
+- | - | -900,1900,-125 @0.2-1 | !-1800,1300,-130 @0-0.35 *0.7 | 2900,2500,70 @0-0.4 | - | -
+unit u_div2 a plane 24 plane-blue 3000,2500,-105,300,200 Second strike :: Dive bombers from the Enterprise, some of them from the lost Yorktown's group.
+- | - | - | - | - | !-1500,2000 @0.2-0.8 *0.88 | 2900,2500,80
+unit j_three b ship 3 carrier -3000,2500,140,500,300 Akagi, Kaga and Sōryū :: Three of Nagumo's four fleet carriers.
+-2650,2000 | -2200,1550 | -1800,1300,40 @0-1 | !-1780,1330 *0.9 | -1720,1400 *0.3 | *0.02 | .
+unit j_hir b ship 1 carrier -2700,2700,140,100,150 Hiryū :: The fourth carrier, a little apart from the others. It escaped the first attack.
+-2350,2250 | -1900,1850 | -1550,1750,40 @0-1 | . | -1450,1900 | !. | *0.02
+unit j_esc b ship 17 steam -2900,2550,140,1300,900 Japanese battleships, cruisers and destroyers :: The escort of the carriers.
+-2550,2080 | -2100,1600 | -1720,1400,40 @0-1 | . | -1600,1600 | -1550,1700 | -2700,1900,-90
+unit j_mid b plane 108 plane-pale -2500,1900,150,700,400 First strike on Midway :: Bombers, torpedo planes and fighters in about equal numbers.
+!1140,-4250 @0-0.68 *0.9 | -2100,1500,-30 @0-0.95 | - | - | - | - | -
+unit j_h1 b plane 24 plane-pale -1500,1800,80,300,200 Hiryū's dive bombers :: 18 dive bombers and 6 fighters.
+- | - | - | - | !2900,2800 @0.02-0.3 *0.33 | - | -
+unit j_h2 b plane 16 plane-pale -1500,1800,80,250,150 Hiryū's torpedo aircraft :: 10 torpedo aircraft and 6 fighters.
+- | - | - | - | !2850,2750 @0.45-0.8 *0.56 | - | -
+doubt approximate What is left out :: Fighters over the carriers, submarines, the invasion force and Yamamoto's battleships far behind are not shown. The aircraft shown are the main strikes, not every aircraft on board.

@@ -1,0 +1,33 @@
+at 47.4000 -2.8000
+bearing 40
+scale 3.5
+exag 1.5
+sea
+cover fields
+count a ships
+level outline
+where Quiberon Bay, southern Brittany, France :: A wide bay behind a line of rocks and islands, full of reefs. :: The bay and its rocks are certain. The tracks of the ships are a reconstruction.
+city Brest 48.390 -4.486 Where the French fleet had come from
+city Rochefort 45.937 -0.963 Where eight ships escaped to
+city Nantes 47.218 -1.554 The city near the invasion camp
+view 1 -500,-2200,3200,-30,28
+side a #b8322c
+side b #1668a8
+phase 120 09:00 A gale and a chase :: France plans to land an army in Britain. Its fleet of 21 has slipped out of Brest to fetch the soldiers. Admiral Hawke finds it in a rising storm and signals a general chase. :: attested=The invasion plan, the chase signal at about nine and the storm.
+phase 180 Follow them in :: Admiral Conflans runs for the bay. He is sure that nobody will follow him among the rocks without pilots. Hawke has none, so he follows the French. :: attested=Conflans rounded the rocks called the Cardinals at half past two, with the first shots behind him.
+phase 90 Ships lost with all hands :: The bay is a chaos of wind, waves and guns. The Thésée and the Superbe open their lower gun ports, take in water and sink with almost everybody. The Formidable gives up. :: attested=The two sinkings and the surrender of the Formidable before four o'clock.
+phase 60 Dark :: At five Hawke signals to anchor. All night guns are fired by ships in trouble, and nobody can tell whose they are. :: attested=The signal to anchor at about five.
+phase 120 The morning after :: The French flagship wakes up among the British and runs ashore, where it is burnt. Two British ships are wrecked on the same rocks. :: attested=The loss of the Soleil Royal, the Resolution and the Essex.
+phase 60 No invasion :: Some French ships throw their guns overboard to escape up a small river. The invasion is off, and Britain rules the sea for the rest of the war. :: attested=The ships that hid in the Vilaine.
+unit b_v a ship 8 sail -900,-3300,20,200,1100 Hawke's leading ships :: Magnanime, Torbay, Warspite and others.
+-550,-2300 | !-150,-1000,40,200,900 | !400,-100,50,600,600 | 500,0 | !700,100,90,700,400 *0.8 | .
+unit b_m a ship 9 sail -1300,-3900,20,300,1100 Main body :: With Hawke in the Royal George.
+-900,-2900 | -500,-1600,35 | !50,-450,45,600,700 | 150,-350 | . *0.95 | .
+unit b_r a ship 7 sail -1600,-4600,20,300,900 Rear :: 
+-1300,-3700 | -900,-2400 | -350,-1100,40 | -200,-850 | . | .
+unit f_v b ship 7 sail 300,-1500,20,200,900 Conflans's van :: With the flagship Soleil Royal.
+500,-800 | 700,300,45 | !900,500,120,600,500 | 850,450 | !1300,700,110 *0.7 | *0.7
+unit f_m b ship 7 sail 0,-2300,20,200,900 Centre :: 
+200,-1500 | 500,-300,45 | !650,150,70,600,500 *0.86 | 1000,400 | 2100,1000,80 | .
+unit f_r b ship 7 sail -300,-3000,20,200,900 Rear :: Under du Verger in the Formidable. He was killed.
+-50,-2000 | !200,-750,40 *0.95 | !350,-250,60,500,500 *0.45 | *0.42 | 1200,-1500,150 *0.42 | 1500,-3800,150

@@ -1,0 +1,1120 @@
+{
+ "id": "zama",
+ "title": "Zama, 202 BC",
+ "summary": "Scipio opens lanes for Hannibal's elephants, survives three lines of infantry, and wins when his cavalry returns.",
+ "date": "October 202 BC, by the usual modern estimate",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Near El Kef, Tunisia",
+  "text": "Inland Tunisia, about 150 km south-west of Carthage. This replay uses the plain south-west of El Kef, the ancient Sicca, where most modern scholars look for the battle.",
+  "note": "The site is not certain, and the battle was probably not fought at Zama itself. Several towns had that name. The exact field drawn here is an estimate within the plain called Draa el Metnan.",
+  "at": [36.0755,8.599],
+  "label": "Battle of Zama",
+  "views": [
+   ["Tunisia",36.1,8.9,2.4],
+   ["El Kef",36.1,8.75,12],
+   ["Battlefield",36.076,8.62,42]
+  ],
+  "images": [
+   {
+    "file": "maps/zama-region.jpg",
+    "x": 0.518310546875,
+    "y": 0.384307861328125,
+    "w": 0.016082763671875,
+    "h": 0.0164794921875
+   },
+   {
+    "file": "maps/zama-near.jpg",
+    "x": 0.521942138671875,
+    "y": 0.39061737060546875,
+    "w": 0.00499725341796875,
+    "h": 0.003437042236328125
+   },
+   {
+    "file": "maps/zama-field.jpg",
+    "x": 0.5236110687255859,
+    "y": 0.3921012878417969,
+    "w": 0.0007777214050292969,
+    "h": 0.0005841255187988281
+   }
+  ],
+  "places": [
+   [
+    "Carthage",
+    36.853,
+    10.323,
+    "city",
+    0.6,
+    "Hannibal's home city"
+   ],
+   [
+    "Utica",
+    37.057,
+    10.062,
+    "city",
+    4,
+    "Besieged by Scipio after he landed in 204 BC"
+   ],
+   [
+    "Hadrumetum",
+    35.826,
+    10.64,
+    "city",
+    2,
+    "Modern Sousse. Hannibal marched from here, and fled back here"
+   ],
+   [
+    "Zama Regia",
+    35.95,
+    9.2,
+    "city",
+    5,
+    "A possible Zama, at modern Jama. Position approximate"
+   ],
+   [
+    "Sicca",
+    36.174,
+    8.705,
+    "city",
+    9,
+    "Modern El Kef"
+   ]
+  ]
+ },
+ "terrain": "battles/zama-terrain.json",
+ "exaggeration": 2,
+ "frame": {
+  "about": "Positions are metres from the middle of the battlefield. f = forward as Hannibal's army saw it (west), r = right (north). h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270
+ },
+ "figure": {
+  "men": 15,
+  "height": 10
+ },
+ "sides": {
+  "rome": {
+   "name": "Rome and Masinissa",
+   "color": "#b8232f",
+   "short": "Rome",
+   "leaders": [
+    [
+     "Scipio Africanus",
+     "Commander",
+     "Survived"
+    ],
+    [
+     "Gaius Laelius",
+     "Left cavalry wing",
+     "Survived"
+    ],
+    [
+     "Masinissa",
+     "Numidian king, right wing",
+     "Survived"
+    ]
+   ]
+  },
+  "carthage": {
+   "name": "Hannibal's army",
+   "color": "#1668a8",
+   "short": "Hannibal",
+   "leaders": [
+    [
+     "Hannibal Barca",
+     "Commander",
+     "Escaped"
+    ]
+   ]
+  }
+ },
+ "clockNote": "Clock times are estimates. No source gives the hours or says how long the battle lasted.",
+ "phases": [
+  {
+   "start": "06:30",
+   "end": "08:30",
+   "play": 22,
+   "title": "The armies draw up",
+   "text": "Scipio and Hannibal have met and failed to agree. Hannibal forms three separate lines behind a screen of 80 elephants. Scipio stacks his units one behind another, leaving straight lanes through his army and hiding them with light troops.",
+   "sure": [
+    [
+     "attested",
+     "The three lines, the elephants and the lanes (Polybius 15.9 and 15.11)."
+    ],
+    [
+     "disputed",
+     "Livy adds a Macedonian legion to Hannibal's second line. Polybius does not mention it."
+    ],
+    [
+     "guess",
+     "The spots of both camps."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 100,
+    "dist": 3300,
+    "turn": -35,
+    "tilt": 27
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "09:00",
+   "play": 14,
+   "title": "The elephants charge",
+   "text": "After some skirmishing between the Numidian horsemen, Hannibal sends the elephants in. Roman trumpets and horns blare along the whole line, and some animals panic at once.",
+   "sure": [
+    [
+     "attested",
+     "The skirmish, the charge and the trumpets (Polybius 15.12)."
+    ],
+    [
+     "approximate",
+     "About 30 m between elephants, from a modern estimate."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": 150,
+    "dist": 1150,
+    "turn": -60,
+    "tilt": 14
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "play": 15,
+   "title": "Down the lanes",
+   "text": "The light troops fall back through the lanes and the elephants follow them, under javelins from both sides. Others swerve left into Hannibal's own Numidians, and Masinissa charges into the confusion.",
+   "sure": [
+    [
+     "attested",
+     "Elephants running down the lanes, and others into their own left wing (Polybius 15.12)."
+    ]
+   ],
+   "camera": {
+    "r": -150,
+    "f": 250,
+    "dist": 900,
+    "turn": 130,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "10:10",
+   "play": 18,
+   "title": "Both cavalry wings give way",
+   "text": "Masinissa on one wing and Laelius on the other drive Hannibal's horsemen off the field and ride after them. The infantry is left to fight alone.",
+   "sure": [
+    [
+     "attested",
+     "The flight of both wings and the pursuit (Polybius 15.12)."
+    ],
+    [
+     "disputed",
+     "Some modern writers think Hannibal meant his cavalry to draw the Romans away. No ancient source says so."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -300,
+    "dist": 3000,
+    "turn": 20,
+    "tilt": 30
+   }
+  },
+  {
+   "start": "10:10",
+   "end": "10:50",
+   "play": 18,
+   "title": "The first line fights",
+   "text": "Ligurians, Gauls, Balearic islanders and Moors meet the Roman front line and hold it for a while. Then they feel abandoned by the line behind, break, and turn on the Carthaginians who will not let them through.",
+   "sure": [
+    [
+     "attested",
+     "The mercenaries' fight, and their clash with their own second line (Polybius 15.12 and 15.13)."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 60,
+    "dist": 950,
+    "turn": -50,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:50",
+   "end": "11:25",
+   "play": 22,
+   "title": "The second line breaks",
+   "text": "The Carthaginians and Libyans throw the Roman front into disorder until its officers bring up the second line. Most of Hannibal's second line is cut down. He refuses to let the survivors into his third line, and they stream off to the sides.",
+   "sure": [
+    [
+     "attested",
+     "The hard fight, and Hannibal's levelled spears (Polybius 15.13)."
+    ]
+   ],
+   "camera": {
+    "r": 50,
+    "f": -80,
+    "dist": 950,
+    "turn": 125,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "11:25",
+   "end": "12:00",
+   "play": 17,
+   "title": "Scipio stops to reform",
+   "text": "The ground between the armies is slippery with blood and heaped with bodies. Scipio calls back the pursuit, has the wounded carried off, and brings his second and third lines out to the ends to make one long front.",
+   "sure": [
+    [
+     "attested",
+     "The pause and the single line (Polybius 15.14)."
+    ],
+    [
+     "guess",
+     "How long the pause lasted."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 0,
+    "dist": 1900,
+    "turn": -160,
+    "tilt": 36
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "play": 17,
+   "title": "Veterans against veterans",
+   "text": "Hannibal's third line, the men he brought home from Italy, has not yet struck a blow. The two lines are close in numbers, courage and weapons, and neither will give way.",
+   "sure": [
+    [
+     "attested",
+     "The even, stubborn fight (Polybius 15.14)."
+    ],
+    [
+     "approximate",
+     "Hannibal's third line is put at 12,000 to 20,000 by modern historians. The replay uses 12,000."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -150,
+    "dist": 850,
+    "turn": -58,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "13:45",
+   "play": 16,
+   "title": "The cavalry comes back",
+   "text": "Masinissa and Laelius return from the chase and fall on the rear of Hannibal's line. Most of his men die where they stand. On open, level ground few who run get away.",
+   "sure": [
+    [
+     "attested",
+     "The return of the cavalry at the decisive moment (Polybius 15.14)."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -350,
+    "dist": 1500,
+    "turn": 150,
+    "tilt": 25
+   }
+  },
+  {
+   "start": "13:45",
+   "end": "15:30",
+   "play": 14,
+   "title": "Aftermath",
+   "text": "About 20,000 of Hannibal's men are dead and nearly as many are prisoners, against some 1,500 Romans. Hannibal escapes to Hadrumetum with a few horsemen and tells Carthage to make peace. The Second Punic War is over.",
+   "sure": [
+    [
+     "attested",
+     "The losses, and Hannibal's escape (Polybius 15.14 and 15.15)."
+    ],
+    [
+     "disputed",
+     "Livy agrees on the Carthaginian losses and adds 132 standards and 11 elephants captured."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -900,
+    "dist": 3500,
+    "turn": -25,
+    "tilt": 30
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_hast",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Hastati, the front line",
+   "men": 5000,
+   "led": "Under Scipio",
+   "about": "Younger legionaries, drawn up in blocks with lanes between them.",
+   "sure": "approximate",
+   "source": "Order from Polybius 15.9; numbers split from a modern total of about 23,000 foot.",
+   "lanes": {
+    "count": 20,
+    "until": "09:40",
+    "share": 0.35
+   },
+   "track": [
+    ["06:30",100,1250,180,1100,100,0,0,1,0.05],
+    ["07:40",100,620,180,1750,45,0,0,1,0.03],
+    ["08:30",100,480,180,1750,40,0,0,1,0.03],
+    ["09:30",100,470,180,1750,40,0,0,0.985,0.06],
+    ["10:10",100,60,180,1650,45,0,0,0.98,0.06],
+    ["10:50",100,-30,180,1600,50,0,0,0.93,0.2],
+    ["11:10",100,-150,180,1550,60,0,0,0.89,0.3],
+    ["11:25",100,-280,180,1450,110,0,0,0.875,0.5],
+    ["11:50",100,-190,180,900,55,0,0,0.875,0.06],
+    ["12:00",100,-215,180,900,50,0,0,0.875,0.05],
+    ["12:15",100,-338,180,900,50,0,0,0.873,0.08],
+    ["13:00",100,-345,180,900,50,0,0,0.863,0.18],
+    ["13:45",100,-400,180,880,55,0,0,0.86,0.3],
+    ["15:30",100,-420,180,880,70,0,0,0.86,0.3]
+   ],
+   "look": [
+    ["legionary",4],
+    ["legionaryMail",1]
+   ],
+   "fight": [
+    [
+     "10:08",
+     "11:20",
+     "front"
+    ],
+    [
+     "12:13",
+     "13:40",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "r_princ",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Principes, the second line",
+   "men": 5000,
+   "led": "Under Scipio",
+   "about": "Legionaries in their prime. Scipio put them directly behind the hastati to keep the lanes open.",
+   "sure": "approximate",
+   "source": "Polybius 15.9; number as above.",
+   "lanes": {
+    "count": 20,
+    "until": "09:40",
+    "share": 0.35
+   },
+   "track": [
+    ["06:30",100,1430,180,1100,100,0,0,1,0.05],
+    ["07:45",100,720,180,1750,40,0,0,1,0.03],
+    ["08:30",100,580,180,1750,40,0,0,1,0.03],
+    ["09:30",100,570,180,1750,40,0,0,0.995,0.05],
+    ["10:10",100,180,180,1700,40,0,0,0.995,0.05],
+    ["10:50",100,80,180,1650,40,0,0,0.995,0.05],
+    ["11:05",100,-70,180,1600,40,0,0,0.985,0.12],
+    ["11:25",100,-170,180,1600,40,0,0,0.965,0.15],
+    ["11:50",100,-190,180,2150,40,0,0,0.965,0.08],
+    ["12:00",100,-215,180,2150,40,0,0,0.965,0.05],
+    ["12:15",100,-338,180,2150,40,0,0,0.963,0.08],
+    ["13:00",100,-345,180,2150,42,0,0,0.935,0.18],
+    ["13:45",100,-400,180,2050,50,0,0,0.93,0.3],
+    ["15:30",100,-420,180,2050,70,0,0,0.93,0.3]
+   ],
+   "look": [
+    ["legionary",1],
+    ["legionaryMail",1]
+   ],
+   "fight": [
+    [
+     "11:03",
+     "11:22",
+     "front"
+    ],
+    [
+     "12:13",
+     "13:40",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "r_tri",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Triarii, the third line",
+   "men": 2500,
+   "led": "Under Scipio",
+   "about": "The oldest and most experienced men, with long thrusting spears.",
+   "sure": "approximate",
+   "source": "Polybius 15.9; number as above.",
+   "lanes": {
+    "count": 20,
+    "until": "09:40",
+    "share": 0.35
+   },
+   "track": [
+    ["06:30",100,1600,180,1100,50,0,0,1,0.05],
+    ["07:50",100,850,180,1750,20,0,0,1,0.02],
+    ["08:30",100,710,180,1750,20,0,0,1,0.02],
+    ["09:30",100,700,180,1750,20,0,0,1,0.03],
+    ["10:10",100,330,180,1750,20,0,0,1,0.03],
+    ["10:50",100,230,180,1750,20,0,0,1,0.03],
+    ["11:25",100,-40,180,1750,20,0,0,1,0.03],
+    ["11:50",100,-190,180,2450,22,0,0,1,0.05],
+    ["12:00",100,-215,180,2450,22,0,0,1,0.04],
+    ["12:15",100,-338,180,2450,22,0,0,1,0.06],
+    ["13:00",100,-350,180,2400,24,0,0,0.985,0.15],
+    ["13:45",100,-400,180,2250,35,0,0,0.98,0.25],
+    ["15:30",100,-420,180,2250,50,0,0,0.98,0.3]
+   ],
+   "look": [
+    ["triarius",1]
+   ],
+   "fight": [
+    [
+     "12:13",
+     "13:40",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "r_vel",
+   "side": "rome",
+   "kind": "light",
+   "label": "Velites, the light troops",
+   "men": 4500,
+   "led": "Under Scipio",
+   "about": "Javelin men who filled the lanes, met the elephants, then drew them through.",
+   "sure": "approximate",
+   "source": "Polybius 15.9 and 15.12; number as above.",
+   "track": [
+    ["06:30",100,1080,180,1100,90,0,0,1,0.4],
+    ["07:30",100,500,180,1750,50,0,0,1,0.35],
+    ["08:30",100,420,180,1750,50,0,0,1,0.4],
+    ["08:42",100,330,180,1750,60,0,0,1,0.6],
+    ["09:00",100,440,180,1750,130,0,0,0.98,0.6],
+    ["09:15",100,640,180,1750,200,0,0,0.955,0.6],
+    ["09:30",100,820,180,1750,90,0,0,0.95,0.5],
+    ["10:10",100,430,180,1700,60,0,0,0.95,0.4],
+    ["11:25",100,60,180,1700,60,0,0,0.95,0.4],
+    ["12:15",100,-180,180,1800,60,0,0,0.95,0.4],
+    ["13:00",100,-200,180,1800,60,0,0,0.947,0.4],
+    ["13:45",100,-240,180,1700,70,0,0,0.945,0.5],
+    ["15:30",100,-260,180,1700,90,0,0,0.945,0.5]
+   ],
+   "look": [
+    ["veles",1],
+    ["velesPlain",2]
+   ],
+   "fight": [
+    [
+     "08:50",
+     "09:30",
+     "all"
+    ]
+   ]
+  },
+  {
+   "id": "r_numf",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Numidian infantry",
+   "men": 6000,
+   "led": "Masinissa",
+   "about": "Masinissa's foot soldiers. Their place in the line is not recorded.",
+   "sure": "guess",
+   "source": "The number is in the ancient sources; the position next to Masinissa's cavalry is a guess.",
+   "track": [
+    ["06:30",-850,1250,180,300,180,0,0,1,0.15],
+    ["07:50",-1000,620,180,340,130,0,0,1,0.1],
+    ["08:30",-1000,480,180,340,130,0,0,1,0.1],
+    ["09:30",-1000,470,180,340,130,0,0,0.999,0.12],
+    ["10:10",-1000,160,180,340,130,0,0,0.998,0.1],
+    ["11:25",-1050,-60,180,340,130,0,0,0.996,0.12],
+    ["12:00",-1270,-215,180,340,130,0,0,0.996,0.1],
+    ["12:15",-1270,-320,180,340,130,0,0,0.995,0.12],
+    ["13:00",-1240,-340,170,340,130,0,0,0.985,0.2],
+    ["13:45",-1150,-420,160,340,140,0,0,0.983,0.3],
+    ["15:30",-1150,-430,160,340,160,0,0,0.983,0.3]
+   ],
+   "look": [
+    ["spearman",1]
+   ],
+   "fight": [
+    [
+     "12:13",
+     "13:40",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "r_mas",
+   "side": "rome",
+   "kind": "horse",
+   "label": "Masinissa's Numidian cavalry",
+   "men": 4600,
+   "led": "Masinissa",
+   "about": "Light horsemen on the right wing, who made the difference between this battle and Cannae.",
+   "sure": "approximate",
+   "source": "Includes 600 riders under Dacamas; which wing they rode on is not known.",
+   "track": [
+    ["06:30",-1400,1300,180,400,160,0,0,1,0.2],
+    ["07:45",-1500,560,180,560,90,0,0,1,0.2],
+    ["08:30",-1500,460,180,560,90,0,0,1,0.25],
+    ["08:40",-1500,60,180,540,110,0,0,1,0.7],
+    ["08:52",-1500,330,180,540,110,0,0,0.999,0.6],
+    ["09:08",-1500,300,180,540,110,0,0,0.999,0.4],
+    ["09:20",-1470,-280,180,540,150,0,0,0.996,0.6],
+    ["10:10",-1500,-1800,182,460,350,0,0,0.993,0.8],
+    ["10:50",-1400,-3000,184,420,450,0,0,0.992,0.8],
+    ["11:15",-1250,-3500,184,420,300,0,0,0.992,0.5],
+    ["11:35",-1100,-3300,364,420,250,0,0,0.992,0.4],
+    ["12:00",-900,-2500,365,500,200,0,0,0.992,0.4],
+    ["12:57",-560,-900,365,900,130,0,0,0.992,0.35],
+    ["13:12",-520,-470,362,1100,110,0,0,0.991,0.4],
+    ["13:45",-450,-445,360,1000,120,0,0,0.99,0.45],
+    ["15:30",-430,-480,360,950,220,0,0,0.99,0.5]
+   ],
+   "look": [
+    ["numidian",1]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:46",
+     "front"
+    ],
+    [
+     "09:16",
+     "09:30",
+     "front"
+    ],
+    [
+     "13:10",
+     "13:45",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "r_lael",
+   "side": "rome",
+   "kind": "horse",
+   "label": "Italian cavalry",
+   "men": 1500,
+   "led": "Gaius Laelius",
+   "about": "Roman and allied horsemen on the left wing.",
+   "sure": "approximate",
+   "source": "Polybius 15.9 for the place; the number is a modern estimate.",
+   "track": [
+    ["06:30",1350,1300,180,360,90,0,0,1,0.1],
+    ["07:45",1400,560,180,480,50,0,0,1,0.05],
+    ["08:30",1400,460,180,480,50,0,0,1,0.05],
+    ["09:12",1400,430,180,480,55,0,0,1,0.1],
+    ["09:28",1400,-250,180,480,80,0,0,0.99,0.35],
+    ["10:10",1430,-1600,178,400,240,0,0,0.975,0.6],
+    ["10:50",1350,-2800,176,360,320,0,0,0.975,0.6],
+    ["11:15",1200,-3300,176,360,220,0,0,0.975,0.4],
+    ["11:35",1100,-3150,-4,360,160,0,0,0.975,0.3],
+    ["12:00",950,-2450,-6,400,120,0,0,0.975,0.3],
+    ["12:57",650,-900,-5,620,80,0,0,0.975,0.2],
+    ["13:12",620,-470,-2,760,70,0,0,0.972,0.35],
+    ["13:45",560,-445,0,720,80,0,0,0.967,0.4],
+    ["15:30",560,-480,0,700,150,0,0,0.967,0.45]
+   ],
+   "look": [
+    ["eques",1],
+    ["allyRider",2]
+   ],
+   "fight": [
+    [
+     "09:25",
+     "09:36",
+     "front"
+    ],
+    [
+     "13:10",
+     "13:45",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_ele",
+   "side": "carthage",
+   "kind": "elephant",
+   "label": "War elephants",
+   "men": 80,
+   "led": "Not recorded",
+   "about": "Eighty animals, more than Hannibal had ever fielded. Goldsworthy and others suspect many were poorly trained.",
+   "sure": "attested",
+   "source": "Polybius 15.11.",
+   "each": 1,
+   "track": [
+    ["06:30",50,-900,0,1500,40,0,0,1,0.1],
+    ["07:50",50,-130,0,2300,12,0,0,1,0.05],
+    ["08:35",50,-130,0,2300,12,0,0,1,0.05],
+    ["08:50",80,180,0,2200,50,0,0,1,0.25],
+    ["09:00",100,400,0,1900,90,0,0,0.92,0.4],
+    ["09:15",100,600,0,1750,240,0,0,0.65,0.7],
+    ["09:30",100,900,0,1700,420,0,0,0.35,0.9],
+    ["10:10",150,2100,0,1500,700,0,0,0.14,1],
+    ["10:50",200,3000,0,1500,700,0,0,0.14,1],
+    ["15:30",200,3200,0,1500,700,0,0,0.14,1]
+   ],
+   "look": [
+    ["elephant",1]
+   ],
+   "fight": [
+    [
+     "08:55",
+     "09:35",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "c_first_l",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Mercenary first line, left",
+   "men": 6000,
+   "led": "Under Hannibal",
+   "about": "Ligurians, Gauls, Balearic islanders and Moors, many of them from Mago's army.",
+   "sure": "attested",
+   "source": "Polybius 15.11 gives about 12,000 in all.",
+   "track": [
+    ["06:30",-275,-1150,0,650,130,0,0,1,0.1],
+    ["07:40",-425,-260,0,950,75,0,0,1,0.05],
+    ["09:30",-425,-250,0,950,75,0,0,0.995,0.06],
+    ["10:10",-400,0,0,900,75,0,0,0.99,0.1],
+    ["10:30",-390,-40,0,870,80,0,0,0.88,0.2],
+    ["10:42",-400,-130,0,850,100,0,0,0.73,0.35],
+    ["10:52",-570,-190,-60,600,250,0,0,0.6,0.7],
+    ["11:05",-1100,-280,-95,220,450,0,0,0.47,0.95],
+    ["11:25",-1600,-620,-150,260,500,0,0,0.44,0.95],
+    ["12:00",-1800,-1400,-178,320,600,0,0,0.43,0.95],
+    ["13:00",-1800,-2400,-180,320,700,0,0,0.42,0.95],
+    ["13:45",-1800,-3100,-180,320,700,0,0,0.4167,0.95],
+    ["15:30",-1800,-3500,-180,400,700,0,0,0.4167,0.95]
+   ],
+   "look": [
+    ["ligurian",4],
+    ["gaul",3],
+    ["slinger",1],
+    ["spearman",2]
+   ],
+   "fight": [
+    [
+     "10:08",
+     "10:48",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_first_r",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Mercenary first line, right",
+   "men": 6000,
+   "led": "Under Hannibal",
+   "about": "Ligurians, Gauls, Balearic islanders and Moors, many of them from Mago's army.",
+   "sure": "attested",
+   "source": "Polybius 15.11 gives about 12,000 in all.",
+   "track": [
+    ["06:30",375,-1150,0,650,130,0,0,1,0.1],
+    ["07:40",525,-260,0,950,75,0,0,1,0.05],
+    ["09:30",525,-250,0,950,75,0,0,0.995,0.06],
+    ["10:10",500,0,0,900,75,0,0,0.99,0.1],
+    ["10:30",490,-40,0,870,80,0,0,0.88,0.2],
+    ["10:42",500,-130,0,850,100,0,0,0.73,0.35],
+    ["10:52",670,-190,60,600,250,0,0,0.6,0.7],
+    ["11:05",1200,-280,95,220,450,0,0,0.47,0.95],
+    ["11:25",1700,-620,150,260,500,0,0,0.44,0.95],
+    ["12:00",1900,-1400,178,320,600,0,0,0.43,0.95],
+    ["13:00",1900,-2400,180,320,700,0,0,0.42,0.95],
+    ["13:45",1900,-3100,180,320,700,0,0,0.4167,0.95],
+    ["15:30",1900,-3500,180,400,700,0,0,0.4167,0.95]
+   ],
+   "look": [
+    ["ligurian",4],
+    ["gaul",3],
+    ["slinger",1],
+    ["spearman",2]
+   ],
+   "fight": [
+    [
+     "10:08",
+     "10:48",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_second_l",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Carthaginians and Libyans, left",
+   "men": 6000,
+   "led": "Under Hannibal",
+   "about": "Citizens of Carthage and their African subjects, raised to defend their homeland.",
+   "sure": "approximate",
+   "source": "Polybius 15.11 for the place; the number, 12,000 in all, is a modern estimate.",
+   "track": [
+    ["06:30",-275,-1330,0,650,130,0,0,1,0.1],
+    ["07:50",-425,-390,0,950,75,0,0,1,0.04],
+    ["10:10",-425,-300,0,950,75,0,0,1,0.05],
+    ["10:42",-415,-285,0,930,75,0,0,0.985,0.1],
+    ["10:55",-390,-215,0,880,85,0,0,0.88,0.25],
+    ["11:08",-380,-260,0,850,100,0,0,0.68,0.4],
+    ["11:16",-570,-330,-60,600,220,0,0,0.57,0.8],
+    ["11:27",-1030,-420,-95,220,420,0,0,0.52,0.95],
+    ["11:45",-1500,-700,-150,260,500,0,0,0.49,0.95],
+    ["12:15",-1650,-1350,-178,320,600,0,0,0.475,0.95],
+    ["13:00",-1650,-2000,-180,320,650,0,0,0.465,0.95],
+    ["13:45",-1650,-2600,-180,320,650,0,0,0.4583,0.95],
+    ["15:30",-1650,-3000,-180,400,650,0,0,0.4583,0.95]
+   ],
+   "look": [
+    ["carthaginian",1],
+    ["libyan",1]
+   ],
+   "fight": [
+    [
+     "10:48",
+     "11:14",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_second_r",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Carthaginians and Libyans, right",
+   "men": 6000,
+   "led": "Under Hannibal",
+   "about": "Citizens of Carthage and their African subjects, raised to defend their homeland.",
+   "sure": "approximate",
+   "source": "Polybius 15.11 for the place; the number, 12,000 in all, is a modern estimate.",
+   "track": [
+    ["06:30",375,-1330,0,650,130,0,0,1,0.1],
+    ["07:50",525,-390,0,950,75,0,0,1,0.04],
+    ["10:10",525,-300,0,950,75,0,0,1,0.05],
+    ["10:42",515,-285,0,930,75,0,0,0.985,0.1],
+    ["10:55",490,-215,0,880,85,0,0,0.88,0.25],
+    ["11:08",480,-260,0,850,100,0,0,0.68,0.4],
+    ["11:16",670,-330,60,600,220,0,0,0.57,0.8],
+    ["11:27",1130,-420,95,220,420,0,0,0.52,0.95],
+    ["11:45",1600,-700,150,260,500,0,0,0.49,0.95],
+    ["12:15",1750,-1350,178,320,600,0,0,0.475,0.95],
+    ["13:00",1750,-2000,180,320,650,0,0,0.465,0.95],
+    ["13:45",1750,-2600,180,320,650,0,0,0.4583,0.95],
+    ["15:30",1750,-3000,180,400,650,0,0,0.4583,0.95]
+   ],
+   "look": [
+    ["carthaginian",1],
+    ["libyan",1]
+   ],
+   "fight": [
+    [
+     "10:48",
+     "11:14",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_third",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Hannibal's veterans from Italy",
+   "men": 12000,
+   "led": "Hannibal",
+   "about": "The men who had followed him in Italy, many of them Bruttians from the far south. Held back as a reserve.",
+   "sure": "approximate",
+   "source": "Polybius 15.11 and 15.14; modern estimates run from 12,000 to 20,000.",
+   "track": [
+    ["06:30",50,-1600,0,1300,130,0,0,1,0.05],
+    ["08:00",50,-660,0,2000,70,0,0,1,0.03],
+    ["08:30",50,-660,0,2000,70,0,0,1,0.03],
+    ["10:10",50,-640,0,2000,70,0,0,1,0.03],
+    ["11:25",50,-620,0,2100,70,0,0,1,0.04],
+    ["12:00",50,-520,0,2300,62,0,0,1,0.04],
+    ["12:15",50,-345,0,2350,60,0,0,0.998,0.08],
+    ["13:00",50,-338,0,2300,62,0,0,0.92,0.18],
+    ["13:20",50,-345,0,2050,75,0,0,0.74,0.3],
+    ["13:45",50,-355,0,1700,90,0,0,0.52,0.45],
+    ["15:30",50,-355,0,1650,95,0,0,0.5,0.5]
+   ],
+   "look": [
+    ["libyan",2],
+    ["legionary",1]
+   ],
+   "fight": [
+    [
+     "12:13",
+     "13:10",
+     "front"
+    ],
+    [
+     "13:10",
+     "13:45",
+     "edges"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_num",
+   "side": "carthage",
+   "kind": "horse",
+   "label": "Numidian allies",
+   "men": 2000,
+   "led": "Tychaeus, according to Appian",
+   "about": "Numidian horsemen still loyal to Carthage, on the left wing.",
+   "sure": "approximate",
+   "source": "Polybius 15.11 for the place; numbers are half of a modern total of 4,000.",
+   "track": [
+    ["06:30",-1300,-1150,0,400,100,0,0,1,0.2],
+    ["07:40",-1500,-260,0,540,60,0,0,1,0.2],
+    ["08:30",-1500,-260,0,540,60,0,0,1,0.25],
+    ["08:40",-1500,-20,0,520,80,0,0,1,0.7],
+    ["08:52",-1500,-230,0,520,80,0,0,0.998,0.7],
+    ["09:08",-1500,-270,0,520,100,0,0,0.99,0.8],
+    ["09:20",-1490,-420,180,420,180,0,0,0.95,0.9],
+    ["10:10",-1520,-2350,182,420,400,0,0,0.9,1],
+    ["10:50",-1450,-3900,183,400,600,0,0,0.88,1],
+    ["11:25",-1450,-5300,180,400,500,0,0,0.875,1],
+    ["12:00",-1450,-6500,180,400,500,0,0,0.875,1],
+    ["15:30",-1450,-6550,180,400,500,0,0,0.875,1]
+   ],
+   "look": [
+    ["numidian",1]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:46",
+     "front"
+    ],
+    [
+     "09:14",
+     "09:22",
+     "all"
+    ]
+   ]
+  },
+  {
+   "id": "c_cav",
+   "side": "carthage",
+   "kind": "horse",
+   "label": "Carthaginian cavalry",
+   "men": 2000,
+   "led": "Not recorded",
+   "about": "Horsemen from Carthage itself, on the right wing.",
+   "sure": "approximate",
+   "source": "Polybius 15.11 for the place; numbers as above.",
+   "track": [
+    ["06:30",1250,-1150,0,360,90,0,0,1,0.1],
+    ["07:40",1400,-260,0,500,60,0,0,1,0.05],
+    ["08:30",1400,-260,0,500,60,0,0,1,0.05],
+    ["09:18",1400,-260,0,500,70,0,0,1,0.3],
+    ["09:30",1400,-400,180,420,150,0,0,0.97,0.8],
+    ["10:10",1470,-2150,178,380,350,0,0,0.9,1],
+    ["10:50",1430,-3700,176,360,500,0,0,0.88,1],
+    ["11:25",1400,-5100,180,360,500,0,0,0.875,1],
+    ["12:00",1400,-6400,180,360,500,0,0,0.875,1],
+    ["15:30",1400,-6500,180,360,500,0,0,0.875,1]
+   ],
+   "look": [
+    ["carthaginian",1]
+   ],
+   "fight": [
+    [
+     "09:26",
+     "09:36",
+     "all"
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Scipio's camp",
+   "kind": "camp",
+   "side": "rome",
+   "r": 330,
+   "f": 3250,
+   "size": 460,
+   "note": "Position guessed. Polybius says it was well placed, with water close by."
+  },
+  {
+   "name": "Hannibal's camp",
+   "kind": "camp",
+   "side": "carthage",
+   "r": -250,
+   "f": -3400,
+   "size": 560,
+   "note": "Position guessed, on a dry hill. Polybius says his men suffered from being far from water."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Where it happened",
+   "The site has never been found. Most scholars, following Kromayer and Veith, choose the plain called Draa el Metnan near El Kef. Gilbert and Colette Picard preferred the plain of Siliana, further east. The exact field here is an estimate from maps and descriptions."
+  ],
+  [
+   "guess",
+   "Which way they faced",
+   "No source gives directions. Hannibal is drawn coming from the east, because he had marched from Hadrumetum on the coast."
+  ],
+  [
+   "disputed",
+   "How many fought",
+   "Appian gives larger armies. Most modern historians accept about 40,000 for Hannibal and about 30,000 for Scipio, though estimates for Scipio reach 40,000."
+  ],
+  [
+   "approximate",
+   "Size of each unit",
+   "Only the 12,000 mercenaries, the 80 elephants and Masinissa's men have ancient figures. The rest splits modern totals."
+  ],
+  [
+   "disputed",
+   "How much of the story is true",
+   "Polybius knew the families of Scipio and Laelius, and some historians suspect the story was shaped to flatter them."
+  ],
+  [
+   "guess",
+   "Clock times, distances and frontages",
+   "Nobody recorded them. The width of the lines is worked out from the numbers of men."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn twice as tall as life. Plants are decoration."
+  ],
+  [
+   "approximate",
+   "The date",
+   "Usually put in October 202 BC. The exact day is not known."
+  ]
+ ],
+ "sources": [
+  [
+   "Polybius, Histories 15.9 to 15.16, and Livy, History of Rome 30.32 to 30.35",
+   "The main ancient accounts, side by side",
+   "https://johndclare.net/AncientHistory/Hannibal_Sources8.html"
+  ],
+  [
+   "Battle of Zama, Wikipedia",
+   "Army sizes, the spacing of the elephants and the site, citing Goldsworthy, Lazenby, Carey and Taylor",
+   "https://en.wikipedia.org/wiki/Battle_of_Zama"
+  ],
+  [
+   "Mir Bahmanyar, On the Battle of Zama: locations and pre-combat positions",
+   "A review of the proposed sites and camps",
+   "https://www.mirbahmanyar.com/blog/2021/2/7/on-the-battle-of-zama-locations-and-pre-combat-positions-october-202-bc"
+  ],
+  [
+   "Michael J. Taylor, Reconstructing the Battle of Zama",
+   "Only the site photograph and its caption could be read",
+   "https://www.researchgate.net/figure/The-plain-at-Draa-el-Metnan-near-El-Kef-ancient-Sicca-Tunisia-All-buildings-and_fig1_330864095"
+  ],
+  [
+   "Overture Maps, from OpenStreetMap contributors",
+   "Modern place names",
+   "https://overturemaps.org"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation. SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 from NOAA",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "numbers": {
+  "table": [
+   [
+    "Men",
+    "About 29,000",
+    "About 40,000"
+   ],
+   [
+    "Elephants",
+    "None",
+    "80"
+   ],
+   [
+    "Killed",
+    "About 1,500",
+    "About 20,000"
+   ],
+   [
+    "Captured",
+    "Not recorded",
+    "About 20,000"
+   ]
+  ],
+  "note": "Modern estimates run from 29,000 to 40,000. Polybius says more than 1,500 Romans died. With 80 elephants. Most modern historians accept about 40,000. Polybius gives 20,000 dead and nearly as many captured."
+ },
+ "dress": "Clothing follows Polybius's description of the Roman army and modern reconstructions of Hannibal's troops. How his Carthaginian citizens were dressed is poorly recorded.",
+ "land": {
+  "soil": "#c6a869",
+  "scrub": "#94925a",
+  "rock": "#b7a37f",
+  "damp": "#a39c5f",
+  "grass": "#b5a864",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "bush": 0.4,
+   "stone": 0.4,
+   "olive": 0.08,
+   "groves": 8,
+   "open": 2432,
+   "hills": 127
+  }
+ }
+}

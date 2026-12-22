@@ -1,0 +1,68 @@
+at 39.8125 -77.2357
+bearing 270
+scale 2
+exag 2.5
+cover fields
+level detailed
+clock days
+where Gettysburg, Pennsylvania :: Farmland and low ridges around a small town where ten roads meet. The Union army ended up on a line of hills shaped like a fish hook, south of the town. :: The positions are among the best recorded of any battle. The replay simplifies them to one block for each corps or division.
+city Washington 38.907 -77.037 The Union capital
+city Harrisburg 40.264 -76.884 Capital of Pennsylvania, one of Lee's possible targets
+place town 1020 -200 Gettysburg :: The town, held by the Confederates from the afternoon of 1 July.
+place hill 500 -285 Cemetery Hill :: The key to the Union line.
+place hill 400 -680 Culp's Hill :: The right end of the Union line.
+place hill -1145 25 Little Round Top :: The left end of the Union line on 2 July.
+place hill -1155 290 Devil's Den :: A heap of giant boulders.
+place hill -628 610 The Peach Orchard :: Where Sickles moved his corps without orders.
+place hill 0 0 The Angle :: A bend in a stone wall, the furthest point reached by Pickett's Charge.
+view 1 1350,350,1700,-35,24
+view 3 -700,350,1300,-35,22
+view 4 -1000,100,1100,40,22
+view 5 -100,600,1200,150,20
+view 6 0,30,950,-50,18
+side a #1668a8
+side b #7d6a55
+phase 120 07:30 1 July, morning: the first shots :: Confederate infantry marches on Gettysburg and meets Union cavalry on the ridges west of town. The Union First Corps hurries up to help, and its commander, General Reynolds, is killed almost at once. :: attested=The start at about 7:30, the arrival of the First Corps and the death of Reynolds.
+phase 100 1 July, afternoon: through the town :: Two more Confederate divisions arrive from the north and hit the Union flank. Both Union corps are driven back through the streets to Cemetery Hill. Ewell decides not to attack the hill. :: attested=The retreat through the town. ; disputed=Whether Ewell should have attacked. Lee's order said to take the hill if practicable.
+phase 100 2 July: the Union left in danger :: The Union army now holds the ridge. General Sickles pushes his corps out to the Peach Orchard against orders, and Longstreet's men smash into it. The fighting spreads through the Wheatfield and Devil's Den. :: attested=Sickles's move and Longstreet's attack after about 4 in the afternoon. ; disputed=Whether Longstreet was to blame for the late start.
+phase 80 2 July, evening: holding the ends :: Union brigades reach Little Round Top just in time and hold it, the last of them with a bayonet charge. At the other end of the line, New Yorkers in trenches hold most of Culp's Hill into the dark. :: attested=The defence of Little Round Top and Culp's Hill.
+phase 90 3 July: the bombardment :: Union troops win back their lost trenches on Culp's Hill in the morning. At about one o'clock some 150 to 170 Confederate guns open fire on the Union centre. Much of it goes too high. :: attested=The bombardment at about 1 o'clock.
+phase 60 3 July: Pickett's Charge :: About 12,500 Confederates walk across three-quarters of a mile of open fields towards the stone wall. Cannon and rifle fire tear the lines apart. A few hundred men get over the wall at the Angle, and none of them stay. :: attested=The charge at about 3 o'clock and the repulse. ; approximate=10,500 to 12,500 men took part.
+phase 60 Lee turns south :: Each army has lost about 23,000 men or more, killed, wounded, captured or missing. Lee waits a day in the rain, then retreats to Virginia. He never again invades the North in such strength. :: approximate=Union losses of 23,055. Confederate estimates run from about 23,000 to 28,000.
+unit u_buf a horse 2700 union-cavalry 1450,900,0,600,40 Buford's cavalry :: They fought on foot to delay the Confederates until the infantry came.
+!1430,680 *.97 | 200,-500,0 | . | . | . | . | .
+unit u_1 a foot 9500 union 1000,-300,30,300,120 First Corps :: Reynolds's corps, the first Union infantry to arrive.
+!1420,600,0,650,50 *.8 | !~480,-300 *.45 | 450,-330,60 | !*.44 | . | . | .
+unit u_11 a foot 9000 union 300,-900,60,300,150 Eleventh Corps :: Howard's corps, broken north of the town.
+900,-350,80 | !1500,-250,90,700,50 *.8 @0-0.35 | 560,-230,70,300,60 *.62 | !*.58 | . | . | .
+unit u_12 a foot 9700 union 0,-2500,90,200,200 Twelfth Corps :: Slocum's corps, on Culp's Hill.
+. | 200,-1300,60 | 400,-650,120,450,50 | !. *.93 | !. *.89 | . | .
+unit u_2 a foot 11300 union -300,-2600,45,300,200 Second Corps :: Hancock's corps, in the centre on Cemetery Ridge.
+. | -200,-1500,20 | 50,-20,0,600,45 *.99 | !. *.8 | !*.76 | !*.63 | .
+unit u_3 a foot 10700 union -600,-2700,45,300,200 Third Corps :: Sickles's corps, pushed out too far on 2 July.
+. | -500,-1200,20 | !-700,500,-20,800,45 *.85 @0-0.65 | ~-500,-250 *.61 | . | . | .
+unit u_5 a foot 11000 union -200,-3300,45,300,200 Fifth Corps :: Sykes's corps. Its men held Little Round Top.
+. | 0,-2100,20 | -850,-150,0,500,60 | !-1080,60,0,500,50 *.82 | *.8 | . | .
+unit u_6 a foot 13800 union 300,-3700,45,300,200 Sixth Corps :: Sedgwick's corps, the last to arrive after a march of more than 30 miles.
+. | . | 100,-1500,20 | -500,-250,0,500,60 | *.985 | . | .
+unit u_g a gun 118 field-gun 300,-2300,0,300,80 Union guns :: More than 100 guns were on Cemetery Ridge and Cemetery Hill on 3 July.
+. | 480,-300,10,300,40 | 150,-10,0,900,25 | !. *.96 | !. *.88 | !. *.85 | .
+unit u_cv a horse 8000 union-cavalry 1200,-2700,40,300,200 Union cavalry :: Gregg and Custer met Stuart's horsemen in the fields three miles east of the town on 3 July.
+. | . | 700,-2300 | . | !900,-2000,60 *.96 | !. *.93 | .
+unit c_heth b foot 14000 confederate 1500,1900,180,300,300 Heth's and Pender's divisions :: Hill's corps, which opened the battle.
+!1430,760,180,700,90 *.86 | !1000,150,180 *.68 | 400,850,180,700,70 | . | . | !130,60,190,520,90 *.52 @0-0.7 | ~250,900 *.47
+unit c_ewl b foot 15000 confederate 2600,200,270,400,250 Rodes's and Early's divisions :: Ewell's corps, arriving from the north.
+. | !1150,-250,255,900,80 *.85 | 1000,-350,250 | !640,-300,250 *.78 | . | . | 1100,300
+unit c_joh b foot 6400 confederate 2700,1500,200,300,150 Johnson's division :: They attacked Culp's Hill twice.
+. | 1500,-300,250 | 800,-1000,290 | !480,-790,300,450,50 *.8 | !. *.69 | 800,-1000 | 1200,300
+unit c_long b foot 14500 confederate -300,3500,180,300,300 Hood's and McLaws's divisions :: Longstreet's men, who attacked the Union left.
+. | -300,2300 | !-850,430,165,1100,80 *.8 | !-950,220,180 *.69 | -850,700,180 | . | -800,900
+unit c_and b foot 7000 confederate 1500,2900,180,300,200 Anderson's division :: Hill's third division. One brigade briefly reached the ridge on 2 July.
+. | 400,1500 | 50,850,180,600,50 | !50,220 *.75 | 0,850 | . | .
+unit c_pick b foot 5500 confederate 200,4200,180,250,200 Pickett's division :: Fresh Virginians who led the charge on 3 July. More than half were lost.
+. | . | 0,3000 | 0,1800 | -150,800,180,420,60 | !-20,20,172,260,80 *.5 @0-0.7 | ~-100,900 *.47
+unit c_g b gun 160 field-gun 900,1800,180,400,80 Confederate guns :: Between 150 and 170 guns fired before Pickett's Charge.
+. | 600,1000 | !-300,780,180,1300,25 | . | !-100,700,180,1300,25 *.95 | !. | .
+unit c_stu b horse 6000 confederate-cavalry 3200,-1600,200,250,200 Stuart's cavalry :: Away on a long ride, they arrived on 2 July, too late to scout for Lee.
+. | . | 2000,-900 | . | !1300,-1900,250 *.97 | !. *.95 | 1800,300
+doubt approximate Three days in one clock :: The clock is squeezed. The battle lasted three days, from 1 to 3 July 1863, and each phase names its day.

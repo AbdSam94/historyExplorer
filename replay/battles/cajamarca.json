@@ -1,0 +1,1689 @@
+{
+ "id": "cajamarca",
+ "title": "Cajamarca, 1532",
+ "summary": "Pizarro ambushed and seized the Inca ruler at a meeting in the town square.",
+ "date": "16 November 1532",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Cajamarca, northern Peru",
+  "text": "The town square of Cajamarca, high in the Andes, shut in by walls and long stone halls.",
+  "note": "The modern square lies in about the same place. The shape and size of the old one are reconstructed from descriptions.",
+  "at": [
+   -7.1569,
+   -78.5175
+  ],
+  "label": "Cajamarca",
+  "views": [
+   [
+    "Region",
+    -7.1569,
+    -78.5175,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -7.1569,
+    -78.5175,
+    160
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/cajamarca-region.jpg",
+    "x": 0.27215576171875,
+    "y": 0.512939453125,
+    "w": 0.019439697265625,
+    "h": 0.01397705078125
+   },
+   {
+    "file": "maps/cajamarca-field.jpg",
+    "x": 0.28185439109802246,
+    "y": 0.5199015140533447,
+    "w": 8.249282836914062e-05,
+    "h": 6.103515625e-05
+   }
+  ],
+  "places": [
+   [
+    "Lima",
+    -12.046,
+    -77.043,
+    "city",
+    1,
+    "Founded by Pizarro three years later"
+   ],
+   [
+    "Cusco",
+    -13.517,
+    -71.978,
+    "city",
+    1,
+    "The Inca capital"
+   ],
+   [
+    "Quito",
+    -0.22,
+    -78.512,
+    "city",
+    1,
+    "Atahualpa's northern base"
+   ]
+  ]
+ },
+ "terrain": "battles/cajamarca-terrain.json",
+ "exaggeration": 0.5,
+ "scale": 0.2,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270.0
+ },
+ "figure": {
+  "men": 3,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Spain",
+   "short": "Spain",
+   "color": "#a8322c",
+   "leaders": [
+    [
+     "Francisco Pizarro",
+     "",
+     ""
+    ],
+    [
+     "Hernando de Soto",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Inca Empire",
+   "short": "Inca Empire",
+   "color": "#a07a1a",
+   "leaders": [
+    [
+     "Atahualpa",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "168",
+    "3,000 to 8,000 guards"
+   ],
+   [
+    "Losses",
+    "None killed; one or a few wounded",
+    "About 2,000 killed, 5,000 captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 172 and 6,980. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 2000,
+   "hills": 145
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "15:30",
+   "end": "16:30",
+   "play": 20,
+   "title": "A trap in the square",
+   "text": "Francisco Pizarro has 168 men deep inside the Inca Empire. He has invited its ruler, Atahualpa, to the empty town square. Horsemen, foot soldiers and four small cannon hide in the halls around it.",
+   "sure": [
+    [
+     "attested",
+     "The hidden men, the horses and the small cannon."
+    ],
+    [
+     "approximate",
+     "Who hid in which building."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -380,
+    "dist": 1100,
+    "turn": -150,
+    "tilt": 34
+   }
+  },
+  {
+   "start": "16:30",
+   "end": "17:30",
+   "play": 32,
+   "title": "Atahualpa enters",
+   "text": "Late in the day Atahualpa is carried in on a litter with several thousand attendants. Tens of thousands of his soldiers stay camped outside. His people have come almost without weapons.",
+   "sure": [
+    [
+     "attested",
+     "The escort without weapons of war and the large army outside."
+    ],
+    [
+     "disputed",
+     "The size of the escort, from 3,000 to 8,000."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 0,
+    "dist": 1300,
+    "turn": -140,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "17:30",
+   "end": "18:00",
+   "play": 17,
+   "title": "The friar",
+   "text": "No Spaniard is to be seen. Then a friar, Valverde, walks up and demands that Atahualpa accept the Christian faith and the king of Spain. Atahualpa refuses.",
+   "sure": [
+    [
+     "attested",
+     "The friar's demand and the refusal."
+    ],
+    [
+     "disputed",
+     "What Atahualpa did with the book he was handed."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 0,
+    "dist": 1000,
+    "turn": -150,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "18:00",
+   "end": "18:40",
+   "play": 18,
+   "title": "The attack",
+   "text": "At a signal the cannon and guns fire, and the horsemen charge out with bells on their horses. The crowd cannot get out and people are crushed. A wall gives way as they push.",
+   "sure": [
+    [
+     "attested",
+     "The gunfire, the horses with bells and the panic."
+    ],
+    [
+     "approximate",
+     "About 2,000 dead, nearly all Inca."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 0,
+    "dist": 900,
+    "turn": 140,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "18:40",
+   "end": "19:30",
+   "play": 55,
+   "title": "The ruler is taken",
+   "text": "Pizarro himself pulls Atahualpa from his litter and is cut on the hand while protecting him. The army outside scatters. Atahualpa fills a room with gold for his freedom, but the Spanish kill him the next year.",
+   "sure": [
+    [
+     "attested",
+     "The capture, Pizarro's wound, the ransom and the killing."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 200,
+    "dist": 1600,
+    "turn": -30,
+    "tilt": 32
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "s_h1",
+   "side": "a",
+   "kind": "horse",
+   "label": "Horsemen under Hernando de Soto",
+   "men": 30,
+   "led": "Francisco Pizarro, Hernando de Soto",
+   "about": "One of the hidden groups of riders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:19",
+     "18:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     -330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:02",
+     -330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:20",
+     -260.0,
+     -120.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:40",
+     -260.0,
+     -120.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "19:10",
+     -250.0,
+     250.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:30",
+     -250.0,
+     250.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_h2",
+   "side": "a",
+   "kind": "horse",
+   "label": "Horsemen under Hernando Pizarro",
+   "men": 32,
+   "led": "Francisco Pizarro, Hernando de Soto",
+   "about": "Francisco's brother.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:19",
+     "18:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:02",
+     330.0,
+     -500.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:20",
+     260.0,
+     -120.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:40",
+     260.0,
+     -120.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "19:10",
+     250.0,
+     250.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:30",
+     250.0,
+     250.0,
+     0.0,
+     220.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_f",
+   "side": "a",
+   "kind": "foot",
+   "label": "Foot soldiers",
+   "men": 95,
+   "led": "Francisco Pizarro, Hernando de Soto",
+   "about": "With swords, a few crossbows and about a dozen guns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ],
+    [
+     "arquebusier",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:22",
+     "18:39",
+     "front"
+    ],
+    [
+     "19:18",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     0.0,
+     -500.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     -500.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     -500.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     -500.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:04",
+     0.0,
+     -500.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:24",
+     0.0,
+     -140.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:40",
+     0.0,
+     -140.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "18:42",
+     0.0,
+     -140.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "19:20",
+     0.0,
+     -60.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "19:30",
+     0.0,
+     -60.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "Small cannon",
+   "men": 4,
+   "led": "Francisco Pizarro, Hernando de Soto",
+   "about": "Fired as the signal, under Pedro de Candia.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "cannon",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:01",
+     "18:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:40",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "19:30",
+     -200.0,
+     -470.0,
+     0.0,
+     200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_p",
+   "side": "a",
+   "kind": "foot",
+   "label": "Francisco Pizarro and his guard",
+   "men": 11,
+   "led": "Francisco Pizarro, Hernando de Soto",
+   "about": "He went straight for Atahualpa.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:22",
+     "18:39",
+     "front"
+    ],
+    [
+     "19:18",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     -420.0,
+     480.0,
+     180.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -420.0,
+     480.0,
+     180.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -420.0,
+     480.0,
+     180.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -420.0,
+     480.0,
+     180.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:04",
+     -420.0,
+     480.0,
+     180.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:24",
+     -90.0,
+     120.0,
+     150.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:40",
+     -90.0,
+     120.0,
+     150.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "18:42",
+     -90.0,
+     120.0,
+     150.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "19:20",
+     -40.0,
+     40.0,
+     150.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "19:30",
+     -40.0,
+     40.0,
+     150.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "i_at",
+   "side": "b",
+   "kind": "foot",
+   "label": "Atahualpa's litter bearers",
+   "men": 80,
+   "led": "Atahualpa",
+   "about": "High nobles who held up the litter with their hands until they were cut down.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "inca-noble",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:01",
+     "18:39",
+     "front"
+    ],
+    [
+     "18:42",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     0.0,
+     2300.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:33",
+     0.0,
+     2300.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:18",
+     0.0,
+     1500.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     1500.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:24",
+     0.0,
+     20.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     20.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     20.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:40",
+     0.0,
+     20.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "19:30",
+     0.0,
+     20.0,
+     180.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "i_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Nobles and sweepers",
+   "men": 1500,
+   "led": "Atahualpa",
+   "about": "They cleaned the road in front of him and sang.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "inca-noble",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:01",
+     "18:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     0.0,
+     1950.0,
+     180.0,
+     120.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:33",
+     0.0,
+     1950.0,
+     180.0,
+     120.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:18",
+     0.0,
+     1100.0,
+     180.0,
+     120.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     1100.0,
+     180.0,
+     120.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:21",
+     0.0,
+     -160.0,
+     180.0,
+     520.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     -160.0,
+     180.0,
+     520.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     -160.0,
+     180.0,
+     520.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:40",
+     0.0,
+     -160.0,
+     180.0,
+     520.0,
+     150.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "19:30",
+     0.0,
+     -160.0,
+     180.0,
+     520.0,
+     150.0,
+     0,
+     0,
+     0.3,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "i_e1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Escort",
+   "men": 3000,
+   "led": "Atahualpa",
+   "about": "People of the household, with at most small weapons under their clothes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "inca",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "18:01",
+     "18:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "15:30",
+     0.0,
+     2500.0,
+     180.0,
+     120.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:33",
+     0.0,
+     2500.0,
+     180.0,
+     120.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:18",
+     0.0,
+     1700.0,
+     180.0,
+     120.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     1700.0,
+     180.0,
+     120.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:27",
+     -30.0,
+     95.0,
+     180.0,
+     800.0,
+     290.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     -30.0,
+     95.0,
+     180.0,
+     800.0,
+     290.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -30.0,
+     95.0,
+     180.0,
+     800.0,
+     290.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:40",
+     -30.0,
+     95.0,
+     180.0,
+     800.0,
+     290.0,
+     0,
+     0,
+     0.72,
+     0.25
+    ],
+    [
+     "18:42",
+     -30.0,
+     95.0,
+     180.0,
+     800.0,
+     290.0,
+     0,
+     0,
+     0.72,
+     0.25
+    ],
+    [
+     "19:00",
+     -30.0,
+     95.0,
+     0.0,
+     500.0,
+     500.0,
+     0,
+     0,
+     0.72,
+     0.85
+    ],
+    [
+     "19:20",
+     -300.0,
+     1500.0,
+     0.0,
+     500.0,
+     500.0,
+     0,
+     0,
+     0.711,
+     0.85
+    ],
+    [
+     "19:30",
+     -300.0,
+     1500.0,
+     0.0,
+     500.0,
+     500.0,
+     0,
+     0,
+     0.66,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "i_e2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Rear of the escort",
+   "men": 2400,
+   "led": "Atahualpa",
+   "about": "Some of them were still outside the gate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "inca",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "15:30",
+     0.0,
+     3300.0,
+     180.0,
+     120.0,
+     600.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:33",
+     0.0,
+     3300.0,
+     180.0,
+     120.0,
+     600.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:18",
+     0.0,
+     2500.0,
+     180.0,
+     120.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     2500.0,
+     180.0,
+     120.0,
+     600.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:27",
+     0.0,
+     700.0,
+     180.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     700.0,
+     180.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     700.0,
+     180.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:40",
+     0.0,
+     700.0,
+     180.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "18:42",
+     0.0,
+     700.0,
+     180.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "18:55",
+     0.0,
+     700.0,
+     0.0,
+     200.0,
+     500.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ],
+    [
+     "19:20",
+     200.0,
+     2200.0,
+     0.0,
+     500.0,
+     500.0,
+     0,
+     0,
+     0.947,
+     0.85
+    ],
+    [
+     "19:30",
+     200.0,
+     2200.0,
+     0.0,
+     500.0,
+     500.0,
+     0,
+     0,
+     0.93,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Halls, east side",
+   "kind": "wall",
+   "height": 26,
+   "line": [
+    [
+     -520.0,
+     -430.0
+    ],
+    [
+     520.0,
+     -430.0
+    ]
+   ],
+   "r": -520.0,
+   "f": -430.0,
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+  },
+  {
+   "name": "Halls, west side",
+   "kind": "wall",
+   "height": 26,
+   "line": [
+    [
+     -520.0,
+     430.0
+    ],
+    [
+     -120.0,
+     430.0
+    ]
+   ],
+   "r": -520.0,
+   "f": 430.0,
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+  },
+  {
+   "name": "Halls, west side, north part",
+   "kind": "wall",
+   "height": 26,
+   "line": [
+    [
+     120.0,
+     430.0
+    ],
+    [
+     520.0,
+     430.0
+    ]
+   ],
+   "r": 120.0,
+   "f": 430.0,
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+  },
+  {
+   "name": "South wall",
+   "kind": "wall",
+   "height": 22,
+   "line": [
+    [
+     -520.0,
+     -430.0
+    ],
+    [
+     -520.0,
+     430.0
+    ]
+   ],
+   "r": -520.0,
+   "f": -430.0,
+   "note": "The square was closed on this side."
+  },
+  {
+   "name": "North wall",
+   "kind": "wall",
+   "height": 22,
+   "line": [
+    [
+     520.0,
+     430.0
+    ],
+    [
+     520.0,
+     -430.0
+    ]
+   ],
+   "r": 520.0,
+   "f": 430.0,
+   "note": "The square was closed on this side."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "What is left out",
+   "The main Inca army, said to be up to 80,000 men, was camped outside the town and never fought."
+  ],
+  [
+   "disputed",
+   "Battle or massacre",
+   "Many historians prefer the word massacre, because the people in the square were hardly armed."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 0.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Cajamarca, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

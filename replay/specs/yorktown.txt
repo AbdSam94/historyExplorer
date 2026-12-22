@@ -1,0 +1,57 @@
+at 37.2300 -76.5050
+bearing 25
+scale 0.7
+exag 2
+sea
+cover fields
+clock days
+dead 389 560
+level outline
+where Yorktown, Virginia :: A small port on a bluff above the wide York river. Gloucester Point lies on the other side. :: Many earthworks can still be seen or have been rebuilt. Their lines here are approximate.
+city Chesapeake Bay 37.000 -76.000 Where the French fleet beat the British one in September
+city New York 40.713 -74.006 Main British base
+place town 0 900 Yorktown :: Shot to pieces during the siege.
+wall 7 -1000,900 -750,520 -300,350 250,300 650,450 900,750 British works :: Earth walls close round the town.
+wall 7 560,30 690,30 690,140 560,140 560,30 Redoubt 9 :: Taken by the French.
+wall 7 900,150 1030,150 1030,260 900,260 900,150 Redoubt 10 :: Taken by the Americans, on the edge of the bluff.
+trench 6 -500,-560 0,-520 600,-560 1150,-450 First parallel :: Dug in one night, about 550 m from the British works.
+trench 6 -500,-120 0,-90 500,-130 Second parallel :: 400 yards closer.
+side a #1668a8
+side b #b8322c
+phase 90 07:00 28 September: the trap :: Lord Cornwallis has moved to the coast and waits for ships. The French fleet gets there first. Washington and Rochambeau have marched 700 km from New York and close the land side. :: attested=The arrival on 28 September and the French control of the bay. ; approximate=The 700 km.
+phase 90 9 October: the first guns :: The besiegers dig a long trench in one night. Three days later the guns open fire. Washington is said to have fired the first American shot himself. :: attested=The trench on 6 October and the opening fire on the 9th. ; approximate=Washington's shot.
+phase 60 14 October: two redoubts :: Two small forts stop the second trench. After dark 400 Frenchmen storm one, and 400 Americans under Alexander Hamilton storm the other, with empty muskets and bayonets. :: attested=Hamilton's attack with the bayonet and the fall of both redoubts. ; approximate=The 400 on each side.
+phase 60 16 October: a storm :: A British attack puts a few guns out of action for some hours. In the night Cornwallis tries to escape over the river, and a storm scatters his boats. :: attested=The sortie and the failed crossing.
+phase 60 17 October: a drummer boy :: More than a hundred guns are firing now. A drummer climbs on the wall, with an officer waving a white handkerchief. :: attested=The white flag on 17 October. ; approximate=The number of guns.
+phase 90 19 October: the surrender :: Some 8,000 men march out and lay down their arms. Cornwallis says he is ill and sends his deputy. The war is not over, but Britain has lost it. :: attested=The surrender on 19 October and Cornwallis's absence.
+unit u_l a foot 2800 continental 900,-2600,0,800,100 Lafayette's and Lincoln's divisions :: The American right.
+850,-1300 | !700,-720,0,800,40 *0.98 | !800,-330,10 *0.95 | !700,-250 *0.94 | !700,-170 | 550,-900,-60,60,900
+unit u_s a foot 2700 continental 200,-2700,0,700,100 Steuben's division :: 
+250,-1500 | 250,-900 | . | 250,-350 | !. *0.99 | 550,-1700,-60,60,900
+unit u_m a foot 3000 militia 600,-3400,0,900,120 Virginia militia :: They were kept in reserve.
+600,-2300 | . | . | . | . | .
+unit u_h a foot 400 continental 1150,-1900,0,120,80 Hamilton's light infantry :: One of the companies was mostly Black soldiers from Rhode Island.
+1100,-1100 | 1050,-650 | !965,200,0,110,60 *0.9 @0.2-0.7 | . | . | .
+unit f_v a foot 3600 french-1700 -900,-2700,0,900,100 French, left :: 
+-900,-1300 | !-850,-750 *0.99 | !-800,-600 | . | !-800,-450 | 250,-1000,60,60,900
+unit f_c a foot 3600 french-1700 -200,-2900,0,800,100 French, centre :: In white coats, long-serving soldiers.
+-200,-1500 | !-100,-700,0,800,40 *0.98 | . | !-100,-240 *0.96 | !-100,-160 | 250,-1800,60,60,900
+unit f_d a foot 400 french-1700 500,-1900,0,120,80 Deux-Ponts's grenadiers :: 
+500,-1100 | 550,-700 | !625,90,0,110,60 *0.8 @0.2-0.7 | . | . | .
+unit f_g a gun 100 field-gun 0,-3000,0,1200,60 Siege guns :: French and American batteries.
+0,-1700 | !200,-600,0,1500,20 | !. | !. | !50,-170,0,1000,20 | .
+unit f_s a ship 6 sail 4200,500,-60,300,700 French warships :: The main fleet stayed at the mouth of the bay.
+3600,700 | . | . | . | . | .
+unit k_1 b foot 4200 redcoat -150,560,180,1100,90 British regiments :: 
+!. *0.98 | !. *0.95 | !. *0.93 | !. *0.9 | !*0.86 | 380,-200,180,50,1000
+unit k_2 b foot 2600 prussian-1700 500,650,180,600,90 German regiments :: From Hesse and Ansbach.
+. | !. *0.97 | !. *0.95 | . | !*0.9 | 420,900,180,50,900
+unit k_9 b foot 130 prussian-1700,redcoat 625,85,180,100,60 Garrison of redoubt 9 :: 
+. | !. *0.95 | !*0.4 | *0.35 | . | .
+unit k_10 b foot 70 redcoat 965,205,180,90,60 Garrison of redoubt 10 :: 
+. | !. *0.95 | !*0.4 | *0.35 | . | .
+unit k_g b foot 1000 redcoat -350,3400,190,400,100 Tarleton's men at Gloucester :: Across the river, watched by French and American troops.
+. | . | . | . | . | .
+unit k_a b gun 65 field-gun 0,430,180,1300,20 British guns :: Most of them were knocked out in the first days.
+!. *0.9 | !*0.5 | !*0.4 | *0.3 | *0.15 | .
+doubt approximate Prisoners :: The bar counts killed and wounded. All others surrendered on 19 October.

@@ -1,0 +1,47 @@
+# dead 4000 20000
+at 45.0080 9.5720
+bearing 95
+scale 1
+exag 3
+cover snow
+where Near Piacenza, northern Italy :: The flat west bank of the river Trebia, close to where it meets the Po. :: The river is certain. The exact field and the ditch where Mago hid are not.
+city Placentia 45.052 9.693 Modern Piacenza, where the survivors went
+city Rome 41.893 12.483 Capital of the Republic
+river 60 -2500,1500 0,1500 2500,1500 River Trebia :: Chest deep and icy on the day. Its bed has moved.
+place camp -300 -2300 Hannibal's camp :: On higher ground west of the river. Position approximate.
+place camp 400 2700 Roman camp :: On a low hill east of the river. Position approximate.
+place water 1200 -300 Mago's hiding place :: A stream bed full of bushes, south of the field. Position approximate.
+phase 90 06:30 Out into the snow :: Before dawn Hannibal's Numidian horsemen cross the river and tease the Romans out of their camp. The consul Sempronius sends everyone after them, before breakfast, through water up to the chest. :: attested=The Numidian raid, the cold and the river crossing (Polybius).
+phase 75 Warm men and frozen men :: Hannibal's men have eaten and rubbed themselves with oil by their fires. Now they form up. His Gauls stand in the middle, Africans and Spaniards beside them, then the elephants and horsemen. :: attested=The fires, the meal and the order of the line (Polybius).
+phase 40 The horsemen give way :: Light troops trade missiles, and the Romans have few javelins left. On both wings Hannibal's 11,000 riders sweep away 4,000 Roman ones. :: attested=The rout of the Roman cavalry on both wings.
+phase 40 Mago springs the trap :: Numidians and light troops swarm round the bare Roman flanks. Then Hannibal's brother Mago rises from the bushes with 1,000 foot and 1,000 horse and strikes from behind. :: attested=Mago's hidden force of 2,000 (Polybius).
+phase 50 The centre breaks through :: The Roman middle cuts its way through the Gauls and keeps going. Behind it both wings are pushed back to the river, where most of the dead fall. :: attested=The break-through in the middle and the slaughter by the river.
+phase 60 Ten thousand get away :: About 10,000 Romans march off in good order to Placentia. The rest are killed or scattered in the snow. The Gauls of the north now join Hannibal. :: attested=The 10,000 who reached Placentia. ; disputed=How many of the others got away.
+unit c_ga a foot 8000 gaul,gaulPlaid 0,-1700,0,700,60 Gauls :: New allies from the Po valley, in the middle.
+. | 0,-420 | 0,-380 | !0,-430 *0.9022 | !~0,-600,0,900,80 *0.6285 | 0,-300 *0.6089
+unit c_al a foot 10500 spaniard,libyan -700,-1750,0,620,50 Africans and Spaniards, left :: Hannibal's old soldiers.
+. | -700,-420 | -700,-370 | !-680,-250,8 *0.9853 | !-600,150,15 *0.9707 | -450,900
+unit c_ar a foot 10500 libyan,spaniard 700,-1750,0,620,50 Africans and Spaniards, right :: Hannibal's old soldiers.
+. | 700,-420 | 700,-370 | !680,-250,-8 *0.9853 | !600,150,-15 *0.9707 | 450,900
+unit c_el a elephant 30 elephant 0,-1650,0,2200,20 Elephants :: About 30, split between the two wings. Most died of cold afterwards.
+. | 0,-330,0,2300,20 | . | !0,-260 *0.9511 | !0,-100 *0.8044 | 0,300
+unit c_cl a horse 4500 celtRider,spanishRider -1450,-1750,0,520,80 Heavy cavalry, left :: Spanish and Gallic horsemen.
+. | -1350,-420 | !-1300,150 *0.9951 | !-900,350,60 *0.9902 | !-700,900,40 *0.9853 | -500,1300
+unit c_cr a horse 4500 spanishRider,celtRider 1450,-1750,0,520,80 Heavy cavalry, right :: Spanish and Gallic horsemen.
+. | 1350,-420 | !1300,150 *0.9951 | !900,350,-60 *0.9902 | !700,900,-40 *0.9853 | 500,1300
+unit c_nu a horse 2000 numidian -500,-900,0,500,90 Numidians :: Light riders who fought by circling and coming back.
+!300,2000 @0-0.95 *0.9951 | -1800,-300,0 | !-1500,300 | !-650,650,150 *0.9902 | !-300,1100,60 *0.9853 | 0,1400
+unit c_mag a horse 1000 numidian 1250,-250,0,120,60 Mago's horsemen :: Hidden before dawn.
+. | . | . | !450,500,200,300,40 *0.9804 | !300,600,190 *0.9609 | .
+unit c_maf a foot 1000 spaniard 1180,-300,0,100,60 Mago's infantry :: Picked men, hidden before dawn.
+. | . | . | !250,480,190,300,30 *0.9804 | !200,550 *0.9511 | .
+unit r_leg b foot 16000 legionary,legionaryMail 100,2500,180,700,60 Roman legions :: In the middle, under Sempronius.
+0,1150,180,300,400 | 0,150,180,900,60 | 0,50 | !0,-280 *0.9497 | !0,-900 *0.8592 | -900,1700,150 @0-1 *0.8189
+unit r_all b foot 10000 legionary -500,2600,180,500,60 Italian allies, right :: On the northern side.
+-500,1200,180,250,400 | -720,150,180,550,60 | -720,50 | !-700,0 *0.8994 | !~-600,900 *0.5976 | ~-600,2000 *0.3964
+unit r_alr b foot 10000 legionary 700,2600,180,500,60 Italian allies, left :: On the southern side.
+500,1200,180,250,400 | 720,150,180,550,60 | 720,50 | !700,0 *0.8793 | !~600,900 *0.497 | ~600,2000 *0.3159
+unit r_vel b light 6000 veles,velesPlain 0,2200,180,1400,60 Velites :: Light troops who had thrown most of their javelins on the way.
+!0,900 | !0,-60 *0.9497 | 0,350 *0.9195 | !0,450 *0.7988 | ~0,1000 *0.5976 | ~0,1900 *0.497
+unit r_cv b horse 4000 eques,allyRider 0,2300,180,1200,60 Roman and allied cavalry :: Split between the two wings, shown together here as they rode out.
+!0,700 | 0,250,180,2700,30 | !~0,700,180,2700,60 *0.8491 | ~0,1500 *0.7787 | ~0,2300 *0.7183 | ~200,3000 *0.6982

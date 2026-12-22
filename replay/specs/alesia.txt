@@ -1,0 +1,46 @@
+# dead 6000 60000
+at 47.5370 4.5000
+bearing 0
+scale 2
+exag 1.6
+cover woods
+clock days
+where Burgundy, eastern France :: The flat-topped hill of Mont Auxois above Alise-Sainte-Reine, with rivers on two sides. :: Most scholars agree on this hill, where Roman ditches have been dug up. Two other sites have been proposed and mostly rejected.
+city Bibracte 46.923 4.037 Where the tribes chose Vercingetorix
+city Gergovia 45.710 3.120 Caesar's defeat earlier that year
+wall 7 0,850 700,700 1100,150 900,-500 200,-750 -600,-650 -1050,-250 -1000,350 -500,750 0,850 Inner line :: About 16 km long, facing the town.
+wall 7 100,1350 1100,1100 1600,250 1350,-800 300,-1200 -900,-1050 -1550,-350 -1500,450 -1000,850 -500,1250 100,1350 Outer line :: About 21 km long, facing the relief army.
+place town 0 0 Alesia :: The town on the hill, crowded with 80,000 men.
+place hill -950 1050 Mont Réa :: The weak spot. The hill was too wide to include in the lines.
+place camp -2350 -750 Gallic relief camp :: On a hill about a mile from the Roman lines.
+phase 150 06:00 A ring around the hill :: Vercingetorix, leader of the Gauls, falls back into Alesia. Caesar does not attack. He digs: ditches, a rampart, 23 forts and hidden pits with stakes, 16 km in all. :: attested=The inner line and its 23 forts (Caesar, Gallic War 7). ; disputed=Whether the lines were unbroken. Digs suggest gaps.
+phase 120 Riders in the night :: Before the ring closes, Vercingetorix sends his horsemen home to raise every tribe. Caesar answers with a second line, 21 km long, facing outwards. Now he besieges and is besieged. :: attested=The cavalry sent out, and the outer line.
+phase 120 Hunger, then help :: The townspeople of Alesia are sent out, and Caesar will not let them through. They starve between the lines. Then a huge relief army covers the hills in the west. :: attested=The fate of the townspeople. ; disputed=The relief army. Caesar says about 250,000; modern estimates are 50,000 to 100,000.
+phase 120 The night attack :: Gauls attack the plain from outside in the dark while Vercingetorix comes down from the town. Mark Antony and Trebonius hold the rampart. Many attackers die in the pits. :: attested=The night attack and the two officers.
+phase 120 The weak camp :: At noon a picked force attacks the camp under Mont Réa from above, while others press everywhere at once. Labienus is sent to help. The rampart begins to give way. :: attested=The attack at noon on the northern camp. ; approximate=60,000 men, Caesar's figure.
+phase 90 The red cloak :: Caesar rides in himself, and the men know him by his cloak. His horsemen go round outside and strike the Gauls from behind. The relief army breaks. :: attested=Caesar's arrival and the cavalry attack from the rear.
+phase 90 Surrender :: Vercingetorix gives himself up to save his people. He is kept in prison for six years and killed after Caesar's triumph. Gaul is Roman. :: attested=The surrender and the later execution.
+unit r_n a foot 10000 legionaryMail 200,1080,0,1000,60 Legions, north side :: Camps between the two lines.
+. | . | . | . | !*0.9769 | . | .
+unit r_e a foot 9000 legionaryMail 1330,0,90,1200,60 Legions, east side :: The quieter side.
+. | . | . | . | . | . | .
+unit r_s a foot 10000 legionaryMail 100,-960,180,1200,60 Legions, south side :: Caesar watched from this side.
+. | . | . | . | !*0.9769 | . | .
+unit r_w a foot 14000 legionaryMail -1270,-50,270,1000,60 Legions in the plain :: Under Antony and Trebonius.
+. | . | . | !*0.9193 | !*0.8963 | . | .
+unit r_nw a foot 10000 legionaryMail -900,820,315,560,60 The two legions under Mont Réa :: Under Reginus and Rebilus.
+. | . | . | . | !*0.7464 | !*0.6772 | .
+unit r_lab a foot 3000 legionaryMail 300,980,0,240,50 Labienus with six cohorts :: Caesar's best officer.
+. | . | . | . | !-780,700,315 @0-0.7 *0.8847 | !-800,760 *0.8386 | .
+unit r_cz a foot 2500 legionaryMail -300,-820,0,220,50 Caesar and his reserve :: The last cohorts he could find.
+. | . | . | . | . | !-720,640,315 @0-0.75 *0.9424 | .
+unit r_cv a horse 5000 german-rider,eques -1200,250,270,360,80 German and Roman cavalry :: Caesar's German riders won every cavalry fight of the siege.
+!-1700,100 *0.9769 | . | . | . | -1300,500 | !-1000,1500,160 @0-0.9 *0.9539 | !-1900,1700,240
+unit g_v b foot 45000 gaul,gaulPlaid 0,-60,270,900,300 Vercingetorix's army :: Shut up on the hill.
+. | . | *0.9773 | !-820,-100 @0.05-0.8 *0.9204 | !-650,450,330 *0.8521 | 0,0 *0.8294 | -300,-250,200
+unit g_cv b horse 10000 celtRider -1500,350,90,420,100 Gallic horsemen :: Sent away before the ring closed.
+!. *0.909 | -3200,1300,280 @0-1 | -2300,-300,90 | !-1750,-250 *0.8635 | . | ~-3000,-900,250 *0.7725 | ~-3700,-1500
+unit g_r1 b foot 45000 gaul,gaulPlaid -3600,-900,90,900,250 Relief army :: Men from some forty tribes.
+. | . | -2300,-500 | !-1650,-200 *0.8635 | !-1680,-150 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
+unit g_r2 b foot 40000 gaul,gaulPlaid -3700,-300,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
+. | . | -2400,100 | -1250,1800,150 @0-1 | !-1020,980,135,600,200 *0.8294 | !~-1600,1900,310 *0.4313 | ~-2700,2400,280 *0.2607

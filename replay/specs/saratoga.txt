@@ -1,0 +1,53 @@
+at 43.0050 -73.6450
+bearing 0
+scale 1
+exag 1.5
+cover woods
+clock days
+dead 330 1135
+level outline
+where Saratoga, New York :: Thick woods and a few small farms on high ground above the Hudson river. :: Both battlefields are inside a national park. The lines are approximate.
+city Albany 42.653 -73.757 Burgoyne's goal
+city Québec 46.813 -71.208 Where Burgoyne's march began
+river 160 1700,-4500 1900,-2300 2035,-500 2500,1200 3100,2800 3300,4800 Hudson River :: The only road south ran along it.
+place town -140 900 Freeman's Farm :: A clearing of about 15 acres, with one house.
+place hill 350 -1900 Bemis Heights :: The American camp, laid out by the Polish engineer Kościuszko.
+wall 6 -500,-1500 200,-1300 900,-1500 1450,-2100 American works :: Earth walls on the heights.
+wall 6 -500,1250 -250,1100 100,1150 Balcarres redoubt :: Built by the British after the first battle.
+wall 6 -900,1500 -650,1400 Breymann redoubt :: Held by German troops.
+wood -2600,-1100 -700,-1000 -600,500 -1000,1200 -2600,1200
+wood 300,-900 1300,-900 1400,400 400,500
+wood 600,1000 1500,900 1700,2200 700,2300
+side a #1668a8
+side b #b8322c
+phase 150 08:00 19 September: into the woods :: General Burgoyne is marching from Canada to cut the rebel states in two. The Americans block the road by the river. He sends his army forward in three columns, through trees where nobody can see far. :: attested=The three columns and the American position on the heights.
+phase 180 Freeman's Farm :: Daniel Morgan's riflemen shoot the British officers first. All afternoon the two sides fight across one clearing, and the guns change hands again and again. German troops come up from the river and save the day for Burgoyne. :: attested=Morgan's marksmen, the guns that changed hands and Riedesel's arrival.
+phase 90 Waiting and hunger :: The British hold the field but have lost nearly 600 men. For three weeks they dig in and wait for help from New York. It does not come, and the American army doubles. :: attested=The losses and the growing American army.
+phase 120 7 October: the wheat field :: Burgoyne sends about 2,000 men out to look for a way round. The Americans attack from three sides. General Fraser is shot from his horse. :: attested=The size of the force and Fraser's death. ; disputed=That Timothy Murphy shot him from a tree.
+phase 90 Arnold's ride :: Benedict Arnold has lost his command after a quarrel, but he rides into the fight anyway. He leads men into the Breymann redoubt and is shot in the leg. Three years later he will betray his country. :: attested=Arnold's attack and his wound. ; disputed=Whether he had permission.
+phase 120 An army gives up :: Burgoyne retreats in the rain and is surrounded. On 17 October he surrenders with about 6,000 men. France enters the war on the American side. :: attested=The surrender. The French alliance followed in February 1778.
+unit u_m a light 700 rifleman -300,-900,0,400,60 Morgan's riflemen :: Hunters from the frontier with long rifles.
+-250,300 | !-300,700 *0.93 | -500,-1100 | !-750,650,40 *0.9 | !-1000,1150,30 *0.87 | -700,1700
+unit u_p a foot 2200 continental -200,-1400,0,700,80 Poor's brigade :: New Hampshire and New York men.
+-200,-500 | !-150,620 *0.9 | -100,-1400 | !50,450,-5 *0.88 | !-150,950 *0.85 | 0,1700
+unit u_l a foot 2000 continental 300,-1500,0,600,80 Learned's brigade :: 
+. | !-600,600,20 *0.96 | 300,-1500 | !-300,500,10 *0.94 | !-780,1250 *0.9 | -500,1700
+unit u_b a foot 3000 militia 200,-2300,0,700,100 Ten Broeck's militia :: They came in for the second battle.
+. | . | . | !350,300 @0.3-1 *0.99 | !200,900 *0.97 | 300,1700
+unit u_r a foot 4000 continental 1200,-2000,0,700,100 Troops above the river :: They stayed in their works.
+. | . | . | . | . | 1500,900
+unit u_g a gun 22 field-gun 300,-1330,0,1600,20 American guns :: 
+. | . | . | . | . | .
+unit k_f b foot 2000 redcoat -900,2700,170,250,500 Fraser's column :: Grenadiers and light infantry on high ground in the west.
+-800,1500,150 | !-600,1050,160,500,60 *0.93 | -300,1250,180,500,60 | !-500,850,190 *0.75 | !-250,1200 *0.68 | ~900,3300,20
+unit k_h b foot 1100 redcoat 0,2700,180,200,300 Hamilton's column :: The 62nd lost four men out of five.
+0,1500 | !-50,950,180,450,50 *0.62 | -100,1500 | !100,820 *0.58 | !0,1250 *0.55 | ~1000,3200,20
+unit k_r b foot 1800 prussian-1700 1700,2700,180,150,500 Riedesel's Germans :: Mostly from Brunswick, on the river road.
+1750,1300 | !300,850,240,400,60 *0.97 @0.5-1 | 1500,1300,180 | !250,850,190 *0.9 | 700,1500 | ~1300,3300,20
+unit k_b b foot 500 prussian-1700 -700,3000,170,120,250 Breymann's men :: 
+-700,1900 | . | -780,1500,200,260,40 | . | !*0.5 | *0.4
+unit k_n b light 1600 native-american,levy -1300,2900,170,400,120 Loyalists and Native allies :: Most of the Native warriors went home after the first battle.
+-1100,1700 | !-1000,1150 *0.97 | ~-700,2300,0 *0.96 | . | . | ~600,3700,20
+unit k_g b gun 40 field-gun 100,2900,180,300,100 British guns :: 
+100,1700 | !0,1000,180,250,30 | 0,1300 | !100,880 *0.8 | *0.6 | 1100,3200,20
+doubt approximate Prisoners :: The bar counts killed and wounded. The 6,000 men who surrendered on 17 October come on top.

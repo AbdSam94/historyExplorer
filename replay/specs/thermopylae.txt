@@ -1,0 +1,46 @@
+# dead 4000 20000
+at 38.7965 22.5360
+bearing 285
+scale 0.6
+exag 1.5
+cover mediterranean
+clock days
+where Central Greece, on the Malian Gulf :: A narrow road between a steep mountain and the sea, on the main way from the north into central Greece. :: River mud has pushed the sea several kilometres away. The shore drawn here is where it may have been in 480 BC.
+city Athens 37.975 23.734 Burned by the Persians a few weeks later
+city Sparta 37.074 22.430 Home of Leonidas
+flood 330,-6500 270,-1500 240,-300 205,0 260,350 430,1200 800,2200 900,6500 6500,6500 6500,-6500
+place hill 40 -330 Kolonos hill :: The small hill of the last stand, full of Persian arrowheads.
+place water 330 600 Malian Gulf :: The sea once came almost to the road. It is dry land today.
+place camp 100 3300 Persian camp :: On the plain near Trachis. Position approximate.
+wall 6 -160,0 170,30 Phocian wall :: An old wall across the pass, repaired by the Greeks.
+phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 40,000 to 300,000.
+phase 120 Day one: the Medes attack :: Medes and men of Cissia attack in waves of about 10,000. Their spears are short and their shields light. In the narrow pass numbers do not help them. :: attested=The attacks by Medes and Cissians and their failure. ; disputed=Persian losses.
+phase 120 The Immortals fail too :: Xerxes sends his own guard. The Spartans pretend to run, then turn on the men who chase them. The second day goes no better for the Persians. :: attested=The attack by the Immortals and the false retreats (Herodotus).
+phase 180 The path over the mountain :: A local man, Ephialtes, shows the Persians the mountain track. Hydarnes leads the Immortals over it by night. The surprised Phocians draw back to a hilltop and are passed by. :: attested=Ephialtes, the night march and the Phocians' retreat.
+phase 90 Day three: most Greeks leave :: At dawn Leonidas hears that he is surrounded. Most of the allies march away. His Spartans stay, with 700 Thespians and 400 Thebans. :: disputed=Whether the others were sent away or simply left. ; disputed=Whether the Thebans stayed by choice.
+phase 90 Fighting in the open :: This time the Greeks come out in front of the wall and fight in the wide part of the pass. Leonidas is killed, and both sides struggle over his body. :: attested=The advance beyond the wall and the fight for the body (Herodotus).
+phase 90 The last stand :: When the Immortals come up from behind, the last Greeks climb a small hill. They fight with swords, then hands and teeth, until arrows cover them. The road to Athens is open. :: attested=The end on the hill. Arrowheads were dug up there in 1939. ; approximate=About 4,000 Greek dead over the three days, by Herodotus.
+unit g_sp a foot 300 spartan -20,-20,0,110,14 The 300 Spartans :: Leonidas and his picked guard, all fathers of living sons.
+. | !0,60 *0.95 | !0,90 *0.9 | . | . | !0,330 *0.02 | !30,-320 *0.02
+unit g_th a foot 700 hoplite 70,-50,0,100,24 Thespians :: Under Demophilus. They chose to stay and die.
+. | !80,20 *0.96 | !. *0.9 | . | . | !90,300 *0.02 | !60,-330 *0.02
+unit g_tb a foot 400 hoplite -110,-50,0,80,20 Thebans :: Under Leontiades. Some gave themselves up at the end.
+. | !-100,20 *0.96 | !. *0.92 | . | . | !-90,290 *0.02 | ~-60,500 *0.02
+unit g_hl a light 900 light-greek -20,-90,0,160,20 Helots :: Servants of the Spartans, who also fought and died.
+. | . *0.9 | . *0.8 | . | . | !0,250 *0.02 | !0,-360 *0.02
+unit g_pe a foot 2800 hoplite 0,-170,0,200,70 Peloponnesian allies :: Men of Tegea, Mantinea, Arcadia, Corinth and other towns.
+. | !. *0.8788 | !. *0.6362 | . | -40,-2400,180 @0.1-1 | -100,-3600 | .
+unit g_lo a foot 1000 hoplite 40,-290,0,180,30 Locrians :: Local men from the coast behind the pass.
+. | . | !. *0.7575 | . | 20,-2200,180 @0.1-1 | -60,-3300 | .
+unit g_ph a foot 1000 hoplite -1500,-700,-60,120,40 Phocians on the path :: The guard on the mountain track.
+. | . | . | !-1750,-950 *0.515 | . | . | .
+unit p_me b foot 12000 median-foot 0,2300,180,300,500 Medes and Cissians :: The first to be sent in.
+0,1300 | !0,95,180,200,500 *0.72 | 0,1500 | . | 0,900 | !0,350,180,240,500 *0.6 | !20,-200 *0.55
+unit p_im b foot 8000 immortal 120,2700,180,300,300 The Immortals :: The king's guard, always 10,000 strong.
+. | 60,1500 | !0,120,180,200,400 *0.8 | -1900,600,120,60,900 @0.02-0.6 | -1500,-1300,110 | -500,-1500,60,200,300 | !30,-440,0,240,200 *0.7
+unit p_lv b foot 30000 persian-foot 0,3400,180,700,600 The main army :: Men from every part of the empire.
+. | 0,2600 | . | . | 0,2100 | 0,1100,180,300,800 | !0,100 *0.6
+unit p_ar b light 4000 persian-archer 150,2100,180,240,120 Archers :: Their arrows did little against big shields.
+60,700 | !40,420 | 60,700 | . | 40,650 | !20,560 | !20,-130 *0.8752
+unit p_xe b foot 1000 persian-guard 200,3000,180,160,50 Xerxes and his court :: The king watched from a throne and is said to have jumped up three times in fear for his army.
+. | 150,2050 | . | . | . | . | 80,900

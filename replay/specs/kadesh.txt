@@ -1,0 +1,41 @@
+# dead 2500 1200
+at 34.5650 36.5050
+bearing 0
+scale 1.6
+exag 2
+cover fields
+where Near Homs, western Syria :: The mound of Kadesh, now Tell Nebi Mend, stands between the Orontes and a side stream, south of the Lake of Homs. :: The city mound is known. The camp and the fords are placed from modern reconstructions.
+city Homs 34.731 36.713 Modern city north of the field
+city Shabtuna 34.470 36.500 Where the Re division forded the river, position approximate
+river 35 560,-3000 620,0 600,2500 River Orontes :: Fords south of the city let the Hittite chariots across.
+place town 150 0 Kadesh :: The walled city, with the Hittite army hidden behind it.
+place camp -700 1300 Camp of Amun :: Ramesses camped north-west of the city. Position approximate.
+phase 90 09:00 Fooled by false deserters :: Ramesses II hurries north with the Amun division and camps beside Kadesh. Two nomads have told him the Hittites are far away. In truth Muwatalli's whole army is hidden behind the city. :: attested=The false report, and the two scouts who were later beaten into telling the truth (Egyptian inscriptions). ; guess=The hours of the day.
+phase 45 The Re division is ambushed :: Hittite chariots cross the river south of the city and crash into the Re division while it is still marching. It breaks apart, and the survivors run for the camp. :: attested=The attack on the column. ; approximate=About 2,500 Hittite chariots, the Egyptian figure.
+phase 40 Chariots in the camp :: The Hittites break through the shield wall of the camp. Ramesses is nearly cut off with his guard. Many Hittites stop to plunder. :: attested=The camp was broken into and plundered. ; disputed=How alone Ramesses really was. The inscriptions were made to praise him.
+phase 45 Ramesses counter-attacks :: The king gathers his guard and charges again and again. His lighter chariots carry archers and turn faster than the heavy three-man Hittite ones, which are pushed back to the river. :: attested=The king's own charges. ; approximate=The different weight and crews of the chariots.
+phase 50 Help from the west :: Muwatalli sends 1,000 more chariots. Then the Ne'arin, a force that had marched by another road, arrives and hits them, while the Ptah division comes up from the south. :: attested=The second wave and the arrival of the Ne'arin. ; disputed=Who the Ne'arin were.
+phase 50 Drowning in the Orontes :: Six Hittite charges have failed. Their chariots are caught against the river, and many crews leave them and swim. The Hittite infantry never crosses. Next day neither side can win, and Ramesses marches home. :: attested=Men drowning in the river, shown on temple walls. ; disputed=Who won. Both kings claimed victory, and the Hittites kept Kadesh.
+unit e_guard a chariot 250 egyptian-chariot -700,1150,0,260,60 Ramesses and his guard :: The king's household chariots.
+. | . | !-700,1150,170 *0.9189 | !-450,900,140 *0.8783 | !-350,800 *0.854 | !-150,800,110 *0.8378
+unit e_amun a foot 5000 egyptian-spear -700,-1500,0,300,700 Division of Amun :: The first division, which reached the camp with the king.
+-700,1350,0,600,350 | . | !. *0.9027 | !. *0.8702 | !*0.854 | -600,1200 *0.8378
+unit e_re a foot 5000 egyptian-spear -650,-2700,0,120,1300 Division of Re :: Hit on the march before it could form up.
+-650,-900 | !~-800,300,0,500,900 *0.7972 | ~-850,1000,0,600,500 *0.7404 | -850,1250 | *0.7323 | *0.7242
+unit e_rch a chariot 400 egyptian-chariot -580,-2300,0,60,600 Chariots of Re :: Escort of the marching column.
+-600,-500 | !~-800,600,0,200,300 *0.7567 | ~-850,1050 *0.6755 | !-500,850,140,250,60 *0.6512 | !*0.6269 | !-200,650,110 *0.6106
+unit e_ptah a foot 5000 egyptian-spear -550,-3900,0,120,900 Division of Ptah :: Still in the woods to the south when the fighting began.
+-550,-3400 | -550,-3000 | -550,-2500 | -550,-1900 | -500,-1000,0,500,300 | !-300,-350,20,600,200 *0.9838
+unit e_near a chariot 500 egyptian-chariot,nearin -3600,2300,110,400,80 The Ne'arin :: A force that came by another road, perhaps from the coast.
+. | -3300,2200 | -2600,2000 | -1700,1700,110 | !-650,1000,125 *0.9594 | !-250,1000,120 *0.9351
+unit h_ch1 b chariot 1300 hittite-chariot 900,-500,200,500,200 Hittite chariots, first wave :: Three men in each: driver, shield bearer and spearman.
+500,-900,250 | !-300,-600,290,700,200 *0.9769 | !-520,900,-20,700,200 *0.9231 | !~-100,600 *0.7848 | ~150,650 *0.7386 | ~350,650 *0.6541
+unit h_ch2 b chariot 1200 hittite-chariot 1000,-250,200,500,200 Hittite chariots, first wave, allies :: Allies from across Anatolia and northern Syria.
+650,-700,250 | !-420,-200,-30,600,200 *0.9769 | !-850,850,0,600,200 *0.9231 | !~-250,350 *0.7848 | ~100,450 *0.7233 | ~380,350 *0.631
+unit h_ch3 b chariot 1000 hittite-chariot 700,500,270,500,150 Second wave :: Sent across the river by Muwatalli with his brothers and allied kings.
+. | . | . | 600,550 | !-250,800,280 *0.8847 | !~250,850 *0.6925
+unit h_inf b foot 18000 hittite-spear 1300,100,270,1200,250 Hittite infantry :: A large force beside Muwatalli that took no part.
+. | . | . | . | . | 1000,150
+unit h_king b foot 1500 hittite-guard 900,250,270,300,60 Muwatalli's guard :: The Hittite king watched from across the river.
+. | . | . | . | . | .
+source The Kadesh inscriptions of Ramesses II, summarised on the same page :: The Egyptian account, almost the only one :: https://en.wikipedia.org/wiki/Battle_of_Kadesh

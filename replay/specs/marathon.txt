@@ -1,0 +1,41 @@
+# dead 203 6400
+at 38.1181 23.9783
+bearing 48
+scale 1.3
+exag 1.6
+sea
+cover mediterranean
+where Marathon, north-east of Athens :: A flat plain between the hills and the sea, about 27 km from Athens in a straight line. The burial mound of the Athenians still stands on it. :: The plain is certain. Which way the lines faced is not. This replay puts the Greeks at the southern end and the Persians towards the great marsh.
+city Athens 37.975 23.734 Home of most of the army
+city Eretria 38.398 23.790 Burned by the Persians a few days earlier
+place hill 0 0 Burial mound :: The Soros, about 9 m high, raised over the 192 Athenian dead.
+place camp -650 -1100 Athenian camp :: On a spur of Mount Agrieliki, by a shrine of Heracles. Position approximate.
+place water -150 3300 Great marsh :: Drained today. Many Persians died in it.
+phase 120 05:30 Five days of waiting :: The Persians have landed 25,000 men on the beach. About 10,000 Athenians and 1,000 Plataeans block the roads out. Sparta will not march until its festival ends. Miltiades persuades the other generals to fight now. :: attested=The wait and the debate among the generals (Herodotus). ; disputed=Why they fought that day. One theory is that the Persian cavalry had left.
+phase 40 The long line :: To match the Persian front, the Greeks thin their centre to four ranks and keep eight on the wings. The gap between the armies is about 1,500 m. :: attested=A weak centre and strong wings. The distance is the eight stadia of Herodotus.
+phase 20 The charge :: The hoplites advance at a walk, then run the last 200 m or so to get through the arrows. The Persians think they are mad. :: attested=The Greeks charged at a run (Herodotus). ; approximate=Running only the last stretch is a modern view.
+phase 45 The centre gives way :: The best Persian troops, Persians and Sacae, stand in the middle. They push the thin Greek centre back inland. On both wings the Greeks win. :: attested=The Persian centre broke through while both Greek wings won.
+phase 40 The wings turn inwards :: Instead of chasing the men they have beaten, the Greek wings turn and close on the Persian centre from both sides. It breaks and runs for the ships. :: attested=The wings came together against the centre (Herodotus).
+phase 50 Fight at the ships :: Some Persians drown in the marsh. The rest are chased to the beach. Callimachus is killed there, and Cynaegirus loses his hand grabbing a ship. Seven ships are taken. The army then marches back to guard Athens. :: attested=The deaths and the seven ships. ; disputed=Persian dead: 6,400 in Herodotus, fewer in some modern estimates.
+unit g_rw a foot 4000 hoplite 330,-1250,0,420,20 Right wing :: Athenians under Callimachus, eight ranks deep.
+. | 330,-1150 | !330,-20 | !360,330 *0.9966 | !170,230,-75,420,25 *0.9899 | !560,2500,20 *0.9831
+unit g_ce a foot 3000 hoplite -150,-1250,0,560,12 Centre :: Two Athenian tribes, with Aristides and Themistocles, only four ranks deep.
+. | -150,-1150 | !-150,-20 | !-170,-420 *0.9831 | !-170,-300 *0.9763 | 100,1700 *0.9729
+unit g_lw a foot 3000 hoplite -580,-1250,0,320,20 Left wing :: Athenians on the inland side.
+. | -580,-1150 | !-580,-20 | !-600,330 *0.9966 | !-480,230,75,320,25 *0.9899 | !200,2550,15 *0.9865
+unit g_pl a foot 1000 hoplite -830,-1250,0,140,20 Plataeans :: Every man the small town could send, at the far left.
+. | -830,-1150 | !-830,-20 | !-830,330 *0.9966 | !-600,430,100 *0.9899 | -50,2400,15 *0.9865
+unit g_lt a light 5000 light-greek -200,-1330,0,1000,50 Attendants and light troops :: Servants and poorer citizens. Herodotus does not count them.
+. | -200,-1250 | -200,-350 | -200,-560 | -200,-480 | 150,1500
+unit p_ce b foot 9000 persian-foot,saka -150,560,180,600,90 Persians and Sacae :: The best of the army, with wicker shields and bows.
+-150,420 | . | !-150,40 *0.9852 | !-170,-380 *0.9556 | !~-150,150 *0.8151 | ~450,2700 *0.7041
+unit p_lw b foot 7000 persian-foot 420,560,180,480,90 Persian left wing :: Troops of the subject peoples, on the side by the sea.
+420,420 | . | !420,40 *0.9778 | !~480,900 *0.9038 | ~560,2200 *0.852 | ~620,3300 *0.8151
+unit p_rw b foot 7000 persian-foot -720,560,180,480,90 Persian right wing :: Troops of the subject peoples, on the inland side.
+-720,420 | . | !-720,40 *0.9778 | !~-600,900 *0.9038 | ~-300,2300 *0.8151 | ~200,3300,20 *0.7041
+unit p_ar b light 2000 persian-archer -150,440,180,1300,30 Archers :: They had only seconds to shoot at running men.
+-150,340 | . | !-150,120 *0.9852 | ~-150,700 *0.926 | ~200,1900 *0.889 | ~600,3300 *0.8151
+unit p_cv b horse 800 persian-rider 560,2700,200,300,60 Horsemen :: Whether they were still ashore is one of the puzzles of the battle.
+. | 640,3300 | . | . | . | .
+unit p_sh b ship 120 galley 900,3300,130,1500,150 Persian ships :: Drawn up along the northern beach. Herodotus counts 600 in all.
+. | . | . | . | . | !1250,3150 *0.9926

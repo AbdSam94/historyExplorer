@@ -1,0 +1,52 @@
+at 35.3640 136.4680
+bearing 270
+scale 1
+exag 1
+cover woods
+level outline
+where Sekigahara, central Japan :: A small valley between steep hills, where the main road from the east to Kyoto passes through. :: The hills of the main commanders are marked by tradition. Some recent historians place the fighting a little further west.
+city Osaka 34.687 135.526 Seat of the young Toyotomi heir
+city Edo 35.686 139.753 Tokugawa Ieyasu's castle town, today's Tokyo
+city Kyoto 35.012 135.768 The imperial capital
+place hill 970 820 Sasao :: Ishida Mitsunari's post.
+place hill -1720 950 Mount Matsuo :: Kobayakawa Hideaki watched from here.
+place hill -1900 -4600 Mount Nangū :: The Mōri army stood here and never came down.
+place camp -200 -1500 Momokubari :: Ieyasu's first post.
+side a #c79a18
+side b #4b3a8a
+phase 90 07:00 Fog in the valley :: Two halves of Japan meet to decide who will rule in place of a seven-year-old boy. Ishida Mitsunari's army holds the slopes in the west. Tokugawa Ieyasu comes up the road from the east. Nobody can see anything. :: attested=The dense fog and the first accidental contact of the two armies.
+phase 60 The red devils :: The fog lifts. Ii Naomasa's men, all in red armour, open the attack. Fukushima Masanori throws himself at the big force of Ukita Hideie. :: attested=Ii Naomasa's opening attack and the fight between Fukushima and Ukita. ; disputed=The hour. Eight o'clock is traditional, ten is a recent proposal.
+phase 90 No decision :: For hours the lines push each other back and forth. On the hills behind Ieyasu, 28,000 western soldiers do nothing, because Kikkawa Hiroie has made a secret deal. :: attested=The deadlock, and Kikkawa blocking the Mōri troops.
+phase 45 Kobayakawa chooses :: Around noon Kobayakawa Hideaki comes down from his hill with 15,000 men. He attacks his own side. Four more commanders change sides with him. :: attested=The attack on Ōtani and the names of the four others. ; disputed=Whether he had already changed sides before the battle, and whether Ieyasu fired at him to make him move.
+phase 45 The line rolls up :: Ōtani Yoshitsugu takes his own life. Ukita's men break next, then Konishi's, and at last Ishida's. :: attested=Ōtani's death and the collapse from the south.
+phase 60 Through the middle :: The Shimazu clan is alone among its enemies. It fights its way out to the front, past Ieyasu himself. Ieyasu becomes shogun, and his family rules for more than 250 years. :: attested=The breakout and its heavy losses.
+unit t_ku a foot 5400 ashigaru,ashigaru-gun,samurai 900,150,0,420,70 Kuroda Nagamasa :: 
+. | !900,560 *0.97 | !900,540 *0.93 | !. *0.91 | !850,720 *0.9 | 850,900
+unit t_ho a foot 11000 ashigaru,ashigaru-gun,samurai 480,50,0,420,130 Hosokawa, Katō and others :: Lords who had served Toyotomi Hideyoshi and hated Ishida.
+. | !560,540 *0.97 | !550,500 *0.92 | !. *0.9 | !600,700 *0.89 | 600,900
+unit t_ii a foot 6600 samurai,ashigaru-gun 180,0,0,320,90 Ii Naomasa and Matsudaira Tadayoshi :: Ii's men wore red armour.
+. | !250,620 *0.97 | !240,600 *0.93 | !. *0.91 | 300,300,180 | !350,-300,180 *0.88
+unit t_fu a foot 6000 ashigaru,ashigaru-gun,samurai -250,150,0,420,80 Fukushima Masanori :: 
+. | !-150,780 *0.96 | !-150,650 *0.9 | !. *0.88 | !-100,950 *0.87 | -100,1200
+unit t_to a foot 8500 ashigaru,ashigaru-gun,samurai -650,100,0,420,100 Tōdō, Kyōgoku and Terazawa :: 
+. | !-600,1000 *0.98 | !-580,960 *0.94 | !. *0.92 | !-500,1300 *0.91 | -300,1700
+unit t_ie a foot 30000 samurai,ashigaru,ashigaru-gun -100,-1400,0,700,260 Tokugawa Ieyasu :: He moved his post closer as the morning went on.
+. | . | 0,-450 | . | 100,150 | !100,250 *0.99
+unit t_mi a foot 20000 ashigaru,ashigaru-gun -900,-3300,180,900,150 Rear guard :: Ikeda, Asano, Yamauchi and others, watching the hill behind the army.
+. | . | . | . | . | .
+unit i_is b foot 6900 ashigaru,ashigaru-gun,samurai 900,880,180,450,90 Ishida Mitsunari :: With his general Shima Sakon, who was shot.
+. | !900,660 *0.95 | !900,640 *0.85 | !. *0.8 | !~900,1000 *0.6 | ~1500,2300 *0.45
+unit i_sh b foot 1500 samurai,ashigaru-gun 550,930,180,220,60 Shimazu Yoshihiro :: He refused to move for most of the day.
+. | . | . | . | . *0.95 | !~-500,-1700,170,150,150 *0.25
+unit i_ko b foot 4000 ashigaru,ashigaru-gun 230,1050,180,280,90 Konishi Yukinaga :: A Christian lord.
+. | !250,730 *0.95 | !250,710 *0.85 | !. *0.8 | !~300,1300 *0.55 | ~600,2600 *0.45
+unit i_uk b foot 17000 ashigaru,ashigaru-gun,samurai -120,1150,180,520,180 Ukita Hideie :: The largest western force in the line.
+. | !-140,880 *0.96 | !-140,750 *0.9 | !. *0.85 | !~-100,1300 *0.62 | ~200,2800 *0.55
+unit i_ot b foot 4100 ashigaru,ashigaru-gun -500,1400,180,380,80 Ōtani Yoshitsugu :: Ill and nearly blind, he was carried in a litter.
+. | !-580,1090 *0.97 | !-580,1050 *0.9 | !-620,1150,150 *0.6 | !*0.15 | *0.1
+unit i_wa b foot 4200 ashigaru,ashigaru-gun -1050,1050,190,400,80 Wakisaka and three others :: They changed sides together with Kobayakawa.
+. | . | . | !-800,1200,20 *0.95 | !-400,1500,40 *0.93 | -200,1800
+unit i_kb b foot 15600 ashigaru,ashigaru-gun,samurai -1700,1000,90,500,200 Kobayakawa Hideaki, who changed sides :: He was 18. The numbers still count him with the West.
+. | . | . | !-1020,1330,60 *0.98 | !-420,1700,60 *0.96 | 0,2000,60
+unit i_mo b foot 27000 ashigaru,ashigaru-gun -1800,-4400,0,900,200 Mōri, Kikkawa and Chōsokabe :: They stood behind Ieyasu and never fought.
+. | . | . | . | . | -1800,-5200,150

@@ -1,0 +1,43 @@
+# dead 1200 6000
+at 39.3650 22.3200
+bearing 285
+scale 1.6
+exag 1.6
+cover mediterranean
+where Thessaly, central Greece :: The wide plain of the Enipeus river, north-west of the town of Farsala. :: Scholars still argue whether it was fought north or south of the river. This replay uses the north bank.
+city Dyrrhachium 41.320 19.450 Where Pompey had beaten Caesar weeks before
+city Larissa 39.640 22.420 Pompey fled this way
+river 30 -1700,-2500 -1700,200 -1700,2500 Enipeus river :: It covered one end of both lines.
+place camp 300 2700 Pompey's camp :: Position approximate.
+place camp 200 -2700 Caesar's camp :: Position approximate.
+phase 90 08:00 Two Roman armies :: Pompey has twice as many foot soldiers and seven times as many horsemen. He would rather wait, but the senators in his camp want a battle. Caesar, short of food, is glad to give it. :: attested=The pressure on Pompey to fight. ; disputed=Pompey's infantry: 45,000 in Caesar's own book, 36,000 to 38,000 in modern estimates.
+phase 60 A hidden fourth line :: Pompey masses his horsemen on his left to ride round Caesar's flank. Caesar sees it. He takes cohorts from his third line and hides them behind his own few riders. :: attested=The hidden fourth line (Caesar, Civil War 3).
+phase 30 The halt :: Caesar's men run forward and see that Pompey's line is not moving. With no order given, they stop, catch their breath, then charge again. :: attested=The halt in the middle of the charge.
+phase 40 Labienus charges :: Some 6,000 horsemen under Labienus, once Caesar's own best officer, push Caesar's cavalry back and turn towards his flank. :: attested=The cavalry charge under Labienus.
+phase 40 Spears at their faces :: The hidden cohorts stand up and attack the horsemen with their javelins. The riders jam together, panic and flee to the hills. The archers behind them are cut down. :: attested=The attack by the fourth line. ; disputed=That Caesar told them to aim at the faces is from Plutarch.
+phase 50 The left is rolled up :: The fourth line goes on round Pompey's open flank while Caesar sends in his fresh third line. Pompey rides back to his tent. :: attested=The flank attack and Pompey's departure.
+phase 60 Dinner in Pompey's tent :: Caesar's men storm the camp and find tables laid for a victory feast. Pompey escapes to Egypt and is murdered as he steps ashore. :: attested=The laid tables and the murder in Egypt. ; disputed=The dead: 15,000 in Caesar's book, 6,000 in Asinius Pollio, who was there.
+unit c_l a foot 5500 legionaryMail -900,-1700,0,560,40 Mark Antony's wing :: The worn-out Eighth and Ninth Legions, put together as one.
+. | -900,-400 | !-900,60 *0.9891 | !. *0.9727 | !. *0.9564 | !-850,350 *0.9455 | -400,1700
+unit c_c a foot 8500 legionaryMail -200,-1700,0,800,40 Centre :: Under Domitius Calvinus.
+. | -200,-400 | !-200,60 *0.9891 | !. *0.9727 | !. *0.9564 | !-150,350 *0.9455 | 0,1900
+unit c_r a foot 5000 legionaryMail 480,-1700,0,520,40 Right wing :: The famous Tenth Legion, under Publius Sulla. Caesar stood here.
+. | 480,-400 | !480,60 *0.9836 | !. *0.9673 | !. *0.9509 | !480,380 *0.94 | 500,1950
+unit c_4 a foot 3000 legionaryMail 700,-1800,0,260,50 The hidden fourth line :: Six cohorts taken from the third line.
+. | 850,-520,30,260,30 | . | . | !1150,150,20 *0.9836 | !900,650,-70 *0.9673 | 800,2100,0
+unit c_cv a horse 1000 celtRider,german-rider 1000,-1700,0,320,50 Caesar's cavalry :: Gauls and Germans, mixed with picked young foot soldiers.
+. | 1000,-300 | 1000,-150 | !900,-600 *0.9673 | 1300,200 | !1100,900,-40 *0.9618 | 900,2500
+unit c_lt a light 3000 light-greek -1300,-1800,0,300,50 Allied light troops :: Greeks from the towns Caesar held.
+. | -1250,-450 | . | . | . | -1100,200 | .
+unit p_r b foot 12000 legionary -900,1500,180,640,60 Pompey's right :: Under Domitius Ahenobarbus, by most accounts.
+. | -900,150 | !. *0.9936 | !. *0.9808 | !. *0.968 | !~-850,700 *0.936 | ~-500,2700 *0.9104
+unit p_c b foot 13000 legionary -150,1500,180,740,60 Pompey's centre :: Under Scipio, with legions from Syria.
+. | -150,150 | !. *0.9936 | !. *0.9808 | !. *0.968 | !~-100,750 *0.9232 | ~100,2800 *0.8977
+unit p_l b foot 12000 legionary 520,1500,180,560,60 Pompey's left :: The First and Third Legions, which Caesar himself had once given him.
+. | 520,150 | !. *0.9936 | !. *0.9808 | !. *0.968 | !~400,800 *0.8849 | ~400,2900 *0.8593
+unit p_cv b horse 6000 eques,allyRider,celtRider 1300,1500,180,560,150 Pompey's cavalry :: Riders from all over the East and many young Roman nobles.
+. | 1250,250 | 1200,100 | !1150,-250,200 *0.9872 | !~1600,1400 *0.936 | ~1900,2700 *0.9168 | ~2000,3600
+unit p_ar b light 4000 persian-archer,slinger 1200,1700,180,500,60 Archers and slingers :: Left alone when the horsemen fled.
+. | 1200,450 | . | !1100,100 *0.9936 | !~1150,350 *0.7441 | *0.6482 | .
+unit p_pn b horse 600 allyRider -1350,1500,180,200,50 Pontic riders :: The few horsemen by the river.
+. | -1330,200 | . | . | . | ~-1300,1100 | ~-1200,2500

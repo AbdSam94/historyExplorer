@@ -1,0 +1,2439 @@
+{
+ "id": "agincourt",
+ "title": "Agincourt, 1415",
+ "summary": "Mud and longbows undid a much larger French army.",
+ "date": "25 October 1415",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Azincourt, northern France",
+  "text": "A strip of freshly ploughed ground between two woods, near the village of Azincourt in the Pas-de-Calais. Henry V was marching for Calais and the French army blocked the road.",
+  "note": "This is the traditional site. Two recent studies argue for ground west of the village instead.",
+  "at": [
+   50.4625,
+   2.145
+  ],
+  "label": "Agincourt",
+  "views": [
+   [
+    "Region",
+    50.4625,
+    2.145,
+    2.4
+   ],
+   [
+    "Battlefield",
+    50.4625,
+    2.145,
+    110.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/agincourt-region.jpg",
+    "x": 0.4962158203125,
+    "y": 0.325897216796875,
+    "w": 0.019439697265625,
+    "h": 0.021820068359375
+   },
+   {
+    "file": "maps/agincourt-field.jpg",
+    "x": 0.5057971477508545,
+    "y": 0.3370168209075928,
+    "w": 0.00032210350036621094,
+    "h": 0.0002384185791015625
+   }
+  ],
+  "places": [
+   [
+    "Calais",
+    50.952,
+    1.856,
+    "city",
+    1,
+    "Henry's goal, an English-held port"
+   ],
+   [
+    "Harfleur",
+    49.507,
+    0.198,
+    "city",
+    1,
+    "Taken by Henry in September after a long siege"
+   ]
+  ]
+ },
+ "terrain": "battles/agincourt-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 0.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 335.0
+ },
+ "figure": {
+  "men": 7,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "England",
+   "short": "England",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Henry V",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "France",
+   "short": "France",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Charles d'Albret",
+     "",
+     ""
+    ],
+    [
+     "Boucicaut",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "6,000 to 8,100",
+    "14,000 to 25,000"
+   ],
+   [
+    "Losses",
+    "100 to 600 killed",
+    "About 6,000 killed, 700 to 2,200 captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,300 and 14,900."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 1624,
+   "hills": 69
+  },
+  "woods": [
+   [
+    [
+     -900.0,
+     1000.0
+    ],
+    [
+     -820.0,
+     200.0
+    ],
+    [
+     -800.0,
+     -500.0
+    ],
+    [
+     -950.0,
+     -1100.0
+    ],
+    [
+     -1900.0,
+     -1200.0
+    ],
+    [
+     -2300.0,
+     0.0
+    ],
+    [
+     -1900.0,
+     1100.0
+    ]
+   ],
+   [
+    [
+     900.0,
+     1000.0
+    ],
+    [
+     820.0,
+     200.0
+    ],
+    [
+     800.0,
+     -500.0
+    ],
+    [
+     950.0,
+     -1100.0
+    ],
+    [
+     1900.0,
+     -1200.0
+    ],
+    [
+     2300.0,
+     0.0
+    ],
+    [
+     1900.0,
+     1100.0
+    ]
+   ]
+  ]
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:50",
+   "play": 22,
+   "title": "Waiting in the mud",
+   "text": "Henry's small army stands across the gap between two woods: men-at-arms in the middle, archers with sharpened stakes on the wings. The French are drawn up in deep lines beyond the ploughed field. For about three hours nobody moves.",
+   "sure": [
+    [
+     "attested",
+     "The long wait after sunrise and the archers' stakes."
+    ],
+    [
+     "disputed",
+     "Numbers. Anne Curry puts the armies much closer in size than most others do."
+    ]
+   ],
+   "camera": {
+    "r": 70,
+    "f": 146,
+    "dist": 2192,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:50",
+   "end": "10:15",
+   "play": 17,
+   "title": "The archers sting them",
+   "text": "Henry moves his line forward to within bowshot, plants the stakes again, and orders a volley. It is meant to make the French attack, and it does.",
+   "sure": [
+    [
+     "attested",
+     "The advance and the first volley."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -380,
+    "dist": 1000,
+    "turn": 25,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "10:15",
+   "end": "10:40",
+   "play": 18,
+   "title": "The horsemen fail",
+   "text": "French cavalry charges the archers on both wings. The woods stop them riding round, the stakes stop them riding through, and wounded horses bolt back over their own infantry.",
+   "sure": [
+    [
+     "attested",
+     "The failure of the mounted charge and the damage to the men behind."
+    ]
+   ],
+   "camera": {
+    "r": 500,
+    "f": -300,
+    "dist": 720,
+    "turn": -45,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:40",
+   "end": "11:25",
+   "play": 22,
+   "title": "Through the mud on foot",
+   "text": "The French men-at-arms walk forward in heavy armour through churned mud, heads down under the arrows. They push the English back a little, but they are packed too tightly to swing their weapons.",
+   "sure": [
+    [
+     "attested",
+     "The mud, the crush and the first shock."
+    ],
+    [
+     "disputed",
+     "How well arrows could pierce good plate armour."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -400,
+    "dist": 972,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "11:25",
+   "end": "12:55",
+   "play": 24,
+   "title": "Archers with hatchets",
+   "text": "The archers drop their bows and join in with hatchets, mallets and swords. The second French line pushes in behind the first and makes the crush worse. Men who fall cannot get up.",
+   "sure": [
+    [
+     "attested",
+     "The archers joining the hand-to-hand fight, and the press of bodies."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -322,
+    "dist": 824,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "12:55",
+   "end": "13:55",
+   "play": 24,
+   "title": "The prisoners",
+   "text": "A raid strikes the English baggage and the French rear looks ready to attack. Henry orders the prisoners killed. The order is stopped once the danger passes.",
+   "sure": [
+    [
+     "attested",
+     "The raid led by the lord of Azincourt, and Henry's order."
+    ],
+    [
+     "disputed",
+     "When the raid came, whether it was planned, and how many prisoners died."
+    ]
+   ],
+   "camera": {
+    "r": 250,
+    "f": -1250,
+    "dist": 1200,
+    "turn": 35,
+    "tilt": 30
+   }
+  },
+  {
+   "start": "13:55",
+   "end": "14:55",
+   "play": 29,
+   "title": "The field is Henry's",
+   "text": "The last French line rides away. About 6,000 French are dead, among them the Constable and three dukes. English losses run from 112 known names to several hundred.",
+   "sure": [
+    [
+     "approximate",
+     "The French dead, from modern estimates."
+    ],
+    [
+     "disputed",
+     "The English dead. One chronicler says 600, another 1,600."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 2321,
+    "dist": 1000,
+    "turn": -35,
+    "tilt": 24
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "e_maa",
+   "side": "a",
+   "kind": "foot",
+   "label": "English men-at-arms",
+   "men": 1500,
+   "led": "Henry V",
+   "about": "Armoured knights and squires on foot, about four deep, in three groups under York, the king and Camoys.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:14",
+     "11:24",
+     "front"
+    ],
+    [
+     "11:29",
+     "12:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     -900.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     0.0,
+     -900.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:51",
+     0.0,
+     -900.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:10",
+     0.0,
+     -420.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     0.0,
+     -420.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:40",
+     0.0,
+     -420.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     0.0,
+     -420.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:16",
+     0.0,
+     -470.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.9955,
+     0.25
+    ],
+    [
+     "11:25",
+     0.0,
+     -470.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "11:30",
+     0.0,
+     -470.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "12:37",
+     0.0,
+     -440.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.9745,
+     0.25
+    ],
+    [
+     "12:55",
+     0.0,
+     -440.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "13:55",
+     0.0,
+     -440.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "13:58",
+     0.0,
+     -440.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "14:43",
+     0.0,
+     -380.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "14:55",
+     0.0,
+     -380.0,
+     0.0,
+     520.0,
+     24.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_arl",
+   "side": "a",
+   "kind": "light",
+   "label": "Archers, left wing",
+   "men": 3400,
+   "led": "Henry V",
+   "about": "Longbowmen behind sharpened stakes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:09",
+     "10:14",
+     "front"
+    ],
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "10:42",
+     "11:24",
+     "front"
+    ],
+    [
+     "12:33",
+     "12:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -510.0,
+     -860.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:50",
+     -510.0,
+     -860.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:51",
+     -510.0,
+     -860.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:10",
+     -510.0,
+     -360.0,
+     12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:15",
+     -510.0,
+     -360.0,
+     12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:40",
+     -510.0,
+     -360.0,
+     12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "10:42",
+     -510.0,
+     -360.0,
+     12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:16",
+     -490.0,
+     -370.0,
+     30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:25",
+     -490.0,
+     -370.0,
+     30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:30",
+     -490.0,
+     -370.0,
+     30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "12:37",
+     -380.0,
+     -300.0,
+     50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.9941,
+     0.25
+    ],
+    [
+     "12:55",
+     -380.0,
+     -300.0,
+     50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "12:58",
+     -380.0,
+     -300.0,
+     50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "13:43",
+     -480.0,
+     -380.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ],
+    [
+     "13:55",
+     -480.0,
+     -380.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ],
+    [
+     "14:55",
+     -480.0,
+     -380.0,
+     10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "e_arr",
+   "side": "a",
+   "kind": "light",
+   "label": "Archers, right wing",
+   "men": 3400,
+   "led": "Henry V",
+   "about": "Longbowmen behind sharpened stakes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:09",
+     "10:14",
+     "front"
+    ],
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "10:42",
+     "11:24",
+     "front"
+    ],
+    [
+     "12:33",
+     "12:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     510.0,
+     -860.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:50",
+     510.0,
+     -860.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:51",
+     510.0,
+     -860.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:10",
+     510.0,
+     -360.0,
+     -12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:15",
+     510.0,
+     -360.0,
+     -12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:40",
+     510.0,
+     -360.0,
+     -12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "10:42",
+     510.0,
+     -360.0,
+     -12.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:16",
+     490.0,
+     -370.0,
+     -30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:25",
+     490.0,
+     -370.0,
+     -30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:30",
+     490.0,
+     -370.0,
+     -30.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "12:37",
+     380.0,
+     -300.0,
+     -50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.9941,
+     0.25
+    ],
+    [
+     "12:55",
+     380.0,
+     -300.0,
+     -50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "12:58",
+     380.0,
+     -300.0,
+     -50.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "13:43",
+     480.0,
+     -380.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ],
+    [
+     "13:55",
+     480.0,
+     -380.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ],
+    [
+     "14:55",
+     480.0,
+     -380.0,
+     -10.0,
+     460.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "f_van",
+   "side": "b",
+   "kind": "foot",
+   "label": "French vanguard",
+   "men": 4800,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Dismounted men-at-arms, with much of the high nobility in the front ranks.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:14",
+     "11:24",
+     "front"
+    ],
+    [
+     "11:29",
+     "12:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     560.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     0.0,
+     560.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     0.0,
+     560.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:40",
+     0.0,
+     560.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     0.0,
+     560.0,
+     180.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:16",
+     0.0,
+     -410.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "11:25",
+     0.0,
+     -410.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "11:30",
+     0.0,
+     -410.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "12:37",
+     0.0,
+     -390.0,
+     180.0,
+     560.0,
+     170.0,
+     0,
+     0,
+     0.706,
+     0.25
+    ],
+    [
+     "12:55",
+     0.0,
+     -390.0,
+     180.0,
+     560.0,
+     170.0,
+     0,
+     0,
+     0.3,
+     0.25
+    ],
+    [
+     "13:55",
+     0.0,
+     -390.0,
+     180.0,
+     560.0,
+     170.0,
+     0,
+     0,
+     0.22,
+     0.05
+    ],
+    [
+     "14:55",
+     0.0,
+     -390.0,
+     180.0,
+     560.0,
+     170.0,
+     0,
+     0,
+     0.2,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_main",
+   "side": "b",
+   "kind": "foot",
+   "label": "French main battle",
+   "men": 3000,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "The second line on foot.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:33",
+     "12:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     760.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     0.0,
+     760.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     0.0,
+     760.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:40",
+     0.0,
+     760.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     0.0,
+     760.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:16",
+     0.0,
+     0.0,
+     180.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     0.997,
+     0.05
+    ],
+    [
+     "11:25",
+     0.0,
+     0.0,
+     180.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     0.0,
+     180.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "12:37",
+     0.0,
+     -200.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.851,
+     0.25
+    ],
+    [
+     "12:55",
+     0.0,
+     -200.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "12:58",
+     0.0,
+     -200.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "13:43",
+     0.0,
+     900.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.5425,
+     0.85
+    ],
+    [
+     "13:55",
+     0.0,
+     900.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.5,
+     0.85
+    ],
+    [
+     "13:58",
+     0.0,
+     900.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.5,
+     0.85
+    ],
+    [
+     "14:43",
+     0.0,
+     2000.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.497,
+     0.85
+    ],
+    [
+     "14:55",
+     0.0,
+     2000.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     0.48,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "f_cavl",
+   "side": "b",
+   "kind": "horse",
+   "label": "French horsemen, their left",
+   "men": 500,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Picked riders sent to break the archers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:34",
+     "10:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:16",
+     650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:35",
+     560.0,
+     -270.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "10:40",
+     560.0,
+     -270.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "10:42",
+     560.0,
+     -270.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "11:16",
+     560.0,
+     1200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.6925,
+     0.85
+    ],
+    [
+     "11:25",
+     560.0,
+     1200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "12:55",
+     560.0,
+     1200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "13:55",
+     560.0,
+     1200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "13:58",
+     560.0,
+     1200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "14:43",
+     600.0,
+     2200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "14:55",
+     600.0,
+     2200.0,
+     195.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "f_cavr",
+   "side": "b",
+   "kind": "horse",
+   "label": "French horsemen, their right",
+   "men": 500,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Picked riders sent to break the archers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:34",
+     "10:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     -650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:16",
+     -650.0,
+     520.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:35",
+     -560.0,
+     -270.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "10:40",
+     -560.0,
+     -270.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "10:42",
+     -560.0,
+     -270.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "11:16",
+     -560.0,
+     1200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.6925,
+     0.85
+    ],
+    [
+     "11:25",
+     -560.0,
+     1200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "12:55",
+     -560.0,
+     1200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "13:55",
+     -560.0,
+     1200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "13:58",
+     -560.0,
+     1200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "14:43",
+     -600.0,
+     2200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "14:55",
+     -600.0,
+     2200.0,
+     165.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "f_x",
+   "side": "b",
+   "kind": "light",
+   "label": "Crossbowmen and archers",
+   "men": 3500,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Placed behind or beside the men-at-arms, where they could do little.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crossbow",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:50",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:15",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:40",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:25",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:55",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "12:58",
+     0.0,
+     900.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "13:43",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "13:55",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "13:58",
+     0.0,
+     1500.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "14:43",
+     0.0,
+     2500.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "14:55",
+     0.0,
+     2500.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "f_rear",
+   "side": "b",
+   "kind": "horse",
+   "label": "French rearguard",
+   "men": 2000,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Mounted men who were left without clear orders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:50",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:40",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:25",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:55",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:58",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:43",
+     0.0,
+     800.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:55",
+     0.0,
+     800.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:58",
+     0.0,
+     800.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:43",
+     0.0,
+     2600.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "14:55",
+     0.0,
+     2600.0,
+     180.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "f_raid",
+   "side": "b",
+   "kind": "light",
+   "label": "Baggage raiders",
+   "men": 600,
+   "led": "Charles d'Albret, Boucicaut",
+   "about": "Local men led by Ysembart d'Azincourt.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:40",
+     "13:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:50",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:15",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:40",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:25",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:30",
+     1300.0,
+     -300.0,
+     200.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:37",
+     900.0,
+     -1300.0,
+     220.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "12:55",
+     900.0,
+     -1300.0,
+     220.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:58",
+     900.0,
+     -1300.0,
+     220.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:43",
+     250.0,
+     -1480.0,
+     260.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "13:55",
+     250.0,
+     -1480.0,
+     260.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "13:58",
+     250.0,
+     -1480.0,
+     260.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "14:03",
+     250.0,
+     -1480.0,
+     61.1,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ],
+    [
+     "14:43",
+     1300.0,
+     -900.0,
+     61.1,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ],
+    [
+     "14:55",
+     1300.0,
+     -900.0,
+     61.1,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Azincourt",
+   "kind": "town",
+   "r": -1250.0,
+   "f": 500.0,
+   "note": "The village and castle behind the western wood."
+  },
+  {
+   "name": "Tramecourt",
+   "kind": "town",
+   "r": 1300.0,
+   "f": 350.0,
+   "note": "The village behind the eastern wood."
+  },
+  {
+   "name": "English baggage",
+   "kind": "camp",
+   "r": 100.0,
+   "f": -1500.0,
+   "note": "Left at Maisoncelle, behind the English line. It was raided during the battle."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Estimates for the English run from about 6,000 to 9,000, and for the French from 12,000 to 25,000 if armed servants are counted."
+  ],
+  [
+   "disputed",
+   "Where it happened",
+   "The traditional site is between the woods of Azincourt and Tramecourt. Tim Sutherland (2015) and Michael Livingston (2019) prefer a site west of Azincourt."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Agincourt, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

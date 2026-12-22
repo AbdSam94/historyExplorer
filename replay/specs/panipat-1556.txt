@@ -1,0 +1,42 @@
+at 29.3900 76.9700
+bearing 180
+scale 1
+exag 1.5
+cover fields
+level outline
+where Panipat, northern India :: Flat farmland near the town of Panipat, close to the field of 1526. :: The ravine is known from the accounts, but not its line. Here it is a guess.
+city Delhi 28.656 77.241 Taken by Hemu a month earlier
+city Agra 27.177 78.008 The other Mughal capital, also taken by Hemu
+place town 1500 -100 Panipat :: Position relative to the armies is approximate.
+trench 14 -800,130 -350,90 100,110 550,80 850,130 Ravine :: A deep dry channel in front of the Mughal centre. Its line is a guess.
+side a #2f7d4f
+side b #c77718
+phase 75 09:00 A boy king and a general :: Akbar is thirteen. His guardian, Bairam Khan, keeps him some 13 km behind the army. Hemu, who has taken Delhi and Agra, comes with 30,000 horsemen and hundreds of elephants. He has already lost his cannon to a Mughal raid. :: attested=Akbar and Bairam Khan stayed about eight miles back, and Hemu's guns were captured before the battle. ; disputed=The size of the Mughal army. This replay follows the lower figure of 10,000.
+phase 50 Elephants on the wings :: Hemu sends his elephants against both Mughal wings. The wings give way, but many riders swing out to the sides and shoot arrows. :: attested=The attack on both wings and the archery from the sides.
+phase 50 The ravine :: The Mughal centre stands behind a deep ravine that elephants and horses cannot cross. Arrows and musket shots come from the far side. :: attested=The ravine and the shooting across it.
+phase 50 Round the back :: Ali Quli Khan leads horsemen round and strikes the Afghan centre from behind. Two of Hemu's best officers fall. He still seems close to winning. :: attested=The attack from the rear and the death of Shadi Khan and Bhagwan Das.
+phase 30 The arrow :: Hemu rides high on his elephant Hawai, where every man can see him. An arrow hits him in the eye and he collapses. :: attested=The arrow, and that Hemu was leading from his elephant.
+phase 60 Flight :: Without a leader the army runs. Hemu is captured and beheaded. The Mughals hold northern India again. :: attested=The flight and the execution. ; disputed=Whether the young Akbar struck the blow himself.
+unit m_c a horse 3500 mughal-rider 0,-60,0,900,90 Centre :: Under Ali Quli Khan Shaibani.
+. | . | !. *0.96 | !0,-40 *0.93 | !. *0.9 | 0,1300
+unit m_l a horse 2300 mughal-rider -1050,150,0,500,80 Left wing :: Under Abdulla Khan Uzbak.
+. | !-1250,-150,20 *0.9 | !-1350,300,70 *0.86 | !-1050,700,90 *0.82 | !. *0.8 | -500,1500,0
+unit m_r a horse 2300 mughal-rider 1050,150,0,500,80 Right wing :: Under Sikandar Khan Uzbak.
+. | !1250,-150,-20 *0.9 | !1350,300,-70 *0.86 | !1050,700,-90 *0.82 | !. *0.8 | 500,1500,0
+unit m_v a horse 1500 mughal-rider 0,350,0,500,60 Vanguard :: Picked riders under Husain Quli Beg and Shah Quli Mahram.
+. | !-1150,650,30 *0.96 | -900,1500,100 | !-250,1450,170 *0.9 | !. *0.87 | 0,1900,0
+unit m_f a foot 400 mughal 0,-20,0,700,30 Matchlock men :: Few in number. Most of the shooting was done with bows.
+. | . | !. | !. | !. | .
+unit h_el b elephant 200 war-elephant -900,1050,180,500,60 Elephants, right :: Armoured, with crossbowmen and musketeers on their backs.
+-900,900 | !-1050,300 *0.93 | !-1050,450,200 *0.86 | !-700,600 *0.8 | . *0.78 | ~-600,2300 *0.7
+unit h_er b elephant 200 war-elephant 900,1050,180,500,60 Elephants, left :: Under Ramya, a son of Hemu's sister.
+900,900 | !1050,300 *0.93 | !1050,450,160 *0.86 | !700,600 *0.8 | . *0.78 | ~600,2300 *0.7
+unit h_ec b elephant 100 war-elephant 0,1000,180,600,50 Hemu's elephants :: The general himself rode the elephant Hawai.
+0,900 | 0,600 | !0,280 *0.93 | !0,330 *0.86 | !. *0.8 | ~0,2300 *0.6
+unit h_c b horse 12000 afghan-rider 0,1250,180,1000,180 Centre :: Afghan and Rajput horsemen.
+0,1100 | 0,780 | !0,420 *0.97 | !0,480 *0.93 | . *0.91 | ~0,2700 *0.82
+unit h_l b horse 9000 afghan-rider 950,1350,180,600,160 Left wing :: 
+950,1150 | 900,700 | !880,560 *0.97 | !750,850 *0.93 | . *0.91 | ~900,2800 *0.83
+unit h_r b horse 9000 afghan-rider -950,1350,180,600,160 Right wing :: Under Shadi Khan Kakar, who was killed.
+-950,1150 | -900,700 | !-880,560 *0.97 | !-750,850 *0.92 | . *0.9 | ~-900,2800 *0.83
+doubt disputed Mughal numbers :: Some modern accounts give the Mughals about 10,000 horsemen in all, others that many in the centre alone.

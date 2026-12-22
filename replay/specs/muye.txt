@@ -1,0 +1,36 @@
+# dead 2500 60000
+at 35.5000 114.1500
+bearing 60
+scale 1.5
+exag 1.5
+cover fields
+where Northern Henan, China :: Muye, the "shepherd wilds", lay on the plain south of the last Shang capital near modern Anyang. :: Nobody has found the battlefield. The point used here is only a likely stretch of the plain.
+city Yin 36.126 114.315 The Shang capital, by modern Anyang
+place camp -200 -2400 Zhou camp :: Position guessed.
+phase 60 06:00 King Wu's speech :: King Wu of Zhou has marched from the west with his allies. In the cold before dawn he speaks to his army and accuses the last Shang king, Di Xin, of cruelty. :: attested=The speech, in the Book of Documents. ; approximate=The date. 1046 BC is the usual one, but others are argued for.
+phase 60 The armies close :: The Zhou come on with chariots and picked guards in front. The Shang army is much bigger, but many of its men are said to be slaves with weapons put in their hands. :: disputed=The size of the Shang army. The old figure of 700,000 is not believed; 170,000 is the lower traditional one.
+phase 45 The Shang front turns round :: Many of the Shang soldiers have no wish to fight. Some run and some are said to turn their spears around and join the Zhou. :: attested=The mass desertion, in Zhou and later histories. ; disputed=How many changed sides.
+phase 45 The chariots break through :: Zhou chariots smash the line of those who still fight for the king. The loyal troops die in a struggle so bloody that a later text says it could float a log. :: attested=The chariot charge and the hard fight by the loyal troops.
+phase 60 The end of the Shang :: Di Xin flees to his palace and, by tradition, burns himself there with his jewels. The Zhou dynasty begins, and will last on paper for almost 800 years. :: attested=The king's flight and death by fire, in later histories.
+unit z_ch a chariot 300 chinese-chariot -100,-1100,0,700,60 Zhou war chariots :: Four horses, a driver, an archer and a man with a dagger-axe.
+. | 0,-250 | !0,60 *0.9691 | !0,700 *0.8917 | 100,2000
+unit z_ch2 a chariot 700 chinese-chariot 1000,-1200,0,700,100 Allied chariots :: Chariots of the lords and peoples who joined Zhou.
+. | 950,-300 | !900,40 *0.9691 | !700,700 *0.9226 | 800,1900
+unit z_tig a foot 3000 zhou-guard -100,-1230,0,700,60 Tiger guards :: King Wu's picked men.
+. | 0,-400 | !0,-40 *0.9691 | !0,520 *0.9072 | 50,1500
+unit z_l a foot 20000 zhou-spear -1100,-1250,0,1100,150 Zhou infantry, left :: Armoured footmen from the Wei River valley.
+. | -1050,-380 | !-1000,-20 *0.9845 | !-850,480 *0.9536 | -600,1400
+unit z_r a foot 20000 zhou-spear 950,-1400,0,1100,150 Zhou infantry, right :: Footmen of Zhou and its allies.
+. | 1000,-480 | !1000,-60 *0.9845 | !850,450 *0.9536 | 700,1300
+unit z_al a light 6000 zhou-ally -2000,-1200,10,600,120 Western allies :: Qiang, Shu, Yong and other peoples named in the king's speech.
+. | -1900,-350 | -1750,50 *0.9845 | !-1350,600,25 *0.9536 | -900,1700
+unit s_sl b foot 45000 shang-levy -900,500,180,1500,200 Slaves and prisoners, right :: Men forced to fight for the king.
+. | -900,350 | !-900,250,180 *0.9229 | ~-1700,900 *0.6145 | ~-2300,1900 *0.5181
+unit s_sr b foot 45000 shang-levy 900,500,180,1500,200 Slaves and prisoners, left :: Men forced to fight for the king.
+. | 900,350 | !900,250,180 *0.9229 | ~1800,900 *0.6145 | ~2500,1900 *0.5181
+unit s_loy b foot 25000 shang-spear 0,850,180,1500,160 Loyal Shang infantry :: Soldiers from the royal clans.
+. | 0,750 | 0,700 | !0,820 *0.5663 | ~100,1900 *0.3736
+unit s_ch b chariot 300 chinese-chariot 0,650,180,900,60 Shang chariots :: The nobles of the old kingdom.
+. | 0,560 | !0,450 *0.9036 | !0,720 *0.47 | ~150,2100 *0.3254
+unit s_king b foot 2000 shang-guard 0,1300,180,260,80 Di Xin and his guard :: The last king of the Shang.
+. | . | . | ~100,2100 | ~300,3800 *0.6145

@@ -1,0 +1,35 @@
+# dead 88 72
+at 32.6155 44.0310
+bearing 225
+scale 0.5
+exag 1.2
+cover desert
+where Karbala, Iraq :: Open desert near the Euphrates, today in the middle of a large city. :: The place is certain. The accounts do not give directions, so the sides are an estimate.
+city Kufa 32.030 44.400 Its people had invited Husayn, then abandoned him
+city Medina 24.468 39.611 Husayn's home
+city Damascus 33.513 36.292 Seat of the caliph Yazid
+place camp 0 480 Husayn's tents :: Tied together, with a burning ditch behind them. Husayn himself is not shown as a figure in this replay.
+place camp -200 -1300 Umayyad camp :: Position approximate.
+place water 900 -1500 To the Euphrates :: The way to the water was closed for three days.
+phase 120 06:30 Seventy-two :: Husayn, grandson of the Prophet Muhammad, has refused to accept Yazid as caliph. With his family and a few dozen companions he is stopped at Karbala by some 4,000 men and kept from the water. :: attested=The numbers in most accounts and the closed way to the river. ; disputed=Shia tradition gives an army of up to 30,000.
+phase 60 Al-Hurr changes sides :: Husayn speaks to the men in front of him. Al-Hurr, who had first stopped him on the road, comes over and dies on his side. :: attested=The speech and al-Hurr's choice.
+phase 120 Arrows and duels :: Volleys of arrows are followed by single fights. Attacks on both wings are beaten back. Husayn's horses are shot down, and the riders fight on foot. :: attested=The arrows, the duels and the failed attacks on the wings.
+phase 120 After the noon prayer :: The companions are surrounded and fall one after another. Then the men of the family go out, among them Husayn's son Ali al-Akbar and his brother Abbas. :: attested=The companions fell first, then the family. ; disputed=How Abbas died is told differently in the sources.
+phase 60 The death of Husayn :: Husayn is left alone, wounded many times, and is killed in the afternoon. The tents are plundered. :: attested=The death of Husayn on 10 Muharram.
+phase 90 Remembered every year :: The women and children are taken to Kufa and then to Damascus. Shia Muslims mourn this day every year as Ashura, and millions visit the shrine. :: attested=The captives were taken to Kufa and Damascus.
+unit u_r a foot 1000 saracen 420,-700,0,360,50 Right wing :: Under Amr ibn al-Hajjaj.
+. | 380,-250 | !200,100,-20 *0.9815 | !160,330,-30,300,50 *0.9722 | !150,390,-30 *0.9676 | 300,-200
+unit u_l a foot 1000 saracen -420,-700,0,360,50 Left wing :: Under Shimr.
+. | -380,-250 | !-200,100,20 *0.9815 | !-160,330,30,300,50 *0.9676 | !-150,390,30 *0.9629 | -300,-200
+unit u_c a foot 1000 saracen 0,-800,0,360,50 Centre :: Under Umar ibn Sa'd, the commander.
+. | 0,-350 | 0,-250 | !0,150 *0.9861 | !0,300 *0.9815 | 0,-400
+unit u_a a light 500 archer 0,-620,0,560,30 Archers :: They shot down the horses.
+. | 0,-200 | !0,-120 | !0,-20 | . | 0,-600
+unit u_h a horse 500 saracen-rider 900,-1200,45,260,60 Horsemen on the road to the river :: They kept Husayn's people from the water.
+. | . | . | . | . | .
+unit h_r b foot 25 saracen 110,330,180,70,14 Right :: Under Zuhayr ibn al-Qayn.
+. | . | !110,270 *0.02 | !100,340 *0.02 | *0.02 | .
+unit h_l b foot 25 saracen -110,330,180,70,14 Left :: Under the old man Habib ibn Muzahir.
+. | . | !-110,270 *0.02 | !-100,340 *0.02 | *0.02 | .
+unit h_c b foot 22 saracen 0,360,180,60,14 The family :: Husayn's sons, brothers, nephews and cousins. Abbas carried the standard.
+. | . | . | !0,340 *0.02 | !. *0.02 | .

@@ -1,0 +1,1975 @@
+{
+ "id": "salamis",
+ "title": "Salamis, 480 BC",
+ "summary": "The Greeks drew the larger Persian fleet into a narrow strait where numbers did not help.",
+ "date": "September 480 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The straits of Salamis, near Athens",
+  "text": "A narrow channel between the island of Salamis and the mainland west of Athens. Too many ships in it get in each other's way.",
+  "note": "The channel is certain. How the two lines lay in it is argued about. This replay has the Greeks on the west side and the Persians on the east.",
+  "at": [
+   37.953,
+   23.579
+  ],
+  "label": "Salamis",
+  "views": [
+   [
+    "Region",
+    37.953,
+    23.579,
+    2.4
+   ],
+   [
+    "Battlefield",
+    37.953,
+    23.579,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/salamis-region.jpg",
+    "x": 0.555755615234375,
+    "y": 0.376922607421875,
+    "w": 0.019439697265625,
+    "h": 0.017608642578125
+   },
+   {
+    "file": "maps/salamis-field.jpg",
+    "x": 0.5652370452880859,
+    "y": 0.38570117950439453,
+    "w": 0.0005197525024414062,
+    "h": 0.000385284423828125
+   }
+  ],
+  "places": [
+   [
+    "Athens",
+    37.975,
+    23.734,
+    "city",
+    1,
+    "Taken and burned by the Persians days earlier"
+   ],
+   [
+    "Phalerum",
+    37.93,
+    23.695,
+    "city",
+    1,
+    "Harbour where the Persian fleet lay"
+   ]
+  ]
+ },
+ "terrain": "battles/salamis-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Greek alliance",
+   "short": "Greek alliance",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Themistocles",
+     "",
+     ""
+    ],
+    [
+     "Eurybiades",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Persia",
+   "short": "Persia",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Xerxes I",
+     "",
+     ""
+    ],
+    [
+     "Artemisia I",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 370 ships",
+    "400 to 800 ships (modern estimates)"
+   ],
+   [
+    "Losses",
+    "About 40 ships",
+    "200 to 300 ships"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 371 and 600."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 1466,
+   "hills": 47
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "00:30",
+   "end": "02:30",
+   "play": 19,
+   "title": "The trick",
+   "text": "The Greek captains want to leave. Themistocles sends his servant Sicinnus to tell Xerxes that they are about to run. Xerxes orders his fleet to close the straits, and his crews row all night.",
+   "sure": [
+    [
+     "attested",
+     "The message carried by Sicinnus (Herodotus)."
+    ],
+    [
+     "disputed",
+     "Whether the Persians rowed in by night or at dawn."
+    ]
+   ],
+   "camera": {
+    "r": 1522,
+    "f": 2662,
+    "dist": 1407,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "02:30",
+   "end": "06:30",
+   "play": 55,
+   "title": "Dawn in the narrows",
+   "text": "The Persian fleet comes in from the east. Phoenicians lead on the side of the mainland, Ionian Greeks on the side of the island. Athenians face the Phoenicians, and Spartans and Aeginetans hold the other end.",
+   "sure": [
+    [
+     "attested",
+     "Who faced whom (Herodotus)."
+    ],
+    [
+     "disputed",
+     "The number of Persian ships. Herodotus says 1,207; modern estimates run from 400 to 800."
+    ]
+   ],
+   "camera": {
+    "r": 388,
+    "f": 891,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "06:30",
+   "end": "07:30",
+   "play": 17,
+   "title": "Backing water",
+   "text": "The Greeks row slowly backwards and draw the crowded Persian ships further into the channel. Then one ship shoots forward and rams, and the whole line follows.",
+   "sure": [
+    [
+     "attested",
+     "The Greeks first backed water (Herodotus)."
+    ]
+   ],
+   "camera": {
+    "r": 142,
+    "f": -343,
+    "dist": 1177,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:30",
+   "play": 19,
+   "title": "The crush",
+   "text": "With no room to turn, Persian ships foul one another while more push in from behind. The Phoenicians are driven on to the mainland shore. Ariabignes, the king's brother and admiral, is killed.",
+   "sure": [
+    [
+     "attested",
+     "The death of Ariabignes and the crush of ships."
+    ]
+   ],
+   "camera": {
+    "r": 101,
+    "f": 146,
+    "dist": 1311,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "11:30",
+   "play": 25,
+   "title": "The Persian line splits",
+   "text": "A wedge of Greek ships cuts the fleet in two. Artemisia, queen of Halicarnassus, escapes by ramming a ship of her own side. Xerxes thinks she has sunk a Greek.",
+   "sure": [
+    [
+     "attested",
+     "Artemisia's escape (Herodotus)."
+    ]
+   ],
+   "camera": {
+    "r": 191,
+    "f": 776,
+    "dist": 1244,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "14:30",
+   "play": 55,
+   "title": "Flight to Phalerum",
+   "text": "What is left of the fleet turns for its harbour and runs into the Aeginetans waiting outside. Aristides lands on Psyttaleia and kills the Persians there. Xerxes takes most of his army home.",
+   "sure": [
+    [
+     "attested",
+     "The Aeginetan ambush and the landing on Psyttaleia."
+    ],
+    [
+     "approximate",
+     "About 300 Persian and 40 Greek ships lost."
+    ]
+   ],
+   "camera": {
+    "r": 1900,
+    "f": 1900,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "g_at",
+   "side": "a",
+   "kind": "ship",
+   "label": "Athenians",
+   "men": 180,
+   "led": "Themistocles, Eurybiades",
+   "about": "The largest contingent, on the left, under Themistocles.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     -420.0,
+     -900.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     -420.0,
+     -900.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     -420.0,
+     -900.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     -420.0,
+     -650.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -420.0,
+     -650.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     -420.0,
+     -650.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     -420.0,
+     -560.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "07:30",
+     -420.0,
+     -560.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "07:36",
+     -420.0,
+     -560.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "09:06",
+     -560.0,
+     -50.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9778,
+     0.25
+    ],
+    [
+     "09:30",
+     -560.0,
+     -50.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9497,
+     0.25
+    ],
+    [
+     "09:36",
+     -560.0,
+     -50.0,
+     0.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9497,
+     0.25
+    ],
+    [
+     "11:06",
+     -420.0,
+     500.0,
+     10.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9407,
+     0.25
+    ],
+    [
+     "11:30",
+     -420.0,
+     500.0,
+     10.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9196,
+     0.25
+    ],
+    [
+     "11:39",
+     -420.0,
+     500.0,
+     10.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9196,
+     0.25
+    ],
+    [
+     "13:54",
+     300.0,
+     1050.0,
+     20.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9181,
+     0.05
+    ],
+    [
+     "14:30",
+     300.0,
+     1050.0,
+     20.0,
+     620.0,
+     160.0,
+     0,
+     0,
+     0.9095,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_ce",
+   "side": "a",
+   "kind": "ship",
+   "label": "Allied centre",
+   "men": 90,
+   "led": "Themistocles, Eurybiades",
+   "about": "Ships of Corinth, Megara, Chalcis and other towns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     80.0,
+     -900.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     80.0,
+     -900.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     80.0,
+     -900.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     80.0,
+     -650.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     80.0,
+     -650.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     80.0,
+     -650.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     80.0,
+     -560.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "07:30",
+     80.0,
+     -560.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "07:36",
+     80.0,
+     -560.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "09:06",
+     80.0,
+     -20.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9718,
+     0.25
+    ],
+    [
+     "09:30",
+     80.0,
+     -20.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9296,
+     0.25
+    ],
+    [
+     "09:36",
+     80.0,
+     -20.0,
+     0.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9296,
+     0.25
+    ],
+    [
+     "11:06",
+     150.0,
+     550.0,
+     15.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.9145,
+     0.25
+    ],
+    [
+     "11:30",
+     150.0,
+     550.0,
+     15.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.8794,
+     0.25
+    ],
+    [
+     "11:39",
+     150.0,
+     550.0,
+     15.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.8794,
+     0.25
+    ],
+    [
+     "13:54",
+     600.0,
+     1150.0,
+     20.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.8779,
+     0.05
+    ],
+    [
+     "14:30",
+     600.0,
+     1150.0,
+     20.0,
+     340.0,
+     160.0,
+     0,
+     0,
+     0.8694,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_sp",
+   "side": "a",
+   "kind": "ship",
+   "label": "Spartans and Peloponnesians",
+   "men": 60,
+   "led": "Themistocles, Eurybiades",
+   "about": "On the right, with Eurybiades, the official commander.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     420.0,
+     -800.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     420.0,
+     -800.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     420.0,
+     -800.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     420.0,
+     -600.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     420.0,
+     -600.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     420.0,
+     -600.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     420.0,
+     -520.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "07:30",
+     420.0,
+     -520.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "07:36",
+     420.0,
+     -520.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "09:06",
+     400.0,
+     -20.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9718,
+     0.25
+    ],
+    [
+     "09:30",
+     400.0,
+     -20.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9296,
+     0.25
+    ],
+    [
+     "09:36",
+     400.0,
+     -20.0,
+     0.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9296,
+     0.25
+    ],
+    [
+     "11:06",
+     480.0,
+     520.0,
+     15.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.9145,
+     0.25
+    ],
+    [
+     "11:30",
+     480.0,
+     520.0,
+     15.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.8794,
+     0.25
+    ],
+    [
+     "11:39",
+     480.0,
+     520.0,
+     15.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.8794,
+     0.25
+    ],
+    [
+     "13:54",
+     880.0,
+     1300.0,
+     25.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.8779,
+     0.05
+    ],
+    [
+     "14:30",
+     880.0,
+     1300.0,
+     25.0,
+     260.0,
+     160.0,
+     0,
+     0,
+     0.8694,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_ae",
+   "side": "a",
+   "kind": "ship",
+   "label": "Aeginetans",
+   "men": 41,
+   "led": "Themistocles, Eurybiades",
+   "about": "The best crews of the day by the prize given afterwards.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:32",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "13:46",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     700.0,
+     -600.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     700.0,
+     -600.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     700.0,
+     -600.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     700.0,
+     -600.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "07:36",
+     700.0,
+     -600.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "09:06",
+     650.0,
+     150.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9778,
+     0.25
+    ],
+    [
+     "09:30",
+     650.0,
+     150.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9497,
+     0.25
+    ],
+    [
+     "09:36",
+     650.0,
+     150.0,
+     20.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9497,
+     0.25
+    ],
+    [
+     "11:06",
+     900.0,
+     1200.0,
+     35.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9497,
+     0.05
+    ],
+    [
+     "11:30",
+     900.0,
+     1200.0,
+     35.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9497,
+     0.05
+    ],
+    [
+     "11:39",
+     900.0,
+     1200.0,
+     35.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9497,
+     0.05
+    ],
+    [
+     "13:54",
+     1900.0,
+     1900.0,
+     40.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.9346,
+     0.25
+    ],
+    [
+     "14:30",
+     1900.0,
+     1900.0,
+     40.0,
+     180.0,
+     120.0,
+     0,
+     0,
+     0.8995,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "p_ph",
+   "side": "b",
+   "kind": "ship",
+   "label": "Phoenicians",
+   "men": 200,
+   "led": "Xerxes I, Artemisia I",
+   "about": "The finest sailors in the king's fleet, on the right.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     950.0,
+     2300.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     950.0,
+     2300.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     950.0,
+     2300.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     -430.0,
+     250.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -430.0,
+     250.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     -430.0,
+     250.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     -430.0,
+     -120.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     0.9959,
+     0.25
+    ],
+    [
+     "07:30",
+     -430.0,
+     -120.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     0.9863,
+     0.25
+    ],
+    [
+     "07:36",
+     -430.0,
+     -120.0,
+     180.0,
+     560.0,
+     260.0,
+     0,
+     0,
+     0.9863,
+     0.25
+    ],
+    [
+     "09:06",
+     -700.0,
+     250.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.9492,
+     0.25
+    ],
+    [
+     "09:30",
+     -700.0,
+     250.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.8627,
+     0.25
+    ],
+    [
+     "09:36",
+     -700.0,
+     250.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.8627,
+     0.25
+    ],
+    [
+     "11:06",
+     -500.0,
+     1300.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.849,
+     0.85
+    ],
+    [
+     "11:30",
+     -500.0,
+     1300.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.7711,
+     0.85
+    ],
+    [
+     "11:39",
+     -500.0,
+     1300.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.7711,
+     0.85
+    ],
+    [
+     "13:54",
+     1300.0,
+     2500.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.7684,
+     0.85
+    ],
+    [
+     "14:30",
+     1300.0,
+     2500.0,
+     180.0,
+     520.0,
+     300.0,
+     0,
+     0,
+     0.7528,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_ce",
+   "side": "b",
+   "kind": "ship",
+   "label": "Cilicians, Cypriots and others",
+   "men": 220,
+   "led": "Xerxes I, Artemisia I",
+   "about": "The middle of the fleet.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     1500.0,
+     2700.0,
+     200.0,
+     400.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     1500.0,
+     2700.0,
+     200.0,
+     400.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     1500.0,
+     2700.0,
+     200.0,
+     400.0,
+     320.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     60.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     60.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     60.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     60.0,
+     -60.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9959,
+     0.25
+    ],
+    [
+     "07:30",
+     60.0,
+     -60.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9863,
+     0.25
+    ],
+    [
+     "07:36",
+     60.0,
+     -60.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9863,
+     0.25
+    ],
+    [
+     "09:06",
+     50.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9657,
+     0.25
+    ],
+    [
+     "09:30",
+     50.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9176,
+     0.25
+    ],
+    [
+     "09:36",
+     50.0,
+     350.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.9176,
+     0.25
+    ],
+    [
+     "11:06",
+     250.0,
+     1100.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.8874,
+     0.85
+    ],
+    [
+     "11:30",
+     250.0,
+     1100.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.8169,
+     0.85
+    ],
+    [
+     "11:39",
+     250.0,
+     1100.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.8169,
+     0.85
+    ],
+    [
+     "13:54",
+     1700.0,
+     2700.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.8135,
+     0.85
+    ],
+    [
+     "14:30",
+     1700.0,
+     2700.0,
+     180.0,
+     360.0,
+     420.0,
+     0,
+     0,
+     0.794,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_io",
+   "side": "b",
+   "kind": "ship",
+   "label": "Ionians and Carians",
+   "men": 180,
+   "led": "Xerxes I, Artemisia I",
+   "about": "Greeks from Asia who had to serve the king, on the left.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:30",
+     2150.0,
+     3000.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     2150.0,
+     3000.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:42",
+     2150.0,
+     3000.0,
+     200.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:42",
+     420.0,
+     300.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     420.0,
+     300.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     420.0,
+     300.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     410.0,
+     -60.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9972,
+     0.25
+    ],
+    [
+     "07:30",
+     410.0,
+     -60.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9908,
+     0.25
+    ],
+    [
+     "07:36",
+     410.0,
+     -60.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9908,
+     0.25
+    ],
+    [
+     "09:06",
+     400.0,
+     330.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9771,
+     0.25
+    ],
+    [
+     "09:30",
+     400.0,
+     330.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9451,
+     0.25
+    ],
+    [
+     "09:36",
+     400.0,
+     330.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9451,
+     0.25
+    ],
+    [
+     "11:06",
+     600.0,
+     1000.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.9204,
+     0.85
+    ],
+    [
+     "11:30",
+     600.0,
+     1000.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.8627,
+     0.85
+    ],
+    [
+     "11:39",
+     600.0,
+     1000.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.8627,
+     0.85
+    ],
+    [
+     "13:54",
+     2300.0,
+     3000.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.8572,
+     0.85
+    ],
+    [
+     "14:30",
+     2300.0,
+     3000.0,
+     180.0,
+     300.0,
+     360.0,
+     0,
+     0,
+     0.8261,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Salamis town",
+   "kind": "town",
+   "r": 700.0,
+   "f": -1700.0,
+   "note": "Where the Athenian families had fled."
+  },
+  {
+   "name": "Xerxes' throne",
+   "kind": "hill",
+   "r": -1500.0,
+   "f": 500.0,
+   "note": "The king watched from the slope of Mount Aigaleo. Position approximate."
+  },
+  {
+   "name": "Psyttaleia",
+   "kind": "water",
+   "r": 1430.0,
+   "f": 850.0,
+   "note": "The small island where Persian soldiers were landed."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Salamis, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Salamis"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

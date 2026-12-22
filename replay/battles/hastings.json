@@ -1,0 +1,2795 @@
+{
+ "id": "hastings",
+ "title": "Hastings, 1066",
+ "summary": "Harold's shield wall holds a ridge all day against William's archers, foot soldiers and knights, until it breaks at dusk.",
+ "date": "Saturday 14 October 1066",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Battle, East Sussex, England",
+  "text": "A ridge about 10 km north-west of Hastings on England's south coast, where the town of Battle and its abbey now stand. King Harold blocked William's road inland here.",
+  "note": "Most historians accept the abbey ridge, because the Anglo-Saxon Chronicle says the abbey was built on the very spot. Caldbec Hill and Crowhurst have also been proposed.",
+  "at": [
+   50.9142,
+   0.4875
+  ],
+  "label": "Battle of Hastings",
+  "views": [
+   [
+    "England",
+    51.0,
+    -0.2,
+    2
+   ],
+   [
+    "Sussex",
+    50.9,
+    0.45,
+    11
+   ],
+   [
+    "Battlefield",
+    50.912,
+    0.488,
+    150
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/hastings-region.jpg",
+    "x": 0.490264892578125,
+    "y": 0.324798583984375,
+    "w": 0.018585205078125,
+    "h": 0.0211181640625
+   },
+   {
+    "file": "maps/hastings-near.jpg",
+    "x": 0.5,
+    "y": 0.33411407470703125,
+    "w": 0.002777099609375,
+    "h": 0.00206756591796875
+   },
+   {
+    "file": "maps/hastings-field.jpg",
+    "x": 0.5012221336364746,
+    "y": 0.335064172744751,
+    "w": 0.0002777576446533203,
+    "h": 0.0002200603485107422
+   }
+  ],
+  "places": [
+   [
+    "London",
+    51.508,
+    -0.1,
+    "city",
+    1.2,
+    "Harold gathered men here on the way south"
+   ],
+   [
+    "Hastings",
+    50.856,
+    0.583,
+    "city",
+    4,
+    "William's base, with a new castle"
+   ],
+   [
+    "Pevensey",
+    50.819,
+    0.334,
+    "city",
+    5,
+    "William landed here on 28 September"
+   ],
+   [
+    "York",
+    53.96,
+    -1.08,
+    "city",
+    0.6,
+    "Near Stamford Bridge, where Harold beat a Norwegian army on 25 September"
+   ],
+   [
+    "Battle Abbey",
+    50.9147,
+    0.4875,
+    "now",
+    30,
+    "Built by William, by tradition with its high altar where Harold fell"
+   ],
+   [
+    "Caldbec Hill",
+    50.921,
+    0.483,
+    "past",
+    40,
+    "Probably the 'hoary apple tree' where the English gathered. Also proposed as the battlefield"
+   ],
+   [
+    "Crowhurst",
+    50.885,
+    0.5,
+    "past",
+    25,
+    "Another proposed battlefield. Position approximate"
+   ]
+  ]
+ },
+ "terrain": "battles/hastings-terrain.json",
+ "exaggeration": 1.6,
+ "frame": {
+  "about": "Positions are metres from the valley below the ridge. f = forward as William's army saw it (north), r = right (east). h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0
+ },
+ "figure": {
+  "men": 5,
+  "height": 7
+ },
+ "sides": {
+  "norman": {
+   "name": "William's army",
+   "short": "William",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Duke William of Normandy",
+     "Commander, with the Normans in the centre",
+     "Survived"
+    ],
+    [
+     "Alan the Red",
+     "The Bretons, left wing",
+     "Survived"
+    ],
+    [
+     "William fitzOsbern and Eustace of Boulogne",
+     "The French and Flemings, right wing",
+     "Survived, Eustace wounded"
+    ]
+   ]
+  },
+  "english": {
+   "name": "England",
+   "short": "Harold",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "King Harold Godwinson",
+     "Commander, at the centre of the ridge",
+     "Killed"
+    ],
+    [
+     "Gyrth Godwinson",
+     "Harold's brother",
+     "Killed"
+    ],
+    [
+     "Leofwine Godwinson",
+     "Harold's brother",
+     "Killed"
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Men",
+    "7,000 to 12,000",
+    "5,000 to 13,000"
+   ],
+   [
+    "On horseback",
+    "1,000 to 3,000",
+    "None"
+   ],
+   [
+    "Killed",
+    "About 2,000",
+    "About 4,000"
+   ]
+  ],
+  "note": "Nobody counted. Most recent historians put each side at about 7,000 to 8,000, and the replay uses 7,500 for both. The dead are a modern estimate; one medieval writer claims 15,000 on the Norman side alone."
+ },
+ "dress": "Mail coats, conical helmets with nose guards and long kite shields follow the Bayeux Tapestry, made within about twenty years of the battle.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#6d7a48",
+  "rock": "#99937c",
+  "damp": "#5f7a48",
+  "grass": "#7f9450",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.8,
+   "oak": 1,
+   "bush": 0.5,
+   "stone": 0.05,
+   "groves": 70,
+   "open": 847,
+   "hills": 81
+  }
+ },
+ "clockNote": "Clock times inside the battle are estimates. The sources give a start at the third hour, about 9 in the morning, and an end around nightfall. Sunset was at 4:54 pm.",
+ "phases": [
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 22,
+   "title": "Shield wall on the ridge",
+   "text": "Harold's men pack the top of the ridge on foot, shields touching. William comes over the hill from Hastings and forms three divisions below: Bretons on the left, Normans in the middle, French and Flemings on the right.",
+   "sure": [
+    [
+     "attested",
+     "The English on foot in close order on the hill, and William's three divisions (William of Poitiers)."
+    ],
+    [
+     "approximate",
+     "An English front of about 640 m, from Historic England's report."
+    ],
+    [
+     "disputed",
+     "A 2013 study suggests the line ran further east and faced south-east, across the modern town."
+    ]
+   ],
+   "camera": {
+    "r": 150,
+    "f": 80,
+    "dist": 1500,
+    "turn": -35,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "10:00",
+   "play": 26,
+   "title": "Arrows, then spears",
+   "text": "Archers shoot first, but they are aiming uphill and the shields stop most of it. William's foot soldiers climb the slope into a storm of javelins, axes and stones, and cannot break the line.",
+   "sure": [
+    [
+     "attested",
+     "The archers, then the infantry, and their failure (William of Poitiers)."
+    ]
+   ],
+   "camera": {
+    "r": -20,
+    "f": 330,
+    "dist": 520,
+    "turn": -50,
+    "tilt": 15
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "11:00",
+   "play": 26,
+   "title": "The Bretons break",
+   "text": "The knights ride up to help and fare no better. On the left the Bretons turn and run down into the marshy valley, and a rumour spreads that William is dead. Part of the English right charges after them.",
+   "sure": [
+    [
+     "attested",
+     "The Breton flight and the rumour (William of Poitiers)."
+    ],
+    [
+     "disputed",
+     "Whether Harold ordered the chase. Some think his brothers led it, others that the men broke ranks."
+    ]
+   ],
+   "camera": {
+    "r": -230,
+    "f": 260,
+    "dist": 700,
+    "turn": 40,
+    "tilt": 21
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "play": 20,
+   "title": "William shows his face",
+   "text": "William rides along his line with his helmet pushed back so his men can see he is alive. The horsemen turn on the English in the valley. Some make a stand on a small hill and are cut down there.",
+   "sure": [
+    [
+     "attested",
+     "William showing his face, and the stand on the hillock (the Bayeux Tapestry and William of Poitiers)."
+    ],
+    [
+     "guess",
+     "Which hillock it was."
+    ]
+   ],
+   "camera": {
+    "r": -230,
+    "f": 170,
+    "dist": 520,
+    "turn": -40,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 10,
+   "title": "A lull",
+   "text": "Both sides probably rest, eat and close their ranks. The English line is a little shorter now, but still unbroken.",
+   "sure": [
+    [
+     "guess",
+     "No source mentions a pause. Historians infer it from the length of the battle."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 200,
+    "dist": 1250,
+    "turn": 15,
+    "tilt": 28
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:30",
+   "play": 36,
+   "title": "The pretended retreats",
+   "text": "Norman horsemen attack, turn as if beaten, and draw groups of Englishmen down the slope, then wheel round on them. William of Poitiers says they did this twice. The wall grows thinner.",
+   "sure": [
+    [
+     "attested",
+     "Two feigned flights (William of Poitiers)."
+    ],
+    [
+     "disputed",
+     "Some historians think the story was made up to excuse real retreats. Most accept it."
+    ]
+   ],
+   "camera": {
+    "r": 150,
+    "f": 300,
+    "dist": 620,
+    "turn": -62,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "17:00",
+   "play": 24,
+   "title": "Harold falls",
+   "text": "As the light goes, William sends in everyone together: arrows, foot soldiers and knights. The ends of the ridge give way. Harold is killed near his standard, and his household men fight on around him.",
+   "sure": [
+    [
+     "attested",
+     "Harold's death late in the day (William of Poitiers and others)."
+    ],
+    [
+     "disputed",
+     "How he died. The arrow in the eye comes from later writers and an unclear, restored scene in the Bayeux Tapestry. Another account has him cut down by knights."
+    ]
+   ],
+   "camera": {
+    "r": 20,
+    "f": 480,
+    "dist": 520,
+    "turn": 35,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "17:00",
+   "end": "18:20",
+   "play": 26,
+   "title": "Pursuit into the dark",
+   "text": "The survivors run for the forest with horsemen behind them. Some riders plunge into a hidden ditch, later called the Malfosse, where English fugitives turn on them. About 4,000 English and 2,000 of William's men are dead. On Christmas Day William is crowned king.",
+   "sure": [
+    [
+     "attested",
+     "The last fight at a ravine or rampart in the dusk (William of Poitiers, Orderic Vitalis)."
+    ],
+    [
+     "disputed",
+     "Where the Malfosse was. Tradition puts it about 800 m north-west of the abbey."
+    ],
+    [
+     "approximate",
+     "The dead, from modern estimates."
+    ]
+   ],
+   "camera": {
+    "r": -250,
+    "f": 900,
+    "dist": 1500,
+    "turn": -20,
+    "tilt": 28
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "n_arch",
+   "side": "norman",
+   "kind": "light",
+   "label": "Archers",
+   "men": 1700,
+   "led": "Not recorded",
+   "about": "Bowmen, with a few crossbows, who opened the battle and came back at the end of the day.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     420,
+     -620,
+     -30,
+     420,
+     50,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:30",
+     60,
+     0,
+     -5,
+     600,
+     40,
+     0,
+     0,
+     1,
+     0.35
+    ],
+    [
+     "09:00",
+     20,
+     120,
+     0,
+     600,
+     35,
+     0,
+     0,
+     1,
+     0.35
+    ],
+    [
+     "09:08",
+     20,
+     290,
+     0,
+     600,
+     35,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:25",
+     20,
+     290,
+     0,
+     600,
+     35,
+     0,
+     0,
+     0.99,
+     0.4
+    ],
+    [
+     "09:42",
+     20,
+     80,
+     0,
+     620,
+     60,
+     0,
+     0,
+     0.985,
+     0.5
+    ],
+    [
+     "10:30",
+     20,
+     -130,
+     0,
+     620,
+     50,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "15:30",
+     20,
+     -130,
+     0,
+     620,
+     50,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "15:55",
+     20,
+     270,
+     0,
+     600,
+     40,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "17:00",
+     20,
+     330,
+     0,
+     600,
+     40,
+     0,
+     0,
+     0.94,
+     0.4
+    ],
+    [
+     "18:20",
+     20,
+     420,
+     0,
+     560,
+     80,
+     0,
+     0,
+     0.94,
+     0.5
+    ]
+   ],
+   "look": [
+    [
+     "norman-archer",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:08",
+     "09:27",
+     "all"
+    ],
+    [
+     "15:55",
+     "16:50",
+     "all"
+    ]
+   ]
+  },
+  {
+   "id": "n_foot_l",
+   "side": "norman",
+   "kind": "foot",
+   "label": "Breton foot",
+   "men": 1000,
+   "led": "Alan the Red",
+   "about": "Bretons and men from Anjou, Poitou and Maine, on the left.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     195,
+     -760,
+     -30,
+     152.0,
+     90,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     -195,
+     -120,
+     -5,
+     190,
+     45,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:22",
+     -235,
+     -50,
+     0,
+     190,
+     45,
+     0,
+     0,
+     1,
+     0.06
+    ],
+    [
+     "09:42",
+     -218.55,
+     425,
+     0,
+     180.5,
+     40,
+     0,
+     0,
+     0.985,
+     0.15
+    ],
+    [
+     "10:20",
+     -218.55,
+     430,
+     0,
+     180.5,
+     40,
+     0,
+     0,
+     0.92,
+     0.2
+    ],
+    [
+     "10:35",
+     -245,
+     200,
+     180,
+     200,
+     80,
+     0,
+     0,
+     0.88,
+     0.6
+    ],
+    [
+     "10:55",
+     -230,
+     -80,
+     180,
+     220,
+     90,
+     0,
+     0,
+     0.86,
+     0.6
+    ],
+    [
+     "11:20",
+     -230,
+     0,
+     0,
+     200,
+     50,
+     0,
+     0,
+     0.86,
+     0.3
+    ],
+    [
+     "15:35",
+     -230,
+     -40,
+     0,
+     200,
+     45,
+     0,
+     0,
+     0.86,
+     0.1
+    ],
+    [
+     "16:05",
+     -215,
+     430,
+     0,
+     185,
+     40,
+     0,
+     0,
+     0.85,
+     0.15
+    ],
+    [
+     "16:50",
+     -190,
+     470,
+     10,
+     180,
+     40,
+     0,
+     0,
+     0.74,
+     0.25
+    ],
+    [
+     "17:20",
+     -160,
+     560,
+     10,
+     180,
+     60,
+     0,
+     0,
+     0.68,
+     0.3
+    ],
+    [
+     "18:20",
+     -150,
+     620,
+     10,
+     180,
+     70,
+     0,
+     0,
+     0.66,
+     0.3
+    ]
+   ],
+   "look": [
+    [
+     "norman-foot",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:42",
+     "10:28",
+     "front"
+    ],
+    [
+     "16:05",
+     "17:05",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "n_foot_c",
+   "side": "norman",
+   "kind": "foot",
+   "label": "Norman foot",
+   "men": 1800,
+   "led": "Duke William",
+   "about": "Normans in the centre.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     450,
+     -760,
+     -30,
+     216.0,
+     90,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     60,
+     -120,
+     -5,
+     270,
+     45,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:22",
+     20,
+     -50,
+     0,
+     270,
+     45,
+     0,
+     0,
+     1,
+     0.06
+    ],
+    [
+     "09:42",
+     18.6,
+     425,
+     0,
+     256.5,
+     40,
+     0,
+     0,
+     0.985,
+     0.15
+    ],
+    [
+     "10:20",
+     18.6,
+     430,
+     0,
+     256.5,
+     40,
+     0,
+     0,
+     0.92,
+     0.2
+    ],
+    [
+     "10:45",
+     20,
+     330,
+     180,
+     260,
+     60,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "11:10",
+     20,
+     60,
+     180,
+     270,
+     60,
+     0,
+     0,
+     0.89,
+     0.3
+    ],
+    [
+     "11:30",
+     20,
+     20,
+     0,
+     270,
+     45,
+     0,
+     0,
+     0.89,
+     0.1
+    ],
+    [
+     "15:35",
+     20,
+     0,
+     0,
+     270,
+     45,
+     0,
+     0,
+     0.89,
+     0.08
+    ],
+    [
+     "16:03",
+     20,
+     432,
+     0,
+     260,
+     40,
+     0,
+     0,
+     0.88,
+     0.15
+    ],
+    [
+     "16:55",
+     20,
+     470,
+     0,
+     250,
+     45,
+     0,
+     0,
+     0.76,
+     0.25
+    ],
+    [
+     "17:20",
+     20,
+     560,
+     0,
+     250,
+     60,
+     0,
+     0,
+     0.67,
+     0.3
+    ],
+    [
+     "18:20",
+     20,
+     600,
+     0,
+     250,
+     70,
+     0,
+     0,
+     0.66,
+     0.3
+    ]
+   ],
+   "look": [
+    [
+     "norman-foot",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:42",
+     "10:35",
+     "front"
+    ],
+    [
+     "16:03",
+     "17:05",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "n_foot_r",
+   "side": "norman",
+   "kind": "foot",
+   "label": "French and Flemish foot",
+   "men": 1000,
+   "led": "William fitzOsbern and Eustace of Boulogne",
+   "about": "Frenchmen, Picards and Flemings on the right.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     695,
+     -760,
+     -30,
+     152.0,
+     90,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     305,
+     -120,
+     -5,
+     190,
+     45,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:22",
+     265,
+     -50,
+     0,
+     190,
+     45,
+     0,
+     0,
+     1,
+     0.06
+    ],
+    [
+     "09:42",
+     246.45000000000002,
+     425,
+     0,
+     180.5,
+     40,
+     0,
+     0,
+     0.985,
+     0.15
+    ],
+    [
+     "10:20",
+     246.45000000000002,
+     430,
+     0,
+     180.5,
+     40,
+     0,
+     0,
+     0.92,
+     0.2
+    ],
+    [
+     "10:45",
+     265,
+     320,
+     180,
+     190,
+     60,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "11:10",
+     265,
+     60,
+     180,
+     190,
+     60,
+     0,
+     0,
+     0.89,
+     0.3
+    ],
+    [
+     "11:30",
+     265,
+     20,
+     0,
+     190,
+     45,
+     0,
+     0,
+     0.89,
+     0.1
+    ],
+    [
+     "15:35",
+     265,
+     0,
+     0,
+     190,
+     45,
+     0,
+     0,
+     0.89,
+     0.08
+    ],
+    [
+     "16:04",
+     250,
+     430,
+     0,
+     185,
+     40,
+     0,
+     0,
+     0.88,
+     0.15
+    ],
+    [
+     "16:50",
+     230,
+     470,
+     -10,
+     180,
+     45,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "17:20",
+     200,
+     560,
+     -10,
+     180,
+     60,
+     0,
+     0,
+     0.73,
+     0.3
+    ],
+    [
+     "18:20",
+     190,
+     620,
+     -10,
+     180,
+     70,
+     0,
+     0,
+     0.73,
+     0.3
+    ]
+   ],
+   "look": [
+    [
+     "norman-foot",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:42",
+     "10:35",
+     "front"
+    ],
+    [
+     "16:04",
+     "17:05",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "n_kn_l",
+   "side": "norman",
+   "kind": "horse",
+   "label": "Breton horsemen",
+   "men": 500,
+   "led": "Alan the Red",
+   "about": "They fled first, then came back.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     190,
+     -930,
+     -30,
+     152.0,
+     110,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     -200,
+     -260,
+     -5,
+     190,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -250,
+     -170,
+     0,
+     190,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:20",
+     -240,
+     395,
+     0,
+     180,
+     60,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "10:32",
+     -240,
+     395,
+     0,
+     180,
+     60,
+     0,
+     0,
+     0.94,
+     0.35
+    ],
+    [
+     "10:55",
+     -200,
+     -170,
+     180,
+     220,
+     90,
+     0,
+     0,
+     0.9,
+     0.7
+    ],
+    [
+     "11:15",
+     -190,
+     -100,
+     -10,
+     220,
+     60,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "11:28",
+     -210,
+     110,
+     -10,
+     200,
+     60,
+     0,
+     0,
+     0.89,
+     0.4
+    ],
+    [
+     "11:55",
+     -225,
+     190,
+     -5,
+     190,
+     60,
+     0,
+     0,
+     0.87,
+     0.4
+    ],
+    [
+     "12:20",
+     -230,
+     -60,
+     0,
+     190,
+     50,
+     0,
+     0,
+     0.87,
+     0.15
+    ],
+    [
+     "13:45",
+     -230,
+     -60,
+     0,
+     190,
+     50,
+     0,
+     0,
+     0.87,
+     0.1
+    ],
+    [
+     "14:05",
+     -215,
+     405,
+     0,
+     180,
+     55,
+     0,
+     0,
+     0.86,
+     0.25
+    ],
+    [
+     "14:20",
+     -215,
+     405,
+     0,
+     180,
+     55,
+     0,
+     0,
+     0.83,
+     0.3
+    ],
+    [
+     "14:34",
+     -200,
+     130,
+     180,
+     190,
+     80,
+     0,
+     0,
+     0.83,
+     0.6
+    ],
+    [
+     "14:44",
+     -200,
+     170,
+     0,
+     190,
+     60,
+     0,
+     0,
+     0.83,
+     0.4
+    ],
+    [
+     "15:00",
+     -205,
+     280,
+     0,
+     190,
+     55,
+     0,
+     0,
+     0.8,
+     0.4
+    ],
+    [
+     "15:30",
+     -220,
+     -20,
+     0,
+     190,
+     50,
+     0,
+     0,
+     0.8,
+     0.15
+    ],
+    [
+     "16:10",
+     -300,
+     420,
+     20,
+     170,
+     60,
+     0,
+     0,
+     0.79,
+     0.3
+    ],
+    [
+     "16:50",
+     -250,
+     520,
+     70,
+     160,
+     60,
+     0,
+     0,
+     0.7,
+     0.4
+    ],
+    [
+     "17:15",
+     -240,
+     760,
+     -5,
+     170,
+     90,
+     0,
+     0,
+     0.7,
+     0.6
+    ],
+    [
+     "17:55",
+     -330,
+     1330,
+     -10,
+     170,
+     130,
+     0,
+     0,
+     0.68,
+     0.7
+    ],
+    [
+     "18:20",
+     -350,
+     1450,
+     -10,
+     170,
+     130,
+     0,
+     0,
+     0.62,
+     0.7
+    ]
+   ],
+   "look": [
+    [
+     "norman-knight",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "10:20",
+     "10:33",
+     "front"
+    ],
+    [
+     "11:28",
+     "11:58",
+     "front"
+    ],
+    [
+     "14:05",
+     "14:22",
+     "front"
+    ],
+    [
+     "14:46",
+     "15:05",
+     "front"
+    ],
+    [
+     "16:10",
+     "17:00",
+     "front"
+    ],
+    [
+     "18:00",
+     "18:20",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "n_kn_c",
+   "side": "norman",
+   "kind": "horse",
+   "label": "Norman knights",
+   "men": 1000,
+   "led": "Duke William",
+   "about": "William's own horsemen. Two or three horses were killed under him.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     460,
+     -930,
+     -30,
+     216.0,
+     110,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     70,
+     -260,
+     -5,
+     270,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     20,
+     -170,
+     0,
+     270,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:22",
+     20,
+     385,
+     0,
+     260,
+     60,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "10:42",
+     20,
+     385,
+     0,
+     260,
+     60,
+     0,
+     0,
+     0.93,
+     0.35
+    ],
+    [
+     "10:58",
+     0,
+     60,
+     180,
+     260,
+     80,
+     0,
+     0,
+     0.92,
+     0.5
+    ],
+    [
+     "11:12",
+     -60,
+     20,
+     -60,
+     240,
+     70,
+     0,
+     0,
+     0.92,
+     0.4
+    ],
+    [
+     "11:26",
+     -120,
+     130,
+     -60,
+     200,
+     70,
+     0,
+     0,
+     0.91,
+     0.4
+    ],
+    [
+     "11:55",
+     -140,
+     180,
+     -65,
+     190,
+     70,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "12:20",
+     10,
+     -50,
+     0,
+     270,
+     50,
+     0,
+     0,
+     0.9,
+     0.15
+    ],
+    [
+     "13:40",
+     20,
+     -50,
+     0,
+     270,
+     50,
+     0,
+     0,
+     0.9,
+     0.1
+    ],
+    [
+     "14:00",
+     20,
+     400,
+     0,
+     260,
+     55,
+     0,
+     0,
+     0.89,
+     0.25
+    ],
+    [
+     "14:15",
+     20,
+     400,
+     0,
+     260,
+     55,
+     0,
+     0,
+     0.86,
+     0.3
+    ],
+    [
+     "15:00",
+     20,
+     120,
+     0,
+     265,
+     55,
+     0,
+     0,
+     0.86,
+     0.3
+    ],
+    [
+     "15:40",
+     20,
+     0,
+     0,
+     270,
+     50,
+     0,
+     0,
+     0.86,
+     0.15
+    ],
+    [
+     "16:12",
+     20,
+     380,
+     0,
+     255,
+     50,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "16:55",
+     20,
+     425,
+     0,
+     240,
+     60,
+     0,
+     0,
+     0.7,
+     0.4
+    ],
+    [
+     "17:20",
+     0,
+     760,
+     -10,
+     240,
+     90,
+     0,
+     0,
+     0.68,
+     0.6
+    ],
+    [
+     "18:00",
+     -100,
+     1250,
+     -15,
+     220,
+     130,
+     0,
+     0,
+     0.67,
+     0.7
+    ],
+    [
+     "18:20",
+     -150,
+     1400,
+     -15,
+     220,
+     130,
+     0,
+     0,
+     0.65,
+     0.7
+    ]
+   ],
+   "look": [
+    [
+     "norman-knight",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "10:22",
+     "10:44",
+     "front"
+    ],
+    [
+     "11:26",
+     "11:58",
+     "front"
+    ],
+    [
+     "14:00",
+     "14:17",
+     "front"
+    ],
+    [
+     "16:12",
+     "17:02",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "n_kn_r",
+   "side": "norman",
+   "kind": "horse",
+   "label": "French and Flemish horsemen",
+   "men": 500,
+   "led": "William fitzOsbern and Eustace of Boulogne",
+   "about": "Horsemen of the right wing.",
+   "sure": "approximate",
+   "source": "Total from modern estimates of 7,000 to 8,000 Normans; about half were foot soldiers, a quarter horsemen and a quarter archers.",
+   "track": [
+    [
+     "07:30",
+     710,
+     -930,
+     -30,
+     152.0,
+     110,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "08:30",
+     320,
+     -260,
+     -5,
+     190,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     270,
+     -170,
+     0,
+     190,
+     50,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:22",
+     265,
+     385,
+     0,
+     180,
+     60,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "10:42",
+     265,
+     385,
+     0,
+     180,
+     60,
+     0,
+     0,
+     0.93,
+     0.35
+    ],
+    [
+     "11:00",
+     265,
+     40,
+     180,
+     190,
+     70,
+     0,
+     0,
+     0.92,
+     0.4
+    ],
+    [
+     "11:30",
+     270,
+     -50,
+     0,
+     190,
+     50,
+     0,
+     0,
+     0.92,
+     0.15
+    ],
+    [
+     "14:25",
+     265,
+     -40,
+     0,
+     190,
+     50,
+     0,
+     0,
+     0.92,
+     0.1
+    ],
+    [
+     "14:45",
+     255,
+     400,
+     0,
+     180,
+     55,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "15:00",
+     255,
+     400,
+     0,
+     180,
+     55,
+     0,
+     0,
+     0.87,
+     0.3
+    ],
+    [
+     "15:12",
+     250,
+     140,
+     180,
+     190,
+     80,
+     0,
+     0,
+     0.87,
+     0.6
+    ],
+    [
+     "15:20",
+     250,
+     170,
+     0,
+     190,
+     60,
+     0,
+     0,
+     0.87,
+     0.4
+    ],
+    [
+     "15:35",
+     250,
+     270,
+     0,
+     190,
+     55,
+     0,
+     0,
+     0.84,
+     0.4
+    ],
+    [
+     "15:50",
+     260,
+     160,
+     0,
+     190,
+     55,
+     0,
+     0,
+     0.84,
+     0.3
+    ],
+    [
+     "16:12",
+     330,
+     410,
+     -20,
+     170,
+     60,
+     0,
+     0,
+     0.83,
+     0.3
+    ],
+    [
+     "16:50",
+     300,
+     510,
+     -65,
+     160,
+     60,
+     0,
+     0,
+     0.72,
+     0.4
+    ],
+    [
+     "17:15",
+     230,
+     760,
+     -10,
+     170,
+     90,
+     0,
+     0,
+     0.72,
+     0.6
+    ],
+    [
+     "18:00",
+     60,
+     1250,
+     -15,
+     170,
+     130,
+     0,
+     0,
+     0.72,
+     0.7
+    ],
+    [
+     "18:20",
+     20,
+     1400,
+     -15,
+     170,
+     130,
+     0,
+     0,
+     0.72,
+     0.7
+    ]
+   ],
+   "look": [
+    [
+     "norman-knight",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "10:22",
+     "10:44",
+     "front"
+    ],
+    [
+     "14:45",
+     "15:02",
+     "front"
+    ],
+    [
+     "15:22",
+     "15:42",
+     "front"
+    ],
+    [
+     "16:12",
+     "17:00",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "e_house",
+   "side": "english",
+   "kind": "foot",
+   "label": "Housecarls",
+   "men": 2000,
+   "led": "Harold, with Gyrth and Leofwine",
+   "about": "The king's and earls' household warriors in mail, many with two-handed axes. They are drawn as the front of the wall.",
+   "sure": "approximate",
+   "source": "Modern estimates of 7,000 to 8,000 English; the split between housecarls and levies is a guess.",
+   "track": [
+    [
+     "07:30",
+     20,
+     475,
+     180,
+     640,
+     14,
+     0,
+     0,
+     1,
+     0.02
+    ],
+    [
+     "09:30",
+     20,
+     475,
+     180,
+     640,
+     14,
+     0,
+     0,
+     1,
+     0.02
+    ],
+    [
+     "10:45",
+     20,
+     475,
+     180,
+     640,
+     14,
+     0,
+     0,
+     0.95,
+     0.04
+    ],
+    [
+     "14:00",
+     20,
+     475,
+     180,
+     620,
+     14,
+     0,
+     0,
+     0.93,
+     0.04
+    ],
+    [
+     "15:30",
+     20,
+     477,
+     180,
+     600,
+     14,
+     0,
+     0,
+     0.87,
+     0.06
+    ],
+    [
+     "16:10",
+     20,
+     480,
+     180,
+     570,
+     16,
+     0,
+     0,
+     0.84,
+     0.08
+    ],
+    [
+     "16:40",
+     20,
+     505,
+     180,
+     430,
+     24,
+     0,
+     0,
+     0.62,
+     0.15
+    ],
+    [
+     "17:00",
+     20,
+     540,
+     180,
+     240,
+     40,
+     0,
+     0,
+     0.4,
+     0.25
+    ],
+    [
+     "17:20",
+     0,
+     640,
+     180,
+     170,
+     60,
+     0,
+     0,
+     0.27,
+     0.4
+    ],
+    [
+     "18:20",
+     0,
+     650,
+     180,
+     170,
+     60,
+     0,
+     0,
+     0.24,
+     0.4
+    ]
+   ],
+   "look": [
+    [
+     "housecarl",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:40",
+     "10:45",
+     "front"
+    ],
+    [
+     "14:00",
+     "15:05",
+     "front"
+    ],
+    [
+     "15:55",
+     "17:20",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "e_fyrd",
+   "side": "english",
+   "kind": "foot",
+   "label": "Fyrd, the English levies",
+   "men": 3500,
+   "led": "Harold",
+   "about": "Free men called up from the shires, with spears and shields. They fill the ranks behind the housecarls.",
+   "sure": "approximate",
+   "source": "As above.",
+   "track": [
+    [
+     "07:30",
+     20,
+     492,
+     180,
+     640,
+     36,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     20,
+     492,
+     180,
+     640,
+     36,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     20,
+     492,
+     180,
+     640,
+     36,
+     0,
+     0,
+     0.97,
+     0.08
+    ],
+    [
+     "14:00",
+     20,
+     492,
+     180,
+     620,
+     34,
+     0,
+     0,
+     0.96,
+     0.08
+    ],
+    [
+     "15:30",
+     20,
+     493,
+     180,
+     600,
+     32,
+     0,
+     0,
+     0.9,
+     0.1
+    ],
+    [
+     "16:10",
+     20,
+     498,
+     180,
+     570,
+     34,
+     0,
+     0,
+     0.88,
+     0.12
+    ],
+    [
+     "16:40",
+     20,
+     532,
+     180,
+     450,
+     60,
+     0,
+     0,
+     0.87,
+     0.3
+    ],
+    [
+     "17:00",
+     10,
+     620,
+     60,
+     300,
+     110,
+     0,
+     0,
+     0.86,
+     0.7
+    ],
+    [
+     "17:20",
+     -60,
+     860,
+     0,
+     260,
+     240,
+     0,
+     0,
+     0.85,
+     0.9
+    ],
+    [
+     "17:55",
+     -230,
+     1500,
+     -12,
+     240,
+     340,
+     0,
+     0,
+     0.825,
+     0.95
+    ],
+    [
+     "18:20",
+     -330,
+     1900,
+     -15,
+     260,
+     380,
+     0,
+     0,
+     0.82,
+     0.95
+    ]
+   ],
+   "look": [
+    [
+     "fyrd",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "09:45",
+     "10:45",
+     "front"
+    ],
+    [
+     "14:00",
+     "15:05",
+     "front"
+    ],
+    [
+     "15:55",
+     "16:45",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "e_right",
+   "side": "english",
+   "kind": "foot",
+   "label": "Men who chase the Bretons",
+   "men": 1000,
+   "led": "Perhaps Gyrth and Leofwine",
+   "about": "Levies from the English right who ran down the hill after the Bretons and were cut off.",
+   "sure": "guess",
+   "source": "The event is in the sources; the number is a guess.",
+   "track": [
+    [
+     "07:30",
+     -240,
+     528,
+     180,
+     170,
+     16,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     -240,
+     528,
+     180,
+     170,
+     16,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "10:38",
+     -240,
+     440,
+     180,
+     170,
+     40,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:00",
+     -215,
+     110,
+     180,
+     170,
+     90,
+     0,
+     0,
+     0.97,
+     0.8
+    ],
+    [
+     "11:15",
+     -225,
+     200,
+     150,
+     120,
+     80,
+     0,
+     0,
+     0.9,
+     0.6
+    ],
+    [
+     "11:28",
+     -240,
+     235,
+     150,
+     90,
+     70,
+     0,
+     0,
+     0.65,
+     0.4
+    ],
+    [
+     "11:55",
+     -245,
+     240,
+     150,
+     60,
+     50,
+     0,
+     0,
+     0.12,
+     0.4
+    ],
+    [
+     "12:20",
+     -255,
+     515,
+     0,
+     60,
+     40,
+     0,
+     0,
+     0.08,
+     0.6
+    ],
+    [
+     "18:20",
+     -255,
+     530,
+     180,
+     60,
+     30,
+     0,
+     0,
+     0.05,
+     0.4
+    ]
+   ],
+   "look": [
+    [
+     "fyrd",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "11:20",
+     "11:57",
+     "edges"
+    ]
+   ]
+  },
+  {
+   "id": "e_chase1",
+   "side": "english",
+   "kind": "foot",
+   "label": "Men drawn down by the first feint",
+   "men": 500,
+   "led": "No single leader",
+   "about": "English who left the wall to chase horsemen they thought were beaten.",
+   "sure": "guess",
+   "source": "William of Poitiers describes the trick; the number is a guess.",
+   "track": [
+    [
+     "07:30",
+     -150,
+     526,
+     180,
+     150,
+     10,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:21",
+     -150,
+     526,
+     180,
+     150,
+     10,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:26",
+     -165,
+     440,
+     180,
+     150,
+     30,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "14:44",
+     -190,
+     265,
+     180,
+     140,
+     60,
+     0,
+     0,
+     0.95,
+     0.7
+    ],
+    [
+     "15:05",
+     -195,
+     320,
+     180,
+     110,
+     50,
+     0,
+     0,
+     0.2,
+     0.6
+    ],
+    [
+     "15:25",
+     -190,
+     530,
+     0,
+     80,
+     30,
+     0,
+     0,
+     0.18,
+     0.5
+    ],
+    [
+     "18:20",
+     -190,
+     540,
+     180,
+     80,
+     30,
+     0,
+     0,
+     0.1,
+     0.4
+    ]
+   ],
+   "look": [
+    [
+     "fyrd",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "14:46",
+     "15:06",
+     "edges"
+    ]
+   ],
+   "labelFrom": "14:20"
+  },
+  {
+   "id": "e_chase2",
+   "side": "english",
+   "kind": "foot",
+   "label": "Men drawn down by the second feint",
+   "men": 500,
+   "led": "No single leader",
+   "about": "A second group caught in the same way, on the other side of the field.",
+   "sure": "guess",
+   "source": "As above.",
+   "track": [
+    [
+     "07:30",
+     210,
+     526,
+     180,
+     150,
+     10,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:01",
+     210,
+     526,
+     180,
+     150,
+     10,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "15:06",
+     225,
+     440,
+     180,
+     150,
+     30,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "15:20",
+     245,
+     260,
+     180,
+     140,
+     60,
+     0,
+     0,
+     0.95,
+     0.7
+    ],
+    [
+     "15:42",
+     245,
+     310,
+     180,
+     110,
+     50,
+     0,
+     0,
+     0.2,
+     0.6
+    ],
+    [
+     "16:00",
+     230,
+     520,
+     0,
+     80,
+     30,
+     0,
+     0,
+     0.18,
+     0.5
+    ],
+    [
+     "18:20",
+     230,
+     530,
+     180,
+     80,
+     30,
+     0,
+     0,
+     0.1,
+     0.4
+    ]
+   ],
+   "look": [
+    [
+     "fyrd",
+     1
+    ]
+   ],
+   "fight": [
+    [
+     "15:22",
+     "15:43",
+     "edges"
+    ]
+   ],
+   "labelFrom": "15:00"
+  }
+ ],
+ "places": [
+  {
+   "name": "Senlac ridge",
+   "kind": "hill",
+   "r": -20,
+   "f": 590,
+   "note": "The hill Harold held. Battle Abbey was built on it, by tradition with its high altar where he fell. Building the abbey cut into the top of the ridge, so the slope was steeper then."
+  },
+  {
+   "name": "Telham Hill",
+   "kind": "hill",
+   "r": 1050,
+   "f": -1300,
+   "note": "The high ground on the road from Hastings, where William's army gathered at about 8 in the morning."
+  },
+  {
+   "name": "Marshy valley",
+   "kind": "pass",
+   "r": -330,
+   "f": 10,
+   "note": "Undrained ground with small streams. The abbey's monks later dammed it for fish ponds."
+  },
+  {
+   "name": "Caldbec Hill",
+   "kind": "hill",
+   "r": -350,
+   "f": 1230,
+   "note": "Probably where the English gathered the night before."
+  },
+  {
+   "name": "The hillock",
+   "kind": "hill",
+   "r": -245,
+   "f": 225,
+   "note": "The mound where the cut-off English made their stand. Position guessed."
+  },
+  {
+   "name": "Malfosse",
+   "kind": "pass",
+   "r": -370,
+   "f": 1480,
+   "note": "The 'evil ditch' where pursuing riders came to grief. Its place is disputed; this marker is a guess."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Where it happened",
+   "The abbey ridge is the traditional site and most historians accept it. Caldbec Hill to the north and Crowhurst to the south have been proposed, on the argument that the abbey's monks invented the link."
+  ],
+  [
+   "disputed",
+   "Which way the lines ran",
+   "This replay uses the traditional layout, with the English facing south. English Heritage notes that the ground there may have been too wet, and that the line may have crossed the ridge where the town now stands."
+  ],
+  [
+   "disputed",
+   "How many fought",
+   "Estimates run from 7,000 to 12,000 for William and from 5,000 to 13,000 for Harold."
+  ],
+  [
+   "guess",
+   "Size of each unit",
+   "Only the overall shares of Norman foot, horse and archers rest on evidence."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life and smoothed. The abbey, the ponds and the railway have all changed the ground. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Clock times",
+   "Only the start, about 9 in the morning, and the end at dusk are recorded."
+  ],
+  [
+   "disputed",
+   "The king's death",
+   "The sources do not agree on how Harold died."
+  ]
+ ],
+ "sources": [
+  [
+   "Battle of Hastings, Wikipedia",
+   "Numbers, order of battle and course, citing Lawson, Gravett, Marren, Bennett and Huscroft",
+   "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  ],
+  [
+   "Historic England, Registered Battlefield report: Hastings 1066",
+   "Ground, English frontage and the Malfosse",
+   "https://historicengland.org.uk/content/docs/listing/battlefields/hastings"
+  ],
+  [
+   "English Heritage, Where did the Battle of Hastings happen?",
+   "The arguments over the site",
+   "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/battle-of-hastings-location"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation. Includes data from the UK Environment Agency (LIDAR composite, Open Government Licence), Copernicus EU-DEM, and SRTM courtesy of the U.S. Geological Survey",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

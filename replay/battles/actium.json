@@ -1,0 +1,2083 @@
+{
+ "id": "actium",
+ "title": "Actium, 31 BC",
+ "summary": "Agrippa's fleet hemmed in Antony, who broke out with Cleopatra and left his army behind.",
+ "date": "2 September 31 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The mouth of the Ambracian Gulf, western Greece",
+  "text": "Open sea outside the narrow strait between Actium and today's Preveza.",
+  "note": "The strait is certain. How far out the lines lay is an estimate.",
+  "at": [
+   38.93,
+   20.702
+  ],
+  "label": "Actium",
+  "views": [
+   [
+    "Region",
+    38.93,
+    20.702,
+    2.4
+   ],
+   [
+    "Battlefield",
+    38.93,
+    20.702,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/actium-region.jpg",
+    "x": 0.547760009765625,
+    "y": 0.373321533203125,
+    "w": 0.019439697265625,
+    "h": 0.017852783203125
+   },
+   {
+    "file": "maps/actium-field.jpg",
+    "x": 0.5569782257080078,
+    "y": 0.3820381164550781,
+    "w": 0.0010538101196289062,
+    "h": 0.0007810592651367188
+   }
+  ],
+  "places": [
+   [
+    "Patrae",
+    38.246,
+    21.735,
+    "city",
+    1,
+    "Antony's winter quarters"
+   ],
+   [
+    "Corcyra",
+    39.624,
+    19.922,
+    "city",
+    1,
+    "Held by Octavian's side"
+   ],
+   [
+    "Nicopolis",
+    39.012,
+    20.733,
+    "city",
+    1,
+    "City founded by Octavian after the victory"
+   ]
+  ]
+ },
+ "terrain": "battles/actium-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Octavian",
+   "short": "Octavian",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Octavian",
+     "",
+     ""
+    ],
+    [
+     "Marcus Agrippa",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Antony and Cleopatra",
+   "short": "Antony and Cleopatra",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Mark Antony",
+     "",
+     ""
+    ],
+    [
+     "Cleopatra",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "250 to 400 ships",
+    "250 to 500 ships"
+   ],
+   [
+    "Losses",
+    "About 2,500 killed",
+    "About 5,000 killed, 200 or more ships lost"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 260 and 290."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 1792,
+   "hills": 4
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 28,
+   "title": "Antony comes out",
+   "text": "Antony has been shut inside the gulf for months and his men are short of food. His big galleys row out through the strait. Octavian's lighter ships wait in a long line at sea.",
+   "sure": [
+    [
+     "attested",
+     "Antony's fleet left the gulf in the morning."
+    ],
+    [
+     "disputed",
+     "Antony had perhaps 140 to 230 warships besides Cleopatra's; older totals reach 500."
+    ]
+   ],
+   "camera": {
+    "r": -35,
+    "f": 1025,
+    "dist": 2151,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "12:00",
+   "play": 18,
+   "title": "Hours of waiting",
+   "text": "Around noon the fleets face each other. Octavian stays out of range, because Antony's heavy ships are safest near the shore. Agrippa commands on the left, against Antony himself.",
+   "sure": [
+    [
+     "attested",
+     "The pause at noon and who faced whom."
+    ]
+   ],
+   "camera": {
+    "r": -1050,
+    "f": -812,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "14:00",
+   "play": 21,
+   "title": "Ramming and boarding",
+   "text": "Antony's left moves first, and Agrippa stretches his line to get round Antony's right. Small ships swarm round the big ones. Neither side is winning.",
+   "sure": [
+    [
+     "attested",
+     "The fighting was undecided through the afternoon."
+    ],
+    [
+     "approximate",
+     "The stretching of the lines to the north."
+    ]
+   ],
+   "camera": {
+    "r": -1226,
+    "f": 235,
+    "dist": 741,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 49,
+   "title": "Cleopatra sails through",
+   "text": "A gap opens in the middle. Cleopatra's squadron, waiting behind with the treasure on board, hoists its sails and runs through to the open sea.",
+   "sure": [
+    [
+     "attested",
+     "Her squadron sailed through the fight to open water."
+    ],
+    [
+     "disputed",
+     "Ancient writers call it panic. Many historians think a breakout was the plan from the start."
+    ]
+   ],
+   "camera": {
+    "r": -1150,
+    "f": 359,
+    "dist": 709,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "play": 28,
+   "title": "Antony follows",
+   "text": "Antony changes to a faster ship and goes after her with the few that can get away. The rest of his fleet fights on without him.",
+   "sure": [
+    [
+     "attested",
+     "Antony left to follow Cleopatra."
+    ]
+   ],
+   "camera": {
+    "r": -1000,
+    "f": 423,
+    "dist": 709,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "19:00",
+   "play": 24,
+   "title": "Fire on the water",
+   "text": "The fighting lasts into the night. The ships left behind are burned, sunk or give up. Within a year Antony and Cleopatra are dead, and Octavian rules alone.",
+   "sure": [
+    [
+     "attested",
+     "Fighting after nightfall and the capture or burning of the rest."
+    ],
+    [
+     "approximate",
+     "About 250 ships lost in some accounts."
+    ]
+   ],
+   "camera": {
+    "r": -824,
+    "f": 718,
+    "dist": 741,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "o_l",
+   "side": "a",
+   "kind": "ship",
+   "label": "Agrippa's wing",
+   "men": 100,
+   "led": "Octavian, Marcus Agrippa",
+   "about": "The left of the line, under the best admiral of the age.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1050.0,
+     -1150.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1050.0,
+     -1150.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     -1050.0,
+     -1150.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -1050.0,
+     -700.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1050.0,
+     -700.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -1050.0,
+     -700.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     -1250.0,
+     150.0,
+     10.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "14:00",
+     -1250.0,
+     150.0,
+     10.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:03",
+     -1250.0,
+     150.0,
+     10.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:48",
+     -1150.0,
+     250.0,
+     20.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9717,
+     0.25
+    ],
+    [
+     "15:00",
+     -1150.0,
+     250.0,
+     20.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:03",
+     -1150.0,
+     250.0,
+     20.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:48",
+     -1000.0,
+     300.0,
+     30.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9594,
+     0.25
+    ],
+    [
+     "16:00",
+     -1000.0,
+     300.0,
+     30.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "16:09",
+     -1000.0,
+     300.0,
+     30.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "18:24",
+     -800.0,
+     600.0,
+     30.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9471,
+     0.25
+    ],
+    [
+     "19:00",
+     -800.0,
+     600.0,
+     30.0,
+     1050.0,
+     150.0,
+     0,
+     0,
+     0.9385,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "o_c",
+   "side": "a",
+   "kind": "ship",
+   "label": "Centre",
+   "men": 80,
+   "led": "Octavian, Marcus Agrippa",
+   "about": "Under Lucius Arruntius.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     0.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     0.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     0.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     -100.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "14:00",
+     -100.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:03",
+     -100.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:48",
+     -120.0,
+     150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9717,
+     0.25
+    ],
+    [
+     "15:00",
+     -120.0,
+     150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:03",
+     -120.0,
+     150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:48",
+     -50.0,
+     250.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9594,
+     0.25
+    ],
+    [
+     "16:00",
+     -50.0,
+     250.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "16:09",
+     -50.0,
+     250.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "18:24",
+     0.0,
+     600.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9471,
+     0.25
+    ],
+    [
+     "19:00",
+     0.0,
+     600.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9385,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "o_r",
+   "side": "a",
+   "kind": "ship",
+   "label": "Octavian's wing",
+   "men": 80,
+   "led": "Octavian, Marcus Agrippa",
+   "about": "The right, under Marcus Lurius. Octavian was on board a small ship.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trireme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     950.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     950.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     950.0,
+     -1150.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     950.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     950.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     950.0,
+     -700.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     900.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "14:00",
+     900.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:03",
+     900.0,
+     100.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9754,
+     0.25
+    ],
+    [
+     "14:48",
+     850.0,
+     200.0,
+     -10.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9717,
+     0.25
+    ],
+    [
+     "15:00",
+     850.0,
+     200.0,
+     -10.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:03",
+     850.0,
+     200.0,
+     -10.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9631,
+     0.25
+    ],
+    [
+     "15:48",
+     800.0,
+     300.0,
+     -15.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9594,
+     0.25
+    ],
+    [
+     "16:00",
+     800.0,
+     300.0,
+     -15.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "16:09",
+     800.0,
+     300.0,
+     -15.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "18:24",
+     650.0,
+     550.0,
+     -20.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9471,
+     0.25
+    ],
+    [
+     "19:00",
+     650.0,
+     550.0,
+     -20.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     0.9385,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "a_r",
+   "side": "b",
+   "kind": "ship",
+   "label": "Antony's right",
+   "men": 80,
+   "led": "Mark Antony, Cleopatra",
+   "about": "Led by Antony himself, with Poplicola.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -300.0,
+     1700.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -300.0,
+     1700.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -950.0,
+     900.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -950.0,
+     900.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     -950.0,
+     900.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -950.0,
+     750.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -950.0,
+     750.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -950.0,
+     750.0,
+     180.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     -1200.0,
+     330.0,
+     190.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.9859,
+     0.25
+    ],
+    [
+     "14:00",
+     -1200.0,
+     330.0,
+     190.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:03",
+     -1200.0,
+     330.0,
+     190.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:48",
+     -1150.0,
+     480.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "15:00",
+     -1150.0,
+     480.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:03",
+     -1150.0,
+     480.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:48",
+     -1000.0,
+     560.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.7889,
+     0.25
+    ],
+    [
+     "16:00",
+     -1000.0,
+     560.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "16:09",
+     -1000.0,
+     560.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "18:24",
+     -850.0,
+     850.0,
+     190.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "19:00",
+     -850.0,
+     850.0,
+     190.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.1087,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "a_c",
+   "side": "b",
+   "kind": "ship",
+   "label": "Antony's centre",
+   "men": 75,
+   "led": "Mark Antony, Cleopatra",
+   "about": "Under Marcus Octavius and Marcus Insteius.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -100.0,
+     2150.0,
+     180.0,
+     280.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -100.0,
+     2150.0,
+     180.0,
+     280.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -50.0,
+     900.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -50.0,
+     900.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     -50.0,
+     900.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -50.0,
+     750.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -50.0,
+     750.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -50.0,
+     750.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     -120.0,
+     330.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.9859,
+     0.25
+    ],
+    [
+     "14:00",
+     -120.0,
+     330.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:03",
+     -120.0,
+     330.0,
+     180.0,
+     620.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:48",
+     -250.0,
+     450.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "15:00",
+     -250.0,
+     450.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:03",
+     -250.0,
+     450.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:48",
+     -200.0,
+     560.0,
+     180.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     0.7889,
+     0.25
+    ],
+    [
+     "16:00",
+     -200.0,
+     560.0,
+     180.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "16:09",
+     -200.0,
+     560.0,
+     180.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "18:24",
+     -100.0,
+     900.0,
+     180.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "19:00",
+     -100.0,
+     900.0,
+     180.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     0.1087,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "a_l",
+   "side": "b",
+   "kind": "ship",
+   "label": "Antony's left",
+   "men": 75,
+   "led": "Mark Antony, Cleopatra",
+   "about": "Under Gaius Sosius.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ],
+    [
+     "18:16",
+     "18:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     250.0,
+     1650.0,
+     180.0,
+     280.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     250.0,
+     1650.0,
+     180.0,
+     280.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     850.0,
+     900.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     850.0,
+     900.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     850.0,
+     900.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     850.0,
+     750.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     850.0,
+     750.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     850.0,
+     750.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     850.0,
+     320.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.9859,
+     0.25
+    ],
+    [
+     "14:00",
+     850.0,
+     320.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:03",
+     850.0,
+     320.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "14:48",
+     900.0,
+     450.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "15:00",
+     900.0,
+     450.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:03",
+     900.0,
+     450.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.8593,
+     0.25
+    ],
+    [
+     "15:48",
+     800.0,
+     560.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.7889,
+     0.25
+    ],
+    [
+     "16:00",
+     800.0,
+     560.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "16:09",
+     800.0,
+     560.0,
+     180.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.6247,
+     0.25
+    ],
+    [
+     "18:24",
+     600.0,
+     900.0,
+     160.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "19:00",
+     600.0,
+     900.0,
+     160.0,
+     640.0,
+     150.0,
+     0,
+     0,
+     0.1087,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "a_k",
+   "side": "b",
+   "kind": "ship",
+   "label": "Cleopatra's squadron",
+   "men": 60,
+   "led": "Mark Antony, Cleopatra",
+   "about": "Sixty ships with the queen and the war chest on board.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -50.0,
+     2500.0,
+     180.0,
+     240.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -50.0,
+     2500.0,
+     180.0,
+     240.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     50.0,
+     1450.0,
+     180.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     50.0,
+     1450.0,
+     180.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     50.0,
+     1450.0,
+     180.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     50.0,
+     1450.0,
+     180.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:03",
+     50.0,
+     1450.0,
+     180.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:00",
+     1100.0,
+     -1000.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:03",
+     1100.0,
+     -1000.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:48",
+     1900.0,
+     -2000.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     1900.0,
+     -2000.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:09",
+     1900.0,
+     -2000.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:24",
+     2600.0,
+     -2800.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:00",
+     2600.0,
+     -2800.0,
+     140.0,
+     240.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Octavian's camp",
+   "kind": "camp",
+   "r": -3336.0,
+   "f": 1429.0,
+   "note": "His army under Taurus watched from the shore. Position approximate."
+  },
+  {
+   "name": "Antony's camp",
+   "kind": "camp",
+   "r": -278.0,
+   "f": 2728.0,
+   "note": "On the Actium side."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Actium, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Actium"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

@@ -1,0 +1,36 @@
+at 36.290 -6.260
+bearing 90
+scale 1.5
+exag 1
+sea
+cover sea
+level detailed
+where Off Cape Trafalgar, south-west Spain :: Open sea about 20 km from the coast between Cádiz and the Strait of Gibraltar. The wind was light and a long swell was rolling in from the Atlantic. :: The fleets drifted during the day. This spot is approximate.
+city Cádiz 36.527 -6.288 The harbour the French and Spanish fleet had left
+city Cape Trafalgar 36.183 -6.034 The headland that gave the battle its name
+city Gibraltar 36.140 -5.353 British base
+view 1 -100,-900,2600,-35,24
+view 2 700,-50,1100,35,20
+view 3 -250,0,1000,-40,18
+view 4 -200,20,760,30,20
+view 5 -900,-350,1500,150,22
+view 6 200,-100,2300,-30,28
+side a #b8232f
+side b #1668a8
+phase 60 11:00 Two columns :: Villeneuve's fleet has turned back towards Cádiz and lies in a long, uneven line. Nelson does not form a line beside it, as was usual. He sails straight at it in two columns, his own and Collingwood's, at walking pace in a very light wind. :: attested=The two columns, the turn back at 8 o'clock and the light wind. ; approximate=The exact order of the ships during the approach.
+phase 45 Collingwood goes in :: Nelson has signalled that England expects every man to do his duty. At noon the first shots are fired at the Royal Sovereign. She breaks the line behind the Santa Ana, far ahead of the ships that follow her. :: attested=The signal, the first shots at about noon and the break astern of the Santa Ana.
+phase 60 Victory breaks the line :: Nelson's Victory takes fire for a long time without answering. At about 12:45 she passes behind the French flagship Bucentaure and fires through her stern, then locks together with the Redoutable. :: attested=The gap between Bucentaure and Redoutable, at about 12:45.
+phase 75 Nelson is shot :: At about half past one a marksman in the Redoutable's rigging hits Nelson on his own deck. The British crews fire faster, and one ship after another gives up in the middle of the line. :: attested=Nelson was hit about three hours before his death at 4:30. ; approximate=The clock times. British ships' logs differ.
+phase 75 The front of the line turns too late :: Dumanoir's ships at the head of the line have sailed on, almost untouched. Now they turn back, fire from a distance, and most of them leave again. :: attested=The late turn and the retreat of most of these ships.
+phase 75 Victory and storm :: Nelson dies at 4:30, knowing that he has won. The Achille burns and blows up. That night a storm begins, and most of the captured ships are lost in it. :: attested=Nelson's death at 4:30, the end of the Achille and the storm. ; disputed=How many ships were taken on the day. Lists give 17 to 20.
+unit w_col a ship 12 sail -300,-2300,0,120,1300 Nelson's column :: Led by the Victory, with the Temeraire and Neptune close behind. The Africa, which joined from the north, is counted here.
+-300,-650 @0-1 | -300,-330 @0-1 | !-330,70,0,420,700 @0-0.7 | !-280,90,0,800,300 | !-380,60,-20,900,260 | -250,-150,0,1000,300
+unit l_col a ship 15 sail 560,-1750,10,120,1400 Collingwood's column :: Led by the Royal Sovereign, with the Belleisle second.
+560,-90,0 @0-1 | !700,70,0,700,700 @0-0.7 | !950,90,0,1200,350 | !950,90,0,1300,260 | !930,70,0,1300,260 | 850,-100,0,1300,300
+unit c_van b ship 10 sail -1500,60,-88,110,950 Dumanoir's ships :: The head of the line. They were too far forward to help quickly.
+-1600,60 | -1750,60 | -1900,60 | -2000,40 | !-1000,-450,100,200,800 *0.7 | -300,-2300,115
+unit c_cen b ship 8 sail -480,20,-85,110,800 Villeneuve's centre :: The flagship Bucentaure, the four-decked Santísima Trinidad, the Redoutable and others.
+. | . | !-500,20,-85,160,800 | !. *0.75 | !-470,30,-85,200,800 *0.5 | *0.5
+unit c_rear b ship 15 sail 420,20,-95,110,1500 Gravina's and Alava's ships :: The rear of the line, with the Santa Ana at its head and Gravina's flagship Príncipe de Asturias near the end.
+. | !. | !420,20,-95,180,1500 *0.87 | !. *0.6 | !. *0.33 | ~700,900,20,400,700 *0.27
+doubt approximate What dropping out means :: Most ships that disappear here were captured, not sunk. Only the Achille blew up. The four ships that make the total 22 were taken two weeks later, on 4 November, and are not taken off here.

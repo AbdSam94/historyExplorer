@@ -1,0 +1,69 @@
+at 36.600 43.452
+bearing 90
+scale 1
+exag 2
+cover steppe
+level detailed
+where Near Mosul, northern Iraq :: The plain by the mound of Tell Gomel, about 35 km north-east of modern Mosul. Darius chose open, level ground for his chariots and cavalry and had it smoothed. :: The site is debated. This replay uses the plain beside Tell Gomel, which a 2021 study of what each army could see supports. Older books often put the battle near Karamlesh, further south.
+city Arbela 36.191 44.009 Modern Erbil. Darius fled this way
+city Karamlesh 36.305 43.410 Another proposed site, preferred by Aurel Stein
+city Nineveh 36.360 43.153 The old Assyrian capital, by modern Mosul
+place hill -300 2600 Tell Gomel :: A mound beside the plain. Its name may preserve the name Gaugamela.
+place camp 200 -2700 Alexander's camp :: Position guessed. Arrian says Alexander left his baggage behind a ditch and stockade.
+view 2 500,-500,1500,30,24
+view 3 900,-350,1100,-40,22
+view 4 500,330,950,40,22
+view 5 -850,-600,1200,-30,24
+view 6 -300,420,900,60,22
+side a #1668a8
+side b #b8232f
+phase 90 08:00 Two armies on the plain :: Alexander comes down from the hills and finds Darius drawn up across the plain, with scythed chariots in front. The Persian line is so long that it overlaps him at both ends, so he places a second line behind the first to guard his back. :: attested=The Persian order comes from a written battle plan captured afterwards (Arrian 3.11). ; disputed=Persian numbers. Arrian's million is not believed. The replay uses about 90,000.
+phase 40 Alexander slides to the right :: Instead of charging, Alexander marches at a slant to his right, towards the edge of the levelled ground. Darius has to stop him, and sends Bessus's horsemen round the Macedonian flank. :: attested=The move to the right and the reply by the Persian left (Arrian 3.13).
+phase 30 The chariots fail :: Darius sends in his scythed chariots. Javelin men cut down the drivers and horses, and the infantry opens gaps to let the rest run through. :: attested=The javelin men and the opened ranks (Arrian 3.13).
+phase 30 The charge at Darius :: So many Persian horsemen have ridden to the flank that a gap opens in the line. Alexander forms his Companions into a wedge and drives for Darius himself. :: attested=The gap and the wedge (Arrian 3.14). ; disputed=Arrian says Darius fled first. A Babylonian diary says his troops deserted him.
+phase 30 Trouble on the left :: Parmenion's wing is nearly surrounded by Mazaeus. In the middle, Persian and Indian horsemen burst through a gap in the phalanx, but ride on to the baggage instead of turning round. :: attested=The break-through and the attack on the baggage (Arrian 3.14).
+phase 40 Alexander turns back :: Alexander gives up the chase to help Parmenion and runs into the returning Persian horsemen. It is the fiercest cavalry fight of the day, and about 60 Companions die. The Thessalians drive off Mazaeus. :: attested=The cavalry fight and the 60 Companions (Arrian 3.15).
+phase 60 The empire falls :: The Persian army breaks up and runs. Darius escapes to the east and is murdered by Bessus the next year. Alexander is now master of Persia. :: disputed=The dead. Ancient figures for the Persians run from 40,000 to 300,000, and none is reliable.
+unit m_comp a horse 2100 companion 700,-900,0,420,70 Companion cavalry :: Alexander's heavy horsemen, on the right.
+. | 1050,-520,10 | 1080,-480 | !700,420,-35,260,130 *.97 | 500,900,-60 | !-350,420,-80,300,110 *.92 | 200,2300,5,400,200
+unit m_hyp a foot 3000 hypaspist 420,-900,0,220,60 Hypaspists :: Elite foot guards who linked the cavalry to the phalanx.
+. | 740,-560 | !. | !560,260,-15 *.99 | 520,420 | 500,500 | .
+unit m_phr a foot 8000 phalangite 70,-900,0,460,75 Phalanx, right brigades :: Pikemen with sarissas about 5 to 6 m long.
+. | 380,-600 | !. | !300,230,-5 *.99 | !300,330 *.985 | 300,420 | .
+unit m_phl a foot 4000 phalangite -290,-900,0,250,75 Phalanx, left brigades :: Under Simmias and Craterus. They were held up while the right pushed on.
+. | -30,-650 | !. *.995 | -60,-560 | !-80,-520 *.97 | !-60,-420 *.96 | -40,0
+unit m_thes a horse 2000 thessalian,greek-rider -560,-920,-5,280,60 Thessalian cavalry :: The best of Parmenion's horsemen, on the left.
+. | -380,-740,-12 | !. *.99 | !. *.96 | !-400,-780 *.93 | !-560,-300,-15 *.9 | -900,1200,0,400,150
+unit m_ally a horse 1400 greek-rider -800,-960,-20,200,60 Allied Greek cavalry :: The far left of the line.
+. | -640,-840,-35 | !. *.99 | !-620,-880,-50 *.95 | !-600,-920,-60 *.91 | !-760,-560,-20 *.88 | -1100,900,0
+unit m_sec a foot 14000 hoplite 50,-1250,0,900,70 Second line :: Greek allies and mercenaries, ready to face about if the army was surrounded.
+. | 300,-960 | . | . | !250,-900 *.995 | 250,-1000 | 300,-500,0
+unit m_lr a light 5000 peltast 850,-830,5,350,60 Agrianians, archers and javelin men :: Light troops in front of the Companions, who dealt with the chariots.
+. | 1050,-430 | !1000,-330 *.985 | 900,-250 | . | . | 700,300
+unit m_ll a light 3000 peltast -600,-1080,-20,350,60 Thracians :: Light infantry covering the left and the camp.
+. | -420,-920 | . | . | !-420,-960,-60 *.98 | . | .
+unit m_fl a horse 1500 greek-rider,prodromoi 1000,-980,20,220,60 Flank guard cavalry :: Menidas, Aretes and Ariston, sent in one after another against Bessus.
+. | !1500,-540,45 *.97 | !1520,-500 *.94 | !1500,-380 *.92 | 1500,0 | . | 1500,600,20
+unit m_vet a foot 3000 hoplite 1000,-1080,25,200,60 Veteran mercenaries :: Cleander's old soldiers on the right flank.
+. | 1330,-680,40 | !. *.99 | . | . | . | .
+unit p_bac b horse 9000 bactrian 1450,250,180,750,130 Bactrian and Scythian cavalry :: Bessus's wing, facing Alexander.
+. | !1720,-330,205,600,170 *.98 | !1700,-330,215 *.94 | !1720,-200,215 *.9 | ~1800,900 *.88 | ~1900,2200 | ~2000,3600 *.85
+unit p_left b foot 6000 persian-foot,persian-rider 900,280,180,350,130 Persians, Susians and Cadusians :: Mixed horse and foot between the wing and the centre.
+. | 1150,200 | 1250,120 | !1200,250 *.9 | ~1150,1100 *.8 | ~1200,2300 *.72 | ~1300,3500 *.68
+unit p_ch1 b chariot 200 scythed-chariot 700,60,180,900,30 Scythed chariots :: Two-wheeled chariots with blades, 200 in all.
+. | . | !750,-420,180 *.3 | ~900,-900 *.1 | *.05 | . | .
+unit p_dar b horse 1000 persian-guard 0,330,180,160,60 Darius and his kinsmen :: The king in his chariot, with his household horsemen.
+. | . | . | !. *.8 | ~-60,1900 @0-0.95 *.7 | ~-100,3300 | ~-100,4500
+unit p_imm b foot 10000 immortal 0,240,180,520,90 Apple-bearers and royal foot :: The king's foot guards, named for the golden apples on their spear butts.
+. | . | . | !30,260 *.88 | ~0,1000 *.7 | ~0,2200 *.6 | ~0,3400 *.55
+unit p_gre b foot 8000 hoplite 0,130,180,620,40 Greek mercenaries :: Hired Greek spearmen on both sides of the king, facing the phalanx.
+. | . | . | !20,150 *.88 | !-20,420 *.75 | ~0,1500 *.65 | ~50,2700 *.6
+unit p_brk b horse 1500 indian-rider,persian-rider -300,240,180,200,60 Persian and Indian horsemen who broke through :: They rode through the phalanx to the baggage.
+. | . | . | . | !-190,-1500,180 *.95 | !-250,60,0 @0.05-0.6 *.55 | ~-200,1700 *.45
+unit p_maz b horse 10000 persian-rider -1150,240,180,900,140 Mazaeus's cavalry :: Syrians, Medes, Parthians, Armenians and Cappadocians on the Persian right.
+. | -1000,0 | !-850,-500,165 *.98 | !-880,-640,150 *.95 | !-840,-720,140,800,170 *.9 | ~-1050,500 *.8 | ~-1200,2300 *.75
+unit p_levy b foot 44000 persian-foot 0,700,180,2600,260 Levies from the provinces :: Infantry from across the empire, drawn up deep behind the front.
+. | . | . | . | ~0,1500 *.92 | ~100,2700 *.8 | ~150,4000 *.7
+doubt disputed Which field it was :: Tell Gomel, Karamlesh and several other mounds have been proposed. Nothing found so far settles it.
+source Arrian, Anabasis 3.7 to 3.16 :: The main ancient account :: https://iranchamber.com/history/achaemenids/arrian_battle_of_gaugamela.php
+source The Battle of Gaugamela and the question of visibility on the battlefield, Iraq 83 (2021) :: The case for Tell Gomel. Only the abstract could be read :: https://www.cambridge.org/core/journals/iraq/article/battle-of-gaugamela-and-the-question-of-visibility-on-the-battlefield/F32530FFEA360D4CE959361638C7CFC2

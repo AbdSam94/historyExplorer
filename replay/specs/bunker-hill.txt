@@ -1,0 +1,52 @@
+at 42.3765 -71.0607
+bearing 300
+scale 0.4
+exag 1.2
+cover fields
+dead 1054 450
+level outline
+where Charlestown, now part of Boston :: A small green peninsula north of Boston, with two hills and water on three sides. :: The bays around it have been filled in. The old shoreline is redrawn by hand. The monument stands on Breed's Hill.
+city Boston 42.360 -71.058 Held by the British and surrounded by the colonists
+city Philadelphia 39.950 -75.150 Congress was meeting here
+flood -5600,-5600 5600,-5600 5600,5600 -5600,5600
+island 542,4895 919,3688 1380,2055 1360,144 1135,-1410 773,-2450 -68,-2105 -1166,-1314 -1577,-602 -1267,527 -595,1864 -43,3964 -334,4745 -1000,5600 400,5600
+island -1596,-1681 -1031,-2660 -2767,-4375 -5276,-5586 -5600,-5500 -5600,-2200 -4136,-893 -2488,-1247
+place town -942 -591 Charlestown :: Set on fire during the battle.
+place hill 390 1602 Bunker Hill :: The higher hill that gave the battle its name.
+wall 9 -150,-130 170,-130 170,190 -150,190 -150,-130 Redoubt :: An earth fort about 40 m wide on Breed's Hill, dug in one night. Drawn larger than life.
+wall 5 170,-60 480,30 Breastwork :: A bank of earth beside the fort.
+wall 4 560,330 900,330 1330,360 Rail fence :: A fence stuffed with hay, down to the beach.
+place water 1700 -1500 Mystic River :: 
+view 1 200,-600,3000,-35,32
+side a #b8322c
+side b #1668a8
+phase 180 11:00 A fort that was not there yesterday :: At sunrise the British in Boston see a new earth fort on the hill across the water. Colonists have dug all night. General Howe is sent over with his best troops. :: attested=The night's work and the first shots from a ship at about four in the morning.
+phase 60 Lunch on the beach :: Howe lands at the eastern point, sees more men on the hill than expected and waits for help. Colonel Stark's men close the gap down to the beach with a fence and some stones. :: attested=The wait for reinforcements and Stark's stone wall at the river.
+phase 40 The first attack :: The redcoats climb in long lines through high grass and over fences. The Americans wait until they are very close. Whole ranks fall. On the beach the light infantry is stopped cold. :: attested=The first attack was beaten off, on the beach as well. ; disputed=The famous order about the whites of their eyes.
+phase 40 The second attack :: Howe tries again over the bodies of the first line. Charlestown burns. The attack breaks a second time. :: attested=The second failure and the fire in Charlestown.
+phase 40 Out of powder :: The third time the Americans have almost no powder left. The British get into the fort with the bayonet. Doctor Joseph Warren is among the last to leave and is killed. :: attested=The third attack, the missing powder and Warren's death.
+phase 60 "A few more such victories" :: The Americans escape over the narrow neck. The British have the hill but have lost more than a thousand men. Nobody calls the colonists a mob again. :: attested=226 British dead and 828 wounded.
+unit k_l a foot 350 redcoat 1200,-1700,20,120,250 Light infantry :: Sent along the narrow beach in a column.
+1180,-1150 | 1290,-500,5,60,300 | !1280,230 *0.72 | !1180,-150,0,250,40 *0.7 | !1100,150 *0.66 | 900,800
+unit k_g a foot 700 redcoat 700,-2100,0,350,80 Grenadiers and 52nd :: Howe led this wing himself.
+800,-1250 | . | !820,150,0,500,30 *0.75 | !800,-250 *0.7 @0-0.2 | !450,-60,-10,350,40 *0.52 | 500,900,0
+unit k_p a foot 950 redcoat 200,-2100,0,450,80 Pigot's wing :: He attacked the fort from the front.
+100,-1150 | . | !50,-280,0,500,40 *0.84 | !0,-450 *0.82 | !20,-60 *0.72 | 0,700
+unit k_m a foot 650 redcoat -300,-1950,0,300,80 Marines and 47th :: Major Pitcairn was killed at their head.
+-450,-1050 | . | !-330,-300,10 *0.95 | !-280,-200 *0.8 | !-180,30,20 *0.65 | -200,700,0
+unit k_r a foot 400 redcoat 300,-3400,0,300,80 Reserves with Clinton :: He crossed over when he saw that things went badly.
+- | - | - | 200,-1700 | !-200,-250 | 100,700
+unit k_a a gun 12 field-gun 300,-2000,0,400,20 British guns :: Some of them had been sent the wrong size of shot.
+250,-1300 | !. | !. | !500,-600 | !600,-150 | .
+unit k_s a ship 5 frigate -1900,-1500,20,500,150 Warships :: They fired at the hill and at Charlestown.
+!. | !. | !. | !. | !. | .
+unit u_f b foot 500 militia,continental 10,120,180,270,150 Prescott's men in the fort :: Farmers from Massachusetts, tired from digging.
+!. *0.99 | . | !. *0.97 | !. *0.94 | !*0.62 | ~300,2300,0,150,400 *0.6
+unit u_b b foot 400 militia 330,60,190,280,40 Men at the breastwork :: 
+. | . | !. *0.97 | !. *0.95 | !~400,600 *0.8 | ~380,2800,0,120,300 *0.77
+unit u_k b foot 450 militia 730,370,180,320,30 Knowlton's men at the fence :: From Connecticut.
+. | . | !. *0.97 | !. *0.95 | !700,700 *0.92 | 420,3300,0,120,300
+unit u_s b foot 550 militia 1500,3500,200,200,200 Stark's men :: From New Hampshire. They were good shots.
+. | 1110,390,180,380,30 | !. *0.97 | !. *0.94 | !1050,800 *0.92 | 430,3700,0,120,300
+unit u_p b foot 600 militia 390,1650,180,400,80 Putnam's men on Bunker Hill :: He could not get many of them to go forward.
+. | . | . | . | !350,1300 *0.97 | 450,4200,0,150,300

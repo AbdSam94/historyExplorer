@@ -1,0 +1,1987 @@
+{
+ "id": "leuctra",
+ "title": "Leuctra, 371 BC",
+ "summary": "Epaminondas massed his left wing very deep and crushed the Spartan elite.",
+ "date": "6 July 371 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Near Thespiae, Boeotia, central Greece",
+  "text": "A small plain between low ridges, south-west of Thebes. The Theban victory monument still stands on the field.",
+  "note": "The plain is known. The direction of the lines is a common modern view: Thebans to the north, Spartans to the south.",
+  "at": [
+   38.2647,
+   23.1743
+  ],
+  "label": "Leuctra",
+  "views": [
+   [
+    "Region",
+    38.2647,
+    23.1743,
+    2.4
+   ],
+   [
+    "Battlefield",
+    38.2647,
+    23.1743,
+    68.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/leuctra-region.jpg",
+    "x": 0.55462646484375,
+    "y": 0.375762939453125,
+    "w": 0.019439697265625,
+    "h": 0.0177001953125
+   },
+   {
+    "file": "maps/leuctra-field.jpg",
+    "x": 0.5641639232635498,
+    "y": 0.38463902473449707,
+    "w": 0.0004177093505859375,
+    "h": 0.0003094673156738281
+   }
+  ],
+  "places": [
+   [
+    "Thebes",
+    38.32,
+    23.317,
+    "city",
+    1,
+    "Home of Epaminondas"
+   ],
+   [
+    "Sparta",
+    37.074,
+    22.43,
+    "city",
+    1,
+    "Unbeaten in open battle for generations"
+   ]
+  ]
+ },
+ "terrain": "battles/leuctra-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 0.8,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.8 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 185.0
+ },
+ "figure": {
+  "men": 5,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Thebes",
+   "short": "Thebes",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Epaminondas",
+     "",
+     ""
+    ],
+    [
+     "Pelopidas",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Sparta and allies",
+   "short": "Sparta and allies",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Cleombrotus I",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 7,700",
+    "About 11,000"
+   ],
+   [
+    "Losses",
+    "47 to 300 killed",
+    "1,000 to 4,000 or more"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,800 and 11,800."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 1260,
+   "hills": 249
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "play": 20,
+   "title": "Two lines, one strange",
+   "text": "King Cleombrotus of Sparta has marched into Boeotia. The best troops always stand on the right, so his Spartans do too. Epaminondas puts his best men on his left, straight across from them, fifty shields deep.",
+   "sure": [
+    [
+     "attested",
+     "The Theban column, about 50 deep, on the left."
+    ],
+    [
+     "disputed",
+     "Whether this was a grand plan or a way round being outnumbered."
+    ]
+   ],
+   "camera": {
+    "r": -40,
+    "f": 193,
+    "dist": 1232,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "12:25",
+   "play": 16,
+   "title": "The horsemen clash",
+   "text": "The battle opens with cavalry. The Thebans are better riders. The Spartan horsemen are beaten and gallop back into their own infantry.",
+   "sure": [
+    [
+     "disputed",
+     "The cavalry fight is told by Xenophon only."
+    ]
+   ],
+   "camera": {
+    "r": -271,
+    "f": 600,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:25",
+   "end": "12:55",
+   "play": 18,
+   "title": "The column hits the Spartans",
+   "text": "While the other Boeotians hang back at a slant, the Theban column drives into the Spartan right. Pelopidas runs ahead with the 300 men of the Sacred Band.",
+   "sure": [
+    [
+     "attested",
+     "The deep column with the Sacred Band in front."
+    ],
+    [
+     "disputed",
+     "The exact place of the Sacred Band."
+    ]
+   ],
+   "camera": {
+    "r": -381,
+    "f": 595,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:55",
+   "end": "13:30",
+   "play": 18,
+   "title": "Death of a king",
+   "text": "Cleombrotus falls, badly wounded. His men fight hard enough to carry him out. Then the weight of fifty ranks pushes the Spartans back, step by step, to their camp.",
+   "sure": [
+    [
+     "attested",
+     "The king's death and the pushing back of the right wing."
+    ]
+   ],
+   "camera": {
+    "r": -361,
+    "f": 837,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "14:10",
+   "play": 22,
+   "title": "The allies go home",
+   "text": "The allies of Sparta on the left have hardly fought. When they see the right give way, they leave. Some 400 of the 700 full Spartan citizens there are dead. Sparta never recovers.",
+   "sure": [
+    [
+     "attested",
+     "Almost 1,000 Lacedaemonian dead, 400 of them full citizens (Xenophon)."
+    ]
+   ],
+   "camera": {
+    "r": -172,
+    "f": 1293,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "t_col",
+   "side": "a",
+   "kind": "foot",
+   "label": "Theban column",
+   "men": 4000,
+   "led": "Epaminondas, Pelopidas",
+   "about": "The main weight of the army, about 50 ranks deep.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "theban",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:42",
+     "12:54",
+     "front"
+    ],
+    [
+     "13:21",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -480.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -480.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     -480.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:26",
+     -480.0,
+     0.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:43",
+     -400.0,
+     560.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9934,
+     0.25
+    ],
+    [
+     "12:55",
+     -400.0,
+     560.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.978,
+     0.25
+    ],
+    [
+     "12:57",
+     -400.0,
+     560.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.978,
+     0.25
+    ],
+    [
+     "13:23",
+     -380.0,
+     850.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9692,
+     0.25
+    ],
+    [
+     "13:30",
+     -380.0,
+     850.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9488,
+     0.25
+    ],
+    [
+     "13:32",
+     -380.0,
+     850.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9488,
+     0.25
+    ],
+    [
+     "14:02",
+     -300.0,
+     1250.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9477,
+     0.05
+    ],
+    [
+     "14:10",
+     -300.0,
+     1250.0,
+     0.0,
+     100.0,
+     100.0,
+     0,
+     0,
+     0.9415,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_sb",
+   "side": "a",
+   "kind": "foot",
+   "label": "Sacred Band",
+   "men": 300,
+   "led": "Epaminondas, Pelopidas",
+   "about": "300 picked men led by Pelopidas.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sacred-band",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:39",
+     "12:54",
+     "front"
+    ],
+    [
+     "13:21",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -480.0,
+     60.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -480.0,
+     60.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     -480.0,
+     60.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:40",
+     -400.0,
+     600.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.9868,
+     0.25
+    ],
+    [
+     "12:55",
+     -400.0,
+     600.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.9561,
+     0.25
+    ],
+    [
+     "12:57",
+     -400.0,
+     600.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.9561,
+     0.25
+    ],
+    [
+     "13:23",
+     -380.0,
+     890.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.9341,
+     0.25
+    ],
+    [
+     "13:30",
+     -380.0,
+     890.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.8829,
+     0.25
+    ],
+    [
+     "13:32",
+     -380.0,
+     890.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.8829,
+     0.25
+    ],
+    [
+     "14:02",
+     -300.0,
+     1290.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.8807,
+     0.05
+    ],
+    [
+     "14:10",
+     -300.0,
+     1290.0,
+     0.0,
+     60.0,
+     14.0,
+     0,
+     0,
+     0.8683,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_ce",
+   "side": "a",
+   "kind": "foot",
+   "label": "Boeotian centre",
+   "men": 1500,
+   "led": "Epaminondas, Pelopidas",
+   "about": "Men of the smaller towns, held back on purpose.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "theban",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "11:00",
+     0.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     0.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:26",
+     0.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:49",
+     100.0,
+     60.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     100.0,
+     60.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:57",
+     100.0,
+     60.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:23",
+     120.0,
+     420.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     0.9989,
+     0.05
+    ],
+    [
+     "13:30",
+     120.0,
+     420.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     0.9927,
+     0.05
+    ],
+    [
+     "13:32",
+     120.0,
+     420.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     0.9927,
+     0.05
+    ],
+    [
+     "14:02",
+     100.0,
+     800.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     0.9927,
+     0.05
+    ],
+    [
+     "14:10",
+     100.0,
+     800.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     0.9927,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_rt",
+   "side": "a",
+   "kind": "foot",
+   "label": "Boeotian right",
+   "men": 1500,
+   "led": "Epaminondas, Pelopidas",
+   "about": "Furthest back, so the enemy left had nobody to fight.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "theban",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "11:00",
+     330.0,
+     -260.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     330.0,
+     -260.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     330.0,
+     -260.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:26",
+     330.0,
+     -260.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:49",
+     380.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     380.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:57",
+     380.0,
+     -120.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:23",
+     400.0,
+     100.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     400.0,
+     100.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:32",
+     400.0,
+     100.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:02",
+     380.0,
+     500.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     380.0,
+     500.0,
+     0.0,
+     240.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_cv",
+   "side": "a",
+   "kind": "horse",
+   "label": "Boeotian cavalry",
+   "men": 700,
+   "led": "Epaminondas, Pelopidas",
+   "about": "Trained in years of war with their neighbours.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "greek-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:19",
+     "12:24",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -250.0,
+     150.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -250.0,
+     150.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:01",
+     -250.0,
+     150.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:20",
+     -200.0,
+     480.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9956,
+     0.25
+    ],
+    [
+     "12:25",
+     -200.0,
+     480.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9854,
+     0.25
+    ],
+    [
+     "12:26",
+     -200.0,
+     480.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9854,
+     0.25
+    ],
+    [
+     "12:49",
+     -650.0,
+     500.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9854,
+     0.05
+    ],
+    [
+     "12:55",
+     -650.0,
+     500.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9854,
+     0.05
+    ],
+    [
+     "12:57",
+     -650.0,
+     500.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9854,
+     0.05
+    ],
+    [
+     "13:23",
+     -700.0,
+     750.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.9843,
+     0.05
+    ],
+    [
+     "13:30",
+     -700.0,
+     750.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.978,
+     0.05
+    ],
+    [
+     "13:32",
+     -700.0,
+     750.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.978,
+     0.05
+    ],
+    [
+     "14:02",
+     -600.0,
+     1300.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.978,
+     0.05
+    ],
+    [
+     "14:10",
+     -600.0,
+     1300.0,
+     0.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.978,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_lt",
+   "side": "a",
+   "kind": "light",
+   "label": "Light troops",
+   "men": 800,
+   "led": "Epaminondas, Pelopidas",
+   "about": "Javelin men and camp servants.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "light-greek",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "11:00",
+     300.0,
+     -420.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:00",
+     300.0,
+     -420.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:25",
+     300.0,
+     -420.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:55",
+     300.0,
+     -420.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:57",
+     300.0,
+     -420.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:23",
+     350.0,
+     -100.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "13:30",
+     350.0,
+     -100.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:32",
+     350.0,
+     -100.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "14:02",
+     330.0,
+     350.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "14:10",
+     330.0,
+     350.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "s_sp",
+   "side": "b",
+   "kind": "foot",
+   "label": "Spartans and Lacedaemonians",
+   "men": 2300,
+   "led": "Cleombrotus I",
+   "about": "700 full citizens and their neighbours, twelve ranks deep, with the king.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "spartan",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:26",
+     "12:54",
+     "front"
+    ],
+    [
+     "13:21",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -350.0,
+     640.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -350.0,
+     640.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     -350.0,
+     640.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:55",
+     -350.0,
+     640.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     0.9074,
+     0.25
+    ],
+    [
+     "12:57",
+     -350.0,
+     640.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     0.9074,
+     0.25
+    ],
+    [
+     "13:23",
+     -330.0,
+     800.0,
+     180.0,
+     250.0,
+     20.0,
+     0,
+     0,
+     0.8379,
+     0.25
+    ],
+    [
+     "13:30",
+     -330.0,
+     800.0,
+     180.0,
+     250.0,
+     20.0,
+     0,
+     0,
+     0.6759,
+     0.25
+    ],
+    [
+     "13:32",
+     -330.0,
+     800.0,
+     180.0,
+     250.0,
+     20.0,
+     0,
+     0,
+     0.6759,
+     0.25
+    ],
+    [
+     "14:02",
+     -250.0,
+     1600.0,
+     180.0,
+     250.0,
+     20.0,
+     0,
+     0,
+     0.6648,
+     0.85
+    ],
+    [
+     "14:10",
+     -250.0,
+     1600.0,
+     180.0,
+     250.0,
+     20.0,
+     0,
+     0,
+     0.6018,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "s_al",
+   "side": "b",
+   "kind": "foot",
+   "label": "Allies of Sparta",
+   "men": 7700,
+   "led": "Cleombrotus I",
+   "about": "Men of the Peloponnese who had little wish to be there.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hoplite",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "11:00",
+     260.0,
+     640.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     260.0,
+     640.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:25",
+     260.0,
+     640.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:55",
+     260.0,
+     640.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:57",
+     260.0,
+     640.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:23",
+     260.0,
+     760.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     0.9997,
+     0.05
+    ],
+    [
+     "13:30",
+     260.0,
+     760.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     0.9981,
+     0.05
+    ],
+    [
+     "13:32",
+     260.0,
+     760.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     0.9981,
+     0.05
+    ],
+    [
+     "14:02",
+     150.0,
+     1750.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     0.9978,
+     0.85
+    ],
+    [
+     "14:10",
+     150.0,
+     1750.0,
+     180.0,
+     850.0,
+     14.0,
+     0,
+     0,
+     0.9963,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "s_cv",
+   "side": "b",
+   "kind": "horse",
+   "label": "Spartan cavalry",
+   "men": 1000,
+   "led": "Cleombrotus I",
+   "about": "Weak and badly mounted.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "greek-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:19",
+     "12:24",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -300.0,
+     560.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -300.0,
+     560.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:01",
+     -300.0,
+     560.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:20",
+     -330.0,
+     700.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9861,
+     0.85
+    ],
+    [
+     "12:25",
+     -330.0,
+     700.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9537,
+     0.85
+    ],
+    [
+     "12:26",
+     -330.0,
+     700.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9537,
+     0.85
+    ],
+    [
+     "12:49",
+     -850.0,
+     1050.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9523,
+     0.85
+    ],
+    [
+     "12:55",
+     -850.0,
+     1050.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.85
+    ],
+    [
+     "12:57",
+     -850.0,
+     1050.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.85
+    ],
+    [
+     "13:23",
+     -800.0,
+     1500.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.85
+    ],
+    [
+     "13:30",
+     -800.0,
+     1500.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.85
+    ],
+    [
+     "13:32",
+     -800.0,
+     1500.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.85
+    ],
+    [
+     "14:02",
+     -500.0,
+     1800.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.05
+    ],
+    [
+     "14:10",
+     -500.0,
+     1800.0,
+     180.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9444,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_pt",
+   "side": "b",
+   "kind": "light",
+   "label": "Peltasts",
+   "men": 800,
+   "led": "Cleombrotus I",
+   "about": "They chased the Theban camp servants back into their own army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "peltast",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     600.0,
+     500.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:03",
+     600.0,
+     500.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:48",
+     400.0,
+     -150.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:00",
+     400.0,
+     -150.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:01",
+     400.0,
+     -150.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:20",
+     600.0,
+     520.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "12:25",
+     600.0,
+     520.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:55",
+     600.0,
+     520.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:57",
+     600.0,
+     520.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:23",
+     600.0,
+     750.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "13:30",
+     600.0,
+     750.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:32",
+     600.0,
+     750.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "14:02",
+     300.0,
+     1700.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "14:10",
+     300.0,
+     1700.0,
+     180.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Boeotian camp",
+   "kind": "camp",
+   "r": 300.0,
+   "f": -1500.0,
+   "note": "On the northern ridge. Position approximate."
+  },
+  {
+   "name": "Spartan camp",
+   "kind": "camp",
+   "r": -200.0,
+   "f": 1700.0,
+   "note": "On the southern ridge. Position approximate."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Leuctra, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Leuctra"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

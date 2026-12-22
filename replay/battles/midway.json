@@ -1,0 +1,2811 @@
+{
+ "id": "midway",
+ "title": "Midway, 1942",
+ "summary": "Codebreakers warned the Americans, whose dive bombers sank four carriers.",
+ "date": "4 to 7 June 1942",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Pacific Ocean, north-west of Hawaii",
+  "text": "The open ocean around Midway Atoll, two tiny islands with an American airfield, about 2,100 km north-west of Oahu.",
+  "note": "The fleets never saw each other. Their positions are approximate, and the ships are drawn far larger than the map.",
+  "at": [
+   30.0,
+   -177.9
+  ],
+  "label": "Midway",
+  "views": [
+   [
+    "Region",
+    30.0,
+    -177.9,
+    1
+   ],
+   [
+    "Battlefield",
+    30.0,
+    -177.9,
+    1.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/midway-region.jpg",
+    "x": -0.0379638671875,
+    "y": 0.3739013671875,
+    "w": 0.08740234375,
+    "h": 0.0728759765625
+   },
+   {
+    "file": "maps/midway-field.jpg",
+    "x": -0.0048370361328125,
+    "y": 0.404571533203125,
+    "w": 0.02130126953125,
+    "h": 0.0157928466796875
+   }
+  ],
+  "places": [
+   [
+    "Midway",
+    28.208,
+    -177.375,
+    "city",
+    1,
+    "The atoll and its airfield"
+   ],
+   [
+    "Honolulu",
+    21.307,
+    -157.858,
+    "city",
+    1,
+    "Base of the American fleet"
+   ]
+  ]
+ },
+ "terrain": "battles/midway-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 45.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 45 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "United States",
+   "short": "United States",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Chester Nimitz",
+     "",
+     ""
+    ],
+    [
+     "Raymond Spruance",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships and aircraft"
+  },
+  "b": {
+   "name": "Japan",
+   "short": "Japan",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Isoroku Yamamoto",
+     "",
+     ""
+    ],
+    [
+     "Chūichi Nagumo",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships and aircraft"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "3 carriers, 360 aircraft",
+    "4 carriers, 248 aircraft"
+   ],
+   [
+    "Losses",
+    "307 killed, 1 carrier, 1 destroyer",
+    "3,057 killed, 4 carriers, 1 heavy cruiser"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 190 and 169. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.4,
+   "oak": 0.5,
+   "bush": 0.5,
+   "groves": 10,
+   "open": 3500,
+   "hills": 4
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "04:30",
+   "end": "06:30",
+   "play": 46,
+   "title": "Midway is bombed",
+   "text": "Admiral Nagumo's four carriers send 108 aircraft against the island. He does not know that the Americans have read Japanese codes and that three American carriers are waiting to the north-east.",
+   "sure": [
+    [
+     "attested",
+     "The launch at 04:30, about 108 aircraft, and the broken codes."
+    ]
+   ],
+   "camera": {
+    "r": 1140,
+    "f": -4350,
+    "dist": 900,
+    "turn": -30,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "06:30",
+   "end": "08:00",
+   "play": 42,
+   "title": "Attacks from the island",
+   "text": "Bombers from Midway attack the Japanese ships and hit nothing. Nagumo has his second wave re-armed to bomb the island again. Then a scout reports American ships, and he changes his mind.",
+   "sure": [
+    [
+     "attested",
+     "The attacks without a hit, and the changed orders at 07:15 and 07:40."
+    ],
+    [
+     "disputed",
+     "How far the re-arming had got, and whether he should have launched at once."
+    ]
+   ],
+   "camera": {
+    "r": -2250,
+    "f": 1500,
+    "dist": 1000,
+    "turn": 30,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:15",
+   "play": 32,
+   "title": "The torpedo bombers",
+   "text": "Three squadrons of slow American torpedo bombers come in one after another without fighter cover. Most are shot down and none hits. But they keep the defenders busy, low over the water.",
+   "sure": [
+    [
+     "attested",
+     "All 15 aircraft of Hornet's squadron, 9 of 14 from Enterprise and 10 of 12 from Yorktown were lost."
+    ]
+   ],
+   "camera": {
+    "r": -1700,
+    "f": 1400,
+    "dist": 900,
+    "turn": -40,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:15",
+   "end": "10:45",
+   "play": 19,
+   "title": "Five minutes",
+   "text": "At 10:22 dive bombers from Enterprise and Yorktown arrive high above. In about five minutes they set the Akagi, the Kaga and the Sōryū on fire. Bombs and fuel in their hangars do the rest.",
+   "sure": [
+    [
+     "attested",
+     "The three carriers were hit between 10:22 and 10:25. All three sank later that day or the next morning."
+    ],
+    [
+     "disputed",
+     "How many bombs hit the Akagi."
+    ]
+   ],
+   "camera": {
+    "r": -1750,
+    "f": 1300,
+    "dist": 900,
+    "turn": 35,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:45",
+   "end": "14:30",
+   "play": 55,
+   "title": "The Hiryū hits back",
+   "text": "One Japanese carrier is left. Its dive bombers follow the Americans home and hit the Yorktown at about noon. Its torpedo aircraft hit her again two hours later, and her crew has to leave.",
+   "sure": [
+    [
+     "attested",
+     "The two attacks, with 24 and 16 aircraft."
+    ]
+   ],
+   "camera": {
+    "r": 2950,
+    "f": 2750,
+    "dist": 1000,
+    "turn": -40,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "17:15",
+   "play": 33,
+   "title": "The last carrier",
+   "text": "In the late afternoon 24 dive bombers from the Enterprise find the Hiryū and set her on fire. She sinks the next morning.",
+   "sure": [
+    [
+     "attested",
+     "The launch at 15:30 and the hits at about 17:00."
+    ]
+   ],
+   "camera": {
+    "r": -1500,
+    "f": 1800,
+    "dist": 1000,
+    "turn": 30,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "17:15",
+   "end": "18:15",
+   "play": 55,
+   "title": "The days after",
+   "text": "Yamamoto calls off the invasion. A Japanese submarine sinks the damaged Yorktown and the destroyer beside her, and American aircraft sink a heavy cruiser. Japan has lost four of the six carriers that attacked Pearl Harbor.",
+   "sure": [
+    [
+     "attested",
+     "The Yorktown sank on 7 June, the cruiser Mikuma on 6 June."
+    ]
+   ],
+   "camera": {
+    "r": 3050,
+    "f": 2600,
+    "dist": 1500,
+    "turn": -20,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "u_big",
+   "side": "a",
+   "kind": "ship",
+   "label": "Enterprise and Hornet",
+   "men": 2,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Two carriers under Raymond Spruance.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrier",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:30",
+     3500.0,
+     2700.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     3500.0,
+     2700.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     3400.0,
+     2650.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     3400.0,
+     2650.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     3400.0,
+     2650.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     3250.0,
+     2550.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     3250.0,
+     2550.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:07",
+     3250.0,
+     2550.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:48",
+     3100.0,
+     2450.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     3100.0,
+     2450.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     3100.0,
+     2450.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:56",
+     3100.0,
+     2450.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:45",
+     3150.0,
+     2600.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     3150.0,
+     2600.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:38",
+     3150.0,
+     2600.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:42",
+     3050.0,
+     2500.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:15",
+     3050.0,
+     2500.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:18",
+     3050.0,
+     2500.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:03",
+     3300.0,
+     2300.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:15",
+     3300.0,
+     2300.0,
+     -120.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_york",
+   "side": "a",
+   "kind": "ship",
+   "label": "Yorktown",
+   "men": 1,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Frank Jack Fletcher's flagship. She had been patched up at Pearl Harbor in three days.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrier",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:30",
+     3300.0,
+     3150.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     3300.0,
+     3150.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     3200.0,
+     3050.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     3200.0,
+     3050.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     3200.0,
+     3050.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     3050.0,
+     2900.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     3050.0,
+     2900.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:07",
+     3050.0,
+     2900.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:48",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:15",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:15",
+     2950.0,
+     2800.0,
+     -120.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_esc",
+   "side": "a",
+   "kind": "ship",
+   "label": "American cruisers and destroyers",
+   "men": 23,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "They guarded the three carriers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:30",
+     3450.0,
+     2900.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     3450.0,
+     2900.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     3330.0,
+     2820.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     3330.0,
+     2820.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     3330.0,
+     2820.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     3180.0,
+     2700.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     3180.0,
+     2700.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:07",
+     3180.0,
+     2700.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:48",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:15",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:15",
+     3050.0,
+     2600.0,
+     -120.0,
+     1000.0,
+     700.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_isl",
+   "side": "a",
+   "kind": "plane",
+   "label": "Aircraft from Midway",
+   "men": 52,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Torpedo planes, dive bombers and B-17s that flew from the island.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "bomber",
+     1.0
+    ],
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:29",
+     "07:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     1140.0,
+     -4300.0,
+     -30.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     1140.0,
+     -4300.0,
+     -30.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     -2300.0,
+     1500.0,
+     -30.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.901,
+     0.25
+    ],
+    [
+     "08:00",
+     -2300.0,
+     1500.0,
+     -30.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.25
+    ],
+    [
+     "08:14",
+     -2300.0,
+     1500.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ],
+    [
+     "10:15",
+     900.0,
+     -4200.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ],
+    [
+     "10:45",
+     900.0,
+     -4200.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ],
+    [
+     "14:30",
+     900.0,
+     -4200.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ],
+    [
+     "17:15",
+     900.0,
+     -4200.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ],
+    [
+     "18:15",
+     900.0,
+     -4200.0,
+     150.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.67,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "06:30",
+   "until": "10:15"
+  },
+  {
+   "id": "u_tor",
+   "side": "a",
+   "kind": "plane",
+   "label": "Torpedo squadrons",
+   "men": 41,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Devastator aircraft, slow and out of date.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:36",
+     "10:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     3000.0,
+     2500.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     3000.0,
+     2500.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     3000.0,
+     2500.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:14",
+     3000.0,
+     2500.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:41",
+     -1700.0,
+     1450.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.751,
+     0.25
+    ],
+    [
+     "10:15",
+     -1700.0,
+     1450.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.25
+    ],
+    [
+     "10:16",
+     -1700.0,
+     1450.0,
+     -115.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.25
+    ],
+    [
+     "10:21",
+     -1700.0,
+     1450.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.85
+    ],
+    [
+     "10:39",
+     600.0,
+     2100.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.85
+    ],
+    [
+     "10:45",
+     600.0,
+     2100.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.85
+    ],
+    [
+     "14:30",
+     600.0,
+     2100.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.05
+    ],
+    [
+     "17:15",
+     600.0,
+     2100.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.05
+    ],
+    [
+     "18:15",
+     600.0,
+     2100.0,
+     70.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     0.17,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "06:30",
+   "until": "10:45"
+  },
+  {
+   "id": "u_div",
+   "side": "a",
+   "kind": "plane",
+   "label": "Dive bombers",
+   "men": 47,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Dauntless aircraft from Enterprise and Yorktown.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     2950.0,
+     2650.0,
+     -115.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     2950.0,
+     2650.0,
+     -115.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     2950.0,
+     2650.0,
+     -115.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:27",
+     2950.0,
+     2650.0,
+     -115.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -900.0,
+     1900.0,
+     -125.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:26",
+     -1800.0,
+     1300.0,
+     -130.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "10:45",
+     -1800.0,
+     1300.0,
+     -130.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "10:56",
+     -1800.0,
+     1300.0,
+     70.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "12:15",
+     2900.0,
+     2500.0,
+     70.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "14:30",
+     2900.0,
+     2500.0,
+     70.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "17:15",
+     2900.0,
+     2500.0,
+     70.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "18:15",
+     2900.0,
+     2500.0,
+     70.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "08:00",
+   "until": "14:30"
+  },
+  {
+   "id": "u_div2",
+   "side": "a",
+   "kind": "plane",
+   "label": "Second strike",
+   "men": 24,
+   "led": "Chester Nimitz, Raymond Spruance",
+   "about": "Dive bombers from the Enterprise, some of them from the lost Yorktown's group.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:35",
+     "17:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:03",
+     3000.0,
+     2500.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:42",
+     -1500.0,
+     2000.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "17:15",
+     -1500.0,
+     2000.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "17:18",
+     -1500.0,
+     2000.0,
+     -105.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "17:22",
+     -1500.0,
+     2000.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "18:03",
+     2900.0,
+     2500.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "18:15",
+     2900.0,
+     2500.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "14:30"
+  },
+  {
+   "id": "j_three",
+   "side": "b",
+   "kind": "ship",
+   "label": "Akagi, Kaga and Sōryū",
+   "men": 3,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "Three of Nagumo's four fleet carriers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrier",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     -3000.0,
+     2500.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     -3000.0,
+     2500.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -2650.0,
+     2000.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -2650.0,
+     2000.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     -2650.0,
+     2000.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     -2200.0,
+     1550.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -2200.0,
+     1550.0,
+     140.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -1800.0,
+     1300.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:16",
+     -1800.0,
+     1300.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:39",
+     -1780.0,
+     1330.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "10:45",
+     -1780.0,
+     1330.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "10:56",
+     -1780.0,
+     1330.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "13:45",
+     -1720.0,
+     1400.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.81,
+     0.05
+    ],
+    [
+     "14:30",
+     -1720.0,
+     1400.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.3,
+     0.05
+    ],
+    [
+     "17:15",
+     -1720.0,
+     1400.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:15",
+     -1720.0,
+     1400.0,
+     40.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_hir",
+   "side": "b",
+   "kind": "ship",
+   "label": "Hiryū",
+   "men": 1,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "The fourth carrier, a little apart from the others. It escaped the first attack.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrier",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:37",
+     "17:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     -2700.0,
+     2700.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     -2700.0,
+     2700.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -2350.0,
+     2250.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -2350.0,
+     2250.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     -2350.0,
+     2250.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     -1900.0,
+     1850.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -1900.0,
+     1850.0,
+     140.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -1550.0,
+     1750.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -1550.0,
+     1750.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:56",
+     -1550.0,
+     1750.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:45",
+     -1450.0,
+     1900.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     -1450.0,
+     1900.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:15",
+     -1450.0,
+     1900.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "18:15",
+     -1450.0,
+     1900.0,
+     40.0,
+     100.0,
+     150.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_esc",
+   "side": "b",
+   "kind": "ship",
+   "label": "Japanese battleships, cruisers and destroyers",
+   "men": 17,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "The escort of the carriers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:30",
+     -2900.0,
+     2550.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:36",
+     -2900.0,
+     2550.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -2550.0,
+     2080.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -2550.0,
+     2080.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:34",
+     -2550.0,
+     2080.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     -2100.0,
+     1600.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -2100.0,
+     1600.0,
+     140.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -1720.0,
+     1400.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -1720.0,
+     1400.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:56",
+     -1720.0,
+     1400.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:45",
+     -1600.0,
+     1600.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     -1600.0,
+     1600.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:38",
+     -1600.0,
+     1600.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:42",
+     -1550.0,
+     1700.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:15",
+     -1550.0,
+     1700.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:18",
+     -1550.0,
+     1700.0,
+     40.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:40",
+     -1550.0,
+     1700.0,
+     -90.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:03",
+     -2700.0,
+     1900.0,
+     -90.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:15",
+     -2700.0,
+     1900.0,
+     -90.0,
+     1300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_mid",
+   "side": "b",
+   "kind": "plane",
+   "label": "First strike on Midway",
+   "men": 108,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "Bombers, torpedo planes and fighters in about equal numbers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:47",
+     "06:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     -2500.0,
+     1900.0,
+     150.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:52",
+     1140.0,
+     -4250.0,
+     150.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "06:30",
+     1140.0,
+     -4250.0,
+     150.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "06:42",
+     1140.0,
+     -4250.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "07:56",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "08:00",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "10:15",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "10:45",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "14:30",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "17:15",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "18:15",
+     -2100.0,
+     1500.0,
+     -30.0,
+     700.0,
+     400.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "08:00"
+  },
+  {
+   "id": "j_h1",
+   "side": "b",
+   "kind": "plane",
+   "label": "Hiryū's dive bombers",
+   "men": 24,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "18 dive bombers and 6 fighters.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:49",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:50",
+     -1500.0,
+     1800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:52",
+     2900.0,
+     2800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.799,
+     0.25
+    ],
+    [
+     "14:30",
+     2900.0,
+     2800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.33,
+     0.25
+    ],
+    [
+     "17:15",
+     2900.0,
+     2800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.33,
+     0.05
+    ],
+    [
+     "18:15",
+     2900.0,
+     2800.0,
+     80.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.33,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "10:45",
+   "until": "14:30"
+  },
+  {
+   "id": "j_h2",
+   "side": "b",
+   "kind": "plane",
+   "label": "Hiryū's torpedo aircraft",
+   "men": 16,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "10 torpedo aircraft and 6 fighters.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:36",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:30",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:26",
+     -1500.0,
+     1800.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:45",
+     2850.0,
+     2750.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.868,
+     0.25
+    ],
+    [
+     "14:30",
+     2850.0,
+     2750.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.56,
+     0.25
+    ],
+    [
+     "17:15",
+     2850.0,
+     2750.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.56,
+     0.05
+    ],
+    [
+     "18:15",
+     2850.0,
+     2750.0,
+     80.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.56,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "from": "10:45",
+   "until": "14:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Midway Atoll",
+   "kind": "town",
+   "r": 1140.0,
+   "f": -4420.0,
+   "note": "Two small islands with an airfield."
+  },
+  {
+   "name": "Point Luck",
+   "kind": "water",
+   "r": 3200.0,
+   "f": 2500.0,
+   "note": "The code name for the place where the American carriers waited."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "What is left out",
+   "Fighters over the carriers, submarines, the invasion force and Yamamoto's battleships far behind are not shown. The aircraft shown are the main strikes, not every aircraft on board."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 45 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Midway, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Midway"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

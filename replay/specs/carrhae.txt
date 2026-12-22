@@ -1,0 +1,42 @@
+# dead 300 25000
+at 36.8300 39.0500
+bearing 270
+scale 2
+exag 1.5
+cover desert
+where Near Harran, south-eastern Turkey :: Flat, open, dry country without shade, perfect for horsemen. :: The field is somewhere south of Harran, ancient Carrhae. Its exact place and the directions are guesses.
+city Carrhae 36.863 39.031 Modern Harran, where the survivors fled
+city Zeugma 37.058 37.866 Where Crassus crossed the Euphrates, position approximate
+place town 1700 900 Towards Carrhae :: The walled town where the Romans hid that night.
+phase 90 11:00 The square :: Crassus, the richest man in Rome, wants a victory of his own. He marches 42,000 men into the plain. When scouts report the enemy, he forms a hollow square, twelve cohorts on each side. :: attested=The square of twelve cohorts a side (Plutarch).
+phase 60 Drums and shining iron :: Surena hides his real numbers. Then drums roar, the riders drop their covers, and the sun flashes on a thousand horsemen in armour. The square is too deep to charge, so they pull back and ride around it. :: attested=The drums, the covered armour and the drawn-back charge.
+phase 90 Arrows without end :: Nine thousand horse archers shoot into the packed square from every side. Romans hope the quivers will soon be empty. Then they see camels bringing more arrows. :: attested=The camel train with spare arrows (Plutarch).
+phase 75 The ride of young Crassus :: Publius, the general's son, charges with 1,300 horsemen, 500 archers and eight cohorts. The Parthians run, draw him far out, then turn and surround him. His head comes back on a spear. :: attested=The charge and death of Publius.
+phase 90 Until dark :: Armoured lancers now drive the Romans together while the arrows go on. Only night ends it, because the Parthians do not fight in the dark. :: attested=The attacks lasted until nightfall.
+phase 75 Leaving the wounded :: Crassus slips away to Carrhae and leaves 4,000 wounded, who are killed. Days later he is cut down at a meeting to talk about a truce. Seven eagles are lost. :: attested=The wounded left behind, and his death at the truce talks. ; approximate=20,000 dead and 10,000 captured, from Plutarch.
+unit p_ca a horse 1000 cataphract 0,-900,0,300,50 Cataphracts :: Man and horse covered in scale armour, with long lances.
+. | !0,-250 | 0,-650 | !-900,-1250,-60 *0.9739 | !0,-230,0 *0.9087 | 200,300 *0.8957
+unit p_h1 a horse 3000 horse-archer -500,-1050,0,600,80 Horse archers :: They could shoot backwards while riding away.
+. | -700,-350,20 | !-750,100,70 | !-700,-900,-30 *0.987 | !-600,50,75 *0.9804 | -200,700,20
+unit p_h2 a horse 3000 horse-archer 500,-1050,0,600,80 Horse archers :: Each man had a bow of horn and wood.
+. | 700,-350,-20 | !750,100,-70 | !760,150 *0.9935 | !600,50,-75 *0.9804 | 600,700,10
+unit p_h3 a horse 3000 horse-archer 0,-1250,0,700,80 Horse archers :: Hidden behind the front at first.
+. | 0,-550 | !0,950,180 @0-0.7 | !-1100,-1000,60 *0.9804 | !0,800,180 *0.9739 | 700,1000,30
+unit p_cm a horse 300 camel -900,-1900,0,250,150 Camels with arrows :: A thousand camels in all, says Plutarch.
+. | . | -500,-900 | -300,-850 | -200,-700 | .
+unit r_n b foot 8500 legionaryMail 0,120,180,440,40 Legions, front of the square :: Twelve cohorts.
+. | . | !*0.9647 | *0.9559 | !0,100,180,380,50 *0.7351 | ~1300,700,60 *0.4879
+unit r_s b foot 8500 legionaryMail 0,560,0,440,40 Legions, back of the square :: Twelve cohorts.
+. | . | !*0.9735 | *0.9559 | !0,480,0,380,50 *0.7351 | ~1450,850,60 *0.4879
+unit r_e b foot 8500 legionaryMail -220,340,270,440,40 Legions, left side of the square :: Twelve cohorts.
+. | . | !*0.9647 | *0.947 | !-190,300,270,360,50 *0.7175 | ~1250,900,60 *0.4703
+unit r_w b foot 8500 legionaryMail 220,340,90,440,40 Legions, right side of the square :: Twelve cohorts.
+. | . | !*0.9735 | *0.9559 | !190,300,90,360,50 *0.7351 | ~1500,1000,60 *0.5056
+unit r_pub b horse 1300 celtRider 60,330,180,160,60 Publius and his Gauls :: Horsemen lent by Julius Caesar.
+. | . | . | !-1000,-1050,220 @0-0.6 *0.2054 | *0.1436 | .
+unit r_pin b foot 4000 legionaryMail -60,380,180,180,60 Cohorts of Publius :: Eight cohorts that went with him.
+. | . | . | !-900,-950,220 @0-0.6 *0.3378 | *0.2231 | .
+unit r_cv b horse 2700 eques,allyRider 0,300,180,240,80 Cavalry in the square :: Kept inside with the baggage.
+. | . | *0.9559 | *0.9294 | *0.7351 | ~1700,700,60 *0.6027
+unit r_lt b light 4000 veles 0,250,180,300,60 Light troops :: They ran out to fight and were driven back at once.
+. | !0,-60 *0.9382 | 0,260 *0.8676 | *0.8234 | *0.6027 | ~1300,950,60 *0.4261

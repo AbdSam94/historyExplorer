@@ -1,0 +1,36 @@
+# dead 1500 9000
+at 41.9420 12.4650
+bearing 180
+scale 1.2
+exag 1.5
+cover mediterranean
+river 75 -2967,-4911 -2415,-3058 -2553,-1853 -1587,-834 -1725,0 -828,417 -138,602 483,1019 207,1946 -345,2687 -69,3521 -345,4819 Tiber :: Drawn along today's course.
+where North of Rome, where the Via Flaminia crosses the Tiber :: The road comes down between low hills to the river plain. The old Milvian Bridge still stands. :: The bridge is certain. Where the lines stood on the northern bank is an estimate.
+city Rome 41.893 12.483 Held by Maxentius
+city Malborghetto 42.044 12.486 Where Constantine is thought to have camped
+place town -124 593 Milvian Bridge :: Partly cut by Maxentius, with a bridge of boats beside it.
+place camp -483 -2224 Via Flaminia :: Constantine's road to Rome.
+phase 60 08:00 The night before :: Two rulers fight for Rome. Constantine later says that he saw a sign in the sky and was told that he would win under it. His men come down the Via Flaminia. :: attested=The march down the Via Flaminia. ; disputed=The vision. The writers tell it in different ways.
+phase 60 Backs to the river :: Maxentius could have waited behind Rome's walls. Instead he brings his army over the Tiber on a bridge of boats and draws it up with the river close behind. :: attested=The army stood with the river at its back, and the stone bridge had been cut.
+phase 45 The cavalry charge :: Constantine sends his horsemen in first. They break the cavalry of Maxentius on the wings. :: attested=Constantine's cavalry broke that of Maxentius first.
+phase 60 Pushed to the bank :: Then his infantry comes on. There is no room to step back and form again. Only the Praetorian Guard stands firm. :: attested=The infantry attack towards the river. ; approximate=The last stand of the Praetorians is told in short accounts.
+phase 45 The bridge gives way :: Thousands crowd on to the bridge of boats, and it collapses. Maxentius falls into the Tiber in his armour and drowns. :: attested=The collapse of the bridge and the death of Maxentius.
+phase 60 Rome opens its gates :: Next day Constantine rides into the city. Within months he and his fellow emperor Licinius let Christians worship freely. :: attested=The entry into Rome on 29 October.
+unit c_l a horse 2500 eques -800,-2200,0,420,80 Constantine's cavalry, left :: Riders from Gaul and Germany.
+-820,-1050 | -820,-700 | !-760,-20 *0.9811 | !-500,380,20 *0.9717 | . | 700,200,30
+unit c_r a horse 2500 celtRider 800,-2250,0,420,80 Constantine's cavalry, right :: He is said to have led a charge himself.
+700,-1100 | 700,-750 | !650,-60 *0.9811 | !480,300,-20 *0.9717 | . | 500,300
+unit c_1 a foot 9000 late-roman -300,-2300,0,700,70 Constantine's infantry, left :: Some had a sign painted on their shields, writes Lactantius.
+-350,-1200 | -350,-850 | -340,-560 | !-250,120 *0.9434 | !-160,330 *0.9245 | -207,649,0,120,400
+unit c_2 a foot 9000 late-roman 380,-2350,0,700,70 Constantine's infantry, right :: Veterans of the Rhine frontier.
+380,-1250 | 380,-900 | 360,-600 | !280,90 *0.9434 | !180,320 *0.9245 | 260,250
+unit m_l b horse 2000 allyRider 850,1500,180,360,80 Maxentius's cavalry, left :: Riders from Italy.
+. | 720,120,180 | !~640,230,10 *0.8077 | ~250,560,20 *0.6795 | ~150,720,30 *0.5513 | *0.4872
+unit m_r b horse 3000 numidian -500,1600,180,360,80 Maxentius's cavalry, right :: Light horsemen, many of them from North Africa.
+. | -800,150,180 | !~-700,290,340 *0.8077 | ~-300,560,340 *0.6795 | ~20,700,0 *0.5513 | *0.4872
+unit m_1 b foot 9000 late-roman -250,1500,180,560,70 Infantry of Maxentius, right :: Many of them new recruits from Italy.
+. | -330,130,180,620,70 | . | !-260,300 *0.9231 | !~0,560,0,300,150 *0.7564 | ~60,1100,0 *0.7115
+unit m_2 b foot 9000 late-roman 350,1500,180,560,70 Infantry of Maxentius, left :: They had beaten off two earlier attacks on Rome.
+. | 330,130,180,620,70 | . | !270,290 *0.9231 | !~150,560,0,300,150 *0.7564 | ~150,1150,0 *0.7115
+unit m_p b foot 2000 legionary 50,1450,180,260,50 Praetorian Guard :: Constantine closed the Guard down for good after the battle.
+. | 0,250,180 | . | !0,330 *0.8397 | !. *0.4551 | *0.3782

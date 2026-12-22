@@ -1,0 +1,328 @@
+// Builds the soldiers. Each figure is one unit tall, faces -z, and is made of parts that the shader below swings at the joints.
+{
+const J = { body: 0, thighL: 1, thighR: 2, shinL: 3, shinR: 4, arm: 5, shield: 6, horse: 10, legFL: 11, legFR: 12, legBL: 13, legBR: 14, neck: 15, tail: 16, footFL: 21, footFR: 22, footBL: 23, footBR: 24 };
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+function builder(hi) {
+  const pos = [], nor = [], col = [], part = [], c = new THREE.Color(), up = V(0, 1, 0);
+  let joint = [0, 0, 0, 0];
+  const put = (g, color) => {
+    g = g.index ? g.toNonIndexed() : g; c.set(color); const p = g.attributes.position.array;
+    pos.push(...p); nor.push(...g.attributes.normal.array);
+    for (let i = 0; i < p.length; i += 3) { col.push(c.r, c.g, c.b); part.push(...joint); }
+  };
+  const k = {
+    hi,
+    at(type, y = 0, z = 0, knee = 0) { joint = [type, y, z, knee]; return k; },
+    // tapered limb from a to b
+    limb(a, b, r1, r2, color, flat = 1, sides = hi ? 8 : 4) {
+      const d = b.clone().sub(a), g = new THREE.CylinderGeometry(r2, r1, d.length(), sides, 1, !hi); if (flat !== 1) g.scale(1, 1, flat);
+      g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, d.normalize())).translate((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2); put(g, color); return k;
+    },
+    ball(p, s, color, tilt = 0) { const g = new THREE.SphereGeometry(0.5, hi ? 10 : 5, hi ? 7 : 3).scale(...s); if (tilt) g.rotateX(tilt); put(g.translate(p.x, p.y, p.z), color); return k; },
+    dome(p, s, color) { put(new THREE.SphereGeometry(0.5, hi ? 10 : 5, hi ? 4 : 2, 0, Math.PI * 2, 0, Math.PI / 2).scale(...s).translate(p.x, p.y, p.z), color); return k; },
+    box(p, s, color, rx = 0, ry = 0, rz = 0) { put(new THREE.BoxGeometry(...s).rotateZ(rz).rotateX(rx).rotateY(ry).translate(p.x, p.y, p.z), color); return k; },
+    // curved shield, bulging to the front (-z); w and h in figure heights
+    shell(p, w, h, color, rim, turn = 0, curve = 0.09) {
+      const disc = (s, z, colour) => { const g = new THREE.CircleGeometry(0.5, hi ? 18 : 7), q = g.attributes.position; for (let i = 0; i < q.count; i++) { const x = q.getX(i), y = q.getY(i); q.setXYZ(i, x * w * s, y * h * s, -(1 - 4 * x * x) * curve - z); }
+        const f = g.toNonIndexed(), a = f.attributes.position.array.slice(); for (let i = 0; i < a.length; i += 9) for (let n = 0; n < 3; n++) { const t = a[i + n]; a[i + n] = a[i + 3 + n]; a[i + 3 + n] = t; } // front face looks to -z
+        const front = new THREE.BufferGeometry(); front.setAttribute('position', new THREE.BufferAttribute(a, 3)); front.computeVertexNormals(); put(front.rotateY(turn).translate(p.x, p.y, p.z), colour);
+        if (s === 1) { f.computeVertexNormals(); put(f.rotateY(turn).translate(p.x, p.y, p.z), '#6b4f33'); } };
+      disc(1, 0, rim); disc(0.9, 0.006, color); return k;
+    },
+    // four corners; out says which side the surface should face when it stands upright, top that it lies flat facing up
+    quad(a, b, c, d, color, out, top) {
+      const v = [a, b, c, a, c, d], g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v.flat(), 3)); g.computeVertexNormals();
+      const n = g.attributes.normal; if (top ? n.getY(0) < 0 : (n.getX(0) > 0) !== out) { g.setAttribute('position', new THREE.Float32BufferAttribute([a, c, b, a, d, c].flat(), 3)); g.computeVertexNormals(); }
+      put(g, color); return k;
+    },
+    // flat-edged shape given by its outline, bulging to the front like shell()
+    fan(p, edge, z, color, turn, curve = 0.06) {
+      const w = Math.max(...edge.map(e => Math.abs(e[0]))) || 1, at = ([x, y]) => [x, y, -(1 - x * x / w / w) * curve - z], mid = at([0, 0]), a = [], b = [];
+      edge.forEach((e, i) => { const q = at(e), r = at(edge[(i + 1) % edge.length]); a.push(...mid, ...r, ...q); b.push(...mid, ...q, ...r); });
+      for (const [v, colour] of z ? [[a, color]] : [[a, color], [b, '#6b4f33']]) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.computeVertexNormals(); put(g.rotateY(turn).translate(p.x, p.y, p.z), colour); }
+      return k;
+    },
+    done() {
+      const g = new THREE.BufferGeometry(); for (const [n, a, s] of [['position', pos, 3], ['normal', nor, 3], ['color', col, 3], ['part', part, 4]]) g.setAttribute(n, new THREE.Float32BufferAttribute(a, s)); return g;
+    }
+  };
+  return k;
+}
+
+const bronze = '#b08a48', iron = '#8b9096', mail = '#747a80', leather = '#6a4527', wood = '#7a5a36', bone = '#e9dfc6';
+
+// ---- one standing man; o says what he wears
+const steel = '#a4abb1';
+const hats = {                          // later headgear; q is the middle of the skull
+  crested(k, o, q) { const c = o.metal || bronze; k.dome(V(0, 0.885, 0), [0.18, 0.23, 0.2], c).box(V(-0.066, 0.855, -0.05), [0.03, 0.11, 0.075], c).box(V(0.066, 0.855, -0.05), [0.03, 0.11, 0.075], c).box(V(0, 0.885, -0.098), [0.022, 0.07, 0.014], c).ball(V(0, 1.03, 0.03), [0.035, 0.12, 0.3], o.plume || '#8e2430', -0.25); },
+  phrygian(k, o, q) { const c = o.metal || bronze; k.dome(V(0, 0.885, 0), [0.18, 0.24, 0.2], c).ball(V(0, 1.02, -0.035), [0.06, 0.1, 0.1], c); if (o.plume) k.ball(V(0, 1.05, 0.05), [0.03, 0.09, 0.2], o.plume, -0.5); },
+  kettle(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.905, 0), [0.17, 0.2, 0.18], c).limb(V(0, 0.9, 0), V(0, 0.92, 0), 0.135, 0.09, c); },
+  great(k, o, q) { const c = o.metal || steel; k.ball(V(0, 0.9, 0), [0.19, 0.24, 0.21], c).limb(V(0, 0.78, 0), V(0, 0.86, 0), 0.115, 0.09, c).box(V(0, 0.9, -0.1), [0.12, 0.014, 0.02], '#1d2226'); if (o.plume) k.ball(V(0, 1.06, 0.04), [0.04, 0.1, 0.14], o.plume, -0.4); },
+  morion(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.9, 0), [0.17, 0.22, 0.2], c).box(V(0, 1.0, 0), [0.014, 0.08, 0.17], c).ball(V(0, 0.915, 0), [0.23, 0.03, 0.32], c); },
+  turban(k, o, q) { const c = o.cap || '#efe8d6'; k.ball(V(0, 0.95, 0.01), [0.22, 0.12, 0.23], c).ball(V(0, 0.99, 0.01), [0.15, 0.13, 0.16], o.plume || c); },
+  spiked(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.89, 0), [0.18, 0.25, 0.2], c).limb(V(0, 1.0, 0), V(0, 1.12, 0), 0.02, 0.003, c, 1, 4).limb(V(0, 0.8, 0.02), V(0, 0.9, 0.012), 0.1, 0.09, mail); if (o.cap) k.limb(V(0, 0.9, 0), V(0, 0.94, 0), 0.104, 0.1, o.cap, 1.1); },
+  tall(k, o, q) { const c = o.cap || '#efe8d6'; k.limb(V(0, 0.9, 0), V(0, 1.12, 0.01), 0.09, 0.085, c).box(V(0, 0.98, 0.1), [0.14, 0.26, 0.03], c, 0.12).box(V(0, 0.96, -0.092), [0.03, 0.1, 0.01], '#c9a24a'); },
+  hood(k, o, q) { const c = o.cap || '#7a5a3a'; k.ball(V(0, 0.905, 0.025), [0.17, 0.2, 0.18], c).limb(V(0, 0.77, 0), V(0, 0.85, 0.02), 0.12, 0.085, c); },
+  shako(k, o, q) { const c = o.cap || '#1f2226'; k.limb(V(0, 0.92, 0), V(0, 1.09, 0), 0.085, 0.1, c).box(V(0, 0.915, -0.1), [0.13, 0.012, 0.06], '#15171a', 0.25).box(V(0, 1.0, -0.094), [0.045, 0.05, 0.012], '#c9a24a').ball(V(0, 1.12, -0.07), [0.03, 0.08, 0.03], o.plume || '#e9e2d2'); },
+  bearskin(k, o, q) { k.ball(V(0, 1.01, 0), [0.21, 0.32, 0.22], o.cap || '#1e1a18'); if (o.plume) k.ball(V(0.1, 1.04, 0), [0.03, 0.16, 0.04], o.plume); },
+  busby(k, o, q) { k.limb(V(0, 0.91, 0), V(0, 1.06, 0), 0.095, 0.105, o.cap || '#2a211c'); if (o.plume) k.ball(V(0, 1.13, -0.04), [0.03, 0.14, 0.03], o.plume); },
+  tricorne(k, o, q) { const c = o.cap || '#1f2226'; k.dome(V(0, 0.92, 0), [0.16, 0.15, 0.17], c); for (const a of [0, 2.094, -2.094]) k.box(V(Math.sin(a) * 0.09, 0.945, Math.cos(a) * 0.09), [0.23, 0.06, 0.015], c, 0, a); if (k.hi && o.hair) k.box(V(0, 0.83, 0.09), [0.03, 0.14, 0.03], o.hair); },
+  bicorne(k, o, q) { const c = o.cap || '#1f2226'; k.dome(V(0, 0.91, 0), [0.16, 0.14, 0.17], c).box(V(0, 0.98, -0.03), [0.32, 0.13, 0.03], c).box(V(0, 0.98, 0.04), [0.3, 0.14, 0.03], c); },
+  crestedDragoon(k, o, q) { const c = o.metal || '#c9a24a'; k.dome(V(0, 0.89, 0), [0.18, 0.23, 0.2], c).ball(V(0, 1.03, 0.02), [0.04, 0.12, 0.24], o.plume || '#1a1613', -0.2).box(V(0, 0.9, 0.13), [0.05, 0.2, 0.05], o.plume || '#1a1613'); },
+  kepi(k, o, q) { const c = o.cap || '#2b3a5c'; k.limb(V(0, 0.92, 0), V(0, 1.0, -0.02), 0.087, 0.074, c).box(V(0, 0.92, -0.1), [0.12, 0.012, 0.055], '#15171a', 0.2); },
+  slouch(k, o, q) { const c = o.cap || '#8a7a5e'; k.limb(V(0, 0.92, 0), V(0, 0.935, 0), 0.155, 0.15, c).dome(V(0, 0.93, 0), [0.17, 0.17, 0.18], c); },
+  straw(k, o, q) { k.limb(V(0, 0.91, 0), V(0, 1.02, 0), 0.19, 0.01, o.cap || '#cdb271'); },
+  spike(k, o, q) { const c = o.cap || '#23262a'; k.dome(V(0, 0.9, 0), [0.18, 0.2, 0.2], c).limb(V(0, 0.99, 0), V(0, 1.09, 0), 0.02, 0.006, '#c9a24a', 1, 4).box(V(0, 0.905, -0.105), [0.12, 0.012, 0.05], c, 0.2); },
+  steel(k, o, q) { k.dome(V(0, 0.905, 0.003), [0.2, 0.2, 0.225], o.metal || '#5b6147'); },
+  brodie(k, o, q) { const c = o.metal || '#6b6547'; k.dome(V(0, 0.92, 0), [0.18, 0.14, 0.19], c).limb(V(0, 0.915, 0), V(0, 0.93, 0), 0.14, 0.12, c); },
+  coal(k, o, q) { const c = o.metal || '#4d534b'; k.dome(V(0, 0.9, 0), [0.19, 0.2, 0.2], c).limb(V(0, 0.855, 0.012), V(0, 0.905, 0.008), 0.115, 0.095, c); }
+};
+function man(k, o) {
+  const s = o.skin || '#b98660', trousers = o.trousers, sole = o.shoes || leather;
+  for (const [side, th, sh] of [[-1, J.thighL, J.shinL], [1, J.thighR, J.shinR]]) {
+    const x = side * 0.075;
+    k.at(th, 0.48).limb(V(x, 0.5, 0), V(x * 1.1, 0.26, 0), 0.066, 0.046, trousers || s, 1);
+    k.at(sh, 0.48, 0, 0.26).limb(V(x * 1.1, 0.27, 0), V(x * 1.1, 0.04, 0.008), 0.046, 0.03, trousers || s, 1);
+    if (k.hi && trousers && o.check) for (const y of [0.24, 0.17, 0.1]) k.limb(V(x * 1.1, y, 0.003), V(x * 1.1, y - 0.022, 0.004), 0.05, 0.046, o.check, 1);
+    if (o.greaves && side < 0) k.limb(V(x * 1.1, 0.265, -0.006), V(x * 1.1, 0.07, 0), 0.054, 0.04, bronze, 1);
+    k.box(V(x * 1.1, 0.022, -0.03), [0.062, 0.045, 0.15], sole);
+  }
+  k.at(J.body);
+  if (o.tunic) { k.limb(V(0, 0.33, 0), V(0, 0.6, 0), 0.175, 0.125, o.tunic, 0.78); if (o.hem) k.limb(V(0, 0.325, 0), V(0, 0.355, 0), 0.179, 0.172, o.hem, 0.78); }
+  else k.limb(V(0, 0.44, 0), V(0, 0.56, 0), 0.13, 0.115, trousers || s, 0.8);
+  k.limb(V(0, 0.55, 0), V(0, 0.77, 0), 0.115, 0.158, o.chest || o.tunic || s, 0.68);
+  if (o.mail) k.limb(V(0, o.mail === 'long' ? 0.29 : 0.42, 0), V(0, 0.6, 0), o.mail === 'long' ? 0.182 : 0.158, 0.13, mail, 0.8);
+  if (o.coif) k.limb(V(0, 0.77, 0.005), V(0, 0.9, 0.012), 0.1, 0.084, mail, 1);
+  if (k.hi) k.limb(V(0, 0.545, 0), V(0, 0.575, 0), 0.134, 0.132, leather, 0.8);
+  if (o.plate) k.box(V(0, 0.68, -0.108), [0.15, 0.13, 0.022], bronze).box(V(-0.07, 0.75, -0.02), [0.03, 0.02, 0.2], leather).box(V(0.07, 0.75, -0.02), [0.03, 0.02, 0.2], leather);
+  if (k.hi && !o.tunic) k.limb(V(0, 0.785, 0), V(0, 0.805, -0.01), 0.068, 0.062, '#d8b04c', 1); // Gaulish neck ring
+  if (o.steel) { // plate or scale body armour with a skirt
+    const c = o.steel; k.limb(V(0, 0.55, 0), V(0, 0.775, 0), 0.125, 0.166, c, 0.72).limb(V(0, 0.44, 0), V(0, 0.57, 0), 0.17, 0.128, o.skirt || c, 0.8);
+    if (o.legs) for (const x of [-0.077, 0.077]) k.at(x < 0 ? J.thighL : J.thighR, 0.48).limb(V(x, 0.5, -0.002), V(x * 1.1, 0.27, -0.002), 0.071, 0.052, c).at(x < 0 ? J.shinL : J.shinR, 0.48, 0, 0.26).limb(V(x * 1.1, 0.28, -0.002), V(x * 1.1, 0.05, 0.004), 0.053, 0.036, c);
+    k.at(J.body);
+  }
+  if (o.belts) k.box(V(0, 0.665, -0.115), [0.034, 0.27, 0.012], o.belts, 0.1, 0, 0.55).box(V(0, 0.665, -0.118), [0.034, 0.27, 0.012], o.belts, 0.1, 0, -0.55);
+  if (o.sash) k.limb(V(0, 0.545, 0), V(0, 0.59, 0), 0.136, 0.134, o.sash, 0.82);
+  if (o.pack) k.box(V(0, 0.68, 0.15), [0.2, 0.17, 0.09], o.pack).limb(V(-0.1, 0.785, 0.15), V(0.1, 0.785, 0.15), 0.032, 0.032, o.roll || '#8c8c86');
+  if (o.cloak) k.box(V(0, 0.6, 0.118), [0.29, 0.36, 0.028], o.cloak, -0.16).limb(V(-0.13, 0.76, 0.02), V(0.13, 0.76, 0.02), 0.06, 0.06, o.cloak, 1);
+  k.limb(V(0, 0.75, 0), V(0, 0.83, 0), 0.05, 0.045, s, 1).ball(V(0, 0.88, 0), [0.135, 0.17, 0.155], s);
+  if (k.hi) k.box(V(0, 0.872, -0.08), [0.026, 0.045, 0.03], s).box(V(-0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12').box(V(0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12');
+  if (o.moustache && k.hi) k.box(V(0, 0.848, -0.08), [0.085, 0.02, 0.018], o.hair);
+  if (o.beard) k.ball(V(0, 0.835, -0.04), [0.115, 0.1, 0.1], o.hair);
+  if (hats[o.head]) hats[o.head](k, o, V(0, 0.9, 0));
+  else if (o.head === 'conical') { // riveted iron cone with a nose guard
+    k.limb(V(0, 0.885, 0.005), V(0, 1.025, 0.005), 0.094, 0.018, o.metal || iron, 1.1).box(V(0, 0.875, -0.1), [0.022, 0.085, 0.014], o.metal || iron);
+  } else if (o.head === 'helmet') { // Montefortino: a bronze bowl with a top knob, neck guard and cheek pieces
+    k.dome(V(0, 0.895, 0), [0.175, 0.21, 0.195], o.metal || bronze).ball(V(0, 1.005, 0), [0.032, 0.035, 0.032], o.metal || bronze);
+    if (k.hi) k.box(V(0, 0.895, 0.1), [0.13, 0.014, 0.05], o.metal || bronze, 0.4).box(V(-0.072, 0.86, -0.025), [0.014, 0.085, 0.06], o.metal || bronze).box(V(0.072, 0.86, -0.025), [0.014, 0.085, 0.06], o.metal || bronze);
+    if (o.feathers) for (const x of k.hi ? [-0.03, 0, 0.03] : [0]) k.box(V(x * 1.5, 1.1, 0.02), [k.hi ? 0.022 : 0.075, 0.2, 0.012], x ? '#2a1b2f' : '#4b1f4d', 0.05, 0, -x * 5);
+    if (o.plume) k.ball(V(0, 1.03, 0.07), [0.04, 0.07, 0.19], o.plume, -0.7);
+  } else if (o.head === 'wolf') { k.dome(V(0, 0.89, 0.005), [0.18, 0.21, 0.21], '#77695a').box(V(0, 0.955, -0.085), [0.07, 0.045, 0.1], '#8b7c6b', 0.25).box(V(0, 0.8, 0.1), [0.15, 0.22, 0.03], '#6b5e50', -0.15); if (k.hi) for (const x of [-0.05, 0.05]) k.box(V(x, 1.01, -0.02), [0.03, 0.05, 0.015], '#5b5044'); }
+  else if (o.head === 'cap') k.dome(V(0, 0.89, 0), [0.17, 0.2, 0.185], o.cap || '#b7a27a');
+  else { k.dome(V(0, 0.885, 0.012), [0.165, 0.18, 0.175], o.hair || '#2d2018'); if (o.long) k.box(V(0, 0.84, 0.08), [0.13, 0.13, 0.045], o.hair); if (o.band) k.limb(V(0, 0.905, 0), V(0, 0.925, 0), 0.086, 0.084, o.band, 1.1); }
+  if (k.hi && o.scabbard !== false && !o.ride) k.box(V(0.155, 0.45, 0.03), [0.03, o.scabbard || 0.3, 0.05], leather, 0.25);
+  arms(k, o, s, 0.74);
+}
+function arms(k, o, s, y) {
+  const sleeve = o.sleeve || (o.mail ? mail : o.tunic || s), h = V(0.2, y - 0.17, -0.17); // right hand
+  k.at(J.arm, y).limb(V(0.165, y + 0.01, 0), V(0.19, y - 0.15, 0.015), 0.05, 0.038, s, 1).limb(V(0.163, y + 0.015, 0), V(0.18, y - 0.075, 0.008), 0.062, 0.055, sleeve, 1).limb(V(0.19, y - 0.15, 0.015), h, 0.037, 0.028, s, 1);
+  const w = o.weapon;
+  if (w === 'pilum') k.limb(V(h.x, h.y - 0.38, h.z + 0.05), V(h.x, h.y + 0.42, h.z - 0.05), 0.014, 0.014, wood, 1, 4).limb(V(h.x, h.y + 0.42, h.z - 0.05), V(h.x, h.y + 0.75, h.z - 0.09), 0.008, 0.005, iron, 1, 4);
+  if (w === 'spear') k.limb(V(h.x, h.y - 0.45, h.z + 0.07), V(h.x, h.y + 0.75, h.z - 0.11), 0.013, 0.012, wood, 1, 4).limb(V(h.x, h.y + 0.75, h.z - 0.11), V(h.x, h.y + 0.88, h.z - 0.13), 0.026, 0.002, iron, 1, 4);
+  if (w === 'javelin') k.limb(V(h.x, h.y - 0.06, h.z + 0.42), V(h.x, h.y + 0.05, h.z - 0.42), 0.011, 0.011, wood, 1, 4).limb(V(h.x, h.y + 0.05, h.z - 0.42), V(h.x, h.y + 0.065, h.z - 0.53), 0.018, 0.002, iron, 1, 4);
+  if (w === 'long') k.box(V(h.x, h.y + 0.27, h.z - 0.05), [0.02, 0.5, 0.045], '#b9bfc4', 0.12).box(V(h.x, h.y + 0.03, h.z - 0.01), [0.03, 0.025, 0.1], leather);
+  if (w === 'short') k.box(V(h.x, h.y + 0.07, h.z - 0.17), [0.018, 0.05, 0.3], '#c3c8cc', -0.35).box(V(h.x, h.y + 0.015, h.z - 0.02), [0.028, 0.08, 0.025], leather, -0.35);
+  if (w === 'pike') k.limb(V(h.x, h.y - 0.55, h.z + 0.1), V(h.x, h.y + 1.9, h.z - 0.22), 0.013, 0.01, wood, 1, 4).limb(V(h.x, h.y + 1.9, h.z - 0.22), V(h.x, h.y + 2.03, h.z - 0.24), 0.024, 0.002, iron, 1, 4);
+  if (w === 'halberd') k.limb(V(h.x, h.y - 0.5, h.z + 0.07), V(h.x, h.y + 0.75, h.z - 0.11), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.68, h.z - 0.16), [0.014, 0.17, 0.12], '#b9bfc4', 0.12).limb(V(h.x, h.y + 0.75, h.z - 0.11), V(h.x, h.y + 0.95, h.z - 0.14), 0.018, 0.002, iron, 1, 4);
+  if (w === 'curved') k.box(V(h.x, h.y + 0.17, h.z - 0.03), [0.016, 0.3, 0.04], '#c3c8cc', 0.1).box(V(h.x, h.y + 0.39, h.z - 0.025), [0.016, 0.2, 0.036], '#c3c8cc', -0.28).box(V(h.x, h.y + 0.02, h.z), [0.03, 0.025, 0.09], '#c9a24a');
+  if (w === 'musket' || w === 'rifle' || w === 'smg') { const L = w === 'musket' ? 0.62 : w === 'rifle' ? 0.45 : 0.22, at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16);
+    k.limb(at(-0.26), at(-0.02), 0.03, 0.017, wood, 1, 4).limb(at(-0.02), at(L * 0.8), 0.017, 0.013, wood, 1, 4).limb(at(0), at(L), 0.009, 0.008, '#4a4f54', 1, 4); if (w !== 'smg' && o.bayonet !== false) k.limb(at(L), at(L + 0.2), 0.008, 0.002, '#c3c8cc', 1, 4); else if (w === 'smg') k.box(V(h.x - 0.01, h.y + 0.08, h.z - 0.08), [0.018, 0.04, 0.12], '#2d3033'); }
+  if (w === 'crossbow') k.limb(V(h.x, h.y - 0.1, h.z + 0.02), V(h.x, h.y + 0.32, h.z - 0.06), 0.02, 0.016, wood, 1, 4).limb(V(h.x - 0.17, h.y + 0.22, h.z), V(h.x, h.y + 0.3, h.z - 0.06), 0.009, 0.013, '#4a4f54', 1, 4).limb(V(h.x, h.y + 0.3, h.z - 0.06), V(h.x + 0.17, h.y + 0.22, h.z), 0.013, 0.009, '#4a4f54', 1, 4);
+  if (w === 'axe') k.limb(V(h.x, h.y - 0.3, h.z + 0.04), V(h.x, h.y + 0.42, h.z - 0.06), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.37, h.z - 0.13), [0.016, 0.17, 0.12], '#b9bfc4', 0.12);
+  if (w === 'bow') { const q = [[-0.36, 0.09], [-0.2, -0.02], [0, -0.05], [0.2, -0.02], [0.36, 0.09]].map(([a, b]) => V(h.x, h.y + a, h.z + b)); for (let i = 1; i < 5; i++) k.limb(q[i - 1], q[i], 0.012, 0.012, wood, 1, 4); k.limb(q[0], q[4], 0.003, 0.003, '#e8dfc8', 1, 3); }
+  if (w === 'sling') k.limb(V(h.x, h.y, h.z), V(h.x + 0.02, h.y - 0.22, h.z - 0.02), 0.006, 0.006, '#d9c9a0', 1, 3).ball(V(h.x + 0.02, h.y - 0.23, h.z - 0.02), [0.05, 0.04, 0.05], '#8b8577');
+  k.at(J.shield, y).limb(V(-0.165, y + 0.01, 0), V(-0.185, y - 0.16, -0.02), 0.05, 0.036, s, 1).limb(V(-0.163, y + 0.015, 0), V(-0.178, y - 0.075, -0.008), 0.062, 0.055, sleeve, 1).limb(V(-0.185, y - 0.16, -0.02), V(-0.13, y - 0.18, -0.16), 0.035, 0.027, s, 1);
+  const d = o.shield; if (!d) return;
+  const p = V(-0.12, y - (d.drop || 0.2), -0.2);
+  if (d.kite) { // round top, long point
+    const g = (s, z) => { const e = [], n = k.hi ? 14 : 6; for (let i = 0; i <= n; i++) { const a = Math.PI * i / n; e.push([Math.cos(a) * d.w / 2 * s, d.h * 0.28 + Math.sin(a) * d.w / 2 * s]); } e.push([0, d.h * 0.28 - (d.h - d.w / 2) * s]); return [e, z]; };
+    for (const [[e, z], color] of [[g(1, 0), d.rim || leather], [g(0.88, 0.006), d.color]]) k.fan(p, e, z, color, 0.22);
+    k.ball(V(p.x - 0.014, p.y + d.h * 0.24, p.z - 0.075), [0.07, 0.07, 0.05], d.boss || iron); return;
+  }
+  k.shell(p, d.w, d.h, d.color, d.rim || bronze, 0.22);
+  if (d.spine) k.box(V(p.x - 0.022, p.y, p.z - 0.095), [0.022, d.h * 0.78, 0.022], d.spine, 0, 0.22);
+  k.ball(V(p.x - 0.022, p.y, p.z - 0.095), [d.w * 0.26, d.w * (d.spine ? 0.42 : 0.26), 0.06], d.boss || iron);
+  if (k.hi && d.mark) for (const q of [-1, 1]) k.box(V(p.x - 0.018 + q * d.w * 0.22, p.y + q * d.h * 0.17, p.z - 0.082 - q * 0.015), [d.w * 0.16, d.h * 0.13, 0.012], d.mark, 0, 0.22, 0.6);
+}
+// ---- horse and rider
+function steed(k, o) {
+  const c = o.coat || '#6d4527', dark = o.mane || '#2c1d13', b = o.pony ? 0.93 : 1;
+  k.at(J.horse).ball(V(0, 0.62, 0.02), [0.29, 0.34, 0.86], c).ball(V(0, 0.64, -0.3), [0.27, 0.36, 0.34], c).ball(V(0, 0.65, 0.32), [0.3, 0.35, 0.36], c);
+  k.at(J.neck, 0.7, -0.38).limb(V(0, 0.66, -0.36), V(0, 1.0, -0.62), 0.125, 0.07, c, 1.25).limb(V(0, 1.03, -0.58), V(0, 0.87, -0.86), 0.075, 0.042, c, 1.15).ball(V(0, 0.865, -0.86), [0.085, 0.085, 0.09], dark);
+  k.limb(V(0, 0.78, -0.36), V(0, 1.07, -0.56), 0.022, 0.026, dark, 3.4);
+  if (k.hi) k.limb(V(-0.04, 1.05, -0.58), V(-0.05, 1.13, -0.58), 0.022, 0.004, c, 1, 4).limb(V(0.04, 1.05, -0.58), V(0.05, 1.13, -0.58), 0.022, 0.004, c, 1, 4);
+  if (k.hi && !o.bareback) k.limb(V(0, 0.925, -0.78), V(0, 0.905, -0.8), 0.062, 0.06, leather, 1.1).limb(V(0.05, 0.9, -0.79), V(0.1, 0.92, -0.2), 0.007, 0.007, leather, 1, 3).limb(V(-0.05, 0.9, -0.79), V(-0.1, 0.92, -0.2), 0.007, 0.007, leather, 1, 3);
+  if (k.hi && o.bareback) k.limb(V(0, 0.76, -0.42), V(0, 0.74, -0.44), 0.125, 0.125, '#b59a62', 1.25); // Numidians rode with a neck rope, no bridle
+  k.at(J.tail, 0.74, 0.46).limb(V(0, 0.74, 0.46), V(0, 0.36, 0.6), 0.045, 0.02, dark, 1);
+  for (const [x, z, up, low] of [[-0.09, -0.32, J.legFL, J.footFL], [0.09, -0.32, J.legFR, J.footFR], [-0.1, 0.34, J.legBL, J.footBL], [0.1, 0.34, J.legBR, J.footBR]]) {
+    const back = z > 0; k.at(up, 0.56, z).limb(V(x, 0.6, z), V(x, 0.3, z + (back ? 0.03 : 0)), back ? 0.085 : 0.068, 0.038, c, 1.2);
+    k.at(low, 0.56, z, 0.3).limb(V(x, 0.31, z + (back ? 0.03 : 0)), V(x, 0.05, z), 0.036, 0.027, c, 1).limb(V(x, 0.055, z), V(x, 0, z - 0.012), 0.03, 0.042, dark, 1);
+  }
+}
+function rider(k, o) {
+  steed(k, o);
+  k.at(J.horse); if (!o.bareback) k.box(V(0, 0.785, 0.03), [0.25, 0.03, 0.34], o.cloth || '#7b2a23').box(V(-0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, -0.14).box(V(0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, 0.14);
+  // the rider: the same man from the hips up, seated, with bent legs
+  const s = o.skin || '#c8946c', lift = 0.3;
+  for (const x of [-1, 1]) k.limb(V(x * 0.08, 0.84, 0.03), V(x * 0.175, 0.7, -0.13), 0.066, 0.048, o.trousers || s, 1).limb(V(x * 0.175, 0.71, -0.13), V(x * 0.18, 0.47, -0.02), 0.045, 0.03, o.trousers || s, 1).box(V(x * 0.18, 0.45, -0.05), [0.055, 0.045, 0.14], leather);
+  const seated = Object.create(k); // shift every upper-body part up on to the saddle
+  const m = p => V(p.x, p.y + lift, p.z);
+  Object.assign(seated, { limb: (a, b2, ...r) => (k.limb(m(a), m(b2), ...r), seated), ball: (p, ...r) => (k.ball(m(p), ...r), seated), dome: (p, ...r) => (k.dome(m(p), ...r), seated), box: (p, ...r) => (k.box(m(p), ...r), seated), shell: (p, ...r) => (k.shell(m(p), ...r), seated), at: (t, y, ...r) => { k.at(t >= 1 && t <= 4 ? 99 : t || J.horse, (y || 0) + lift, ...r); return seated; } });
+  const upper = { ...o, ride: true };
+  // man() also draws standing legs; feed it a filter that drops them
+  let skip = false; const f = Object.create(seated);
+  f.at = (t, ...r) => { skip = t >= 1 && t <= 4; seated.at(t, ...r); return f; };
+  for (const n of ['limb', 'ball', 'dome', 'box', 'shell']) f[n] = (...a) => { if (!skip) seated[n](...a); return f; };
+  man(f, upper);
+}
+
+// ---- a war elephant with its driver, no tower
+function elephant(k, o) {
+  const c = o.coat || '#77706a', d = '#5f5954';
+  k.at(J.horse).ball(V(0, 1.02, 0.08), [0.78, 0.86, 1.35], c).ball(V(0, 1.05, -0.38), [0.66, 0.78, 0.6], c).ball(V(0, 0.98, 0.5), [0.7, 0.8, 0.6], c);
+  k.at(J.neck, 1.15, -0.6).ball(V(0, 1.24, -0.82), [0.5, 0.56, 0.5], c).limb(V(0, 1.16, -1.0), V(0, 0.72, -1.16), 0.12, 0.075, c).limb(V(0, 0.73, -1.16), V(0, 0.3, -1.08), 0.075, 0.04, c);
+  for (const x of [-1, 1]) { k.box(V(x * 0.37, 1.2, -0.68), [0.06, 0.5, 0.4], d, 0, x * 0.55); k.limb(V(x * 0.12, 1.06, -1.0), V(x * 0.15, 0.88, -1.24), 0.032, 0.026, bone, 1, 5).limb(V(x * 0.15, 0.88, -1.24), V(x * 0.14, 0.92, -1.4), 0.026, 0.006, bone, 1, 5); if (k.hi) k.ball(V(x * 0.21, 1.27, -0.98), [0.035, 0.035, 0.035], '#1c1714'); }
+  k.at(J.tail, 1.2, 0.76).limb(V(0, 1.2, 0.76), V(0, 0.7, 0.84), 0.03, 0.014, d);
+  for (const [x, z, up, low] of [[-0.24, -0.4, J.legFL, J.footFL], [0.24, -0.4, J.legFR, J.footFR], [-0.24, 0.5, J.legBL, J.footBL], [0.24, 0.5, J.legBR, J.footBR]]) { k.at(up, 0.8, z).limb(V(x, 0.95, z), V(x, 0.42, z), 0.18, 0.13, c); k.at(low, 0.8, z, 0.42).limb(V(x, 0.44, z), V(x, 0, z), 0.13, 0.14, d); }
+  k.at(J.horse); if (o.cloth) k.box(V(0, 1.44, 0.08), [0.5, 0.04, 0.55], o.cloth).box(V(-0.36, 1.18, 0.08), [0.05, 0.42, 0.55], o.cloth, 0, 0, -0.35).box(V(0.36, 1.18, 0.08), [0.05, 0.42, 0.55], o.cloth, 0, 0, 0.35);
+  k.limb(V(0, 1.42, -0.5), V(0, 1.68, -0.5), 0.1, 0.13, o.tunic || '#e2d5b5', 0.7).ball(V(0, 1.79, -0.5), [0.13, 0.16, 0.15], '#8a5d3f').dome(V(0, 1.8, -0.49), [0.16, 0.17, 0.17], '#1d1510');
+  for (const x of [-1, 1]) k.limb(V(x * 0.13, 1.66, -0.5), V(x * 0.14, 1.46, -0.68), 0.04, 0.028, '#8a5d3f').limb(V(x * 0.1, 1.44, -0.5), V(x * 0.25, 1.2, -0.66), 0.06, 0.04, '#8a5d3f');
+}
+
+// ---- who wore what. Shield and cloak colours mark the sides; they are a drawing choice.
+const R = '#94302a', Rd = '#782822', Bl = '#2f6ba3', Bd = '#28598a', white = '#e9e2d2';
+const oval = (color, spine, mark) => ({ w: 0.4, h: 0.66, color, spine, mark });
+const round = (color, w = 0.32, boss = bronze) => ({ w, h: w, color, boss, drop: 0.16 });
+const looks = {
+  legionary: k => man(k, { tunic: '#9c3b2e', plate: true, greaves: true, head: 'helmet', feathers: true, weapon: 'pilum', shield: oval(R, bone, '#d9b14a') }),
+  legionaryMail: k => man(k, { tunic: '#c8b48f', mail: true, chest: mail, greaves: true, head: 'helmet', feathers: true, weapon: 'pilum', shield: oval(Rd, bone, '#d9b14a') }),
+  veles: k => man(k, { tunic: '#d8ccae', head: 'wolf', weapon: 'javelin', shield: round(R, 0.34) }),
+  velesPlain: k => man(k, { tunic: '#a8493a', head: 'cap', cap: '#8a6b45', weapon: 'javelin', shield: round(Rd, 0.34) }),
+  eques: k => rider(k, { tunic: white, hem: '#8e2430', chest: '#ddd2b8', head: 'helmet', plume: R, cloak: R, weapon: 'spear', shield: round(R, 0.36), cloth: Rd, coat: '#6d4527' }),
+  allyRider: k => rider(k, { tunic: '#b5523f', plate: true, head: 'helmet', plume: white, weapon: 'spear', shield: round('#b8432f', 0.36, white), cloth: '#c9b184', coat: '#8a5a33' }),
+  gaul: k => man(k, { trousers: '#2c5f8c', check: '#d0b36a', head: 'bare', hair: '#c08a3c', long: true, moustache: true, skin: '#d9a884', weapon: 'long', shield: oval(Bl, wood, '#e6d8a8') }),
+  gaulPlaid: k => man(k, { trousers: '#9a7a45', check: '#2c5f8c', head: 'bare', hair: '#94602c', long: true, moustache: true, skin: '#d9a884', cloak: Bl, weapon: 'long', shield: oval('#d8c79c', Bl, Bl) }),
+  spaniard: k => man(k, { tunic: '#f1ecdf', hem: '#6d2a78', head: 'cap', cap: '#6f5a3c', hair: '#2d2018', weapon: 'short', shield: oval(Bl, '#e6d8a8') }),
+  libyan: k => man(k, { tunic: '#3f6b95', mail: true, chest: mail, greaves: true, head: 'helmet', skin: '#a8754f', beard: true, hair: '#231811', weapon: 'spear', shield: oval(Bd, bone, bone) }),
+  slinger: k => man(k, { tunic: '#e4d8ba', hem: Bl, head: 'bare', hair: '#2d2018', band: Bl, weapon: 'sling', cloak: null }),
+  spearman: k => man(k, { tunic: '#7fa3bf', head: 'cap', skin: '#a8754f', weapon: 'javelin', shield: round(Bl, 0.34) }),
+  celtRider: k => rider(k, { tunic: '#8a7445', mail: true, chest: mail, trousers: '#2c5f8c', head: 'helmet', metal: iron, plume: Bl, cloak: Bl, moustache: true, hair: '#c08a3c', skin: '#d9a884', weapon: 'spear', shield: { ...oval(Bl, bone), w: 0.34, h: 0.5 }, cloth: '#bfa46a', coat: '#4d3322' }),
+  spanishRider: k => rider(k, { tunic: '#f1ecdf', hem: '#6d2a78', head: 'cap', cap: '#6f5a3c', cloak: Bd, weapon: 'spear', shield: round(Bl, 0.34), cloth: Bd, coat: '#8a5a33' }),
+  ligurian: k => man(k, { tunic: '#8c7a58', hem: Bd, head: 'bare', hair: '#5a3b22', long: true, beard: true, weapon: 'spear', shield: oval(Bl, wood) }),
+  carthaginian: k => man(k, { tunic: '#e8dfc9', hem: '#6d2a78', chest: '#ddd3ba', greaves: true, head: 'helmet', plume: Bl, skin: '#b07f58', beard: true, hair: '#1f1611', weapon: 'spear', shield: round(Bl, 0.46, bone) }),
+  triarius: k => man(k, { tunic: '#9c3b2e', mail: true, chest: mail, greaves: true, head: 'helmet', plume: '#2a1b2f', weapon: 'spear', shield: oval(R, bone, '#d9b14a') }),
+  elephant: k => elephant(k, { cloth: Bl }),
+  numidian: k => rider(k, { tunic: '#a9c0cf', head: 'bare', hair: '#19110c', beard: true, skin: '#7d5236', weapon: 'javelin', shield: round('#3a78ad', 0.34, '#d8c08c'), bareback: true, pony: true, coat: '#a57f55', mane: '#3b2818' })
+};
+// how the weapon arm fights: 1 thrust, 2 slash, 3 throw, 4 sling
+const style = { legionary: 1, legionaryMail: 1, veles: 3, velesPlain: 3, eques: 1, allyRider: 1, gaul: 2, gaulPlaid: 2, spaniard: 1, libyan: 1, slinger: 4, spearman: 3, celtRider: 1, spanishRider: 1, numidian: 3, ligurian: 1, carthaginian: 1, triarius: 1, elephant: 1 };
+
+// ---- the joints. move = (stride phase, how hard it walks 0..1.6, how hard it fights 0..1 or -1 when fallen, a random number)
+const glsl = `
+attribute vec4 part; attribute vec4 move; uniform float uT, uHorse, uStyle;
+void turnX(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.yz -= o; p.yz = vec2(c*p.y - s*p.z, s*p.y + c*p.z) + o; n.yz = vec2(c*n.y - s*n.z, s*n.y + c*n.z); }
+void turnZ(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.xy -= o; p.xy = vec2(c*p.x - s*p.y, s*p.x + c*p.y) + o; n.xy = vec2(c*n.x - s*n.y, s*n.x + c*n.y); }
+void act(inout vec3 p, inout vec3 n){
+  float t = part.x, ph = move.x, g = move.y, f = max(move.z, 0.), sd = move.w * 6.2832; bool dead = move.z < 0.;
+  if (dead) {
+    if (t == 5.) { turnX(p, n, 1.2 + 1.6 * move.w, part.yz); turnZ(p, n, .5, vec2(.16, part.y)); }
+    else if (t == 6.) turnZ(p, n, -.5 - move.w, vec2(-.16, part.y));
+    else if (t == 1. || t == 3.) turnX(p, n, .5 * move.w, part.yz);
+    else if (t == 2. || t == 4.) turnX(p, n, -.35 * move.w, part.yz);
+    return;
+  }
+  if (uHorse > 1.5) {                              // guns, vehicles, ships and aircraft: wheels, recoil, oars and swell
+    float shot = fract(uT * .23 + move.w * 7.), kick = f * smoothstep(.0, .015, shot) * (1. - smoothstep(.03, .3, shot));
+    if (t == 30.) turnX(p, n, -ph, part.yz);
+    if (t == 31.) p.z += part.w * kick;
+    if (t == 34.) turnX(p, n, -part.w * f * (smoothstep(.0, .06, shot) * (1. - smoothstep(.35, .9, shot))), part.yz); // throwing arm: quick up, slow back
+    if (t == 32.) { p.y += sin(ph * 1.5) * .12 * min(g, 1.) * abs(p.x); p.z += cos(ph * 1.5) * .18 * min(g, 1.) * abs(p.x); }
+    if (t == 33.) turnZ(p, n, uT * 40., vec2(0., part.y));
+    if (uHorse > 2.5) { turnZ(p, n, .035 * sin(uT * .9 + sd), vec2(0.)); turnX(p, n, .02 * sin(uT * .7 + sd * 2.), vec2(0.)); }
+    return;
+  }
+  if (t >= 1. && t <= 4.) {                       // a man's legs: swing from the hip, bend the knee as the foot comes forward
+    float q = (t == 1. || t == 3.) ? ph : ph + 3.14159;
+    if (t >= 3.) turnX(p, n, -(1.15 * min(g, 1.3) * max(0., cos(q)) + .12 * f), vec2(part.w, 0.));
+    turnX(p, n, sin(q) * .6 * g + ((t == 1. || t == 3.) ? .32 : -.3) * f * (1. - min(g, 1.)), part.yz);
+    p.y += .03 * g * abs(cos(ph)) - .02 * f;
+    return;
+  }
+  if (t >= 11. && t <= 24. && t != 15. && t != 16.) { // a horse's legs
+    float leg = t > 20. ? t - 21. : t - 11., q = ph + (leg < .5 ? 0. : leg < 1.5 ? .7 : leg < 2.5 ? 3.3 : 4.);
+    if (t > 20.) turnX(p, n, (leg < 1.5 ? -1. : -.75) * 1.2 * min(g, 1.2) * max(0., cos(q)), vec2(part.w, part.z));
+    turnX(p, n, sin(q) * .62 * g, part.yz);
+  }
+  if (t == 15.) turnX(p, n, .1 * g * sin(ph + 1.) + .07 * sin(uT * 1.3 + sd) - .16 * max(0., g - .6), part.yz);
+  if (t == 16.) turnX(p, n, -.75 * g + .12 * sin(uT * 2. + sd), part.yz);
+  if (t == 5.) {
+    float w = fract(uT * (uStyle == 3. ? .42 : .8) + move.w * 3.), hit = smoothstep(.45, .6, w) * (1. - smoothstep(.6, .95, w)), a = -sin(ph) * .32 * min(g, 1.) * (1. - f) * (1. - uHorse);
+    if (uStyle == 1.) { a += f * (-.95 - .25 * hit); turnX(p, n, a, part.yz); p.z -= f * (.26 * hit - .08); }
+    else if (uStyle == 2.) turnX(p, n, a + f * mix(1.9, .15, hit), part.yz);
+    else if (uStyle == 3.) turnX(p, n, a + f * mix(2.75, 1.1, hit), part.yz);
+    else if (uStyle == 5.) { turnX(p, n, a - f * (1.28 + .1 * hit), part.yz); p.z += f * .05 * hit; }
+    else { turnX(p, n, a + f * 2.8, part.yz); turnZ(p, n, f * .45 * sin(uT * 13. + sd), vec2(.17, part.y)); }
+  }
+  if (t == 6.) turnX(p, n, sin(ph) * .16 * min(g, 1.) * (1. - uHorse) + f * (.22 + .1 * sin(uT * 4. + sd)), part.yz);
+  if (uHorse > .5) { if (t < 11. || t == 15. || t == 16.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
+  else { turnX(p, n, -(.13 * g + .14 * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
+}`;
+const clock = { value: 0 }, rig = { elephant: 1 }, smoke = {}; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
+for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
+function animate(material, horse, st) {
+  material.onBeforeCompile = s => {
+    Object.assign(s.uniforms, { uT: clock, uHorse: { value: horse }, uStyle: { value: st } });
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + glsl)
+      .replace('#include <beginnormal_vertex>', 'vec3 aP = position, aN = normal; act(aP, aN); vec3 objectNormal = aN;')
+      .replace('#include <begin_vertex>', s.vertexShader.includes('#include <beginnormal_vertex>') && !s.vertexShader.includes('vHighPrecisionZW') ? 'vec3 transformed = aP;' : 'vec3 dP = position, dN = vec3(0.); act(dP, dN); vec3 transformed = dP;');
+  };
+  material.customProgramCacheKey = () => 'soldier'; return material;
+}
+// Turns the plain words an outfit may use (armour, helmet, shield names) into the parts above.
+function plain(o) {
+  o = { ...o };
+  if (o.armour === 'mail') Object.assign(o, { mail: o.mail || 'long', chest: o.chest || mail }); if (o.armour === 'plate') Object.assign(o, { steel: o.metal || steel, legs: o.legs ?? true, sleeve: o.metal || steel });
+  if (o.armour === 'cuirass') o.steel ||= o.metal || steel, o.skirt ||= o.tunic; if (o.armour === 'scale') o.steel ||= '#a08a5a'; if (o.armour === 'linen') o.steel ||= '#e6dfcc';
+  o.head ||= ({ none: 'bare', cone: 'conical' })[o.helmet] || o.helmet || 'bare'; o.weapon = ({ sword: 'long', sabre: 'curved', lance: 'spear' })[o.weapon] || o.weapon; o.hair ||= '#3a281b';
+  if (typeof o.shield === 'string') { const c = { color: o.shieldColor || o.tunic, rim: o.shieldRim }; o.shield = { round: { w: 0.36, h: 0.36, drop: 0.16 }, big: { w: 0.46, h: 0.46, drop: 0.18 }, oval: { w: 0.38, h: 0.6 }, tall: { w: 0.36, h: 0.72 }, kite: { w: 0.3, h: 0.74, kite: true }, heater: { w: 0.3, h: 0.42, kite: true } }[o.shield]; if (o.shield) Object.assign(o.shield, c); }
+  return o;
+}
+window.Figures = {
+  clock, get looks() { return Object.keys(looks); },
+  smoke, kit: { J, V, man, steed, wood, iron, steel },
+  // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
+  model(name, kind, draw, puff = 0) { looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
+  // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
+  add(outfits) {
+    const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };
+    for (const name of Object.keys(outfits)) {
+      const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; } continue; }
+      looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
+      const fires = /musket|rifle|smg/.test(o.weapon); smoke[name] = fires && !mount ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
+      style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
+    }
+  },
+  // two InstancedMeshes per look: detailed for soldiers near the camera, plain for the rest
+  make(look, count) {
+    const horse = rig[look] || 0;
+    return [true, false].map(hi => {
+      const k = builder(hi); (looks[look] || looks.spearman)(k); // an outfit nobody has described yet gets a plain spearman
+      const g = k.done(), move = new THREE.InstancedBufferAttribute(new Float32Array(count * 4), 4); move.setUsage(THREE.DynamicDrawUsage); g.setAttribute('move', move);
+      const m = new THREE.InstancedMesh(g, animate(new THREE.MeshLambertMaterial({ vertexColors: true }), horse, style[look] || 1), count);
+      m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(count * 3), 3); m.instanceColor.setUsage(THREE.DynamicDrawUsage); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      m.customDepthMaterial = animate(new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking }), horse, style[look] || 1); m.frustumCulled = false; m.castShadow = true; m.count = 0; return m;
+    });
+  }
+};
+}

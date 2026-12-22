@@ -1,0 +1,47 @@
+at 53.9690 -1.2640
+bearing 0
+scale 1
+exag 2.5
+cover fields
+dead 1200 5500
+level outline
+where Marston Moor, west of York, England :: Open moor and rye fields between the villages of Tockwith and Long Marston, below a low ridge. :: The field is certain. A lane still runs between the two lines.
+city York 53.960 -1.082 The besieged city that Rupert had just freed
+city Newcastle 54.978 -1.613 Home of the whitecoats
+place town -2000 -150 Tockwith :: The village on the western side.
+place town 1700 -500 Long Marston :: The village on the eastern side.
+place hill 100 -1000 Marston Hill :: The low ridge where the allies stood.
+trench 4 -1500,-60 -500,-20 500,-30 1300,-60 Ditch :: A drainage ditch in front of the Royalists. Whether it reached all the way is disputed.
+wood -700,1500 100,1550 50,2100 -750,2000
+side a #c79a18
+side b #1668a8
+phase 90 17:30 Two armies until evening :: Prince Rupert has freed York without a fight and now wants a battle. Three armies face him: two of Parliament and one of Scots. The guns fire for hours. In the evening Rupert decides that nothing more will happen, and his men start to cook. :: attested=The guns in the afternoon and the late hour. ; approximate=Rupert's supper.
+phase 40 Attack in the thunder :: At half past seven the whole allied line runs down the slope through rain and thunder. On the left Oliver Cromwell's horsemen break the first line of Royalist cavalry. :: attested=The thunderstorm, the hour and Cromwell's success against Byron.
+phase 40 Two battles in one :: Rupert charges Cromwell in person, but Leslie's Scottish riders strike him from the side. On the other wing Goring's Royalists scatter Fairfax's cavalry. :: attested=Leslie's attack and Goring's success.
+phase 40 The centre wavers :: Royalist horsemen cut into the allied infantry. Whole regiments run. Some Scots hold, with their pikes in the ground. :: attested=The break in the allied centre and the stand of some Scottish regiments.
+phase 45 Cromwell comes round :: Cromwell keeps his men together, rides behind the Royalist army and beats Goring on the other side of the field. :: attested=The ride round and the defeat of Goring.
+phase 45 The whitecoats :: Newcastle's whitecoats refuse to give up and die almost to the last man under the moon. The north of England is lost to the king. :: attested=The last stand. ; disputed=Where it was, and whether they had a choice.
+unit a_c a horse 4200 ironside -1250,-450,0,650,150 Cromwell's cavalry :: Soon known as Ironsides. Leslie's Scots rode in the third line.
+. | !-1250,120 *0.97 | !-1200,330 *0.94 | -900,850,60 | !900,600,120 *0.92 | !250,650,-120 *0.91
+unit a_m a foot 6000 new-model,new-model-pike -550,-450,0,550,110 Manchester's foot :: Under Lawrence Crawford.
+!. | !-550,30 *0.98 | !-500,200 *0.96 | !-450,350,30 *0.95 | !-300,500,40 *0.94 | !-150,650 *0.93
+unit a_s a foot 8000 scots-1644 200,-500,0,800,150 Scottish foot :: With the Earl of Leven, who commanded all three armies.
+!. | !200,-40 *0.98 | !200,10 *0.95 | !200,-120 *0.9 | !200,150 *0.89 | !200,350
+unit a_f a horse 3200 ironside 1200,-500,0,600,130 Fairfax's cavalry :: They had to ride through lanes and bushes.
+. | !1200,-60 *0.95 | !~1150,-500 *0.86 | ~900,-1900,190 *0.84 | ~700,-3000 | .
+unit a_y a foot 3000 musketeer-1600 700,-700,0,450,100 Yorkshire foot :: 
+. | !700,-150 *0.97 | !700,-100 *0.92 | !~600,-1100,180 *0.86 | ~600,-2200 | .
+unit a_g a gun 30 cannon -100,-600,0,1500,20 Allied guns :: 
+!. | . | . | . | . | .
+unit r_b b horse 2900 cavalier -1250,250,180,700,130 Byron's cavalry :: The right wing.
+. | !-1250,300 *0.92 | !~-1200,900,0 *0.8 | ~-700,2600,30 *0.72 | ~200,4300 | .
+unit r_r b horse 650 cavalier -300,1000,180,300,80 Rupert's Lifeguard :: With the prince himself.
+. | -900,800,200 | !-1050,470,200 *0.85 | ~-600,1900,20 *0.7 | ~200,3600 | .
+unit r_i b foot 7000 royal-foot,pikeman-tercio -150,300,180,1000,120 Rupert's foot :: In blue and green coats.
+!. | !-150,130 *0.97 | !-150,170 *0.93 | !. *0.86 | !~0,700,20 *0.6 | ~300,2300 *0.5
+unit r_w b foot 3000 whitecoat 250,650,180,500,100 Newcastle's whitecoats :: Named after their coats of undyed wool. They arrived late.
+. | 250,450 | !250,220 *0.97 | !. *0.93 | !100,550 *0.8 | !0,650,180,250,150 *0.1
+unit r_g b horse 2700 cavalier 1200,250,180,650,130 Goring's cavalry :: The left wing.
+. | !1200,120 *0.97 | !1150,-200 *0.95 | !700,-350,250 *0.93 | !~1000,250,60 *0.72 | ~900,2200,10 *0.62
+unit r_bl b horse 600 cavalier 200,900,180,300,70 Blakiston's cavalry :: They charged straight through the middle.
+. | . | 200,450 | !250,-250 *0.85 | ~250,500,0 *0.6 | ~500,2200

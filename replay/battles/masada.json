@@ -1,0 +1,1367 @@
+{
+ "id": "masada",
+ "title": "Siege of Masada, 73",
+ "summary": "The Romans built a huge ramp up the desert cliff to reach the last rebel fortress.",
+ "date": "73 to 74",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Masada, by the Dead Sea",
+  "text": "A flat-topped rock 400 m above the shore, with Herod's palace on it. The Roman ramp, camps and wall can still be seen.",
+  "note": "The rock, the ramp and the camps are certain.",
+  "at": [
+   31.3153,
+   35.3536
+  ],
+  "label": "Siege of Masada",
+  "views": [
+   [
+    "Region",
+    31.3153,
+    35.3536,
+    2.4
+   ],
+   [
+    "Battlefield",
+    31.3153,
+    35.3536,
+    91.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/masada-region.jpg",
+    "x": 0.588470458984375,
+    "y": 0.40008544921875,
+    "w": 0.019439697265625,
+    "h": 0.016265869140625
+   },
+   {
+    "file": "maps/masada-field.jpg",
+    "x": 0.5980603694915771,
+    "y": 0.4082210063934326,
+    "w": 0.0002880096435546875,
+    "h": 0.00021314620971679688
+   }
+  ],
+  "places": [
+   [
+    "Jerusalem",
+    31.778,
+    35.235,
+    "city",
+    1,
+    "Fell to Titus three years earlier"
+   ],
+   [
+    "En Gedi",
+    31.461,
+    35.392,
+    "city",
+    1,
+    "Town raided by the rebels for food"
+   ]
+  ]
+ },
+ "terrain": "battles/masada-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 0.6,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.6 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 4,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Lucius Flavius Silva",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Sicarii rebels",
+   "short": "Sicarii rebels",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Eleazar ben Ya'ir",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 8,000 to 9,000",
+    "About 960, with families"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "About 960 dead, 7 survivors (Josephus)"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,501 and 960."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 1740,
+   "hills": 577
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 18,
+   "title": "The last fortress",
+   "text": "Jerusalem has fallen, but a group of rebels called the Sicarii still lives on this rock with their families. Silva arrives with the Tenth Legion and builds eight camps.",
+   "sure": [
+    [
+     "attested",
+     "The Tenth Legion under Silva, and about 960 people on the rock."
+    ]
+   ],
+   "camera": {
+    "r": -232,
+    "f": -719,
+    "dist": 1329,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "11:00",
+   "play": 17,
+   "title": "A wall in the desert",
+   "text": "The Romans close the rock in with a stone wall. Water and food have to be carried in from far away. The people above have full cisterns and stores.",
+   "sure": [
+    [
+     "attested",
+     "The wall round the rock."
+    ]
+   ],
+   "camera": {
+    "r": 28,
+    "f": -947,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "14:00",
+   "play": 16,
+   "title": "Building the ramp",
+   "text": "On the western side, the Romans pile earth and stones on a natural spur until it reaches the wall. Thousands of labourers carry the loads.",
+   "sure": [
+    [
+     "attested",
+     "The ramp on the western side."
+    ],
+    [
+     "approximate",
+     "The number of labourers."
+    ]
+   ],
+   "camera": {
+    "r": -122,
+    "f": -749,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "play": 19,
+   "title": "Tower and ram",
+   "text": "A tower covered with iron is pushed up the ramp, and its ram breaks the wall. The defenders build a second wall of wood and earth. The Romans set it on fire.",
+   "sure": [
+    [
+     "attested",
+     "The siege tower with its ram, and the breach."
+    ],
+    [
+     "approximate",
+     "The burning second wall is told only by Josephus."
+    ]
+   ],
+   "camera": {
+    "r": -26,
+    "f": -486,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:00",
+   "play": 18,
+   "title": "Silence on the summit",
+   "text": "Next morning the Romans climb in and nobody fights them. Josephus writes that the defenders had chosen to die rather than be taken. Two women and five children were found alive.",
+   "sure": [
+    [
+     "attested",
+     "The seven survivors, as told by Josephus."
+    ],
+    [
+     "disputed",
+     "What happened in the last night. Digs have found few remains, and many scholars doubt parts of the story."
+    ]
+   ],
+   "camera": {
+    "r": -40,
+    "f": -105,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "18:00",
+   "end": "19:30",
+   "play": 15,
+   "title": "The war is over",
+   "text": "The Great Revolt ends here, in the spring of 73 or 74. Much later Masada becomes one of Israel's best-known places.",
+   "sure": [
+    [
+     "disputed",
+     "The year. The traditional date is April 73; inscriptions about Silva point to 74."
+    ]
+   ],
+   "camera": {
+    "r": -232,
+    "f": -719,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "s_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Tenth Legion",
+   "men": 4800,
+   "led": "Lucius Flavius Silva",
+   "about": "The same legion that had camped on the Mount of Olives.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:31",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -463.0,
+     -919.0,
+     0.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -463.0,
+     -919.0,
+     0.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -463.0,
+     -919.0,
+     0.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:09",
+     -463.0,
+     -919.0,
+     0.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:24",
+     -93.0,
+     -793.0,
+     0.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -93.0,
+     -793.0,
+     0.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:06",
+     -93.0,
+     -793.0,
+     0.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:36",
+     -37.0,
+     -571.0,
+     0.0,
+     150.0,
+     220.0,
+     0,
+     0,
+     0.9975,
+     0.25
+    ],
+    [
+     "16:00",
+     -37.0,
+     -571.0,
+     0.0,
+     150.0,
+     220.0,
+     0,
+     0,
+     0.9917,
+     0.25
+    ],
+    [
+     "16:06",
+     -37.0,
+     -571.0,
+     0.0,
+     150.0,
+     220.0,
+     0,
+     0,
+     0.9917,
+     0.25
+    ],
+    [
+     "17:36",
+     0.0,
+     32.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9917,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     32.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9917,
+     0.05
+    ],
+    [
+     "19:30",
+     0.0,
+     32.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9917,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_a",
+   "side": "a",
+   "kind": "foot",
+   "label": "Auxiliaries, east side",
+   "men": 1200,
+   "led": "Lucius Flavius Silva",
+   "about": "They watched the Snake Path from below.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "roman-imperial",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     -500.0,
+     1522.0,
+     180.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_b",
+   "side": "a",
+   "kind": "foot",
+   "label": "Auxiliaries, south side",
+   "men": 1000,
+   "led": "Lucius Flavius Silva",
+   "about": "In the smaller camps along the wall.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "roman-imperial",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     1260.0,
+     -697.0,
+     310.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Ramp builders",
+   "men": 1500,
+   "led": "Lucius Flavius Silva",
+   "about": "Soldiers and labourers. Thousands more, probably prisoners, are not drawn.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     56.0,
+     -1125.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     56.0,
+     -1125.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:38",
+     56.0,
+     -1125.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     19.0,
+     -888.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     19.0,
+     -888.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:09",
+     19.0,
+     -888.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:24",
+     -19.0,
+     -523.0,
+     0.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -19.0,
+     -523.0,
+     0.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:06",
+     -19.0,
+     -523.0,
+     0.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:51",
+     -19.0,
+     -523.0,
+     180.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:36",
+     56.0,
+     -919.0,
+     180.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     56.0,
+     -919.0,
+     180.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     56.0,
+     -919.0,
+     180.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     56.0,
+     -919.0,
+     180.0,
+     70.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Siege tower",
+   "men": 1,
+   "led": "Lucius Flavius Silva",
+   "about": "About 28 m high, says Josephus, with a ram inside.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-tower",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:19",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -19.0,
+     -888.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -19.0,
+     -888.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -19.0,
+     -888.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -19.0,
+     -888.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:24",
+     -19.0,
+     -254.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     -19.0,
+     -254.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "18:00",
+     -19.0,
+     -254.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     -19.0,
+     -254.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "d_m",
+   "side": "b",
+   "kind": "foot",
+   "label": "Fighting men",
+   "men": 300,
+   "led": "Eleazar ben Ya'ir",
+   "about": "Under Eleazar ben Ya'ir.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hoplite",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:05",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:06",
+     19.0,
+     -159.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:36",
+     -222.0,
+     -16.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     0.853,
+     0.05
+    ],
+    [
+     "18:00",
+     -222.0,
+     -16.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "19:30",
+     -222.0,
+     -16.0,
+     180.0,
+     220.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "d_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Families",
+   "men": 660,
+   "led": "Eleazar ben Ya'ir",
+   "about": "Women, children and old people.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "19:30",
+     -222.0,
+     63.0,
+     180.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Siege wall",
+   "kind": "wall",
+   "height": 4,
+   "line": [
+    [
+     -1520.0,
+     -174.0
+    ],
+    [
+     -1334.0,
+     856.0
+    ],
+    [
+     -500.0,
+     1411.0
+    ],
+    [
+     797.0,
+     1331.0
+    ],
+    [
+     1631.0,
+     618.0
+    ],
+    [
+     1446.0,
+     -412.0
+    ],
+    [
+     890.0,
+     -1014.0
+    ],
+    [
+     -222.0,
+     -919.0
+    ],
+    [
+     -964.0,
+     -729.0
+    ],
+    [
+     -1520.0,
+     -174.0
+    ]
+   ],
+   "r": -1520.0,
+   "f": -174.0,
+   "note": "A stone wall right round the rock, so that nobody could slip away."
+  },
+  {
+   "name": "Herod's wall",
+   "kind": "wall",
+   "height": 5,
+   "line": [
+    [
+     -556.0,
+     -95.0
+    ],
+    [
+     -315.0,
+     254.0
+    ],
+    [
+     241.0,
+     254.0
+    ],
+    [
+     649.0,
+     -16.0
+    ],
+    [
+     426.0,
+     -222.0
+    ],
+    [
+     -130.0,
+     -222.0
+    ],
+    [
+     -556.0,
+     -95.0
+    ]
+   ],
+   "r": -556.0,
+   "f": -95.0,
+   "note": "The wall round the edge of the summit."
+  },
+  {
+   "name": "Northern palace",
+   "kind": "town",
+   "r": -463.0,
+   "f": -63.0,
+   "note": "Built by Herod on three ledges."
+  },
+  {
+   "name": "The ramp",
+   "kind": "hill",
+   "r": -19.0,
+   "f": -412.0,
+   "note": "On a spur of rock on the western side."
+  },
+  {
+   "name": "Silva's camp",
+   "kind": "camp",
+   "r": -463.0,
+   "f": -1014.0,
+   "note": "The main legion camp."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Rome",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Masada, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Masada"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

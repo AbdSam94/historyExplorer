@@ -1,0 +1,995 @@
+#egypt-hittite
+Siege of Dapur;1269 BC;34.9;36.6;s
+#persian-1
+Siege of Naxos;490 BC;37.1;25.38;s
+Siege of Eretria;490 BC;38.39;23.79;s
+#persian-2
+Artemisium;480 BC;39.05;23.2;n
+Siege of Potidaea;479 BC;40.19;23.33;s
+Mycale;Aug 479 BC;37.66;27.2;b
+Siege of Sestos;479 BC;40.22;26.4;s
+#theban-spartan
+Tegyra;375 BC;38.5;23.0;b
+Naxos;376 BC;37.15;25.5;n
+Alyzeia;375 BC;38.68;20.93;n
+Cynoscephalae;364 BC;39.42;22.55;b
+Mantinea;362 BC;37.6;22.4;b
+#philip
+Siege of Amphipolis;357 BC;40.82;23.85;s
+Siege of Methone;354 BC;40.47;22.58;s
+Crocus Field;352 BC;39.2;22.8;b
+Siege of Olynthus;348 BC;40.29;23.35;s
+Siege of Perinthus;340 BC;40.97;27.95;s
+Siege of Byzantium;340 BC;41.01;28.98;s
+#alexander
+Siege of Thebes;Dec 335 BC;38.32;23.32;s
+Granicus;May 334 BC;40.32;27.28;b
+Siege of Miletus;334 BC;37.53;27.28;s
+Siege of Halicarnassus;334 BC;37.04;27.42;s
+Issus;Nov 333 BC;36.84;36.2;b
+Siege of Tyre;332 BC;33.27;35.2;s
+Siege of Gaza;Oct 332 BC;31.5;34.46;s
+Persian Gate;Jan 330 BC;30.7;51.6;b
+Jaxartes;Oct 329 BC;40.28;69.6;b
+Sogdian Rock;327 BC;39.3;68.5;s
+Siege of Aornos;Apr 326 BC;34.75;72.83;s
+Mallian campaign;Jan 325 BC;30.2;71.47;s
+#warring-states
+Guiling;354 BC;35.2;114.7;b
+Maling;342 BC;35.9;115.4;b
+Yique;293 BC;34.56;112.47;b
+Siege of Yan (Yancheng);279 BC;31.7;112.3;s
+Siege of Jimo;279 BC;36.6;120.4;s
+Huayang;273 BC;34.6;113.7;b
+Yanyu;269 BC;36.35;113.3;b
+Siege of Handan;257 BC;36.6;114.49;s
+Feiti;233 BC;37.9;114.8;b
+#punic-2
+Siege of Saguntum;219 BC;39.68;-0.28;s
+Rhône Crossing;Sep 218 BC;44.05;4.75;b
+Ticinus;Nov 218 BC;45.2;8.9;b
+Trebia;Dec 218 BC;45.0;9.6;b
+Cissa;218 BC;41.12;1.25;b
+Lake Trasimene;Jun 217 BC;43.19;12.1;b
+Ebro River;217 BC;40.72;0.87;n
+Ager Falernus;217 BC;41.2;14.1;b
+First Battle of Nola;216 BC;40.93;14.53;b
+Dertosa;215 BC;40.81;0.52;b
+Siege of Syracuse;213 BC;37.07;15.29;s
+First Battle of Capua;212 BC;41.08;14.25;b
+Second Battle of Capua;211 BC;41.08;14.26;s
+Upper Baetis;211 BC;38.1;-3.1;b
+Siege of Tarentum;209 BC;40.47;17.23;s
+New Carthage;209 BC;37.6;-0.98;s
+Asculum;209 BC;41.2;15.6;b
+Baecula;208 BC;38.05;-3.4;b
+Metaurus;Jun 207 BC;43.75;12.9;b
+Ilipa;206 BC;37.52;-5.98;b
+Crotona;204 BC;39.08;17.12;b
+Siege of Utica;204 BC;37.05;10.05;s
+Great Plains;203 BC;36.5;8.8;b
+#punic-3
+Lake Tunis;149 BC;36.82;10.25;n
+First Battle of Nepheris;149 BC;36.6;10.4;b
+Port of Carthage;147 BC;36.84;10.33;n
+Second Battle of Nepheris;147 BC;36.6;10.41;b
+#chu-han
+Pengcheng;Apr 205 BC;34.27;117.19;b
+Xingyang;204 BC;34.8;113.4;s
+Jingxing;Oct 205 BC;38.03;114.1;b
+Wei River;Nov 204 BC;36.5;119.4;b
+Chenggao;203 BC;34.85;113.2;b
+Guling;Oct 203 BC;34.0;115.0;b
+#roman-parthian
+Cilician Gates;39 BC;37.28;34.79;b
+Mount Gindarus;38 BC;36.4;36.7;b
+Antony's siege of Phraaspa;36 BC;36.6;47.2;s
+Rhandeia;62;38.8;39.6;b
+Capture of Ctesiphon;116;33.09;44.58;s
+Siege of Hatra;117;35.59;42.72;s
+Sack of Ctesiphon (Severus);198;33.1;44.59;s
+Nisibis;217;37.07;41.21;b
+#gallic
+Bibracte;Jun 58 BC;46.93;4.04;b
+Vosges;Sep 58 BC;47.7;7.2;b
+Axona;57 BC;49.43;3.8;b
+Sabis;57 BC;50.2;3.5;b
+Morbihan Gulf;56 BC;47.55;-2.9;n
+Ambiorix's revolt at Atuatuca;54 BC;50.78;5.46;b
+Siege of Avaricum;52 BC;47.08;2.4;s
+Gergovia;52 BC;45.71;3.12;b
+Lutetia;52 BC;48.85;2.34;b
+Siege of Uxellodunum;51 BC;44.93;1.67;s
+#caesar-civil
+Siege of Brundisium;Mar 49 BC;40.64;17.95;s
+Siege of Massilia;49 BC;43.3;5.37;s
+Ilerda;Jun 49 BC;41.62;0.63;b
+Bagradas;Aug 49 BC;36.9;9.9;b
+Dyrrhachium;Jul 48 BC;41.32;19.45;b
+Siege of Alexandria;47 BC;31.2;29.9;s
+The Nile;Feb 47 BC;30.8;30.8;b
+Zela;Aug 47 BC;40.3;35.89;b
+Ruspina;Jan 46 BC;35.78;10.83;b
+Thapsus;Apr 46 BC;35.62;11.05;b
+Munda;Mar 45 BC;37.35;-5.1;b
+#actium-war
+Methone;31 BC;36.82;21.7;s
+Alexandria;Jul 30 BC;31.2;29.92;b
+#germania
+Lupia River;11 BC;51.7;8.3;b
+Pontes Longi;15;52.3;7.7;b
+Idistaviso;16;52.2;9.05;b
+Angrivarian Wall;16;52.45;9.1;b
+#jewish-roman-1
+Beth Horon;Nov 66;31.88;35.12;b
+Siege of Yodfat;Jul 67;32.83;35.28;s
+Siege of Gamla;Nov 67;32.9;35.74;s
+Siege of Machaerus;72;31.57;35.62;s
+Siege of Masada;73;31.32;35.35;s
+#end-of-han
+Hulao Pass campaign;191;34.8;113.2;b
+Jieqiao;191;37.0;115.2;b
+Siege of Yijing;199;38.99;116.1;s
+Xiapi;Feb 199;34.3;117.95;s
+Guandu;200;34.75;114.0;b
+White Wolf Mountain;207;41.3;119.8;b
+Changban;208;30.82;111.8;b
+Jiangling;209;30.35;112.2;s
+Tong Pass;211;34.55;110.25;b
+Xiaoyao Ford;215;31.86;117.29;b
+Mount Dingjun;219;33.13;106.65;b
+Siege of Fancheng;219;32.05;112.13;s
+#tetrarchy
+Siege of Segusio;312;45.14;7.05;s
+Turin;312;45.07;7.69;b
+Verona;312;45.44;10.99;s
+Tzirallum;Apr 313;41.15;27.8;b
+Cibalae;Oct 316;45.29;18.8;b
+Mardia;317;42.1;25.9;b
+Adrianople (324);Jul 324;41.68;26.56;b
+Hellespont;Jul 324;40.2;26.4;n
+Chrysopolis;Sep 324;41.03;29.02;b
+#jin-former-qin
+Siege of Xiangyang;379;32.01;112.12;s
+Luo Creek;Nov 383;32.6;117.0;b
+#gothic-376
+Marcianople;376;43.22;27.57;b
+The Willows (Ad Salices);377;44.0;28.3;b
+Siege of Adrianople;Sep 378;41.68;26.56;s
+Thessalonica;380;40.64;22.94;b
+#hunnic-gaul
+Sack of Metz;Apr 451;49.12;6.18;s
+Siege of Aurelianum (Orléans);Jun 451;47.9;1.91;s
+#muslim-quraysh
+Uhud;Mar 625;24.5;39.61;b
+The Trench;627;24.48;39.6;s
+Conquest of Mecca;Jan 630;21.42;39.83;b
+#conquest-syria
+Ajnadayn;Jul 634;31.68;34.96;b
+Siege of Damascus;Sep 634;33.51;36.31;s
+Fahl (Pella);Jan 635;32.45;35.61;b
+Siege of Emesa;636;34.73;36.71;s
+Siege of Jerusalem;637;31.78;35.23;s
+Siege of Aleppo;637;36.2;37.16;s
+Iron Bridge;Oct 637;36.25;36.35;b
+#conquest-persia
+Chains;Apr 633;29.5;47.8;b
+Walaja;May 633;31.2;45.5;b
+Ullais;May 633;31.6;45.0;b
+Siege of Hira;May 633;31.95;44.45;s
+Firaz;Jan 634;34.4;40.95;b
+The Bridge;Nov 634;32.05;44.4;b
+Siege of Ctesiphon;Mar 637;33.09;44.58;s
+Jalula;637;34.27;45.17;b
+Siege of Shushtar;642;32.05;48.85;s
+Nahavand;642;34.19;48.37;b
+#second-fitna
+Al-Harra;Aug 683;24.47;39.65;b
+First siege of Mecca;Sep 683;21.42;39.83;s
+Marj Rahit;Aug 684;33.6;36.5;b
+Ayn al-Warda;Jan 685;36.85;40.07;b
+Khazir;Aug 686;36.3;43.4;b
+Maskin;Oct 691;33.95;44.3;b
+Second siege of Mecca;692;21.42;39.83;s
+#conquest-iberia
+Écija;711;37.54;-5.08;b
+Capture of Córdoba;711;37.88;-4.78;s
+Siege of Mérida;713;38.92;-6.34;s
+Covadonga;722;43.31;-5.06;b
+#arab-byzantine
+Mu'tah;Sep 629;31.07;35.7;b
+Siege of Babylon Fortress;641;30.01;31.23;s
+Siege of Alexandria;641;31.2;29.92;s
+The Masts;654;36.3;30.4;n
+First siege of Constantinople;674;41.01;28.97;s
+Sebastopolis;692;40.0;36.0;b
+Carthage;698;36.85;10.32;s
+Akroinon;740;38.76;30.54;b
+Krasos;804;38.8;30.9;b
+Sack of Amorium;Aug 838;39.02;31.29;s
+Lalakaon;Sep 863;41.0;35.0;b
+Siege of Chandax;961;35.34;25.13;s
+Siege of Aleppo;Dec 962;36.2;37.16;s
+Siege of Antioch;Oct 969;36.2;36.16;s
+Azaz;Aug 1030;36.59;37.05;b
+Edessa;1031;37.16;38.79;s
+#umayyad-gaul
+Toulouse;Jun 721;43.6;1.44;b
+River Garonne;732;44.85;-0.55;b
+Siege of Avignon;737;43.95;4.81;s
+Siege of Narbonne;737;43.18;3.0;s
+River Berre;737;43.05;2.95;b
+Fall of Narbonne;759;43.18;3.01;s
+#transoxiana
+Siege of Samarkand;712;39.65;66.98;s
+Aksu;717;41.17;80.26;b
+Day of Thirst;724;40.3;69.6;b
+The Baggage;729;39.9;66.3;b
+Siege of Kamarja;729;39.8;66.4;s
+The Defile;Jul 731;39.4;66.95;b
+Kharistan;Dec 737;36.4;65.8;b
+#viking-england
+York;Mar 867;53.96;-1.08;b
+Englefield;Dec 870;51.44;-1.1;b
+Reading;Jan 871;51.45;-0.97;b
+Ashdown;Jan 871;51.53;-1.2;b
+Meretun;Mar 871;51.1;-1.9;b
+Wareham;876;50.69;-2.11;s
+Cynwit;878;51.2;-3.1;b
+Siege of Rochester;885;51.39;0.5;s
+Farnham;893;51.21;-0.8;b
+Buttington;893;52.67;-3.11;s
+Tettenhall;Aug 910;52.6;-2.17;b
+Derby;Jul 917;52.92;-1.48;s
+Tempsford;917;52.17;-0.3;s
+Brunanburh;937;53.35;-3.0;b
+#hungarian-raids
+Brenta;Sep 899;45.45;11.95;b
+Pressburg;Jul 907;48.14;17.11;b
+Eisenach;Aug 908;50.98;10.32;b
+First Battle of Lechfeld;Jun 910;48.3;10.9;b
+Riade;Mar 933;51.3;11.4;b
+Arcadiopolis;970;41.4;27.36;b
+#norman-conquest
+Fulford;Sep 1066;53.93;-1.07;b
+Stamford Bridge;Sep 1066;53.99;-0.91;b
+Southwark;Oct 1066;51.5;-0.09;b
+Siege of Exeter;1068;50.73;-3.53;s
+York;Sep 1069;53.96;-1.08;s
+Siege of Ely;1071;52.4;0.26;s
+#byzantine-seljuk
+Kapetron;Sep 1048;39.98;41.86;b
+Siege of Manzikert;1054;39.14;42.54;s
+Siege of Ani;1064;40.51;43.57;s
+Caesarea;1067;38.72;35.48;s
+Philomelion;1116;38.36;31.42;b
+Siege of Sozopolis;1120;38.06;30.45;s
+Myriokephalon;Sep 1176;38.1;31.0;b
+Hyelion and Leimocheir;1177;37.9;28.7;b
+Siege of Antalya;Mar 1207;36.89;30.7;s
+Antioch on the Meander;Jun 1211;37.87;28.55;b
+#crusade-1
+Civetot;Oct 1096;40.7;29.5;b
+Siege of Nicaea;May 1097;40.43;29.72;s
+Dorylaeum;Jul 1097;39.78;30.52;b
+Siege of Antioch;Oct 1097;36.2;36.16;s
+Antioch (relief army);Jun 1098;36.22;36.15;b
+Siege of Ma'arrat al-Numan;Nov 1098;35.65;36.68;s
+Siege of Arqa;Feb 1099;34.53;36.04;s
+Ascalon;Aug 1099;31.67;34.57;b
+#ayyubid-crusader
+Montgisard;Nov 1177;31.87;34.9;b
+Marj Ayyun;Jun 1179;33.36;35.59;b
+Jacob's Ford;Aug 1179;33.0;35.63;s
+Belvoir Castle;1182;32.6;35.52;b
+Siege of Kerak;Nov 1183;31.18;35.7;s
+Cresson;May 1187;32.72;35.32;b
+Siege of Jerusalem;Oct 1187;31.78;35.23;s
+Siege of Tyre;Nov 1187;33.27;35.2;s
+#genpei
+First Battle of Uji;Jun 1180;34.89;135.81;b
+Siege of Nara;Dec 1180;34.69;135.84;s
+Ishibashiyama;Sep 1180;35.22;139.14;b
+Fujigawa;Nov 1180;35.14;138.65;b
+Sunomata-gawa;1181;35.37;136.69;b
+Kurikara;Jun 1183;36.66;136.82;b
+Shinohara;1183;36.32;136.33;b
+Mizushima;Nov 1183;34.53;133.7;n
+Second Battle of Uji;Feb 1184;34.89;135.8;b
+Awazu;Feb 1184;34.98;135.88;b
+Ichi-no-Tani;Mar 1184;34.64;135.1;b
+Kojima;1184;34.55;133.85;b
+Yashima;Mar 1185;34.36;134.1;b
+#ghurid
+Kasahrada (Mount Abu);1178;24.6;72.7;b
+Siege of Lahore;1186;31.55;74.34;s
+First Battle of Tarain;1191;29.79;76.95;b
+Chandawar;1194;27.15;78.4;b
+Siege of Gwalior;1196;26.23;78.17;s
+Siege of Nadiya;1203;23.4;88.37;s
+Andkhud;1204;36.95;65.12;b
+#reconquista
+Covadonga;722;43.31;-5.06;b
+Simancas;Jul 939;41.59;-4.83;b
+Calatañazor;1002;41.7;-2.82;b
+Siege of Toledo;May 1085;39.86;-4.03;s
+Sagrajas;Oct 1086;38.95;-6.95;b
+Siege of Valencia;Jun 1094;39.47;-0.38;s
+Uclés;May 1108;39.98;-2.86;b
+Siege of Zaragoza;Dec 1118;41.65;-0.88;s
+Fraga;Jul 1134;41.52;0.35;b
+Ourique;Jul 1139;37.72;-8.22;b
+Siege of Lisbon;Oct 1147;38.71;-9.13;s
+Siege of Almería;Oct 1147;36.84;-2.46;s
+Alarcos;Jul 1195;38.95;-4.0;b
+Siege of Córdoba;Jun 1236;37.88;-4.78;s
+Siege of Seville;Nov 1248;37.39;-5.99;s
+Río Salado;Oct 1340;36.07;-5.63;b
+Siege of Algeciras;Mar 1344;36.13;-5.45;s
+Siege of Málaga;Aug 1487;36.72;-4.42;s
+Siege of Granada;Jan 1492;37.18;-3.59;s
+#mongol-west
+Siege of Alamut and Maymun-Diz;Nov 1256;36.44;50.59;s
+Siege of Mayyafariqin;1260;38.14;41.0;s
+Siege of Aleppo;Jan 1260;36.2;37.16;s
+Capture of Damascus;Mar 1260;33.51;36.31;s
+First Battle of Homs;Dec 1260;34.75;36.72;b
+#song-yuan
+Siege of Diaoyu Castle;1259;30.0;106.3;s
+Siege of Ezhou;1259;30.55;114.32;s
+Siege of Xiangyang;1273;32.01;112.12;s
+Changzhou;1275;31.78;119.97;s
+Fall of Lin'an (Hangzhou);1276;30.25;120.16;s
+#mongol-japan
+Tsushima landing;Nov 1274;34.35;129.2;b
+Iki Island;Nov 1274;33.8;129.72;b
+Bun'ei (Hakata Bay);Nov 1274;33.59;130.36;b
+#hundred-years
+Cadzand;Nov 1337;51.37;3.41;b
+Sluys;Jun 1340;51.35;3.38;n
+Morlaix;Sep 1342;48.58;-3.83;b
+Auberoche;Oct 1345;45.2;0.9;b
+Caen;Jul 1346;49.18;-0.36;s
+Blanchetaque;Aug 1346;50.17;1.74;b
+Siege of Calais;Sep 1346;50.95;1.85;s
+Winchelsea;Aug 1350;50.88;0.8;n
+Poitiers;Sep 1356;46.53;0.4;b
+Siege of Reims;Dec 1359;49.26;4.03;s
+Cocherel;May 1364;49.07;1.36;b
+Auray;Sep 1364;47.68;-2.97;b
+Nájera;Apr 1367;42.42;-2.73;b
+Siege of Limoges;Sep 1370;45.83;1.26;s
+Pontvallain;Dec 1370;47.75;0.19;b
+La Rochelle;Jun 1372;46.14;-1.2;n
+Siege of Harfleur;Aug 1415;49.51;0.2;s
+Siege of Rouen;Jul 1418;49.44;1.1;s
+Baugé;Mar 1421;47.54;-0.1;b
+Cravant;Jul 1423;47.68;3.69;b
+Verneuil;Aug 1424;48.74;0.93;b
+Jargeau;Jun 1429;47.87;2.12;s
+Patay;Jun 1429;48.05;1.7;b
+Siege of Compiègne;May 1430;49.42;2.83;s
+Formigny;Apr 1450;49.34;-0.9;b
+Castillon;Jul 1453;44.85;-0.03;b
+#serbian-ottoman
+Maritsa;Sep 1371;41.72;26.3;b
+Pločnik;1386;43.2;21.35;b
+Bileća;Aug 1388;42.87;18.43;b
+Tripolje;Nov 1402;42.65;21.2;b
+Siege of Novo Brdo;1455;42.62;21.42;s
+Siege of Smederevo;1459;44.67;20.93;s
+#timurid
+Siege of Balkh;1370;36.76;66.9;s
+Siege of Isfahan;1387;32.65;51.67;s
+Kondurcha River;Jun 1391;53.5;50.4;b
+Terek River;Apr 1395;43.7;44.7;b
+Sack of Delhi;Dec 1398;28.65;77.23;b
+Siege of Sivas;Aug 1400;39.75;37.02;s
+Aleppo;Nov 1400;36.2;37.16;s
+Siege of Damascus;Jan 1401;33.51;36.31;s
+Siege of Baghdad;Jul 1401;33.34;44.4;s
+Siege of Smyrna;Dec 1402;38.42;27.14;s
+#teutonic-1409
+Siege of Marienburg;Jul 1410;54.04;19.03;s
+Koronowo;Oct 1410;53.31;17.94;b
+#byzantine-ottoman
+Bapheus;Jul 1302;40.7;29.7;b
+Siege of Bursa;1326;40.19;29.06;s
+Pelekanon;Jun 1329;40.8;29.4;b
+Siege of Nicaea;1331;40.43;29.72;s
+Siege of Nicomedia;1337;40.77;29.92;s
+Blockade of Constantinople;1394;41.01;28.97;s
+Siege of Constantinople (1422);1422;41.02;28.93;s
+Siege of Thessalonica;Mar 1430;40.64;22.94;s
+#ottoman-persian
+Siege of Kemah;1515;39.6;39.03;s
+Turnadağ;Jun 1515;37.9;36.9;b
+Koçhisar;1516;37.2;40.6;b
+#aztec
+Centla;Mar 1519;18.55;-92.65;b
+Cholula massacre;Oct 1519;19.06;-98.3;b
+Cempoala;May 1520;19.45;-96.4;b
+La Noche Triste;Jun 1520;19.45;-99.18;b
+Otumba;Jul 1520;19.69;-98.75;b
+Siege of Iztapalapa;1521;19.36;-99.09;b
+#inca
+Puná;1531;-2.85;-80.1;b
+Vilcaconga;Nov 1533;-13.45;-72.3;b
+Cuzco;Nov 1533;-13.52;-71.97;b
+Mount Chimborazo;1534;-1.6;-78.8;b
+Siege of Cusco;May 1536;-13.51;-71.98;s
+Siege of Lima;Aug 1536;-12.05;-77.03;s
+Ollantaytambo;Jan 1537;-13.26;-72.26;b
+Fall of Vilcabamba;Jun 1572;-12.9;-73.2;s
+#mughal
+Khanwa;Mar 1527;27.03;77.55;b
+Siege of Chanderi;Jan 1528;24.72;78.14;s
+Ghaghra;May 1529;25.8;84.7;b
+Siege of Chittor;1535;24.89;74.64;s
+Chausa;Jun 1539;25.52;83.9;b
+Kannauj;May 1540;27.05;79.92;b
+Sirhind;Jun 1555;30.64;76.38;b
+Second Battle of Panipat;Nov 1556;29.39;76.97;b
+#hungarian-ottoman
+Nicopolis;Sep 1396;43.7;24.9;b
+Siege of Golubac;1428;44.66;21.68;s
+Siege of Belgrade (1440);1440;44.82;20.45;s
+Hermannstadt;Mar 1442;45.8;24.15;b
+Varna;Nov 1444;43.22;27.88;b
+Second Battle of Kosovo;Oct 1448;42.7;21.08;b
+Siege of Belgrade (1456);Jul 1456;44.82;20.45;s
+Siege of Jajce;1464;44.34;17.27;s
+Breadfield;Oct 1479;45.95;23.35;b
+Siege of Belgrade (1521);Aug 1521;44.82;20.45;s
+Siege of Petrovaradin;Jul 1526;45.25;19.86;s
+#venetian-4
+Siege of Nicosia;Sep 1570;35.17;33.36;s
+Siege of Famagusta;Aug 1571;35.12;33.94;s
+Capture of Tunis;Oct 1573;36.8;10.18;s
+#anglo-spanish
+Sack of Santo Domingo;Jan 1586;18.47;-69.89;s
+Zutphen;Sep 1586;52.14;6.2;b
+Raid on Cádiz;Apr 1587;36.53;-6.29;n
+English Armada at Corunna;May 1589;43.37;-8.4;s
+Flores;Aug 1591;39.3;-31.4;n
+San Juan;Nov 1595;18.47;-66.12;s
+Capture of Cádiz;Jul 1596;36.53;-6.29;s
+Siege of Ostend;1601;51.23;2.92;s
+Siege of Kinsale;Oct 1601;51.71;-8.52;s
+Sesimbra Bay;Jun 1602;38.43;-9.1;n
+#imjin
+Siege of Busan;May 1592;35.13;129.05;s
+Siege of Dongnae;May 1592;35.2;129.08;s
+Sangju;Jun 1592;36.42;128.17;b
+Chungju;Jun 1592;36.98;127.9;b
+Okpo;Jun 1592;34.9;128.7;n
+Sacheon;Jul 1592;34.95;128.08;n
+Danghangpo;Jul 1592;35.05;128.4;n
+Siege of Jinju;Nov 1592;35.19;128.08;s
+Siege of Pyongyang;Feb 1593;39.02;125.75;s
+Byeokjegwan;Feb 1593;37.7;126.9;b
+Haengju;Mar 1593;37.6;126.83;s
+Second siege of Jinju;Jul 1593;35.19;128.08;s
+Chilcheollyang;Aug 1597;34.95;128.57;n
+Siege of Namwon;Sep 1597;35.41;127.38;s
+Myeongnyang;Oct 1597;34.57;126.31;n
+Siege of Ulsan;Jan 1598;35.55;129.33;s
+Siege of Suncheon;Oct 1598;34.9;127.55;s
+Noryang;Dec 1598;34.94;127.87;n
+#sekigahara-campaign
+Siege of Fushimi;Aug 1600;34.94;135.78;s
+Siege of Gifu;Sep 1600;35.43;136.78;s
+Siege of Ueda;Oct 1600;36.4;138.24;s
+Siege of Ōtsu;Oct 1600;35.0;135.87;s
+Siege of Hasedō;Oct 1600;38.2;140.28;s
+#thirty-years
+White Mountain;Nov 1620;50.08;14.32;b
+Siege of Heidelberg;Sep 1622;49.41;8.71;s
+Wimpfen;May 1622;49.2;9.2;b
+Höchst;Jun 1622;50.1;8.55;b
+Fleurus;Aug 1622;50.48;4.55;b
+Stadtlohn;Aug 1623;51.99;6.92;b
+Siege of Breda;Aug 1624;51.59;4.78;s
+Dessau Bridge;Apr 1626;51.86;12.24;b
+Lutter;Aug 1626;51.99;10.27;b
+Siege of Stralsund;May 1628;54.31;13.09;s
+Sack of Magdeburg;May 1631;52.13;11.64;s
+Rain;Apr 1632;48.69;10.92;b
+Alte Veste;Sep 1632;49.45;10.96;b
+Lützen;Nov 1632;51.25;12.13;b
+Nördlingen;Sep 1634;48.85;10.5;b
+Wittstock;Oct 1636;53.12;12.5;b
+Siege of Breisach;Aug 1638;48.03;7.58;s
+The Downs;Oct 1639;51.2;1.5;n
+Second Breitenfeld;Nov 1642;51.42;12.38;b
+Rocroi;May 1643;49.92;4.52;b
+Freiburg;Aug 1644;47.99;7.84;b
+Jankau;Mar 1645;49.65;14.73;b
+Second Nördlingen;Aug 1645;48.83;10.6;b
+Zusmarshausen;May 1648;48.4;10.6;b
+Siege of Prague;Jul 1648;50.09;14.42;s
+Lens;Aug 1648;50.43;2.83;b
+#ming-qing
+Fushun;May 1618;41.87;123.9;s
+Sarhu;Apr 1619;41.9;124.1;b
+Shenyang and Liaoyang;May 1621;41.8;123.45;s
+Ningyuan;Feb 1626;40.62;120.72;s
+Siege of Dalinghe;1631;41.17;121.36;s
+Songjin (Songshan);1642;41.05;121.13;b
+Fall of Beijing to Li Zicheng;Apr 1644;39.91;116.4;s
+Siege of Yangzhou;May 1645;32.39;119.43;s
+Jiangyin;1645;31.91;120.28;s
+Nanjing (Koxinga);Aug 1659;32.06;118.8;s
+Siege of Fort Zeelandia;1661;23.0;120.16;s
+Penghu;Jul 1683;23.57;119.57;n
+#english-civil-1
+Edgehill;Oct 1642;52.14;-1.48;b
+Turnham Green;Nov 1642;51.49;-0.27;b
+Adwalton Moor;Jun 1643;53.75;-1.66;b
+Lansdowne;Jul 1643;51.43;-2.4;b
+Roundway Down;Jul 1643;51.38;-1.99;b
+Siege of Bristol;Jul 1643;51.45;-2.59;s
+Siege of Gloucester;Aug 1643;51.86;-2.24;s
+First Battle of Newbury;Sep 1643;51.39;-1.35;b
+Cheriton;Mar 1644;51.06;-1.13;b
+Siege of York;Apr 1644;53.96;-1.08;s
+Cropredy Bridge;Jun 1644;52.11;-1.31;b
+Marston Moor;Jul 1644;53.97;-1.26;b
+Lostwithiel;Aug 1644;50.41;-4.67;b
+Second Battle of Newbury;Oct 1644;51.41;-1.34;b
+Langport;Jul 1645;51.04;-2.82;b
+Rowton Heath;Sep 1645;53.17;-2.83;b
+Torrington;Feb 1646;50.95;-4.14;b
+Stow-on-the-Wold;Mar 1646;51.95;-1.73;b
+Siege of Oxford;May 1646;51.75;-1.26;s
+#great-turkish
+Párkány;Oct 1683;47.8;18.74;b
+Siege of Buda;Sep 1686;47.5;19.04;s
+Second Mohács (Nagyharsány);Aug 1687;45.85;18.4;b
+Siege of Athens (Acropolis);Sep 1687;37.97;23.73;s
+Siege of Belgrade;Sep 1688;44.82;20.45;s
+Slankamen;Aug 1691;45.14;20.25;b
+Siege of Azov;Jul 1696;47.11;39.42;s
+Zenta;Sep 1697;45.93;20.08;b
+Podhajce;Sep 1698;49.27;25.14;b
+#spanish-succession
+Carpi;Jul 1701;45.2;11.37;b
+Chiari;Sep 1701;45.54;9.93;b
+Cremona;Feb 1702;45.13;10.02;b
+Luzzara;Aug 1702;44.96;10.69;b
+Vigo Bay;Oct 1702;42.31;-8.63;n
+Friedlingen;Oct 1702;47.6;7.6;b
+First Höchstädt;Sep 1703;48.61;10.57;b
+Schellenberg;Jul 1704;48.72;10.79;b
+Capture of Gibraltar;Aug 1704;36.14;-5.35;s
+Málaga;Aug 1704;36.5;-4.4;n
+Cassano;Aug 1705;45.53;9.52;b
+Siege of Barcelona;Sep 1705;41.38;2.17;s
+Ramillies;May 1706;50.64;4.91;b
+Siege of Turin;Sep 1706;45.07;7.69;s
+Almansa;Apr 1707;38.87;-1.1;b
+Siege of Toulon;Jul 1707;43.12;5.93;s
+Oudenarde;Jul 1708;50.85;3.6;b
+Siege of Lille;Aug 1708;50.63;3.06;s
+Malplaquet;Sep 1709;50.34;3.88;b
+Almenar;Jul 1710;41.8;0.57;b
+Zaragoza;Aug 1710;41.65;-0.88;b
+Brihuega;Dec 1710;40.76;-2.87;b
+Villaviciosa;Dec 1710;40.79;-2.84;b
+Denain;Jul 1712;50.33;3.39;b
+Siege of Barcelona (1713–1714);Sep 1714;41.38;2.17;s
+#great-northern
+Siege of Riga;1700;56.95;24.11;s
+Narva;Nov 1700;59.38;28.2;b
+Düna;Jul 1701;56.9;24.0;b
+Kliszów;Jul 1702;50.63;20.53;b
+Pułtusk;Apr 1703;52.7;21.08;b
+Siege of Narva;Aug 1704;59.38;28.2;s
+Fraustadt;Feb 1706;51.81;16.32;b
+Kalisz;Oct 1706;51.76;18.09;b
+Holowczyn;Jul 1708;54.05;29.7;b
+Lesnaya;Oct 1708;53.57;30.9;b
+Siege of Viborg;Jun 1710;60.71;28.74;s
+Helsingborg;Mar 1710;56.05;12.7;b
+Gadebusch;Dec 1712;53.7;11.12;b
+Siege of Tönning;May 1713;54.32;8.94;s
+Gangut;Aug 1714;59.85;22.95;n
+Storkyro;Mar 1714;62.98;22.4;b
+Siege of Stralsund;Dec 1715;54.31;13.09;s
+Siege of Fredriksten;Dec 1718;59.12;11.4;s
+Grengam;Aug 1720;60.05;20.4;n
+#seven-years
+Minorca;May 1756;39.8;4.4;n
+Fort Oswego;Aug 1756;43.46;-76.51;s
+Lobositz;Oct 1756;50.51;14.05;b
+Calcutta;Jun 1756;22.57;88.35;s
+Prague;May 1757;50.09;14.55;b
+Kolín;Jun 1757;50.03;15.1;b
+Hastenbeck;Jul 1757;52.07;9.4;b
+Fort William Henry;Aug 1757;43.42;-73.71;s
+Gross-Jägersdorf;Aug 1757;54.6;21.5;b
+Rossbach;Nov 1757;51.26;11.9;b
+Leuthen;Dec 1757;51.15;16.75;b
+Krefeld;Jun 1758;51.32;6.55;b
+Louisbourg;Jul 1758;45.89;-59.99;s
+Fort Carillon (Ticonderoga);Jul 1758;43.84;-73.39;b
+Zorndorf;Aug 1758;52.66;14.67;b
+Hochkirch;Oct 1758;51.15;14.57;b
+Fort Niagara;Jul 1759;43.26;-79.06;s
+Minden;Aug 1759;52.3;8.88;b
+Kunersdorf;Aug 1759;52.35;14.6;b
+Lagos;Aug 1759;37.0;-8.7;n
+Quiberon Bay;Nov 1759;47.45;-2.9;n
+Wandiwash;Jan 1760;12.5;79.6;b
+Sainte-Foy;Apr 1760;46.8;-71.25;b
+Liegnitz;Aug 1760;51.23;16.18;b
+Montreal;Sep 1760;45.5;-73.56;s
+Torgau;Nov 1760;51.58;12.95;b
+Pondicherry;Jan 1761;11.93;79.83;s
+Villinghausen;Jul 1761;51.63;7.98;b
+Havana;Aug 1762;23.14;-82.36;s
+Burkersdorf;Jul 1762;50.77;16.6;b
+Manila;Oct 1762;14.59;120.98;s
+Freiberg;Oct 1762;50.92;13.34;b
+#afghan-maratha
+Attock;Apr 1758;33.9;72.25;b
+Barari Ghat;Jan 1760;28.75;77.22;b
+Sikandarabad;Mar 1760;28.45;77.7;b
+Kunjpura;Oct 1760;29.72;77.08;s
+#american-revolution
+Lexington and Concord;Apr 1775;42.46;-71.35;b
+Fort Ticonderoga;May 1775;43.84;-73.39;s
+Bunker Hill;Jun 1775;42.38;-71.06;b
+Quebec;Dec 1775;46.81;-71.21;b
+Siege of Boston;Mar 1776;42.36;-71.06;s
+Sullivan's Island;Jun 1776;32.76;-79.86;b
+Long Island;Aug 1776;40.67;-73.97;b
+Valcour Island;Oct 1776;44.61;-73.43;n
+White Plains;Oct 1776;41.04;-73.78;b
+Fort Washington;Nov 1776;40.85;-73.94;s
+Trenton;Dec 1776;40.22;-74.76;b
+Princeton;Jan 1777;40.33;-74.68;b
+Oriskany;Aug 1777;43.18;-75.37;b
+Bennington;Aug 1777;42.93;-73.3;b
+Brandywine;Sep 1777;39.87;-75.59;b
+Germantown;Oct 1777;40.04;-75.18;b
+Monmouth;Jun 1778;40.26;-74.32;b
+Savannah;Oct 1779;32.08;-81.1;s
+Flamborough Head;Sep 1779;54.12;0.1;n
+Siege of Gibraltar;1779;36.14;-5.35;s
+Charleston;May 1780;32.78;-79.93;s
+Camden;Aug 1780;34.36;-80.61;b
+Kings Mountain;Oct 1780;35.14;-81.38;b
+Cowpens;Jan 1781;35.14;-81.82;b
+Guilford Court House;Mar 1781;36.13;-79.84;b
+Chesapeake;Sep 1781;36.97;-75.6;n
+Eutaw Springs;Sep 1781;33.41;-80.3;b
+The Saintes;Apr 1782;15.78;-61.6;n
+#coalition-1
+Siege of Lille;Sep 1792;50.63;3.06;s
+Jemappes;Nov 1792;50.45;3.89;b
+Neerwinden;Mar 1793;50.76;5.05;b
+Siege of Mainz;Jul 1793;50.0;8.27;s
+Hondschoote;Sep 1793;50.98;2.58;b
+Wattignies;Oct 1793;50.2;4.0;b
+Siege of Toulon;Dec 1793;43.12;5.93;s
+Tourcoing;May 1794;50.72;3.16;b
+Glorious First of June;Jun 1794;47.8;-18.5;n
+Fleurus;Jun 1794;50.48;4.55;b
+Loano;Nov 1795;44.13;8.26;b
+Montenotte;Apr 1796;44.44;8.3;b
+Lodi;May 1796;45.31;9.5;b
+Siege of Mantua;Jul 1796;45.16;10.79;s
+Castiglione;Aug 1796;45.39;10.49;b
+Würzburg;Sep 1796;49.79;9.98;b
+Arcole;Nov 1796;45.36;11.28;b
+Rivoli;Jan 1797;45.57;10.81;b
+Cape St Vincent;Feb 1797;36.8;-9.3;n
+#haitian
+Croix-des-Bouquets;Mar 1792;18.58;-72.23;b
+Cap-Français;Jun 1793;19.76;-72.2;b
+Saint-Marc;1794;19.11;-72.7;s
+Siege of Port-au-Prince;1798;18.54;-72.34;s
+Siege of Jacmel;Mar 1800;18.23;-72.53;s
+Ravine-à-Couleuvres;Feb 1802;19.4;-72.6;b
+Crête-à-Pierrot;Mar 1802;19.13;-72.48;s
+Siege of Port-au-Prince (1803);Oct 1803;18.54;-72.34;s
+#coalition-3
+Cape Finisterre;Jul 1805;43.6;-11.3;n
+Wertingen;Oct 1805;48.56;10.68;b
+Elchingen;Oct 1805;48.45;10.1;b
+Ulm;Oct 1805;48.4;9.99;s
+Caldiero;Oct 1805;45.41;11.18;b
+Cape Ortegal;Nov 1805;43.8;-8.5;n
+Dürenstein;Nov 1805;48.4;15.52;b
+Schöngrabern;Nov 1805;48.6;16.07;b
+Campo Tenese;Mar 1806;39.87;16.08;b
+Siege of Gaeta;Jul 1806;41.21;13.57;s
+Maida;Jul 1806;38.86;16.36;b
+#coalition-6
+Lützen;May 1813;51.23;12.13;b
+Bautzen;May 1813;51.18;14.43;b
+Vitoria;Jun 1813;42.85;-2.7;b
+Siege of San Sebastián;Aug 1813;43.32;-1.98;s
+Grossbeeren;Aug 1813;52.35;13.3;b
+Katzbach;Aug 1813;51.13;16.12;b
+Dresden;Aug 1813;51.04;13.74;b
+Kulm;Aug 1813;50.7;13.94;b
+Dennewitz;Sep 1813;51.96;13.0;b
+Hanau;Oct 1813;50.13;8.93;b
+Siege of Hamburg;Dec 1813;53.55;10.0;s
+Brienne;Jan 1814;48.39;4.53;b
+La Rothière;Feb 1814;48.35;4.55;b
+Champaubert;Feb 1814;48.88;3.78;b
+Montmirail;Feb 1814;48.87;3.54;b
+Montereau;Feb 1814;48.38;2.95;b
+Craonne;Mar 1814;49.44;3.78;b
+Laon;Mar 1814;49.56;3.62;b
+Arcis-sur-Aube;Mar 1814;48.54;4.14;b
+Paris;Mar 1814;48.88;2.35;b
+Toulouse;Apr 1814;43.6;1.44;b
+#hundred-days
+Tolentino;May 1815;43.21;13.29;b
+Quatre Bras;Jun 1815;50.57;4.45;b
+Ligny;Jun 1815;50.51;4.58;b
+Wavre;Jun 1815;50.72;4.61;b
+La Suffel;Jun 1815;48.63;7.75;b
+Issy;Jul 1815;48.82;2.27;b
+#peru-independence
+Guaqui;Jun 1811;-16.6;-68.85;b
+Umachiri;Mar 1815;-14.85;-70.75;b
+Cerro de Pasco;Dec 1820;-10.68;-76.26;b
+Siege of Callao;1821;-12.06;-77.15;s
+Ica;Apr 1822;-14.07;-75.73;b
+Torata;Jan 1823;-17.08;-70.84;b
+Moquegua;Jan 1823;-17.19;-70.93;b
+Zepita;Aug 1823;-16.5;-69.1;b
+Junín;Aug 1824;-11.0;-76.0;b
+Second siege of Callao;Jan 1826;-12.06;-77.15;s
+#us-civil
+Fort Sumter;Apr 1861;32.75;-79.87;s
+First Bull Run;Jul 1861;38.81;-77.52;b
+Wilson's Creek;Aug 1861;37.1;-93.4;b
+Fort Donelson;Feb 1862;36.49;-87.86;s
+Hampton Roads;Mar 1862;36.98;-76.33;n
+Pea Ridge;Mar 1862;36.45;-94.03;b
+Shiloh;Apr 1862;35.14;-88.34;b
+New Orleans;Apr 1862;29.95;-90.07;n
+Seven Pines;May 1862;37.52;-77.3;b
+Seven Days;Jun 1862;37.5;-77.25;b
+Second Bull Run;Aug 1862;38.81;-77.53;b
+Antietam;Sep 1862;39.47;-77.74;b
+Perryville;Oct 1862;37.67;-84.97;b
+Fredericksburg;Dec 1862;38.29;-77.47;b
+Stones River;Dec 1862;35.88;-86.43;b
+Chancellorsville;May 1863;38.31;-77.65;b
+Siege of Vicksburg;May 1863;32.35;-90.85;s
+Port Hudson;May 1863;30.69;-91.27;s
+Fort Wagner;Jul 1863;32.73;-79.87;s
+Chickamauga;Sep 1863;34.94;-85.26;b
+Chattanooga;Nov 1863;35.02;-85.27;b
+Wilderness;May 1864;38.32;-77.72;b
+Spotsylvania;May 1864;38.22;-77.6;b
+Cold Harbor;Jun 1864;37.59;-77.28;b
+Siege of Petersburg;Jun 1864;37.22;-77.38;s
+Atlanta;Jul 1864;33.75;-84.35;b
+Mobile Bay;Aug 1864;30.24;-88.02;n
+Cedar Creek;Oct 1864;39.01;-78.3;b
+Franklin;Nov 1864;35.92;-86.87;b
+Nashville;Dec 1864;36.09;-86.77;b
+Fort Fisher;Jan 1865;33.97;-77.92;s
+Bentonville;Mar 1865;35.3;-78.32;b
+Appomattox Court House;Apr 1865;37.38;-78.8;b
+#franco-prussian
+Wissembourg;Aug 1870;49.03;7.95;b
+Spicheren;Aug 1870;49.2;6.97;b
+Wörth;Aug 1870;48.94;7.75;b
+Borny-Colombey;Aug 1870;49.11;6.26;b
+Mars-la-Tour;Aug 1870;49.1;5.89;b
+Gravelotte;Aug 1870;49.12;6.0;b
+Siege of Strasbourg;Aug 1870;48.58;7.75;s
+Siege of Metz;Aug 1870;49.12;6.18;s
+Siege of Paris;Sep 1870;48.86;2.35;s
+Coulmiers;Nov 1870;47.93;1.67;b
+Siege of Belfort;Nov 1870;47.64;6.86;s
+Orléans;Dec 1870;47.9;1.91;b
+Bapaume;Jan 1871;50.1;2.85;b
+Le Mans;Jan 1871;48.0;0.2;b
+Lisaine;Jan 1871;47.6;6.75;b
+Saint-Quentin;Jan 1871;49.85;3.29;b
+#italo-ethiopian-1
+Coatit;Jan 1895;14.75;39.2;b
+Amba Alagi;Dec 1895;12.98;39.55;b
+Siege of Mekelle;Jan 1896;13.5;39.47;s
+#russo-japanese
+Port Arthur (naval);Feb 1904;38.78;121.25;n
+Chemulpo Bay;Feb 1904;37.4;126.5;n
+Yalu River;May 1904;40.1;124.5;b
+Nanshan;May 1904;39.05;121.75;b
+Te-li-ssu;Jun 1904;39.7;122.0;b
+Siege of Port Arthur;Aug 1904;38.81;121.24;s
+Yellow Sea;Aug 1904;38.0;121.5;n
+Ulsan;Aug 1904;35.4;130.5;n
+Liaoyang;Aug 1904;41.27;123.17;b
+Shaho;Oct 1904;41.55;123.4;b
+Sandepu;Jan 1905;41.5;123.0;b
+Mukden;Feb 1905;41.8;123.43;b
+#ww1
+Siege of Liège;Aug 1914;50.63;5.57;s
+Tannenberg;Aug 1914;53.5;20.13;b
+Galicia (Lemberg);Aug 1914;49.84;24.03;b
+Siege of Tsingtao;Oct 1914;36.07;120.38;s
+First Battle of Ypres;Oct 1914;50.85;2.89;b
+Coronel;Nov 1914;-37.0;-73.8;n
+Falkland Islands;Dec 1914;-52.5;-57.0;n
+Siege of Przemyśl;Mar 1915;49.78;22.77;s
+Second Battle of Ypres;Apr 1915;50.88;2.95;b
+Gorlice–Tarnów;May 1915;49.66;21.16;b
+First Battle of the Isonzo;Jun 1915;45.94;13.62;b
+Siege of Kut;Dec 1915;32.51;45.82;s
+Erzurum;Feb 1916;39.91;41.28;b
+Jutland;May 1916;56.7;5.9;n
+Brusilov offensive;Jun 1916;50.75;25.33;b
+Somme;Jul 1916;50.02;2.68;b
+Arras;Apr 1917;50.29;2.78;b
+Vimy Ridge;Apr 1917;50.38;2.77;b
+Messines;Jun 1917;50.76;2.89;b
+Passchendaele;Jul 1917;50.9;3.02;b
+Caporetto;Oct 1917;46.25;13.58;b
+Beersheba;Oct 1917;31.24;34.79;b
+Cambrai;Nov 1917;50.13;3.13;b
+Jerusalem;Dec 1917;31.78;35.22;b
+German spring offensive;Mar 1918;49.9;3.0;b
+Second Battle of the Marne;Jul 1918;49.08;3.65;b
+Amiens;Aug 1918;49.86;2.5;b
+Megiddo (1918);Sep 1918;32.58;35.18;b
+Meuse–Argonne;Sep 1918;49.27;5.1;b
+Vittorio Veneto;Oct 1918;45.98;12.3;b
+#polish-soviet
+Dyneburg (Daugavpils);Jan 1920;55.87;26.52;b
+Kiev;May 1920;50.45;30.52;b
+Berezina;May 1920;54.3;28.6;b
+Lwów;Aug 1920;49.84;24.03;s
+Zadwórze;Aug 1920;49.87;24.4;b
+Komarów;Aug 1920;50.63;23.48;b
+Niemen River;Sep 1920;53.68;23.83;b
+#ww2
+Siege of Warsaw;Sep 1939;52.23;21.01;s
+Narvik;Apr 1940;68.43;17.43;b
+Battle of France (Sedan);May 1940;49.7;4.94;b
+Dunkirk;May 1940;51.03;2.38;b
+Taranto;Nov 1940;40.45;17.18;n
+Crete;May 1941;35.4;24.0;b
+Denmark Strait;May 1941;63.33;-31.83;n
+Siege of Tobruk;Apr 1941;32.08;23.96;s
+Kiev;Aug 1941;50.45;30.52;b
+Siege of Leningrad;Sep 1941;59.94;30.31;s
+Moscow;Oct 1941;55.75;37.0;b
+Siege of Sevastopol;Oct 1941;44.6;33.53;s
+Pearl Harbor;Dec 1941;21.35;-157.95;b
+Hong Kong;Dec 1941;22.3;114.17;b
+Singapore;Feb 1942;1.35;103.82;b
+Java Sea;Feb 1942;-5.0;111.0;n
+Bataan;Jan 1942;14.65;120.45;b
+Coral Sea;May 1942;-15.0;155.0;n
+Dieppe Raid;Aug 1942;49.92;1.08;b
+Guadalcanal;Aug 1942;-9.45;160.0;b
+Kasserine Pass;Feb 1943;35.26;8.72;b
+Kursk;Jul 1943;51.7;36.2;b
+Sicily;Jul 1943;37.0;14.3;b
+Salerno;Sep 1943;40.6;14.9;b
+Tarawa;Nov 1943;1.43;173.0;b
+Monte Cassino;Jan 1944;41.49;13.81;b
+Anzio;Jan 1944;41.45;12.63;b
+Imphal and Kohima;Mar 1944;24.8;93.94;b
+Philippine Sea;Jun 1944;15.0;141.0;n
+Saipan;Jun 1944;15.18;145.75;b
+Operation Bagration;Jun 1944;53.9;27.57;b
+Warsaw Uprising;Aug 1944;52.23;21.0;b
+Arnhem;Sep 1944;51.98;5.91;b
+Leyte Gulf;Oct 1944;10.8;126.0;n
+Ardennes (the Bulge);Dec 1944;50.0;5.72;b
+Siege of Budapest;Dec 1944;47.5;19.04;s
+Manila;Feb 1945;14.59;120.98;b
+Iwo Jima;Feb 1945;24.78;141.32;b
+Okinawa;Apr 1945;26.4;127.9;b
+Berlin;Apr 1945;52.52;13.4;b
+#chinese-civil
+Nanchang Uprising;Aug 1927;28.68;115.89;b
+Encirclement campaigns, Jiangxi;1934;26.0;116.0;b
+Luding Bridge;May 1935;29.91;102.23;b
+Shangdang;Sep 1945;36.2;113.1;b
+Siping;Mar 1946;43.17;124.35;b
+Menglianggu;May 1947;35.8;118.2;b
+Siege of Changchun;May 1948;43.88;125.32;s
+Jinan;Sep 1948;36.65;117.0;s
+Liaoshen (Jinzhou);Sep 1948;41.1;121.13;b
+Pingjin (Beiping and Tianjin);Nov 1948;39.3;117.2;b
+Yangtze crossing (Nanjing);Apr 1949;32.06;118.8;b
+Shanghai;May 1949;31.23;121.47;b
+Guningtou (Kinmen);Oct 1949;24.48;118.32;b
+#korean
+First Battle of Seoul;Jun 1950;37.57;126.98;b
+Osan;Jul 1950;37.18;127.05;b
+Taejon;Jul 1950;36.35;127.38;b
+Pusan Perimeter;Aug 1950;35.6;128.7;b
+Second Battle of Seoul;Sep 1950;37.57;126.98;b
+Ch'ongch'on River;Nov 1950;39.8;125.9;b
+Chosin Reservoir;Nov 1950;40.48;127.2;b
+Third Battle of Seoul;Dec 1950;37.57;126.98;b
+Chipyong-ni;Feb 1951;37.48;127.63;b
+Imjin River;Apr 1951;37.95;126.95;b
+Kapyong;Apr 1951;37.88;127.52;b
+Bloody Ridge and Heartbreak Ridge;Sep 1951;38.3;128.05;b
+Triangle Hill;Oct 1952;38.32;127.45;b
+Pork Chop Hill;Jul 1953;38.24;127.02;b
+#indochina-1
+Hanoi;Dec 1946;21.03;105.85;b
+Operation Léa;Oct 1947;22.15;105.84;b
+Route Coloniale 4 (Cao Bằng);Sep 1950;22.4;106.4;b
+Vĩnh Yên;Jan 1951;21.31;105.6;b
+Mạo Khê;Mar 1951;21.05;106.6;b
+Day River;May 1951;20.25;105.97;b
+Hòa Bình;Nov 1951;20.82;105.34;b
+Nà Sản;Nov 1952;21.22;104.03;b
+Mang Yang Pass;Jun 1954;14.0;108.25;b
+#vietnam
+Ấp Bắc;Jan 1963;10.43;106.2;b
+Gulf of Tonkin incident;Aug 1964;19.7;106.8;n
+Bình Giã;Dec 1964;10.65;107.27;b
+Đồng Xoài;Jun 1965;11.54;106.9;b
+Ia Drang;Nov 1965;13.57;107.72;b
+Operation Cedar Falls;Jan 1967;11.15;106.5;b
+Đắk Tô;Nov 1967;14.65;107.8;b
+Khe Sanh;Jan 1968;16.65;106.73;s
+Huế;Jan 1968;16.47;107.58;b
+Hamburger Hill;May 1969;16.25;107.17;b
+Lam Sơn 719;Feb 1971;16.62;106.5;b
+Easter Offensive (Quảng Trị);Mar 1972;16.75;107.19;b
+An Lộc;Apr 1972;11.65;106.6;s
+Buôn Ma Thuột;Mar 1975;12.67;108.05;b
+Xuân Lộc;Apr 1975;10.93;107.24;b
+Fall of Saigon;Apr 1975;10.78;106.7;b
+#scottish-1
+Dunbar;Apr 1296;55.98;-2.5;b
+Stirling Bridge;Sep 1297;56.13;-3.94;b
+Falkirk;Jul 1298;56.0;-3.76;b
+Siege of Stirling Castle;Apr 1304;56.12;-3.95;s
+Methven;Jun 1306;56.42;-3.57;b
+Loudoun Hill;May 1307;55.61;-4.21;b
+Siege of Berwick;Apr 1318;55.77;-2.0;s
+Myton;Sep 1319;54.1;-1.33;b
+Byland;Oct 1322;54.23;-1.2;b
+Stanhope Park;Aug 1327;54.75;-2.0;b
+#colombia-independence
+Calibío;Jan 1814;2.52;-76.57;b
+Siege of Cartagena;Aug 1815;10.42;-75.55;s
+Cuchilla del Tambo;Jun 1816;2.4;-76.8;b
+Pantano de Vargas;Jul 1819;5.73;-73.08;b
+Bomboná;Apr 1822;1.18;-77.45;b
+Lake Maracaibo;Jul 1823;10.8;-71.55;n
+#austro-prussian
+Custoza;Jun 1866;45.38;10.8;b
+Langensalza;Jun 1866;51.11;10.65;b
+Trautenau;Jun 1866;50.56;15.91;b
+Náchod;Jun 1866;50.42;16.17;b
+Skalitz;Jun 1866;50.39;16.04;b
+Gitschin;Jun 1866;50.44;15.35;b
+Lissa;Jul 1866;43.18;16.05;n
+#anglo-zulu
+Rorke's Drift;Jan 1879;-28.36;30.54;s
+Nyezane;Jan 1879;-28.97;31.55;b
+Siege of Eshowe;Feb 1879;-28.89;31.47;s
+Intombe;Mar 1879;-27.4;30.6;b
+Hlobane;Mar 1879;-27.7;30.98;b
+Kambula;Mar 1879;-27.69;30.67;b
+Gingindlovu;Apr 1879;-29.02;31.55;b
+Ulundi;Jul 1879;-28.31;31.42;b
+#yom-kippur
+Golan Heights;Oct 1973;33.1;35.8;b
+Latakia;Oct 1973;35.6;35.6;n
+Baltim;Oct 1973;31.8;31.2;n
+Mount Hermon;Oct 1973;33.41;35.85;b
+Chinese Farm;Oct 1973;30.4;32.35;b
+Ismailia;Oct 1973;30.6;32.27;b
+Suez;Oct 1973;29.97;32.55;b

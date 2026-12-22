@@ -1,0 +1,6 @@
+__pycache__/
+node_modules/
+*-check.png
+kok/
+npm/
+.DS_Store

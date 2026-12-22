@@ -1,0 +1,2606 @@
+{
+ "id": "alesia",
+ "title": "Alesia, 52 BC",
+ "summary": "Caesar besieged the hill fort while a second ring of walls held off a relief army.",
+ "date": "September 52 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Burgundy, eastern France",
+  "text": "The flat-topped hill of Mont Auxois above Alise-Sainte-Reine, with rivers on two sides.",
+  "note": "Most scholars agree on this hill, where Roman ditches have been dug up. Two other sites have been proposed and mostly rejected.",
+  "at": [
+   47.537,
+   4.5
+  ],
+  "label": "Alesia",
+  "views": [
+   [
+    "Region",
+    47.537,
+    4.5,
+    2.4
+   ],
+   [
+    "Battlefield",
+    47.537,
+    4.5,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/alesia-region.jpg",
+    "x": 0.502777099609375,
+    "y": 0.338958740234375,
+    "w": 0.019439697265625,
+    "h": 0.02056884765625
+   },
+   {
+    "file": "maps/alesia-field.jpg",
+    "x": 0.5118923187255859,
+    "y": 0.3490772247314453,
+    "w": 0.0012149810791015625,
+    "h": 0.0008993148803710938
+   }
+  ],
+  "places": [
+   [
+    "Bibracte",
+    46.923,
+    4.037,
+    "city",
+    1,
+    "Where the tribes chose Vercingetorix"
+   ],
+   [
+    "Gergovia",
+    45.71,
+    3.12,
+    "city",
+    1,
+    "Caesar's defeat earlier that year"
+   ]
+  ]
+ },
+ "terrain": "battles/alesia-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 64,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Julius Caesar",
+     "",
+     ""
+    ],
+    [
+     "Titus Labienus",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Gauls",
+   "short": "Gauls",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Vercingetorix",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "60,000 to 75,000",
+    "20,000 to 80,000 besieged, 50,000 to 100,000 in relief"
+   ],
+   [
+    "Losses",
+    "About 12,800 killed or wounded",
+    "Very heavy; about 40,000 captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 63,500 and 140,000."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 2784,
+   "hills": 152
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 18,
+   "title": "A ring around the hill",
+   "text": "Vercingetorix, leader of the Gauls, falls back into Alesia. Caesar does not attack. He digs: ditches, a rampart, 23 forts and hidden pits with stakes, 16 km in all.",
+   "sure": [
+    [
+     "attested",
+     "The inner line and its 23 forts (Caesar, Gallic War 7)."
+    ],
+    [
+     "disputed",
+     "Whether the lines were unbroken. Digs suggest gaps."
+    ]
+   ],
+   "camera": {
+    "r": 27,
+    "f": -230,
+    "dist": 2058,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 27,
+   "title": "Riders in the night",
+   "text": "Before the ring closes, Vercingetorix sends his horsemen home to raise every tribe. Caesar answers with a second line, 21 km long, facing outwards. Now he besieges and is besieged.",
+   "sure": [
+    [
+     "attested",
+     "The cavalry sent out, and the outer line."
+    ]
+   ],
+   "camera": {
+    "r": -2775,
+    "f": 1062,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:30",
+   "play": 35,
+   "title": "Hunger, then help",
+   "text": "The townspeople of Alesia are sent out, and Caesar will not let them through. They starve between the lines. Then a huge relief army covers the hills in the west.",
+   "sure": [
+    [
+     "attested",
+     "The fate of the townspeople."
+    ],
+    [
+     "disputed",
+     "The relief army. Caesar says about 250,000; modern estimates are 50,000 to 100,000."
+    ]
+   ],
+   "camera": {
+    "r": -2645,
+    "f": -229,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:30",
+   "play": 40,
+   "title": "The night attack",
+   "text": "Gauls attack the plain from outside in the dark while Vercingetorix comes down from the town. Mark Antony and Trebonius hold the rampart. Many attackers die in the pits.",
+   "sure": [
+    [
+     "attested",
+     "The night attack and the two officers."
+    ]
+   ],
+   "camera": {
+    "r": -1322,
+    "f": -147,
+    "dist": 1285,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:30",
+   "play": 29,
+   "title": "The weak camp",
+   "text": "At noon a picked force attacks the camp under Mont Réa from above, while others press everywhere at once. Labienus is sent to help. The rampart begins to give way.",
+   "sure": [
+    [
+     "attested",
+     "The attack at noon on the northern camp."
+    ],
+    [
+     "approximate",
+     "60,000 men, Caesar's figure."
+    ]
+   ],
+   "camera": {
+    "r": -837,
+    "f": 726,
+    "dist": 860,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:30",
+   "end": "18:00",
+   "play": 54,
+   "title": "The red cloak",
+   "text": "Caesar rides in himself, and the men know him by his cloak. His horsemen go round outside and strike the Gauls from behind. The relief army breaks.",
+   "sure": [
+    [
+     "attested",
+     "Caesar's arrival and the cavalry attack from the rear."
+    ]
+   ],
+   "camera": {
+    "r": -1600,
+    "f": 1900,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "18:00",
+   "end": "19:30",
+   "play": 32,
+   "title": "Surrender",
+   "text": "Vercingetorix gives himself up to save his people. He is kept in prison for six years and killed after Caesar's triumph. Gaul is Roman.",
+   "sure": [
+    [
+     "attested",
+     "The surrender and the later execution."
+    ]
+   ],
+   "camera": {
+    "r": -1900,
+    "f": 1700,
+    "dist": 600,
+    "turn": -35,
+    "tilt": 24
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_n",
+   "side": "a",
+   "kind": "foot",
+   "label": "Legions, north side",
+   "men": 10000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Camps between the two lines.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:35",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.25
+    ],
+    [
+     "18:00",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "19:30",
+     200.0,
+     1080.0,
+     0.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_e",
+   "side": "a",
+   "kind": "foot",
+   "label": "Legions, east side",
+   "men": 9000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "The quieter side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     1330.0,
+     0.0,
+     90.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Legions, south side",
+   "men": 10000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Caesar watched from this side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:35",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.25
+    ],
+    [
+     "18:00",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "19:30",
+     100.0,
+     -960.0,
+     180.0,
+     1200.0,
+     60.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Legions in the plain",
+   "men": 14000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Under Antony and Trebonius.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:35",
+     "14:29",
+     "front"
+    ],
+    [
+     "14:35",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.9193,
+     0.25
+    ],
+    [
+     "16:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.8963,
+     0.25
+    ],
+    [
+     "18:00",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.8963,
+     0.05
+    ],
+    [
+     "19:30",
+     -1270.0,
+     -50.0,
+     270.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.8963,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_nw",
+   "side": "a",
+   "kind": "foot",
+   "label": "The two legions under Mont Réa",
+   "men": 10000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Under Reginus and Rebilus.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:35",
+     "16:29",
+     "front"
+    ],
+    [
+     "16:34",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     0.7464,
+     0.25
+    ],
+    [
+     "18:00",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     0.6772,
+     0.25
+    ],
+    [
+     "19:30",
+     -900.0,
+     820.0,
+     315.0,
+     560.0,
+     60.0,
+     0,
+     0,
+     0.6772,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_lab",
+   "side": "a",
+   "kind": "foot",
+   "label": "Labienus with six cohorts",
+   "men": 3000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Caesar's best officer.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:49",
+     "16:29",
+     "front"
+    ],
+    [
+     "17:38",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     300.0,
+     980.0,
+     0.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     300.0,
+     980.0,
+     0.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     300.0,
+     980.0,
+     0.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     300.0,
+     980.0,
+     0.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     300.0,
+     980.0,
+     0.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:54",
+     -780.0,
+     700.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.9654,
+     0.25
+    ],
+    [
+     "16:30",
+     -780.0,
+     700.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.8847,
+     0.25
+    ],
+    [
+     "16:34",
+     -780.0,
+     700.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.8847,
+     0.25
+    ],
+    [
+     "17:42",
+     -800.0,
+     760.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.8709,
+     0.25
+    ],
+    [
+     "18:00",
+     -800.0,
+     760.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.8386,
+     0.25
+    ],
+    [
+     "19:30",
+     -800.0,
+     760.0,
+     315.0,
+     240.0,
+     50.0,
+     0,
+     0,
+     0.8386,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_cz",
+   "side": "a",
+   "kind": "foot",
+   "label": "Caesar and his reserve",
+   "men": 2500,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "The last cohorts he could find.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "17:34",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -300.0,
+     -820.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:38",
+     -720.0,
+     640.0,
+     315.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9827,
+     0.25
+    ],
+    [
+     "18:00",
+     -720.0,
+     640.0,
+     315.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9424,
+     0.25
+    ],
+    [
+     "19:30",
+     -720.0,
+     640.0,
+     315.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9424,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_cv",
+   "side": "a",
+   "kind": "horse",
+   "label": "German and Roman cavalry",
+   "men": 5000,
+   "led": "Julius Caesar, Titus Labienus",
+   "about": "Caesar's German riders won every cavalry fight of the siege.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ],
+    [
+     "eques",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "17:46",
+     "17:59",
+     "front"
+    ],
+    [
+     "19:08",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1200.0,
+     250.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     -1200.0,
+     250.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9931,
+     0.25
+    ],
+    [
+     "08:30",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.25
+    ],
+    [
+     "10:30",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "12:30",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "14:30",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "14:36",
+     -1700.0,
+     100.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "16:06",
+     -1300.0,
+     500.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "16:30",
+     -1300.0,
+     500.0,
+     270.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.05
+    ],
+    [
+     "16:50",
+     -1300.0,
+     500.0,
+     160.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9769,
+     0.25
+    ],
+    [
+     "17:51",
+     -1000.0,
+     1500.0,
+     160.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "18:00",
+     -1000.0,
+     1500.0,
+     160.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9539,
+     0.25
+    ],
+    [
+     "18:04",
+     -1000.0,
+     1500.0,
+     160.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9539,
+     0.25
+    ],
+    [
+     "19:12",
+     -1900.0,
+     1700.0,
+     240.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9539,
+     0.25
+    ],
+    [
+     "19:30",
+     -1900.0,
+     1700.0,
+     240.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9539,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "g_v",
+   "side": "b",
+   "kind": "foot",
+   "label": "Vercingetorix's army",
+   "men": 45000,
+   "led": "Vercingetorix",
+   "about": "Shut up on the hill.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "gaul",
+     1.0
+    ],
+    [
+     "gaulPlaid",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ],
+    [
+     "16:01",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -60.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     -60.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -60.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     -60.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9773,
+     0.05
+    ],
+    [
+     "12:36",
+     0.0,
+     -60.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9773,
+     0.05
+    ],
+    [
+     "14:06",
+     -820.0,
+     -100.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9602,
+     0.25
+    ],
+    [
+     "14:30",
+     -820.0,
+     -100.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9204,
+     0.25
+    ],
+    [
+     "14:36",
+     -820.0,
+     -100.0,
+     270.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9204,
+     0.25
+    ],
+    [
+     "16:06",
+     -650.0,
+     450.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8999,
+     0.25
+    ],
+    [
+     "16:30",
+     -650.0,
+     450.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8521,
+     0.25
+    ],
+    [
+     "16:34",
+     -650.0,
+     450.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8521,
+     0.25
+    ],
+    [
+     "17:42",
+     0.0,
+     0.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8487,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     0.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8294,
+     0.05
+    ],
+    [
+     "18:04",
+     0.0,
+     0.0,
+     330.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8294,
+     0.05
+    ],
+    [
+     "18:38",
+     0.0,
+     0.0,
+     200.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8294,
+     0.05
+    ],
+    [
+     "19:12",
+     -300.0,
+     -250.0,
+     200.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8294,
+     0.05
+    ],
+    [
+     "19:30",
+     -300.0,
+     -250.0,
+     200.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8294,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_cv",
+   "side": "b",
+   "kind": "horse",
+   "label": "Gallic horsemen",
+   "men": 10000,
+   "led": "Vercingetorix",
+   "about": "Sent away before the ring closed.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "celtRider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:07",
+     "08:29",
+     "front"
+    ],
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1500.0,
+     350.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -1500.0,
+     350.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.25
+    ],
+    [
+     "08:59",
+     -1500.0,
+     350.0,
+     280.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "10:30",
+     -3200.0,
+     1300.0,
+     280.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "10:36",
+     -3200.0,
+     1300.0,
+     280.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "10:59",
+     -3200.0,
+     1300.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "12:06",
+     -2300.0,
+     -300.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "12:30",
+     -2300.0,
+     -300.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "12:36",
+     -2300.0,
+     -300.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "14:06",
+     -1750.0,
+     -250.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8954,
+     0.25
+    ],
+    [
+     "14:30",
+     -1750.0,
+     -250.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8635,
+     0.25
+    ],
+    [
+     "16:30",
+     -1750.0,
+     -250.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8635,
+     0.05
+    ],
+    [
+     "16:34",
+     -1750.0,
+     -250.0,
+     90.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8635,
+     0.05
+    ],
+    [
+     "16:54",
+     -1750.0,
+     -250.0,
+     250.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8635,
+     0.85
+    ],
+    [
+     "17:42",
+     -3000.0,
+     -900.0,
+     250.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8498,
+     0.85
+    ],
+    [
+     "18:00",
+     -3000.0,
+     -900.0,
+     250.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.7725,
+     0.85
+    ],
+    [
+     "18:04",
+     -3000.0,
+     -900.0,
+     250.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.7725,
+     0.85
+    ],
+    [
+     "19:12",
+     -3700.0,
+     -1500.0,
+     -130.6,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.7725,
+     0.85
+    ],
+    [
+     "19:30",
+     -3700.0,
+     -1500.0,
+     -130.6,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.7725,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "g_r1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Relief army",
+   "men": 45000,
+   "led": "Vercingetorix",
+   "about": "Men from some forty tribes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "gaul",
+     1.0
+    ],
+    [
+     "gaulPlaid",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ],
+    [
+     "16:01",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -3600.0,
+     -900.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -3600.0,
+     -900.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -3600.0,
+     -900.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     -3600.0,
+     -900.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -2300.0,
+     -500.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -2300.0,
+     -500.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:36",
+     -2300.0,
+     -500.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:06",
+     -1650.0,
+     -200.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.959,
+     0.25
+    ],
+    [
+     "14:30",
+     -1650.0,
+     -200.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.8635,
+     0.25
+    ],
+    [
+     "14:36",
+     -1650.0,
+     -200.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.8635,
+     0.25
+    ],
+    [
+     "16:06",
+     -1680.0,
+     -150.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.843,
+     0.25
+    ],
+    [
+     "16:30",
+     -1680.0,
+     -150.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.7953,
+     0.25
+    ],
+    [
+     "16:34",
+     -1680.0,
+     -150.0,
+     90.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.7953,
+     0.25
+    ],
+    [
+     "17:08",
+     -1680.0,
+     -150.0,
+     250.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.7953,
+     0.85
+    ],
+    [
+     "17:42",
+     -2700.0,
+     -700.0,
+     250.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.7782,
+     0.85
+    ],
+    [
+     "18:00",
+     -2700.0,
+     -700.0,
+     250.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.6815,
+     0.85
+    ],
+    [
+     "18:04",
+     -2700.0,
+     -700.0,
+     250.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.6815,
+     0.85
+    ],
+    [
+     "19:12",
+     -3700.0,
+     -1500.0,
+     -128.7,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.661,
+     0.85
+    ],
+    [
+     "19:30",
+     -3700.0,
+     -1500.0,
+     -128.7,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.545,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "g_r2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Vercassivellaunus's picked men",
+   "men": 40000,
+   "led": "Vercingetorix",
+   "about": "They marched round by night to the hill.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "gaul",
+     1.0
+    ],
+    [
+     "gaulPlaid",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:01",
+     "16:29",
+     "front"
+    ],
+    [
+     "17:38",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -3700.0,
+     -300.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -3700.0,
+     -300.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -3700.0,
+     -300.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     -3700.0,
+     -300.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -2400.0,
+     100.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -2400.0,
+     100.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -1250.0,
+     1800.0,
+     150.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:36",
+     -1250.0,
+     1800.0,
+     150.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:06",
+     -1020.0,
+     980.0,
+     135.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9488,
+     0.25
+    ],
+    [
+     "16:30",
+     -1020.0,
+     980.0,
+     135.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.8294,
+     0.25
+    ],
+    [
+     "16:34",
+     -1020.0,
+     980.0,
+     135.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.8294,
+     0.25
+    ],
+    [
+     "17:05",
+     -1020.0,
+     980.0,
+     310.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.8294,
+     0.85
+    ],
+    [
+     "17:42",
+     -1600.0,
+     1900.0,
+     310.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.71,
+     0.85
+    ],
+    [
+     "18:00",
+     -1600.0,
+     1900.0,
+     310.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.4313,
+     0.85
+    ],
+    [
+     "18:04",
+     -1600.0,
+     1900.0,
+     310.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.4313,
+     0.85
+    ],
+    [
+     "19:12",
+     -2700.0,
+     2400.0,
+     280.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.4057,
+     0.85
+    ],
+    [
+     "19:30",
+     -2700.0,
+     2400.0,
+     280.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.2607,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Inner line",
+   "kind": "wall",
+   "height": 7,
+   "line": [
+    [
+     0.0,
+     850.0
+    ],
+    [
+     700.0,
+     700.0
+    ],
+    [
+     1100.0,
+     150.0
+    ],
+    [
+     900.0,
+     -500.0
+    ],
+    [
+     200.0,
+     -750.0
+    ],
+    [
+     -600.0,
+     -650.0
+    ],
+    [
+     -1050.0,
+     -250.0
+    ],
+    [
+     -1000.0,
+     350.0
+    ],
+    [
+     -500.0,
+     750.0
+    ],
+    [
+     0.0,
+     850.0
+    ]
+   ],
+   "r": 0.0,
+   "f": 850.0,
+   "note": "About 16 km long, facing the town."
+  },
+  {
+   "name": "Outer line",
+   "kind": "wall",
+   "height": 7,
+   "line": [
+    [
+     100.0,
+     1350.0
+    ],
+    [
+     1100.0,
+     1100.0
+    ],
+    [
+     1600.0,
+     250.0
+    ],
+    [
+     1350.0,
+     -800.0
+    ],
+    [
+     300.0,
+     -1200.0
+    ],
+    [
+     -900.0,
+     -1050.0
+    ],
+    [
+     -1550.0,
+     -350.0
+    ],
+    [
+     -1500.0,
+     450.0
+    ],
+    [
+     -1000.0,
+     850.0
+    ],
+    [
+     -500.0,
+     1250.0
+    ],
+    [
+     100.0,
+     1350.0
+    ]
+   ],
+   "r": 100.0,
+   "f": 1350.0,
+   "note": "About 21 km long, facing the relief army."
+  },
+  {
+   "name": "Alesia",
+   "kind": "town",
+   "r": 0.0,
+   "f": 0.0,
+   "note": "The town on the hill, crowded with 80,000 men."
+  },
+  {
+   "name": "Mont Réa",
+   "kind": "hill",
+   "r": -950.0,
+   "f": 1050.0,
+   "note": "The weak spot. The hill was too wide to include in the lines."
+  },
+  {
+   "name": "Gallic relief camp",
+   "kind": "camp",
+   "r": -2350.0,
+   "f": -750.0,
+   "note": "On a hill about a mile from the Roman lines."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Alesia, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Alesia"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

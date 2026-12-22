@@ -1,0 +1,2318 @@
+{
+ "id": "lepanto",
+ "title": "Lepanto, 1571",
+ "summary": "Galleys packed with troops fought deck to deck off western Greece.",
+ "date": "7 October 1571",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Gulf of Patras, western Greece",
+  "text": "Open water at the mouth of the gulf. Shallow lagoons close the northern side.",
+  "note": "The area is certain. The coast has moved since, and the exact lines are a reconstruction.",
+  "at": [
+   38.23,
+   21.2
+  ],
+  "label": "Lepanto",
+  "views": [
+   [
+    "Region",
+    38.23,
+    21.2,
+    2.4
+   ],
+   [
+    "Battlefield",
+    38.23,
+    21.2,
+    25.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/lepanto-region.jpg",
+    "x": 0.549163818359375,
+    "y": 0.37591552734375,
+    "w": 0.019439697265625,
+    "h": 0.017669677734375
+   },
+   {
+    "file": "maps/lepanto-field.jpg",
+    "x": 0.558314323425293,
+    "y": 0.3844900131225586,
+    "w": 0.001148223876953125,
+    "h": 0.000850677490234375
+   }
+  ],
+  "places": [
+   [
+    "Lepanto (Nafpaktos)",
+    38.392,
+    21.83,
+    "city",
+    1,
+    "The Ottoman base that gave the battle its name"
+   ],
+   [
+    "Messina",
+    38.194,
+    15.556,
+    "city",
+    1,
+    "Where the League fleet gathered"
+   ],
+   [
+    "Corfu",
+    39.624,
+    19.922,
+    "city",
+    1,
+    "A Venetian stronghold on the way"
+   ]
+  ]
+ },
+ "terrain": "battles/lepanto-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.2,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2.2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Holy League",
+   "short": "Holy League",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "John of Austria",
+     "",
+     ""
+    ],
+    [
+     "Sebastiano Venier",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Ottomans",
+   "short": "Ottomans",
+   "color": "#2f7d4f",
+   "leaders": [
+    [
+     "Ali Pasha",
+     "",
+     ""
+    ],
+    [
+     "Occhiali",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "212 ships",
+    "274 ships"
+   ],
+   [
+    "Losses",
+    "About 7,500 killed, 13 ships",
+    "About 20,000 killed or captured, 180 or more ships"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 212 and 274. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 1834,
+   "hills": 4
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "09:00",
+   "end": "10:30",
+   "play": 20,
+   "title": "Two fleets at sunrise",
+   "text": "The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 270. Together they carry well over 100,000 men, many of them chained to the oars.",
+   "sure": [
+    [
+     "attested",
+     "The four divisions of the League in a line from north to south, and the names of the commanders."
+    ]
+   ],
+   "camera": {
+    "r": 51,
+    "f": 223,
+    "dist": 2718,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "11:30",
+   "play": 18,
+   "title": "The floating batteries",
+   "text": "Six heavy Venetian ships, the galleasses, lie ahead of the line. Their guns tear holes in the Ottoman formation as it rows past. The wind, which had helped the Ottomans, turns.",
+   "sure": [
+    [
+     "attested",
+     "The fire of the galleasses and the change of wind around noon."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 214,
+    "dist": 1500,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "play": 19,
+   "title": "The northern wing",
+   "text": "Close to the shore Mehmed Siroco tries to slip round the Venetians. Barbarigo turns to meet him and is killed by an arrow. Then the Ottoman wing is pushed on to the shallows, and Siroco dies too.",
+   "sure": [
+    [
+     "attested",
+     "The death of both commanders."
+    ],
+    [
+     "approximate",
+     "How the ships turned towards the shore."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 93,
+    "dist": 1500,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "13:45",
+   "play": 17,
+   "title": "Deck to deck",
+   "text": "In the centre the two flagships crash together. Soldiers fight from deck to deck. After about two hours Ali Pasha is killed and his ship is taken.",
+   "sure": [
+    [
+     "attested",
+     "The ramming of the Real, the boarding and the death of Ali Pasha."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 113,
+    "dist": 1500,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "play": 18,
+   "title": "The southern gap",
+   "text": "In the south Doria drifts away to avoid being surrounded. Uluç Ali turns into the gap and strikes the ships of Malta. Bazán's reserve hurries up and stops him.",
+   "sure": [
+    [
+     "attested",
+     "The gap, the attack on the Maltese and the action of the reserve."
+    ],
+    [
+     "disputed",
+     "Whether Doria was careful or kept out of the fight on purpose."
+    ]
+   ],
+   "camera": {
+    "r": 772,
+    "f": 56,
+    "dist": 780,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:45",
+   "end": "15:45",
+   "play": 55,
+   "title": "The end of the day",
+   "text": "Uluç Ali escapes with part of his wing. Nearly 200 Ottoman ships are taken or destroyed, and thousands of rowers are freed. The Ottomans build a new fleet within a year.",
+   "sure": [
+    [
+     "attested",
+     "The scale of the losses and the freed rowers."
+    ]
+   ],
+   "camera": {
+    "r": 437,
+    "f": 1308,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "l_l",
+   "side": "a",
+   "kind": "ship",
+   "label": "Left wing",
+   "men": 53,
+   "led": "John of Austria, Sebastiano Venier",
+   "about": "Venetian galleys under Agostino Barbarigo.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     -1050.0,
+     -900.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -1050.0,
+     -900.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     -1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     -1050.0,
+     -130.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -1050.0,
+     -130.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     -1050.0,
+     -130.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     -1080.0,
+     60.0,
+     -25.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.988,
+     0.25
+    ],
+    [
+     "12:30",
+     -1080.0,
+     60.0,
+     -25.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "12:34",
+     -1080.0,
+     60.0,
+     -25.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "13:30",
+     -1150.0,
+     120.0,
+     -30.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.954,
+     0.25
+    ],
+    [
+     "13:45",
+     -1150.0,
+     120.0,
+     -30.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "14:45",
+     -1150.0,
+     120.0,
+     -30.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "15:45",
+     -1150.0,
+     120.0,
+     -30.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_c",
+   "side": "a",
+   "kind": "ship",
+   "label": "Centre",
+   "men": 62,
+   "led": "John of Austria, Sebastiano Venier",
+   "about": "John of Austria in the Real, with Colonna of the Pope and Venier of Venice beside him.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ],
+    [
+     "13:47",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     -900.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     -900.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     0.0,
+     -450.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -450.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     0.0,
+     -450.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     0.0,
+     -150.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     -150.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     0.0,
+     -150.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     0.0,
+     0.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     0.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "12:34",
+     0.0,
+     0.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "13:30",
+     0.0,
+     60.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.971,
+     0.25
+    ],
+    [
+     "13:45",
+     0.0,
+     60.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "14:45",
+     0.0,
+     60.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "14:48",
+     0.0,
+     60.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "15:33",
+     0.0,
+     150.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "15:45",
+     0.0,
+     150.0,
+     0.0,
+     950.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_r",
+   "side": "a",
+   "kind": "ship",
+   "label": "Right wing",
+   "men": 53,
+   "led": "John of Austria, Sebastiano Venier",
+   "about": "Under Gianandrea Doria of Genoa.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:30",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     1050.0,
+     -900.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     1050.0,
+     -900.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     1050.0,
+     -450.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     1300.0,
+     -200.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     1300.0,
+     -200.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     1300.0,
+     -200.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     1650.0,
+     -100.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     1650.0,
+     -100.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     1650.0,
+     -100.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     1800.0,
+     0.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:45",
+     1800.0,
+     0.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     1800.0,
+     0.0,
+     0.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:33",
+     1500.0,
+     150.0,
+     -40.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.979,
+     0.25
+    ],
+    [
+     "14:45",
+     1500.0,
+     150.0,
+     -40.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:48",
+     1500.0,
+     150.0,
+     -40.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "15:33",
+     1300.0,
+     300.0,
+     -40.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "15:45",
+     1300.0,
+     300.0,
+     -40.0,
+     850.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_v",
+   "side": "a",
+   "kind": "ship",
+   "label": "Reserve",
+   "men": 38,
+   "led": "John of Austria, Sebastiano Venier",
+   "about": "Under Álvaro de Bazán. He sent help wherever the line was weak.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:30",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     -1500.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     -1500.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     0.0,
+     -900.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -900.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     0.0,
+     -900.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     0.0,
+     -600.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     -600.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     0.0,
+     -600.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     -100.0,
+     -420.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -100.0,
+     -420.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     -100.0,
+     -420.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     200.0,
+     -350.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:45",
+     200.0,
+     -350.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     200.0,
+     -350.0,
+     0.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:33",
+     650.0,
+     -60.0,
+     50.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     0.991,
+     0.25
+    ],
+    [
+     "14:45",
+     650.0,
+     -60.0,
+     50.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "14:48",
+     650.0,
+     -60.0,
+     50.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "15:33",
+     700.0,
+     150.0,
+     50.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "15:45",
+     700.0,
+     150.0,
+     50.0,
+     600.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_g",
+   "side": "a",
+   "kind": "ship",
+   "label": "Galleasses",
+   "men": 6,
+   "led": "John of Austria, Sebastiano Venier",
+   "about": "Big rowing ships with guns on all sides. Two were meant for each division.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrack",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:32",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:32",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:33",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     -560.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     -560.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:45",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:45",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:45",
+     0.0,
+     -50.0,
+     0.0,
+     2400.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_r",
+   "side": "b",
+   "kind": "ship",
+   "label": "Right wing",
+   "men": 56,
+   "led": "Ali Pasha, Occhiali",
+   "about": "Under Mehmed Siroco, governor of Alexandria.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:15",
+     "11:29",
+     "front"
+    ],
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     -1050.0,
+     1600.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -1050.0,
+     1600.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -1050.0,
+     850.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -1050.0,
+     850.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     -1050.0,
+     850.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     -1080.0,
+     280.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "11:30",
+     -1080.0,
+     280.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "11:33",
+     -1080.0,
+     280.0,
+     180.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "12:18",
+     -1150.0,
+     140.0,
+     160.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.78,
+     0.25
+    ],
+    [
+     "12:30",
+     -1150.0,
+     140.0,
+     160.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "13:45",
+     -1150.0,
+     140.0,
+     160.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.2,
+     0.05
+    ],
+    [
+     "14:45",
+     -1150.0,
+     140.0,
+     160.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.12,
+     0.05
+    ],
+    [
+     "15:45",
+     -1150.0,
+     140.0,
+     160.0,
+     850.0,
+     70.0,
+     0,
+     0,
+     0.12,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_c",
+   "side": "b",
+   "kind": "ship",
+   "label": "Centre",
+   "men": 96,
+   "led": "Ali Pasha, Occhiali",
+   "about": "Under Ali Pasha in the Sultana.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:15",
+     "11:29",
+     "front"
+    ],
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:33",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     1600.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     1600.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     0.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     0.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     0.0,
+     280.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.976,
+     0.25
+    ],
+    [
+     "11:30",
+     0.0,
+     280.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "11:33",
+     0.0,
+     280.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "12:18",
+     0.0,
+     90.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.869,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     90.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "12:34",
+     0.0,
+     90.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "13:30",
+     0.0,
+     120.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.63,
+     0.25
+    ],
+    [
+     "13:45",
+     0.0,
+     120.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.35,
+     0.25
+    ],
+    [
+     "14:45",
+     0.0,
+     120.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.18,
+     0.05
+    ],
+    [
+     "15:45",
+     0.0,
+     120.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.18,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_l",
+   "side": "b",
+   "kind": "ship",
+   "label": "Left wing",
+   "men": 93,
+   "led": "Ali Pasha, Occhiali",
+   "about": "Under Uluç Ali, a former Christian captive from Calabria.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:30",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     1100.0,
+     1600.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     1100.0,
+     1600.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     1150.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     1150.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     1150.0,
+     850.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     1450.0,
+     500.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     1450.0,
+     500.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     1450.0,
+     500.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     1700.0,
+     350.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     1700.0,
+     350.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     1700.0,
+     350.0,
+     180.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     1500.0,
+     300.0,
+     210.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:45",
+     1500.0,
+     300.0,
+     210.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     1500.0,
+     300.0,
+     210.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:33",
+     850.0,
+     130.0,
+     215.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "14:45",
+     850.0,
+     130.0,
+     215.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "14:48",
+     850.0,
+     130.0,
+     215.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "15:09",
+     850.0,
+     130.0,
+     20.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "15:33",
+     300.0,
+     1700.0,
+     20.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.6625,
+     0.05
+    ],
+    [
+     "15:45",
+     300.0,
+     1700.0,
+     20.0,
+     1000.0,
+     110.0,
+     0,
+     0,
+     0.45,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_v",
+   "side": "b",
+   "kind": "ship",
+   "label": "Reserve",
+   "men": 29,
+   "led": "Ali Pasha, Occhiali",
+   "about": "A small group behind the centre.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:15",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:27",
+     "13:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:00",
+     0.0,
+     2100.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     0.0,
+     2100.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     0.0,
+     1300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     1300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:33",
+     0.0,
+     1300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:18",
+     0.0,
+     700.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     700.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     0.0,
+     700.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     0.0,
+     300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "12:34",
+     0.0,
+     300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "13:30",
+     0.0,
+     250.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "13:45",
+     0.0,
+     250.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.4,
+     0.25
+    ],
+    [
+     "14:45",
+     0.0,
+     250.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.2,
+     0.05
+    ],
+    [
+     "15:45",
+     0.0,
+     250.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     0.2,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Losses in men",
+   "Estimates of Ottoman dead run from 15,000 to 40,000. The bar in this replay counts ships, sunk or captured."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2.2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Lepanto, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

@@ -1,0 +1,2211 @@
+{
+ "id": "jerusalem-70",
+ "title": "Siege of Jerusalem, 70",
+ "summary": "Roman troops broke through the walls one by one, then sacked the city.",
+ "date": "April to September 70",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The old city of Jerusalem",
+  "text": "Valleys guard the city on the east, south and west. The Romans came at it from the north, where the ground is level.",
+  "note": "The line of the Third Wall is still argued about. It is drawn here along today's northern wall.",
+  "at": [
+   31.779,
+   35.234
+  ],
+  "label": "Siege of Jerusalem",
+  "views": [
+   [
+    "Region",
+    31.779,
+    35.234,
+    2.4
+   ],
+   [
+    "Battlefield",
+    31.779,
+    35.234,
+    78.6
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/jerusalem-70-region.jpg",
+    "x": 0.588134765625,
+    "y": 0.398529052734375,
+    "w": 0.019439697265625,
+    "h": 0.016326904296875
+   },
+   {
+    "file": "maps/jerusalem-70-field.jpg",
+    "x": 0.597703218460083,
+    "y": 0.4066910743713379,
+    "w": 0.0003376007080078125,
+    "h": 0.00025010108947753906
+   }
+  ],
+  "places": [
+   [
+    "Caesarea",
+    32.5,
+    34.892,
+    "city",
+    1,
+    "Titus's base on the coast"
+   ],
+   [
+    "Masada",
+    31.315,
+    35.354,
+    "city",
+    1,
+    "The last fortress to fall, three years later"
+   ]
+  ]
+ },
+ "terrain": "battles/jerusalem-70-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 0.7,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.7 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 22,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Titus",
+     "",
+     ""
+    ],
+    [
+     "Tiberius Julius Alexander",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Judaean rebels",
+   "short": "Judaean rebels",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Simon bar Giora",
+     "",
+     ""
+    ],
+    [
+     "John of Gischala",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "At least 48,000",
+    "About 23,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "1.1 million by Josephus, far too high for modern historians"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 48,200 and 23,400."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 1997,
+   "hills": 330
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 19,
+   "title": "A crowded city",
+   "text": "Titus arrives in April with four legions, while the city is full of people for Passover. Inside, three rebel groups have been fighting each other. The attack makes them work together.",
+   "sure": [
+    [
+     "attested",
+     "The three groups under Simon bar Giora, John of Gischala and Eleazar ben Simon."
+    ],
+    [
+     "disputed",
+     "Josephus says over a million people were inside. Historians think far fewer."
+    ]
+   ],
+   "camera": {
+    "r": 393,
+    "f": -859,
+    "dist": 1731,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "11:00",
+   "play": 15,
+   "title": "The Third Wall falls",
+   "text": "Rams and towers work on the northern wall. After 15 days the Romans break through. The next wall follows within days.",
+   "sure": [
+    [
+     "attested",
+     "The Third Wall was breached after 15 days."
+    ]
+   ],
+   "camera": {
+    "r": 355,
+    "f": -786,
+    "dist": 805,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "13:30",
+   "play": 18,
+   "title": "Ramps and hunger",
+   "text": "The Romans raise ramps against the Antonia fortress, and the defenders dig under them. A wall is built round the whole city, and people inside starve.",
+   "sure": [
+    [
+     "attested",
+     "The ramps against the Antonia took 17 days."
+    ],
+    [
+     "approximate",
+     "The wall round the city is told by Josephus and is not drawn here."
+    ]
+   ],
+   "camera": {
+    "r": 251,
+    "f": -222,
+    "dist": 647,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:30",
+   "play": 16,
+   "title": "The Antonia is taken",
+   "text": "In early summer the fortress falls after a fight in the night. The daily sacrifice in the Temple stops. The front is now the Temple itself.",
+   "sure": [
+    [
+     "attested",
+     "The fall of the Antonia and the end of the daily sacrifice in the summer."
+    ]
+   ],
+   "camera": {
+    "r": -102,
+    "f": -195,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "17:30",
+   "play": 15,
+   "title": "The Temple burns",
+   "text": "The gates are set alight, and in August the Temple goes up in flames. Jews still mourn its loss every year on the Ninth of Av.",
+   "sure": [
+    [
+     "attested",
+     "The burning of the Temple in August 70."
+    ],
+    [
+     "disputed",
+     "Josephus says it burned against Titus's orders. Other writers say he ordered it."
+    ]
+   ],
+   "camera": {
+    "r": -83,
+    "f": -145,
+    "dist": 600,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "17:30",
+   "end": "19:30",
+   "play": 17,
+   "title": "The last quarter",
+   "text": "Simon's men hold the Upper City for another month. In September it falls too. Survivors are sold as slaves, and the Temple's treasures are carried through Rome.",
+   "sure": [
+    [
+     "attested",
+     "The final assault in September."
+    ],
+    [
+     "approximate",
+     "The dead are put at 20,000 to 30,000 by some modern historians."
+    ]
+   ],
+   "camera": {
+    "r": 196,
+    "f": 1000,
+    "dist": 623,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_5",
+   "side": "a",
+   "kind": "foot",
+   "label": "Fifth and Fifteenth Legions",
+   "men": 10000,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "They came from the camp on Mount Scopus.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:54",
+     "13:29",
+     "front"
+    ],
+    [
+     "15:01",
+     "15:29",
+     "front"
+    ],
+    [
+     "17:01",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     135.0,
+     -1827.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     135.0,
+     -1827.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     406.0,
+     -1144.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     406.0,
+     -1144.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:38",
+     406.0,
+     -1144.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     297.0,
+     -874.0,
+     0.0,
+     560.0,
+     80.0,
+     0,
+     0,
+     0.9902,
+     0.25
+    ],
+    [
+     "11:00",
+     297.0,
+     -874.0,
+     0.0,
+     560.0,
+     80.0,
+     0,
+     0,
+     0.9674,
+     0.25
+    ],
+    [
+     "11:08",
+     297.0,
+     -874.0,
+     0.0,
+     560.0,
+     80.0,
+     0,
+     0,
+     0.9674,
+     0.25
+    ],
+    [
+     "13:00",
+     203.0,
+     -508.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9544,
+     0.25
+    ],
+    [
+     "13:30",
+     203.0,
+     -508.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9239,
+     0.25
+    ],
+    [
+     "13:36",
+     203.0,
+     -508.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9239,
+     0.25
+    ],
+    [
+     "15:06",
+     27.0,
+     -397.0,
+     -10.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9141,
+     0.25
+    ],
+    [
+     "15:30",
+     27.0,
+     -397.0,
+     -10.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8913,
+     0.25
+    ],
+    [
+     "15:36",
+     27.0,
+     -397.0,
+     -10.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8913,
+     0.25
+    ],
+    [
+     "17:06",
+     -68.0,
+     -238.0,
+     -15.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8815,
+     0.25
+    ],
+    [
+     "17:30",
+     -68.0,
+     -238.0,
+     -15.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8587,
+     0.25
+    ],
+    [
+     "17:36",
+     -68.0,
+     -238.0,
+     -15.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8587,
+     0.25
+    ],
+    [
+     "19:06",
+     203.0,
+     286.0,
+     20.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8489,
+     0.25
+    ],
+    [
+     "19:30",
+     203.0,
+     286.0,
+     20.0,
+     420.0,
+     100.0,
+     0,
+     0,
+     0.8261,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_12",
+   "side": "a",
+   "kind": "foot",
+   "label": "Twelfth Legion",
+   "men": 5000,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "Beaten by the rebels four years earlier, and keen to make up for it.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     946.0,
+     -1827.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     946.0,
+     -1827.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     1054.0,
+     -1144.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1054.0,
+     -1144.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:38",
+     1054.0,
+     -1144.0,
+     -20.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     771.0,
+     -874.0,
+     -20.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9902,
+     0.25
+    ],
+    [
+     "11:00",
+     771.0,
+     -874.0,
+     -20.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9674,
+     0.25
+    ],
+    [
+     "11:08",
+     771.0,
+     -874.0,
+     -20.0,
+     360.0,
+     80.0,
+     0,
+     0,
+     0.9674,
+     0.25
+    ],
+    [
+     "13:00",
+     541.0,
+     -238.0,
+     0.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.9641,
+     0.05
+    ],
+    [
+     "13:30",
+     541.0,
+     -238.0,
+     0.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.9457,
+     0.05
+    ],
+    [
+     "15:30",
+     541.0,
+     -238.0,
+     0.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.9457,
+     0.05
+    ],
+    [
+     "17:30",
+     541.0,
+     -238.0,
+     0.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.9457,
+     0.05
+    ],
+    [
+     "17:36",
+     541.0,
+     -238.0,
+     0.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.9457,
+     0.05
+    ],
+    [
+     "19:06",
+     676.0,
+     286.0,
+     0.0,
+     320.0,
+     90.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "19:30",
+     676.0,
+     286.0,
+     0.0,
+     320.0,
+     90.0,
+     0,
+     0,
+     0.8913,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_10",
+   "side": "a",
+   "kind": "foot",
+   "label": "Tenth Legion",
+   "men": 5000,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "On the Mount of Olives. It stayed on as the garrison.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:07",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.25
+    ],
+    [
+     "11:00",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "13:30",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "15:30",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "17:30",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "19:30",
+     -1419.0,
+     79.0,
+     90.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_au",
+   "side": "a",
+   "kind": "foot",
+   "label": "Auxiliaries",
+   "men": 14000,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "Archers, slingers and light foot from many provinces.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "roman-imperial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "17:01",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     541.0,
+     -2224.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     541.0,
+     -2224.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     541.0,
+     -1509.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     541.0,
+     -1509.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:38",
+     541.0,
+     -1509.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     406.0,
+     -1144.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9935,
+     0.25
+    ],
+    [
+     "11:00",
+     406.0,
+     -1144.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.25
+    ],
+    [
+     "11:08",
+     406.0,
+     -1144.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.25
+    ],
+    [
+     "13:00",
+     406.0,
+     -953.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "13:30",
+     406.0,
+     -953.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "13:36",
+     406.0,
+     -953.0,
+     0.0,
+     800.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "15:06",
+     270.0,
+     -715.0,
+     0.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "15:30",
+     270.0,
+     -715.0,
+     0.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "15:36",
+     270.0,
+     -715.0,
+     0.0,
+     600.0,
+     80.0,
+     0,
+     0,
+     0.9783,
+     0.05
+    ],
+    [
+     "17:06",
+     68.0,
+     -508.0,
+     -10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9718,
+     0.25
+    ],
+    [
+     "17:30",
+     68.0,
+     -508.0,
+     -10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9565,
+     0.25
+    ],
+    [
+     "17:36",
+     68.0,
+     -508.0,
+     -10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9565,
+     0.25
+    ],
+    [
+     "19:06",
+     406.0,
+     -159.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9565,
+     0.05
+    ],
+    [
+     "19:30",
+     406.0,
+     -159.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9565,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_al",
+   "side": "a",
+   "kind": "foot",
+   "label": "Allied kings' men",
+   "men": 10200,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "Sent by Agrippa II and other kings under Rome.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-archer",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:36",
+     1690.0,
+     -159.0,
+     270.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:06",
+     1149.0,
+     349.0,
+     270.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "19:30",
+     1149.0,
+     349.0,
+     270.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_cv",
+   "side": "a",
+   "kind": "horse",
+   "label": "Cavalry",
+   "men": 4000,
+   "led": "Titus, Tiberius Julius Alexander",
+   "about": "They hunted people who left the city to look for food.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "eques",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -135.0,
+     -2383.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -135.0,
+     -2383.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -135.0,
+     -2383.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:08",
+     -135.0,
+     -2383.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -676.0,
+     -1430.0,
+     30.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -676.0,
+     -1430.0,
+     30.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -676.0,
+     -1430.0,
+     30.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -676.0,
+     -1430.0,
+     30.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:30",
+     -676.0,
+     -1430.0,
+     30.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Simon bar Giora's men",
+   "men": 15000,
+   "led": "Simon bar Giora, John of Gischala",
+   "about": "The largest rebel group, in the Upper and Lower City.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hoplite",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:54",
+     "13:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     406.0,
+     -604.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     406.0,
+     -604.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:38",
+     406.0,
+     -604.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     406.0,
+     -635.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9704,
+     0.25
+    ],
+    [
+     "11:00",
+     406.0,
+     -635.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9012,
+     0.25
+    ],
+    [
+     "11:08",
+     406.0,
+     -635.0,
+     180.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9012,
+     0.25
+    ],
+    [
+     "13:00",
+     500.0,
+     32.0,
+     180.0,
+     460.0,
+     90.0,
+     0,
+     0,
+     0.8567,
+     0.25
+    ],
+    [
+     "13:30",
+     500.0,
+     32.0,
+     180.0,
+     460.0,
+     90.0,
+     0,
+     0,
+     0.753,
+     0.25
+    ],
+    [
+     "13:36",
+     500.0,
+     32.0,
+     180.0,
+     460.0,
+     90.0,
+     0,
+     0,
+     0.753,
+     0.25
+    ],
+    [
+     "15:06",
+     541.0,
+     604.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.7382,
+     0.05
+    ],
+    [
+     "15:30",
+     541.0,
+     604.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.6542,
+     0.05
+    ],
+    [
+     "17:30",
+     541.0,
+     604.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.6047,
+     0.05
+    ],
+    [
+     "17:36",
+     541.0,
+     604.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.6047,
+     0.05
+    ],
+    [
+     "19:06",
+     406.0,
+     1080.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.4565,
+     0.85
+    ],
+    [
+     "19:30",
+     406.0,
+     1080.0,
+     180.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.1107,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_j",
+   "side": "b",
+   "kind": "foot",
+   "label": "John of Gischala's men",
+   "men": 6000,
+   "led": "Simon bar Giora, John of Gischala",
+   "about": "They held the Temple Mount.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hoplite",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:54",
+     "13:29",
+     "front"
+    ],
+    [
+     "15:01",
+     "15:29",
+     "front"
+    ],
+    [
+     "17:01",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -108.0,
+     -286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -108.0,
+     -286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -108.0,
+     -286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9506,
+     0.25
+    ],
+    [
+     "11:08",
+     -108.0,
+     -286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9506,
+     0.25
+    ],
+    [
+     "13:00",
+     -81.0,
+     -254.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9061,
+     0.25
+    ],
+    [
+     "13:30",
+     -81.0,
+     -254.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.8024,
+     0.25
+    ],
+    [
+     "13:36",
+     -81.0,
+     -254.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.8024,
+     0.25
+    ],
+    [
+     "15:06",
+     -162.0,
+     -79.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.7283,
+     0.25
+    ],
+    [
+     "15:30",
+     -162.0,
+     -79.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.5553,
+     0.25
+    ],
+    [
+     "15:36",
+     -162.0,
+     -79.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.5553,
+     0.25
+    ],
+    [
+     "17:06",
+     -216.0,
+     286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.4664,
+     0.85
+    ],
+    [
+     "17:30",
+     -216.0,
+     286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.2589,
+     0.85
+    ],
+    [
+     "17:36",
+     -216.0,
+     286.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.2589,
+     0.85
+    ],
+    [
+     "19:06",
+     -135.0,
+     874.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.2144,
+     0.85
+    ],
+    [
+     "19:30",
+     -135.0,
+     874.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.1107,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_e",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eleazar ben Simon's men",
+   "men": 2400,
+   "led": "Simon bar Giora, John of Gischala",
+   "about": "They held the inner Temple.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hoplite",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:01",
+     "15:29",
+     "front"
+    ],
+    [
+     "17:01",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -189.0,
+     159.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -189.0,
+     159.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -189.0,
+     159.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:08",
+     -189.0,
+     159.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -216.0,
+     0.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.9778,
+     0.05
+    ],
+    [
+     "13:30",
+     -216.0,
+     0.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.8518,
+     0.05
+    ],
+    [
+     "13:36",
+     -216.0,
+     0.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.8518,
+     0.05
+    ],
+    [
+     "15:06",
+     -270.0,
+     32.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.7629,
+     0.25
+    ],
+    [
+     "15:30",
+     -270.0,
+     32.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.5553,
+     0.25
+    ],
+    [
+     "15:36",
+     -270.0,
+     32.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.5553,
+     0.25
+    ],
+    [
+     "17:06",
+     -270.0,
+     238.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.4071,
+     0.25
+    ],
+    [
+     "17:30",
+     -270.0,
+     238.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.0613,
+     0.25
+    ],
+    [
+     "19:30",
+     -270.0,
+     238.0,
+     180.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.0316,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "First Wall",
+   "kind": "wall",
+   "height": 13,
+   "line": [
+    [
+     865.0,
+     397.0
+    ],
+    [
+     784.0,
+     1239.0
+    ],
+    [
+     270.0,
+     1541.0
+    ],
+    [
+     -203.0,
+     1350.0
+    ],
+    [
+     -419.0,
+     508.0
+    ]
+   ],
+   "r": 865.0,
+   "f": 397.0,
+   "note": "The oldest line, round the Upper and Lower City."
+  },
+  {
+   "name": "Third Wall",
+   "kind": "wall",
+   "height": 13,
+   "line": [
+    [
+     865.0,
+     397.0
+    ],
+    [
+     1027.0,
+     -79.0
+    ],
+    [
+     649.0,
+     -842.0
+    ],
+    [
+     -68.0,
+     -747.0
+    ],
+    [
+     -351.0,
+     -349.0
+    ]
+   ],
+   "r": 865.0,
+   "f": 397.0,
+   "note": "Built in a hurry against the Romans."
+  },
+  {
+   "name": "Second Wall",
+   "kind": "wall",
+   "height": 11,
+   "line": [
+    [
+     744.0,
+     397.0
+    ],
+    [
+     379.0,
+     -79.0
+    ],
+    [
+     27.0,
+     -254.0
+    ]
+   ],
+   "r": 744.0,
+   "f": 397.0,
+   "note": "Its exact line is not known."
+  },
+  {
+   "name": "Temple Mount",
+   "kind": "wall",
+   "height": 16,
+   "line": [
+    [
+     27.0,
+     -254.0
+    ],
+    [
+     -324.0,
+     -318.0
+    ],
+    [
+     -419.0,
+     508.0
+    ],
+    [
+     -135.0,
+     508.0
+    ],
+    [
+     27.0,
+     -254.0
+    ]
+   ],
+   "r": 27.0,
+   "f": -254.0,
+   "note": "Herod's great platform."
+  },
+  {
+   "name": "The Temple",
+   "kind": "town",
+   "r": -189.0,
+   "f": 159.0,
+   "note": "Rebuilt by Herod and still new."
+  },
+  {
+   "name": "Antonia fortress",
+   "kind": "town",
+   "r": -27.0,
+   "f": -286.0,
+   "note": "It looked down into the Temple courts."
+  },
+  {
+   "name": "Mount of Olives",
+   "kind": "hill",
+   "r": -1487.0,
+   "f": 127.0,
+   "note": "Camp of the Tenth Legion."
+  },
+  {
+   "name": "Kidron valley",
+   "kind": "water",
+   "r": -703.0,
+   "f": -159.0,
+   "note": "Too steep for siege machines."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Rome",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Jerusalem, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

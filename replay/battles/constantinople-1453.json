@@ -1,0 +1,2639 @@
+{
+ "id": "constantinople-1453",
+ "title": "Fall of Constantinople, 1453",
+ "summary": "Huge cannon battered the walls, and Mehmed had ships hauled overland into the harbour.",
+ "date": "6 April to 29 May 1453",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Istanbul, Turkey",
+  "text": "The land walls of Constantinople, which ran about 5.5 km from the Golden Horn to the Sea of Marmara, and the harbour behind them.",
+  "note": "The walls still stand, so their line is well known. The shore has been widened since.",
+  "at": [
+   41.02,
+   28.9275
+  ],
+  "label": "Fall of Constantinople",
+  "views": [
+   [
+    "Region",
+    41.02,
+    28.9275,
+    2.4
+   ],
+   [
+    "Battlefield",
+    41.02,
+    28.9275,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/constantinople-1453-region.jpg",
+    "x": 0.57061767578125,
+    "y": 0.365447998046875,
+    "w": 0.019439697265625,
+    "h": 0.018402099609375
+   },
+   {
+    "file": "maps/constantinople-1453-field.jpg",
+    "x": 0.5798101425170898,
+    "y": 0.3744487762451172,
+    "w": 0.001087188720703125,
+    "h": 0.000804901123046875
+   }
+  ],
+  "places": [
+   [
+    "Edirne",
+    41.677,
+    26.556,
+    "city",
+    1,
+    "Adrianople, the Ottoman capital until then"
+   ],
+   [
+    "Gallipoli",
+    40.41,
+    26.671,
+    "city",
+    1,
+    "Base of the Ottoman fleet"
+   ]
+  ]
+ },
+ "terrain": "battles/constantinople-1453-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 105.0
+ },
+ "figure": {
+  "men": 31,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Ottomans",
+   "short": "Ottomans",
+   "color": "#2f7d4f",
+   "leaders": [
+    [
+     "Mehmed II",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Byzantium and allies",
+   "short": "Byzantium and allies",
+   "color": "#7a2f8a",
+   "leaders": [
+    [
+     "Constantine XI",
+     "",
+     ""
+    ],
+    [
+     "Giovanni Giustiniani",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 100,000",
+    "About 8,000"
+   ],
+   [
+    "Losses",
+    "Unknown, heavy",
+    "About 4,000 killed, 30,000 enslaved"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 67,240 and 7,026."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 2590,
+   "hills": 77
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 19,
+   "title": "April: the siege begins",
+   "text": "Mehmed II, 21 years old, arrives with perhaps 80,000 men and the largest cannon yet seen. Behind the walls are about 7,000 defenders, among them 2,000 foreigners, for 20 km of wall.",
+   "sure": [
+    [
+     "attested",
+     "The siege opened on 6 April."
+    ],
+    [
+     "disputed",
+     "Ottoman numbers. Witnesses said up to 300,000; modern estimates are 50,000 to 80,000."
+    ]
+   ],
+   "camera": {
+    "r": -294,
+    "f": -89,
+    "dist": 3000,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:00",
+   "play": 18,
+   "title": "The guns against the walls",
+   "text": "The bombards pound the Lycus valley week after week. Orban's giant gun needs about three hours to load. Each night the defenders fill the gaps with earth, timber and barrels.",
+   "sure": [
+    [
+     "attested",
+     "The bombardment and the nightly repairs."
+    ],
+    [
+     "disputed",
+     "Whether the great gun burst."
+    ]
+   ],
+   "camera": {
+    "r": -842,
+    "f": 29,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "12:00",
+   "play": 31,
+   "title": "22 April: ships over the hill",
+   "text": "A chain keeps the Ottoman fleet out of the harbour. So Mehmed has some of his ships dragged on greased logs over the hill behind Galata and slid into the Golden Horn. The defenders must now man that wall too.",
+   "sure": [
+    [
+     "attested",
+     "The ships hauled overland on 22 April."
+    ],
+    [
+     "approximate",
+     "The route behind Galata."
+    ]
+   ],
+   "camera": {
+    "r": -1500,
+    "f": 1250,
+    "dist": 1500,
+    "turn": 150,
+    "tilt": 28
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "play": 19,
+   "title": "29 May, after midnight: the first waves",
+   "text": "The final assault starts in the dark. Irregular and Christian troops go first, then the Anatolian regiments. They are thrown back from the stockade, but the defenders get no rest.",
+   "sure": [
+    [
+     "attested",
+     "The attack in waves on 29 May."
+    ]
+   ],
+   "camera": {
+    "r": -120,
+    "f": -50,
+    "dist": 950,
+    "turn": -30,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:00",
+   "play": 17,
+   "title": "Before dawn: the Janissaries",
+   "text": "Mehmed sends in his Janissaries. The Genoese commander Giustiniani is badly wounded and carried away, and his men lose heart. Janissaries climb the broken wall.",
+   "sure": [
+    [
+     "attested",
+     "Giustiniani's wound and the panic after it."
+    ],
+    [
+     "disputed",
+     "Venetian and Genoese writers blamed each other over it."
+    ]
+   ],
+   "camera": {
+    "r": -100,
+    "f": -20,
+    "dist": 800,
+    "turn": 35,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:30",
+   "play": 28,
+   "title": "The city falls",
+   "text": "Constantine XI dies in the fighting near the breach, and nobody is sure how. Ottoman troops pour through the streets to Hagia Sophia. Some of the ships in the harbour escape.",
+   "sure": [
+    [
+     "attested",
+     "The death of Constantine and the escape of Italian ships."
+    ],
+    [
+     "disputed",
+     "How the emperor died."
+    ]
+   ],
+   "camera": {
+    "r": -50,
+    "f": 600,
+    "dist": 1100,
+    "turn": -20,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "16:30",
+   "play": 22,
+   "title": "The end of an empire",
+   "text": "About 4,000 of the defenders and citizens are dead and about 30,000 are enslaved. Mehmed makes the city his capital.",
+   "sure": [
+    [
+     "approximate",
+     "The dead follow one modern estimate by David Nicolle. The number enslaved comes from the time."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 2000,
+    "dist": 1000,
+    "turn": -35,
+    "tilt": 24
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "o_jan",
+   "side": "a",
+   "kind": "foot",
+   "label": "Janissaries",
+   "men": 8000,
+   "led": "Mehmed II",
+   "about": "The sultan's own infantry, kept for the last blow.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "janissary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -800.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -800.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -800.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     -800.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:03",
+     0.0,
+     -800.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     -60.0,
+     -500.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -60.0,
+     -500.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:03",
+     -60.0,
+     -500.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     -100.0,
+     -60.0,
+     0.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.976,
+     0.25
+    ],
+    [
+     "14:00",
+     -100.0,
+     -60.0,
+     0.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "14:09",
+     -100.0,
+     -60.0,
+     0.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "15:21",
+     -60.0,
+     1000.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.9185,
+     0.85
+    ],
+    [
+     "15:30",
+     -60.0,
+     1000.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.91,
+     0.85
+    ],
+    [
+     "15:33",
+     -60.0,
+     1000.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.91,
+     0.85
+    ],
+    [
+     "16:18",
+     0.0,
+     2000.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.91,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     2000.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.91,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_irr",
+   "side": "a",
+   "kind": "foot",
+   "label": "Irregulars",
+   "men": 14000,
+   "led": "Mehmed II",
+   "about": "Volunteers and Christian subject troops, sent in first.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "azap",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:31",
+     "09:59",
+     "front"
+    ],
+    [
+     "12:22",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -150.0,
+     -560.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -150.0,
+     -560.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -150.0,
+     -560.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -120.0,
+     -330.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "10:00",
+     -120.0,
+     -330.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "12:00",
+     -120.0,
+     -330.0,
+     0.0,
+     900.0,
+     110.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "12:24",
+     -120.0,
+     -70.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "13:00",
+     -120.0,
+     -70.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.78,
+     0.25
+    ],
+    [
+     "13:03",
+     -120.0,
+     -70.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.78,
+     0.25
+    ],
+    [
+     "13:48",
+     -200.0,
+     -500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ],
+    [
+     "14:00",
+     -200.0,
+     -500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ],
+    [
+     "14:04",
+     -200.0,
+     -500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ],
+    [
+     "15:12",
+     -300.0,
+     600.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ],
+    [
+     "15:30",
+     -300.0,
+     600.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ],
+    [
+     "16:30",
+     -300.0,
+     600.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.78,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_ana",
+   "side": "a",
+   "kind": "foot",
+   "label": "Anatolian army",
+   "men": 22000,
+   "led": "Mehmed II",
+   "about": "Ishak Pasha's troops, from the Lycus down to the Sea of Marmara.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "azap",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     850.0,
+     -620.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     850.0,
+     -620.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     850.0,
+     -620.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     800.0,
+     -520.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     800.0,
+     -520.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     800.0,
+     -520.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:03",
+     800.0,
+     -520.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     700.0,
+     -270.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.979,
+     0.25
+    ],
+    [
+     "13:00",
+     700.0,
+     -270.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:00",
+     700.0,
+     -270.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "14:04",
+     700.0,
+     -270.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "15:12",
+     800.0,
+     500.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "15:30",
+     800.0,
+     500.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "16:30",
+     800.0,
+     500.0,
+     0.0,
+     1000.0,
+     130.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_rum",
+   "side": "a",
+   "kind": "foot",
+   "label": "European army",
+   "men": 16000,
+   "led": "Mehmed II",
+   "about": "Karadja Pasha's troops, facing the Blachernae walls.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "azap",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:31",
+     "09:59",
+     "front"
+    ],
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -850.0,
+     -250.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -850.0,
+     -250.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -850.0,
+     -250.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -830.0,
+     -60.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "10:00",
+     -830.0,
+     -60.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "12:00",
+     -830.0,
+     -60.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "12:03",
+     -830.0,
+     -60.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "12:48",
+     -850.0,
+     170.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.962,
+     0.25
+    ],
+    [
+     "13:00",
+     -850.0,
+     170.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "14:00",
+     -850.0,
+     170.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "14:04",
+     -850.0,
+     170.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "15:12",
+     -650.0,
+     900.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "15:30",
+     -650.0,
+     900.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "16:30",
+     -650.0,
+     900.0,
+     0.0,
+     700.0,
+     130.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_zag",
+   "side": "a",
+   "kind": "foot",
+   "label": "Zagan Pasha's men",
+   "men": 7000,
+   "led": "Mehmed II",
+   "about": "Posted across the Golden Horn.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "azap",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -2100.0,
+     900.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -2100.0,
+     900.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -2100.0,
+     900.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     -2100.0,
+     900.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:36",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -1950.0,
+     1200.0,
+     75.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_gun",
+   "side": "a",
+   "kind": "gun",
+   "label": "Ottoman guns",
+   "men": 70,
+   "led": "Mehmed II",
+   "about": "About 70 cannon, among them Orban's great bombard.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "bombard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:00",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:30",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -60.0,
+     -420.0,
+     0.0,
+     1100.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_flt",
+   "side": "a",
+   "kind": "ship",
+   "label": "Ottoman fleet",
+   "men": 100,
+   "led": "Mehmed II",
+   "about": "Galleys and smaller boats in the Bosporus.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:31",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1250.0,
+     2750.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1250.0,
+     2750.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -1250.0,
+     2750.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.991,
+     0.25
+    ],
+    [
+     "10:00",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "12:00",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "13:00",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "14:00",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "14:04",
+     -700.0,
+     2650.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "15:12",
+     -650.0,
+     2500.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "15:30",
+     -650.0,
+     2500.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "16:30",
+     -650.0,
+     2500.0,
+     200.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "o_drg",
+   "side": "a",
+   "kind": "ship",
+   "label": "Ships dragged overland",
+   "men": 70,
+   "led": "Mehmed II",
+   "about": "Smaller galleys hauled over the hill on greased logs.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2050.0,
+     2400.0,
+     270.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -2050.0,
+     2400.0,
+     270.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -2050.0,
+     2400.0,
+     270.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     -2050.0,
+     2400.0,
+     270.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:19",
+     -2050.0,
+     2400.0,
+     130.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:54",
+     -1330.0,
+     1120.0,
+     130.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1330.0,
+     1120.0,
+     130.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -1330.0,
+     1120.0,
+     130.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:03",
+     -1330.0,
+     1120.0,
+     130.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:48",
+     -1200.0,
+     1100.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:00",
+     -1200.0,
+     1100.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:30",
+     -1200.0,
+     1100.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -1200.0,
+     1100.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_mid",
+   "side": "b",
+   "kind": "foot",
+   "label": "Constantine and Giustiniani",
+   "men": 2500,
+   "led": "Constantine XI, Giovanni Giustiniani",
+   "about": "The best troops, at the weakest place. Giustiniani brought about 700 men from Genoa and Chios.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine",
+     1.0
+    ],
+    [
+     "italian-armour",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "12:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "13:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "14:00",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "14:04",
+     -120.0,
+     40.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "15:12",
+     100.0,
+     700.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.351,
+     0.85
+    ],
+    [
+     "15:30",
+     100.0,
+     700.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.12,
+     0.85
+    ],
+    [
+     "16:30",
+     100.0,
+     700.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_nor",
+   "side": "b",
+   "kind": "foot",
+   "label": "Venetians at Blachernae",
+   "men": 1500,
+   "led": "Constantine XI, Giovanni Giustiniani",
+   "about": "Minotto's men at the emperor's palace.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "italian-armour",
+     1.0
+    ],
+    [
+     "byzantine",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "12:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "13:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "14:00",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:04",
+     -880.0,
+     320.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "15:12",
+     -900.0,
+     1050.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.7125,
+     0.85
+    ],
+    [
+     "15:30",
+     -900.0,
+     1050.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.5,
+     0.85
+    ],
+    [
+     "16:30",
+     -900.0,
+     1050.0,
+     180.0,
+     600.0,
+     25.0,
+     0,
+     0,
+     0.5,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_sou",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern wall",
+   "men": 2000,
+   "led": "Constantine XI, Giovanni Giustiniani",
+   "about": "Thinly held as far as the Golden Gate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "12:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "13:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:00",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "14:04",
+     850.0,
+     -140.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "15:12",
+     700.0,
+     1100.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.7975,
+     0.85
+    ],
+    [
+     "15:30",
+     700.0,
+     1100.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.5,
+     0.85
+    ],
+    [
+     "16:30",
+     700.0,
+     1100.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.45,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_sea",
+   "side": "b",
+   "kind": "foot",
+   "label": "Sea walls",
+   "men": 1000,
+   "led": "Constantine XI, Giovanni Giustiniani",
+   "about": "A handful of men for miles of shore.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     0.6,
+     0.05
+    ],
+    [
+     "16:30",
+     -450.0,
+     1750.0,
+     240.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     0.6,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_flt",
+   "side": "b",
+   "kind": "ship",
+   "label": "Christian ships",
+   "men": 26,
+   "led": "Constantine XI, Giovanni Giustiniani",
+   "about": "26 fighting ships behind the harbour chain.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:04",
+     -560.0,
+     2120.0,
+     330.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:13",
+     -560.0,
+     2120.0,
+     80.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:12",
+     -300.0,
+     2900.0,
+     80.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "15:30",
+     -300.0,
+     2900.0,
+     80.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.6,
+     0.05
+    ],
+    [
+     "16:30",
+     -300.0,
+     2900.0,
+     80.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.6,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "The Theodosian walls",
+   "kind": "wall",
+   "height": 26,
+   "line": [
+    [
+     -1188.0,
+     355.0
+    ],
+    [
+     -592.0,
+     211.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     89.0,
+     -54.0
+    ],
+    [
+     1005.0,
+     -208.0
+    ],
+    [
+     1498.0,
+     206.0
+    ]
+   ],
+   "r": -1188.0,
+   "f": 355.0,
+   "note": "A moat, an outer wall and an inner wall with towers, built about 1,000 years earlier."
+  },
+  {
+   "name": "Constantinople",
+   "kind": "city",
+   "r": 250.0,
+   "f": 1300.0,
+   "note": "Once the largest city in Europe, by 1453 it held perhaps 50,000 people, with fields and ruins between the houses."
+  },
+  {
+   "name": "Hagia Sophia",
+   "kind": "town",
+   "r": 39.0,
+   "f": 2250.0,
+   "note": "The great church, where people gathered on the last night."
+  },
+  {
+   "name": "The breach",
+   "kind": "hill",
+   "r": -180.0,
+   "f": -60.0,
+   "note": "The Lycus valley, the lowest and weakest part of the wall. Constantine stood here."
+  },
+  {
+   "name": "Galata",
+   "kind": "town",
+   "r": -1500.0,
+   "f": 1750.0,
+   "note": "A Genoese town across the harbour that stayed neutral."
+  },
+  {
+   "name": "The Golden Horn",
+   "kind": "water",
+   "r": -900.0,
+   "f": 1200.0,
+   "note": "The harbour, closed at its mouth by a chain on floats."
+  },
+  {
+   "name": "Sultan's camp",
+   "kind": "camp",
+   "r": 0.0,
+   "f": -900.0,
+   "note": "Mehmed's tent stood opposite the weak middle of the wall."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "Seven weeks in one clock",
+   "The clock is squeezed. The siege ran from 6 April to 29 May 1453, and the captions give the real dates."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Fall of Constantinople, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

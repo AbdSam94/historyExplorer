@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>History explorer</title>
+<meta name="description" content="A battle replayed in 3D on real terrain, with a timeline, sources and notes on what is known and what is guessed.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Marcellus&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12262e);--ink:light-dark(#14272e,#eef3f2);--soft:light-dark(#50636a,#a9bcc0);--line:light-dark(#d5dcdd,#2d454e);--tint:light-dark(#eaf1f2,#1c353f);--red:light-dark(#b8232f,#ff8f8c);--gap:12px;--dock:112px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#cfdcd9;color:var(--ink);font:16px/1.42 "Alegreya Sans",system-ui,sans-serif;overflow:hidden;position:relative}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+button,select{font:inherit;color:inherit;background:var(--tint);border:0;border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+[hidden]{display:none!important}
+#stage,#map{position:absolute;inset:0;overflow:hidden}
+#stage canvas{display:block;position:absolute;inset:0;touch-action:none}
+#stage.drag canvas,#map.drag{cursor:grabbing}#stage canvas,#map{cursor:grab}
+#tags,#pins{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#tags button{touch-action:none;position:absolute;left:0;top:0;pointer-events:auto;min-height:24px;padding:1px 7px;font-size:14px;font-weight:700;line-height:1.4;border-radius:4px;color:#fff;white-space:nowrap;will-change:transform}
+#tags button::before{content:"";position:absolute;inset:-8px 0}
+#tags .place{background:none;color:#14272e;font:400 17px/1.3 Marcellus,Georgia,serif;text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff}
+.card{position:absolute;background:var(--bg);border-radius:10px;box-shadow:0 2px 14px #0a171c38}
+#bar{left:var(--gap);top:var(--gap);width:min(430px,calc(100% - 2*var(--gap) - 66px));padding:4px 4px 4px 14px}
+#head{display:flex;align-items:center;gap:8px;min-height:44px}#head h1{flex:1;font-size:20px}
+#back{flex:none;min-height:36px;padding:0 10px;margin-left:-6px;font-size:15px;white-space:nowrap}
+#cardbody{padding:0 10px 6px 0;display:grid;gap:4px}
+.where{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;color:var(--soft);font-size:15px}.where p{flex:1 1 auto}
+#battle{min-height:36px;font-size:15px;max-width:190px;padding:0 8px}
+#all{color:inherit}
+.fold{flex:none;width:44px;min-height:44px;padding:0;background:none;display:grid;place-content:center}
+.fold::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--tint);grid-area:1/1}
+.fold::after{content:"";grid-area:1/1;place-self:center;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateY(2px) rotate(-45deg)}
+.fold[aria-expanded=false]::after{transform:translateY(-2px) rotate(135deg)}
+#cap .fold::after{transform:translateY(-2px) rotate(135deg)}#cap .fold[aria-expanded=false]::after{transform:translateY(2px) rotate(-45deg)}
+.seg button{min-height:36px;padding:0 12px;font-size:15px;white-space:nowrap;font-weight:500}.seg [aria-pressed=true]{display:none}
+#tools{position:absolute;right:var(--gap);top:var(--gap);display:grid;width:54px;overflow:hidden;gap:1px;background:var(--line)}
+#tools button{min-height:44px;padding:0;background:var(--bg);border-radius:0;font-size:14px;font-weight:500}#zin,#zout{font-size:26px!important;line-height:1}
+#tools button[aria-pressed=true],#tools button[aria-pressed=true]:hover{background:#14272e;color:#fff}
+#plan{display:none!important}.flat #plan{display:block!important;width:100%;height:100%}.flat #over,.flat #top,.flat .turn,body:not(.flat) #key,body:not(.flat) #tags em{display:none}
+#tags em{font-style:normal;font-weight:400;margin-left:6px;font-variant-numeric:tabular-nums lining-nums}#key{font-size:14px;color:var(--soft);padding:4px 6px;line-height:1.35}
+#over{right:var(--gap);bottom:calc(var(--dock) + var(--gap));overflow:hidden}#overmap{display:block;width:210px;height:150px;touch-action:none;cursor:pointer}#over .fold{position:absolute;right:0;top:0;z-index:1}#over .fold::before{box-shadow:0 1px 4px #0003}#overmap[hidden]+*{display:none}
+#over .fold[aria-expanded=false]{position:static}#over .fold::after{transform:translateY(-2px) rotate(135deg)}#over .fold[aria-expanded=false]::after{transform:translateY(2px) rotate(-45deg)}
+#tools button:hover,.pill:hover{background:var(--tint)}#tools [aria-expanded=true],#tools [aria-expanded=true]:hover{background:#14272e;color:#fff}
+#menu{right:calc(var(--gap) + 62px);top:var(--gap);width:190px;padding:8px;display:grid;gap:6px;z-index:2;max-height:calc(100% - var(--dock) - 2*var(--gap));overflow-y:auto}
+.pills{display:grid;gap:4px}.pills+.pills:not([hidden]){border-top:1px solid var(--line);padding-top:6px}
+.pill{min-height:40px;font-size:15px;font-weight:500;text-align:left;background:none;padding:0 12px}
+.pill[aria-pressed=true]{background:#14272e;color:#fff}
+.turn{display:grid;grid-template-columns:1fr 1fr;gap:4px}.turn button{min-height:40px;padding:0;font-size:15px}
+.bare #over,.bare #bar,.bare #cap,.bare #tags,.bare #info,.bare #menu,.bare #mapcap{display:none!important}
+#forces{padding:2px 0;min-height:0;display:grid;gap:2px;text-align:left;font-weight:400;background:none;border-radius:4px;width:100%}
+#forces div{display:grid;grid-template-columns:78px minmax(62px,auto) minmax(0,1fr) auto;gap:0 8px;align-items:center;font-size:15px;line-height:1.25}
+#forces em{font-style:normal;font-weight:400;font-size:14px}#forces b{font-size:20px;text-align:right;font-variant-numeric:tabular-nums lining-nums}#forces span{color:var(--soft);text-align:right;font-variant-numeric:tabular-nums lining-nums}
+#forces i{height:12px;border-radius:2px;background:linear-gradient(90deg,var(--side) var(--left),var(--line) var(--left))}
+#forces small{grid-column:1/-1;color:var(--soft);font-size:14px;margin:0 0 3px;border-left:4px solid var(--side);padding-left:7px}
+#leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 28px}#leaders h3{margin:0 0 8px;border-bottom:3px solid var(--side);padding-bottom:6px}#leaders ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums lining-nums}th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}th:first-child{text-align:left}th{font-weight:700}tr:first-child th{border-bottom:2px solid var(--ink)}
+#dock{left:0;right:0;bottom:0;border-radius:0;padding:2px 14px 6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 14px;align-items:center}
+#play{width:92px;background:#b8232f;color:#fff;font-weight:700}
+#marks{display:flex;gap:2px}
+#marks button{font-size:0;flex:1;min-height:24px;padding:0;border-radius:0;background:none;border-top:5px solid var(--line)}
+#marks button.done{border-color:var(--ink)}#marks button[aria-current=true]{border-color:#b8232f}
+#scrub{width:100%;margin:-6px 0 0;height:26px;accent-color:#b8232f;cursor:pointer}
+#cap{grid-column:1/-1;border-bottom:1px solid var(--line);margin-bottom:6px;padding-bottom:4px}
+#capline{display:flex;align-items:center;gap:2px 12px;min-height:44px}#cap h2{font-size:20px;flex:1}#clock{font-weight:700;color:var(--red);font-size:15px;white-space:nowrap}
+#follow{min-height:36px;font-size:15px;white-space:nowrap;padding:0 12px}
+#captext{max-height:34vh;overflow-y:auto;padding-bottom:4px}#ptext{display:inline;margin-right:10px}
+#cap .link{min-height:32px;font-size:15px;padding:0 10px;margin:2px 4px 2px 0}
+.sure{list-style:none;margin:4px 0;padding:0;display:grid;gap:8px;font-size:15px;line-height:1.35}
+.sure b{display:inline-block;border-radius:3px;padding:0 6px;margin-right:4px;font-size:13px;line-height:1.5;background:var(--tint)}
+.sure .attested{background:light-dark(#14272e,#eef3f2);color:light-dark(#fff,#14272e)}.sure .disputed{background:#b8232f;color:#fff}.sure .guess{outline:1px dashed currentColor;outline-offset:-1px;background:none}
+#info{left:var(--gap);bottom:calc(var(--dock) + var(--gap));width:min(320px,calc(100% - 2*var(--gap)));padding:14px 16px;font-size:15px;display:grid;gap:6px;z-index:2}
+#info h3{margin:0 40px 0 0;font-size:20px}
+#info button{position:absolute;right:4px;top:4px;background:none;padding:0;width:44px}
+#info small{color:var(--soft);font-size:14px}
+#map{background:#2f7f97;touch-action:none}
+#sheetmap{position:absolute;left:0;top:0;transform-origin:0 0}
+#sheetmap img{position:absolute;display:block;user-select:none;-webkit-user-drag:none}
+#pins>*{position:absolute;left:0;top:0;white-space:nowrap}
+.dot{color:#14272e;font-weight:500;font-size:15px;text-shadow:0 0 3px #fff,0 0 5px #fff,0 0 8px #fff}
+.dot::before{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#14272e;border:2px solid #fff}
+.dot.past::before{background:#fff;border-color:#14272e;border-radius:2px;transform:rotate(45deg)}
+.dot.alt::before{background:#fff;border:2px dashed #14272e}
+.dot span{position:absolute;left:11px;top:-11px}
+.dot.flip span{left:auto;right:11px}
+#pin{pointer-events:auto;background:#b8232f;color:#fff;font-weight:700;padding:0 14px;box-shadow:0 2px 10px #0006}
+#pin::after{content:"";position:absolute;left:50%;top:100%;margin-left:-8px;border:8px solid transparent;border-top:10px solid #b8232f;border-bottom:0}
+#field{border:2px solid #b8232f;background:#b8232f1a;pointer-events:none}
+#mapcap{right:var(--gap);bottom:var(--gap);width:min(390px,calc(100% - 2*var(--gap)));padding:6px 6px 14px 16px;display:grid;gap:8px}
+#mhead{display:flex;align-items:center}#mhead h2{flex:1}#mbody{display:grid;gap:8px}#mapcap h2{font-size:20px}#mapcap small{color:var(--soft);font-size:14px}
+#open3d{background:#b8232f;color:#fff;font-weight:700}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:#14272e;background:#cfdcd9;z-index:3}
+dialog{border:0;border-radius:10px;padding:0;width:min(760px,calc(100% - 24px));max-height:88%;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0a171ccc}
+dialog>div{padding:26px clamp(18px,4vw,34px) 34px;display:grid;gap:18px}
+dialog h2{font-size:25px}dialog h3{font-size:22px;margin:10px 0 0}
+dialog .sure{font-size:16px;gap:12px}
+dialog ol{margin:0;padding-left:22px;display:grid;gap:8px}dialog a{color:inherit;overflow-wrap:anywhere}
+.shut{position:sticky;top:0;justify-self:end;margin-bottom:-50px}
+@media(max-width:600px){
+#bar{padding-left:10px}#head{gap:4px}#head h1{font-size:17px}#back{padding:0;width:34px;font-size:20px}#back span{display:none}.seg button{padding:0 9px}
+#forces div{grid-template-columns:minmax(0,1fr) auto auto;font-size:14px}#forces b{font-size:16px}#forces i{display:none}table{font-size:14px}
+#play{width:76px;padding:0}#dock{gap:0 8px;padding:2px 10px 6px}#speed{padding:0 6px}
+#capline{flex-wrap:wrap;position:relative;padding:4px 44px 4px 0}#capline .fold{position:absolute;right:0;top:0}#cap h2{font-size:17px;flex:1 1 60%}#clock{font-size:14px;flex:1 1 100%}#ptext{font-size:15px}
+}
+@media(max-height:520px){#captext{max-height:24vh}}
+</style></head><body>
+<main id="stage" aria-label="3D battlefield"><canvas id="plan"></canvas><div id="tags"></div></main>
+<section id="map" aria-label="Map of where the battle happened" hidden><div id="sheetmap"></div><div id="pins"></div></section>
+
+<header id="bar" class="card"><div id="head"><button id="back" aria-label="Back to the world map" hidden>‹<span> World map</span></button><h1 id="title">Battle replay</h1>
+<div class="seg"><button id="tab3d" aria-pressed="true">Battle</button><button id="tabmap" aria-pressed="false">Map</button></div><button id="foldbar" class="fold"></button></div>
+<div id="cardbody"><div class="where"><p id="where"></p><a id="all" href="../index.html">All battles</a><select id="battle" aria-label="Battle" hidden></select></div>
+<button id="forces" aria-label="Strength and losses of both sides"></button></div></header>
+
+<div id="over" class="card"><button id="foldover" class="fold"></button><canvas id="overmap" role="img" aria-label="Overview of the whole battlefield. Press a spot to look there."></canvas></div>
+<div id="tools" class="card"><button id="to3d" aria-pressed="true" title="See the troops (3)">3D</button><button id="to2d" aria-pressed="false" title="See the plan (2)">2D</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="more" aria-expanded="false" aria-controls="menu">View</button><button id="bare" title="Hide or show every panel and label (H)" aria-label="Hide panels">Hide</button></div>
+<div id="menu" class="card" hidden>
+<div class="pills" id="views"><button class="pill" id="guide" aria-pressed="true">Follow the story</button><button class="pill" id="wide">Whole field</button><button class="pill" id="top">From above</button><button class="pill" id="names" aria-pressed="true">Unit names</button><div class="turn"><button id="tleft" title="You can also hold Shift and drag">↺ Turn</button><button id="tright" title="You can also hold Shift and drag">Turn ↻</button></div></div>
+<p id="key">Each rectangle is one unit. The pale part shows its losses, a stroke across it means mounted, and the dashed arrow shows where it goes next.</p>
+<div class="pills" id="mapviews" hidden></div>
+</div>
+<div id="info" class="card" hidden></div>
+<footer id="dock" class="card">
+<section id="cap"><div id="capline"><span id="clock"></span><h2 id="ptitle"></h2><button id="follow" hidden>Follow the story</button><button id="foldcap" class="fold"></button></div>
+<div id="captext"><p id="ptext"></p><button id="how" class="link" aria-expanded="false">How sure is this?</button><button id="about" class="link">Sources</button><ul class="sure" id="psure" hidden></ul></div></section>
+<button id="play">Play</button><div><div id="marks"></div><input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Time in the battle"></div>
+<select id="speed" aria-label="Speed"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option><option value="4">4x</option></select>
+</footer>
+<section id="mapcap" class="card" hidden><div id="mhead"><h2 id="mtitle"></h2><button id="foldmap" class="fold"></button></div><div id="mbody"><p id="mtext"></p><small id="mnote"></small></div><button id="open3d">See the battle</button></section>
+<div id="load"><h2 id="loadh">Loading the battlefield</h2><p id="loadp">Starting</p></div>
+
+<dialog id="numbers" aria-label="Numbers on both sides"><div><button id="nshut" class="shut">Close</button><h2>Both sides</h2><div class="scroll"><table id="ntable"></table></div><p id="nnote"></p><h2>Leaders</h2><div id="leaders"></div></div></dialog>
+<dialog id="sheet" aria-label="Sources and what is uncertain"><div><button id="shut" class="shut">Close</button><h2>How sure is this?</h2>
+<ul class="sure"><li><b class="attested">Attested</b> a written source says so.</li><li><b class="approximate">Approximate</b> roughly right, or a modern estimate.</li><li><b class="disputed">Disputed</b> the sources or historians disagree.</li><li><b class="guess">Guess</b> filled in so the replay can run.</li></ul>
+<p id="scale"></p><h3>What is uncertain</h3><ul class="sure" id="doubts"></ul><h3>Sources</h3><ol id="sources"></ol><p id="clocknote"></p></div></dialog>
+<script src="lib/three.min.js"></script><script src="lib/OrbitControls.js"></script><script src="figures.js"></script><script src="models.js"></script><script src="map.js"></script><script src="sound.js"></script><script src="plan.js"></script><script src="viewer.js"></script>
+</body></html>

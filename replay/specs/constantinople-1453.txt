@@ -1,0 +1,58 @@
+at 41.0200 28.9275
+bearing 105
+scale 2
+exag 2
+sea
+cover mediterranean
+level detailed
+clock days
+where Istanbul, Turkey :: The land walls of Constantinople, which ran about 5.5 km from the Golden Horn to the Sea of Marmara, and the harbour behind them. :: The walls still stand, so their line is well known. The shore has been widened since.
+city Edirne 41.677 26.556 Adrianople, the Ottoman capital until then
+city Gallipoli 40.410 26.671 Base of the Ottoman fleet
+wall 26 -1188,355 -592,211 0,0 89,-54 1005,-208 1498,206 The Theodosian walls :: A moat, an outer wall and an inner wall with towers, built about 1,000 years earlier.
+place city 250 1300 Constantinople :: Once the largest city in Europe, by 1453 it held perhaps 50,000 people, with fields and ruins between the houses.
+place town 39 2250 Hagia Sophia :: The great church, where people gathered on the last night.
+place hill -180 -60 The breach :: The Lycus valley, the lowest and weakest part of the wall. Constantine stood here.
+place town -1500 1750 Galata :: A Genoese town across the harbour that stayed neutral.
+place water -900 1200 The Golden Horn :: The harbour, closed at its mouth by a chain on floats.
+place camp 0 -900 Sultan's camp :: Mehmed's tent stood opposite the weak middle of the wall.
+view 3 -1500,1250,1500,150,28
+view 4 -120,-50,950,-30,20
+view 5 -100,-20,800,35,18
+view 6 -50,600,1100,-20,24
+side a #2f7d4f
+side b #7a2f8a
+phase 120 06:00 April: the siege begins :: Mehmed II, 21 years old, arrives with perhaps 80,000 men and the largest cannon yet seen. Behind the walls are about 7,000 defenders, among them 2,000 foreigners, for 20 km of wall. :: attested=The siege opened on 6 April. ; disputed=Ottoman numbers. Witnesses said up to 300,000; modern estimates are 50,000 to 80,000.
+phase 120 The guns against the walls :: The bombards pound the Lycus valley week after week. Orban's giant gun needs about three hours to load. Each night the defenders fill the gaps with earth, timber and barrels. :: attested=The bombardment and the nightly repairs. ; disputed=Whether the great gun burst.
+phase 120 22 April: ships over the hill :: A chain keeps the Ottoman fleet out of the harbour. So Mehmed has some of his ships dragged on greased logs over the hill behind Galata and slid into the Golden Horn. The defenders must now man that wall too. :: attested=The ships hauled overland on 22 April. ; approximate=The route behind Galata.
+phase 60 29 May, after midnight: the first waves :: The final assault starts in the dark. Irregular and Christian troops go first, then the Anatolian regiments. They are thrown back from the stockade, but the defenders get no rest. :: attested=The attack in waves on 29 May.
+phase 60 Before dawn: the Janissaries :: Mehmed sends in his Janissaries. The Genoese commander Giustiniani is badly wounded and carried away, and his men lose heart. Janissaries climb the broken wall. :: attested=Giustiniani's wound and the panic after it. ; disputed=Venetian and Genoese writers blamed each other over it.
+phase 90 The city falls :: Constantine XI dies in the fighting near the breach, and nobody is sure how. Ottoman troops pour through the streets to Hagia Sophia. Some of the ships in the harbour escape. :: attested=The death of Constantine and the escape of Italian ships. ; disputed=How the emperor died.
+phase 60 The end of an empire :: About 4,000 of the defenders and citizens are dead and about 30,000 are enslaved. Mehmed makes the city his capital. :: approximate=The dead follow one modern estimate by David Nicolle. The number enslaved comes from the time.
+unit o_jan a foot 8000 janissary 0,-800,0,500,90 Janissaries :: The sultan's own infantry, kept for the last blow.
+. | . | . | -60,-500 | !-100,-60,0,350,90 *.92 | ~-60,1000,0,700,300 *.91 @0.1-0.9 | 0,2000,0
+unit o_irr a foot 14000 azap -150,-560,0,900,110 Irregulars :: Volunteers and Christian subject troops, sent in first.
+. | !-120,-330 *.98 | . | !-120,-70,0,600,150 *.78 @0-0.4 | -200,-500 | -300,600,0,700,200 | .
+unit o_ana a foot 22000 azap 850,-620,0,1000,130 Anatolian army :: Ishak Pasha's troops, from the Lycus down to the Sea of Marmara.
+. | 800,-520 | . | !700,-270 *.93 | !. *.9 | 800,500,0 | .
+unit o_rum a foot 16000 azap -850,-250,0,700,130 European army :: Karadja Pasha's troops, facing the Blachernae walls.
+. | !-830,-60 *.98 | . | !-850,170 *.92 | !. *.88 | -650,900,0 | .
+unit o_zag a foot 7000 azap -2100,900,75,400,120 Zagan Pasha's men :: Posted across the Golden Horn.
+. | . | -1950,1200 | . | . | . | .
+unit o_gun a gun 70 bombard -60,-420,0,1100,20 Ottoman guns :: About 70 cannon, among them Orban's great bombard.
+. | !. | !. | !. | !. | . | .
+unit o_flt a ship 100 galley -1250,2750,200,500,250 Ottoman fleet :: Galleys and smaller boats in the Bosporus.
+. | !-700,2650,200 *.97 | . | . | . | -650,2500 | .
+unit o_drg a ship 70 galley -2050,2400,270,200,200 Ships dragged overland :: Smaller galleys hauled over the hill on greased logs.
+. | . | -1330,1120,130,250,120 @0.05-0.95 | . | !-1200,1100,150 | . | .
+unit b_mid b foot 2500 byzantine,italian-armour -120,40,180,500,30 Constantine and Giustiniani :: The best troops, at the weakest place. Giustiniani brought about 700 men from Genoa and Chios.
+. | !*.95 | . | !*.85 | !*.45 | !~100,700 *.12 | *.1
+unit b_nor b foot 1500 italian-armour,byzantine -880,320,180,600,25 Venetians at Blachernae :: Minotto's men at the emperor's palace.
+. | !*.97 | . | !*.88 | !*.75 | ~-900,1050 *.5 | .
+unit b_sou b foot 2000 byzantine 850,-140,180,1200,20 Southern wall :: Thinly held as far as the Golden Gate.
+. | !*.98 | . | !*.93 | !*.85 | ~700,1100 *.5 | *.45
+unit b_sea b foot 1000 byzantine -450,1750,240,900,20 Sea walls :: A handful of men for miles of shore.
+. | . | . | . | . | *.6 | .
+unit b_flt b ship 26 round-ship -560,2120,330,300,60 Christian ships :: 26 fighting ships behind the harbour chain.
+. | . | . | . | . | -300,2900,80 *.6 | .
+doubt approximate Seven weeks in one clock :: The clock is squeezed. The siege ran from 6 April to 29 May 1453, and the captions give the real dates.

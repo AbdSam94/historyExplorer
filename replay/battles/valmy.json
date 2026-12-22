@@ -1,0 +1,1915 @@
+{
+ "id": "valmy",
+ "title": "Valmy, 1792",
+ "summary": "French guns and steady volunteers convinced the Prussians to withdraw.",
+ "date": "20 September 1792",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Valmy, Champagne, eastern France",
+  "text": "Bare chalk hills with a windmill on one of them, soaked by weeks of rain.",
+  "note": "The mill has been rebuilt on the hill. The lines are approximate.",
+  "at": [
+   49.08,
+   4.765
+  ],
+  "label": "Valmy",
+  "views": [
+   [
+    "Region",
+    49.08,
+    4.765,
+    2.4
+   ],
+   [
+    "Battlefield",
+    49.08,
+    4.765,
+    45.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/valmy-region.jpg",
+    "x": 0.503509521484375,
+    "y": 0.332183837890625,
+    "w": 0.019439697265625,
+    "h": 0.021209716796875
+   },
+   {
+    "file": "maps/valmy-field.jpg",
+    "x": 0.5128602981567383,
+    "y": 0.3428044319152832,
+    "w": 0.0007510185241699219,
+    "h": 0.0005564689636230469
+   }
+  ],
+  "places": [
+   [
+    "Paris",
+    48.857,
+    2.352,
+    "city",
+    1,
+    "About 170 km to the west"
+   ],
+   [
+    "Verdun",
+    49.16,
+    5.387,
+    "city",
+    1,
+    "Taken by the Prussians two weeks earlier"
+   ]
+  ]
+ },
+ "terrain": "battles/valmy-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 1.2,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 250.0
+ },
+ "figure": {
+  "men": 16,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "France",
+   "short": "France",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Kellermann",
+     "",
+     ""
+    ],
+    [
+     "Dumouriez",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Prussia and allies",
+   "short": "Prussia and allies",
+   "color": "#26406e",
+   "leaders": [
+    [
+     "Duke of Brunswick",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 36,000",
+    "About 34,000"
+   ],
+   [
+    "Losses",
+    "About 300",
+    "About 200"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 36,040 and 33,054. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 57
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:00",
+   "play": 29,
+   "title": "An army in the way",
+   "text": "Prussian and Austrian troops, with French nobles, are marching on Paris to save King Louis XVI. They have gone past the French army, so both sides now fight the wrong way round, with the French facing west.",
+   "sure": [
+    [
+     "attested",
+     "The invasion and the turned front."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 900,
+    "dist": 4200,
+    "turn": -35,
+    "tilt": 32
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "12:00",
+   "play": 16,
+   "title": "The fog lifts",
+   "text": "Goethe is there and watches it. When the fog lifts the Prussians see long blue and white lines round a windmill. They had expected a mob.",
+   "sure": [
+    [
+     "attested",
+     "Kellermann's position round the mill."
+    ],
+    [
+     "approximate",
+     "About half of his men were trained soldiers of the old army."
+    ]
+   ],
+   "camera": {
+    "r": -250,
+    "f": 2000,
+    "dist": 1013,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "14:00",
+   "play": 18,
+   "title": "The cannonade",
+   "text": "About a hundred guns fire at each other all day. The wet ground swallows most of the balls. Then a shell blows up three French powder wagons, and the lines shake.",
+   "sure": [
+    [
+     "attested",
+     "The gun duel and the three exploding wagons."
+    ]
+   ],
+   "camera": {
+    "r": -203,
+    "f": 2264,
+    "dist": 1152,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 22,
+   "title": "\"Vive la nation!\"",
+   "text": "The Prussian infantry starts to march. Kellermann puts his hat on his sword and shouts \"Long live the nation!\" The whole line takes up the cry and sings.",
+   "sure": [
+    [
+     "attested",
+     "The hat, the shout and the singing."
+    ]
+   ],
+   "camera": {
+    "r": -156,
+    "f": 1324,
+    "dist": 1156,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "play": 14,
+   "title": "The attack stops",
+   "text": "The Duke of Brunswick looks at the hill, stops the attack and says that they will not fight here.",
+   "sure": [
+    [
+     "attested",
+     "The halted attack."
+    ],
+    [
+     "disputed",
+     "His exact words and his reasons."
+    ]
+   ],
+   "camera": {
+    "r": -156,
+    "f": 1230,
+    "dist": 1156,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:00",
+   "play": 36,
+   "title": "From here and today",
+   "text": "Only about 500 men are lost, but ten days later the invaders go home. On the day after the battle France becomes a republic.",
+   "sure": [
+    [
+     "attested",
+     "The retreat at the end of September. The monarchy was abolished on 21 September."
+    ]
+   ],
+   "camera": {
+    "r": -269,
+    "f": 2687,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "f_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Kellermann's centre",
+   "men": 11000,
+   "led": "Kellermann, Dumouriez",
+   "about": "Old regiments in white and new volunteers in blue.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ],
+    [
+     "french-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:02",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9727,
+     0.25
+    ],
+    [
+     "15:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9727,
+     0.25
+    ],
+    [
+     "16:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9727,
+     0.25
+    ],
+    [
+     "18:00",
+     -100.0,
+     -150.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9727,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Left wing",
+   "men": 6000,
+   "led": "Kellermann, Dumouriez",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ],
+    [
+     "french-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     -1150.0,
+     -300.0,
+     15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Right wing on Mont Yron",
+   "men": 6000,
+   "led": "Kellermann, Dumouriez",
+   "about": "Under Stengel.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ],
+    [
+     "french-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     1000.0,
+     -300.0,
+     -15.0,
+     800.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_v",
+   "side": "a",
+   "kind": "foot",
+   "label": "Reserve",
+   "men": 8000,
+   "led": "Kellermann, Dumouriez",
+   "about": "Troops lent by Dumouriez.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     100.0,
+     -1100.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     100.0,
+     -1100.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:09",
+     100.0,
+     -1100.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:24",
+     100.0,
+     -800.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     100.0,
+     -800.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     100.0,
+     -800.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:03",
+     100.0,
+     -800.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:48",
+     100.0,
+     -600.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     100.0,
+     -600.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     100.0,
+     -600.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     100.0,
+     -600.0,
+     0.0,
+     1100.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Cavalry",
+   "men": 5000,
+   "led": "Kellermann, Dumouriez",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-horse-1700",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     -500.0,
+     -700.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "French guns",
+   "men": 40,
+   "led": "Kellermann, Dumouriez",
+   "about": "Served by the best gunners in Europe.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:08",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:02",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:00",
+     -100.0,
+     0.0,
+     0.0,
+     1700.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Prussian infantry, first line",
+   "men": 13000,
+   "led": "Duke of Brunswick",
+   "about": "The army that Frederick the Great had made.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "prussian-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -200.0,
+     4300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -200.0,
+     4300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -200.0,
+     3000.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -200.0,
+     3000.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:09",
+     -200.0,
+     3000.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:24",
+     -200.0,
+     2300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -200.0,
+     2300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -200.0,
+     2300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "14:03",
+     -200.0,
+     2300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "14:48",
+     -150.0,
+     1300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "15:00",
+     -150.0,
+     1300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "15:03",
+     -150.0,
+     1300.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "15:48",
+     -150.0,
+     1200.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "16:00",
+     -150.0,
+     1200.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "16:06",
+     -150.0,
+     1200.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.25
+    ],
+    [
+     "17:36",
+     -300.0,
+     2800.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.05
+    ],
+    [
+     "18:00",
+     -300.0,
+     2800.0,
+     180.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.9846,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Second line",
+   "men": 9000,
+   "led": "Duke of Brunswick",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "prussian-1700",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -200.0,
+     4800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -200.0,
+     4800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -200.0,
+     3500.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -200.0,
+     3500.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:09",
+     -200.0,
+     3500.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:24",
+     -200.0,
+     2800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -200.0,
+     2800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -200.0,
+     2800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:03",
+     -200.0,
+     2800.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:48",
+     -200.0,
+     2000.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -200.0,
+     2000.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -200.0,
+     2000.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:06",
+     -200.0,
+     2000.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:36",
+     -300.0,
+     3400.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     -300.0,
+     3400.0,
+     180.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Prussian cavalry",
+   "men": 11000,
+   "led": "Duke of Brunswick",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "prussian-horse-1700",
+     1.0
+    ],
+    [
+     "cuirassier",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1300.0,
+     4600.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -1300.0,
+     4600.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -1200.0,
+     3200.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1200.0,
+     3200.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:09",
+     -1200.0,
+     3200.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:24",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:06",
+     -1200.0,
+     2300.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:36",
+     -1300.0,
+     3200.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     -1300.0,
+     3200.0,
+     170.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_g",
+   "side": "b",
+   "kind": "gun",
+   "label": "Prussian guns",
+   "men": 54,
+   "led": "Duke of Brunswick",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:16",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:31",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:02",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -300.0,
+     3900.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -300.0,
+     3900.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -300.0,
+     2700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -300.0,
+     2700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:09",
+     -300.0,
+     2700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:24",
+     -250.0,
+     2000.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:00",
+     -250.0,
+     2000.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:06",
+     -250.0,
+     2000.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:36",
+     -250.0,
+     1700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:00",
+     -250.0,
+     1700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -250.0,
+     1700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     -250.0,
+     1700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:06",
+     -250.0,
+     1700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "17:36",
+     -300.0,
+     2700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     -300.0,
+     2700.0,
+     180.0,
+     1500.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Mill hill",
+   "kind": "hill",
+   "r": -109.0,
+   "f": -219.0,
+   "note": "Kellermann's centre stood round the windmill."
+  },
+  {
+   "name": "Valmy",
+   "kind": "town",
+   "r": 0.0,
+   "f": -900.0,
+   "note": ""
+  },
+  {
+   "name": "La Lune",
+   "kind": "hill",
+   "r": -353.0,
+   "f": 3000.0,
+   "note": "The Prussian guns stood near this inn."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Valmy, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Valmy"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

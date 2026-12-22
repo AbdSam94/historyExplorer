@@ -1,0 +1,45 @@
+at 45.9450 18.6450
+bearing 15
+scale 1.6
+exag 2.5
+cover fields
+level outline
+where Mohács, southern Hungary :: A wide, wet plain south of the town of Mohács, with the Danube on one side and a low ridge to the south. :: The plain is certain, and mass graves have been found on it. Where each line stood is still debated.
+city Buda 47.496 19.040 The Hungarian capital, entered by Suleiman in September
+city Belgrade 44.820 20.460 Taken by Suleiman five years earlier
+river 260 2500,-3000 2300,0 1700,3000 Danube :: The great river on the eastern side of the plain. Side arms and marshes lay along it.
+place town 1100 3300 Mohács :: The town behind the Hungarian army.
+place camp 0 1900 Hungarian camp :: Position approximate.
+place water 1300 2100 Csele stream :: The king drowned here on the way back. Position approximate.
+side a #2f7d4f
+side b #a8322c
+phase 90 13:00 Waiting on the plain :: King Louis of Hungary is twenty. He has about 25,000 men and has not waited for more. The Ottoman army is still coming down from the ridge and setting up its guns. :: attested=The two Hungarian lines, with foot and guns in the middle and heavy cavalry on both sides. ; disputed=The size of the Ottoman army, 50,000 or 100,000.
+phase 45 Tomori's charge :: In the afternoon Archbishop Tomori leads the armoured horsemen forward. They break the first Ottoman troops, who are making camp. :: attested=Tomori's charge and its first success.
+phase 45 Into the crescent :: Ibrahim Pasha's centre draws back in a curve. King Louis sees a victory and sends in the second line. :: attested=The withdrawal and the advance of the king. ; disputed=Whether the retreat was planned.
+phase 45 The guns :: The horsemen come up against chained cannon and rows of Janissaries firing volley after volley. The Ottoman wings close round them. :: attested=The fire of the guns and Janissaries, and the attack by the wings.
+phase 45 Collapse :: Within about two hours the Hungarian army is destroyed. Most of the foot soldiers in the middle die where they stand. :: attested=The two hours and the encirclement.
+phase 60 The king in the stream :: Louis drowns in his armour while crossing a stream. Hungary is soon split into three, and the Habsburgs and Ottomans will fight over it for 150 years. :: attested=The king's death near the Csele stream.
+unit o_rum a horse 12000 sipahi 0,-700,0,1300,130 Troops of Rumelia :: Ibrahim Pasha's horsemen, who took the first charge.
+0,-450 | !0,-620 *0.97 | -900,-900,20,900,200 | !-800,-500,50 *0.965 | !-650,-150,60 | -300,900,20
+unit o_jan a foot 10000 janissary 0,-1700,0,1000,60 Janissaries :: The sultan's foot soldiers, with muskets.
+0,-1450 | 0,-1250 | . | !. *0.98 | !0,-1000 *0.97 | 0,0
+unit o_gun a gun 160 cannon 0,-1650,0,1100,20 Ottoman guns :: The number at the battle is not known.
+0,-1400 | 0,-1190 | . | !. | !. | .
+unit o_ana a horse 12000 sipahi 1300,-1700,0,800,150 Troops of Anatolia :: The right wing.
+1250,-1400 | . | 1150,-1000,-25 | !800,-550,-50 *0.98 | !650,-150,-60 *0.97 | 400,900,-10
+unit o_ak a horse 8000 sipahi -1900,-1500,20,500,150 Akinji raiders :: Light horsemen sent round the Hungarian side.
+-1900,-900 | -1800,-200 | -1500,200,50 | !-700,150,90 *0.99 | !-350,500,120 | -200,2000,20
+unit o_sul a horse 6000 sipahi 0,-2100,0,500,90 Suleiman and his guard :: The sultan stood behind the guns. An arrow struck his armour.
+0,-1800 | . | . | . | 0,-1500 | 0,-300
+unit h_c b foot 10000 swiss-pike,pikeman-tercio 0,950,180,900,80 Foot soldiers of the first line :: Mostly hired men, with the guns.
+. | 0,500 | 0,-250 | !0,-650 *0.8 | !0,-550,180,700,150 *0.3 | *0.12
+unit h_g b gun 60 cannon 0,900,180,850,20 Hungarian guns :: 53 or 85, depending on the source.
+!. | !. | . | . | *0.5 | *0.1
+unit h_r b horse 4000 plate-rider 850,980,180,550,70 Heavy cavalry, left :: Armoured nobles and their men.
+. | !650,-280 | !600,-750 *0.85 | !500,-950 *0.5 | !~600,300 *0.35 | ~900,2500 *0.32
+unit h_l b horse 4000 plate-rider -850,980,180,550,70 Heavy cavalry, right :: Tomori led the first charge from here.
+. | !-600,-280 *0.95 | !-450,-800 *0.8 | !-350,-1000 *0.45 | !~-500,300 *0.3 | ~-300,2500 *0.27
+unit h_2 b foot 6000 levy 0,1500,180,1000,60 Second line :: Mostly called-up country people.
+. | . | 0,600 | !0,-100 *0.85 | !~100,600 *0.55 | ~600,2600 *0.5
+unit h_k b horse 2000 plate-rider 0,1650,180,350,60 King Louis and his guard :: Pulled forward by the first success.
+. | . | 0,450 | !0,-150 *0.7 | ~300,900 *0.5 | ~1250,2000 *0.3

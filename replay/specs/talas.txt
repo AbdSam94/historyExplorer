@@ -1,0 +1,35 @@
+# dead 5000 21000
+at 42.5250 72.2300
+bearing 90
+scale 2
+exag 1.3
+cover steppe
+river 60 4726,2461 2224,820 0,82 -2502,-410 -5282,-820 River Talas :: Drawn close to today's course.
+where On the border of Kazakhstan and Kyrgyzstan :: A wide river valley on the Silk Road, with mountains to the south. :: The battle was near the river Talas. The exact field is not known.
+city Tashkent 41.311 69.280 Its ruler's death at Chinese hands started the war
+city Samarkand 39.654 66.960 Base of the Abbasid governor
+city Kucha 41.717 82.950 Chinese headquarters in the west
+place camp -200 2500 Tang camp :: Position approximate.
+place camp 100 -2400 Abbasid camp :: Position approximate.
+phase 120 07:00 Two empires meet :: China's Tang empire and the new Abbasid caliphate both want the towns of Central Asia. General Gao Xianzhi has marched hundreds of kilometres to get here. Most of his army are Karluk Turks, not Chinese. :: attested=The make-up of Gao's army. ; disputed=Numbers. Chinese sources give Gao 30,000 and his enemy 200,000. Arab sources give 100,000 Chinese.
+phase 120 Shields and crossbows :: For five days neither side can break the other. Arrows and crossbow bolts fly, and horsemen charge now and then. :: attested=The five days of even fighting.
+phase 90 The fifth day :: Both armies press forward once more. Nothing seems different. :: approximate=The course of the last day.
+phase 60 The Karluks change sides :: Suddenly the Karluks attack the Chinese from behind, while the Abbasids strike from the front. :: attested=The attack by the Karluks. ; disputed=Whether they switched that day or had been on the Arab side all along.
+phase 90 Until dark :: The Chinese hold out until night, surrounded on almost all sides. Then what is left breaks out to the camp. :: attested=The Tang army held until nightfall.
+phase 150 A blocked pass :: Li Siye, Gao's officer, cuts a way through a pass crowded with fleeing allies. About 2,000 men get home. China soon has a civil war and never comes back this far. :: attested=Li Siye at the pass and the few survivors. ; disputed=That captured Chinese brought papermaking west is probably a legend.
+unit a_c a foot 14000 saracen 0,-900,0,1200,80 Abbasid infantry :: Men of Khurasan, who had just put the new dynasty in power.
+0,-350 | !0,-90 *0.9481 | !0,-70 *0.917 | !0,-20 *0.8651 | !0,150 *0.8133 | 0,1500
+unit a_l a horse 5000 saracen-rider -950,-1000,0,600,90 Cavalry, left :: From Merv and Samarkand.
+-950,-450 | !-850,-120 *0.9481 | !. *0.917 | !-850,120,20 *0.8651 | !-600,420,60 *0.8237 | -300,2300,0
+unit a_r a horse 5000 saracen-rider 950,-1000,0,600,90 Cavalry, right :: Arab horsemen under Ziyad ibn Salih.
+950,-450 | !850,-120 *0.9481 | !. *0.917 | !850,120,-20 *0.8651 | !600,420,-60 *0.8237 | 300,2300,0
+unit a_k a horse 6000 horse-archer -500,1300,180,900,150 Karluks :: Turkish horsemen who came with the Chinese. They are drawn in the winner's colour from the start.
+-500,900 | . | . | !-150,480 *0.9378 | !-50,520 *0.8963 | -200,2100,0
+unit t_c b foot 12000 chinese-ancient 0,900,180,1000,80 Tang infantry :: Long marches had tired them.
+0,350 | !0,70 *0.8833 | !0,90 *0.8 | !0,150 *0.4667 | !0,280,180,500,200 *0.02 | ~100,2700,0 *0.02
+unit t_x b light 3000 chinese-crossbow 0,1050,180,900,50 Crossbowmen :: Their bolts went through armour.
+0,480 | !0,200 *0.9167 | !. *0.8667 | !0,260 *0.5 | !0,300,180,400,80 *0.0333 | ~100,2850,0 *0.02
+unit t_h b horse 3000 persian-cataphract 750,1000,180,500,90 Tang cavalry :: Heavy horsemen under Li Siye.
+800,420 | !780,120 *0.8833 | !. *0.8 | !700,250 *0.5833 | !300,650,180 *0.3333 | ~300,3300,0 *0.1667
+unit t_f b horse 6000 persian-rider -950,1000,180,600,90 Men of Ferghana :: Allies from a nearby valley.
+-950,420 | !-850,120 *0.9167 | !. *0.8667 | !-800,300 *0.75 | ~-500,1500,0 *0.5333 | ~0,3400,0 *0.3667

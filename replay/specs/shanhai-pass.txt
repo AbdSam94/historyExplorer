@@ -1,0 +1,39 @@
+at 39.9900 119.7150
+bearing 270
+scale 2
+exag 1
+cover fields
+level outline
+where Shanhai Pass, on the coast of north-east China :: The Great Wall comes down from the mountains here and ends in the sea. West of it lies a narrow plain with a shallow river. :: The pass and the wall are certain. The river line and the armies are approximate.
+city Beijing 39.904 116.407 Taken by the rebels a month earlier
+city Shenyang 41.796 123.429 The Manchu capital, then called Mukden
+wall 26 2900,-3300 2300,-2700 1500,-2450 700,-2350 0,-2300 -900,-2350 -1700,-2450 Great Wall :: From the mountains to the sea. This line is simplified.
+place town 300 -2050 Shanhaiguan :: The walled town at the pass.
+river 60 4000,700 1800,300 0,150 -1500,250 -3500,500 Sha River :: A shallow, stony river. Its course is approximate.
+side a #c79a18
+side b #1668a8
+phase 90 05:00 A gate is opened :: Rebels under Li Zicheng have taken Beijing, and the last Ming emperor is dead. General Wu Sangui stands between them and the Manchus. He chooses the Manchus. Prince Dorgon has marched through the night to the gate. :: attested=Wu's surrender at dawn, and the white cloths his men tied on so that the Manchus would know them.
+phase 120 Wu goes first :: Wu's army attacks the rebels along the river. Again and again it is thrown back. The Manchus only watch. :: attested=Wu's heavy losses while the Manchus waited.
+phase 90 Nearly beaten :: By the afternoon Wu's men are close to collapse. :: attested=One account says that he was near defeat. ; disputed=How near.
+phase 45 Out of the sandstorm :: A sandstorm sweeps over the field. When it clears, horsemen with shaved foreheads ride round Wu's right side and into the rebel flank. :: attested=The attack of Dorgon's cavalry on Li's left. ; approximate=The sandstorm, which comes from one historian's account.
+phase 60 "The Tartars!" :: The rebels had not known that the Manchus were there. The line breaks, and thousands die in the flight. :: attested=The panic and the losses in the retreat.
+phase 90 A new dynasty :: Li gives up Beijing a few days later. The Qing enter it and rule China until 1912. :: attested=The loss of Beijing and the length of Qing rule.
+unit q_w a foot 30000 ming,ming-gun 0,-1500,0,1700,130 Wu Sangui's army :: The best troops of the fallen Ming.
+0,-700 | !0,-20 *0.86 | !0,-120 *0.7 | !. *0.66 | !0,300 *0.64 | 0,1200
+unit q_wr a horse 10000 ming-rider -1100,-1500,0,700,120 Wu's cavalry :: 
+-1100,-700 | !-1050,-20 *0.88 | !-1050,-120 *0.74 | !. *0.7 | !-1000,400 *0.68 | -800,1500
+unit q_m a foot 25000 levy 200,-1950,0,900,150 Town militia :: They guarded the walls and the camp.
+. | . | 200,-1100 | !100,-500 *0.95 | . | .
+unit q_d a horse 25000 manchu-rider 900,-2900,0,900,160 Dorgon's banners :: The mounted archers of the Manchus.
+900,-2000 | . | 1500,-1100 | !1450,250,-40 *0.98 @0-0.7 | !500,900,-60 *0.96 | 300,2000,0
+unit q_a a horse 20000 manchu-rider -200,-3200,0,900,160 Ajige's and Dodo's wings :: 
+0,-2700 | . | 1300,-1700 | !1900,300,-40,700,160 @0-0.8 | !1100,1300,-50 *0.98 | 700,2600,0
+unit l_l b foot 25000 shun,ming-gun 900,1100,180,1000,170 Rebel left :: Closest to the mountains.
+. | !900,230 *0.95 | !900,130 *0.88 | !900,250 *0.8 | !~600,1500,0 *0.5 | ~300,3600 *0.4
+unit l_c b foot 30000 shun,ming-gun -100,1100,180,1000,180 Rebel centre :: Hardened by years of civil war.
+. | !-100,230 *0.95 | !-100,130 *0.88 | !. *0.83 | !~-200,1600,0 *0.58 | ~-300,3700 *0.48
+unit l_r b foot 15000 shun -1150,1100,180,800,150 Rebel right :: Towards the sea.
+. | !-1100,230 *0.95 | !-1080,130 *0.88 | !. *0.84 | !~-900,1500,0 *0.62 | ~-600,3500 *0.52
+unit l_h b horse 15000 shun-rider 0,1600,180,1200,140 Li Zicheng's cavalry :: Li watched from a low hill with captured Ming princes beside him.
+. | . | !-300,600 *0.96 | . | ~0,2600,0 *0.85 | ~0,4600 *0.75
+doubt disputed Numbers :: Old accounts give the rebels 200,000 men. Modern estimates run from 60,000 to 100,000. Losses are unknown, and the ones shown here are a guess.

@@ -1,0 +1,5699 @@
+[
+ {
+  "id": "alexander",
+  "name": "Alexander's march to India",
+  "leader": "Alexander",
+  "start": -335,
+  "end": -323,
+  "war": "alexander",
+  "about": "Alexander crosses into Asia with an army of about 35,000, breaks the Persian Empire in three battles and a siege, and marches on until his own men refuse to go further.",
+  "note": "The stops come from Arrian and modern histories. The line between them is a likely path, not a recorded one, and dashed stretches are the least certain. Many dates are known only to the season, and historians differ by some months.",
+  "sources": [
+   [
+    "Arrian, Anabasis of Alexander",
+    "https://gutenberg.org/cache/epub/46976/pg46976-images.html"
+   ],
+   [
+    "Chronology of the expedition",
+    "https://en.wikipedia.org/wiki/Chronology_of_the_expedition_of_Alexander_the_Great_into_Asia"
+   ],
+   [
+    "Alexander the Great",
+    "https://en.wikipedia.org/wiki/Alexander_the_Great"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Siege of Thebes",
+    "date": "335 BC",
+    "lat": 38.32,
+    "lon": 23.32,
+    "what": "Thebes rises against him on a rumour that he is dead. He arrives in days, takes the city and razes it as a warning to the rest of Greece.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 1, chapters 7 to 9",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_25"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "name": "Across the Hellespont",
+    "date": "Spring 334 BC",
+    "lat": 40.2,
+    "lon": 26.4,
+    "what": "He crosses into Asia and stops at Troy to honour Achilles before turning to meet the Persians.",
+    "army": "just over 30,000 foot and 5,000 horse, by Arrian's count",
+    "via": [
+     [
+      39.63,
+      22.42
+     ],
+     [
+      40.76,
+      22.52
+     ],
+     [
+      40.82,
+      23.85
+     ],
+     [
+      40.93,
+      25.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 1, chapter 11",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_36"
+     },
+     {
+      "kind": "video",
+      "title": "The Hellespont crossing",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=325s",
+      "from": "5:25"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Granicus",
+    "date": "May 334 BC",
+    "lat": 40.32,
+    "lon": 27.28,
+    "what": "He leads the cavalry across a river straight at the Persian governors' army and is nearly killed. Asia Minor lies open.",
+    "kind": "battle",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 1, chapters 13 to 16",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_41"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Granicus 334 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=s40yYSWkrzk"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Halicarnassus",
+    "date": "Autumn 334 BC",
+    "lat": 37.04,
+    "lon": 27.42,
+    "what": "Memnon of Rhodes holds the walls until they can't be held, then burns part of the city and slips away by sea.",
+    "kind": "siege",
+    "via": [
+     [
+      38.49,
+      28.04
+     ],
+     [
+      37.94,
+      27.34
+     ],
+     [
+      37.53,
+      27.28
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Arrian",
+      "by": "James Romm, editor",
+      "url": "https://www.penguinrandomhouse.com/books/174506/the-landmark-arrian-by-james-romm-editor--robert-b-strassler-series-editor"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 1, chapters 20 to 23",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_58"
+     },
+     {
+      "kind": "video",
+      "title": "Halicarnassus",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=982s",
+      "from": "16:22"
+     }
+    ]
+   },
+   {
+    "name": "Gordium",
+    "date": "Spring 333 BC",
+    "lat": 39.65,
+    "lon": 31.99,
+    "what": "He winters across the southern coast and highlands, gathers his army here and deals with the Gordian knot, by the sword in the best-known version.",
+    "via": [
+     [
+      36.85,
+      28.9
+     ],
+     [
+      36.52,
+      30.55
+     ],
+     [
+      36.96,
+      30.85
+     ],
+     [
+      37.68,
+      30.52
+     ],
+     [
+      38.07,
+      30.17
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 2, chapter 3",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_82"
+     },
+     {
+      "kind": "video",
+      "title": "Gordium",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=1015s",
+      "from": "16:55"
+     }
+    ]
+   },
+   {
+    "battle": "issus",
+    "via": [
+     [
+      39.93,
+      32.86
+     ],
+     [
+      38.4,
+      34.3
+     ],
+     [
+      37.28,
+      34.77
+     ],
+     [
+      36.92,
+      34.9
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 2, chapters 7 to 11",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_91"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Issus",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=1053s",
+      "from": "17:33"
+     }
+    ]
+   },
+   {
+    "battle": "tyre",
+    "via": [
+     [
+      36.2,
+      36.15
+     ],
+     [
+      34.85,
+      35.9
+     ],
+     [
+      34.12,
+      35.65
+     ],
+     [
+      33.56,
+      35.37
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Arrian",
+      "by": "James Romm, editor",
+      "url": "https://www.penguinrandomhouse.com/books/174506/the-landmark-arrian-by-james-romm-editor--robert-b-strassler-series-editor"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 2, chapters 16 to 24",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_117"
+     },
+     {
+      "kind": "video",
+      "title": "Siege of Tyre 332 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=98inDANKtEs"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Gaza",
+    "date": "Autumn 332 BC",
+    "lat": 31.5,
+    "lon": 34.46,
+    "what": "Two months of ramps and assaults against a city on a high mound. He is badly wounded in the shoulder before it falls.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 2, chapters 25 to 27",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_134"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "name": "Alexandria",
+    "date": "Winter 332 to 331 BC",
+    "lat": 31.2,
+    "lon": 29.9,
+    "what": "Egypt gives in without a fight. He marks out a new city on the coast, the first and greatest of those that carry his name.",
+    "via": [
+     [
+      31.04,
+      32.54
+     ],
+     [
+      29.85,
+      31.25
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapters 1 to 2",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_140"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "name": "The oracle at Siwa",
+    "date": "Early 331 BC",
+    "lat": 29.2,
+    "lon": 25.52,
+    "what": "He crosses the desert to ask the oracle of Ammon his questions. He says only that he heard what he wished to hear.",
+    "via": [
+     [
+      31.35,
+      27.24
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapters 3 to 4",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_144"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "battle": "gaugamela",
+    "army": "40,000 foot and 7,000 horse, by Arrian's count",
+    "via": [
+     [
+      29.85,
+      31.25
+     ],
+     [
+      31.04,
+      32.54
+     ],
+     [
+      33.27,
+      35.2
+     ],
+     [
+      34.6,
+      36.7
+     ],
+     [
+      35.9,
+      38.5
+     ],
+     [
+      36.87,
+      39.03
+     ],
+     [
+      37.07,
+      41.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Arrian",
+      "by": "James Romm, editor",
+      "url": "https://www.penguinrandomhouse.com/books/174506/the-landmark-arrian-by-james-romm-editor--robert-b-strassler-series-editor"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapters 7 to 15",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_152"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Gaugamela 331 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=xwunu9gJyas"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Gaugamela",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=1689s",
+      "from": "28:09"
+     }
+    ]
+   },
+   {
+    "name": "Babylon",
+    "date": "Autumn 331 BC",
+    "lat": 32.54,
+    "lon": 44.42,
+    "what": "The richest city of the empire opens its gates. The army rests there for about a month.",
+    "via": [
+     [
+      36.19,
+      44.01
+     ],
+     [
+      34.3,
+      44.6
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapter 16",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_170"
+     },
+     {
+      "kind": "video",
+      "title": "Babylon",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2059s",
+      "from": "34:19"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Persian Gate",
+    "date": "January 330 BC",
+    "lat": 30.7,
+    "lon": 51.6,
+    "what": "Ariobarzanes stops him cold in a mountain pass. Alexander finds a path round by night and attacks from behind.",
+    "kind": "battle",
+    "via": [
+     [
+      32.19,
+      48.25
+     ],
+     [
+      31.3,
+      49.8
+     ]
+    ],
+    "place": "The exact pass is debated.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapter 18",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_176"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of the Persian Gate 330 BC",
+      "by": "BazBattles",
+      "url": "https://www.youtube.com/watch?v=QS-4TsurrFY"
+     }
+    ]
+   },
+   {
+    "name": "Persepolis",
+    "date": "Early 330 BC",
+    "lat": 29.93,
+    "lon": 52.89,
+    "what": "He takes the treasure of the Persian kings. Months later the palace burns, by plan or after a drunken party, depending on the source.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapter 18",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_176"
+     },
+     {
+      "kind": "video",
+      "title": "Persepolis",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2099s",
+      "from": "34:59"
+     }
+    ]
+   },
+   {
+    "name": "The death of Darius",
+    "date": "July 330 BC",
+    "lat": 35.96,
+    "lon": 54.04,
+    "what": "After a chase of hundreds of kilometres he finds Darius murdered by his own governor, Bessus. He gives him a royal burial.",
+    "via": [
+     [
+      32.6,
+      51.7
+     ],
+     [
+      34.8,
+      48.52
+     ],
+     [
+      35.59,
+      51.44
+     ]
+    ],
+    "place": "Near Hecatompylos in north-eastern Iran. The exact spot is unknown.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapters 19 to 22",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_179"
+     },
+     {
+      "kind": "video",
+      "title": "The death of Darius",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2152s",
+      "from": "35:52"
+     }
+    ]
+   },
+   {
+    "name": "Over the Hindu Kush",
+    "date": "Spring 329 BC",
+    "lat": 36.76,
+    "lon": 66.9,
+    "what": "He swings south through Afghanistan and crosses the snow-bound mountains to Bactra, today's Balkh, to hunt down Bessus.",
+    "via": [
+     [
+      36.84,
+      54.44
+     ],
+     [
+      36.4,
+      59.5
+     ],
+     [
+      34.35,
+      62.2
+     ],
+     [
+      32.37,
+      62.12
+     ],
+     [
+      31.62,
+      65.72
+     ],
+     [
+      33.55,
+      68.42
+     ],
+     [
+      34.53,
+      69.17
+     ],
+     [
+      35.66,
+      69.79
+     ],
+     [
+      36.3,
+      68.6
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Into the Land of Bones: Alexander the Great in Afghanistan",
+      "by": "Frank Holt",
+      "url": "https://ucpress.edu/books/into-the-land-of-bones/paper"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 3, chapter 28",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_196"
+     },
+     {
+      "kind": "video",
+      "title": "The march east",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2225s",
+      "from": "37:05"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Jaxartes",
+    "date": "329 BC",
+    "lat": 40.28,
+    "lon": 69.6,
+    "what": "At the northern edge of the empire he crosses the river under cover of catapults and beats the horse archers of the steppe.",
+    "kind": "battle",
+    "via": [
+     [
+      37.35,
+      66.3
+     ],
+     [
+      38.6,
+      66.4
+     ],
+     [
+      39.65,
+      66.96
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Into the Land of Bones: Alexander the Great in Afghanistan",
+      "by": "Frank Holt",
+      "url": "https://ucpress.edu/books/into-the-land-of-bones/paper"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 4, chapters 3 to 4",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_208"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of the Jaxartes 329 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=x9qgM6zxzSY"
+     }
+    ]
+   },
+   {
+    "name": "Maracanda",
+    "date": "Autumn 328 BC",
+    "lat": 39.65,
+    "lon": 66.96,
+    "what": "During two hard years of rebellion he kills his friend Cleitus, who had saved his life at the Granicus, in a drunken quarrel here in Samarkand.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Into the Land of Bones: Alexander the Great in Afghanistan",
+      "by": "Frank Holt",
+      "url": "https://ucpress.edu/books/into-the-land-of-bones/paper"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 4, chapter 8",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_218"
+     },
+     {
+      "kind": "video",
+      "title": "Unrest among the Macedonians",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2471s",
+      "from": "41:11"
+     }
+    ]
+   },
+   {
+    "name": "The Sogdian Rock",
+    "date": "Spring 327 BC",
+    "lat": 39.3,
+    "lon": 68.5,
+    "what": "The defenders say he needs men with wings, so 300 climbers scale the cliff by night. He marries Roxana, a daughter of one of the leaders.",
+    "kind": "siege",
+    "place": "The site is not known. The map shows one suggestion.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Into the Land of Bones: Alexander the Great in Afghanistan",
+      "by": "Frank Holt",
+      "url": "https://ucpress.edu/books/into-the-land-of-bones/paper"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 4, chapters 18 to 19",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_239"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "name": "Aornos",
+    "date": "Spring 326 BC",
+    "lat": 34.75,
+    "lon": 72.83,
+    "what": "After a winter of fighting in the hills he takes a mountain stronghold that legend said even Heracles could not.",
+    "kind": "siege",
+    "via": [
+     [
+      38.0,
+      67.5
+     ],
+     [
+      36.76,
+      66.9
+     ],
+     [
+      35.2,
+      68.8
+     ],
+     [
+      34.53,
+      69.6
+     ],
+     [
+      34.43,
+      70.45
+     ],
+     [
+      34.85,
+      71.6
+     ]
+    ],
+    "place": "Usually placed at Pir Sar, above the Indus.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Arrian",
+      "by": "James Romm, editor",
+      "url": "https://www.penguinrandomhouse.com/books/174506/the-landmark-arrian-by-james-romm-editor--robert-b-strassler-series-editor"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 4, chapters 28 to 30",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_257"
+     },
+     {
+      "kind": "video",
+      "title": "Alexander the Great: all battles and conquests, in 6 hours",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
+     }
+    ]
+   },
+   {
+    "battle": "hydaspes",
+    "via": [
+     [
+      34.02,
+      72.43
+     ],
+     [
+      33.75,
+      72.83
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 5, chapters 8 to 19",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_279"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Hydaspes 326 BC",
+      "by": "Period",
+      "url": "https://www.youtube.com/watch?v=KJ4bDHhvQ4g"
+     }
+    ]
+   },
+   {
+    "name": "The Hyphasis",
+    "date": "Late summer 326 BC",
+    "lat": 31.97,
+    "lon": 75.6,
+    "what": "After weeks of monsoon rain the army refuses to go further. He sulks in his tent for three days, then turns back.",
+    "via": [
+     [
+      32.55,
+      74.3
+     ],
+     [
+      31.8,
+      74.6
+     ]
+    ],
+    "place": "Today the Beas river. Where he reached it is uncertain.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 5, chapters 25 to 29",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_306"
+     },
+     {
+      "kind": "video",
+      "title": "The mutiny on the Hyphasis",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2743s",
+      "from": "45:43"
+     }
+    ]
+   },
+   {
+    "name": "The Mallian campaign",
+    "date": "Winter 326 to 325 BC",
+    "lat": 30.2,
+    "lon": 71.47,
+    "what": "On the way down the Indus he jumps almost alone into an enemy fortress and takes an arrow in the chest. He barely lives.",
+    "kind": "siege",
+    "via": [
+     [
+      32.3,
+      74.4
+     ],
+     [
+      32.83,
+      73.64
+     ],
+     [
+      31.2,
+      72.15
+     ]
+    ],
+    "place": "Often placed at Multan, which is not certain.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Arrian",
+      "by": "James Romm, editor",
+      "url": "https://www.penguinrandomhouse.com/books/174506/the-landmark-arrian-by-james-romm-editor--robert-b-strassler-series-editor"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 6, chapters 6 to 11",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_324"
+     },
+     {
+      "kind": "video",
+      "title": "The Mallians",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2802s",
+      "from": "46:42"
+     }
+    ]
+   },
+   {
+    "name": "The Gedrosian desert",
+    "date": "Autumn 325 BC",
+    "lat": 27.2,
+    "lon": 60.68,
+    "what": "He leads part of the army home along the coast of today's Pakistan and Iran. Heat and thirst kill a great many of those with him.",
+    "via": [
+     [
+      27.7,
+      68.6
+     ],
+     [
+      25.4,
+      68.37
+     ],
+     [
+      25.4,
+      66.7
+     ],
+     [
+      26.0,
+      65.2
+     ],
+     [
+      25.4,
+      63.3
+     ],
+     [
+      26.0,
+      61.6
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great and the Logistics of the Macedonian Army",
+      "by": "Donald Engels",
+      "url": "https://www.ucpress.edu/books/alexander-the-great-and-the-logistics-of-the-macedonian-army/epub-pdf"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 6, chapters 22 to 26",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_351"
+     },
+     {
+      "kind": "video",
+      "title": "The Gedrosian desert",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2811s",
+      "from": "46:51"
+     }
+    ]
+   },
+   {
+    "name": "The weddings at Susa",
+    "date": "Early 324 BC",
+    "lat": 32.19,
+    "lon": 48.25,
+    "what": "He and some eighty officers marry Persian and Median noblewomen. His plan to join the two peoples makes many Macedonians angry.",
+    "via": [
+     [
+      28.4,
+      57.8
+     ],
+     [
+      29.2,
+      55.3
+     ],
+     [
+      30.2,
+      53.18
+     ],
+     [
+      29.93,
+      52.89
+     ],
+     [
+      30.7,
+      51.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Philip Freeman",
+      "url": "https://www.simonandschuster.com/books/Alexander-the-Great/Philip-Freeman/9781416592815"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 7, chapter 4",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_374"
+     },
+     {
+      "kind": "video",
+      "title": "The weddings at Susa",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2867s",
+      "from": "47:47"
+     }
+    ]
+   },
+   {
+    "name": "Babylon again",
+    "date": "June 323 BC",
+    "lat": 32.54,
+    "lon": 44.42,
+    "what": "He is planning a campaign in Arabia when a fever takes hold. He dies at 32 without naming an heir his generals can agree on.",
+    "via": [
+     [
+      33.2,
+      44.7
+     ],
+     [
+      34.3,
+      47.0
+     ],
+     [
+      34.8,
+      48.52
+     ],
+     [
+      34.0,
+      46.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alexander the Great",
+      "by": "Robin Lane Fox",
+      "url": "https://www.penguinrandomhouse.com/books/296145/alexander-the-great-by-robin-fox/"
+     },
+     {
+      "kind": "text",
+      "title": "Anabasis, book 7, chapters 24 to 28",
+      "by": "Arrian",
+      "url": "https://gutenberg.org/cache/epub/46976/pg46976-images.html#Page_417"
+     },
+     {
+      "kind": "video",
+      "title": "The death of Alexander",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2989s",
+      "from": "49:49"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hannibal",
+  "name": "Hannibal's war with Rome",
+  "leader": "Hannibal",
+  "start": -219,
+  "end": -202,
+  "war": "punic-2",
+  "about": "Hannibal marches from Spain over the Alps, beats Rome again and again on its own soil, and is called home to lose the last battle.",
+  "note": "The stops come from Polybius, Livy and modern histories. The line between them is a likely path, not a recorded one. Dashed stretches are the least certain. Early army sizes are Polybius's, and many historians think the starting figure is too high.",
+  "sources": [
+   [
+    "Polybius, Histories, book 3",
+    "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/3*.html"
+   ],
+   [
+    "Second Punic War",
+    "https://en.wikipedia.org/wiki/Second_Punic_War"
+   ],
+   [
+    "Crossing of the Alps",
+    "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps"
+   ],
+   [
+    "Ager Falernus",
+    "https://en.wikipedia.org/wiki/Battle_of_Ager_Falernus"
+   ],
+   [
+    "Geronium",
+    "https://en.wikipedia.org/wiki/Battle_of_Geronium"
+   ],
+   [
+    "Tarentum",
+    "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)"
+   ],
+   [
+    "March on Rome",
+    "https://en.wikipedia.org/wiki/Hannibal%27s_March_on_Rome"
+   ],
+   [
+    "Zama",
+    "https://en.wikipedia.org/wiki/Battle_of_Zama"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Siege of Saguntum",
+    "date": "219 BC",
+    "lat": 39.68,
+    "lon": -0.28,
+    "kind": "siege",
+    "what": "Hannibal takes Rome's ally in Spain after an eight-month siege. Rome declares war the next spring.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's Dynasty",
+      "by": "Dexter Hoyos",
+      "url": "https://www.routledge.com/Hannibals-Dynasty-Power-and-Politics-in-the-Western-Mediterranean-247183-BC/Hoyos/p/book/9780415359580"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 6 to 15",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c6"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Saguntum",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=sF1zOflXZKY&t=166s",
+      "from": "2:46"
+     }
+    ]
+   },
+   {
+    "name": "New Carthage",
+    "date": "Early summer 218 BC",
+    "lat": 37.6,
+    "lon": -0.98,
+    "army": "90,000 foot, 12,000 horse",
+    "via": [
+     [
+      38.35,
+      -0.55
+     ]
+    ],
+    "what": "He winters at his Spanish capital, today's Cartagena, then sets out for Italy by land.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Carthage Must Be Destroyed",
+      "by": "Richard Miles",
+      "url": "https://www.penguinrandomhouse.com/books/294151/carthage-must-be-destroyed-by-richard-miles/"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 21 to 22",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c21"
+     },
+     {
+      "kind": "video",
+      "title": "Barcids in Spain: The Conquest of Iberia",
+      "by": "Magistra Vitae",
+      "url": "https://www.youtube.com/watch?v=X7bH92UvG6w"
+     }
+    ]
+   },
+   {
+    "name": "Over the Pyrenees",
+    "date": "Summer 218 BC",
+    "lat": 42.46,
+    "lon": 2.86,
+    "army": "50,000 foot, 9,000 horse",
+    "via": [
+     [
+      38.35,
+      -0.55
+     ],
+     [
+      39.55,
+      -0.4
+     ],
+     [
+      40.72,
+      0.6
+     ],
+     [
+      41.35,
+      1.6
+     ],
+     [
+      41.95,
+      2.75
+     ]
+    ],
+    "what": "He fights his way through the tribes north of the Ebro, leaves a garrison behind and sends some men home.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal Crosses the Alps",
+      "by": "John Prevas",
+      "url": "https://www.hachettebookgroup.com/titles/john-prevas/hannibal-crosses-the-alps/9780306810701"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 23 to 24",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c23"
+     },
+     {
+      "kind": "text",
+      "title": "Histories, book 3, chapter 35",
+      "by": "Polybius",
+      "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/3*.html#35"
+     },
+     {
+      "kind": "video",
+      "title": "Hannibal's secret plan to invade Italy",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=1781s",
+      "from": "29:41"
+     }
+    ]
+   },
+   {
+    "name": "Rhône Crossing",
+    "date": "September 218 BC",
+    "lat": 44.05,
+    "lon": 4.75,
+    "kind": "battle",
+    "army": "38,000 foot, 8,000 horse",
+    "via": [
+     [
+      43.18,
+      3.0
+     ],
+     [
+      43.75,
+      4.2
+     ]
+    ],
+    "place": "Where he crossed is debated.",
+    "what": "Part of the army crosses upstream and strikes the Gauls from behind while the rest cross by boat. The elephants get over too.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 26 to 29",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c26"
+     },
+     {
+      "kind": "text",
+      "title": "Histories, book 3, chapters 42 to 46",
+      "by": "Polybius",
+      "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/3*.html#42"
+     },
+     {
+      "kind": "video",
+      "title": "Crossing the Rhône",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=sF1zOflXZKY&t=491s",
+      "from": "8:11"
+     }
+    ]
+   },
+   {
+    "name": "Over the Alps",
+    "date": "Autumn 218 BC",
+    "lat": 45.16,
+    "lon": 6.93,
+    "army": "20,000 foot, 6,000 horse on arrival",
+    "via": [
+     [
+      45.0,
+      4.88
+     ],
+     [
+      45.2,
+      5.7
+     ],
+     [
+      45.45,
+      6.1
+     ],
+     [
+      45.22,
+      6.5
+     ]
+    ],
+    "guess": true,
+    "place": "Nobody knows which pass he used. This is the Col de Clapier. The Col de la Traversette and the Montgenèvre are other candidates.",
+    "what": "Fifteen days through snow, rockfalls and attacks by mountain tribes. Nearly half the men who crossed the Rhône never reach Italy.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal Crosses the Alps",
+      "by": "John Prevas",
+      "url": "https://www.hachettebookgroup.com/titles/john-prevas/hannibal-crosses-the-alps/9780306810701"
+     },
+     {
+      "kind": "book",
+      "title": "Hannibal Crosses the Alps (free to read)",
+      "by": "Cecil Torr",
+      "url": "https://www.gutenberg.org/cache/epub/61406/pg61406-images.html"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 31 to 38",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c31"
+     },
+     {
+      "kind": "text",
+      "title": "Histories, book 3, chapters 50 to 56",
+      "by": "Polybius",
+      "url": "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/3*.html#50"
+     },
+     {
+      "kind": "video",
+      "title": "Across the Alps",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=uSDGqRWcbsk"
+     },
+     {
+      "kind": "video",
+      "title": "Hannibal in the Alps",
+      "by": "PBS, Secrets of the Dead",
+      "url": "https://www.pbs.org/wnet/secrets/hannibal-alps-full-episode/3810/"
+     }
+    ]
+   },
+   {
+    "name": "Ticinus",
+    "date": "November 218 BC",
+    "lat": 45.2,
+    "lon": 8.9,
+    "kind": "battle",
+    "via": [
+     [
+      45.07,
+      7.6
+     ]
+    ],
+    "place": "The exact site is debated.",
+    "what": "First fight in Italy. His cavalry beats the Romans, and Gauls start to join him.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 39 to 47",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c39"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Ticinus",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=e3JPe75W-Eg&t=1346s",
+      "from": "22:26"
+     }
+    ]
+   },
+   {
+    "battle": "trebia",
+    "army": "About 40,000",
+    "via": [
+     [
+      45.05,
+      9.25
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal",
+      "by": "Patrick N. Hunt",
+      "url": "https://www.simonandschuster.com/books/Hannibal/Patrick-N-Hunt/9781439102183"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 21, chapters 52 to 56",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#c52"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of the Trebia",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=e3JPe75W-Eg&t=1950s",
+      "from": "32:30"
+     }
+    ]
+   },
+   {
+    "name": "The Arno marshes",
+    "date": "Spring 217 BC",
+    "lat": 43.8,
+    "lon": 11.0,
+    "via": [
+     [
+      44.6,
+      10.7
+     ],
+     [
+      44.3,
+      11.2
+     ]
+    ],
+    "guess": true,
+    "place": "His way over the Apennines is not certain.",
+    "what": "He takes a road the Romans left unguarded, through flooded ground. An infection costs him the sight of one eye.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal",
+      "by": "Patrick N. Hunt",
+      "url": "https://www.simonandschuster.com/books/Hannibal/Patrick-N-Hunt/9781439102183"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapters 2 to 3",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d2"
+     },
+     {
+      "kind": "video",
+      "title": "Lake Trasimene: The Perfect Ambush",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=4804s",
+      "from": "1:20:04"
+     }
+    ]
+   },
+   {
+    "battle": "trasimene",
+    "army": "About 50,000",
+    "via": [
+     [
+      43.35,
+      11.45
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapters 4 to 7",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d4"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Lake Trasimene",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=BWH_6ie7Pi4&t=65s",
+      "from": "1:05"
+     }
+    ]
+   },
+   {
+    "name": "The Adriatic coast",
+    "date": "Summer 217 BC",
+    "lat": 42.65,
+    "lon": 14.0,
+    "via": [
+     [
+      43.05,
+      12.5
+     ],
+     [
+      43.1,
+      13.3
+     ]
+    ],
+    "place": "Placed on the coast of Picenum in general.",
+    "what": "Instead of attacking Rome he crosses to the sea in ten days to rest his men and horses.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapter 9",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d9"
+     },
+     {
+      "kind": "video",
+      "title": "Why didn't Hannibal attack Rome after Lake Trasimene?",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=BWH_6ie7Pi4&t=1002s",
+      "from": "16:42"
+     }
+    ]
+   },
+   {
+    "name": "Ager Falernus",
+    "date": "September 217 BC",
+    "lat": 41.2,
+    "lon": 14.1,
+    "kind": "battle",
+    "via": [
+     [
+      41.95,
+      15.0
+     ],
+     [
+      41.55,
+      15.5
+     ],
+     [
+      41.15,
+      14.8
+     ],
+     [
+      41.3,
+      14.4
+     ]
+    ],
+    "what": "Fabius traps him in a plain in Campania. He escapes at night by driving 2,000 oxen with burning wood on their horns up the hills as a decoy.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapters 13 to 17",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d13"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Ager Falernus",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=XHEAdlDrWM4"
+     }
+    ]
+   },
+   {
+    "name": "Winter at Gerunium",
+    "date": "Winter 217 to 216 BC",
+    "lat": 41.74,
+    "lon": 14.85,
+    "via": [
+     [
+      41.48,
+      14.05
+     ],
+     [
+      41.85,
+      14.0
+     ]
+    ],
+    "what": "He takes the town as his winter base and almost destroys part of the Roman army that followed him.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapters 18 to 30",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d18"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Geronium",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=8Fziza6B0TU"
+     }
+    ]
+   },
+   {
+    "battle": "cannae",
+    "army": "About 50,000",
+    "via": [
+     [
+      41.55,
+      15.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Ghosts of Cannae",
+      "by": "Robert L. O'Connell",
+      "url": "https://penguinrandomhouse.com/books/123232/the-ghosts-of-cannae-by-robert-l-oconnell/9780812978674/"
+     },
+     {
+      "kind": "book",
+      "title": "Cannae: The Experience of Battle in the Second Punic War",
+      "by": "Gregory Daly",
+      "url": "https://www.routledge.com/Cannae-The-Experience-of-Battle-in-the-Second-Punic-War/Daly/p/book/9780415327435"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 22, chapters 43 to 50",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#d43"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Cannae, all three chapters",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=zDQDv-znHIE&t=71s",
+      "from": "1:11"
+     },
+     {
+      "kind": "video",
+      "title": "Hannibal's Masterpiece: Cannae",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=gObVeaEzklM"
+     }
+    ]
+   },
+   {
+    "name": "Capua",
+    "date": "Autumn 216 BC",
+    "lat": 41.08,
+    "lon": 14.25,
+    "via": [
+     [
+      41.1,
+      15.4
+     ],
+     [
+      41.1,
+      14.8
+     ]
+    ],
+    "what": "Italy's second city changes sides and becomes his base. Much of the south follows, but Rome refuses to make peace.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 3 (Campania)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 23, chapters 2 to 10",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#e2"
+     },
+     {
+      "kind": "video",
+      "title": "After Cannae: Rome Refuses to Break",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=7949s",
+      "from": "2:12:29"
+     }
+    ]
+   },
+   {
+    "name": "Nola",
+    "date": "216 BC",
+    "lat": 40.93,
+    "lon": 14.53,
+    "kind": "battle",
+    "via": [],
+    "what": "The Roman commander Marcellus drives him back from the walls. It is a small fight, but Rome badly needed the news.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 3 (Campania)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 23, chapters 14 to 16",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#e14"
+     },
+     {
+      "kind": "video",
+      "title": "First Battle of Nola",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=wRGlp3hBBRE&t=817s",
+      "from": "13:37"
+     }
+    ]
+   },
+   {
+    "name": "Tarentum",
+    "date": "March 212 BC",
+    "lat": 40.47,
+    "lon": 17.23,
+    "kind": "siege",
+    "via": [
+     [
+      40.95,
+      15.1
+     ],
+     [
+      40.65,
+      16.1
+     ]
+    ],
+    "what": "Friends inside open the gates at night and he takes the great port. The Romans hold on to its citadel.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 5 (Lucania and the Greek cities of the east)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 25, chapters 8 to 11",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#g8"
+     },
+     {
+      "kind": "video",
+      "title": "The betrayal of Tarentum",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=pNGtkCXQXQM&t=2127s",
+      "from": "35:27"
+     }
+    ]
+   },
+   {
+    "name": "Herdonia",
+    "date": "212 BC",
+    "lat": 41.31,
+    "lon": 15.63,
+    "kind": "battle",
+    "via": [
+     [
+      40.8,
+      16.6
+     ]
+    ],
+    "what": "He destroys a Roman army in Apulia. About 16,000 of its 18,000 men are lost.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 2 (Apulia)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 25, chapter 21",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#g21"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Herdonia (an article read aloud)",
+      "by": "WikiAudio",
+      "url": "https://www.youtube.com/watch?v=tK_9gtnA32o"
+     }
+    ]
+   },
+   {
+    "name": "The gates of Rome",
+    "date": "211 BC",
+    "lat": 41.93,
+    "lon": 12.56,
+    "via": [
+     [
+      41.1,
+      14.8
+     ],
+     [
+      41.12,
+      14.27
+     ],
+     [
+      41.48,
+      13.83
+     ],
+     [
+      41.64,
+      13.34
+     ],
+     [
+      41.82,
+      12.87
+     ]
+    ],
+    "what": "He camps about three miles from the city to draw the Romans away from Capua. They stay, he turns back, and Capua falls.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 6 (The Roman reconquest of southern Italy)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 26, chapters 7 to 11",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/10907/pg10907-images.html#h7"
+     },
+     {
+      "kind": "video",
+      "title": "Hannibal loses Capua",
+      "by": "Historyden",
+      "url": "https://www.youtube.com/watch?v=3XXFomg6Isw"
+     }
+    ]
+   },
+   {
+    "name": "Canusium",
+    "date": "209 to 207 BC",
+    "lat": 41.22,
+    "lon": 16.07,
+    "kind": "battle",
+    "via": [
+     [
+      42.4,
+      12.86
+     ],
+     [
+      42.35,
+      13.4
+     ],
+     [
+      41.9,
+      14.2
+     ],
+     [
+      41.45,
+      15.4
+     ]
+    ],
+    "guess": true,
+    "also": "metaurus",
+    "what": "He fights Marcellus here in 209 while Rome takes Tarentum back. In 207 he waits in Apulia for his brother Hasdrubal, who is killed at the Metaurus before they can meet.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's War",
+      "by": "J. F. Lazenby",
+      "url": "https://www.oupress.com/9780806130040/hannibals-war"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 27, chapters 12 to 16",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/12582/pg12582-images.html#a12"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Canusium",
+      "by": "Historyden",
+      "url": "https://www.youtube.com/watch?v=5bkXj1B4-Kg"
+     },
+     {
+      "kind": "video",
+      "title": "Metaurus and the Death of Hasdrubal",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=17097s",
+      "from": "4:44:57"
+     }
+    ]
+   },
+   {
+    "name": "Crotona",
+    "date": "207 to 203 BC",
+    "lat": 39.08,
+    "lon": 17.12,
+    "kind": "battle",
+    "via": [
+     [
+      40.75,
+      16.3
+     ],
+     [
+      40.1,
+      16.6
+     ],
+     [
+      39.6,
+      16.6
+     ]
+    ],
+    "what": "He holds out in the toe of Italy for four years. When Scipio lands in Africa, Carthage calls him home.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Between Rome and Carthage, chapter 4 (Bruttium and the Greek cities of the west)",
+      "by": "Michael P. Fronda",
+      "url": "https://www.cambridge.org/core/books/abs/between-rome-and-carthage/campania/2AD5BED279E53C6062428C2F6BE14AA4"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 29, chapter 36",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/12582/pg12582-images.html#c36"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 30, chapters 19 to 20",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/12582/pg12582-images.html#d19"
+     },
+     {
+      "kind": "video",
+      "title": "Hannibal's last battle in Italy",
+      "by": "Tribunus",
+      "url": "https://www.youtube.com/watch?v=lYVzIEpVcHc&t=607s",
+      "from": "10:07",
+      "lang": "Italian channel"
+     }
+    ]
+   },
+   {
+    "name": "Landing at Leptis Minor",
+    "date": "203 BC",
+    "lat": 35.67,
+    "lon": 10.87,
+    "army": "15,000 to 20,000 veterans",
+    "via": [
+     [
+      38.2,
+      16.9
+     ],
+     [
+      36.9,
+      15.9
+     ],
+     [
+      36.2,
+      14.6
+     ],
+     [
+      35.75,
+      12.5
+     ]
+    ],
+    "sea": true,
+    "place": "The course of the voyage is a guess.",
+    "what": "He is back in Africa, then gathers a new army at nearby Hadrumetum over the winter.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Carthage Must Be Destroyed",
+      "by": "Richard Miles",
+      "url": "https://www.penguinrandomhouse.com/books/294151/carthage-must-be-destroyed-by-richard-miles/"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 30, chapter 25",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/12582/pg12582-images.html#d25"
+     },
+     {
+      "kind": "video",
+      "title": "Carthage Recalls the Barca Brothers",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=qeAcgE3Msto&t=127s",
+      "from": "2:07"
+     }
+    ]
+   },
+   {
+    "battle": "zama",
+    "army": "40,000 to 50,000, with 80 elephants",
+    "via": [
+     [
+      35.83,
+      10.6
+     ],
+     [
+      35.95,
+      10.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Hannibal's Last Battle: Zama and the Fall of Carthage",
+      "by": "Brian Todd Carey",
+      "url": "https://www.pen-and-sword.co.uk/Hannibals-Last-Battle-Hardback/p/1496"
+     },
+     {
+      "kind": "text",
+      "title": "History of Rome, book 30, chapters 29 to 35",
+      "by": "Livy",
+      "url": "https://www.gutenberg.org/cache/epub/12582/pg12582-images.html#d29"
+     },
+     {
+      "kind": "video",
+      "title": "Scipio's Masterpiece: Zama",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=qeAcgE3Msto&t=518s",
+      "from": "8:38"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Zama",
+      "by": "Historia Civilis",
+      "url": "https://www.youtube.com/watch?v=SjxYJBWcS08"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caesar",
+  "name": "Caesar's conquest of Gaul",
+  "leader": "Caesar",
+  "start": -58,
+  "end": -51,
+  "war": "gallic",
+  "about": "In eight years Caesar takes all of Gaul for Rome, bridges the Rhine and lands in Britain twice. Then Vercingetorix raises the country against him.",
+  "note": "Nearly everything here comes from Caesar's own book, which was written to make him look good, and his enemy numbers are far too high. The line is a likely path, not a recorded one. It leaves out most winters, when he usually went back to northern Italy.",
+  "sources": [
+   [
+    "Caesar, The Gallic War",
+    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/home.html"
+   ],
+   [
+    "Gallic Wars",
+    "https://en.wikipedia.org/wiki/Gallic_Wars"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Geneva",
+    "date": "Spring 58 BC",
+    "lat": 46.2,
+    "lon": 6.15,
+    "what": "The Helvetii want to migrate through Roman land. Caesar hurries here, breaks the bridge over the Rhône and walls off the river bank.",
+    "army": "one legion and new local levies",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar",
+      "by": "Adrian Goldsworthy",
+      "url": "https://www.hachette.co.uk/titles/adrian-goldsworthy/caesar/9781399637992/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 1, chapters 1 to 8",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/1A*.html"
+     },
+     {
+      "kind": "video",
+      "title": "How Caesar conquered Gaul and won at Alesia",
+      "by": "TrendingKnowledgeOnly",
+      "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Bibracte",
+    "date": "June 58 BC",
+    "lat": 46.93,
+    "lon": 4.04,
+    "what": "He follows the Helvetii for two weeks, then beats them in a battle that lasts into the night and sends the survivors home.",
+    "kind": "battle",
+    "army": "six legions",
+    "via": [
+     [
+      45.76,
+      4.84
+     ],
+     [
+      46.2,
+      4.75
+     ],
+     [
+      46.6,
+      4.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar",
+      "by": "Adrian Goldsworthy",
+      "url": "https://www.hachette.co.uk/titles/adrian-goldsworthy/caesar/9781399637992/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 1, chapters 23 to 29",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/1A*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of Bibracte 58 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=9s2LmedEEAs"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Vosges",
+    "date": "September 58 BC",
+    "lat": 47.7,
+    "lon": 7.2,
+    "what": "He drives the German king Ariovistus, until then a friend of Rome, back over the Rhine.",
+    "kind": "battle",
+    "via": [
+     [
+      47.24,
+      6.02
+     ]
+    ],
+    "place": "Somewhere in Alsace. The field has never been found.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar's Gallic Wars",
+      "by": "Kate Gilliver",
+      "url": "https://www.ospreypublishing.com/uk/caesars-gallic-wars-9781472862013/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 1, chapters 30 to 54",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/1B*.html"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of the Vosges, 58 BC",
+      "by": "HISTORICAL BATTLES",
+      "url": "https://www.youtube.com/watch?v=LTvqs7i5Bfk"
+     }
+    ]
+   },
+   {
+    "name": "The Aisne",
+    "date": "57 BC",
+    "lat": 49.43,
+    "lon": 3.8,
+    "what": "The Belgic tribes gather a huge army against him. He holds a camp by the river until their food runs out and they scatter.",
+    "kind": "battle",
+    "army": "eight legions",
+    "via": [
+     [
+      47.86,
+      5.33
+     ],
+     [
+      48.96,
+      4.36
+     ],
+     [
+      49.25,
+      4.03
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Julius Caesar",
+      "by": "Kurt Raaflaub, editor",
+      "url": "https://penguinrandomhouse.com/books/174502/the-landmark-julius-caesar/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 2, chapters 1 to 11",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/2*.html"
+     },
+     {
+      "kind": "video",
+      "title": "How Caesar conquered Gaul and won at Alesia",
+      "by": "TrendingKnowledgeOnly",
+      "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Sabis",
+    "date": "57 BC",
+    "lat": 50.2,
+    "lon": 3.5,
+    "what": "The Nervii burst out of a wood while the Romans are still digging their camp. Caesar takes a shield and fights in the front rank.",
+    "kind": "battle",
+    "army": "eight legions, two of them not yet on the field",
+    "via": [
+     [
+      49.38,
+      3.32
+     ],
+     [
+      49.9,
+      2.3
+     ]
+    ],
+    "place": "The Selle or the Sambre. Historians disagree.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar",
+      "by": "Adrian Goldsworthy",
+      "url": "https://www.hachette.co.uk/titles/adrian-goldsworthy/caesar/9781399637992/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 2, chapters 15 to 28",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/2*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Battle of the Sabis",
+      "by": "Echoes of the Past",
+      "url": "https://www.youtube.com/watch?v=0eSgopB8a_Y"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Morbihan Gulf",
+    "date": "56 BC",
+    "lat": 47.55,
+    "lon": -2.9,
+    "what": "The Veneti trust in tall oak ships. The Romans cut their rigging with hooks on long poles, and the wind drops. Caesar watches from the cliffs.",
+    "kind": "naval",
+    "via": [
+     [
+      48.85,
+      2.35
+     ],
+     [
+      47.9,
+      1.91
+     ],
+     [
+      47.47,
+      -0.55
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar's Gallic Wars",
+      "by": "Kate Gilliver",
+      "url": "https://www.ospreypublishing.com/uk/caesars-gallic-wars-9781472862013/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 3, chapters 7 to 16",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/3*.html"
+     },
+     {
+      "kind": "video",
+      "title": "How Caesar conquered Gaul and won at Alesia",
+      "by": "TrendingKnowledgeOnly",
+      "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
+     }
+    ]
+   },
+   {
+    "name": "The bridge over the Rhine",
+    "date": "Summer 55 BC",
+    "lat": 50.43,
+    "lon": 7.45,
+    "what": "After slaughtering two migrating tribes he builds a timber bridge in ten days, raids the far bank for eighteen, and takes the bridge down again.",
+    "via": [
+     [
+      47.47,
+      -0.55
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      49.9,
+      3.6
+     ],
+     [
+      50.46,
+      4.87
+     ]
+    ],
+    "place": "Probably between Andernach and Neuwied.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar",
+      "by": "Adrian Goldsworthy",
+      "url": "https://www.hachette.co.uk/titles/adrian-goldsworthy/caesar/9781399637992/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 4, chapters 16 to 19",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/4*.html"
+     },
+     {
+      "kind": "video",
+      "title": "How Caesar built a bridge across the Rhine in 10 days",
+      "by": "JPR History",
+      "url": "https://www.youtube.com/watch?v=YXhM4d9g4LM"
+     }
+    ]
+   },
+   {
+    "name": "The first landing in Britain",
+    "date": "August 55 BC",
+    "lat": 51.3,
+    "lon": 1.38,
+    "what": "The legions hesitate in deep water until the standard-bearer of the Tenth jumps in. Storms wreck ships, and he leaves within weeks.",
+    "army": "two legions, about 10,000 men",
+    "via": [
+     [
+      50.6,
+      4.6
+     ],
+     [
+      50.55,
+      3.0
+     ],
+     [
+      50.72,
+      1.6
+     ]
+    ],
+    "sea": [
+     3,
+     4
+    ],
+    "place": "On the coast of east Kent, at Walmer or Pegwell Bay.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Landmark Julius Caesar",
+      "by": "Kurt Raaflaub, editor",
+      "url": "https://penguinrandomhouse.com/books/174502/the-landmark-julius-caesar/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 4, chapters 20 to 38",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/4*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Julius Caesar's invasions of Britain, 55 and 54 BC",
+      "by": "The History Chap",
+      "url": "https://www.youtube.com/watch?v=Y10rjw1IOgo"
+     }
+    ]
+   },
+   {
+    "name": "Beyond the Thames",
+    "date": "Summer 54 BC",
+    "lat": 51.81,
+    "lon": -0.28,
+    "what": "He comes back with a far bigger force, fords the Thames and takes the stronghold of Cassivellaunus. Then he sails away for good.",
+    "kind": "siege",
+    "army": "five legions and 2,000 horse",
+    "via": [
+     [
+      51.28,
+      1.08
+     ],
+     [
+      51.4,
+      0.3
+     ],
+     [
+      51.48,
+      -0.3
+     ]
+    ],
+    "place": "Perhaps Wheathampstead in Hertfordshire.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar",
+      "by": "Adrian Goldsworthy",
+      "url": "https://www.hachette.co.uk/titles/adrian-goldsworthy/caesar/9781399637992/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 5, chapters 8 to 23",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/5A*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Julius Caesar's invasions of Britain, 55 and 54 BC",
+      "by": "The History Chap",
+      "url": "https://www.youtube.com/watch?v=Y10rjw1IOgo"
+     }
+    ]
+   },
+   {
+    "name": "The rescue of Cicero's camp",
+    "date": "Winter 54 to 53 BC",
+    "lat": 50.41,
+    "lon": 4.17,
+    "what": "Ambiorix lures fifteen cohorts out of their fort and destroys them, then besieges Quintus Cicero. Caesar arrives just in time.",
+    "kind": "siege",
+    "army": "two weakened legions, about 7,000 men",
+    "via": [
+     [
+      51.3,
+      1.38
+     ],
+     [
+      50.72,
+      1.6
+     ],
+     [
+      49.89,
+      2.3
+     ]
+    ],
+    "sea": [
+     1,
+     2
+    ],
+    "place": "In the land of the Nervii. The site of the camp is unknown.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar's Gallic Wars",
+      "by": "Kate Gilliver",
+      "url": "https://www.ospreypublishing.com/uk/caesars-gallic-wars-9781472862013/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 5, chapters 26 to 52",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/5B*.html"
+     },
+     {
+      "kind": "video",
+      "title": "The revolt of Ambiorix, 54 BC",
+      "by": "History & War",
+      "url": "https://www.youtube.com/watch?v=9QN41dWajYU"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Avaricum",
+    "date": "Spring 52 BC",
+    "lat": 47.08,
+    "lon": 2.4,
+    "what": "Vercingetorix burns towns to starve the Romans but spares this one. After about a month Caesar storms it, and hardly anyone inside survives.",
+    "kind": "siege",
+    "via": [
+     [
+      49.25,
+      4.03
+     ],
+     [
+      48.2,
+      3.28
+     ],
+     [
+      47.9,
+      1.91
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alesia 52 BC: The Final Struggle for Gaul",
+      "by": "Nic Fields",
+      "url": "https://ospreypublishing.com/uk/alesia-52-bc-9781782009245"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 7, chapters 15 to 31",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7C*.html"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Avaricum, 52 BC",
+      "by": "History & War",
+      "url": "https://www.youtube.com/watch?v=Hr7UBX81OIU"
+     }
+    ]
+   },
+   {
+    "battle": "gergovia",
+    "via": [
+     [
+      46.83,
+      3.46
+     ],
+     [
+      46.13,
+      3.42
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alesia 52 BC: The Final Struggle for Gaul",
+      "by": "Nic Fields",
+      "url": "https://ospreypublishing.com/uk/alesia-52-bc-9781782009245"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 7, chapters 34 to 52",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7D*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Gergovia 52 BC",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=brpk2TqOzh4"
+     }
+    ]
+   },
+   {
+    "battle": "alesia",
+    "army": "ten or more legions",
+    "via": [
+     [
+      46.57,
+      3.33
+     ],
+     [
+      46.99,
+      3.16
+     ],
+     [
+      48.2,
+      3.28
+     ],
+     [
+      47.86,
+      5.33
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Alesia 52 BC: The Final Struggle for Gaul",
+      "by": "Nic Fields",
+      "url": "https://ospreypublishing.com/uk/alesia-52-bc-9781782009245"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 7, chapters 68 to 74",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7F*.html"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 7, chapters 75 to 90",
+      "by": "Julius Caesar",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7G*.html"
+     },
+     {
+      "kind": "video",
+      "title": "Caesar's masterpiece: the siege of Alesia",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=2SMhCR50to0"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Uxellodunum",
+    "date": "51 BC",
+    "lat": 44.93,
+    "lon": 1.67,
+    "what": "The last holdout gives in when Roman tunnels cut its spring. Caesar has the defenders' hands cut off.",
+    "kind": "siege",
+    "via": [
+     [
+      47.08,
+      2.4
+     ],
+     [
+      45.83,
+      1.26
+     ]
+    ],
+    "place": "Most likely Puy d'Issolud, by the Dordogne.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Caesar's Gallic Wars",
+      "by": "Kate Gilliver",
+      "url": "https://www.ospreypublishing.com/uk/caesars-gallic-wars-9781472862013/"
+     },
+     {
+      "kind": "text",
+      "title": "The Gallic War, book 8, chapters 32 to 44",
+      "by": "Aulus Hirtius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/8A*.html"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Uxellodunum",
+      "by": "Echoes of the Past",
+      "url": "https://www.youtube.com/watch?v=TpA3XWCZ3IM"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "saladin",
+  "name": "Saladin's wars",
+  "leader": "Saladin",
+  "start": 1169,
+  "end": 1193,
+  "war": "ayyubid-crusader",
+  "about": "A Kurdish officer becomes master of Egypt and Syria, wins back Jerusalem, and holds it against Richard the Lionheart.",
+  "note": "The stops come from Baha ad-Din, William of Tyre and modern histories. The line is a likely path, not a recorded one, and it leaves out many trips between Cairo and Damascus. Dashed stretches are the least certain.",
+  "sources": [
+   [
+    "Saladin",
+    "https://en.wikipedia.org/wiki/Saladin"
+   ],
+   [
+    "Siege of Jerusalem",
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)"
+   ],
+   [
+    "Siege of Tyre",
+    "https://en.wikipedia.org/wiki/Siege_of_Tyre_(1187)"
+   ],
+   [
+    "Battle of Arsuf",
+    "https://en.wikipedia.org/wiki/Battle_of_Arsuf"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Cairo",
+    "date": "March 1169",
+    "lat": 30.04,
+    "lon": 31.24,
+    "what": "Sent to Egypt with his uncle, he becomes its vizier at about 31. Two years later he ends the Fatimid caliphate.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin: The Politics of the Holy War",
+      "by": "Malcolm Lyons and D. E. P. Jackson",
+      "url": "https://www.cambridge.org/9780521317399"
+     },
+     {
+      "kind": "book",
+      "title": "Saladin and the Fall of the Kingdom of Jerusalem (free to read)",
+      "by": "Stanley Lane-Poole",
+      "url": "https://archive.org/details/bub_gb_M7pIVpjuyw0C"
+     },
+     {
+      "kind": "text",
+      "title": "Latin Disarray: the kingdom from 1150 to 1185",
+      "by": "William of Tyre",
+      "url": "https://www.fordham.edu/halsall/source/tyre-latindisarray.asp"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Damascus",
+    "date": "Autumn 1174",
+    "lat": 33.51,
+    "lon": 36.29,
+    "what": "Nur al-Din, lord of Syria, is dead and his heir is a boy. Saladin rides across the desert, and the city opens its gates.",
+    "army": "700 horsemen, by his own account",
+    "via": [
+     [
+      30.42,
+      31.56
+     ],
+     [
+      29.9,
+      32.6
+     ],
+     [
+      29.53,
+      35.0
+     ],
+     [
+      30.9,
+      36.2
+     ],
+     [
+      32.52,
+      36.48
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin",
+      "by": "Anne-Marie Eddé",
+      "url": "https://openlibrary.org/isbn/9780674055599"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Horns of Hama",
+    "date": "13 April 1175",
+    "lat": 35.2,
+    "lon": 36.7,
+    "what": "He beats the armies of Mosul and Aleppo, rivals from the family he once served. Most of Muslim Syria is now his.",
+    "kind": "battle",
+    "via": [
+     [
+      34.73,
+      36.71
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin: The Politics of the Holy War",
+      "by": "Malcolm Lyons and D. E. P. Jackson",
+      "url": "https://www.cambridge.org/9780521317399"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "The Horns of Hama, 1175",
+      "by": "History Remaster",
+      "url": "https://www.youtube.com/watch?v=NBYDpFh_qpk"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Montgisard",
+    "date": "25 November 1177",
+    "lat": 31.87,
+    "lon": 34.9,
+    "what": "He lets his army spread out to raid. Baldwin, the leper king, is 16 and catches him with a few hundred knights. Saladin barely gets away.",
+    "kind": "battle",
+    "army": "26,000 by William of Tyre's count, which is probably too high",
+    "via": [
+     [
+      33.51,
+      36.29
+     ],
+     [
+      30.9,
+      36.2
+     ],
+     [
+      29.53,
+      35.0
+     ],
+     [
+      30.04,
+      31.24
+     ],
+     [
+      31.13,
+      33.8
+     ],
+     [
+      31.66,
+      34.55
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Crusades",
+      "by": "Thomas Asbridge",
+      "url": "https://bookshop.org/book/9780060787295"
+     },
+     {
+      "kind": "text",
+      "title": "Latin Disarray: the kingdom from 1150 to 1185",
+      "by": "William of Tyre",
+      "url": "https://www.fordham.edu/halsall/source/tyre-latindisarray.asp"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin and Baldwin the leper king at Montgisard",
+      "by": "History Remaster",
+      "url": "https://www.youtube.com/watch?v=4-Ql6Hyuxhc"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Marj Ayyun",
+    "date": "June 1179",
+    "lat": 33.36,
+    "lon": 35.59,
+    "what": "From a hilltop he sees the enemy cavalry scattered after a raid, and breaks them. The Master of the Templars is among the prisoners.",
+    "kind": "battle",
+    "via": [
+     [
+      31.13,
+      33.8
+     ],
+     [
+      30.04,
+      31.24
+     ],
+     [
+      29.53,
+      35.0
+     ],
+     [
+      30.9,
+      36.2
+     ],
+     [
+      33.51,
+      36.29
+     ],
+     [
+      33.25,
+      35.69
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Crusades",
+      "by": "Thomas Asbridge",
+      "url": "https://bookshop.org/book/9780060787295"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Jacob's Ford",
+    "date": "August 1179",
+    "lat": 33.0,
+    "lon": 35.63,
+    "what": "The Templars are building a castle a day from Damascus. He mines the wall, takes it within a week and pulls it down.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Life and Legend of the Sultan Saladin",
+      "by": "Jonathan Phillips",
+      "url": "https://www.goodreads.com/book/show/40718323"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Jacob's Ford",
+      "by": "Real History",
+      "url": "https://www.youtube.com/watch?v=GWJ80TK5Is0"
+     }
+    ]
+   },
+   {
+    "name": "Aleppo",
+    "date": "June 1183",
+    "lat": 36.2,
+    "lon": 37.16,
+    "what": "After a campaign beyond the Euphrates and a failed siege of Mosul, Aleppo changes hands by a deal. He now rules from the Nile to the Tigris.",
+    "kind": "siege",
+    "via": [
+     [
+      33.51,
+      36.29
+     ],
+     [
+      35.13,
+      36.75
+     ],
+     [
+      37.16,
+      38.79
+     ],
+     [
+      36.32,
+      41.87
+     ],
+     [
+      36.34,
+      43.13
+     ],
+     [
+      37.91,
+      40.24
+     ],
+     [
+      37.16,
+      38.79
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin: The Politics of the Holy War",
+      "by": "Malcolm Lyons and D. E. P. Jackson",
+      "url": "https://www.cambridge.org/9780521317399"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Kerak",
+    "date": "November 1183",
+    "lat": 31.18,
+    "lon": 35.7,
+    "what": "From this castle Raynald of Châtillon attacks caravans and pilgrims. A royal wedding is going on inside, and the story goes that Saladin spares the couple's tower.",
+    "kind": "siege",
+    "via": [
+     [
+      35.13,
+      36.75
+     ],
+     [
+      33.51,
+      36.29
+     ],
+     [
+      32.3,
+      36.1
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Life and Legend of the Sultan Saladin",
+      "by": "Jonathan Phillips",
+      "url": "https://www.goodreads.com/book/show/40718323"
+     },
+     {
+      "kind": "text",
+      "title": "Latin Disarray: the kingdom from 1150 to 1185",
+      "by": "William of Tyre",
+      "url": "https://www.fordham.edu/halsall/source/tyre-latindisarray.asp"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Kerak, 1183",
+      "by": "Traces of History",
+      "url": "https://www.youtube.com/watch?v=Wzy3iNiDHso"
+     }
+    ]
+   },
+   {
+    "battle": "hattin",
+    "via": [
+     [
+      32.52,
+      36.48
+     ],
+     [
+      32.72,
+      35.72
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Crusades",
+      "by": "Thomas Asbridge",
+      "url": "https://bookshop.org/book/9780060787295"
+     },
+     {
+      "kind": "text",
+      "title": "The Battle of Hattin, 1187",
+      "by": "a chronicle of the time",
+      "url": "https://sourcebooks.web.fordham.edu/source/1187hattin.asp"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Hattin, 1187",
+      "by": "Real Crusades History",
+      "url": "https://www.youtube.com/watch?v=aDRvesmCfrg"
+     }
+    ]
+   },
+   {
+    "name": "Acre",
+    "date": "July 1187",
+    "lat": 32.92,
+    "lon": 35.07,
+    "what": "The main port of the kingdom surrenders within days. Dozens of towns and castles follow over the summer.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin and the Fall of the Kingdom of Jerusalem (free to read)",
+      "by": "Stanley Lane-Poole",
+      "url": "https://archive.org/details/bub_gb_M7pIVpjuyw0C"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Jerusalem",
+    "date": "September to October 1187",
+    "lat": 31.78,
+    "lon": 35.23,
+    "what": "He breaches the wall, then lets the people ransom themselves instead of killing them as the crusaders had done in 1099.",
+    "kind": "siege",
+    "via": [
+     [
+      33.27,
+      35.2
+     ],
+     [
+      33.89,
+      35.5
+     ],
+     [
+      32.92,
+      35.07
+     ],
+     [
+      32.05,
+      34.75
+     ],
+     [
+      31.66,
+      34.55
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin",
+      "by": "Anne-Marie Eddé",
+      "url": "https://openlibrary.org/isbn/9780674055599"
+     },
+     {
+      "kind": "text",
+      "title": "The capture of Jerusalem by Saladin",
+      "by": "a chronicle of the time",
+      "url": "https://sourcebooks.web.fordham.edu/source/1187saladin.asp"
+     },
+     {
+      "kind": "text",
+      "title": "Medieval accounts of the recovery of Jerusalem",
+      "by": "collected by Hadia Dajani-Shakeel",
+      "url": "https://sourcebooks.web.fordham.edu/med/salahdin.asp"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin and the siege of Jerusalem, 1187",
+      "by": "Bellum et Historia",
+      "url": "https://www.youtube.com/watch?v=TkG095GIGKM"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Tyre",
+    "date": "November 1187 to January 1188",
+    "lat": 33.27,
+    "lon": 35.2,
+    "what": "Conrad of Montferrat holds the one great port left. The siege fails, and the next crusade will land beside it.",
+    "kind": "siege",
+    "via": [
+     [
+      32.92,
+      35.07
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin: The Politics of the Holy War",
+      "by": "Malcolm Lyons and D. E. P. Jackson",
+      "url": "https://www.cambridge.org/9780521317399"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Sahyun castle",
+    "date": "July 1188",
+    "lat": 35.6,
+    "lon": 36.06,
+    "what": "He sweeps through the north and takes some of the strongest crusader castles in days. This one is now called the Citadel of Saladin.",
+    "kind": "siege",
+    "via": [
+     [
+      33.51,
+      36.29
+     ],
+     [
+      34.73,
+      36.71
+     ],
+     [
+      34.89,
+      35.88
+     ],
+     [
+      35.52,
+      35.78
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Life and Legend of the Sultan Saladin",
+      "by": "Jonathan Phillips",
+      "url": "https://www.goodreads.com/book/show/40718323"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Acre",
+    "date": "August 1189 to July 1191",
+    "lat": 32.92,
+    "lon": 35.07,
+    "what": "The crusaders besiege Acre and he besieges the crusaders, for almost two years. Richard and Philip of France arrive, and the city falls.",
+    "kind": "siege",
+    "via": [
+     [
+      34.73,
+      36.71
+     ],
+     [
+      33.51,
+      36.29
+     ],
+     [
+      32.9,
+      35.5
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Crusades",
+      "by": "Thomas Asbridge",
+      "url": "https://bookshop.org/book/9780060787295"
+     },
+     {
+      "kind": "text",
+      "title": "The siege and capture of Acre, 1191",
+      "by": "accounts of the time",
+      "url": "https://sourcebooks.web.fordham.edu/source/1191acre.asp"
+     },
+     {
+      "kind": "text",
+      "title": "The killing of the hostages at Acre",
+      "by": "accounts of the time",
+      "url": "https://sourcebooks.web.fordham.edu/source/1191hostages.asp"
+     },
+     {
+      "kind": "video",
+      "title": "The Third Crusade, from Hattin to Jaffa",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=jCyCSgsFXKQ"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Arsuf",
+    "date": "7 September 1191",
+    "lat": 32.21,
+    "lon": 34.82,
+    "what": "His archers harass Richard's column for days along the coast. When the knights finally charge, his army breaks, but it survives.",
+    "kind": "battle",
+    "via": [
+     [
+      32.72,
+      35.1
+     ],
+     [
+      32.45,
+      34.98
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Richard the Lion Heart (free to read)",
+      "by": "Kate Norgate",
+      "url": "https://gutenberg.org/files/71283/71283-h/71283-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Arsuf, 1191",
+      "by": "Real Crusades History",
+      "url": "https://www.youtube.com/watch?v=PCT0cG3mhB8"
+     },
+     {
+      "kind": "video",
+      "title": "The Third Crusade, from Hattin to Jaffa",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=jCyCSgsFXKQ"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Jaffa",
+    "date": "July to August 1192",
+    "lat": 32.05,
+    "lon": 34.75,
+    "what": "He takes the town, but Richard wades ashore and drives him out. Both are worn down, and a truce leaves Jerusalem in his hands.",
+    "kind": "battle",
+    "via": [
+     [
+      31.9,
+      34.95
+     ],
+     [
+      31.66,
+      34.55
+     ],
+     [
+      31.78,
+      35.23
+     ],
+     [
+      31.9,
+      34.95
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Richard the Lion Heart (free to read)",
+      "by": "Kate Norgate",
+      "url": "https://gutenberg.org/files/71283/71283-h/71283-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "Richard the Lionheart makes peace with Saladin, 1192",
+      "by": "a crusader chronicle",
+      "url": "https://sourcebooks.web.fordham.edu/source/1192peace.asp"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "video",
+      "title": "Their final battle: Jaffa, 1192",
+      "by": "Real Crusades History",
+      "url": "https://www.youtube.com/watch?v=mh-E2ZSXhVc"
+     }
+    ]
+   },
+   {
+    "name": "Damascus",
+    "date": "4 March 1193",
+    "lat": 33.51,
+    "lon": 36.29,
+    "what": "He dies of a fever at about 55. He had given so much away that there is not enough money for his funeral.",
+    "via": [
+     [
+      31.78,
+      35.23
+     ],
+     [
+      32.22,
+      35.26
+     ],
+     [
+      33.2,
+      35.5
+     ],
+     [
+      33.89,
+      35.5
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Saladin",
+      "by": "Anne-Marie Eddé",
+      "url": "https://openlibrary.org/isbn/9780674055599"
+     },
+     {
+      "kind": "text",
+      "title": "The Life of Saladin",
+      "by": "Baha ad-Din, who served him",
+      "url": "https://archive.org/details/learnislampdfenglishbookthelifeofsaladinbybehaeddinabualmehasan"
+     },
+     {
+      "kind": "text",
+      "title": "On his character",
+      "by": "Baha ad-Din",
+      "url": "https://colorado.pressbooks.pub/warandsocietysourcebook/chapter/the-life-of-saladin/"
+     },
+     {
+      "kind": "video",
+      "title": "Saladin, conqueror of Jerusalem",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genghis",
+  "name": "Genghis Khan's conquests",
+  "leader": "Genghis Khan",
+  "start": 1206,
+  "end": 1227,
+  "about": "Temujin unites the peoples of the steppe, breaks into northern China, and crosses Asia to destroy the empire of Khwarazm.",
+  "note": "The stops come from the Secret History of the Mongols, Juvaini and modern histories. Distances are huge and the records thin, so the line is a likely path, not a recorded one. Dashed stretches are the least certain. Army sizes are modern estimates that differ widely.",
+  "sources": [
+   [
+    "Genghis Khan",
+    "https://en.wikipedia.org/wiki/Genghis_Khan"
+   ],
+   [
+    "Conquest of Western Xia",
+    "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia"
+   ],
+   [
+    "Conquest of the Jin",
+    "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty"
+   ],
+   [
+    "Invasion of Khwarazm",
+    "https://en.wikipedia.org/wiki/Mongol_invasion_of_the_Khwarazmian_Empire"
+   ],
+   [
+    "Battle of the Indus",
+    "https://en.wikipedia.org/wiki/Battle_of_the_Indus"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "The great assembly",
+    "date": "1206",
+    "lat": 48.9,
+    "lon": 110.2,
+    "what": "At the source of the Onon the steppe peoples name Temujin Genghis Khan. He sorts them into units of a thousand under men he trusts.",
+    "place": "Near the head of the Onon river, in today's Mongolia. The exact spot is not known.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan and the Making of the Modern World",
+      "by": "Jack Weatherford",
+      "url": "https://www.penguinrandomhouse.com/books/187628/genghis-khan-and-the-making-of-the-modern-world-by-jack-weatherford/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 202",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "Genghis Khan, 1206",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=294s",
+      "from": "4:54"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Zhongxing",
+    "date": "1209 to 1210",
+    "lat": 38.47,
+    "lon": 106.27,
+    "what": "His first war against a walled state. He tries to flood the Western Xia capital, the dike bursts over his own camp, and the emperor submits anyway.",
+    "kind": "siege",
+    "via": [
+     [
+      47.2,
+      107.5
+     ],
+     [
+      43.8,
+      106.8
+     ],
+     [
+      41.1,
+      107.6
+     ],
+     [
+      40.3,
+      106.8
+     ]
+    ],
+    "place": "Today's Yinchuan.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 249",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "The war with Western Xia",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=313s",
+      "from": "5:13"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Yehuling",
+    "date": "Autumn 1211",
+    "lat": 41.1,
+    "lon": 114.7,
+    "what": "He beats the main army of the Jin dynasty in the passes north of Beijing. For years afterwards the bones are said to lie in the grass.",
+    "kind": "battle",
+    "army": "about 90,000",
+    "via": [
+     [
+      41.1,
+      107.6
+     ],
+     [
+      43.8,
+      107.0
+     ],
+     [
+      47.2,
+      109.0
+     ],
+     [
+      45.2,
+      112.3
+     ],
+     [
+      42.6,
+      113.8
+     ]
+    ],
+    "place": "The pass lies near today's Zhangjiakou.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Mongol Empire",
+      "by": "Timothy May",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474417402/html"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 247",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "How the Mongols beat the Jin at Yehuling",
+      "by": "Warrior and History",
+      "url": "https://www.youtube.com/watch?v=yJ3geMQoC_Q"
+     },
+     {
+      "kind": "video",
+      "title": "Yehuling",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=436s",
+      "from": "7:16"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Zhongdu",
+    "date": "1214 to 1215",
+    "lat": 39.9,
+    "lon": 116.36,
+    "what": "He shuts in the Jin capital, takes a princess and tribute, and leaves. When the court flees south he sends his generals back, and Beijing falls.",
+    "kind": "siege",
+    "via": [
+     [
+      40.29,
+      116.07
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, sections 248 to 253",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Beijing",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=583s",
+      "from": "9:43"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Otrar",
+    "date": "Autumn 1219 to early 1220",
+    "lat": 42.85,
+    "lon": 68.3,
+    "what": "The governor here had killed his merchants as spies, and the shah killed his envoy. He crosses Asia to answer it.",
+    "kind": "siege",
+    "army": "perhaps 75,000 to 130,000 in all",
+    "via": [
+     [
+      42.6,
+      115.4
+     ],
+     [
+      47.2,
+      109.0
+     ],
+     [
+      47.2,
+      102.8
+     ],
+     [
+      47.5,
+      91.0
+     ],
+     [
+      47.6,
+      84.8
+     ],
+     [
+      44.2,
+      80.4
+     ],
+     [
+      43.2,
+      76.5
+     ],
+     [
+      42.9,
+      71.4
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Mongols and the Islamic World",
+      "by": "Peter Jackson",
+      "url": "https://search.worldcat.org/oclc/981500952"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 254",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "Otrar",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=805s",
+      "from": "13:25"
+     }
+    ]
+   },
+   {
+    "name": "Bukhara",
+    "date": "February 1220",
+    "lat": 39.77,
+    "lon": 64.42,
+    "what": "He leads a column through the Kyzylkum desert and appears far behind the shah's lines. The city falls in days and burns.",
+    "kind": "siege",
+    "army": "about 50,000 with him and his son Tolui",
+    "via": [
+     [
+      42.0,
+      67.6
+     ],
+     [
+      40.56,
+      65.69
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan and the Making of the Modern World",
+      "by": "Jack Weatherford",
+      "url": "https://www.penguinrandomhouse.com/books/187628/genghis-khan-and-the-making-of-the-modern-world-by-jack-weatherford/"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "video",
+      "title": "Bukhara",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=853s",
+      "from": "14:13"
+     }
+    ]
+   },
+   {
+    "name": "Samarkand",
+    "date": "March 1220",
+    "lat": 39.67,
+    "lon": 66.97,
+    "what": "The richest city of Khwarazm surrenders after about five days. Shah Muhammad runs for the Caspian Sea, where he dies.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "text",
+      "title": "Account of a Journey to the West, 1219 to 1224",
+      "by": "Yelü Chucai",
+      "url": "https://depts.washington.edu/silkroad/texts/si_yu_lu.html"
+     },
+     {
+      "kind": "video",
+      "title": "Samarkand",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=870s",
+      "from": "14:30"
+     }
+    ]
+   },
+   {
+    "name": "Balkh",
+    "date": "Early 1221",
+    "lat": 36.76,
+    "lon": 66.9,
+    "what": "He crosses the Oxus, while his sons take Urgench and Tolui ruins Merv and Nishapur. Persian writers say Balkh was wiped out too.",
+    "kind": "siege",
+    "via": [
+     [
+      38.86,
+      65.8
+     ],
+     [
+      37.22,
+      67.28
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Mongols and the Islamic World",
+      "by": "Peter Jackson",
+      "url": "https://search.worldcat.org/oclc/981500952"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "video",
+      "title": "The war in Khorasan",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=993s",
+      "from": "16:33"
+     }
+    ]
+   },
+   {
+    "name": "Bamiyan",
+    "date": "1221",
+    "lat": 34.83,
+    "lon": 67.83,
+    "what": "His favourite grandson is killed by an arrow here. In revenge nothing in the valley is left alive.",
+    "kind": "siege",
+    "via": [
+     [
+      36.0,
+      67.9
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "video",
+      "title": "The battles of Parwan and the Indus",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=WjS1FbHLIxM"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Indus",
+    "date": "24 November 1221",
+    "lat": 33.77,
+    "lon": 72.18,
+    "what": "Prince Jalal al-Din has beaten a Mongol army at Parwan. Genghis traps him against the river, and the prince escapes by leaping his horse into it.",
+    "kind": "battle",
+    "army": "at least 50,000",
+    "via": [
+     [
+      35.1,
+      69.2
+     ],
+     [
+      33.55,
+      68.42
+     ],
+     [
+      33.6,
+      70.6
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Mongol Empire",
+      "by": "Timothy May",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474417402/html"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 257",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "The battles of Parwan and the Indus",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=WjS1FbHLIxM"
+     }
+    ]
+   },
+   {
+    "name": "The monk's visit",
+    "date": "Spring 1222",
+    "lat": 35.3,
+    "lon": 69.0,
+    "what": "Qiu Chuji, a Daoist master over 70, has crossed Asia at his call. Asked for a potion of long life, he says there is none.",
+    "via": [
+     [
+      33.6,
+      70.6
+     ],
+     [
+      34.4,
+      69.6
+     ]
+    ],
+    "place": "At a camp in the Hindu Kush. The spot on the map is approximate.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan and the Making of the Modern World",
+      "by": "Jack Weatherford",
+      "url": "https://www.penguinrandomhouse.com/books/187628/genghis-khan-and-the-making-of-the-modern-world-by-jack-weatherford/"
+     },
+     {
+      "kind": "text",
+      "title": "The Travels of Ch'ang Ch'un to the West, 1220 to 1223",
+      "by": "Li Zhichang",
+      "url": "https://depts.washington.edu/silkroad/texts/changchun.html"
+     },
+     {
+      "kind": "text",
+      "title": "Account of a Journey to the West, 1219 to 1224",
+      "by": "Yelü Chucai",
+      "url": "https://depts.washington.edu/silkroad/texts/si_yu_lu.html"
+     },
+     {
+      "kind": "video",
+      "title": "The Mongols, from Genghis to Kublai",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4"
+     }
+    ]
+   },
+   {
+    "name": "Home to the Tuul",
+    "date": "1225",
+    "lat": 47.9,
+    "lon": 106.9,
+    "what": "After six years away he is back in Mongolia. The Western Xia had refused to send troops for the war, and he has not forgotten.",
+    "via": [
+     [
+      36.76,
+      66.9
+     ],
+     [
+      39.67,
+      66.97
+     ],
+     [
+      42.9,
+      71.4
+     ],
+     [
+      44.2,
+      80.4
+     ],
+     [
+      47.6,
+      84.8
+     ],
+     [
+      47.5,
+      91.0
+     ],
+     [
+      47.2,
+      102.8
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan and the Making of the Modern World",
+      "by": "Jack Weatherford",
+      "url": "https://www.penguinrandomhouse.com/books/187628/genghis-khan-and-the-making-of-the-modern-world-by-jack-weatherford/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, sections 264 to 265",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "Punishing Western Xia",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=1691s",
+      "from": "28:11"
+     }
+    ]
+   },
+   {
+    "name": "Khara-Khoto",
+    "date": "Early 1226",
+    "lat": 41.77,
+    "lon": 101.13,
+    "what": "He starts his last war through the Gobi and takes this desert fortress first. Its walls still stand.",
+    "kind": "siege",
+    "via": [
+     [
+      44.6,
+      104.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Mongol Empire",
+      "by": "Timothy May",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474417402/html"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, sections 265 to 266",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "Punishing Western Xia",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=1691s",
+      "from": "28:11"
+     }
+    ]
+   },
+   {
+    "name": "Lingwu and the Yellow River",
+    "date": "November to December 1226",
+    "lat": 38.1,
+    "lon": 106.34,
+    "what": "City after city falls. He destroys the relief army of the Western Xia by the frozen Yellow River and closes in on their capital.",
+    "kind": "battle",
+    "via": [
+     [
+      39.74,
+      98.5
+     ],
+     [
+      38.93,
+      100.45
+     ],
+     [
+      37.93,
+      102.64
+     ],
+     [
+      37.5,
+      105.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 267",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "The death of Chinggis Khan",
+      "by": "The Jackmeister: Mongol History",
+      "url": "https://www.youtube.com/watch?v=hzhY3accFZM"
+     }
+    ]
+   },
+   {
+    "name": "The death of Genghis Khan",
+    "date": "August 1227",
+    "lat": 35.65,
+    "lon": 106.2,
+    "what": "He dies in camp near the Liupan mountains, of illness or a fall. It is kept secret until the Western Xia capital has surrendered.",
+    "via": [
+     [
+      37.0,
+      106.2
+     ]
+    ],
+    "place": "Sources disagree about the place, the cause and the day.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan and the Making of the Modern World",
+      "by": "Jack Weatherford",
+      "url": "https://www.penguinrandomhouse.com/books/187628/genghis-khan-and-the-making-of-the-modern-world-by-jack-weatherford/"
+     },
+     {
+      "kind": "text",
+      "title": "The Secret History of the Mongols, section 268",
+      "by": "translated by Igor de Rachewiltz",
+      "url": "https://cedar.wwu.edu/cedarbooks/4"
+     },
+     {
+      "kind": "video",
+      "title": "The death of Chinggis Khan",
+      "by": "The Jackmeister: Mongol History",
+      "url": "https://www.youtube.com/watch?v=hzhY3accFZM"
+     }
+    ]
+   },
+   {
+    "name": "Burkhan Khaldun",
+    "date": "1227",
+    "lat": 48.75,
+    "lon": 109.0,
+    "what": "He is carried home and buried in secret on or near the mountain he held sacred. The grave has never been found.",
+    "via": [
+     [
+      38.6,
+      106.0
+     ],
+     [
+      41.1,
+      107.6
+     ],
+     [
+      44.0,
+      107.5
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Genghis Khan: His Conquests, His Empire, His Legacy",
+      "by": "Frank McLynn",
+      "url": "https://www.hachettebookgroup.com/titles/frank-mclynn/genghis-khan/9780306825170/"
+     },
+     {
+      "kind": "book",
+      "title": "The Mongol Empire",
+      "by": "Timothy May",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781474417402/html"
+     },
+     {
+      "kind": "text",
+      "title": "The History of the World Conqueror, volume 1",
+      "by": "Juvaini",
+      "url": "https://archive.org/details/historyoftheworl011691mbp"
+     },
+     {
+      "kind": "video",
+      "title": "The death of Chinggis Khan",
+      "by": "The Jackmeister: Mongol History",
+      "url": "https://www.youtube.com/watch?v=hzhY3accFZM"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "napoleon",
+  "name": "Napoleon's campaigns",
+  "leader": "Napoleon",
+  "start": 1793,
+  "end": 1815,
+  "war": [
+   "coalition-1",
+   "coalition-3",
+   "coalition-6",
+   "hundred-days"
+  ],
+  "about": "From an artillery captain at Toulon to the master of Europe, then Moscow, Leipzig, exile and one last throw at Waterloo.",
+  "note": "The line links the campaigns he led in person and leaves out most of his time in Paris. It is a likely path, not a recorded one. Army sizes are rounded and historians differ on many of them.",
+  "sources": [
+   [
+    "Napoleon",
+    "https://en.wikipedia.org/wiki/Napoleon"
+   ],
+   [
+    "Italian campaign of 1796 to 1797",
+    "https://en.wikipedia.org/wiki/Italian_campaign_of_1796–1797"
+   ],
+   [
+    "French invasion of Egypt and Syria",
+    "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria"
+   ],
+   [
+    "French invasion of Russia",
+    "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Siege of Toulon",
+    "date": "December 1793",
+    "lat": 43.12,
+    "lon": 5.93,
+    "what": "A 24-year-old gunner sees which fort commands the harbour. Once it is taken the British fleet has to leave, and he is made a general.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapter 2",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Montenotte",
+    "date": "12 April 1796",
+    "lat": 44.44,
+    "lon": 8.3,
+    "what": "His first battle as commander of an army, hungry and in rags. In just over two weeks he has split his enemies and knocked Piedmont out of the war.",
+    "kind": "battle",
+    "via": [
+     [
+      43.7,
+      7.27
+     ],
+     [
+      44.05,
+      8.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1796",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Lodi",
+    "date": "10 May 1796",
+    "lat": 45.31,
+    "lon": 9.5,
+    "what": "His men storm a long bridge under cannon fire. He later said it was here that he first believed he could do great things.",
+    "kind": "battle",
+    "via": [
+     [
+      44.65,
+      7.86
+     ],
+     [
+      44.9,
+      8.6
+     ],
+     [
+      45.05,
+      9.7
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1796",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Arcole",
+    "date": "15 to 17 November 1796",
+    "lat": 45.36,
+    "lon": 11.28,
+    "what": "Three days of fighting along causeways through the marsh. He takes up a flag himself, falls into a ditch, and still wins.",
+    "kind": "battle",
+    "army": "about 18,000",
+    "via": [
+     [
+      45.46,
+      9.19
+     ],
+     [
+      45.39,
+      10.49
+     ],
+     [
+      45.77,
+      11.73
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1796",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Arcole",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=hmyq99G5bfg"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Rivoli",
+    "date": "14 to 15 January 1797",
+    "lat": 45.57,
+    "lon": 10.81,
+    "what": "Austria's fourth try to save Mantua is crushed on a plateau above the Adige. Italy is his.",
+    "kind": "battle",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1796 and 1797",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Rivoli",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=KakvuIRZGrY"
+     }
+    ]
+   },
+   {
+    "name": "The fleet sails from Toulon",
+    "date": "19 May 1798",
+    "lat": 43.12,
+    "lon": 5.93,
+    "what": "He marches almost to Vienna and makes his own peace with Austria. Then he sails with an army and some 160 scholars, bound for Egypt.",
+    "via": [
+     [
+      45.77,
+      11.73
+     ],
+     [
+      46.6,
+      13.8
+     ],
+     [
+      47.38,
+      15.09
+     ],
+     [
+      46.02,
+      13.16
+     ],
+     [
+      45.46,
+      9.19
+     ],
+     [
+      46.2,
+      6.15
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      45.76,
+      4.84
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 12 to 13",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Alexandria",
+    "date": "1 to 2 July 1798",
+    "lat": 31.2,
+    "lon": 29.9,
+    "what": "He takes Malta on the way, slips past Nelson and lands at night. A month later Nelson destroys his fleet, and the army is cut off.",
+    "kind": "siege",
+    "via": [
+     [
+      42.2,
+      9.9
+     ],
+     [
+      38.2,
+      11.4
+     ],
+     [
+      35.9,
+      14.51
+     ],
+     [
+      34.6,
+      24.0
+     ]
+    ],
+    "sea": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 13 to 14",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Battle of the Pyramids",
+    "date": "21 July 1798",
+    "lat": 30.08,
+    "lon": 31.18,
+    "what": "The Mamluk cavalry charges his infantry squares and is shot to pieces. Cairo opens to him.",
+    "kind": "battle",
+    "army": "about 25,000",
+    "via": [
+     [
+      30.75,
+      30.7
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 14 to 16",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of the Pyramids",
+      "by": "Battles N",
+      "url": "https://www.youtube.com/watch?v=toOHy0I48Bo"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Jaffa",
+    "date": "March 1799",
+    "lat": 32.05,
+    "lon": 34.75,
+    "what": "He storms the town and has thousands of prisoners shot. Plague begins to spread among his own men.",
+    "kind": "siege",
+    "army": "about 13,000",
+    "via": [
+     [
+      30.42,
+      31.56
+     ],
+     [
+      31.13,
+      33.8
+     ],
+     [
+      31.5,
+      34.46
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapter 18",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Acre",
+    "date": "March to May 1799",
+    "lat": 32.92,
+    "lon": 35.07,
+    "what": "Ottoman troops and British sailors hold the walls for two months. He gives up and marches back to Egypt.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 18 to 19",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Acre, 1799",
+      "by": "Britain's History",
+      "url": "https://www.youtube.com/watch?v=5r-5ZMd_7J0"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Abukir",
+    "date": "25 July 1799",
+    "lat": 31.32,
+    "lon": 30.06,
+    "what": "He throws an Ottoman landing force into the sea. A month later he leaves the army behind and sails for France.",
+    "kind": "battle",
+    "via": [
+     [
+      31.5,
+      34.46
+     ],
+     [
+      31.13,
+      33.8
+     ],
+     [
+      30.04,
+      31.24
+     ],
+     [
+      30.75,
+      30.7
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon in Egypt",
+      "by": "Paul Strathern",
+      "url": "https://penguinrandomhouse.com/books/174517/napoleon-in-egypt-by-paul-strathern"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 19 to 21",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Back in France",
+    "date": "9 October 1799",
+    "lat": 43.43,
+    "lon": 6.74,
+    "what": "He lands at Saint-Raphaël to cheering crowds. Exactly a month later he takes power in a coup.",
+    "via": [
+     [
+      32.8,
+      22.5
+     ],
+     [
+      34.6,
+      12.6
+     ],
+     [
+      37.4,
+      11.0
+     ],
+     [
+      41.92,
+      8.73
+     ]
+    ],
+    "sea": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 22 to 26",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "The Great St Bernard Pass",
+    "date": "May 1800",
+    "lat": 45.87,
+    "lon": 7.17,
+    "what": "He takes an army over the Alps in the snow, with the guns dragged in hollow logs. The famous painting has a horse, but he rode a mule.",
+    "army": "about 40,000",
+    "via": [
+     [
+      45.76,
+      4.84
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      47.32,
+      5.04
+     ],
+     [
+      46.2,
+      6.15
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1800",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Marengo",
+    "date": "14 June 1800",
+    "lat": 44.88,
+    "lon": 8.68,
+    "what": "By the afternoon he has lost the battle. Then Desaix arrives, attacks and is killed, and it becomes a victory.",
+    "kind": "battle",
+    "army": "about 24,000 at the start",
+    "via": [
+     [
+      45.47,
+      7.88
+     ],
+     [
+      45.46,
+      9.19
+     ],
+     [
+      45.07,
+      9.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 1, chapters 30 to 35",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon's rise to power, from Toulon to Marengo",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
+     }
+    ]
+   },
+   {
+    "name": "Ulm",
+    "date": "October 1805",
+    "lat": 48.4,
+    "lon": 9.99,
+    "what": "Now emperor, he swings the Grande Armée from the Channel coast to the Danube and surrounds an Austrian army almost without a battle.",
+    "kind": "siege",
+    "army": "about 200,000 in all",
+    "via": [
+     [
+      45.46,
+      9.19
+     ],
+     [
+      46.2,
+      6.15
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      50.72,
+      1.6
+     ],
+     [
+      49.25,
+      4.03
+     ],
+     [
+      48.58,
+      7.75
+     ],
+     [
+      48.72,
+      10.78
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs, chapter 6",
+      "by": "General Rapp, his aide",
+      "url": "https://gutenberg.org/files/55153/old/55153-h/55153-h.htm#CHAPTER_VI"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleonic Wars, 1805 to 1814",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=E9VfahNloQA"
+     }
+    ]
+   },
+   {
+    "battle": "austerlitz",
+    "via": [
+     [
+      48.14,
+      11.58
+     ],
+     [
+      48.21,
+      16.37
+     ],
+     [
+      49.2,
+      16.61
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs, chapter 9",
+      "by": "General Rapp, his aide",
+      "url": "https://gutenberg.org/files/55153/old/55153-h/55153-h.htm#CHAPTER_IX"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1805",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Austerlitz 1805",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=bhQe2cjr5XQ"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Jena",
+    "date": "14 October 1806",
+    "lat": 50.93,
+    "lon": 11.59,
+    "what": "He beats part of the Prussian army here while Davout, badly outnumbered, beats the rest at Auerstedt. Berlin falls within two weeks.",
+    "kind": "battle",
+    "army": "about 180,000 entered Prussia",
+    "via": [
+     [
+      48.21,
+      16.37
+     ],
+     [
+      48.14,
+      11.58
+     ],
+     [
+      48.58,
+      7.75
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      49.9,
+      10.9
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs, chapter 11",
+      "by": "General Rapp, his aide",
+      "url": "https://gutenberg.org/files/55153/old/55153-h/55153-h.htm#CHAPTER_XI"
+     },
+     {
+      "kind": "video",
+      "title": "Jena 1806",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=odPUHTJO8to"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Eylau",
+    "date": "7 to 8 February 1807",
+    "lat": 54.38,
+    "lon": 20.64,
+    "what": "He fights the Russians in a snowstorm. Tens of thousands fall in two days and nobody wins.",
+    "kind": "battle",
+    "via": [
+     [
+      52.52,
+      13.4
+     ],
+     [
+      52.41,
+      16.93
+     ],
+     [
+      52.23,
+      21.01
+     ],
+     [
+      53.5,
+      20.6
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1807",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleonic Wars, 1805 to 1814",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=E9VfahNloQA"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Friedland",
+    "date": "14 June 1807",
+    "lat": 54.45,
+    "lon": 21.02,
+    "what": "The Russians cross the river to attack and get trapped against it. He meets the tsar on a raft at Tilsit and makes peace.",
+    "kind": "battle",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1807",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Friedland 1807",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=cTy2Ghbt3Vs"
+     }
+    ]
+   },
+   {
+    "name": "Madrid",
+    "date": "4 December 1808",
+    "lat": 40.42,
+    "lon": -3.7,
+    "what": "Spain has risen against his brother. He comes himself, forces the pass at Somosierra and takes the capital, but the war drags on for years.",
+    "kind": "siege",
+    "army": "about 240,000 in Spain",
+    "via": [
+     [
+      55.08,
+      21.89
+     ],
+     [
+      51.05,
+      13.74
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      44.84,
+      -0.58
+     ],
+     [
+      43.49,
+      -1.47
+     ],
+     [
+      42.34,
+      -3.7
+     ],
+     [
+      41.13,
+      -3.58
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Letters to Josephine, letters of 1808",
+      "by": "Napoleon",
+      "url": "https://gutenberg.org/cache/epub/37499/pg37499-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Spain 1808",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=_SMXT6dTwEo"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Wagram",
+    "date": "5 to 6 July 1809",
+    "lat": 48.3,
+    "lon": 16.56,
+    "what": "Austria tries again and first throws him back over the Danube at Aspern. Six weeks later he crosses at night and wins a costly victory.",
+    "kind": "battle",
+    "via": [
+     [
+      42.34,
+      -3.7
+     ],
+     [
+      43.49,
+      -1.47
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      48.58,
+      7.75
+     ],
+     [
+      48.72,
+      10.78
+     ],
+     [
+      48.84,
+      12.18
+     ],
+     [
+      48.21,
+      16.37
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs, chapter 18",
+      "by": "General Rapp, his aide",
+      "url": "https://gutenberg.org/files/55153/old/55153-h/55153-h.htm#CHAPTER_XVIII"
+     },
+     {
+      "kind": "video",
+      "title": "Wagram 1809",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=sm9CJCcJrEc"
+     },
+     {
+      "kind": "video",
+      "title": "Aspern-Essling 1809",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=2qMYCpyy1LU"
+     }
+    ]
+   },
+   {
+    "name": "Across the Niemen",
+    "date": "24 June 1812",
+    "lat": 54.9,
+    "lon": 23.9,
+    "what": "The largest army Europe has seen crosses into Russia. The Russians fall back and burn what they leave.",
+    "army": "about 450,000 at the front",
+    "via": [
+     [
+      48.21,
+      16.37
+     ],
+     [
+      48.14,
+      11.58
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      51.05,
+      13.74
+     ],
+     [
+      53.01,
+      18.6
+     ],
+     [
+      54.71,
+      20.5
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Moscow 1812: Napoleon's Fatal March",
+      "by": "Adam Zamoyski",
+      "url": "https://www.publishersweekly.com/9780061075582"
+     },
+     {
+      "kind": "text",
+      "title": "History of the Expedition to Russia, book 4, chapter 2",
+      "by": "Philippe de Ségur, who was there",
+      "url": "https://www.gutenberg.org/cache/epub/18113/pg18113-images.html#CHAP_IIc"
+     },
+     {
+      "kind": "video",
+      "title": "Russia 1812: Napoleon invades",
+      "by": "Epic History, free on Tubi",
+      "url": "https://tubitv.com/tv-shows/200094905/s01-e09-russia-1812-napoleon-invades"
+     }
+    ]
+   },
+   {
+    "name": "Battle of Borodino",
+    "date": "7 September 1812",
+    "lat": 55.52,
+    "lon": 35.82,
+    "what": "The bloodiest day of his wars, with some 70,000 killed or wounded. He holds back his Guard, and the Russian army gets away.",
+    "kind": "battle",
+    "via": [
+     [
+      54.69,
+      25.28
+     ],
+     [
+      55.19,
+      30.2
+     ],
+     [
+      54.78,
+      32.05
+     ],
+     [
+      55.21,
+      34.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Moscow 1812: Napoleon's Fatal March",
+      "by": "Adam Zamoyski",
+      "url": "https://www.publishersweekly.com/9780061075582"
+     },
+     {
+      "kind": "text",
+      "title": "History of the Expedition to Russia, book 7, chapters 6 to 12",
+      "by": "Philippe de Ségur, who was there",
+      "url": "https://www.gutenberg.org/cache/epub/18113/pg18113-images.html#CHAPTER_VIf"
+     },
+     {
+      "kind": "video",
+      "title": "Borodino 1812",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=mGAPEckPXzs"
+     }
+    ]
+   },
+   {
+    "name": "Moscow",
+    "date": "14 September to 19 October 1812",
+    "lat": 55.75,
+    "lon": 37.62,
+    "what": "The city is empty and then it burns. He waits five weeks for a peace offer that never comes, and leaves too late.",
+    "army": "about 100,000",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Moscow 1812: Napoleon's Fatal March",
+      "by": "Adam Zamoyski",
+      "url": "https://www.publishersweekly.com/9780061075582"
+     },
+     {
+      "kind": "text",
+      "title": "History of the Expedition to Russia, book 8, chapters 4 to 7",
+      "by": "Philippe de Ségur, who was there",
+      "url": "https://www.gutenberg.org/cache/epub/18113/pg18113-images.html#CHAP_IVg"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs, chapter 31",
+      "by": "General Rapp, his aide",
+      "url": "https://gutenberg.org/files/55153/old/55153-h/55153-h.htm#CHAPTER_XXXI"
+     },
+     {
+      "kind": "video",
+      "title": "Retreat from Moscow 1812",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=lNReCCShKJQ"
+     }
+    ]
+   },
+   {
+    "name": "The Berezina",
+    "date": "26 to 29 November 1812",
+    "lat": 54.32,
+    "lon": 28.35,
+    "what": "Dutch bridge-builders stand in the icy water to get the army across under fire. Thousands of stragglers are left behind.",
+    "kind": "battle",
+    "army": "about 49,000, and some 40,000 stragglers",
+    "via": [
+     [
+      55.01,
+      36.46
+     ],
+     [
+      55.21,
+      34.3
+     ],
+     [
+      54.78,
+      32.05
+     ],
+     [
+      54.56,
+      31.43
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Moscow 1812: Napoleon's Fatal March",
+      "by": "Adam Zamoyski",
+      "url": "https://www.publishersweekly.com/9780061075582"
+     },
+     {
+      "kind": "text",
+      "title": "History of the Expedition to Russia, book 11, chapters 4 to 9",
+      "by": "Philippe de Ségur, who was there",
+      "url": "https://www.gutenberg.org/cache/epub/18113/pg18113-images.html#CHAP_IVk"
+     },
+     {
+      "kind": "video",
+      "title": "Retreat from Moscow 1812",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=lNReCCShKJQ"
+     }
+    ]
+   },
+   {
+    "battle": "leipzig",
+    "via": [
+     [
+      54.69,
+      25.28
+     ],
+     [
+      52.23,
+      21.01
+     ],
+     [
+      51.05,
+      13.74
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      51.25,
+      12.14
+     ],
+     [
+      51.18,
+      14.43
+     ],
+     [
+      51.05,
+      13.74
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 3, chapters 28 to 32",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Leipzig 1813",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=P9hDA0u6FO0"
+     }
+    ]
+   },
+   {
+    "name": "The Six Days",
+    "date": "February 1814",
+    "lat": 48.87,
+    "lon": 3.54,
+    "what": "With a small army of boys and veterans he wins four battles in under a week around Montmirail. It is not enough.",
+    "kind": "battle",
+    "army": "about 70,000 to defend all of France",
+    "via": [
+     [
+      50.13,
+      8.93
+     ],
+     [
+      50.0,
+      8.27
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      48.39,
+      4.53
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 3, chapters 32 to 33",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon Endgame: France 1814",
+      "by": "Epic History, free on Tubi",
+      "url": "https://tubitv.com/tv-shows/200094903/s01-e15-napoleon-endgame-france-1814"
+     }
+    ]
+   },
+   {
+    "name": "Fontainebleau",
+    "date": "April 1814",
+    "lat": 48.4,
+    "lon": 2.7,
+    "what": "Paris has surrendered and his marshals will fight no more. He gives up the throne and says goodbye to the Old Guard.",
+    "via": [
+     [
+      49.56,
+      3.62
+     ],
+     [
+      48.54,
+      4.14
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs of Napoleon, volume 3, chapters 34 to 36",
+      "by": "Bourrienne, his secretary",
+      "url": "https://www.gutenberg.org/files/3567/3567-h/3567-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Napoleon Endgame: France 1814",
+      "by": "Epic History, free on Tubi",
+      "url": "https://tubitv.com/tv-shows/200094903/s01-e15-napoleon-endgame-france-1814"
+     }
+    ]
+   },
+   {
+    "name": "Elba",
+    "date": "4 May 1814",
+    "lat": 42.81,
+    "lon": 10.32,
+    "what": "His enemies let him rule a small island. He builds roads, inspects the mines and reads the newspapers from France.",
+    "via": [
+     [
+      45.76,
+      4.84
+     ],
+     [
+      43.95,
+      4.81
+     ],
+     [
+      43.43,
+      6.74
+     ],
+     [
+      43.1,
+      8.6
+     ]
+    ],
+    "sea": [
+     3,
+     5
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Private Life of Napoleon in 1815, volume 1",
+      "by": "Fleury de Chaboulon, his secretary",
+      "url": "https://www.gutenberg.org/files/22345/22345-h/22345-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The Hundred Days",
+      "by": "Historia Orbis",
+      "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
+     }
+    ]
+   },
+   {
+    "name": "The landing at Golfe-Juan",
+    "date": "1 March 1815",
+    "lat": 43.57,
+    "lon": 7.07,
+    "what": "He slips off the island and lands near Antibes. The troops sent to stop him join him instead.",
+    "army": "about 1,000",
+    "via": [
+     [
+      43.3,
+      8.6
+     ]
+    ],
+    "sea": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Private Life of Napoleon in 1815, volume 1",
+      "by": "Fleury de Chaboulon, his secretary",
+      "url": "https://www.gutenberg.org/files/22345/22345-h/22345-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The Hundred Days",
+      "by": "Historia Orbis",
+      "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
+     }
+    ]
+   },
+   {
+    "name": "Paris",
+    "date": "20 March 1815",
+    "lat": 48.85,
+    "lon": 2.35,
+    "what": "He enters the Tuileries on the shoulders of a crowd, without a shot fired. The Hundred Days have begun.",
+    "via": [
+     [
+      44.09,
+      6.23
+     ],
+     [
+      45.19,
+      5.72
+     ],
+     [
+      45.76,
+      4.84
+     ],
+     [
+      47.8,
+      3.57
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Campaigns of Napoleon",
+      "by": "David Chandler",
+      "url": "https://www.simonandschuster.com/books/The-Campaigns-of-Napoleon/David-G-Chandler/9780025236608"
+     },
+     {
+      "kind": "text",
+      "title": "Private Life of Napoleon in 1815, volume 1",
+      "by": "Fleury de Chaboulon, his secretary",
+      "url": "https://www.gutenberg.org/files/22345/22345-h/22345-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The Hundred Days",
+      "by": "Historia Orbis",
+      "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
+     }
+    ]
+   },
+   {
+    "battle": "waterloo",
+    "army": "about 124,000 marched into Belgium, some of them away with Grouchy on the day",
+    "via": [
+     [
+      49.56,
+      3.62
+     ],
+     [
+      50.41,
+      4.44
+     ],
+     [
+      50.51,
+      4.58
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "Private Life of Napoleon in 1815, volume 2",
+      "by": "Fleury de Chaboulon, his secretary",
+      "url": "https://www.gutenberg.org/files/24718/24718-h/24718-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Waterloo 1815",
+      "by": "Epic History",
+      "url": "https://www.youtube.com/watch?v=nDZGL1xsqzs"
+     }
+    ]
+   },
+   {
+    "name": "Rochefort",
+    "date": "15 July 1815",
+    "lat": 46.01,
+    "lon": -1.17,
+    "what": "He gives himself up to a British ship. It ends on Saint Helena, a rock in the South Atlantic, where he dies on 5 May 1821.",
+    "via": [
+     [
+      49.56,
+      3.62
+     ],
+     [
+      48.85,
+      2.35
+     ],
+     [
+      46.32,
+      -0.46
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Napoleon: A Life",
+      "by": "Andrew Roberts",
+      "url": "https://www.penguinrandomhouse.com/books/307215/napoleon-by-andrew-roberts/"
+     },
+     {
+      "kind": "text",
+      "title": "The Surrender of Napoleon",
+      "by": "Captain Maitland of the Bellerophon",
+      "url": "https://www.gutenberg.org/files/28934/28934-h/28934-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The Hundred Days",
+      "by": "Historia Orbis",
+      "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
+     }
+    ]
+   }
+  ]
+ }
+]

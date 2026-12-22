@@ -1,0 +1,36 @@
+# dead 300 1000
+at 38.2647 23.1743
+bearing 185
+scale 0.8
+exag 2
+cover fields
+where Near Thespiae, Boeotia, central Greece :: A small plain between low ridges, south-west of Thebes. The Theban victory monument still stands on the field. :: The plain is known. The direction of the lines is a common modern view: Thebans to the north, Spartans to the south.
+city Thebes 38.320 23.317 Home of Epaminondas
+city Sparta 37.074 22.430 Unbeaten in open battle for generations
+place camp 300 -1500 Boeotian camp :: On the northern ridge. Position approximate.
+place camp -200 1700 Spartan camp :: On the southern ridge. Position approximate.
+phase 60 11:00 Two lines, one strange :: King Cleombrotus of Sparta has marched into Boeotia. The best troops always stand on the right, so his Spartans do too. Epaminondas puts his best men on his left, straight across from them, fifty shields deep. :: attested=The Theban column, about 50 deep, on the left. ; disputed=Whether this was a grand plan or a way round being outnumbered.
+phase 25 The horsemen clash :: The battle opens with cavalry. The Thebans are better riders. The Spartan horsemen are beaten and gallop back into their own infantry. :: disputed=The cavalry fight is told by Xenophon only.
+phase 30 The column hits the Spartans :: While the other Boeotians hang back at a slant, the Theban column drives into the Spartan right. Pelopidas runs ahead with the 300 men of the Sacred Band. :: attested=The deep column with the Sacred Band in front. ; disputed=The exact place of the Sacred Band.
+phase 35 Death of a king :: Cleombrotus falls, badly wounded. His men fight hard enough to carry him out. Then the weight of fifty ranks pushes the Spartans back, step by step, to their camp. :: attested=The king's death and the pushing back of the right wing.
+phase 40 The allies go home :: The allies of Sparta on the left have hardly fought. When they see the right give way, they leave. Some 400 of the 700 full Spartan citizens there are dead. Sparta never recovers. :: attested=Almost 1,000 Lacedaemonian dead, 400 of them full citizens (Xenophon).
+unit t_col a foot 4000 theban -480,0,0,100,100 Theban column :: The main weight of the army, about 50 ranks deep.
+. | . | !-400,560 @0.02-0.6 *0.978 | !-380,850 *0.9488 | -300,1250 *0.9415
+unit t_sb a foot 300 sacred-band -480,60,0,60,14 Sacred Band :: 300 picked men led by Pelopidas.
+. | . | !-400,600 @0-0.5 *0.9561 | !-380,890 *0.8829 | -300,1290 *0.8683
+unit t_ce a foot 1500 theban 0,-120,0,240,14 Boeotian centre :: Men of the smaller towns, held back on purpose.
+. | . | 100,60 | 120,420 *0.9927 | 100,800
+unit t_rt a foot 1500 theban 330,-260,0,240,14 Boeotian right :: Furthest back, so the enemy left had nobody to fight.
+. | . | 380,-120 | 400,100 | 380,500
+unit t_cv a horse 700 greek-rider -250,150,0,280,40 Boeotian cavalry :: Trained in years of war with their neighbours.
+. | !-200,480 *0.9854 | -650,500 | -700,750 *0.978 | -600,1300
+unit t_lt a light 800 light-greek 300,-420,0,400,40 Light troops :: Javelin men and camp servants.
+. | . | . | 350,-100 | 330,350
+unit s_sp b foot 2300 spartan -350,640,180,260,14 Spartans and Lacedaemonians :: 700 full citizens and their neighbours, twelve ranks deep, with the king.
+. | . | !. *0.9074 | !-330,800,180,250,20 *0.6759 | ~-250,1600 *0.6018
+unit s_al b foot 7700 hoplite 260,640,180,850,14 Allies of Sparta :: Men of the Peloponnese who had little wish to be there.
+. | . | . | 260,760 *0.9981 | ~150,1750 *0.9963
+unit s_cv b horse 1000 greek-rider -300,560,180,300,50 Spartan cavalry :: Weak and badly mounted.
+. | !~-330,700 *0.9537 | ~-850,1050 *0.9444 | ~-800,1500 | -500,1800
+unit s_pt b light 800 peltast 600,500,180,300,40 Peltasts :: They chased the Theban camp servants back into their own army.
+!400,-150 | 600,520 | . | 600,750 | ~300,1700

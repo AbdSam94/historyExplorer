@@ -1,0 +1,35 @@
+# dead 1200 6000
+at 46.7470 0.5250
+bearing 180
+scale 1.5
+exag 1.8
+cover woods
+river 45 -763,-3929 -610,-2076 -1170,-964 -966,890 -1373,2372 -2797,4226 River Vienne :: Drawn along today's course.
+where Between Tours and Poitiers, western France :: Wooded, rolling country between two rivers, the Clain and the Vienne. :: The field has never been found. This replay uses the area of Moussais-la-Bataille.
+city Tours 47.394 0.685 Its rich abbey of Saint Martin was the target
+city Poitiers 46.580 0.340 A church outside its walls had just been burned
+city Bordeaux 44.838 -0.579 Sacked by the raiders that summer
+place camp 200 2300 Umayyad camp :: Full of loot from the south.
+place hill 0 -500 Higher ground :: Charles chose it for his line.
+phase 120 08:00 Seven days of waiting :: Abd al-Rahman, governor of al-Andalus, has raided deep into France. Charles, the most powerful man among the Franks, blocks the road with his army on wooded high ground. For about a week neither side attacks. :: attested=The wait of about seven days with small fights. ; disputed=The year (732 or 733), the place and the size of both armies.
+phase 90 Horsemen uphill :: At last the Umayyad cavalry charges. The Franks stand on foot, shoulder to shoulder, with shields and axes. :: attested=The Frankish infantry in close order, and repeated cavalry charges.
+phase 90 Like a wall of ice :: Again and again the horsemen come back. Some break into the square, but it closes again. A chronicler of the time writes that the northerners stood as still as a wall. :: attested=The comparison with a wall is from the Chronicle of 754.
+phase 60 Trouble in the camp :: Word spreads that Franks are robbing the camp. Part of the cavalry turns back to save its loot. :: disputed=This is told by later Arab writers.
+phase 60 The governor falls :: Abd al-Rahman tries to stop his men and is killed. Darkness ends the fighting. :: attested=The death of Abd al-Rahman and the end at nightfall.
+phase 120 Empty tents :: At dawn the Franks form up again, but nobody comes. The tents are standing and the army has gone. :: attested=The empty camp in the morning. ; disputed=Whether this battle saved Christian Europe, as older books say, or ended a large raid.
+unit f_c a foot 9000 housecarl 0,-420,0,620,110 Austrasian Franks :: Charles's own veterans, who had fought with him for years.
+. | !. *0.9835 | !. *0.9615 | !. *0.9505 | !0,-360 *0.9394 | 0,-100
+unit f_l a foot 4500 fyrd 480,-440,0,340,100 Burgundians and Neustrians :: From the west and south of the Frankish lands.
+. | !. *0.9835 | !. *0.9615 | !. *0.9505 | !470,-380 *0.9394 | 450,-120
+unit f_r a foot 4500 viking -480,-440,0,340,100 Men from beyond the Rhine :: Alemanni, Bavarians, Thuringians and Frisians.
+. | !. *0.9835 | !. *0.9615 | !. *0.9505 | !-470,-380 *0.9394 | -450,-120
+unit f_o a horse 2000 norman-knight 1300,-650,0,300,80 Odo of Aquitaine :: Beaten at Bordeaux, he had asked his old rival Charles for help.
+. | . | 1400,300,10 | !500,1750,-40 @0.1-1 *0.945 | 1200,900,-20 | 700,900,0
+unit u_1 b horse 6000 saracen-rider -520,900,180,620,100 Berber cavalry :: Light horsemen from North Africa.
+-480,250 | !-420,-270 *0.9357 | !-420,-250 @0.4-1 *0.8714 | !-420,-150 *0.8393 | ~-350,900,0 *0.7643 | ~-300,3600 *0.7214
+unit u_2 b horse 6000 saracen-rider 520,900,180,620,100 Arab cavalry :: Among them Abd al-Rahman.
+480,250 | !420,-270 *0.9357 | !420,-250 @0.4-1 *0.8714 | ~350,1500,0 @0.2-1 *0.85 | !300,900,180 *0.6786 | ~250,3700,0 *0.6357
+unit u_3 b horse 4000 saracen-rider 0,1100,180,560,100 Second line :: Fresh horses for the later charges.
+0,450 | . | !0,-240 *0.9143 | !0,-150 *0.8714 | ~50,1000,0 *0.7643 | ~50,3500 *0.7214
+unit u_f b foot 8000 saracen 0,1900,180,900,90 Infantry and archers :: They guarded the camp.
+0,1500 | . | . | . | !100,1450 *0.925 | ~0,3900,0 *0.8714

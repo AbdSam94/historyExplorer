@@ -1,0 +1,39 @@
+# dead 5000 10000
+at 43.7560 12.9400
+bearing 265
+scale 1
+exag 1.6
+cover mediterranean
+where Marche, on the Adriatic side of Italy :: The valley of the Metaurus river, a day's march from the coast. :: The exact field is lost. This replay uses the north bank near Montemaggiore, one of several proposals.
+city Sena 43.715 13.218 Modern Senigallia, where the two consuls met
+city Rome 41.893 12.483 Capital of the Republic
+river 40 -1200,-2500 -1200,0 -1200,2500 River Metaurus :: Hasdrubal could not find a ford in the night.
+place hill 1200 500 The Gauls' hill :: Protected by a ravine. Position approximate.
+phase 120 05:00 Lost in the dark :: Hasdrubal, Hannibal's brother, has crossed the Alps with a new army. He hears two trumpet calls instead of one in the Roman camp and knows a second consul has come. He slips away at night, loses his guides and is caught against the river. :: attested=Nero's secret march and the two trumpets (Livy).
+phase 60 Tired men in line :: Hasdrubal has to fight. He puts his Spanish veterans on the right by the river, Ligurians in the middle behind ten elephants, and the Gauls on a steep hill on the left. :: attested=The order of the line (Polybius and Livy).
+phase 75 Hard fighting by the river :: The consul Livius leads the Roman left forward. The elephants break into the Roman lines, then run wild between both armies. :: attested=The charge of Livius and the elephants out of control.
+phase 45 Nero goes round :: On the Roman right, Nero cannot climb up to the Gauls. So he takes some of his men, marches behind the whole army and falls on the end of the Spanish line. :: attested=Nero's march behind the Roman line (Polybius and Livy).
+phase 45 The line rolls up :: Attacked from front, side and rear, the Spaniards and then the Ligurians go down. Six elephants are killed by their own drivers. :: attested=The collapse from the right. ; disputed=The dead: 10,000 in Polybius, 56,000 in Livy.
+phase 60 The last of Hasdrubal :: Hasdrubal sees that all is lost and rides into a Roman cohort to die. Nero throws his head into Hannibal's camp. That is how Hannibal learns that no help will come. :: attested=Hasdrubal's death (Livy).
+unit r_liv a foot 14000 legionary,legionaryMail -480,-1500,0,650,70 Roman left :: Two legions and allies under the consul Livius.
+. | -480,-420 | !-480,-60 *0.9192 | !-480,-40 *0.8708 | !-450,200 *0.8061 | -400,700
+unit r_por a foot 9000 legionary 180,-1500,0,560,60 Roman centre :: Under Porcius Licinius.
+. | 180,-420 | !180,-60 *0.9192 | !180,-40 *0.8708 | !150,200 *0.8223 | 100,700
+unit r_ner1 a foot 3000 legionary 850,-1500,0,360,40 Nero's men, left facing the hill :: They kept the Gauls busy.
+. | 850,-420 | !850,-150 *0.9838 | . | 900,150 | !1000,480 *0.9515
+unit r_ner2 a foot 3500 legionaryMail 850,-1580,0,360,40 Nero's flank march :: Picked men who had marched the length of Italy in a week.
+. | 850,-500 | 850,-260 | !-850,150,60,300,40 @0-0.9 *0.9677 | !-650,420,120 *0.9192 | -200,900,0
+unit r_cv a horse 4000 eques,allyRider -950,-1500,0,280,70 Roman cavalry :: By the river.
+. | -930,-420 | !-920,-20 *0.9677 | !-900,350 *0.9515 | !-600,650,100 *0.9354 | -200,1200,0
+unit c_sp b foot 9000 spaniard,libyan -480,1000,180,600,70 Spaniards and Africans :: Hasdrubal's veterans, on the right.
+. | -480,220 | !-480,20 *0.956 | !. *0.8679 | !-420,300 *0.5155 | *0.4715
+unit c_li b foot 7000 ligurian 180,1000,180,560,60 Ligurians :: Mountain men from the north-west of Italy.
+. | 180,220 | !180,20 *0.956 | !. *0.9119 | !~150,400 *0.6036 | ~0,1500 *0.5595
+unit c_ga b foot 9000 gaul,gaulPlaid 900,900,180,500,80 Gauls :: New allies. Livy says many lay drunk or asleep.
+. | 1050,420 | . | . | 1050,480 *0.956 | ~1100,1600 *0.8679
+unit c_el b elephant 10 elephant 150,900,180,400,20 Elephants :: Ten of them, in front of the centre.
+. | 150,120 | !150,-80 *0.9119 | !*0.6476 | *0.4715 | .
+unit c_cv b horse 3000 spanishRider,numidian -930,1050,180,260,60 Hasdrubal's cavalry :: Fewer than the Roman horsemen.
+. | -920,240 | !-920,100 *0.9119 | ~-850,1000 *0.7798 | ~-800,2000 *0.7357 | ~-700,3000
+unit c_hd b horse 200 celtRider 0,1200,180,80,30 Hasdrubal and his guard :: He rode wherever his men were giving way.
+. | 0,420 | . | . | !0,480 *0.6476 | !0,300 *0.1367

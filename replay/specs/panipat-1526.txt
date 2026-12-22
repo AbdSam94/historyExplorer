@@ -1,0 +1,45 @@
+at 29.3900 76.9900
+bearing 180
+scale 1
+exag 1.5
+cover fields
+level outline
+where Panipat, northern India :: Flat farmland beside the town of Panipat, about 90 km north of Delhi on the main road into India. :: The town is certain. The line of carts beside it is a reconstruction.
+city Delhi 28.656 77.241 Capital of the Sultanate, taken after the battle
+city Kabul 34.528 69.172 Babur's base
+place town 1500 -100 Panipat :: The town covered Babur's right.
+place camp 0 -1500 Babur's camp :: Position approximate.
+wall 4 -900,20 -420,0 Carts :: Part of a line of 700 carts tied together with ropes.
+wall 4 -270,0 220,0 Carts, centre :: Between the carts stood shelters for the men with matchlocks.
+wall 4 370,0 1050,20 Carts, right :: Gaps in the line let horsemen ride out.
+side a #2f7d4f
+side b #7a4a9a
+phase 90 06:00 A line of carts :: Babur has only about 12,000 men. He ties 700 carts together in front of them, with gaps for horsemen and shelters for gunners. The town guards one side, and a ditch filled with branches guards the other. :: attested=The carts, the gaps, the town and the ditch (from Babur's own memoirs, as retold by modern historians). ; approximate=Between 15 and 20 cannon.
+phase 60 Ibrahim attacks :: Sultan Ibrahim Lodi comes on fast with a huge army and hundreds of elephants. The front is too narrow for it. The men in front slow down and those behind push into them. :: attested=The narrow front and the crowding. ; disputed=The numbers. Up to 100,000 men and 1,000 elephants were reported.
+phase 60 Horsemen round the back :: Babur's flying parties ride round both ends and shoot arrows into the sides and rear of the crowd. :: attested=The flanking horse archers.
+phase 75 The guns :: From behind the carts cannon and matchlocks fire into the packed centre. The noise frightens the elephants, which turn and trample their own side. :: attested=The gunfire and the elephants' panic.
+phase 60 A new empire :: By noon it is over. Ibrahim lies dead among his men. Babur takes Delhi and Agra and founds the Mughal Empire. :: attested=Ibrahim's death. ; approximate=The 15,000 to 20,000 dead.
+unit m_c a foot 3000 mughal 0,-60,0,900,50 Matchlock men and foot soldiers :: Behind the carts, with rests for their guns.
+. | !. | !. | !. *0.99 | 0,250
+unit m_g a gun 18 cannon 0,-25,0,1000,20 Guns :: Between 15 and 20 cannon under Ustad Ali and Mustafa.
+. | !. | !. | !. | .
+unit m_l a horse 2500 mughal-rider -700,-250,0,420,80 Left wing :: Horsemen behind the carts.
+. | . | !-650,130 *0.98 | !-600,200 *0.96 | -400,1000
+unit m_r a horse 2500 mughal-rider 700,-250,0,420,80 Right wing :: Horsemen beside the town.
+. | . | !650,130 *0.98 | !600,200 *0.96 | 400,1000
+unit m_fl a horse 1000 mughal-rider -1350,-250,0,200,80 Flanking party, left :: Horse archers sent round the enemy.
+. | -1450,300 | !-950,900,110 | !-650,900,110 *0.98 | -500,1700,0
+unit m_fr a horse 1000 mughal-rider 1250,-450,0,200,80 Flanking party, right :: Horse archers sent round the enemy.
+. | 1500,500 | !950,900,-110 | !650,900,-110 *0.98 | 500,1700,0
+unit m_b a horse 2000 mughal-rider 0,-450,0,400,80 Babur and the reserve :: He sent help to wherever it was needed.
+. | . | . | !0,-250 | 0,500
+unit l_e b elephant 400 war-elephant 0,1500,180,1200,60 War elephants :: The exact number is not known.
+. | !0,260 *0.97 | !0,190 *0.92 | !~0,600 *0.7 | ~0,1800 *0.6
+unit l_f b foot 30000 afghan-foot 0,1650,180,1400,200 Lodi infantry :: Few of them had fought together before.
+. | 0,420,180,1100,260 | !0,330,180,1000,260 *0.96 | !0,330,180,850,300 *0.72 | ~0,1700 *0.58
+unit l_l b horse 10000 afghan-rider 1000,1650,180,600,140 Lodi horsemen, left :: 
+. | 780,350 | !740,260 *0.95 | !700,300 *0.8 | ~700,1900 *0.72
+unit l_r b horse 10000 afghan-rider -1000,1650,180,600,140 Lodi horsemen, right :: 
+. | -780,350 | !-740,260 *0.95 | !-700,300 *0.8 | ~-700,1900 *0.72
+unit l_s b horse 5000 afghan-rider 0,2000,180,400,120 Ibrahim Lodi's guard :: The sultan died fighting here.
+. | 0,800 | 0,750 | !0,650 *0.6 | !*0.25

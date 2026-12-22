@@ -1,0 +1,43 @@
+at 46.8030 -71.2250
+bearing 60
+scale 0.6
+exag 1
+lake 6
+cover fields
+dead 658 1400
+level outline
+where The Plains of Abraham, Québec, Canada :: A grassy plateau outside the city walls. On its southern side cliffs drop 50 m to the St Lawrence river. :: The plateau is a park today. The lines follow modern maps and are approximate.
+city Montréal 45.509 -73.554 The next French stronghold, taken a year later
+city Louisbourg 45.892 -59.986 Fortress taken by the British in 1758
+place town 300 2300 Québec :: The capital of New France, behind its walls.
+wall 24 1300,1750 700,1500 0,1500 -700,1700 City walls :: Their line is approximate.
+place pass 650 -2000 L'Anse-au-Foulon :: The cove where the British climbed up. Position approximate.
+wood -1500,-600 -800,-500 -850,800 -1500,900
+side a #b8322c
+side b #1668a8
+phase 180 04:00 Up the cliff at night :: For three months General Wolfe has failed to take Québec. In the night his boats drift down the river. A French-speaking officer answers the guards. Twenty-four volunteers climb the cliff and take the post at the top. :: attested=The answered challenge and the 24 volunteers.
+phase 180 A red line at sunrise :: By morning about 4,400 British soldiers stand on the plateau, only two ranks deep. Militia and Indigenous warriors shoot at them from the bushes. :: attested=The two ranks and the marksmen in the bushes.
+phase 15 Montcalm cannot wait :: General Montcalm could wait for 1,500 good troops who are close behind the British. He attacks at ten without them. On the rough ground his lines lose their shape. :: attested=The attack at about ten and Bougainville's force upriver. ; disputed=Whether he should have waited.
+phase 15 Two volleys :: The British hold their fire until the French are about 30 metres away. Two volleys break the attack. Wolfe is hit for the third time and dies as the French run. :: attested=The short distance, the two volleys and Wolfe's death.
+phase 30 To the gates :: Highlanders chase the French with swords. Montcalm is shot on the way back and dies the next morning. :: attested=The Highland charge and Montcalm's death.
+phase 60 Too late :: Bougainville arrives and turns round again. Québec surrenders five days later. Within four years France gives up Canada. :: attested=Bougainville's late arrival and the surrender on 18 September.
+unit b_c a foot 1900 redcoat-1700 500,-1900,0,250,500 British centre :: Among them the 43rd and 47th, whose volleys broke the attack.
+400,-900 | 150,0,0,900,30 | . | !. *0.88 | !150,250 *0.86 | 150,300
+unit b_h a foot 660 highlander 350,-2300,0,120,300 78th Highlanders :: Many had fought against the king thirteen years earlier.
+200,-1200 | -400,0,0,280,30 | . | !. *0.9 | !-300,900 *0.72 | -300,700
+unit b_r a foot 700 redcoat-1700 700,-2300,0,150,300 Louisbourg Grenadiers and 35th :: Wolfe stood here.
+650,-1200 | 850,-20,-10,350,30 | . | !. *0.85 | !800,250 *0.83 | .
+unit b_l a foot 900 redcoat-1700 450,-2700,0,150,400 Townshend's men :: They watched the open side.
+100,-1500 | !-700,-250,-70,450,30 *0.95 | !. *0.93 | . | -600,-700,200 | !-300,-1000,200
+unit b_v a light 240 redcoat-1700 700,-1500,-20,60,60 Light infantry :: 
+500,-700 | 400,-500,180,300,30 | . | . | . | !400,-900,180
+unit f_r b foot 2000 french-1700 0,2100,180,800,80 French regulars :: The white-coated regiments of the line.
+. | 100,900 | !100,180 *0.95 @0-1 | !~100,300 *0.62 | ~100,1500,0 *0.52 | ~0,2300
+unit f_m b light 1000 levy,native-american -900,1900,180,400,80 Militia and Indigenous warriors :: They covered the retreat from the bushes.
+!-900,400,120,300,200 *0.98 | !-900,250 *0.95 | !. *0.93 | !. *0.9 | !-800,700 *0.82 | -700,1700
+unit f_l b foot 400 french-1700,levy 700,2100,180,250,60 Troops by the river cliff :: 
+. | 750,900 | !720,230 | !~700,500 *0.75 | ~600,1500,0 *0.7 | .
+unit f_b b foot 1500 french-1700,levy 300,-5200,0,250,200 Bougainville's force :: On the march from Cap-Rouge. Not counted in the 3,400.
+- | - | . | . | 300,-2900 | !300,-1700 *0.99
+unit f_g b gun 4 field-gun 100,1000,180,300,20 French guns :: Only a handful reached the field.
+. | !100,850 | !. | !. | *0.2 | .

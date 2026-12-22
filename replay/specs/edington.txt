@@ -1,0 +1,31 @@
+# dead 500 2400
+at 51.2560 -2.1330
+bearing 340
+scale 0.9
+exag 1.5
+cover fields
+where Edington, Wiltshire, England :: The steep northern edge of Salisbury Plain, above the village. :: Most historians accept this place, called Ethandun at the time. The field itself has not been found, so positions are a guess.
+city Chippenham 51.461 -2.116 Guthrum's base, taken from Alfred at midwinter
+city Athelney 51.058 -2.934 The marsh where Alfred hid
+city Winchester 51.063 -1.308 Chief town of Wessex
+place hill -200 -700 Edge of the downs :: Open grass on top, a steep drop to the north.
+place town 200 900 Edington :: A royal estate in Alfred's time.
+place camp 500 2700 Danish stronghold :: Probably Chippenham, 20 km to the north, drawn much closer.
+phase 120 05:30 The king comes back :: In January Guthrum's Danes drove Alfred into the marshes. In May he calls out the men of Somerset, Wiltshire and Hampshire. They are glad to see him alive, and march with him for two days. :: attested=The hiding place at Athelney and the meeting at Egbert's Stone.
+phase 90 Two shield walls :: Guthrum has come out to meet him. Both sides fight on foot, with shields locked together. :: approximate=The Danes near Edington. ; guess=Who stood where. No source says.
+phase 120 A long, hard fight :: Asser, who knew Alfred, writes that the king fought fiercely in a dense shield wall and kept at it for a long time. :: attested=The dense shield wall, in Asser's Life of Alfred.
+phase 60 The Danes break :: The Danish line gives way, and the Saxons chase the fleeing men north. :: attested=The pursuit to the Danish stronghold.
+phase 90 Two weeks of hunger :: Alfred takes the cattle outside the stronghold and waits. After 14 days, cold and hungry, the Danes give up. :: attested=The siege of two weeks.
+phase 90 A godfather :: Guthrum is baptised, and Alfred stands as his godfather. The Danes settle in the east. From Wessex, Alfred's family goes on to make one England. :: attested=The baptism at Aller, three weeks after the battle.
+unit w_s a foot 1500 fyrd -420,-1500,0,380,50 Men of Somerset :: They had fed and hidden the king.
+-400,-500 | !-370,-30 *0.9636 | !-370,-10 *0.9 | !-300,900 *0.8818 | -100,2150,0 | .
+unit w_k a foot 1000 housecarl 0,-1450,0,240,60 Alfred and his household :: Trained warriors in mail.
+0,-450 | !0,0 *0.9545 | !0,30 *0.8727 | !0,950 *0.8545 | 250,2200 | 250,2350
+unit w_w a foot 1500 fyrd 420,-1500,0,380,50 Men of Wiltshire and Hampshire :: Some of their neighbours had fled overseas.
+400,-500 | !370,-30 *0.9636 | !370,-10 *0.9 | !350,900 *0.8818 | 700,2150 | .
+unit g_l b foot 1300 viking -380,900,180,360,50 Danes, right :: Men of the Great Army, 13 years in England.
+-370,350 | !-370,60 *0.9311 | !-370,90 *0.7129 | !~-150,1700,0 *0.4488 | 300,2750,180,200,80 *0.3684 | .
+unit g_k b foot 1200 viking 0,950,180,260,60 Guthrum's own men :: One of three kings who had led the army.
+0,400 | !0,90 *0.9311 | !0,120 *0.6785 | !~200,1800,0 *0.4258 | 520,2750,180,200,80 *0.3684 | .
+unit g_r b foot 1300 viking 380,900,180,360,50 Danes, left :: Farmers one year, raiders the next.
+370,350 | !370,60 *0.9311 | !370,90 *0.7129 | !~500,1700,0 *0.4488 | 740,2750,180,200,80 *0.3684 | .

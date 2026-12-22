@@ -1,0 +1,1880 @@
+{
+ "id": "edington",
+ "title": "Edington, 878",
+ "summary": "Alfred came out of hiding in the marshes, gathered an army and beat Guthrum.",
+ "date": "May 878",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Edington, Wiltshire, England",
+  "text": "The steep northern edge of Salisbury Plain, above the village.",
+  "note": "Most historians accept this place, called Ethandun at the time. The field itself has not been found, so positions are a guess.",
+  "at": [
+   51.256,
+   -2.133
+  ],
+  "label": "Edington",
+  "views": [
+   [
+    "Region",
+    51.256,
+    -2.133,
+    2.4
+   ],
+   [
+    "Battlefield",
+    51.256,
+    -2.133,
+    61.1
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/edington-region.jpg",
+    "x": 0.484344482421875,
+    "y": 0.32220458984375,
+    "w": 0.019439697265625,
+    "h": 0.022216796875
+   },
+   {
+    "file": "maps/edington-field.jpg",
+    "x": 0.49377965927124023,
+    "y": 0.33342552185058594,
+    "w": 0.0005893707275390625,
+    "h": 0.0004367828369140625
+   }
+  ],
+  "places": [
+   [
+    "Chippenham",
+    51.461,
+    -2.116,
+    "city",
+    1,
+    "Guthrum's base, taken from Alfred at midwinter"
+   ],
+   [
+    "Athelney",
+    51.058,
+    -2.934,
+    "city",
+    1,
+    "The marsh where Alfred hid"
+   ],
+   [
+    "Winchester",
+    51.063,
+    -1.308,
+    "city",
+    1,
+    "Chief town of Wessex"
+   ]
+  ]
+ },
+ "terrain": "battles/edington-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 0.9,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.9 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 340.0
+ },
+ "figure": {
+  "men": 2,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Wessex",
+   "short": "Wessex",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Alfred the Great",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Great Heathen Army",
+   "short": "Great Heathen Army",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Guthrum",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "2,000 to 6,000",
+    "About 4,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Unknown, heavy"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 4,000 and 3,800."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 2072,
+   "hills": 193
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "05:30",
+   "end": "07:30",
+   "play": 22,
+   "title": "The king comes back",
+   "text": "In January Guthrum's Danes drove Alfred into the marshes. In May he calls out the men of Somerset, Wiltshire and Hampshire. They are glad to see him alive, and march with him for two days.",
+   "sure": [
+    [
+     "attested",
+     "The hiding place at Athelney and the meeting at Egbert's Stone."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -64,
+    "dist": 1003,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 13,
+   "title": "Two shield walls",
+   "text": "Guthrum has come out to meet him. Both sides fight on foot, with shields locked together.",
+   "sure": [
+    [
+     "approximate",
+     "The Danes near Edington."
+    ],
+    [
+     "guess",
+     "Who stood where. No source says."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 24,
+    "dist": 756,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 15,
+   "title": "A long, hard fight",
+   "text": "Asser, who knew Alfred, writes that the king fought fiercely in a dense shield wall and kept at it for a long time.",
+   "sure": [
+    [
+     "attested",
+     "The dense shield wall, in Asser's Life of Alfred."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 50,
+    "dist": 756,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "play": 49,
+   "title": "The Danes break",
+   "text": "The Danish line gives way, and the Saxons chase the fleeing men north.",
+   "sure": [
+    [
+     "attested",
+     "The pursuit to the Danish stronghold."
+    ]
+   ],
+   "camera": {
+    "r": 18,
+    "f": 914,
+    "dist": 705,
+    "turn": 10,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 38,
+   "title": "Two weeks of hunger",
+   "text": "Alfred takes the cattle outside the stronghold and waits. After 14 days, cold and hungry, the Danes give up.",
+   "sure": [
+    [
+     "attested",
+     "The siege of two weeks."
+    ]
+   ],
+   "camera": {
+    "r": 211,
+    "f": 2010,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:00",
+   "play": 16,
+   "title": "A godfather",
+   "text": "Guthrum is baptised, and Alfred stands as his godfather. The Danes settle in the east. From Wessex, Alfred's family goes on to make one England.",
+   "sure": [
+    [
+     "attested",
+     "The baptism at Aller, three weeks after the battle."
+    ]
+   ],
+   "camera": {
+    "r": 250,
+    "f": 2312,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "w_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men of Somerset",
+   "men": 1500,
+   "led": "Alfred the Great",
+   "about": "They had fed and hidden the king.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fyrd",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     -420.0,
+     -1500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     -420.0,
+     -1500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     -400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9891,
+     0.25
+    ],
+    [
+     "09:00",
+     -370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9636,
+     0.25
+    ],
+    [
+     "09:06",
+     -370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9636,
+     0.25
+    ],
+    [
+     "10:36",
+     -370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9445,
+     0.25
+    ],
+    [
+     "11:00",
+     -370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "11:03",
+     -370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "11:48",
+     -300.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8945,
+     0.25
+    ],
+    [
+     "12:00",
+     -300.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.25
+    ],
+    [
+     "12:04",
+     -300.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.25
+    ],
+    [
+     "13:12",
+     -100.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ],
+    [
+     "13:30",
+     -100.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ],
+    [
+     "15:00",
+     -100.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "w_k",
+   "side": "a",
+   "kind": "foot",
+   "label": "Alfred and his household",
+   "men": 1000,
+   "led": "Alfred the Great",
+   "about": "Trained warriors in mail.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "housecarl",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     0.0,
+     -1450.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     0.0,
+     -1450.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     0.0,
+     -450.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -450.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     0.0,
+     -450.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     0.0,
+     0.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "09:00",
+     0.0,
+     0.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "09:06",
+     0.0,
+     0.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "10:36",
+     0.0,
+     30.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "11:00",
+     0.0,
+     30.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8727,
+     0.25
+    ],
+    [
+     "11:03",
+     0.0,
+     30.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8727,
+     0.25
+    ],
+    [
+     "11:48",
+     0.0,
+     950.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8672,
+     0.25
+    ],
+    [
+     "12:00",
+     0.0,
+     950.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.25
+    ],
+    [
+     "12:04",
+     0.0,
+     950.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.25
+    ],
+    [
+     "13:12",
+     250.0,
+     2200.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.05
+    ],
+    [
+     "13:30",
+     250.0,
+     2200.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.05
+    ],
+    [
+     "13:34",
+     250.0,
+     2200.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.05
+    ],
+    [
+     "14:42",
+     250.0,
+     2350.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.05
+    ],
+    [
+     "15:00",
+     250.0,
+     2350.0,
+     0.0,
+     240.0,
+     60.0,
+     0,
+     0,
+     0.8545,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "w_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men of Wiltshire and Hampshire",
+   "men": 1500,
+   "led": "Alfred the Great",
+   "about": "Some of their neighbours had fled overseas.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fyrd",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     420.0,
+     -1500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     420.0,
+     -1500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     400.0,
+     -500.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9891,
+     0.25
+    ],
+    [
+     "09:00",
+     370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9636,
+     0.25
+    ],
+    [
+     "09:06",
+     370.0,
+     -30.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9636,
+     0.25
+    ],
+    [
+     "10:36",
+     370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9445,
+     0.25
+    ],
+    [
+     "11:00",
+     370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "11:03",
+     370.0,
+     -10.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "11:48",
+     350.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8945,
+     0.25
+    ],
+    [
+     "12:00",
+     350.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.25
+    ],
+    [
+     "12:04",
+     350.0,
+     900.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.25
+    ],
+    [
+     "13:12",
+     700.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ],
+    [
+     "13:30",
+     700.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ],
+    [
+     "15:00",
+     700.0,
+     2150.0,
+     0.0,
+     380.0,
+     50.0,
+     0,
+     0,
+     0.8818,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_l",
+   "side": "b",
+   "kind": "foot",
+   "label": "Danes, right",
+   "men": 1300,
+   "led": "Guthrum",
+   "about": "Men of the Great Army, 13 years in England.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "viking",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     -380.0,
+     900.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     -380.0,
+     900.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     -370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9793,
+     0.25
+    ],
+    [
+     "09:00",
+     -370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "09:06",
+     -370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "10:36",
+     -370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.8656,
+     0.25
+    ],
+    [
+     "11:00",
+     -370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.25
+    ],
+    [
+     "11:03",
+     -370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.25
+    ],
+    [
+     "11:15",
+     -370.0,
+     90.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.85
+    ],
+    [
+     "11:48",
+     -150.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.6337,
+     0.85
+    ],
+    [
+     "12:00",
+     -150.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.4488,
+     0.85
+    ],
+    [
+     "12:04",
+     -150.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.4488,
+     0.85
+    ],
+    [
+     "12:27",
+     -150.0,
+     1700.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4488,
+     0.05
+    ],
+    [
+     "13:12",
+     300.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4367,
+     0.05
+    ],
+    [
+     "13:30",
+     300.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ],
+    [
+     "15:00",
+     300.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_k",
+   "side": "b",
+   "kind": "foot",
+   "label": "Guthrum's own men",
+   "men": 1200,
+   "led": "Guthrum",
+   "about": "One of three kings who had led the army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "viking",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     0.0,
+     950.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     0.0,
+     950.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     0.0,
+     400.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     400.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     0.0,
+     400.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     0.0,
+     90.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.9793,
+     0.25
+    ],
+    [
+     "09:00",
+     0.0,
+     90.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "09:06",
+     0.0,
+     90.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "10:36",
+     0.0,
+     120.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.8553,
+     0.25
+    ],
+    [
+     "11:00",
+     0.0,
+     120.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.6785,
+     0.25
+    ],
+    [
+     "11:03",
+     0.0,
+     120.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.6785,
+     0.25
+    ],
+    [
+     "11:12",
+     0.0,
+     120.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.6785,
+     0.85
+    ],
+    [
+     "11:48",
+     200.0,
+     1800.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.6027,
+     0.85
+    ],
+    [
+     "12:00",
+     200.0,
+     1800.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.4258,
+     0.85
+    ],
+    [
+     "12:04",
+     200.0,
+     1800.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     0.4258,
+     0.85
+    ],
+    [
+     "12:24",
+     200.0,
+     1800.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4258,
+     0.05
+    ],
+    [
+     "13:12",
+     520.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4172,
+     0.05
+    ],
+    [
+     "13:30",
+     520.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ],
+    [
+     "15:00",
+     520.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Danes, left",
+   "men": 1300,
+   "led": "Guthrum",
+   "about": "Farmers one year, raiders the next.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "viking",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     380.0,
+     900.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:36",
+     380.0,
+     900.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     370.0,
+     350.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9793,
+     0.25
+    ],
+    [
+     "09:00",
+     370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "09:06",
+     370.0,
+     60.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.9311,
+     0.25
+    ],
+    [
+     "10:36",
+     370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.8656,
+     0.25
+    ],
+    [
+     "11:00",
+     370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.25
+    ],
+    [
+     "11:03",
+     370.0,
+     90.0,
+     180.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.25
+    ],
+    [
+     "11:15",
+     370.0,
+     90.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.7129,
+     0.85
+    ],
+    [
+     "11:48",
+     500.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.6337,
+     0.85
+    ],
+    [
+     "12:00",
+     500.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.4488,
+     0.85
+    ],
+    [
+     "12:04",
+     500.0,
+     1700.0,
+     0.0,
+     360.0,
+     50.0,
+     0,
+     0,
+     0.4488,
+     0.85
+    ],
+    [
+     "12:28",
+     500.0,
+     1700.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4488,
+     0.05
+    ],
+    [
+     "13:12",
+     740.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.4367,
+     0.05
+    ],
+    [
+     "13:30",
+     740.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ],
+    [
+     "15:00",
+     740.0,
+     2750.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.3684,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Edge of the downs",
+   "kind": "hill",
+   "r": -200.0,
+   "f": -700.0,
+   "note": "Open grass on top, a steep drop to the north."
+  },
+  {
+   "name": "Edington",
+   "kind": "town",
+   "r": 200.0,
+   "f": 900.0,
+   "note": "A royal estate in Alfred's time."
+  },
+  {
+   "name": "Danish stronghold",
+   "kind": "camp",
+   "r": 500.0,
+   "f": 2700.0,
+   "note": "Probably Chippenham, 20 km to the north, drawn much closer."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Wessex",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Great Heathen Army",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Edington, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Edington"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

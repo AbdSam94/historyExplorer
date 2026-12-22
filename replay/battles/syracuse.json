@@ -1,0 +1,2185 @@
+{
+ "id": "syracuse",
+ "title": "Siege of Syracuse, 212 BC",
+ "summary": "War machines designed by Archimedes held off the Roman fleet until the city fell to a surprise attack.",
+ "date": "213 to 212 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Eastern Sicily",
+  "text": "A great Greek city on an island, a shore quarter and a high plateau, all joined by one long wall.",
+  "note": "The plateau, the island and parts of the walls survive. Camps and gates are placed roughly.",
+  "at": [
+   37.078,
+   15.275
+  ],
+  "label": "Siege of Syracuse",
+  "views": [
+   [
+    "Region",
+    37.078,
+    15.275,
+    2.4
+   ],
+   [
+    "Battlefield",
+    37.078,
+    15.275,
+    34.4
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/syracuse-region.jpg",
+    "x": 0.532684326171875,
+    "y": 0.380096435546875,
+    "w": 0.019439697265625,
+    "h": 0.01739501953125
+   },
+   {
+    "file": "maps/syracuse-field.jpg",
+    "x": 0.5420188903808594,
+    "y": 0.3886537551879883,
+    "w": 0.0008225440979003906,
+    "h": 0.0006089210510253906
+   }
+  ],
+  "places": [
+   [
+    "Agrigentum",
+    37.29,
+    13.589,
+    "city",
+    1,
+    "Taken by the Carthaginians during the siege"
+   ],
+   [
+    "Lilybaeum",
+    37.8,
+    12.435,
+    "city",
+    1,
+    "Roman base in western Sicily"
+   ]
+  ]
+ },
+ "terrain": "battles/syracuse-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 1.6,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.6 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 14,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Marcus Claudius Marcellus",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Syracuse and Carthage",
+   "short": "Syracuse and Carthage",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Hippocrates",
+     "",
+     ""
+    ],
+    [
+     "Epicydes",
+     "",
+     ""
+    ],
+    [
+     "Archimedes",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Unknown",
+    "Unknown"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Heavy; the city was sacked"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,060 and 30,150."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 3302,
+   "hills": 73
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 27,
+   "title": "Spring 213 BC: by land and sea",
+   "text": "Syracuse has left Rome for Carthage. Marcellus brings 60 ships against the sea wall while Appius Claudius attacks by land. They expect to be inside within days.",
+   "sure": [
+    [
+     "attested",
+     "The attack from both sides."
+    ],
+    [
+     "disputed",
+     "The sizes of both armies."
+    ]
+   ],
+   "camera": {
+    "r": 721,
+    "f": -1567,
+    "dist": 3000,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:00",
+   "play": 18,
+   "title": "The machines of Archimedes",
+   "text": "Stones and bolts hit the Romans at every distance. Iron claws on beams lift the bows of ships and drop them. After a while the soldiers run whenever a rope appears on the wall.",
+   "sure": [
+    [
+     "attested",
+     "The machines, described by Polybius, Livy and Plutarch."
+    ],
+    [
+     "disputed",
+     "The burning mirrors are a later legend."
+    ]
+   ],
+   "camera": {
+    "r": 381,
+    "f": -1549,
+    "dist": 1500,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "12:30",
+   "play": 54,
+   "title": "The long blockade",
+   "text": "Marcellus stops attacking and tries to starve the city. Carthaginian ships still slip in with food, and an army under Himilco marches about Sicily.",
+   "sure": [
+    [
+     "attested",
+     "The blockade and Himilco's army."
+    ]
+   ],
+   "camera": {
+    "r": 875,
+    "f": -1938,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 39,
+   "title": "212 BC: over the wall at the festival",
+   "text": "During a feast of Artemis the guards are drunk. A thousand Romans climb a low part of the northern wall at night and open the gate. The whole plateau is lost by morning.",
+   "sure": [
+    [
+     "attested",
+     "The night attack during the festival."
+    ]
+   ],
+   "camera": {
+    "r": -300,
+    "f": 150,
+    "dist": 608,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "play": 55,
+   "title": "Plague in the marsh",
+   "text": "Himilco camps by the harbour to save the city. In the summer heat a sickness wipes out his army. A relief fleet turns away.",
+   "sure": [
+    [
+     "attested",
+     "The failed relief."
+    ],
+    [
+     "approximate",
+     "The place of the camp."
+    ]
+   ],
+   "camera": {
+    "r": 1550,
+    "f": 2050,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "17:30",
+   "play": 33,
+   "title": "A gate is opened",
+   "text": "After eight more months a Spanish officer, Moeriscus, lets the Romans in. The city is sacked. A soldier kills Archimedes, against the orders of Marcellus.",
+   "sure": [
+    [
+     "attested",
+     "The betrayal, the sack and the death of Archimedes."
+    ]
+   ],
+   "camera": {
+    "r": -665,
+    "f": 748,
+    "dist": 830,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_fl",
+   "side": "a",
+   "kind": "ship",
+   "label": "Roman fleet",
+   "men": 60,
+   "led": "Marcus Claudius Marcellus",
+   "about": "Some ships were tied in pairs to carry ladders to the walls.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:31",
+     "07:59",
+     "front"
+    ],
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2600.0,
+     -300.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -2600.0,
+     -300.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -1500.0,
+     200.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.991,
+     0.25
+    ],
+    [
+     "08:00",
+     -1500.0,
+     200.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "10:00",
+     -1500.0,
+     200.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "10:08",
+     -1500.0,
+     200.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "12:00",
+     -2100.0,
+     900.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "12:30",
+     -2100.0,
+     900.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "14:00",
+     -2100.0,
+     900.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "14:06",
+     -2100.0,
+     900.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "15:36",
+     -2000.0,
+     1500.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "16:00",
+     -2000.0,
+     1500.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "16:04",
+     -2000.0,
+     1500.0,
+     300.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "17:12",
+     -1700.0,
+     1250.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.794,
+     0.25
+    ],
+    [
+     "17:30",
+     -1700.0,
+     1250.0,
+     270.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.78,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_l1",
+   "side": "a",
+   "kind": "foot",
+   "label": "Appius Claudius's men",
+   "men": 8000,
+   "led": "Marcus Claudius Marcellus",
+   "about": "They attacked the gate on the north side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ],
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:31",
+     "07:59",
+     "front"
+    ],
+    [
+     "09:31",
+     "09:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1000.0,
+     -2020.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1000.0,
+     -2020.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     500.0,
+     -1650.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "08:00",
+     500.0,
+     -1650.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "08:06",
+     500.0,
+     -1650.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "09:36",
+     500.0,
+     -1750.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.965,
+     0.25
+    ],
+    [
+     "10:00",
+     500.0,
+     -1750.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "10:08",
+     500.0,
+     -1750.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "12:00",
+     1000.0,
+     -2000.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "12:30",
+     1000.0,
+     -2000.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "12:34",
+     1000.0,
+     -2000.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "13:42",
+     700.0,
+     -1720.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.9285,
+     0.05
+    ],
+    [
+     "14:00",
+     700.0,
+     -1720.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "14:06",
+     700.0,
+     -1720.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "15:36",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "16:00",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "16:04",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "17:12",
+     -500.0,
+     500.0,
+     -20.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.914,
+     0.25
+    ],
+    [
+     "17:30",
+     -500.0,
+     500.0,
+     -20.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_l2",
+   "side": "a",
+   "kind": "foot",
+   "label": "Second legion and allies",
+   "men": 8000,
+   "led": "Marcus Claudius Marcellus",
+   "about": "Italian allies made up half of every Roman army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:31",
+     "07:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1400.0,
+     -2300.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1400.0,
+     -2300.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     1300.0,
+     -1500.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "08:00",
+     1300.0,
+     -1500.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "08:06",
+     1300.0,
+     -1500.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "09:36",
+     1500.0,
+     -1900.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.9892,
+     0.05
+    ],
+    [
+     "10:00",
+     1500.0,
+     -1900.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "10:08",
+     1500.0,
+     -1900.0,
+     10.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "12:00",
+     2600.0,
+     -1500.0,
+     30.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "12:30",
+     2600.0,
+     -1500.0,
+     30.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "12:34",
+     2600.0,
+     -1500.0,
+     30.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "13:42",
+     1500.0,
+     -1300.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "14:00",
+     1500.0,
+     -1300.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "14:06",
+     1500.0,
+     -1300.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "15:36",
+     900.0,
+     200.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "16:00",
+     900.0,
+     200.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "16:04",
+     900.0,
+     200.0,
+     0.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.05
+    ],
+    [
+     "17:12",
+     200.0,
+     900.0,
+     -60.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.9805,
+     0.25
+    ],
+    [
+     "17:30",
+     200.0,
+     900.0,
+     -60.0,
+     700.0,
+     80.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_esc",
+   "side": "a",
+   "kind": "foot",
+   "label": "Climbing party",
+   "men": 1000,
+   "led": "Marcus Claudius Marcellus",
+   "about": "A thousand picked men with ladders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "veles",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1150.0,
+     -2150.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     1150.0,
+     -2150.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     1150.0,
+     -2150.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     1150.0,
+     -2150.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     1150.0,
+     -2150.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:42",
+     650.0,
+     -1300.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "14:00",
+     650.0,
+     -1300.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "14:06",
+     650.0,
+     -1300.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "15:36",
+     300.0,
+     -200.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "16:00",
+     300.0,
+     -200.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "16:04",
+     300.0,
+     -200.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "17:12",
+     -650.0,
+     900.0,
+     -10.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.971,
+     0.25
+    ],
+    [
+     "17:30",
+     -650.0,
+     900.0,
+     -10.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the northern wall",
+   "men": 9000,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "Citizens and hired soldiers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "greek-guard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:05",
+     "07:59",
+     "front"
+    ],
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ],
+    [
+     "16:04",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     300.0,
+     -1380.0,
+     180.0,
+     1700.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     300.0,
+     -1380.0,
+     180.0,
+     1700.0,
+     30.0,
+     0,
+     0,
+     0.9983,
+     0.25
+    ],
+    [
+     "10:00",
+     300.0,
+     -1380.0,
+     180.0,
+     1700.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.25
+    ],
+    [
+     "12:30",
+     300.0,
+     -1380.0,
+     180.0,
+     1700.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "12:57",
+     300.0,
+     -1380.0,
+     180.0,
+     1700.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "14:00",
+     -300.0,
+     150.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9729,
+     0.85
+    ],
+    [
+     "14:06",
+     -300.0,
+     150.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9729,
+     0.85
+    ],
+    [
+     "15:36",
+     -500.0,
+     550.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9719,
+     0.05
+    ],
+    [
+     "16:00",
+     -500.0,
+     550.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9661,
+     0.05
+    ],
+    [
+     "17:30",
+     -500.0,
+     550.0,
+     180.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.8475,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_sea",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the sea wall",
+   "men": 5000,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "At the quarter called Achradina.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "greek-guard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:05",
+     "07:59",
+     "front"
+    ],
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9983,
+     0.25
+    ],
+    [
+     "10:00",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.25
+    ],
+    [
+     "12:30",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "14:00",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "16:00",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "16:04",
+     -880.0,
+     250.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9966,
+     0.05
+    ],
+    [
+     "17:12",
+     -800.0,
+     900.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.9569,
+     0.85
+    ],
+    [
+     "17:30",
+     -800.0,
+     900.0,
+     270.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.8644,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "s_ar",
+   "side": "b",
+   "kind": "gun",
+   "label": "Machines of Archimedes",
+   "men": 60,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "Catapults of every size, cranes and claws.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:05",
+     "07:59",
+     "front"
+    ],
+    [
+     "08:05",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:00",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     0.7967,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     0.7967,
+     0.05
+    ],
+    [
+     "17:30",
+     0.0,
+     -1300.0,
+     180.0,
+     2600.0,
+     20.0,
+     0,
+     0,
+     0.695,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_ort",
+   "side": "b",
+   "kind": "foot",
+   "label": "Garrison of Ortygia",
+   "men": 4000,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "Under Epicydes, then his officers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "greek-guard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:04",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -1000.0,
+     1150.0,
+     180.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.8305,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "k_him",
+   "side": "b",
+   "kind": "foot",
+   "label": "Himilco's army",
+   "men": 12000,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "Carthaginian troops and Sicilian allies.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "libyan",
+     1.0
+    ],
+    [
+     "spaniard",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     3600.0,
+     2600.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     3600.0,
+     2600.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     3600.0,
+     2600.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     3600.0,
+     2600.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     3600.0,
+     2600.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:42",
+     2600.0,
+     2500.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     2600.0,
+     2500.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:06",
+     2600.0,
+     2500.0,
+     330.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:36",
+     1200.0,
+     1900.0,
+     20.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     0.9644,
+     0.05
+    ],
+    [
+     "16:00",
+     1200.0,
+     1900.0,
+     20.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     0.7628,
+     0.05
+    ],
+    [
+     "17:30",
+     1200.0,
+     1900.0,
+     20.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     0.7289,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_fl",
+   "side": "b",
+   "kind": "ship",
+   "label": "Carthaginian ships",
+   "men": 90,
+   "led": "Hippocrates, Epicydes, Archimedes",
+   "about": "They brought food, then sailed away without a battle.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -3000.0,
+     3300.0,
+     340.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -3000.0,
+     3300.0,
+     340.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -3000.0,
+     3300.0,
+     340.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:08",
+     -3000.0,
+     3300.0,
+     340.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -1000.0,
+     2000.0,
+     350.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -1000.0,
+     2000.0,
+     350.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -1000.0,
+     2000.0,
+     350.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:06",
+     -1000.0,
+     2000.0,
+     350.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:26",
+     -1000.0,
+     2000.0,
+     150.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:36",
+     -3200.0,
+     3000.0,
+     150.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -3200.0,
+     3000.0,
+     150.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     -3200.0,
+     3000.0,
+     150.0,
+     500.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "City walls",
+   "kind": "wall",
+   "height": 12,
+   "line": [
+    [
+     -900.0,
+     -1450.0
+    ],
+    [
+     550.0,
+     -1500.0
+    ],
+    [
+     1500.0,
+     -1150.0
+    ],
+    [
+     2700.0,
+     -700.0
+    ],
+    [
+     2500.0,
+     -250.0
+    ],
+    [
+     1300.0,
+     350.0
+    ],
+    [
+     -100.0,
+     700.0
+    ]
+   ],
+   "r": -900.0,
+   "f": -1450.0,
+   "note": "More than 20 km long in all, running along the edge of the plateau."
+  },
+  {
+   "name": "Ortygia",
+   "kind": "town",
+   "r": -1000.0,
+   "f": 1100.0,
+   "note": "The old island city and its citadel."
+  },
+  {
+   "name": "Achradina",
+   "kind": "town",
+   "r": -600.0,
+   "f": 350.0,
+   "note": "The richest quarter, by the sea."
+  },
+  {
+   "name": "Epipolae",
+   "kind": "hill",
+   "r": 1200.0,
+   "f": -500.0,
+   "note": "The high plateau inside the walls."
+  },
+  {
+   "name": "Euryalus fort",
+   "kind": "fort",
+   "r": 2650.0,
+   "f": -650.0,
+   "note": "The strongest point of the wall, at the western tip."
+  },
+  {
+   "name": "Great Harbour",
+   "kind": "water",
+   "r": -300.0,
+   "f": 2000.0,
+   "note": "Wide and sheltered."
+  },
+  {
+   "name": "Roman camp",
+   "kind": "camp",
+   "r": 1250.0,
+   "f": -2150.0,
+   "note": "Position approximate."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 1.6 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Syracuse, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213–212_BC)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

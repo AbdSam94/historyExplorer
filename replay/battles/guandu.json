@@ -1,0 +1,2317 @@
+{
+ "id": "guandu",
+ "title": "Guandu, 200",
+ "summary": "Cao Cao burned his rival's grain stores and broke a much larger army.",
+ "date": "200",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Guandu, near Zhengzhou, central China",
+  "text": "Flat farmland south of the Yellow River, on the road to Cao Cao's capital.",
+  "note": "The area is known, the exact ground is not. Wuchao is drawn closer than it was; the raiders marched about 17 km.",
+  "at": [
+   34.73,
+   114.01
+  ],
+  "label": "Guandu",
+  "views": [
+   [
+    "Region",
+    34.73,
+    114.01,
+    2.4
+   ],
+   [
+    "Battlefield",
+    34.73,
+    114.01,
+    18.3
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/guandu-region.jpg",
+    "x": 0.80694580078125,
+    "y": 0.388427734375,
+    "w": 0.019439697265625,
+    "h": 0.01690673828125
+   },
+   {
+    "file": "maps/guandu-field.jpg",
+    "x": 0.8159456253051758,
+    "y": 0.3964567184448242,
+    "w": 0.0014963150024414062,
+    "h": 0.0011081695556640625
+   }
+  ],
+  "places": [
+   [
+    "Xu",
+    34.03,
+    113.85,
+    "city",
+    1,
+    "Cao Cao's capital, where he kept the emperor"
+   ],
+   [
+    "Ye",
+    36.33,
+    114.62,
+    "city",
+    1,
+    "Yuan Shao's capital"
+   ]
+  ]
+ },
+ "terrain": "battles/guandu-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 3.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 3 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 50,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Cao Cao",
+   "short": "Cao Cao",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Cao Cao",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Yuan Shao",
+   "short": "Yuan Shao",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Yuan Shao",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 20,000 to 40,000",
+    "About 110,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "70,000 or more as recorded"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 110,000."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3200,
+   "hills": 12
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 37,
+   "title": "Yuan Shao comes south",
+   "text": "Yuan Shao, the strongest warlord of the north, crosses the Yellow River with 110,000 men. Cao Cao has far fewer. He has already killed two enemy generals in earlier fights and falls back to Guandu.",
+   "sure": [
+    [
+     "attested",
+     "The deaths of Yan Liang and Wen Chou before the main battle."
+    ],
+    [
+     "disputed",
+     "The size of both armies. Chinese histories tend to make Cao Cao's smaller."
+    ]
+   ],
+   "camera": {
+    "r": -92,
+    "f": -574,
+    "dist": 1431,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "11:30",
+   "play": 15,
+   "title": "Months behind earthworks",
+   "text": "Both sides dig in. Yuan Shao raises mounds and digs towards the camp. Cao Cao answers in kind. His food is running out.",
+   "sure": [
+    [
+     "attested",
+     "The long stalemate behind earthworks."
+    ]
+   ],
+   "camera": {
+    "r": -850,
+    "f": -60,
+    "dist": 742,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:00",
+   "play": 35,
+   "title": "A deserter with a secret",
+   "text": "Xu You, an adviser of Yuan Shao, changes sides. He tells Cao Cao that the enemy's grain is at Wuchao, badly guarded. Cao Cao leaves the same night with picked men.",
+   "sure": [
+    [
+     "attested",
+     "Xu You's change of side and the night march."
+    ],
+    [
+     "approximate",
+     "The number of raiders, given as 5,000 in the histories."
+    ]
+   ],
+   "camera": {
+    "r": -850,
+    "f": 172,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:30",
+   "play": 25,
+   "title": "Fire at Wuchao",
+   "text": "The raiders set the grain on fire and beat Chunyu Qiong, its guard. Yuan Shao sends only a small force to help him. He sends his main force against Cao Cao's camp instead.",
+   "sure": [
+    [
+     "attested",
+     "The burning of Wuchao and the attack on the camp at Guandu."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -299,
+    "dist": 1013,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:00",
+   "play": 31,
+   "title": "The camp holds",
+   "text": "Cao Hong holds the camp. When the attackers hear that the grain is gone, their generals Zhang He and Gao Lan give up and join Cao Cao.",
+   "sure": [
+    [
+     "attested",
+     "The surrender of Zhang He and Gao Lan."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -155,
+    "dist": 1013,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:00",
+   "play": 55,
+   "title": "Eight hundred riders",
+   "text": "Yuan Shao's army falls apart. He escapes over the river with about 800 horsemen. Cao Cao goes on to unite the north of China.",
+   "sure": [
+    [
+     "attested",
+     "The flight with 800 riders."
+    ],
+    [
+     "disputed",
+     "The 70,000 to 80,000 dead. Many of them were prisoners killed afterwards."
+    ]
+   ],
+   "camera": {
+    "r": 500,
+    "f": 2100,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "c_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Cao Hong's camp guard",
+   "men": 22000,
+   "led": "Cao Cao",
+   "about": "They held the walls while Cao Cao was away.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:07",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:38",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:04",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -420.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     0.0,
+     -420.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9939,
+     0.25
+    ],
+    [
+     "08:30",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.9796,
+     0.25
+    ],
+    [
+     "11:30",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.8638,
+     0.25
+    ],
+    [
+     "13:00",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.8638,
+     0.05
+    ],
+    [
+     "14:30",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7821,
+     0.25
+    ],
+    [
+     "14:34",
+     0.0,
+     -380.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7821,
+     0.25
+    ],
+    [
+     "15:42",
+     0.0,
+     -250.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7658,
+     0.25
+    ],
+    [
+     "16:00",
+     0.0,
+     -250.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7277,
+     0.25
+    ],
+    [
+     "16:06",
+     0.0,
+     -250.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7277,
+     0.25
+    ],
+    [
+     "17:36",
+     0.0,
+     900.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7277,
+     0.05
+    ],
+    [
+     "18:00",
+     0.0,
+     900.0,
+     0.0,
+     1500.0,
+     120.0,
+     0,
+     0,
+     0.7277,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_b",
+   "side": "a",
+   "kind": "light",
+   "label": "Crossbowmen",
+   "men": 8000,
+   "led": "Cao Cao",
+   "about": "Behind the camp walls.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:04",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:30",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:30",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9319,
+     0.25
+    ],
+    [
+     "13:00",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9319,
+     0.4
+    ],
+    [
+     "14:30",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8638,
+     0.25
+    ],
+    [
+     "16:00",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8638,
+     0.4
+    ],
+    [
+     "16:06",
+     0.0,
+     -560.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8638,
+     0.4
+    ],
+    [
+     "17:36",
+     200.0,
+     700.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8638,
+     0.4
+    ],
+    [
+     "18:00",
+     200.0,
+     700.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8638,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "c_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Cao Cao's raiders",
+   "men": 5000,
+   "led": "Cao Cao",
+   "about": "Picked men, foot and horse, with enemy flags. Each carried a bundle of firewood.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:08",
+     "14:29",
+     "front"
+    ],
+    [
+     "17:31",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -400.0,
+     -1000.0,
+     0.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -400.0,
+     -1000.0,
+     0.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -400.0,
+     -1000.0,
+     0.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     2100.0,
+     900.0,
+     50.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     2100.0,
+     900.0,
+     50.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     3000.0,
+     2150.0,
+     20.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9796,
+     0.25
+    ],
+    [
+     "14:30",
+     3000.0,
+     2150.0,
+     20.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9319,
+     0.25
+    ],
+    [
+     "14:34",
+     3000.0,
+     2150.0,
+     20.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9319,
+     0.25
+    ],
+    [
+     "15:42",
+     1700.0,
+     1400.0,
+     280.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9299,
+     0.05
+    ],
+    [
+     "16:00",
+     1700.0,
+     1400.0,
+     280.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9183,
+     0.05
+    ],
+    [
+     "16:06",
+     1700.0,
+     1400.0,
+     280.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9183,
+     0.05
+    ],
+    [
+     "17:36",
+     500.0,
+     2100.0,
+     0.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9183,
+     0.25
+    ],
+    [
+     "18:00",
+     500.0,
+     2100.0,
+     0.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9183,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "c_x",
+   "side": "a",
+   "kind": "foot",
+   "label": "Flank guard",
+   "men": 5000,
+   "led": "Cao Cao",
+   "about": "Under Cao Cao's trusted officers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:04",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.9319,
+     0.25
+    ],
+    [
+     "13:00",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.9319,
+     0.05
+    ],
+    [
+     "14:30",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.25
+    ],
+    [
+     "14:34",
+     1150.0,
+     -650.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.25
+    ],
+    [
+     "15:42",
+     950.0,
+     -100.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.25
+    ],
+    [
+     "16:00",
+     950.0,
+     -100.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.25
+    ],
+    [
+     "16:06",
+     950.0,
+     -100.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.25
+    ],
+    [
+     "17:36",
+     900.0,
+     1200.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.05
+    ],
+    [
+     "18:00",
+     900.0,
+     1200.0,
+     0.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     0.8979,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Yuan Shao's right",
+   "men": 32000,
+   "led": "Yuan Shao",
+   "about": "Men from the northern plain.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:46",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -950.0,
+     2100.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     -950.0,
+     2100.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:39",
+     -850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:54",
+     -850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.988,
+     0.25
+    ],
+    [
+     "11:30",
+     -850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "11:34",
+     -850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "12:42",
+     -850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "13:00",
+     -850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "14:30",
+     -850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "16:00",
+     -850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "16:06",
+     -850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "16:46",
+     -850.0,
+     250.0,
+     350.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.85
+    ],
+    [
+     "17:36",
+     -1200.0,
+     2300.0,
+     350.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.8831,
+     0.85
+    ],
+    [
+     "18:00",
+     -1200.0,
+     2300.0,
+     350.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.4481,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "y_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Yuan Shao's left",
+   "men": 30000,
+   "led": "Yuan Shao",
+   "about": "Behind them stood the mounds for the archers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:46",
+     "11:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     850.0,
+     2100.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     850.0,
+     2100.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:39",
+     850.0,
+     450.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:54",
+     850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.988,
+     0.25
+    ],
+    [
+     "11:30",
+     850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "11:34",
+     850.0,
+     -60.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "12:42",
+     850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "13:00",
+     850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "14:30",
+     850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "14:34",
+     850.0,
+     250.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "15:42",
+     700.0,
+     -40.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9509,
+     0.25
+    ],
+    [
+     "16:00",
+     700.0,
+     -40.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9298,
+     0.25
+    ],
+    [
+     "16:06",
+     700.0,
+     -40.0,
+     180.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9298,
+     0.25
+    ],
+    [
+     "16:43",
+     700.0,
+     -40.0,
+     10.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9298,
+     0.85
+    ],
+    [
+     "17:36",
+     1200.0,
+     2200.0,
+     10.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.8575,
+     0.85
+    ],
+    [
+     "18:00",
+     1200.0,
+     2200.0,
+     10.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.4481,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "y_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Zhang He and Gao Lan",
+   "men": 22000,
+   "led": "Yuan Shao",
+   "about": "Sent against the camp, they changed sides.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:25",
+     "14:29",
+     "front"
+    ],
+    [
+     "14:34",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     2600.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     0.0,
+     2600.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     0.0,
+     1150.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     0.0,
+     -60.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.8997,
+     0.25
+    ],
+    [
+     "16:00",
+     0.0,
+     -60.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.8495,
+     0.25
+    ],
+    [
+     "18:00",
+     0.0,
+     -60.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Chunyu Qiong's guard",
+   "men": 10000,
+   "led": "Yuan Shao",
+   "about": "At the grain store.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:08",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     3100.0,
+     2500.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     3100.0,
+     2500.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     3100.0,
+     2500.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     3100.0,
+     2500.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     3100.0,
+     2500.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     3050.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8495,
+     0.25
+    ],
+    [
+     "14:30",
+     3050.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.4983,
+     0.25
+    ],
+    [
+     "14:34",
+     3050.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.4983,
+     0.25
+    ],
+    [
+     "15:08",
+     3050.0,
+     2350.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.4983,
+     0.85
+    ],
+    [
+     "15:42",
+     3300.0,
+     2900.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.4531,
+     0.85
+    ],
+    [
+     "16:00",
+     3300.0,
+     2900.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.1973,
+     0.85
+    ],
+    [
+     "18:00",
+     3300.0,
+     2900.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.097,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "Yuan Shao's cavalry",
+   "men": 10000,
+   "led": "Yuan Shao",
+   "about": "The north was famous for its horses.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1900.0,
+     2400.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     1900.0,
+     2400.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     1900.0,
+     900.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1900.0,
+     900.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1900.0,
+     900.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9699,
+     0.05
+    ],
+    [
+     "13:00",
+     1900.0,
+     900.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9699,
+     0.05
+    ],
+    [
+     "13:27",
+     1900.0,
+     900.0,
+     180.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9699,
+     0.05
+    ],
+    [
+     "13:57",
+     1900.0,
+     900.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9699,
+     0.05
+    ],
+    [
+     "14:30",
+     2300.0,
+     1600.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9498,
+     0.05
+    ],
+    [
+     "14:34",
+     2300.0,
+     1600.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9498,
+     0.05
+    ],
+    [
+     "15:42",
+     2300.0,
+     1500.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9046,
+     0.25
+    ],
+    [
+     "16:00",
+     2300.0,
+     1500.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7993,
+     0.25
+    ],
+    [
+     "16:06",
+     2300.0,
+     1500.0,
+     60.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7993,
+     0.25
+    ],
+    [
+     "17:36",
+     1900.0,
+     3000.0,
+     350.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7541,
+     0.85
+    ],
+    [
+     "18:00",
+     1900.0,
+     3000.0,
+     350.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.4983,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "y_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Yuan Shao's guard",
+   "men": 6000,
+   "led": "Yuan Shao",
+   "about": "With the commander and his sons.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     2900.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     0.0,
+     2900.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     1700.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:23",
+     0.0,
+     1700.0,
+     0.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "18:00",
+     0.0,
+     4300.0,
+     0.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.1371,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Cao Cao's camp",
+   "kind": "camp",
+   "r": 0.0,
+   "f": -850.0,
+   "note": "Behind walls and ditches at Guandu."
+  },
+  {
+   "name": "Yuan Shao's camp",
+   "kind": "camp",
+   "r": 0.0,
+   "f": 1500.0,
+   "note": "Position approximate."
+  },
+  {
+   "name": "Wuchao",
+   "kind": "camp",
+   "r": 3100.0,
+   "f": 2300.0,
+   "note": "Where Yuan Shao kept his grain."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 3 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Cao Cao",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Guandu, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Guandu"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Yellow River",
+  "note": "Its bed has moved many times since. This line is an estimate. Its old course is approximate.",
+  "width": 90,
+  "line": [
+   [
+    -5399,
+    3325
+   ],
+   [
+    -5097,
+    3320
+   ],
+   [
+    -4798,
+    3346
+   ],
+   [
+    -4500,
+    3399
+   ],
+   [
+    -4202,
+    3457
+   ],
+   [
+    -3903,
+    3484
+   ],
+   [
+    -3602,
+    3488
+   ],
+   [
+    -3301,
+    3497
+   ],
+   [
+    -2998,
+    3528
+   ],
+   [
+    -2696,
+    3527
+   ],
+   [
+    -2395,
+    3507
+   ],
+   [
+    -2097,
+    3456
+   ],
+   [
+    -1801,
+    3386
+   ],
+   [
+    -1503,
+    3340
+   ],
+   [
+    -1202,
+    3325
+   ],
+   [
+    -900,
+    3325
+   ],
+   [
+    -599,
+    3310
+   ],
+   [
+    -300,
+    3271
+   ],
+   [
+    2,
+    3230
+   ],
+   [
+    301,
+    3262
+   ],
+   [
+    599,
+    3315
+   ],
+   [
+    897,
+    3365
+   ],
+   [
+    1197,
+    3387
+   ],
+   [
+    1499,
+    3383
+   ],
+   [
+    1802,
+    3381
+   ],
+   [
+    2102,
+    3404
+   ],
+   [
+    2400,
+    3447
+   ],
+   [
+    2699,
+    3483
+   ],
+   [
+    3000,
+    3496
+   ],
+   [
+    3296,
+    3433
+   ],
+   [
+    3595,
+    3385
+   ],
+   [
+    3898,
+    3367
+   ],
+   [
+    4203,
+    3361
+   ],
+   [
+    4505,
+    3337
+   ],
+   [
+    4803,
+    3284
+   ],
+   [
+    5100,
+    3220
+   ],
+   [
+    5399,
+    3171
+   ]
+  ]
+ }
+}

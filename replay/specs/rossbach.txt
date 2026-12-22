@@ -1,0 +1,39 @@
+at 51.2580 11.9450
+bearing 190
+scale 1.3
+exag 2.5
+cover fields
+dead 550 10000
+level outline
+where Rossbach, west of Leipzig :: Open rolling fields. A low ridge, the Janus hill, hides what happens behind it. :: The villages and the hill are certain. The marching routes are a reconstruction.
+city Leipzig 51.340 12.375 Frederick's base before the battle
+city Berlin 52.520 13.405 The Prussian capital
+place town 1500 240 Rossbach :: The Prussian camp was beside this village.
+place town -1680 450 Reichardtswerben :: Where the allies wanted to turn north.
+place hill -250 -250 Janus hill :: Low, but high enough to hide an army.
+side a #26406e
+side b #c79a18
+phase 120 12:30 A march round the back :: Prince Soubise has nearly twice as many men as Frederick the Great. In the late morning his army starts to march round the Prussian camp, with music playing. A lieutenant on the roof of a manor house watches it. :: attested=The flank march and the sizes of the armies. ; approximate=The lookout on the roof.
+phase 45 The tents disappear :: At half past two Frederick gives the order. In minutes the camp is gone and his army marches away behind the ridge. The allies think that he is fleeing and hurry. :: attested=The Prussian march behind the Janus hill at about three o'clock.
+phase 30 Seydlitz :: Guns open fire from the hill. Then 38 squadrons under Seydlitz come over the ridge and hit the allied cavalry while it is still in marching order. :: attested=The guns at a quarter past three and the charge at half past.
+phase 30 The infantry arrives :: Prince Henry's infantry forms a line at an angle and fires into the heads of the columns. Only seven battalions ever shoot. :: attested=Prince Henry's volleys. ; approximate=The seven battalions.
+phase 30 The second charge :: Seydlitz has gathered his riders again. They charge from the side, and the whole army runs. :: attested=The regrouping and the second charge.
+phase 60 Ninety minutes :: Frederick loses about 550 men, his enemies some 10,000. A month later he marches to Silesia and wins again at Leuthen. :: attested=The losses, with estimates that differ. ; attested=Leuthen was fought on 5 December.
+unit p_c a horse 4600 cuirassier,prussian-horse-1700 1300,-350,0,900,120 Seydlitz's cavalry :: He was 36 and the youngest general on the field.
+. | -900,-650,-60 | !-800,500,20 *0.97 @0.2-0.8 | -1500,500,60 | !-900,1050,80 *0.95 | 300,2300,70
+unit p_i1 a foot 7000 prussian-1700 1350,-150,0,900,70 Prince Henry's infantry :: The king's brother was wounded here.
+. | 300,-450,-80 | -550,-200,-10 | !-500,250,20 *0.98 | !-350,500,30 *0.97 | 300,1300,40
+unit p_i2 a foot 10000 prussian-1700 1700,-250,0,1100,90 Prussian infantry, second part :: Most of these men never fired a shot.
+. | 1000,-500,-80 | 200,-300,-20 | 250,0,10 | 350,350,20 | 700,1200,30
+unit p_g a gun 40 field-gun 1100,-250,0,500,20 Prussian guns :: 18 heavy ones went to the top of the hill.
+. | -250,-250,0 | !. | !. | !. | .
+unit f_c b horse 8500 french-horse-1700,austrian-horse-1700 1500,1300,270,110,1100 Allied cavalry :: French and German riders at the head of the march.
+0,1100 | -900,900,280 | !-1000,750,340,700,250 *0.86 | !~-600,1300,60,800,400 *0.72 | ~600,2400,70 | ~1900,3700,60 *0.66
+unit f_1 b foot 9000 french-1700 2500,1250,270,90,1300 French columns, first :: 
+1000,1150 | 50,950,275 | -150,850 | !-280,650,320,300,900 *0.9 | !~100,1000,60,700,500 *0.7 | ~1400,2700,60 *0.62
+unit f_2 b foot 9000 french-1700 2700,1500,270,90,1300 French columns, second :: 
+1250,1400 | 300,1200,275 | 100,1100 | !50,950,300,300,900 *0.96 | ~500,1500,60,700,500 *0.85 | ~1700,3100,60 *0.78
+unit f_r b foot 9500 austrian-1700 2900,1750,270,90,1300 Reichsarmee :: Troops of many small German states.
+1600,1650 | 700,1400,275 | 500,1300 | . | !~900,1700,60,700,500 *0.8 | ~2000,3300,60 *0.7
+unit f_s b foot 5000 french-1700 2300,-150,180,900,80 Saint-Germain's rearguard :: Left behind to watch the Prussian camp.
+. | . | . | 2000,600,230 | . | 2300,2300,50

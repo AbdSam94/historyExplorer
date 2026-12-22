@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.77
+  ],
+  [
+   17.37,
+   12.93
+  ],
+  [
+   31.09,
+   14.89
+  ],
+  [
+   46.78,
+   10.05
+  ],
+  [
+   57.63,
+   9.49
+  ],
+  [
+   67.93,
+   12.16
+  ]
+ ],
+ "lines": [
+  "The year nine. Three Roman legions march through a German forest, with wagons and families, in a column many kilometres long. Arminius, a German who serves as a Roman officer, has told them of a small revolt. It is a trap.",
+  "Rain pours down. The tracks turn into mud. Then spears come flying out of the trees, on every side. The column is stretched out so far that it cannot form a line. Nobody can see who is attacking.",
+  "As it grows dark, the Romans dig a camp, as they always do. They burn their wagons, and count the men who are missing. In the morning they march on, hoping to break out to the west. And the forest goes on, and so do the attacks.",
+  "The path squeezes in between a hill and a bog. And here, the Germans have built a wall of turf beside it. The Romans storm the wall, and are thrown back.",
+  "The cavalry rides away, and is caught. The Roman governor, Varus, is wounded, and falls on his own sword. Whole units die where they stand.",
+  "Hardly anyone gets back to the Rhine. The emperor Augustus, it is said, cries out: Varus, give me back my legions! The land beyond the Rhine will never be a Roman province again."
+ ]
+}

@@ -1,0 +1,46 @@
+at 19.4470 -99.1600
+bearing 283
+scale 1
+exag 1
+cover fields
+level outline
+where The Tlacopan causeway, today in the middle of Mexico City :: A stone road through shallow Lake Texcoco, from the island city of Tenochtitlan to the western shore. :: The lake is gone. The road still runs along the line of the old causeway, but the shore drawn here is approximate.
+city Otumba 19.698 -98.755 Where the survivors won a battle a week later
+city Tlaxcala 19.318 -98.238 City of Cortés's main allies
+flood -5600,-5600 -5600,1900 -2500,1750 -800,1950 700,1850 2400,2200 5600,2300 5600,-5600
+island -1300,-1300 -600,-1150 150,-1120 900,-1200 1500,-1500 1700,-3000 1300,-4300 -900,-4300 -1500,-3000
+island -80,-1200 80,-1200 80,2000 -80,2000
+place town 200 -2700 Tenochtitlan :: The sacred square and the palaces were in the middle of the island.
+place town 100 2500 Tlacopan :: The town at the end of the causeway, today called Tacuba.
+view 1 0,-1100,1700,-30,28
+view 2 0,-500,1100,40,24
+view 3 0,-300,900,-40,24
+view 4 0,300,1000,35,24
+view 5 0,1500,1600,-30,28
+side a #2f8f6a
+side b #a8322c
+phase 60 00:00 Out in the rain :: After the death of Moctezuma the Spanish are trapped in the city. On a dark, rainy night Cortés tries to slip away along the western causeway. His men carry a wooden bridge for the gaps, and as much gold as they can. :: attested=The rain, the causeway and the portable bridge. ; disputed=The date: the night of 30 June or of 1 July.
+phase 40 The alarm :: They are seen, and drums sound from the temples. Hundreds of canoes close in on both sides. :: attested=The alarm and the canoes.
+phase 50 The bridge sticks :: The bridge gets stuck at the first gap. The people behind have to cross the next ones over fallen horses, baggage and bodies. :: attested=The loss of the bridge and the crowding at the gaps.
+phase 60 The rear is cut off :: Mexica warriors attack from the city and climb up from the canoes. Whole groups at the back never get out. :: attested=The heaviest losses were in the rear, under Alvarado.
+phase 60 Tlacopan :: The front reaches the shore at dawn. Cortés rides back and finds Alvarado on foot and wounded. A year later the Spanish come back, with many more allies. :: attested=The meeting with Alvarado and the return. ; disputed=The tree under which Cortés is said to have wept.
+unit m_w a foot 9000 aztec 0,-1900,0,900,200 Warriors from the city :: Eagle and jaguar warriors led the attack.
+. | 0,-1450,0,500,200 | !0,-850,0,130,400 *0.99 | !0,-350,0,130,600 *0.97 | 0,500
+unit m_s a foot 5000 aztec 700,2350,200,500,150 Men of Tlacopan :: They waited on the shore.
+. | . | . | !450,2150,220 *0.99 | !350,2050,220 *0.97
+unit m_c1 a ship 200 canoe -900,-900,60,900,300 Canoes, south side :: 
+. | !-280,-300,90,1500,150 | !-200,0,90,1700,120 | !-190,350,90 *0.95 | -200,900
+unit m_c2 a ship 200 canoe 900,-900,-60,900,300 Canoes, north side :: 
+. | !280,-300,-90,1500,150 | !200,0,-90,1700,120 | !190,350,-90 *0.95 | 200,900
+unit s_v b foot 600 conquistador 0,-1300,0,90,200 Vanguard :: Under Gonzalo de Sandoval, with the wooden bridge.
+0,-500 | !0,150 *0.95 | !0,900 *0.85 | 0,1800 *0.8 | 0,2400,0,200,100
+unit s_h b horse 90 conquistador-rider 0,-1520,0,60,120 Horsemen :: Horses were almost useless on the narrow road.
+0,-720 | !0,-60 *0.9 | !0,680 *0.6 | 0,1550 *0.35 | 0,2200,0,150,60 *0.27
+unit s_c b foot 400 conquistador 0,-1660,0,90,160 Centre with Cortés :: With the treasure, the guns and the captives.
+0,-860 | !0,-200 *0.9 | !0,450 *0.6 | !0,1350 *0.45 | 0,2100,0,200,100
+unit s_t b foot 5000 tlaxcalan 0,-1850,0,110,500 Tlaxcalan allies :: 
+0,-1050 | !0,-420 *0.95 | !0,200 *0.75 | !0,1000 *0.5 | ~0,1900,0,200,300 *0.42
+unit s_r b foot 300 conquistador 0,-2380,0,90,150 Rearguard :: Under Pedro de Alvarado.
+0,-1580 | !0,-950 *0.9 | !0,-350 *0.45 | !~0,450 *0.15 | ~0,1500 *0.1
+doubt disputed Losses :: Early writers give between 150 and 1,170 Spanish dead and between 1,000 and 4,000 allies.
+doubt approximate The causeway :: It is drawn far wider than it was, and the gaps in it are too small to show. The Mexica bar adds canoes and warriors.

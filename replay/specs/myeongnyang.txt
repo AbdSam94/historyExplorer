@@ -1,0 +1,29 @@
+at 34.5735 126.3040
+bearing 135
+scale 0.6
+exag 1
+sea
+cover woods
+level outline
+where Myeongnyang Strait, south-west Korea :: A channel about 300 m wide between the mainland and Jindo Island. The tide races through it and turns every few hours. :: The strait is certain. Some historians think that part of the fight was in the wider water to the north.
+city Busan 35.105 129.035 The main Japanese base
+city Hansan 34.790 128.500 Where the Korean fleet had been destroyed two months earlier, further east at Chilcheollyang
+side a #1668a8
+side b #b8232f
+phase 75 09:00 Thirteen ships :: The Korean fleet has been destroyed while Yi Sun-sin was in prison. He is admiral again and has 13 ships left. He blocks the northern end of the strait. Some 130 warships come up from the south. :: attested=The 13 ships and Yi's move to the north of the strait. ; disputed=The Japanese numbers, from 120 to 330.
+phase 75 Alone :: The current runs against Yi. His captains hang back in fear. For a long time his flagship holds the strait nearly alone. :: attested=Yi's own diary says that the other ships stayed behind at first.
+phase 60 The others come :: An Wi's ship comes up first, then Kim Ŭngham's, then the rest. The body of the Japanese commander Kurushima Michifusa is pulled from the water. :: attested=The order in which the ships joined, and Kurushima's death.
+phase 75 The tide turns :: The current changes direction and pushes the crowded Japanese ships into one another. The Koreans row in with cannon and rams. :: attested=The turning tide and the collisions. ; disputed=Iron chains across the strait, which Yi's diary does not mention.
+phase 60 Nobody expected this :: About 31 ships are smashed, and Japan's fleet turns back. Not one Korean ship is lost. :: attested=The 31 ships and the Korean fleet without a loss.
+unit k_f a ship 1 junk 80,-450,0,40,30 Yi Sun-sin's flagship :: A heavy two-decked warship with cannon.
+80,-200 | !100,-60 | !100,-20 | !120,120 | 120,300
+unit k_2 a ship 2 junk 80,-800,0,150,40 An Wi and Kim Ŭngham :: The first captains to come forward.
+80,-650 | 80,-560 | !80,-110,0,180,40 | !120,60 | 120,230
+unit k_r a ship 10 junk 0,-1050,0,360,80 The other ships :: They kept their distance in the first hours.
+50,-850 | 60,-800 | !60,-230,0,300,60 @0.3-1 | !100,-60 | 120,120
+unit j_v b ship 31 junk 150,900,180,240,320 Kurushima's vanguard :: The first ships into the narrows.
+150,380 | !120,70 *0.94 | !120,110 *0.75 | !150,350,180,240,350 *0.1 | *0.03
+unit j_m b ship 60 junk 170,1500,180,250,650 Tōdō Takatora's ships :: Only a few at a time could reach the front.
+150,780 | 150,480 | 150,520 | !150,800 *0.99 | 150,1300,0
+unit j_r b ship 42 junk 200,2450,180,500,300 Rear squadrons :: Under Katō Yoshiaki, Wakizaka Yasuharu and others.
+170,1700,180,250,500 | 150,1250 | . | 170,1650 | 300,2700,0,700,300

@@ -1,0 +1,2062 @@
+{
+ "id": "carthage",
+ "title": "Siege of Carthage, 146 BC",
+ "summary": "After a siege of about three years, the Romans fought street by street and burned the city.",
+ "date": "149 to 146 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Near Tunis, Tunisia",
+  "text": "A great port on a headland, joined to Africa by a neck of land and shut off by a triple wall.",
+  "note": "Harbours and the Byrsa hill are known from digs. The wall line and camps are approximate. The coast has changed.",
+  "at": [
+   36.853,
+   10.315
+  ],
+  "label": "Siege of Carthage",
+  "views": [
+   [
+    "Region",
+    36.853,
+    10.315,
+    2.4
+   ],
+   [
+    "Battlefield",
+    36.853,
+    10.315,
+    39.3
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/carthage-region.jpg",
+    "x": 0.5189208984375,
+    "y": 0.380889892578125,
+    "w": 0.019439697265625,
+    "h": 0.017364501953125
+   },
+   {
+    "file": "maps/carthage-field.jpg",
+    "x": 0.5282936096191406,
+    "y": 0.38947486877441406,
+    "w": 0.0007171630859375,
+    "h": 0.0005311965942382812
+   }
+  ],
+  "places": [
+   [
+    "Utica",
+    37.057,
+    10.062,
+    "city",
+    1,
+    "Roman base for the war"
+   ],
+   [
+    "Nepheris",
+    36.6,
+    10.37,
+    "city",
+    1,
+    "Camp of the Carthaginian field army, position approximate"
+   ]
+  ]
+ },
+ "terrain": "battles/carthage-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 1.4,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.4 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 36,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Scipio Aemilianus",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Carthage",
+   "short": "Carthage",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Hasdrubal",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "40,000 to 50,000",
+    "30,000 soldiers and about 60,000 armed civilians"
+   ],
+   [
+    "Losses",
+    "About 17,000",
+    "Most of the city killed; about 50,000 enslaved"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,060 and 80,050."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 3458,
+   "hills": 43
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 20,
+   "title": "149 BC: give us everything",
+   "text": "Rome lands an army and demands weapons and hostages. Carthage hands them over. Then Rome orders the people to leave their city. They shut the gates and make new weapons day and night. Two assaults fail.",
+   "sure": [
+    [
+     "attested",
+     "The demands, the refusal and the failed assaults (Appian)."
+    ]
+   ],
+   "camera": {
+    "r": -472,
+    "f": -1623,
+    "dist": 2087,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 19,
+   "title": "148 BC: a year of failure",
+   "text": "New commanders do no better. The Carthaginian general Hasdrubal raids from the south and then takes over the city.",
+   "sure": [
+    [
+     "attested",
+     "The weak campaign of 148 BC and Hasdrubal's rise."
+    ]
+   ],
+   "camera": {
+    "r": -963,
+    "f": -3790,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "13:00",
+   "play": 55,
+   "title": "147 BC: Scipio shuts the city in",
+   "text": "Scipio Aemilianus, a grandson of the family that beat Hannibal, builds a wall across the land side and a stone dam across the harbour mouth.",
+   "sure": [
+    [
+     "attested",
+     "The siege wall and the dam."
+    ]
+   ],
+   "camera": {
+    "r": -900,
+    "f": -2050,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "15:00",
+   "play": 40,
+   "title": "A fleet from nowhere",
+   "text": "The Carthaginians cut a new channel to the sea and row out with fifty new ships. Three days later they lose the battle. The Romans take the quay beside the harbour.",
+   "sure": [
+    [
+     "attested",
+     "The new channel, the sea fight and the loss of the quay."
+    ],
+    [
+     "approximate",
+     "The number of ships."
+    ]
+   ],
+   "camera": {
+    "r": 1150,
+    "f": -100,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "17:30",
+   "play": 55,
+   "title": "Spring 146 BC: street by street",
+   "text": "The last attack begins from the harbour. Romans fight for six days along three streets of tall houses, floor by floor, up to the Byrsa. Fires burn behind them.",
+   "sure": [
+    [
+     "attested",
+     "About a week of street fighting (Appian)."
+    ]
+   ],
+   "camera": {
+    "r": 452,
+    "f": 349,
+    "dist": 947,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "17:30",
+   "end": "19:30",
+   "play": 25,
+   "title": "The end",
+   "text": "50,000 people come out and are sold as slaves. Hasdrubal surrenders. By tradition his wife throws herself and her children into the burning temple. Scipio weeps and thinks of Rome's own future.",
+   "sure": [
+    [
+     "attested",
+     "The 50,000 captives."
+    ],
+    [
+     "disputed",
+     "That the fields were sown with salt is a modern invention."
+    ]
+   ],
+   "camera": {
+    "r": 85,
+    "f": 461,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_l1",
+   "side": "a",
+   "kind": "foot",
+   "label": "Roman legions, north",
+   "men": 14000,
+   "led": "Scipio Aemilianus",
+   "about": "Against the land wall.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "16:54",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -900.0,
+     -2500.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     -900.0,
+     -2500.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -900.0,
+     -1750.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9799,
+     0.25
+    ],
+    [
+     "08:30",
+     -900.0,
+     -1750.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9331,
+     0.25
+    ],
+    [
+     "08:36",
+     -900.0,
+     -1750.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9331,
+     0.25
+    ],
+    [
+     "10:06",
+     -900.0,
+     -2200.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9291,
+     0.05
+    ],
+    [
+     "10:30",
+     -900.0,
+     -2200.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "10:38",
+     -900.0,
+     -2200.0,
+     0.0,
+     1000.0,
+     90.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "12:30",
+     -900.0,
+     -2000.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "13:00",
+     -900.0,
+     -2000.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "15:00",
+     -900.0,
+     -2000.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "15:08",
+     -900.0,
+     -2000.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "17:00",
+     -700.0,
+     -1400.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8944,
+     0.25
+    ],
+    [
+     "17:30",
+     -700.0,
+     -1400.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "17:36",
+     -700.0,
+     -1400.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "19:06",
+     -400.0,
+     -300.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8623,
+     0.05
+    ],
+    [
+     "19:30",
+     -400.0,
+     -300.0,
+     0.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8395,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_l2",
+   "side": "a",
+   "kind": "foot",
+   "label": "Roman legions, south",
+   "men": 14000,
+   "led": "Scipio Aemilianus",
+   "about": "Later moved to the harbour side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "14:48",
+     "14:59",
+     "front"
+    ],
+    [
+     "16:54",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     -2500.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     100.0,
+     -2500.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     100.0,
+     -1750.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9799,
+     0.25
+    ],
+    [
+     "08:30",
+     100.0,
+     -1750.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9331,
+     0.25
+    ],
+    [
+     "08:36",
+     100.0,
+     -1750.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9331,
+     0.25
+    ],
+    [
+     "10:06",
+     100.0,
+     -2200.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9291,
+     0.05
+    ],
+    [
+     "10:30",
+     100.0,
+     -2200.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "10:38",
+     100.0,
+     -2200.0,
+     0.0,
+     900.0,
+     90.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "12:30",
+     150.0,
+     -2000.0,
+     0.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "13:00",
+     150.0,
+     -2000.0,
+     0.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9064,
+     0.05
+    ],
+    [
+     "14:54",
+     1150.0,
+     -100.0,
+     -20.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.8944,
+     0.25
+    ],
+    [
+     "15:00",
+     1150.0,
+     -100.0,
+     -20.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "15:08",
+     1150.0,
+     -100.0,
+     -20.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "17:00",
+     560.0,
+     300.0,
+     -50.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.8262,
+     0.25
+    ],
+    [
+     "17:30",
+     560.0,
+     300.0,
+     -50.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.7325,
+     0.25
+    ],
+    [
+     "17:36",
+     560.0,
+     300.0,
+     -50.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.7325,
+     0.25
+    ],
+    [
+     "19:06",
+     250.0,
+     450.0,
+     -80.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.7165,
+     0.25
+    ],
+    [
+     "19:30",
+     250.0,
+     450.0,
+     -80.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     0.679,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_l3",
+   "side": "a",
+   "kind": "foot",
+   "label": "Scipio's reserve",
+   "men": 12000,
+   "led": "Scipio Aemilianus",
+   "about": "Fresh men sent in by turns during the street fighting.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionaryMail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -200.0,
+     -3000.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -200.0,
+     -3000.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -200.0,
+     -3000.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -200.0,
+     -3000.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:00",
+     -200.0,
+     -3000.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:15",
+     900.0,
+     250.0,
+     -50.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "17:30",
+     900.0,
+     250.0,
+     -50.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "17:36",
+     900.0,
+     250.0,
+     -50.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.8663,
+     0.25
+    ],
+    [
+     "19:06",
+     80.0,
+     250.0,
+     -20.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8542,
+     0.25
+    ],
+    [
+     "19:30",
+     80.0,
+     250.0,
+     -20.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8261,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_cv",
+   "side": "a",
+   "kind": "horse",
+   "label": "Cavalry",
+   "men": 4000,
+   "led": "Scipio Aemilianus",
+   "about": "Roman riders and Numidians of old King Masinissa.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "eques",
+     1.0
+    ],
+    [
+     "numidian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -600.0,
+     -3100.0,
+     0.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -600.0,
+     -3100.0,
+     0.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -600.0,
+     -3100.0,
+     0.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:21",
+     -600.0,
+     -3100.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:06",
+     -900.0,
+     -3600.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.988,
+     0.25
+    ],
+    [
+     "10:30",
+     -900.0,
+     -3600.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "10:38",
+     -900.0,
+     -3600.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.25
+    ],
+    [
+     "12:30",
+     -200.0,
+     -3500.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "13:00",
+     -200.0,
+     -3500.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "15:00",
+     -200.0,
+     -3500.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "17:30",
+     -200.0,
+     -3500.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ],
+    [
+     "19:30",
+     -200.0,
+     -3500.0,
+     180.0,
+     500.0,
+     80.0,
+     0,
+     0,
+     0.9599,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_fl",
+   "side": "a",
+   "kind": "ship",
+   "label": "Roman fleet",
+   "men": 60,
+   "led": "Scipio Aemilianus",
+   "about": "It watched the coast, but not well enough.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2000.0,
+     1200.0,
+     300.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     2000.0,
+     1200.0,
+     300.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     2000.0,
+     1200.0,
+     300.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:38",
+     2000.0,
+     1200.0,
+     300.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     1500.0,
+     1100.0,
+     310.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     1500.0,
+     1100.0,
+     310.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     1500.0,
+     1100.0,
+     310.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:36",
+     1350.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.9398,
+     0.25
+    ],
+    [
+     "15:00",
+     1350.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7994,
+     0.25
+    ],
+    [
+     "15:08",
+     1350.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7994,
+     0.25
+    ],
+    [
+     "17:00",
+     1500.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7994,
+     0.05
+    ],
+    [
+     "17:30",
+     1500.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7994,
+     0.05
+    ],
+    [
+     "19:30",
+     1500.0,
+     1300.0,
+     320.0,
+     500.0,
+     250.0,
+     0,
+     0,
+     0.7994,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_wl",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the wall",
+   "men": 18000,
+   "led": "Hasdrubal",
+   "about": "Soldiers who had to be rearmed after the surrender of weapons.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "libyan",
+     1.0
+    ],
+    [
+     "carthaginian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:07",
+     "08:29",
+     "front"
+    ],
+    [
+     "16:54",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     0.9727,
+     0.25
+    ],
+    [
+     "10:30",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     0.9727,
+     0.05
+    ],
+    [
+     "13:00",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     0.9454,
+     0.05
+    ],
+    [
+     "15:00",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "15:08",
+     -600.0,
+     -1400.0,
+     180.0,
+     2200.0,
+     40.0,
+     0,
+     0,
+     0.909,
+     0.05
+    ],
+    [
+     "17:00",
+     -300.0,
+     -300.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     0.8271,
+     0.85
+    ],
+    [
+     "17:30",
+     -300.0,
+     -300.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     0.6359,
+     0.85
+    ],
+    [
+     "17:36",
+     -300.0,
+     -300.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     0.6359,
+     0.85
+    ],
+    [
+     "19:06",
+     0.0,
+     480.0,
+     180.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.513,
+     0.85
+    ],
+    [
+     "19:30",
+     0.0,
+     480.0,
+     180.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.2262,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "c_ci",
+   "side": "b",
+   "kind": "foot",
+   "label": "Armed citizens",
+   "men": 50000,
+   "led": "Hasdrubal",
+   "about": "Men and women made weapons, and women cut their hair for catapult ropes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ],
+    [
+     "carthaginian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:54",
+     "17:29",
+     "front"
+    ],
+    [
+     "19:01",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9818,
+     0.05
+    ],
+    [
+     "15:00",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "15:08",
+     100.0,
+     200.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "17:00",
+     200.0,
+     350.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8726,
+     0.25
+    ],
+    [
+     "17:30",
+     200.0,
+     350.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6814,
+     0.25
+    ],
+    [
+     "17:36",
+     200.0,
+     350.0,
+     180.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6814,
+     0.25
+    ],
+    [
+     "19:06",
+     50.0,
+     560.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.5585,
+     0.25
+    ],
+    [
+     "19:30",
+     50.0,
+     560.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.2717,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "c_ha",
+   "side": "b",
+   "kind": "foot",
+   "label": "Hasdrubal's field army",
+   "men": 12000,
+   "led": "Hasdrubal",
+   "about": "Based at Nepheris to the south.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "libyan",
+     1.0
+    ],
+    [
+     "spaniard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ],
+    [
+     "16:54",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1200.0,
+     -4300.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -1200.0,
+     -4300.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -1200.0,
+     -4300.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     -1000.0,
+     -3900.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "10:30",
+     -1000.0,
+     -3900.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "10:57",
+     -1000.0,
+     -3900.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "13:00",
+     600.0,
+     900.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.7269,
+     0.05
+    ],
+    [
+     "13:06",
+     600.0,
+     900.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.7269,
+     0.05
+    ],
+    [
+     "14:36",
+     800.0,
+     700.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.6996,
+     0.25
+    ],
+    [
+     "15:00",
+     800.0,
+     700.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.6359,
+     0.25
+    ],
+    [
+     "15:08",
+     800.0,
+     700.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.6359,
+     0.25
+    ],
+    [
+     "17:00",
+     400.0,
+     500.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.5539,
+     0.25
+    ],
+    [
+     "17:30",
+     400.0,
+     500.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.3627,
+     0.25
+    ],
+    [
+     "19:30",
+     400.0,
+     500.0,
+     180.0,
+     400.0,
+     150.0,
+     0,
+     0,
+     0.1989,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_fl",
+   "side": "b",
+   "kind": "ship",
+   "label": "New Carthaginian ships",
+   "men": 50,
+   "led": "Hasdrubal",
+   "about": "Built in secret from old timber.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "quinquereme",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     850.0,
+     700.0,
+     60.0,
+     120.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     850.0,
+     700.0,
+     60.0,
+     120.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     850.0,
+     700.0,
+     60.0,
+     120.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     850.0,
+     700.0,
+     60.0,
+     120.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     850.0,
+     700.0,
+     60.0,
+     120.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:36",
+     1000.0,
+     1300.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.8361,
+     0.25
+    ],
+    [
+     "15:00",
+     1000.0,
+     1300.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.4538,
+     0.25
+    ],
+    [
+     "15:08",
+     1000.0,
+     1300.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.4538,
+     0.25
+    ],
+    [
+     "17:00",
+     880.0,
+     750.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.4401,
+     0.05
+    ],
+    [
+     "17:30",
+     880.0,
+     750.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.3627,
+     0.05
+    ],
+    [
+     "19:30",
+     880.0,
+     750.0,
+     120.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     0.1352,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Land wall",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     -2200.0,
+     -1500.0
+    ],
+    [
+     -900.0,
+     -1600.0
+    ],
+    [
+     700.0,
+     -1500.0
+    ],
+    [
+     1250.0,
+     -900.0
+    ]
+   ],
+   "r": -2200.0,
+   "f": -1500.0,
+   "note": "Up to 20 m high and 9 m thick, with a ditch in front."
+  },
+  {
+   "name": "Byrsa",
+   "kind": "hill",
+   "r": 0.0,
+   "f": 520.0,
+   "note": "The citadel hill, the last quarter to fall."
+  },
+  {
+   "name": "The two harbours",
+   "kind": "water",
+   "r": 850.0,
+   "f": 680.0,
+   "note": "One for trading ships, and a round one for warships."
+  },
+  {
+   "name": "Roman camp",
+   "kind": "camp",
+   "r": -300.0,
+   "f": -2800.0,
+   "note": "Position approximate."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Carthage, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

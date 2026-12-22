@@ -1,0 +1,33 @@
+# dead 20000 80000
+at 33.3300 117.5500
+bearing 160
+scale 4
+exag 1.5
+cover fields
+clock days
+where Northern Anhui, China :: Flat farmland north of the Huai River. :: The exact site is argued over. Lingbi, Guzhen and even Luyi further west have been proposed.
+city Pengcheng 34.260 117.190 Xiang Yu's capital, modern Xuzhou
+city Wu River crossing 31.880 118.470 Where Xiang Yu died, position approximate
+place camp 0 900 Chu camp :: Position guessed.
+place camp 0 -2600 Han camp :: Position guessed.
+phase 150 07:00 Han Xin goes forward :: Two former allies fight over the fallen Qin empire. Han Xin leads the Han centre against Xiang Yu, the best fighter of the age. He is pushed back. :: attested=Han Xin led the centre, advanced and fell back (Sima Qian). ; disputed=Army sizes. The histories say 300,000 against 100,000.
+phase 120 The wings close :: While Xiang Yu follows, the Han wings under Generals Kong and Pi strike from both sides. Han Xin turns round, and the Chu army is beaten back to its camp. :: attested=The attack by both flanks and the return of the centre.
+phase 150 Songs from home :: The Chu camp is surrounded by rings of Han soldiers. At night the Han army sings the songs of Chu. The men think that their homeland has been lost, and thousands slip away. :: attested=The songs of Chu, still a saying in Chinese for being surrounded.
+phase 120 Escape by night :: Xiang Yu says goodbye to Lady Yu, his companion, and breaks out with 800 horsemen. Without him the camp falls apart. :: attested=The breakout with about 800 riders. ; disputed=Later plays have Lady Yu kill herself. The oldest account does not say so.
+phase 150 The river he would not cross :: Guan Ying's horsemen hunt him to the Wu River. A boatman offers to take him over. Xiang Yu refuses, fights on foot and cuts his own throat. Liu Bang founds the Han dynasty. :: attested=The pursuit and his death by the river (Sima Qian).
+unit h_c a foot 100000 han-foot 0,-1500,0,1100,150 Han Xin's centre :: The first line of the attack.
+!0,-500 *0.9481 | !0,-250 *0.8887 | 0,-350,0,1000,150 | !0,300 *0.8813 | 0,900 *0.8738
+unit h_l a foot 60000 han-foot -1300,-1700,10,800,150 Han left wing :: Under General Kong.
+-1200,-900 | !-800,350,80,800,120 *0.9481 | -950,900,95 | !-500,950,100 *0.9406 | -400,1300
+unit h_r a foot 60000 han-foot 1300,-1700,-10,800,150 Han right wing :: Under General Pi.
+1200,-900 | !800,350,-80,800,120 *0.9481 | 950,900,-95 | !500,950,-100 *0.9406 | 400,1300
+unit h_res a foot 70000 han-foot 0,-2300,0,1500,200 Liu Bang's reserve :: The king of Han with the last lines.
+0,-1700 | 0,-1200 | -100,2100,180,1500,120 @0-1 | . | .
+unit h_cv a horse 5000 han-rider 1900,-2100,0,300,120 Guan Ying's cavalry :: They chased Xiang Yu to the river.
+1900,-1300 | 1700,300 | 1700,1200 | !1700,2300,10 *0.9777 | !1700,4000,20 @0-0.8 *0.9481
+unit c_f b foot 60000 chu-foot 0,500,180,1000,150 Chu infantry :: Hungry after months of campaigning.
+!0,-280 *0.9303 | !0,350 *0.7511 | 0,750,180,700,250 *0.552 | !0,900 *0.3529 | *0.2036
+unit c_r b foot 38000 chu-foot 0,950,180,1000,150 Chu second line :: The men holding the camp.
+0,500 | !0,900 *0.8507 | 0,1100,0,700,200 *0.552 | !*0.3529 | ~500,1700 *0.2036
+unit c_x b horse 2000 chu-rider 0,700,180,220,80 Xiang Yu and his riders :: Said never to have lost a battle in person before this one.
+!0,-380 *0.9502 | !0,250 *0.8507 | 0,850 *0.6018 | !~900,2700,20 @0-1 *0.4027 | !~1650,4350,30 @0-0.8 *0.0244

@@ -1,0 +1,44 @@
+at 40.2220 -74.7650
+bearing 160
+scale 0.35
+exag 1
+cover snow
+level outline
+where Trenton, New Jersey :: A small town of about 100 houses between a creek and the Delaware river. Two main streets meet at the northern end. :: The streets still exist. The other details are approximate.
+city Philadelphia 39.950 -75.150 The capital, which the British could soon have reached
+city New York 40.713 -74.006 Lost by Washington in the summer
+river 70 -5000,1300 -2000,1500 -600,1750 700,2100 2200,2700 5000,3600 Assunpink Creek :: One stone bridge crossed it.
+place town -500 -300 King and Queen Streets :: The upper town.
+place town -450 500 Lower town :: 
+place water 2600 1500 Delaware River :: Crossed by night about 14 km further up. The river itself is not drawn here.
+wood -2300,-900 -1500,-900 -1500,300 -2300,200
+view 1 -300,-900,2600,-30,30
+side a #1668a8
+side b #2f7d4f
+phase 90 06:30 Christmas night :: Washington's army is freezing, beaten and about to go home. In a storm of snow and ice he takes 2,400 men and 18 guns over the Delaware. They are three hours late. :: attested=The storm, the number of men and the landing finished at about three in the morning.
+phase 30 Two roads :: At eight one column under Greene comes in from the north, the other under Sullivan along the river. They arrive within minutes of each other. :: attested=The two columns and the hour.
+phase 25 Guns at the top of the street :: The Hessians run out of the houses. American guns fire straight down both streets. A young lieutenant called James Monroe is wounded as they take the Hessian guns. :: attested=The guns at the head of King and Queen Streets and Monroe's wound.
+phase 25 Rall turns back :: Colonel Rall gathers his men in a field outside the town and leads them back in. They are shot at from three sides, and he falls from his horse. :: attested=Rall's counterattack and his death.
+phase 25 The orchard :: Two regiments give up in an orchard. The third tries to reach the bridge, but Sullivan is already there. :: attested=The surrender of the regiments and the blocked bridge.
+phase 60 The war goes on :: Around 900 prisoners cross the river with Washington. No American has been killed in the fight. New soldiers sign up, and the revolution lives. :: attested=The prisoners, and that the only American dead had frozen on the march.
+unit a_g a foot 1000 continental -300,-3200,0,120,700 Greene's column :: Washington rode with it.
+-450,-2100 | !-500,-1450,0,500,80 | !-450,-1000 | !-650,-700 | !-900,-350,-10 | .
+unit a_s2 a foot 350 continental -900,-3300,-5,100,300 Fermoy's brigade :: Sent to close the road to Princeton.
+-1200,-2200 | -1500,-1300 | -1700,-500,-60,300,60 | !-1750,0,-60 | . | .
+unit a_s a foot 1050 continental 3200,-700,-60,120,700 Sullivan's column :: Along the river road.
+2200,150 | !1200,750,-75,120,600 | !150,950,-80 | !-500,1400,-30,300,120 | !-900,1200,-60 | .
+unit a_k a gun 18 field-gun -400,-3400,0,100,500 Knox's guns :: Henry Knox was a bookseller who had learned about guns from books.
+-480,-2300 | !-530,-1350,0,350,30 | !. | !. | !-700,-700 | .
+unit h_p b foot 50 prussian-1700 -500,-1700,180,80,30 Outpost :: At a cooper's shop on the road.
+. | !-450,-900 | !-400,-300 | !-1000,200 *0.95 | *0.9 | .
+unit h_r b foot 480 prussian-1700 -420,-200,180,150,250 Rall's regiment :: In dark blue coats.
+. | !-450,-300 *0.99 | !~-1100,-100,90 *0.97 | !-800,-200,290,300,50 *0.9 | !*0.88 | .
+unit h_l b foot 480 prussian-1700 -620,200,180,150,250 Lossberg regiment :: In red coats lined with yellow.
+. | !. *0.99 | !~-1200,150,90 *0.97 | !-850,50,290,300,50 *0.88 | !-1150,150 *0.86 | .
+unit h_k b foot 430 prussian-1700 -450,750,180,150,200 Knyphausen regiment :: 
+. | . | -900,700,90 | !-1050,1150,150 *0.97 | !-1000,1350 *0.96 | .
+unit h_o b foot 60 hussar 200,900,90,100,40 Riders and guards :: Some got away over the bridge.
+. | . | ~-600,1500,-100 | ~-900,2700,180 | ~-1000,4000 | .
+unit h_g b gun 6 field-gun -400,-350,180,100,40 Hessian guns :: 
+. | !. | !. *0.5 | !-900,700,290 *0.4 | *0.3 | .
+doubt approximate Prisoners :: The bar counts killed and wounded. About 900 Hessians were taken prisoner on top of that.

@@ -1,0 +1,40 @@
+# dead 8000 75000
+at 34.7300 114.0100
+bearing 0
+scale 3
+exag 2
+cover fields
+clock days
+river 90 -9000,3700 -6000,3300 -3000,3500 0,3250 3000,3500 6000,3100 9000,3500 Yellow River :: Its bed has moved many times since. This line is an estimate.
+where Guandu, near Zhengzhou, central China :: Flat farmland south of the Yellow River, on the road to Cao Cao's capital. :: The area is known, the exact ground is not. Wuchao is drawn closer than it was; the raiders marched about 17 km.
+city Xu 34.030 113.850 Cao Cao's capital, where he kept the emperor
+city Ye 36.330 114.620 Yuan Shao's capital
+place camp 0 -850 Cao Cao's camp :: Behind walls and ditches at Guandu.
+place camp 0 1500 Yuan Shao's camp :: Position approximate.
+place camp 3100 2300 Wuchao :: Where Yuan Shao kept his grain.
+phase 150 06:00 Yuan Shao comes south :: Yuan Shao, the strongest warlord of the north, crosses the Yellow River with 110,000 men. Cao Cao has far fewer. He has already killed two enemy generals in earlier fights and falls back to Guandu. :: attested=The deaths of Yan Liang and Wen Chou before the main battle. ; disputed=The size of both armies. Chinese histories tend to make Cao Cao's smaller.
+phase 180 Months behind earthworks :: Both sides dig in. Yuan Shao raises mounds and digs towards the camp. Cao Cao answers in kind. His food is running out. :: attested=The long stalemate behind earthworks.
+phase 90 A deserter with a secret :: Xu You, an adviser of Yuan Shao, changes sides. He tells Cao Cao that the enemy's grain is at Wuchao, badly guarded. Cao Cao leaves the same night with picked men. :: attested=Xu You's change of side and the night march. ; approximate=The number of raiders, given as 5,000 in the histories.
+phase 90 Fire at Wuchao :: The raiders set the grain on fire and beat Chunyu Qiong, its guard. Yuan Shao sends only a small force to help him. He sends his main force against Cao Cao's camp instead. :: attested=The burning of Wuchao and the attack on the camp at Guandu.
+phase 90 The camp holds :: Cao Hong holds the camp. When the attackers hear that the grain is gone, their generals Zhang He and Gao Lan give up and join Cao Cao. :: attested=The surrender of Zhang He and Gao Lan.
+phase 120 Eight hundred riders :: Yuan Shao's army falls apart. He escapes over the river with about 800 horsemen. Cao Cao goes on to unite the north of China. :: attested=The flight with 800 riders. ; disputed=The 70,000 to 80,000 dead. Many of them were prisoners killed afterwards.
+unit c_m a foot 22000 chinese-ancient 0,-420,0,1500,120 Cao Hong's camp guard :: They held the walls while Cao Cao was away.
+!0,-380 *0.9796 | !. *0.8638 | . | !. *0.7821 | !0,-250 *0.7277 | 0,900,0
+unit c_b a light 8000 chinese-crossbow 0,-560,0,1300,60 Crossbowmen :: Behind the camp walls.
+. | !. *0.9319 | . | !. *0.8638 | . | 200,700
+unit c_r a horse 5000 han-rider -400,-1000,0,400,150 Cao Cao's raiders :: Picked men, foot and horse, with enemy flags. Each carried a bundle of firewood.
+. | . | 2100,900,50 @0-1 | !3000,2150,20 *0.9319 | 1700,1400,280 *0.9183 | !500,2100,0
+unit c_x a foot 5000 han-foot 1150,-650,0,500,100 Flank guard :: Under Cao Cao's trusted officers.
+. | !. *0.9319 | . | !. *0.8979 | !950,-100 | 900,1200
+unit y_1 b foot 32000 chinese-ancient -950,2100,180,1100,200 Yuan Shao's right :: Men from the northern plain.
+-850,450 | !-850,-60 *0.9599 | -850,250 | . | . | ~-1200,2300,350 *0.4481
+unit y_2 b foot 30000 zhao-foot 850,2100,180,1100,200 Yuan Shao's left :: Behind them stood the mounds for the archers.
+850,450 | !850,-60 *0.9599 | 850,250 | . | !700,-40 *0.9298 | ~1200,2200,10 *0.4481
+unit y_3 b foot 22000 chinese-ancient 0,2600,180,900,200 Zhang He and Gao Lan :: Sent against the camp, they changed sides.
+0,1150 | . | . | !0,-60 @0.2-1 *0.8997 | !. *0.8495 | *0.02
+unit y_g b foot 10000 levy 3100,2500,200,500,150 Chunyu Qiong's guard :: At the grain store.
+. | . | . | !3050,2350 *0.4983 | ~3300,2900,20 *0.1973 | *0.097
+unit y_c b horse 10000 han-rider 1900,2400,180,700,120 Yuan Shao's cavalry :: The north was famous for its horses.
+1900,900 | . *0.9699 | . | 2300,1600,60 @0.3-1 *0.9498 | !2300,1500,60 *0.7993 | ~1900,3000,350 *0.4983
+unit y_h b horse 6000 han-rider 0,2900,180,400,120 Yuan Shao's guard :: With the commander and his sons.
+0,1700 | . | . | . | . | ~0,4300,0 @0-1 *0.1371

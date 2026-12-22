@@ -1,0 +1,1925 @@
+{
+ "id": "constantinople-717",
+ "title": "Siege of Constantinople, 717",
+ "summary": "Greek fire, a hard winter and Bulgar attacks wrecked the besieging army and fleet.",
+ "date": "717 to 718",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Constantinople, today Istanbul",
+  "text": "A city on a point of land, with sea on two sides and three lines of wall on the third.",
+  "note": "The walls still stand. Camps and anchorages are approximate.",
+  "at": [
+   41.013,
+   28.945
+  ],
+  "label": "Siege of Constantinople",
+  "views": [
+   [
+    "Region",
+    41.013,
+    28.945,
+    2.4
+   ],
+   [
+    "Battlefield",
+    41.013,
+    28.945,
+    22.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/constantinople-717-region.jpg",
+    "x": 0.5706787109375,
+    "y": 0.365478515625,
+    "w": 0.019439697265625,
+    "h": 0.018402099609375
+   },
+   {
+    "file": "maps/constantinople-717-field.jpg",
+    "x": 0.5797224044799805,
+    "y": 0.3743734359741211,
+    "w": 0.0013580322265625,
+    "h": 0.0010061264038085938
+   }
+  ],
+  "places": [
+   [
+    "Chalcedon",
+    40.985,
+    29.025,
+    "city",
+    1,
+    "On the Asian shore"
+   ],
+   [
+    "Amorium",
+    39.02,
+    31.289,
+    "city",
+    1,
+    "Where Leo first tricked Maslama"
+   ],
+   [
+    "Pliska",
+    43.387,
+    27.131,
+    "city",
+    1,
+    "Capital of the Bulgars"
+   ]
+  ]
+ },
+ "terrain": "battles/constantinople-717-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270.0
+ },
+ "figure": {
+  "men": 37,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Byzantium and Bulgaria",
+   "short": "Byzantium and Bulgaria",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Leo III",
+     "",
+     ""
+    ],
+    [
+     "Tervel of Bulgaria",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Umayyad Caliphate",
+   "short": "Umayyad Caliphate",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Maslama ibn Abd al-Malik",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 27,000",
+    "About 120,000 (al-Mas'udi)"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Very heavy; most of the fleet lost"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27,000 and 81,000."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 3500,
+   "hills": 76
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 18,
+   "title": "August 717: the city is closed in",
+   "text": "Maslama, brother of the caliph, brings a huge army over the Hellespont and builds a wall right across the land side. Inside is Leo, emperor for only a few months.",
+   "sure": [
+    [
+     "attested",
+     "The siege wall and the start in the summer of 717."
+    ],
+    [
+     "disputed",
+     "Arab numbers. Al-Mas'udi gives 120,000 men, and Theophanes gives 1,800 ships."
+    ]
+   ],
+   "camera": {
+    "r": -65,
+    "f": 1040,
+    "dist": 1722,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 55,
+   "title": "3 September: fire on the sea",
+   "text": "The fleet arrives and sails for the Bosphorus. The wind drops, and Leo's ships come out with Greek fire, a burning liquid blown from pipes. That night a chain closes the harbour.",
+   "sure": [
+    [
+     "attested",
+     "The attack with Greek fire on the rearguard and the chain."
+    ]
+   ],
+   "camera": {
+    "r": -780,
+    "f": -1860,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "13:00",
+   "play": 55,
+   "title": "The winter",
+   "text": "Snow lies on the ground for weeks. The army outside runs out of food and eats its horses and camels. Sickness follows.",
+   "sure": [
+    [
+     "attested",
+     "The harsh winter, hunger and disease in the camp."
+    ]
+   ],
+   "camera": {
+    "r": 1012,
+    "f": -2797,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "15:00",
+   "play": 55,
+   "title": "Spring 718: crews change sides",
+   "text": "New fleets come from Egypt and Africa. Many of their sailors are Christians. They row over to the city by night and tell Leo where the ships are hidden. He burns them.",
+   "sure": [
+    [
+     "attested",
+     "The desertion of the Christian crews and the destruction of the fleets."
+    ]
+   ],
+   "camera": {
+    "r": -3158,
+    "f": -3259,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "17:00",
+   "play": 42,
+   "title": "The Bulgars",
+   "text": "Leo's ally Tervel, khan of the Bulgars, falls on the camp from the north-west. The army that besieges the city is now besieged itself.",
+   "sure": [
+    [
+     "attested",
+     "The Bulgar attacks and a heavy Arab defeat."
+    ],
+    [
+     "approximate",
+     "When the main attack came."
+    ]
+   ],
+   "camera": {
+    "r": 555,
+    "f": 2552,
+    "dist": 999,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "17:00",
+   "end": "19:00",
+   "play": 55,
+   "title": "15 August 718: they leave",
+   "text": "After a year the caliph calls the army home. Storms wreck most of the ships on the way. Constantinople stays Christian for seven more centuries.",
+   "sure": [
+    [
+     "attested",
+     "The withdrawal on 15 August 718 and the losses at sea."
+    ],
+    [
+     "disputed",
+     "The dead: 150,000 to 300,000 in old books."
+    ]
+   ],
+   "camera": {
+    "r": -477,
+    "f": 3694,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "b_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men on the walls",
+   "men": 9000,
+   "led": "Leo III, Tervel of Bulgaria",
+   "about": "Soldiers and townspeople.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:05",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "15:00",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "17:00",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     0.9351,
+     0.25
+    ],
+    [
+     "19:00",
+     0.0,
+     605.0,
+     0.0,
+     1700.0,
+     40.0,
+     0,
+     0,
+     0.9351,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Reserve",
+   "men": 5900,
+   "led": "Leo III, Tervel of Bulgaria",
+   "about": "Inside the city, with grain for a year in store.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "15:00",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "17:00",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "19:00",
+     44.0,
+     101.0,
+     0.0,
+     700.0,
+     70.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_s",
+   "side": "a",
+   "kind": "ship",
+   "label": "Leo's fire ships",
+   "men": 100,
+   "led": "Leo III, Tervel of Bulgaria",
+   "about": "They blew burning liquid from tubes on the bow.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "14:42",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     285.0,
+     -1247.0,
+     205.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     285.0,
+     -1247.0,
+     205.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     285.0,
+     -1247.0,
+     205.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     -489.0,
+     -1714.0,
+     230.0,
+     240.0,
+     140.0,
+     0,
+     0,
+     0.9883,
+     0.25
+    ],
+    [
+     "10:30",
+     -489.0,
+     -1714.0,
+     230.0,
+     240.0,
+     140.0,
+     0,
+     0,
+     0.9611,
+     0.25
+    ],
+    [
+     "10:38",
+     -489.0,
+     -1714.0,
+     230.0,
+     240.0,
+     140.0,
+     0,
+     0,
+     0.9611,
+     0.25
+    ],
+    [
+     "12:30",
+     262.0,
+     -1253.0,
+     202.0,
+     160.0,
+     160.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "13:00",
+     262.0,
+     -1253.0,
+     202.0,
+     160.0,
+     160.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "13:24",
+     262.0,
+     -1253.0,
+     202.0,
+     160.0,
+     160.0,
+     0,
+     0,
+     0.9611,
+     0.05
+    ],
+    [
+     "14:48",
+     -2535.0,
+     -3024.0,
+     240.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9494,
+     0.25
+    ],
+    [
+     "15:00",
+     -2535.0,
+     -3024.0,
+     240.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9222,
+     0.25
+    ],
+    [
+     "17:00",
+     -2535.0,
+     -3024.0,
+     240.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ],
+    [
+     "17:06",
+     -2535.0,
+     -3024.0,
+     240.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ],
+    [
+     "18:36",
+     -311.0,
+     -2117.0,
+     270.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ],
+    [
+     "19:00",
+     -311.0,
+     -2117.0,
+     270.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_b",
+   "side": "a",
+   "kind": "horse",
+   "label": "Tervel's Bulgars",
+   "men": 12000,
+   "led": "Leo III, Tervel of Bulgaria",
+   "about": "Horsemen from north of the Balkans.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:31",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2980.0,
+     3696.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     2980.0,
+     3696.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     2980.0,
+     3696.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     2980.0,
+     3696.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     2980.0,
+     3696.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:36",
+     2091.0,
+     3360.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     2091.0,
+     3360.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:06",
+     2091.0,
+     3360.0,
+     240.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:36",
+     845.0,
+     2856.0,
+     230.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9455,
+     0.25
+    ],
+    [
+     "17:00",
+     845.0,
+     2856.0,
+     230.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8184,
+     0.25
+    ],
+    [
+     "17:06",
+     845.0,
+     2856.0,
+     230.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8184,
+     0.25
+    ],
+    [
+     "18:36",
+     1423.0,
+     3192.0,
+     230.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8184,
+     0.05
+    ],
+    [
+     "19:00",
+     1423.0,
+     3192.0,
+     230.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8184,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Maslama's army, north",
+   "men": 36000,
+   "led": "Maslama ibn Abd al-Malik",
+   "about": "Syrians, the best troops of the caliphate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "16:31",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     356.0,
+     1310.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.9898,
+     0.25
+    ],
+    [
+     "08:30",
+     356.0,
+     1310.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.25
+    ],
+    [
+     "08:36",
+     356.0,
+     1310.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.25
+    ],
+    [
+     "10:06",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.05
+    ],
+    [
+     "10:30",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.05
+    ],
+    [
+     "13:00",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.6825,
+     0.05
+    ],
+    [
+     "15:00",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.5691,
+     0.05
+    ],
+    [
+     "15:06",
+     400.0,
+     1882.0,
+     190.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.5691,
+     0.05
+    ],
+    [
+     "15:51",
+     400.0,
+     1882.0,
+     30.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.5691,
+     0.25
+    ],
+    [
+     "16:36",
+     445.0,
+     2251.0,
+     30.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.5147,
+     0.25
+    ],
+    [
+     "17:00",
+     445.0,
+     2251.0,
+     30.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.3877,
+     0.25
+    ],
+    [
+     "17:06",
+     445.0,
+     2251.0,
+     30.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.3877,
+     0.25
+    ],
+    [
+     "18:36",
+     -356.0,
+     4032.0,
+     350.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.3809,
+     0.85
+    ],
+    [
+     "19:00",
+     -356.0,
+     4032.0,
+     350.0,
+     1100.0,
+     200.0,
+     0,
+     0,
+     0.3423,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "a_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Maslama's army, south",
+   "men": 34000,
+   "led": "Maslama ibn Abd al-Malik",
+   "about": "Close to the shore and the supply ships.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:08",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -578.0,
+     1378.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.9898,
+     0.25
+    ],
+    [
+     "08:30",
+     -578.0,
+     1378.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.25
+    ],
+    [
+     "08:36",
+     -578.0,
+     1378.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.25
+    ],
+    [
+     "10:06",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.05
+    ],
+    [
+     "10:30",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.966,
+     0.05
+    ],
+    [
+     "13:00",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.6825,
+     0.05
+    ],
+    [
+     "15:00",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.5691,
+     0.05
+    ],
+    [
+     "17:00",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.4897,
+     0.05
+    ],
+    [
+     "17:06",
+     -623.0,
+     2016.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.4897,
+     0.05
+    ],
+    [
+     "17:42",
+     -623.0,
+     2016.0,
+     350.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.4897,
+     0.85
+    ],
+    [
+     "18:36",
+     -934.0,
+     4200.0,
+     350.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.4812,
+     0.85
+    ],
+    [
+     "19:00",
+     -934.0,
+     4200.0,
+     350.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     0.433,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "a_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "Arab cavalry",
+   "men": 10000,
+   "led": "Maslama ibn Abd al-Malik",
+   "about": "Most of the horses were eaten in the winter.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:31",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.433,
+     0.05
+    ],
+    [
+     "15:00",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.3764,
+     0.05
+    ],
+    [
+     "15:06",
+     -133.0,
+     2688.0,
+     180.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.3764,
+     0.05
+    ],
+    [
+     "15:51",
+     -133.0,
+     2688.0,
+     40.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.3764,
+     0.25
+    ],
+    [
+     "16:36",
+     445.0,
+     2789.0,
+     40.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.3254,
+     0.25
+    ],
+    [
+     "17:00",
+     445.0,
+     2789.0,
+     40.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.2063,
+     0.25
+    ],
+    [
+     "17:06",
+     445.0,
+     2789.0,
+     40.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.2063,
+     0.25
+    ],
+    [
+     "18:36",
+     -667.0,
+     4368.0,
+     350.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.2012,
+     0.85
+    ],
+    [
+     "19:00",
+     -667.0,
+     4368.0,
+     350.0,
+     1000.0,
+     120.0,
+     0,
+     0,
+     0.1723,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "a_f",
+   "side": "b",
+   "kind": "ship",
+   "label": "The Arab fleet",
+   "men": 700,
+   "led": "Maslama ibn Abd al-Malik",
+   "about": "Large transports and warships.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2180.0,
+     1512.0,
+     190.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -2180.0,
+     1512.0,
+     190.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -2180.0,
+     1512.0,
+     190.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     -890.0,
+     -1915.0,
+     110.0,
+     320.0,
+     700.0,
+     0,
+     0,
+     0.9728,
+     0.25
+    ],
+    [
+     "10:30",
+     -890.0,
+     -1915.0,
+     110.0,
+     320.0,
+     700.0,
+     0,
+     0,
+     0.9093,
+     0.25
+    ],
+    [
+     "10:38",
+     -890.0,
+     -1915.0,
+     110.0,
+     320.0,
+     700.0,
+     0,
+     0,
+     0.9093,
+     0.25
+    ],
+    [
+     "12:30",
+     1646.0,
+     -3091.0,
+     124.0,
+     180.0,
+     560.0,
+     0,
+     0,
+     0.8974,
+     0.05
+    ],
+    [
+     "13:00",
+     1646.0,
+     -3091.0,
+     124.0,
+     180.0,
+     560.0,
+     0,
+     0,
+     0.8299,
+     0.05
+    ],
+    [
+     "15:00",
+     1646.0,
+     -3091.0,
+     124.0,
+     180.0,
+     560.0,
+     0,
+     0,
+     0.7732,
+     0.05
+    ],
+    [
+     "17:00",
+     1646.0,
+     -3091.0,
+     124.0,
+     180.0,
+     560.0,
+     0,
+     0,
+     0.7165,
+     0.05
+    ],
+    [
+     "17:06",
+     1646.0,
+     -3091.0,
+     124.0,
+     180.0,
+     560.0,
+     0,
+     0,
+     0.7165,
+     0.05
+    ],
+    [
+     "17:32",
+     1646.0,
+     -3091.0,
+     290.0,
+     180.0,
+     800.0,
+     0,
+     0,
+     0.7165,
+     0.85
+    ],
+    [
+     "18:36",
+     -890.0,
+     -1915.0,
+     290.0,
+     300.0,
+     800.0,
+     0,
+     0,
+     0.657,
+     0.85
+    ],
+    [
+     "19:00",
+     -890.0,
+     -1915.0,
+     290.0,
+     300.0,
+     800.0,
+     0,
+     0,
+     0.3197,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "a_n",
+   "side": "b",
+   "kind": "ship",
+   "label": "New fleets from Egypt and Africa",
+   "men": 300,
+   "led": "Maslama ibn Abd al-Malik",
+   "about": "Anchored on the Asian side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:57",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -4359.0,
+     -3192.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -4359.0,
+     -3192.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -4359.0,
+     -3192.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -4359.0,
+     -3192.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -3158.0,
+     -3259.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.706,
+     0.25
+    ],
+    [
+     "15:00",
+     -3158.0,
+     -3259.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "17:00",
+     -3158.0,
+     -3259.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "19:00",
+     -3158.0,
+     -3259.0,
+     120.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Theodosian Walls",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     1134.0,
+     151.0
+    ],
+    [
+     712.0,
+     403.0
+    ],
+    [
+     267.0,
+     605.0
+    ],
+    [
+     -222.0,
+     756.0
+    ],
+    [
+     -845.0,
+     790.0
+    ]
+   ],
+   "r": 1134.0,
+   "f": 151.0,
+   "note": "Three hundred years old and never broken."
+  },
+  {
+   "name": "Arab siege wall",
+   "kind": "wall",
+   "height": 5,
+   "line": [
+    [
+     1557.0,
+     1243.0
+    ],
+    [
+     756.0,
+     1747.0
+    ],
+    [
+     -44.0,
+     2016.0
+    ],
+    [
+     -1156.0,
+     2184.0
+    ]
+   ],
+   "r": 1557.0,
+   "f": 1243.0,
+   "note": "A double wall of stones, one face to the city and one to the open country."
+  },
+  {
+   "name": "Hagia Sophia",
+   "kind": "town",
+   "r": -196.0,
+   "f": -1176.0,
+   "note": "The great church near the tip of the city."
+  },
+  {
+   "name": "Maslama's camp",
+   "kind": "camp",
+   "r": 0.0,
+   "f": 2520.0,
+   "note": "Between the two siege walls."
+  },
+  {
+   "name": "The Golden Horn",
+   "kind": "water",
+   "r": 445.0,
+   "f": -773.0,
+   "note": "Closed with a chain."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2.5 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Byzantium and Bulgaria",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Umayyad Caliphate",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Constantinople, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717–718)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

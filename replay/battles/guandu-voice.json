@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   17.66
+  ],
+  [
+   19.26,
+   9.45
+  ],
+  [
+   29.51,
+   18.94
+  ],
+  [
+   49.26,
+   14.49
+  ],
+  [
+   64.54,
+   10.01
+  ],
+  [
+   75.35,
+   20.63
+  ]
+ ],
+ "lines": [
+  "China, the year two hundred. The empire of the Han is breaking apart, and warlords fight over the pieces. Yuan Shao, the strongest in the north, crosses the Yellow River with a hundred and ten thousand men. Cao Cao has far fewer. He falls back to Guandu, and digs in.",
+  "For months, neither side can move the other. They raise mounds, and shoot down from them. They dig tunnels. And Cao Cao is running out of food.",
+  "Then a man comes over from the enemy camp. He is Xu You, an adviser of Yuan Shao, and he knows a secret. All the enemy's grain is stored in one place, at Wuchao, and it is badly guarded. It could be a trap. Cao Cao decides to trust him. He leaves the same night, with his best men.",
+  "They reach Wuchao, and set the grain on fire. Yuan Shao sees the flames in the sky. He sends only a small force to save his food. His main force he sends against Cao Cao's camp, while Cao Cao is away.",
+  "But the camp holds. And then the attackers hear the news: the grain is gone. There will be nothing to eat. Their own generals give up, and go over to Cao Cao.",
+  "Yuan Shao's great army falls apart. He escapes across the river, with about eight hundred horsemen. Tens of thousands of his men are dead, and many of them were prisoners, killed afterwards. Cao Cao will go on to unite the north of China. But when he turns to the south, eight years later, he will find a wider river in his way."
+ ]
+}

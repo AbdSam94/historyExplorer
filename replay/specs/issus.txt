@@ -1,0 +1,44 @@
+# dead 450 20000
+at 36.7520 36.2160
+bearing 5
+scale 1.2
+exag 1.6
+sea
+cover mediterranean
+where The Gulf of Iskenderun, southern Turkey :: A strip of coast less than 3 km wide between the mountains and the sea, cut by a small river, the Pinarus. :: It is not certain which stream was the Pinarus. This replay uses the Payas, as Hammond and others do. The older choice is the Deli Tchai, further north.
+city Issus 36.840 36.170 Taken by Darius just before the battle, position approximate
+city Tarsus 36.917 34.895 Where Alexander had been ill
+river 25 -2500,350 0,350 2500,350 River Pinarus :: The Persians lined its bank and put up stakes in places.
+place hill 1700 200 Foothills :: Persian troops here threatened Alexander's right.
+phase 120 11:00 Back to back :: Two armies looking for each other have passed on either side of the mountains. Darius III is now behind Alexander. Alexander turns round and marches north up the narrow coast. :: attested=The armies passed each other, and Darius took Issus. ; disputed=The size of the Persian army. Modern estimates run from 50,000 to 158,000.
+phase 60 Facing each other over the river :: Darius stands behind the Pinarus with his Greek hired soldiers in the middle and most of his horsemen by the sea. Alexander sends the Thessalian cavalry to Parmenion on the left to meet them. :: attested=The order of both lines (Arrian). ; disputed=Which river it was.
+phase 40 Two attacks at once :: Persian heavy cavalry charges along the beach at Parmenion. In the middle the pikemen lose their order in the river bed, and the Greek mercenaries drive them back. :: attested=The trouble of the phalanx and the cavalry fight by the sea.
+phase 30 Alexander crosses :: On the right, the guards storm the bank and break the Persian infantry there. Alexander rides through the gap with his Companions and turns towards Darius. :: attested=The breakthrough on the right and the ride at Darius.
+phase 40 Darius leaves the field :: The Great King turns his chariot and flees. The mercenaries, struck from the side, fall apart. When the horsemen by the sea see that the king is gone, they run too. :: attested=The flight of Darius and the collapse that followed.
+phase 90 The chase :: Alexander hunts Darius until dark but does not catch him. In the camp he finds the king's mother, wife and children and treats them with respect. :: attested=The pursuit and the capture of the royal family. ; approximate=About 20,000 or more Persian dead. Alexander's side counted 450 dead and missing.
+unit m_comp a horse 1800 companion 800,-2300,0,280,60 Companion cavalry :: Led by Alexander himself.
+. | 900,-250 | . | !850,520,-20 @0.05-0.7 *0.9884 | !150,800,-60 *0.9711 | 600,3000,10
+unit m_hyp a foot 3000 hypaspist 560,-2350,0,240,40 Hypaspists :: Elite foot guards.
+. | 560,-250 | 560,-50 | !600,480 *0.9913 | !300,650,-50 *0.9855 | 400,1800,0
+unit m_ph a foot 9000 phalangite 60,-2350,0,720,60 Phalanx :: Six brigades of pikemen.
+. | 60,-300 | !60,170 *0.9913 | !60,60 *0.9855 | !50,430 *0.9798 | 50,1700
+unit m_all a foot 12000 hoplite 0,-2700,0,1100,60 Greek allies and mercenaries :: The second line.
+. | 0,-650 | 0,-300 | . | 0,150 | 0,1100
+unit m_lt a light 5000 peltast 1300,-2300,10,350,60 Agrianians, archers and light troops :: They chased the Persians off the foothills.
+. | !1500,-150 *0.9942 | !1500,100 | 1250,400 | 1000,900 | 900,1900
+unit m_th a horse 1800 thessalian -560,-2350,0,320,70 Thessalian cavalry :: Parmenion's best horsemen, sent to the left at the last moment.
+. | -680,-300 | !-690,-280 *0.9826 | !-690,-420 *0.9653 | !-690,-100 *0.9537 | -500,2200
+unit m_ally a horse 1300 greek-rider -830,-2350,0,200,60 Allied Greek cavalry and light horse :: By the beach.
+. | -930,-330 | !-930,-320 *0.9826 | !-920,-450 *0.9653 | !-920,-150 *0.9537 | -700,1700
+unit p_car b horse 11000 persian-cataphract -800,1500,180,560,250 Persian heavy cavalry :: Under Nabarzanes, sent to the side by the sea.
+. | -800,600 | !-810,-160,180,520,280 *0.9726 | !-800,-280 *0.9453 | ~-750,900 *0.8358 | ~-500,3300 *0.7445
+unit p_gr b foot 10000 hoplite 50,1200,180,760,60 Greek mercenaries :: Hired spearmen in front of the king.
+. | 50,420 | !50,280 *0.9818 | !. *0.9544 | !~200,700 *0.7719 | ~900,3000 *0.6807
+unit p_cd b foot 20000 kardakes 760,1200,185,640,130 Kardakes :: Young Persians trained as heavier infantry.
+. | 760,420 | . | !~780,650 *0.8905 | ~800,1700 *0.7719 | ~1000,3600 *0.6807
+unit p_dk b horse 3000 persian-guard 50,1450,180,260,70 Darius and his guard :: The king in his chariot, with his household horsemen.
+. | 50,620 | . | !. *0.9726 | ~300,1900 @0-1 *0.8631 | ~900,4000 *0.8175
+unit p_hl b light 6000 persian-archer 1800,300,200,300,80 Troops on the foothills :: Meant to come round Alexander's flank.
+. | !. *0.9818 | ~1900,500 *0.9635 | . | ~1900,1500 | ~1700,3000
+unit p_lv b foot 30000 persian-foot 100,2300,180,1500,200 Second line :: Levies packed so deep that most never fought.
+. | 100,1000 | . | . | ~200,1800 *0.9088 | ~500,3800 *0.7719

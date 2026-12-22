@@ -1,0 +1,40 @@
+# dead 1500 17500
+at 52.4085 8.1290
+bearing 0
+scale 1.6
+exag 2
+cover woods
+wood -4500,-1900 4500,-1900 4500,-420 2600,-420 1200,-460 0,-480 -1200,-460 -2600,-420 -4500,-420
+wood 1500,620 4200,650 4200,1500 1500,1400
+wood -3800,650 -1600,640 -1700,1300 -3800,1400
+clock days
+where Kalkriese, north-west Germany :: A narrow strip of dry ground between a wooded hill and a wide bog, north of today's Osnabrück. :: Thousands of Roman finds make Kalkriese likely for the last part of the fight. Some scholars still doubt it. The first day happened further along the march and is drawn here too.
+city Vetera 51.645 6.470 Roman base on the Rhine
+city Aliso 51.660 7.150 Roman fort; its exact place is debated
+place hill 100 -1150 Kalkriese Hill :: Wooded slopes south of the path.
+place water 200 1150 The Great Bog :: Wet ground that closed the northern side.
+wall 5 -900,-190 -640,-260 -380,-170 -120,-250 140,-160 400,-230 660,-170 Turf wall :: A zig-zag bank along the foot of the hill, 400 m of it dug up.
+phase 150 06:00 A column 15 kilometres long :: Three legions, with wagons and families, march through the forest on narrow, muddy tracks. Arminius, a German officer in Roman service, has told Governor Varus of a small revolt. It is a trap. :: attested=Arminius's false report and a column of 15 to 20 km.
+phase 150 The forest attacks :: Rain pours down. Germans throw spears from the trees on all sides, and the stretched-out column cannot form a line. :: attested=The attack from all sides in heavy rain. ; approximate=Units are drawn closer together than they really were.
+phase 150 A camp in the dark :: The Romans dig a camp for the night, burn wagons and count their losses. Then they march on, hoping to break out to the west. :: attested=The night camp and the attempt to break out.
+phase 180 The wall at the bog :: The path squeezes between the hill and the bog. The Germans have built a bank of turf beside it. The Romans storm it and are thrown back. :: attested=The failed attack on the wall, and the strip of about 100 m left open.
+phase 120 Every man for himself :: Vala rides off with the cavalry, but they are caught. Varus, wounded, falls on his sword. Whole units die where they stand or give up. :: attested=The flight and death of Vala, and the death of Varus.
+phase 120 Three legions gone :: Hardly anyone gets back to the Rhine. Augustus is said to cry: "Varus, give me back my legions!" Rome never makes the land beyond the Rhine a province again. :: attested=The loss of all three legions. ; disputed=The words of Augustus come from Suetonius, a century later.
+unit g_1 a foot 7000 german 2000,-900,0,900,60 Cherusci :: The tribe of Arminius himself.
+. | !1700,-150,0,1200,50 *0.9811 | 900,-700 | !350,-230,0,900,40 *0.9434 | !300,40 *0.9245 | .
+unit g_2 a foot 6000 german 900,-1100,0,900,60 Bructeri and Marsi :: Neighbours who joined the revolt.
+. | !700,-150,0,1000,50 *0.9811 | -200,-700 | !-550,-250,0,900,40 *0.9434 | !-500,30 *0.9245 | .
+unit g_3 a foot 5000 german 3000,1300,180,800,60 Germans in the woods to the north :: They knew the ways through the wet ground.
+. | !2100,560,180,900,50 *0.9811 | 1500,900,190 | !1250,260,250,360,60 *0.9528 | !900,150,265 *0.934 | .
+unit g_4 a foot 4000 german -2300,-700,60,500,60 Germans ahead of the column :: They closed the way west.
+. | . | . | !-1350,-150,80,400,60 *0.9717 | !-1050,50,90 *0.9528 | .
+unit r_17 b foot 5000 legionary 1100,200,270,60,900 Seventeenth Legion :: Its number was never used again.
+700,200 | !600,200 *0.8624 | 0,250,270,200,300 | !-450,-40,190,600,60 *0.5415 | !~-700,150,270,300,150 *0.193 | *0.1013
+unit r_18 b foot 5000 legionary 2100,220,270,60,900 Eighteenth Legion :: One of its centurions, Marcus Caelius, has a gravestone in Xanten.
+1700,220 | !1550,220 *0.8624 | 500,300,270,200,300 | !100,0,180,500,60 *0.5415 | !~-100,200,270,300,150 *0.193 | *0.1013
+unit r_19 b foot 5000 legionary 3200,240,270,60,900 Nineteenth Legion :: An iron bolt with its number was found in the area of the campaign.
+2800,240 | !2500,240 *0.8624 | 950,330,270,200,300 | !600,40,180,500,60 *0.5415 | !~400,200,270,300,150 *0.193 | *0.1013
+unit r_a b foot 3600 late-roman 200,190,270,60,600 Auxiliaries :: Soldiers from allied peoples, at the head of the march.
+-200,190 | !-300,190 *0.8624 | -500,230,270,200,200 | !-900,60,250,260,60 *0.4956 | !~-1000,200,270 *0.1747 | *0.1013
+unit r_c b horse 900 eques 700,330,270,80,200 Vala's cavalry :: Three squadrons of horsemen.
+300,330 | !200,330 *0.9083 | -200,420 | !-700,250 *0.7249 | !~-1700,500,285 *0.1288 | .

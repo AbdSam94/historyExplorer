@@ -1,0 +1,1395 @@
+{
+ "id": "trafalgar",
+ "title": "Trafalgar, 1805",
+ "summary": "Nelson cut through the enemy line in two columns and was killed as he won.",
+ "date": "21 October 1805",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Off Cape Trafalgar, south-west Spain",
+  "text": "Open sea about 20 km from the coast between Cádiz and the Strait of Gibraltar. The wind was light and a long swell was rolling in from the Atlantic.",
+  "note": "The fleets drifted during the day. This spot is approximate.",
+  "at": [
+   36.29,
+   -6.26
+  ],
+  "label": "Trafalgar",
+  "views": [
+   [
+    "Region",
+    36.29,
+    -6.26,
+    2.4
+   ],
+   [
+    "Battlefield",
+    36.29,
+    -6.26,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/trafalgar-region.jpg",
+    "x": 0.472869873046875,
+    "y": 0.382904052734375,
+    "w": 0.019439697265625,
+    "h": 0.017242431640625
+   },
+   {
+    "file": "maps/trafalgar-field.jpg",
+    "x": 0.48222923278808594,
+    "y": 0.3914051055908203,
+    "w": 0.000762939453125,
+    "h": 0.0005650520324707031
+   }
+  ],
+  "places": [
+   [
+    "Cádiz",
+    36.527,
+    -6.288,
+    "city",
+    1,
+    "The harbour the French and Spanish fleet had left"
+   ],
+   [
+    "Cape Trafalgar",
+    36.183,
+    -6.034,
+    "city",
+    1,
+    "The headland that gave the battle its name"
+   ],
+   [
+    "Gibraltar",
+    36.14,
+    -5.353,
+    "city",
+    1,
+    "British base"
+   ]
+  ]
+ },
+ "terrain": "battles/trafalgar-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Britain",
+   "short": "Britain",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Horatio Nelson",
+     "",
+     ""
+    ],
+    [
+     "Cuthbert Collingwood",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "France and Spain",
+   "short": "France and Spain",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Villeneuve",
+     "",
+     ""
+    ],
+    [
+     "Gravina",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "27 ships of the line",
+    "33 ships of the line"
+   ],
+   [
+    "Losses",
+    "458 killed, 1,208 wounded, no ships",
+    "About 4,400 killed, 2,500 wounded, 22 ships"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27 and 33. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.4,
+   "oak": 0.5,
+   "bush": 0.5,
+   "groves": 10,
+   "open": 2051,
+   "hills": 4
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "play": 30,
+   "title": "Two columns",
+   "text": "Villeneuve's fleet has turned back towards Cádiz and lies in a long, uneven line. Nelson does not form a line beside it, as was usual. He sails straight at it in two columns, his own and Collingwood's, at walking pace in a very light wind.",
+   "sure": [
+    [
+     "attested",
+     "The two columns, the turn back at 8 o'clock and the light wind."
+    ],
+    [
+     "approximate",
+     "The exact order of the ships during the approach."
+    ]
+   ],
+   "camera": {
+    "r": -100,
+    "f": -900,
+    "dist": 2600,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "12:45",
+   "play": 20,
+   "title": "Collingwood goes in",
+   "text": "Nelson has signalled that England expects every man to do his duty. At noon the first shots are fired at the Royal Sovereign. She breaks the line behind the Santa Ana, far ahead of the ships that follow her.",
+   "sure": [
+    [
+     "attested",
+     "The signal, the first shots at about noon and the break astern of the Santa Ana."
+    ]
+   ],
+   "camera": {
+    "r": 700,
+    "f": -50,
+    "dist": 1100,
+    "turn": 35,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:45",
+   "end": "13:45",
+   "play": 20,
+   "title": "Victory breaks the line",
+   "text": "Nelson's Victory takes fire for a long time without answering. At about 12:45 she passes behind the French flagship Bucentaure and fires through her stern, then locks together with the Redoutable.",
+   "sure": [
+    [
+     "attested",
+     "The gap between Bucentaure and Redoutable, at about 12:45."
+    ]
+   ],
+   "camera": {
+    "r": -250,
+    "f": 0,
+    "dist": 1000,
+    "turn": -40,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "13:45",
+   "end": "15:00",
+   "play": 19,
+   "title": "Nelson is shot",
+   "text": "At about half past one a marksman in the Redoutable's rigging hits Nelson on his own deck. The British crews fire faster, and one ship after another gives up in the middle of the line.",
+   "sure": [
+    [
+     "attested",
+     "Nelson was hit about three hours before his death at 4:30."
+    ],
+    [
+     "approximate",
+     "The clock times. British ships' logs differ."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": 20,
+    "dist": 760,
+    "turn": 30,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "16:15",
+   "play": 55,
+   "title": "The front of the line turns too late",
+   "text": "Dumanoir's ships at the head of the line have sailed on, almost untouched. Now they turn back, fire from a distance, and most of them leave again.",
+   "sure": [
+    [
+     "attested",
+     "The late turn and the retreat of most of these ships."
+    ]
+   ],
+   "camera": {
+    "r": -900,
+    "f": -350,
+    "dist": 1500,
+    "turn": 150,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "16:15",
+   "end": "17:30",
+   "play": 54,
+   "title": "Victory and storm",
+   "text": "Nelson dies at 4:30, knowing that he has won. The Achille burns and blows up. That night a storm begins, and most of the captured ships are lost in it.",
+   "sure": [
+    [
+     "attested",
+     "Nelson's death at 4:30, the end of the Achille and the storm."
+    ],
+    [
+     "disputed",
+     "How many ships were taken on the day. Lists give 17 to 20."
+    ]
+   ],
+   "camera": {
+    "r": 200,
+    "f": -100,
+    "dist": 2300,
+    "turn": -30,
+    "tilt": 28
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "w_col",
+   "side": "a",
+   "kind": "ship",
+   "label": "Nelson's column",
+   "men": 12,
+   "led": "Horatio Nelson, Cuthbert Collingwood",
+   "about": "Led by the Victory, with the Temeraire and Neptune close behind. The Africa, which joined from the north, is counted here.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:24",
+     "13:44",
+     "front"
+    ],
+    [
+     "14:42",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:57",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -300.0,
+     -2300.0,
+     0.0,
+     120.0,
+     1300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -300.0,
+     -650.0,
+     0.0,
+     120.0,
+     1300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:45",
+     -300.0,
+     -330.0,
+     0.0,
+     120.0,
+     1300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:27",
+     -330.0,
+     70.0,
+     0.0,
+     420.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     -330.0,
+     70.0,
+     0.0,
+     420.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:49",
+     -330.0,
+     70.0,
+     0.0,
+     420.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:45",
+     -280.0,
+     90.0,
+     0.0,
+     800.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -280.0,
+     90.0,
+     0.0,
+     800.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:04",
+     -280.0,
+     90.0,
+     0.0,
+     800.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     -380.0,
+     60.0,
+     -20.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:15",
+     -380.0,
+     60.0,
+     -20.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:19",
+     -380.0,
+     60.0,
+     -20.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:15",
+     -250.0,
+     -150.0,
+     0.0,
+     1000.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     -250.0,
+     -150.0,
+     0.0,
+     1000.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_col",
+   "side": "a",
+   "kind": "ship",
+   "label": "Collingwood's column",
+   "men": 15,
+   "led": "Horatio Nelson, Cuthbert Collingwood",
+   "about": "Led by the Royal Sovereign, with the Belleisle second.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:29",
+     "12:44",
+     "front"
+    ],
+    [
+     "13:30",
+     "13:44",
+     "front"
+    ],
+    [
+     "13:48",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:03",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     560.0,
+     -1750.0,
+     10.0,
+     120.0,
+     1400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     560.0,
+     -90.0,
+     0.0,
+     120.0,
+     1400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:32",
+     700.0,
+     70.0,
+     0.0,
+     700.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:45",
+     700.0,
+     70.0,
+     0.0,
+     700.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:48",
+     700.0,
+     70.0,
+     0.0,
+     700.0,
+     700.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:33",
+     950.0,
+     90.0,
+     0.0,
+     1200.0,
+     350.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     950.0,
+     90.0,
+     0.0,
+     1200.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:49",
+     950.0,
+     90.0,
+     0.0,
+     1200.0,
+     350.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:45",
+     950.0,
+     90.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     950.0,
+     90.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:04",
+     950.0,
+     90.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     930.0,
+     70.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:15",
+     930.0,
+     70.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:19",
+     930.0,
+     70.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:15",
+     850.0,
+     -100.0,
+     0.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     850.0,
+     -100.0,
+     0.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_van",
+   "side": "b",
+   "kind": "ship",
+   "label": "Dumanoir's ships",
+   "men": 10,
+   "led": "Villeneuve, Gravina",
+   "about": "The head of the line. They were too far forward to help quickly.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:57",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -1500.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:03",
+     -1500.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     -1600.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -1600.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:02",
+     -1600.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:36",
+     -1750.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:45",
+     -1750.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     -1750.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:33",
+     -1900.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:45",
+     -1900.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:49",
+     -1900.0,
+     60.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:45",
+     -2000.0,
+     40.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -2000.0,
+     40.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:04",
+     -2000.0,
+     40.0,
+     -88.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:32",
+     -2000.0,
+     40.0,
+     100.0,
+     110.0,
+     950.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     -1000.0,
+     -450.0,
+     100.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.91,
+     0.25
+    ],
+    [
+     "16:15",
+     -1000.0,
+     -450.0,
+     100.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "16:19",
+     -1000.0,
+     -450.0,
+     100.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "17:15",
+     -300.0,
+     -2300.0,
+     115.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ],
+    [
+     "17:30",
+     -300.0,
+     -2300.0,
+     115.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.7,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_cen",
+   "side": "b",
+   "kind": "ship",
+   "label": "Villeneuve's centre",
+   "men": 8,
+   "led": "Villeneuve, Gravina",
+   "about": "The flagship Bucentaure, the four-decked Santísima Trinidad, the Redoutable and others.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:47",
+     "13:44",
+     "front"
+    ],
+    [
+     "13:48",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:03",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     -480.0,
+     20.0,
+     -85.0,
+     110.0,
+     800.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -480.0,
+     20.0,
+     -85.0,
+     110.0,
+     800.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:45",
+     -480.0,
+     20.0,
+     -85.0,
+     110.0,
+     800.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     -480.0,
+     20.0,
+     -85.0,
+     110.0,
+     800.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:33",
+     -500.0,
+     20.0,
+     -85.0,
+     160.0,
+     800.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     -500.0,
+     20.0,
+     -85.0,
+     160.0,
+     800.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:00",
+     -500.0,
+     20.0,
+     -85.0,
+     160.0,
+     800.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "15:04",
+     -500.0,
+     20.0,
+     -85.0,
+     160.0,
+     800.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "16:00",
+     -470.0,
+     30.0,
+     -85.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.675,
+     0.25
+    ],
+    [
+     "16:15",
+     -470.0,
+     30.0,
+     -85.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "17:30",
+     -470.0,
+     30.0,
+     -85.0,
+     200.0,
+     800.0,
+     0,
+     0,
+     0.5,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_rear",
+   "side": "b",
+   "kind": "ship",
+   "label": "Gravina's and Alava's ships",
+   "men": 15,
+   "led": "Villeneuve, Gravina",
+   "about": "The rear of the line, with the Santa Ana at its head and Gravina's flagship Príncipe de Asturias near the end.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:02",
+     "12:44",
+     "front"
+    ],
+    [
+     "12:47",
+     "13:44",
+     "front"
+    ],
+    [
+     "13:48",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:03",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "11:00",
+     420.0,
+     20.0,
+     -95.0,
+     110.0,
+     1500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     420.0,
+     20.0,
+     -95.0,
+     110.0,
+     1500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:45",
+     420.0,
+     20.0,
+     -95.0,
+     110.0,
+     1500.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:48",
+     420.0,
+     20.0,
+     -95.0,
+     110.0,
+     1500.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:33",
+     420.0,
+     20.0,
+     -95.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.961,
+     0.25
+    ],
+    [
+     "13:45",
+     420.0,
+     20.0,
+     -95.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.87,
+     0.25
+    ],
+    [
+     "15:00",
+     420.0,
+     20.0,
+     -95.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "16:15",
+     420.0,
+     20.0,
+     -95.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.33,
+     0.25
+    ],
+    [
+     "16:19",
+     420.0,
+     20.0,
+     -95.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.33,
+     0.25
+    ],
+    [
+     "16:47",
+     420.0,
+     20.0,
+     20.0,
+     180.0,
+     1500.0,
+     0,
+     0,
+     0.33,
+     0.85
+    ],
+    [
+     "17:15",
+     700.0,
+     900.0,
+     20.0,
+     400.0,
+     700.0,
+     0,
+     0,
+     0.321,
+     0.85
+    ],
+    [
+     "17:30",
+     700.0,
+     900.0,
+     20.0,
+     400.0,
+     700.0,
+     0,
+     0,
+     0.27,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "What dropping out means",
+   "Most ships that disappear here were captured, not sunk. Only the Achille blew up. The four ships that make the total 22 were taken two weeks later, on 4 November, and are not taken off here."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Trafalgar, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

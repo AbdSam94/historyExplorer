@@ -1,0 +1,1650 @@
+{
+ "id": "badr",
+ "title": "Badr, 624",
+ "summary": "A small force from Medina defeated a larger army from Mecca near the wells of Badr.",
+ "date": "13 March 624",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Badr, south-west of Medina",
+  "text": "A sandy valley with wells, where the caravan road from Syria meets the road to Medina.",
+  "note": "The valley is certain. The lines are placed after the usual accounts.",
+  "at": [
+   23.733,
+   38.768
+  ],
+  "label": "Badr",
+  "views": [
+   [
+    "Region",
+    23.733,
+    38.768,
+    2.4
+   ],
+   [
+    "Battlefield",
+    23.733,
+    38.768,
+    137.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/badr-region.jpg",
+    "x": 0.59796142578125,
+    "y": 0.4244384765625,
+    "w": 0.019439697265625,
+    "h": 0.015167236328125
+   },
+   {
+    "file": "maps/badr-field.jpg",
+    "x": 0.6075992584228516,
+    "y": 0.4320380687713623,
+    "w": 0.00017905235290527344,
+    "h": 0.00013256072998046875
+   }
+  ],
+  "places": [
+   [
+    "Medina",
+    24.468,
+    39.611,
+    "city",
+    1,
+    "Where Muhammad and his followers had moved two years earlier"
+   ],
+   [
+    "Mecca",
+    21.423,
+    39.826,
+    "city",
+    1,
+    "Home of the Quraysh"
+   ]
+  ]
+ },
+ "terrain": "battles/badr-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 0.4,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.4 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 150.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Muslims",
+   "short": "Muslims",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Muhammad",
+     "",
+     ""
+    ],
+    [
+     "Ali",
+     "",
+     ""
+    ],
+    [
+     "Hamza",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Quraysh",
+   "short": "Quraysh",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Amr ibn Hisham (Abu Jahl)",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 313",
+    "600 to 1,000"
+   ],
+   [
+    "Losses",
+    "14 killed",
+    "About 70 killed, 70 captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 313 and 950."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 1344,
+   "hills": 128
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "01:00",
+   "end": "03:00",
+   "play": 20,
+   "title": "The wells",
+   "text": "The Quraysh of Mecca have marched out to protect a rich caravan. It has already escaped, but they come on. The Muslims take the well nearest to them and stop up the rest. It has rained in the night.",
+   "sure": [
+    [
+     "attested",
+     "The choice of the well and the rain."
+    ]
+   ],
+   "camera": {
+    "r": -5,
+    "f": 537,
+    "dist": 1185,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "03:00",
+   "end": "05:30",
+   "play": 19,
+   "title": "Two lines in the valley",
+   "text": "At dawn some 313 Muslims stand in close rows. They have two horses and 70 camels between them. Up to a thousand men come down the sandy slope towards them, 100 of them on horseback.",
+   "sure": [
+    [
+     "attested",
+     "The numbers given by the early accounts."
+    ],
+    [
+     "disputed",
+     "Everything known comes from Muslim writers who lived more than a century later."
+    ]
+   ],
+   "camera": {
+    "r": -20,
+    "f": 513,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "05:30",
+   "end": "06:15",
+   "play": 15,
+   "title": "Three against three",
+   "text": "Three Meccan nobles come forward and call for equals. Hamza, Ali and Ubayda answer. All three Meccans are killed.",
+   "sure": [
+    [
+     "attested",
+     "The duels and who fought them, in the traditional accounts."
+    ]
+   ],
+   "camera": {
+    "r": 20,
+    "f": 168,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "06:15",
+   "end": "07:15",
+   "play": 13,
+   "title": "Arrows, then a charge",
+   "text": "The Muslims stay in line, as ordered, and shoot. The Meccans charge and cannot break them.",
+   "sure": [
+    [
+     "attested",
+     "The arrows first and the charge after them."
+    ]
+   ],
+   "camera": {
+    "r": 3,
+    "f": -118,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "07:15",
+   "end": "08:15",
+   "play": 37,
+   "title": "The line goes forward",
+   "text": "On Muhammad's order the Muslims attack. Abu Jahl, the Meccan leader, is killed, and his men run for the hills.",
+   "sure": [
+    [
+     "attested",
+     "The counterattack and the death of Abu Jahl."
+    ]
+   ],
+   "camera": {
+    "r": 4,
+    "f": 761,
+    "dist": 728,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "08:15",
+   "end": "09:45",
+   "play": 32,
+   "title": "Seventy and seventy",
+   "text": "By early afternoon it is over. About 70 Meccans are dead and 70 are prisoners. The Muslims have lost 14. A small community in Medina has become a power in Arabia.",
+   "sure": [
+    [
+     "attested",
+     "The 14 and 70 dead and the 70 prisoners."
+    ]
+   ],
+   "camera": {
+    "r": 55,
+    "f": 2064,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Right",
+   "men": 95,
+   "led": "Muhammad, Ali, Hamza",
+   "about": "Under Zubayr.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:17",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     230.0,
+     -420.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     230.0,
+     -420.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:15",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "07:18",
+     230.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "08:03",
+     220.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "08:15",
+     220.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "08:20",
+     220.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "09:27",
+     200.0,
+     800.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ],
+    [
+     "09:45",
+     200.0,
+     800.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Centre",
+   "men": 128,
+   "led": "Muhammad, Ali, Hamza",
+   "about": "Ansar of Medina and emigrants from Mecca, among them Ali and Hamza.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:32",
+     "06:14",
+     "front"
+    ],
+    [
+     "06:17",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     20.0,
+     -420.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     20.0,
+     -420.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9911,
+     0.25
+    ],
+    [
+     "07:15",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "07:18",
+     20.0,
+     -160.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "08:03",
+     20.0,
+     350.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "08:15",
+     20.0,
+     350.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "08:20",
+     20.0,
+     350.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "09:27",
+     20.0,
+     820.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ],
+    [
+     "09:45",
+     20.0,
+     820.0,
+     0.0,
+     190.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Left",
+   "men": 90,
+   "led": "Muhammad, Ali, Hamza",
+   "about": "Under Miqdad.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:17",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     -190.0,
+     -420.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     -190.0,
+     -420.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:15",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "07:18",
+     -190.0,
+     -160.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "08:03",
+     -180.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9615,
+     0.25
+    ],
+    [
+     "08:15",
+     -180.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "08:20",
+     -180.0,
+     330.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.25
+    ],
+    [
+     "09:27",
+     -160.0,
+     800.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ],
+    [
+     "09:45",
+     -160.0,
+     800.0,
+     0.0,
+     150.0,
+     24.0,
+     0,
+     0,
+     0.9553,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "q_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Quraysh",
+   "men": 520,
+   "led": "Amr ibn Hisham (Abu Jahl)",
+   "about": "Merchants and nobles of Mecca with their men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:32",
+     "06:14",
+     "front"
+    ],
+    [
+     "07:00",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     20.0,
+     1500.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     20.0,
+     1500.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     20.0,
+     900.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     20.0,
+     900.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "03:08",
+     20.0,
+     900.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:00",
+     20.0,
+     330.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     20.0,
+     330.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     20.0,
+     330.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9916,
+     0.25
+    ],
+    [
+     "06:18",
+     20.0,
+     330.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9916,
+     0.25
+    ],
+    [
+     "07:03",
+     20.0,
+     -110.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9866,
+     0.25
+    ],
+    [
+     "07:15",
+     20.0,
+     -110.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.25
+    ],
+    [
+     "07:18",
+     20.0,
+     -110.0,
+     180.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.25
+    ],
+    [
+     "07:36",
+     20.0,
+     -110.0,
+     0.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.85
+    ],
+    [
+     "08:03",
+     40.0,
+     900.0,
+     0.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9597,
+     0.85
+    ],
+    [
+     "08:15",
+     40.0,
+     900.0,
+     0.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9243,
+     0.85
+    ],
+    [
+     "08:20",
+     40.0,
+     900.0,
+     0.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9243,
+     0.85
+    ],
+    [
+     "09:27",
+     150.0,
+     2300.0,
+     10.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9243,
+     0.85
+    ],
+    [
+     "09:45",
+     150.0,
+     2300.0,
+     10.0,
+     430.0,
+     50.0,
+     0,
+     0,
+     0.9243,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "q_l",
+   "side": "b",
+   "kind": "foot",
+   "label": "Allied clans",
+   "men": 330,
+   "led": "Amr ibn Hisham (Abu Jahl)",
+   "about": "Some had wanted to turn back once the caravan was safe.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:00",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     -330.0,
+     1600.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     -330.0,
+     1600.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     -300.0,
+     1000.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     -300.0,
+     1000.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "03:08",
+     -300.0,
+     1000.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:00",
+     -290.0,
+     380.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     -290.0,
+     380.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     -290.0,
+     380.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:18",
+     -290.0,
+     380.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:03",
+     -230.0,
+     -90.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9924,
+     0.25
+    ],
+    [
+     "07:15",
+     -230.0,
+     -90.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.25
+    ],
+    [
+     "07:18",
+     -230.0,
+     -90.0,
+     180.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.25
+    ],
+    [
+     "07:31",
+     -230.0,
+     -90.0,
+     0.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9748,
+     0.85
+    ],
+    [
+     "08:03",
+     -300.0,
+     1000.0,
+     0.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9622,
+     0.85
+    ],
+    [
+     "08:15",
+     -300.0,
+     1000.0,
+     0.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9327,
+     0.85
+    ],
+    [
+     "08:20",
+     -300.0,
+     1000.0,
+     0.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9327,
+     0.85
+    ],
+    [
+     "09:27",
+     -250.0,
+     2400.0,
+     2.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9327,
+     0.85
+    ],
+    [
+     "09:45",
+     -250.0,
+     2400.0,
+     2.0,
+     270.0,
+     50.0,
+     0,
+     0,
+     0.9327,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "q_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Horsemen",
+   "men": 100,
+   "led": "Amr ibn Hisham (Abu Jahl)",
+   "about": "Of little use in the deep sand.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:00",
+     "07:14",
+     "front"
+    ],
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "01:00",
+     420.0,
+     1600.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:06",
+     420.0,
+     1600.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:36",
+     390.0,
+     1000.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:00",
+     390.0,
+     1000.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "03:08",
+     390.0,
+     1000.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:00",
+     380.0,
+     420.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     380.0,
+     420.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:15",
+     380.0,
+     420.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:18",
+     380.0,
+     420.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:03",
+     330.0,
+     -60.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9899,
+     0.25
+    ],
+    [
+     "07:15",
+     330.0,
+     -60.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9663,
+     0.25
+    ],
+    [
+     "07:18",
+     330.0,
+     -60.0,
+     180.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9663,
+     0.25
+    ],
+    [
+     "07:27",
+     330.0,
+     -60.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9663,
+     0.85
+    ],
+    [
+     "08:03",
+     420.0,
+     1300.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9512,
+     0.85
+    ],
+    [
+     "08:15",
+     420.0,
+     1300.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9159,
+     0.85
+    ],
+    [
+     "08:20",
+     420.0,
+     1300.0,
+     0.0,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9159,
+     0.85
+    ],
+    [
+     "09:27",
+     500.0,
+     2700.0,
+     3.3,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9159,
+     0.85
+    ],
+    [
+     "09:45",
+     500.0,
+     2700.0,
+     3.3,
+     220.0,
+     50.0,
+     0,
+     0,
+     0.9159,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "The well",
+   "kind": "water",
+   "r": -180.0,
+   "f": -330.0,
+   "note": "The Muslims held this one and filled in the others."
+  },
+  {
+   "name": "The shelter",
+   "kind": "camp",
+   "r": 150.0,
+   "f": -900.0,
+   "note": "Muhammad led the battle from here. He is not shown as a figure in this replay."
+  },
+  {
+   "name": "Far dune",
+   "kind": "hill",
+   "r": 100.0,
+   "f": 1500.0,
+   "note": "The Quraysh came over it."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Badr, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Badr"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

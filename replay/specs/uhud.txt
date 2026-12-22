@@ -1,0 +1,33 @@
+# dead 30 70
+at 24.5020 39.6080
+bearing 60
+scale 0.7
+exag 1.2
+cover desert
+where The foot of Mount Uhud, just north of Medina :: Bare ground between the mountain and a small hill beside a dry stream bed. :: The mountain, the archers' hill and the graves are known. The lines are an estimate.
+city Mecca 21.423 39.826 Ten days' march to the south
+city Badr 23.733 38.767 The Quraysh wanted revenge for this defeat
+place hill 402 570 Archers' hill :: Fifty archers were told to stay here, whatever happened.
+place hill -790 2127 Mount Uhud :: It covered the Muslims from behind.
+place camp -300 -1900 Meccan camp :: Position approximate.
+place camp -108 1148 Muslim camp :: Muhammad is not shown as a figure in this replay.
+phase 90 06:30 Seven hundred against three thousand :: A year after Badr the Meccans are back with 3,000 men. On the way out of Medina, 300 of Muhammad's 1,000 men turn round and go home. :: attested=The 300 who left with Ibn Ubayy.
+phase 45 The archers' order :: Muhammad puts 50 archers on the small hill to guard the left flank. They must not leave it. Champions fight in front of the lines, and the Meccan standard falls again and again. :: attested=The order to the archers and the duels.
+phase 45 The Meccans give way :: The Muslims charge and push the enemy back past his camp. The day seems won. :: attested=The first success of the Muslims.
+phase 30 They leave the hill :: Most of the archers run down to share in the loot. Khalid ibn al-Walid has been waiting for this with the Meccan cavalry. :: attested=The archers leaving, and Khalid's part in what followed.
+phase 60 Khalid from behind :: Khalid's riders kill the few archers left and strike the Muslims from the rear. Hamza is killed. A cry goes up that Muhammad is dead, but he is only wounded. :: attested=The attack from behind, Hamza's death and the false report.
+phase 90 Up the mountain :: The Muslims climb the slope, where horses cannot follow. The Meccans leave, and do not attack Medina. Khalid later becomes the greatest general of Islam. :: attested=The retreat to the slopes and the departure of the Meccans.
+unit q_c a foot 1500 saracen 0,-1500,0,560,60 Quraysh infantry :: Under Abu Sufyan.
+0,-350 | !0,-160 *0.9986 | !~-60,-1250,180 *0.9918 | -60,-1100,0 | !20,-250 *0.9898 | -100,-1900,180
+unit q_a a foot 1300 levy -500,-1600,0,460,60 Allied tribes :: Many of them rode camels to the field and fought on foot.
+-480,-450 | !-460,-250 *0.9986 | !~-460,-1350,180 *0.9932 | -450,-1200,0 | !-300,-350 *0.9918 | -500,-2000,180
+unit q_k a horse 100 saracen-rider 620,-1400,0,170,40 Khalid's cavalry :: Khalid had not yet become a Muslim.
+560,-500 | . | . | 760,-250,30 | !330,560,250 @0.1-1 *0.9796 | 0,-900,240
+unit q_i a horse 100 saracen-rider -850,-1400,0,170,40 Ikrima's cavalry :: On the Meccan left.
+-800,-500 | . | . | . | !-250,330,130 @0.2-1 *0.9796 | -400,-1100,220
+unit m_c b foot 480 saracen -125,991,175,360,40 Muslims, centre and left :: Behind them rose the mountain.
+100,180,180 | !90,20 *0.993 | !20,-780 *0.986 | -20,-900,180,420,80 | !~120,300,60,300,120 *0.9093 | -417,1661,165,260,80
+unit m_r b foot 170 saracen -471,773,175,180,40 Muslims, right :: Close to the foot of the mountain.
+-220,180,180 | !-230,20 *0.993 | !-250,-800 *0.986 | -280,-900 | !~-120,420,60 *0.9163 | -567,1497,165,160,60
+unit m_a b light 50 archer 402,570,175,90,30 Archers :: Under Abdullah ibn Jubayr.
+. | . | . | ~250,-300,240 @0.2-1 | !300,300,200 *0.7557 | -412,1574

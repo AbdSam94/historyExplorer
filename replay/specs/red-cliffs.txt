@@ -1,0 +1,35 @@
+# dead 2500 95000
+at 29.8850 113.6150
+bearing 315
+scale 2
+exag 1.5
+cover fields
+lossword lost
+river 560 -9000,900 -6000,700 -3000,300 0,0 3000,300 6000,-200 9000,-400 Yangtze River :: About 1 km wide here. Its exact banks in 208 are not known.
+where The Yangtze, south-west of Wuhan, China :: The southern bank has a red rock face. Across the water lies Wulin, where Cao Cao camped. :: The place is still argued about. This replay uses the site near today's Chibi.
+city Jiangling 30.350 112.190 Cao Cao's base, also called Nan Commandery
+city Xiakou 30.550 114.280 Where Liu Bei's men had gathered
+place camp 0 -900 Zhou Yu's camp :: On the southern bank.
+place camp 0 900 Cao Cao's camp at Wulin :: On the northern bank.
+phase 90 14:00 The first clash :: Cao Cao rules northern China and comes down the Yangtze with a huge army. Sun Quan and Liu Bei join forces and sail up to meet him. After a short fight Cao Cao pulls back to the northern bank. :: attested=The first skirmish and the move to Wulin. ; disputed=Cao Cao claimed 800,000 men. Zhou Yu counted on 220,000 to 240,000.
+phase 120 Sick men and chained ships :: Many of Cao Cao's northern soldiers fall ill, and they are not used to boats. He has the ships tied together to stop the rolling. :: attested=The sickness and the ships chained together.
+phase 60 A false surrender :: Huang Gai, an officer of Zhou Yu, writes that he wants to change sides. His boats come over under sail, full of dry reeds and oil. :: attested=Huang Gai's false surrender with boats made ready to burn.
+phase 60 Fire on the south-east wind :: Near the enemy the crews light the boats and jump off. The wind drives them into the chained fleet. The fire spreads to the camp on the bank. :: attested=The fire ships and the strong wind from the south-east.
+phase 90 Zhou Yu crosses :: The allies land and attack in the smoke. Men and horses burn or drown. :: attested=The attack after the fire.
+phase 150 The muddy road :: Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms. :: attested=The retreat by the Huarong road and the pursuit.
+unit z_f a ship 180 junk -200,-150,0,1500,60 Zhou Yu's fleet :: Sailors who had grown up on the river.
+!-150,-30 *0.9938 | -100,-130 | . | -100,-160 | !0,70 *0.9876 | -900,60,300
+unit z_h a ship 20 fire-ship 700,-60,0,300,50 Huang Gai's fire boats :: Ten or more boats, the first ones full of reeds and oil.
+. | . | 300,20 @0.2-1 | !250,190 *0.4407 | *0.391 | .
+unit z_a a foot 30000 chinese-ancient -500,-900,0,1300,140 Zhou Yu's soldiers :: They crossed once the camp was burning.
+. | . | . | -500,-520 | !-400,560 @0-0.6 *0.9751 | !-1500,1500,310 *0.9503
+unit z_l a foot 20000 han-foot 1200,-950,0,1000,140 Liu Bei's soldiers :: With his sworn companions Guan Yu and Zhang Fei.
+. | . | . | 1100,-560 | !900,560 @0-0.6 *0.9751 | !-200,1500,300 *0.9503
+unit k_f b ship 300 junk 100,190,180,1700,60 Cao Cao's fleet :: Taken over from the navy of Jing Province.
+!100,120 *0.9766 | 100,140,180,1700,60 | . | !. *0.2967 | !. *0.02 | *0.02
+unit k_1 b foot 80000 chinese-ancient -900,1050,180,1400,250 Northern infantry :: Worn out by long marches.
+. | *0.9414 | . | . *0.8828 | !~-1200,1700,330 *0.6718 | ~-3000,3000,300 *0.4374
+unit k_2 b foot 70000 levy 900,1100,180,1300,250 Men of Jing Province :: They had only just surrendered to Cao Cao.
+. | *0.9531 | . | . *0.8593 | !~700,1800,330 *0.6249 | ~-1400,3200,300 *0.3905
+unit k_c b horse 20000 han-rider 0,1650,180,1200,150 Cao Cao's cavalry :: The best horsemen in China, of little use here.
+. | *0.9648 | . | . | ~-800,2300,300 *0.8828 | ~-3400,3700,300 *0.6484

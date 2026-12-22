@@ -1,0 +1,47 @@
+at 29.3650 76.9800
+bearing 350
+scale 2
+exag 1.5
+cover fields
+dead 20000 35000
+level outline
+where Panipat, northern India :: The same dusty plain where two earlier battles had been fought. :: The field is certain. The lines are a reconstruction from later accounts that do not agree.
+city Delhi 28.656 77.241 The old Mughal capital, plundered by both sides
+city Pune 18.520 73.857 The Maratha capital, about 1,300 km away
+city Kabul 34.528 69.172 One of Ahmad Shah's cities
+place town 100 2300 Panipat :: The Marathas had been shut in here for two months.
+place camp 0 -2600 Afghan camp :: 
+side a #2f7d4f
+side b #c77718
+phase 120 08:00 Hunger decides :: The Marathas have marched the length of India. Ahmad Shah has cut their supplies, and they are starving. At dawn they come out with sweets in their mouths and saffron on their faces, to win or die. :: attested=The cut supplies and the march out before dawn. ; approximate=The saffron.
+phase 120 Ibrahim Gardi's infantry :: On the Maratha left 9,000 infantry drilled in the French way march on the Rohillas and shoot them down in rows. :: attested=The Gardi volleys and three hours of fighting there.
+phase 90 The centre nearly breaks :: Sadashivrao Bhau charges the Afghan vizier, Shah Wali, in person. The Afghan centre bends and men begin to run. :: attested=The charge that almost broke the Afghan centre.
+phase 120 Fresh troops and camel guns :: Ahmad Shah has kept thousands of armoured riders back. In the early afternoon he sends them in, with small guns on camels. Weak horses and hungry men cannot stand it. :: attested=The reserves and the camel guns.
+phase 60 The prince is shot :: The Peshwa's young son, Vishwasrao, is killed by a bullet. Bhau gets off his elephant, and his men think he is dead. Holkar and Scindia's men ride away. :: attested=The death of Vishwasrao and the departure of the right wing.
+phase 90 One of the worst days :: Tens of thousands die on the field, and thousands of prisoners the next day. The Afghans go home. The gap that is left will soon be filled by the British. :: attested=The killing of prisoners. ; disputed=The total number of dead.
+unit d_rz a horse 6000 mughal-rider -1500,-600,0,800,120 Afghan left :: Shah Pasand Khan's armoured riders.
+. | . | !-1450,150 *0.96 | !-1400,300 *0.92 | !-1200,900 *0.9 | -700,2300
+unit d_n a foot 12000 afghan-foot,afghan-musket -850,-600,0,800,130 Najib's Rohillas :: They dug small earth walls as they went.
+. | !-850,-150 *0.97 | !-850,150 *0.92 | !. *0.86 | !-700,700 *0.84 | -400,2100
+unit d_c a horse 17000 mughal-rider 0,-600,0,1100,170 Shah Wali's centre :: 
+. | 0,-350 | !0,-250 *0.78 | !0,50 *0.68 | !0,500 *0.66 | 100,2300
+unit d_s a foot 3000 mughal -450,-650,0,250,100 Shuja-ud-Daula's men :: He held his ground and did little else.
+. | . | . | . | -400,100 | .
+unit d_r a foot 20000 afghan-foot,afghan-musket 1050,-600,0,1100,150 Rohillas of the right :: Under Hafiz Rahmat and Dundi Khan.
+. | !1050,-150 *0.72 | !1050,-250 *0.6 | !1050,0 *0.52 | !950,500 *0.5 | 800,2000
+unit d_v a horse 14000 mughal-rider 0,-1900,0,1500,150 Ahmad Shah's reserve :: The shah's own picked riders.
+. | . | 0,-1400 | !250,-50 *0.95 @0-0.6 | !200,600 *0.92 | 300,2700
+unit d_z a gun 1000 camel 0,-2150,0,1500,80 Camel guns :: Two men, one light gun and one camel.
+. | . | 0,-1650 | !250,-400 @0-0.6 | !200,200 | 300,1700
+unit m_g b foot 9000 sepoy 1050,600,180,1100,80 Ibrahim Gardi's infantry :: A Muslim commander who stayed true to the Marathas and died for it.
+. | !1050,50 *0.93 | !1050,-20 *0.82 | !1050,150 *0.5 | !*0.25 | *0.15
+unit m_c b horse 14000 maratha-rider 0,700,180,1200,150 Bhau's centre :: With the young prince Vishwasrao on an elephant.
+. | 0,400 | !0,0 *0.93 | !0,250 *0.75 | !0,700 *0.45 | ~-300,3300,0 *0.25
+unit m_f b foot 10000 maratha 0,1000,180,1200,130 Foot soldiers and followers :: 
+. | 0,800 | 0,450 | !0,550 *0.85 | !~0,1300 *0.55 | ~-200,3600,0 *0.3
+unit m_l b horse 9000 maratha-rider -900,650,180,700,140 Cavalry of the right centre :: 
+. | !-850,250 *0.98 | !-850,350 *0.93 | !-850,450 *0.83 | ~-1000,1500 *0.7 | ~-1500,4000,-10 *0.55
+unit m_h b horse 12000 maratha-rider -1650,700,180,900,140 Holkar and Scindia :: 
+. | . | !-1500,400 *0.98 | !. *0.95 | ~-2000,2200,-30 *0.92 | ~-2700,4500,-30 *0.9
+unit m_a b gun 200 field-gun 0,520,180,2600,30 Maratha guns :: Heavy guns that could hardly be moved once the lines met.
+!. | !. | !. | . *0.7 | *0.2 | .

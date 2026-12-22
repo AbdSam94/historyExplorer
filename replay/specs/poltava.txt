@@ -1,0 +1,53 @@
+at 49.6330 34.5250
+bearing 270
+scale 1.5
+exag 1.8
+cover fields
+dead 4635 9700
+level outline
+where Poltava, central Ukraine :: Fields and woods north of the town, on the high bank of the Vorskla river. :: The field is a protected site today. The redoubts have been rebuilt there. Their line in this replay is approximate.
+city Kyiv 50.450 30.524 
+city Bender 46.831 29.483 The Ottoman town where Charles XII found refuge
+place camp 350 -1250 Russian camp :: A square of earth walls with its back to the river.
+place town -3600 -1100 Poltava :: Besieged by the Swedes since the spring.
+trench 6 -1000,-300 -1000,-120 -1000,-120 Redoubt 1 :: A small square earth fort.
+trench 6 -1000,20 -1000,200 -1000,200 Redoubt 2 :: A small square earth fort.
+trench 6 -1000,340 -1000,520 -1000,520 Redoubt 3 :: A small square earth fort.
+trench 6 -1000,660 -1000,840 -1000,840 Redoubt 4 :: A small square earth fort.
+trench 6 -1250,180 -1250,360 -1250,360 Forward redoubt :: One of four forts in front of the line.
+trench 6 -1500,180 -1500,360 -1500,360 Forward redoubt, south :: One of four forts in front of the line.
+trench 6 0,-1000 700,-1000 700,-1650 0,-1650 0,-1000 Camp wall :: The earth wall round the Russian camp.
+wood -1700,-1400 -500,-1300 -400,-500 -900,-400 -1700,-350
+wood -1800,1200 600,1300 500,2300 -1900,2200
+side a #2f7d4f
+side b #1668a8
+phase 90 02:30 Before dawn :: Charles XII has invaded Russia, and the worst winter in memory has halved his army. He is wounded and is carried on a litter. His men have little powder left. In the dark they form up in front of a row of small Russian forts. :: attested=The night march, the king's wound and the line of redoubts.
+phase 75 The redoubts :: The plan is to rush past the forts without stopping. Most columns do. General Roos stays behind and attacks one fort again and again. :: attested=Roos took the first two forts and stuck at the third.
+phase 120 Roos is lost :: The Swedes gather in the open beyond the forts and wait for Roos. A third of their infantry is missing. Russian troops surround him in the woods, and he surrenders. :: attested=The two hours of waiting and Roos's surrender at half past nine.
+phase 45 Peter comes out :: Tsar Peter leads 42 battalions out of the camp and draws them up in two lines with their guns. About 4,000 Swedish foot soldiers stand opposite 22,000. :: attested=The 42 battalions. ; approximate=The 4,000 Swedes.
+phase 45 The last charge :: The Swedes walk into the fire without shooting back. Their right wing even breaks the first Russian line. But a gap opens on the left, and the Russians pour in. :: attested=The charge, the first success and the collapse of the left.
+phase 75 The end of an empire :: Within half an hour it is over. Charles escapes to the Ottomans with about 1,500 men. The rest surrender three days later. From now on Russia is the great power of the north. :: attested=The escape and the surrender at Perevolochna.
+unit r_i1 a foot 12500 russian-1700 350,-1300,0,600,300 Russian infantry, first line :: With Tsar Peter, whose hat was hit by a bullet.
+. | . | . | 300,-700,0,1700,60 | !300,-560 *0.93 | 300,300
+unit r_i2 a foot 9500 russian-1700 350,-1450,0,600,200 Russian infantry, second line :: 
+. | . | . | 300,-850,0,1700,60 | !300,-700 *0.98 | 300,100
+unit r_r a foot 4000 russian-1700 -1010,270,90,1100,60 Men in the redoubts :: 
+!. *0.98 | !. *0.86 | !. *0.85 | . | . | .
+unit r_h1 a horse 9000 russian-horse-1700 -750,250,90,1200,110 Menshikov's cavalry :: 
+. | !-300,250,90 *0.95 | 1100,-500,20,900,110 | 1450,-650,0,800,110 | !1150,150,-60 *0.93 | 500,1500,-40
+unit r_d a foot 5500 russian-1700 100,-1600,0,400,120 Rentzel's detachment :: Sent to hunt down Roos.
+. | . | !-1250,-450,200,500,90 *0.96 | -1000,-500 | . | .
+unit r_h2 a horse 6000 russian-horse-1700 -200,-1500,0,600,110 Bauer's dragoons :: 
+. | 900,-1200 | . | -800,-750,0 | !-600,-150,30 *0.96 | -200,1300,40
+unit r_g a gun 86 field-gun 350,-960,0,700,20 Russian guns :: 
+. | . | !. | 300,-650,0,1700,20 | !. | .
+unit s_r b foot 2600 swede-1700 -2300,300,90,350,90 Roos's column :: 
+-1900,280 | !-1100,250 *0.7 | !~-1300,-700,-60 *0.42 | *0.1 | . | .
+unit s_i b foot 5600 swede-1700 -2300,650,90,600,110 Swedish infantry :: Under Lewenhaupt. The men had not eaten since the day before.
+-1950,650 | !-350,900,90 *0.9 | 350,800,180,900,50 | 330,350,180,1100,40 | !330,-480 *0.62 | !~-500,2300,-60 *0.32
+unit s_h1 b horse 4500 swede-horse-1700 -2700,900,90,600,130 Creutz's cavalry :: The right wing. It could not form up in time.
+-2300,900 | !-200,1000,90 *0.95 | -100,1100,150 | -350,800,180 | !-350,300 *0.8 | ~-900,2700,-70 *0.62
+unit s_h2 b horse 3300 swede-horse-1700 -2700,250,90,500,130 Cavalry, left :: 
+-2250,-100 | !-250,500,90 *0.93 | 900,900,170 | 1050,650,180 | !1000,150 *0.72 | ~-200,2600,-60 *0.55
+unit s_k b horse 500 swede-horse-1700 -2600,650,90,200,60 Charles XII and his guard :: The king had been shot in the foot. The men who carried his litter were hit one after another.
+-2300,650 | -500,1100 | 200,1000,180 | 200,600 | !200,250 *0.6 | ~-800,2600,-70 *0.4

@@ -1,0 +1,33 @@
+# dead 40 300
+at 37.9530 23.5790
+bearing 90
+scale 1
+exag 1.5
+sea
+cover mediterranean
+where The straits of Salamis, near Athens :: A narrow channel between the island of Salamis and the mainland west of Athens. Too many ships in it get in each other's way. :: The channel is certain. How the two lines lay in it is argued about. This replay has the Greeks on the west side and the Persians on the east.
+city Athens 37.975 23.734 Taken and burned by the Persians days earlier
+city Phalerum 37.930 23.695 Harbour where the Persian fleet lay
+place town 700 -1700 Salamis town :: Where the Athenian families had fled.
+place hill -1500 500 Xerxes' throne :: The king watched from the slope of Mount Aigaleo. Position approximate.
+place water 1430 850 Psyttaleia :: The small island where Persian soldiers were landed.
+phase 120 00:30 The trick :: The Greek captains want to leave. Themistocles sends his servant Sicinnus to tell Xerxes that they are about to run. Xerxes orders his fleet to close the straits, and his crews row all night. :: attested=The message carried by Sicinnus (Herodotus). ; disputed=Whether the Persians rowed in by night or at dawn.
+phase 240 Dawn in the narrows :: The Persian fleet comes in from the east. Phoenicians lead on the side of the mainland, Ionian Greeks on the side of the island. Athenians face the Phoenicians, and Spartans and Aeginetans hold the other end. :: attested=Who faced whom (Herodotus). ; disputed=The number of Persian ships. Herodotus says 1,207; modern estimates run from 400 to 800.
+phase 60 Backing water :: The Greeks row slowly backwards and draw the crowded Persian ships further into the channel. Then one ship shoots forward and rams, and the whole line follows. :: attested=The Greeks first backed water (Herodotus).
+phase 120 The crush :: With no room to turn, Persian ships foul one another while more push in from behind. The Phoenicians are driven on to the mainland shore. Ariabignes, the king's brother and admiral, is killed. :: attested=The death of Ariabignes and the crush of ships.
+phase 120 The Persian line splits :: A wedge of Greek ships cuts the fleet in two. Artemisia, queen of Halicarnassus, escapes by ramming a ship of her own side. Xerxes thinks she has sunk a Greek. :: attested=Artemisia's escape (Herodotus).
+phase 180 Flight to Phalerum :: What is left of the fleet turns for its harbour and runs into the Aeginetans waiting outside. Aristides lands on Psyttaleia and kills the Persians there. Xerxes takes most of his army home. :: attested=The Aeginetan ambush and the landing on Psyttaleia. ; approximate=About 300 Persian and 40 Greek ships lost.
+unit g_at a ship 180 trireme -420,-900,0,620,160 Athenians :: The largest contingent, on the left, under Themistocles.
+. | -420,-650 | !-420,-560 *0.9899 | !-560,-50 *0.9497 | !-420,500,10 *0.9196 | 300,1050,20 *0.9095
+unit g_ce a ship 90 trireme 80,-900,0,340,160 Allied centre :: Ships of Corinth, Megara, Chalcis and other towns.
+. | 80,-650 | !80,-560 *0.9899 | !80,-20 *0.9296 | !150,550,15 *0.8794 | 600,1150,20 *0.8694
+unit g_sp a ship 60 trireme 420,-800,0,260,160 Spartans and Peloponnesians :: On the right, with Eurybiades, the official commander.
+. | 420,-600 | !420,-520 *0.9899 | !400,-20 *0.9296 | !480,520,15 *0.8794 | 880,1300,25 *0.8694
+unit g_ae a ship 41 trireme 700,-600,20,180,120 Aeginetans :: The best crews of the day by the prize given afterwards.
+. | . | !. *0.9899 | !650,150,20 *0.9497 | 900,1200,35 | !1900,1900,40 *0.8995
+unit p_ph b ship 200 trireme 950,2300,200,400,300 Phoenicians :: The finest sailors in the king's fleet, on the right.
+. | -430,250,180,560,260 | !-430,-120 *0.9863 | !-700,250,180,520,300 *0.8627 | ~-500,1300 *0.7711 | ~1300,2500 *0.7528
+unit p_ce b ship 220 trireme 1500,2700,200,400,320 Cilicians, Cypriots and others :: The middle of the fleet.
+. | 60,350,180,360,420 | !60,-60 *0.9863 | !50,350,180,360,420 *0.9176 | !~250,1100 *0.8169 | ~1700,2700 *0.794
+unit p_io b ship 180 trireme 2150,3000,200,400,300 Ionians and Carians :: Greeks from Asia who had to serve the king, on the left.
+. | 420,300,180,300,360 | !410,-60 *0.9908 | !400,330 *0.9451 | !~600,1000 *0.8627 | ~2300,3000 *0.8261

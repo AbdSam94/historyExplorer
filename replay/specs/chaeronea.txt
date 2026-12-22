@@ -1,0 +1,38 @@
+# dead 500 2000
+at 38.4950 22.8600
+bearing 130
+scale 1.2
+exag 1.6
+cover fields
+where Boeotia, central Greece :: The plain below the town of Chaeronea, between Mount Thurion and the Kephisos river, on the main road to Thebes. :: The place is marked by a stone lion over the grave of 254 men. The slant of the lines is a modern reconstruction.
+city Athens 37.975 23.734 Led the alliance with Thebes
+city Thebes 38.320 23.317 Garrisoned by Philip afterwards
+place town 1500 -100 Chaeronea :: The small town by the hills.
+place hill 700 150 The stone lion :: It guards a grave of 254 men, thought to be the Sacred Band. Position approximate.
+river 30 -1700,-2500 -1700,100 -1700,2500 Kephisos river :: It covered the end of the allied line.
+phase 90 06:00 The road is blocked :: Philip II of Macedon comes down the road from Phocis with about 32,000 men. Athens, Thebes and their friends bar the plain from the hills to the river, a line of some 4 km. :: attested=The two armies and the place. ; approximate=The allied number, about 35,000.
+phase 60 Lines at a slant :: Philip himself faces the Athenians by the hills. His son Alexander, 18 years old, stands on the other wing with the best officers, across from the Thebans and their Sacred Band. :: attested=Father and son on opposite wings (Diodorus). ; disputed=Whether Alexander led horsemen. No ancient writer says so.
+phase 60 Philip steps back :: Philip's wing gives ground slowly. The Athenians rush after it, shouting that they will chase it back to Macedon. Their line stretches and gaps open. :: disputed=The false retreat is told by Polyaenus only, a late writer.
+phase 60 Alexander breaks in :: Alexander's wing smashes through the Theban end of the line. The Sacred Band is surrounded and refuses to give up. :: attested=Alexander broke the line first (Diodorus). ; guess=Where the gap opened.
+phase 60 Philip turns :: From higher ground Philip's pikemen push forward again. The Athenians are caught in the valley. More than 1,000 are killed and 2,000 taken. :: attested=The Athenian losses (Diodorus).
+phase 45 Greece under one king :: The allies run over the pass to Lebadea. The Sacred Band lies dead where it stood. Philip now leads all Greece, and two years later Alexander will. :: attested=The end of the Sacred Band. ; approximate=The grave under the lion is probably theirs.
+unit m_ph a foot 3000 hypaspist 900,-1100,0,260,40 Philip's guard infantry :: The king's own foot guards, on the right.
+. | 900,-120 | !900,-420 *0.9936 | . *0.9904 | !850,120 *0.9808 | 700,900
+unit m_r a foot 9000 phalangite 480,-1150,0,580,60 Phalanx, right :: Pikemen with sarissas about 5 to 6 m long.
+. | 480,-170 | !480,-430 *0.9936 | !500,-330 | !450,150 *0.9872 | 350,950
+unit m_c a foot 9000 phalangite -150,-1200,0,620,60 Phalanx, centre :: The middle of the line.
+. | -150,-250 | . | !-160,-60 *0.9936 | !-100,250 *0.9872 | 0,900
+unit m_l a foot 9000 phalangite -800,-1250,0,600,60 Phalanx, left :: Under Alexander's officers.
+. | -800,-330 | . | !-830,20 *0.9904 | !-700,250 *0.984 | -500,800
+unit m_al a horse 1800 companion -1250,-1350,0,300,70 Alexander's wing :: Shown as horsemen, the traditional view.
+. | -1250,-450 | . | !-1000,320,40 *0.9745 | !-800,450,120 *0.9617 | -500,1200,20
+unit g_at b foot 10000 hoplite 700,250,180,1000,40 Athenians :: Under Chares and Lysicles, by the hills.
+. | 700,60 | !700,-280 *0.9891 | !. *0.9783 | ~750,350 *0.9294 | ~900,1500 *0.9185
+unit g_al b foot 12000 hoplite -200,250,180,850,50 Allied centre :: Corinth, Achaea, Megara and hired soldiers.
+. | -200,40 | -100,-60 | !-200,30 *0.9946 | ~-50,600 *0.9783 | ~500,1700 *0.9728
+unit g_th b foot 11700 theban -930,250,180,650,60 Thebans and Boeotians :: Under Theagenes, by the river.
+. | -930,40 | . | !-900,130 *0.9728 | ~-650,750 *0.9457 | ~200,1800 *0.9402
+unit g_sb b foot 300 sacred-band -1290,250,180,60,14 Sacred Band :: 150 pairs of friends, the best soldiers of Thebes, at the very end of the line.
+. | -1290,40 | . | !. *0.7827 | !*0.4838 | *0.4675
+unit g_lt b light 2000 peltast 1350,300,190,250,50 Light troops :: On the slopes by the town.
+. | 1300,100 | 1250,-100 | . | ~1150,500 | ~1000,1600

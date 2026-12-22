@@ -1,0 +1,40 @@
+at 52.4180 -0.9960
+bearing 350
+scale 1
+exag 2
+cover fields
+dead 735 5500
+level outline
+where Naseby, Northamptonshire, England :: Two low ridges with a shallow valley called Broad Moor between them, and a thick hedge along one side. :: The field is certain. Finds of musket balls show where the fighting moved.
+city Leicester 52.637 -1.140 Taken by the king two weeks earlier
+city Oxford 51.752 -1.258 The king's capital in the war
+place town 700 -2000 Naseby :: The village behind Parliament's army.
+wood -1230,-600 -1130,-600 -1080,700 -1180,700
+side a #b8232f
+side b #1668a8
+phase 90 08:30 The New Model Army :: Parliament has built a new kind of army, paid, trained and led by officers chosen for skill. King Charles has about half as many men. Fairfax waits on one ridge, with Cromwell on his right. :: attested=The two ridges and the strength of both sides. ; approximate=The hour.
+phase 40 Rupert's charge :: Prince Rupert breaks part of Ireton's wing and rides on towards the baggage at Naseby. He is gone for an hour. Dragoons shoot from behind the hedge. :: attested=Rupert's charge, Ireton's capture and Okey's dragoons in the Sulby Hedges.
+phase 40 Push of pike :: In the middle the king's veterans fire once and then fight hand to hand. Parliament's first line gives way. Skippon is badly wounded but stays. :: attested=The single volley, the retreat of the first line and Skippon's wound.
+phase 40 Cromwell keeps his men together :: On the right Cromwell beats Langdale's riders on the slope. He sends only a part after them. With the rest he turns on the king's infantry. :: attested=Cromwell's victory and his turn against the centre.
+phase 40 The king is held back :: Charles wants to lead his last reserve forward. A Scottish lord grabs his bridle, and the reserve turns the wrong way. The infantry lays down its arms. :: attested=The Earl of Carnwath stopping the king, and the thousands of prisoners.
+phase 50 The lost army :: Rupert returns too late, and the king rides for Leicester. Parliament finds his private letters and prints them. The war is over within a year. :: attested=Rupert's late return and the chase towards Leicester. ; attested=More than a hundred women in the king's baggage train were killed.
+unit p_i a horse 3000 ironside -850,-450,0,550,110 Ireton's cavalry :: The left wing.
+. | !-800,-300 *0.94 | !~-700,-650 *0.92 | -650,-550 | !-600,-100 *0.91 | -500,900
+unit p_d a light 676 musketeer-1600 -1100,150,90,60,500 Okey's dragoons :: They left their horses and lined the hedge.
+!. | !. | !. | . | !-600,150,60,350,60 | .
+unit p_f1 a foot 4500 new-model,new-model-pike -50,-450,0,1000,80 First line of foot :: In the red coats that became the uniform of English soldiers.
+. | !-50,-350 *0.98 | !-50,-560 *0.95 | !. *0.94 | !-50,-150 *0.93 | -50,700
+unit p_f2 a foot 2500 new-model,new-model-pike -50,-800,0,900,70 Second line of foot :: 
+. | . | !-50,-640 *0.98 | !-50,-560 *0.96 | -50,-300 | -50,500
+unit p_c a horse 3000 ironside 850,-450,0,600,150 Cromwell's cavalry :: The right wing.
+. | 850,-430 | !850,-200 *0.98 | !450,50,-50 *0.98 | !350,150,-60 *0.97 | 200,1900,0
+unit k_r b horse 2200 cavalier -850,500,180,500,110 Rupert's cavalry :: The right wing.
+-850,300 | !-800,-150 *0.95 | -200,-1700,150 *0.93 @0-0.9 | . | 200,-1500,0 | -300,2400
+unit k_i b foot 3300 royal-foot,pikeman-tercio -50,500,180,900,90 The king's infantry :: Old soldiers, many of them from Wales.
+-50,250 | !-50,-260 *0.98 | !-50,-450 *0.93 | !-50,-420 *0.8 | !-50,-150 *0.35 | *0.12
+unit k_h b horse 400 cavalier 150,800,180,300,60 Howard's horse :: 
+. | 150,250 | !150,-250 *0.9 | !*0.8 | ~200,900,0 | ~100,2900
+unit k_l b horse 1500 cavalier 850,500,180,500,90 Langdale's Northern Horse :: 
+850,300 | !850,50 *0.97 | !850,-100 *0.9 | !~900,500,0 *0.8 | 700,1200 | ~300,2900
+unit k_k b horse 900 cavalier 150,1300,180,350,70 The king's reserve :: His Lifeguard and a few companies of foot.
+. | . | . | . | 250,1000,40 | ~100,3000,0

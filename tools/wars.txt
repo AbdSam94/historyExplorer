@@ -1,0 +1,89 @@
+megiddo-campaign|Thutmose III's first campaign|-1457|-1457||Egypt marches north to crush a coalition of Canaanite kings.
+egypt-hittite|Wars of Ramesses II in Syria|-1275|-1269|Egyptian–Hittite wars|Egypt and the Hittites contest control of Syria.
+zhou-conquest|Zhou conquest of the Shang|-1046|-1046||A vassal state overthrows China's Shang dynasty.
+persian-1|First Persian invasion of Greece|-492|-490|Greco-Persian Wars|Darius I sends a force to punish Athens and Eretria.
+persian-2|Second Persian invasion of Greece|-480|-479|Greco-Persian Wars|Xerxes leads a huge army and fleet to conquer Greece.
+theban-spartan|Theban–Spartan War|-378|-362||Thebes breaks Spartan control of Greece.
+philip|Rise of Macedon under Philip II|-359|-336||Philip II makes Macedon the strongest power in Greece.
+alexander|Wars of Alexander the Great|-336|-323||Alexander conquers the Persian Empire and marches to India.
+warring-states|Warring States period|-475|-221||Seven Chinese states fight until Qin unites them.
+punic-2|Second Punic War|-218|-201|Punic Wars|Hannibal invades Italy, and Rome strikes back in Spain and Africa.
+punic-3|Third Punic War|-149|-146|Punic Wars|Rome destroys Carthage for good.
+chu-han|Chu–Han Contention|-206|-202||Two rebel leaders fight over China after the Qin dynasty falls.
+roman-parthian|Roman–Parthian Wars|-54|217||Rome and Parthia struggle over Mesopotamia and Armenia.
+gallic|Gallic Wars|-58|-50||Julius Caesar conquers Gaul.
+caesar-civil|Caesar's Civil War|-49|-45|Roman civil wars|Caesar fights Pompey and the Senate for control of Rome.
+actium-war|War of Actium|-32|-30|Roman civil wars|Octavian defeats Antony and Cleopatra.
+germania|Roman campaigns in Germania|-12|16||Rome tries to push its border from the Rhine to the Elbe.
+jewish-roman-1|First Jewish–Roman War|66|73||Judaea revolts against Roman rule.
+end-of-han|Wars at the end of the Han dynasty|184|220||Warlords carve up China as the Han dynasty collapses.
+tetrarchy|Civil wars of the Tetrarchy|306|324|Roman civil wars|Rival emperors fight until Constantine rules alone.
+jin-former-qin|Former Qin invasion of Eastern Jin|378|383||The north's Former Qin tries to conquer southern China.
+gothic-376|Gothic War|376|382||Gothic refugees revolt inside the Roman Empire.
+hunnic-gaul|Hunnic invasion of Gaul|451|451||Attila crosses the Rhine with the Huns and their allies.
+muslim-quraysh|Muslim–Quraysh War|624|630||The first Muslims in Medina fight the Quraysh of Mecca.
+conquest-syria|Muslim conquest of Syria|634|638|Early Muslim conquests|The Rashidun Caliphate takes Syria from Byzantium.
+conquest-persia|Muslim conquest of Persia|632|654|Early Muslim conquests|The Sasanian Empire falls to the Rashidun Caliphate.
+second-fitna|Second Fitna|680|692||A civil war over who should lead the Umayyad Caliphate.
+conquest-iberia|Muslim conquest of Iberia|711|726|Early Muslim conquests|Umayyad armies overthrow the Visigothic kingdom.
+arab-byzantine|Arab–Byzantine wars|629|1050||Four centuries of war between the caliphates and Byzantium.
+umayyad-gaul|Umayyad invasion of Gaul|719|759||Umayyad armies raid and settle north of the Pyrenees.
+transoxiana|Muslim conquest of Transoxiana|673|751|Early Muslim conquests|The caliphates expand into Central Asia.
+viking-england|Viking invasions of England|865|954||Danish armies overrun most of the English kingdoms.
+southern-han|Southern Han invasion of Tĩnh Hải|938|938||Southern Han tries to retake northern Vietnam.
+hungarian-raids|Hungarian invasions of Europe|899|970||Magyar horsemen raid deep into western Europe.
+norman-conquest|Norman Conquest of England|1066|1071||William of Normandy claims the English throne by force.
+byzantine-seljuk|Byzantine–Seljuk wars|1046|1243||Seljuk Turks move into Byzantine Anatolia.
+crusade-1|First Crusade|1096|1099|Crusades|Western armies march to take Jerusalem.
+ayyubid-crusader|Saladin's war with the Crusader states|1177|1187|Crusades|Saladin unites Egypt and Syria against the kingdom of Jerusalem.
+genpei|Genpei War|1180|1185||The Minamoto and Taira clans fight for control of Japan.
+ghurid|Ghurid campaigns in India|1175|1206||Muhammad of Ghor conquers much of northern India.
+reconquista|Reconquista|722|1492||Christian kingdoms expand across Muslim-ruled Iberia.
+mongol-west|Mongol invasions of the Middle East|1256|1260|Mongol conquests|Hulegu leads the Mongols into Persia, Iraq and Syria.
+song-yuan|Mongol conquest of the Song|1235|1279|Mongol conquests|Kublai Khan completes the conquest of southern China.
+mongol-japan|Mongol invasions of Japan|1274|1281|Mongol conquests|Kublai Khan twice sends fleets against Japan.
+hundred-years|Hundred Years' War|1337|1453||England and France fight over the French crown.
+serbian-ottoman|Serbian–Ottoman wars|1371|1459|Ottoman wars in Europe|The Ottomans expand into the Balkans.
+timurid|Timurid conquests|1370|1405||Timur builds an empire from Central Asia to Anatolia.
+teutonic-1409|Polish–Lithuanian–Teutonic War|1409|1411||Poland and Lithuania challenge the Teutonic Order.
+byzantine-ottoman|Byzantine–Ottoman wars|1299|1453|Ottoman wars in Europe|The Ottomans gradually absorb the Byzantine Empire.
+ottoman-persian|Ottoman–Persian War|1505|1517||The Ottomans and Safavids meet in eastern Anatolia.
+aztec|Spanish conquest of the Aztec Empire|1519|1521|Spanish conquest of the Americas|Cortés and his Indigenous allies overthrow the Mexica.
+inca|Spanish conquest of Peru|1531|1572|Spanish conquest of the Americas|Pizarro's expedition brings down the Inca Empire.
+mughal|Mughal conquests|1526|1556||Babur and his heirs found an empire in northern India.
+hungarian-ottoman|Hungarian–Ottoman Wars|1366|1526|Ottoman wars in Europe|The Ottomans press into the kingdom of Hungary.
+venetian-4|Fourth Ottoman–Venetian War|1570|1573|Ottoman wars in Europe|The Ottomans take Cyprus, and a Holy League responds.
+anglo-spanish|Anglo-Spanish War|1585|1604||Elizabeth I's England and Philip II's Spain fight at sea.
+imjin|Imjin War|1592|1598||Japan invades Korea twice, and Ming China intervenes.
+sekigahara-campaign|Sekigahara Campaign|1600|1600||Rival coalitions of lords fight over who will rule Japan.
+thirty-years|Thirty Years' War|1618|1648||Religion and power politics devastate central Europe.
+ming-qing|Ming–Qing transition|1618|1683||The Manchu Qing dynasty replaces the Ming in China.
+english-civil-1|First English Civil War|1642|1646||Parliament and Charles I fight over how England is governed.
+great-turkish|Great Turkish War|1683|1699|Ottoman wars in Europe|A Holy League pushes the Ottomans out of Hungary.
+spanish-succession|War of the Spanish Succession|1701|1714||Europe fights to stop France and Spain uniting.
+great-northern|Great Northern War|1700|1721||Russia and its allies break Swedish power in the Baltic.
+seven-years|Seven Years' War|1756|1763||Britain and France fight across Europe, America and India.
+afghan-maratha|Afghan–Maratha War|1758|1761||Ahmad Shah Durrani and the Marathas contest northern India.
+american-revolution|American Revolutionary War|1775|1783||Thirteen colonies win independence from Britain.
+coalition-1|War of the First Coalition|1792|1797|French Revolutionary Wars|European monarchies try to contain revolutionary France.
+haitian|Haitian Revolution|1791|1804||Enslaved people overthrow French rule in Saint-Domingue.
+coalition-3|War of the Third Coalition|1805|1806|Napoleonic Wars|Britain, Austria and Russia ally against Napoleon.
+coalition-6|War of the Sixth Coalition|1813|1814|Napoleonic Wars|A broad alliance drives Napoleon out of Germany.
+hundred-days|Hundred Days|1815|1815|Napoleonic Wars|Napoleon returns from exile for one last campaign.
+peru-independence|Peruvian War of Independence|1811|1826|Spanish American wars of independence|Patriot armies end Spanish rule in Peru.
+us-civil|American Civil War|1861|1865||The Union fights the breakaway, slaveholding Confederacy.
+franco-prussian|Franco-Prussian War|1870|1871||Prussia and its German allies defeat France.
+italo-ethiopian-1|First Italo-Ethiopian War|1895|1896||Italy tries to make Ethiopia a protectorate.
+russo-japanese|Russo-Japanese War|1904|1905||Russia and Japan fight over Manchuria and Korea.
+ww1|First World War|1914|1918||The Allies and the Central Powers fight across the world.
+polish-soviet|Polish–Soviet War|1919|1921||Newly independent Poland fights Soviet Russia.
+ww2|Second World War|1939|1945||The Allies defeat Germany, Italy and Japan.
+chinese-civil|Chinese Civil War|1927|1949||Communists and Nationalists fight for control of China.
+korean|Korean War|1950|1953||North and South Korea fight, with China and a UN force drawn in.
+indochina-1|First Indochina War|1946|1954||The Viet Minh fight to end French colonial rule.
+vietnam|Vietnam War|1955|1975||North Vietnam and the Viet Cong fight South Vietnam and the United States.
+scottish-1|First War of Scottish Independence|1296|1328||Scotland fights off English rule.
+colombia-independence|Colombian War of Independence|1810|1825|Spanish American wars of independence|New Granada breaks away from Spain.
+austro-prussian|Austro-Prussian War|1866|1866||Prussia and Austria fight for leadership of Germany.
+anglo-zulu|Anglo-Zulu War|1879|1879||Britain invades and destroys the Zulu Kingdom.
+yom-kippur|Yom Kippur War (October War)|1973|1973||Egypt and Syria attack Israel to regain land lost in 1967.

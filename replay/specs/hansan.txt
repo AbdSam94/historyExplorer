@@ -1,0 +1,32 @@
+at 34.8268 128.4421
+bearing 34
+scale 1
+exag 1.2
+sea
+cover woods
+level outline
+where Off Hansan Island, South Korea :: A bay among steep green islands. A narrow strait to the north leads towards Busan. :: The bay and the strait are certain. Where the ships met in the bay is approximate.
+city Busan 35.105 129.035 The main Japanese base
+city Yeosu 34.744 127.737 Yi Sun-sin's base
+side a #1668a8
+side b #b8232f
+phase 60 07:00 Bait in the strait :: Wakizaka Yasuharu has 73 ships in the narrow strait. Admiral Yi Sun-sin knows that the water there is too tight for his heavy ships. He sends a few forward to be chased. :: attested=The 73 Japanese ships, the strait and the small group used as a lure.
+phase 60 The chase :: The Korean ships turn and row away. The Japanese come after them, out of the strait and into the open bay. :: attested=The false flight into open water.
+phase 40 The crane opens its wings :: Yi's fleet turns round and spreads out in a half circle, like a crane opening its wings. Turtle ships and heavy ships stand in the middle, lighter ones at the ends. :: attested=The crane formation and the turtle ships in its centre.
+phase 90 Cannon against boarders :: Japanese ships want to come close and board. Korean cannon keep them away and break them up one by one. :: approximate=The reach of the guns decided the day, according to most modern accounts. ; attested=The fight lasted through the day.
+phase 60 Fourteen get away :: Fourteen Japanese ships that had stayed back escape. Wakizaka gets away too. Two days later Yi smashes another fleet at Angolpo. :: attested=The 14 ships and Wakizaka's escape. ; approximate=The date of the second fight.
+unit k_b a ship 6 junk -100,1700,0,200,60 Bait ships :: A handful of ordinary warships, called panokseon.
+!-100,2300,0 @0-0.5 | -50,700,175 | 100,300,175 | !100,330,0 | 0,800
+unit k_c a ship 22 junk 1000,-250,-20,600,90 Yi Sun-sin's centre :: Heavy two-decked ships with cannon. Two or three turtle ships with covered decks were among them.
+. | 700,150,-20 | 120,330,0,700,60 | !80,480 | 0,850
+unit k_l a ship 14 junk 600,50,-30,400,70 Left wing :: Under Yi Ŏkki.
+. | 0,280,-60 | -650,600,45 | !-520,820,75 | -350,1100,20
+unit k_r a ship 14 junk 1500,250,-20,400,70 Right wing :: Under Wŏn Kyun.
+. | 1100,400,-20 | 850,650,-45 | !700,820,-75 | 300,1000,-10
+unit j_1 b ship 36 junk -50,3000,180,300,450 Large ships :: Built for speed and for boarding, with few guns.
+-80,2800 | -50,1150,180,350,380 | !50,800,180,550,220 *0.92 | !50,840 *0.01 | .
+unit j_2 b ship 23 junk 100,3550,180,300,400 Medium ships :: 
+50,3350 | -50,1650,180,300,350 | !50,1080,180,450,200 *0.95 | !50,1100 *0.01 | .
+unit j_3 b ship 14 junk 200,4050,185,250,250 Ships that stayed back :: They never came into the fight.
+150,3850 | -50,2300 | -50,2150 | . | 200,3900,5
+doubt disputed Losses :: Korean accounts say 59 of the 73 Japanese ships were destroyed or taken. The replay follows them.

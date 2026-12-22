@@ -1,0 +1,47 @@
+# dead 4000 8300
+at 32.5760 35.1900
+bearing 0
+scale 1
+exag 2
+cover mediterranean
+clock days
+where Jezreel Valley, northern Israel :: The mound of Megiddo stands where the pass through the Carmel ridge opens into the Jezreel Valley. Whoever held it controlled the road between Egypt and Syria. :: The city mound is known and dug. Where the two lines stood in front of it is a reconstruction.
+city Gaza 31.503 34.459 Egyptian base on the march north
+city Yehem 32.420 35.040 Where Thutmose chose the road, position approximate
+city Taanach 32.522 35.219 Canaanite troops waited near here
+place town -250 1050 Megiddo :: The walled city on its mound. Its gates were shut before the last men got in.
+place camp 0 -1500 Egyptian camp :: By the brook Qina, position approximate.
+place hill -1500 -1600 End of the Aruna pass :: The narrow road through the ridge comes out here, position approximate.
+phase 120 10:00 Out of the narrow pass :: Thutmose III takes the direct road through the Aruna ravine, against his generals' advice. His men have to march in single file. The king of Kadesh has guarded the two easier roads, so the Egyptians reach the valley almost unopposed. :: attested=Three roads, the generals' advice and the choice of Aruna (Annals of Thutmose III at Karnak). ; disputed=Every detail comes from the Egyptian side only.
+phase 120 Night by the brook :: The army camps in front of Megiddo and moves into place in the dark, in three wings that threaten both ends of the Canaanite line. The Canaanites wait on the high ground beside the city. :: attested=The camp, the night move and the three wings. ; guess=The exact spots of the wings.
+phase 60 Attack at dawn :: The pharaoh leads the centre from his chariot. Chariots with archers drive at the Canaanite line while the wings close in from both sides. :: attested=Thutmose led from the centre in the morning. ; approximate=About 1,000 chariots and 10,000 foot on each side, a modern estimate.
+phase 45 The line breaks :: The Canaanites give way at once and run for the city, leaving their camp and hundreds of chariots behind. :: attested=The collapse and the flight to the city.
+phase 60 Over the walls on ropes of cloth :: The Egyptians stop to plunder the camp. Meanwhile the gates are shut, and people on the walls haul men up with knotted clothing. The chance to take the city that day is gone. :: attested=The plunder and the men pulled over the walls. ; attested=924 chariots and 200 suits of armour taken, by the Egyptian list.
+phase 120 Seven months of siege :: Thutmose surrounds Megiddo with a ditch and a wooden fence. After about seven months the city surrenders and is spared. The king of Kadesh has escaped. :: attested=The moat, the palisade and the surrender after seven months.
+unit e_cen a chariot 400 egyptian-chariot -1500,-2300,45,60,420 The king's chariots :: Two-horse chariots with a driver and an archer, led by Thutmose.
+0,-1350,0,400,120 | 0,-700,0,520,60 | !0,-60 *0.88 | !-40,420 *0.84 | 0,520 | 0,250
+unit e_wl a chariot 300 egyptian-chariot -1650,-2550,45,60,360 Northern wing :: The wing that reached round towards the north-west of the city.
+-450,-1500,0,300,120 | -950,-500,25,360,60 | !-720,50,30 *0.88 | !-560,480,20 *0.84 | -800,900,70 | -950,1050,90
+unit e_wr a chariot 300 egyptian-chariot -1800,-2800,45,60,360 Southern wing :: The wing that rested on a hill south of the brook.
+450,-1500,0,300,120 | 950,-450,-25,360,60 | !700,50,-30 *0.88 | !460,520,-35 *0.84 | 420,900,-70 | 500,1100,-90
+unit e_fc a foot 5000 egyptian-spear -1900,-3000,45,60,900 Infantry, centre :: Spearmen with tall shields, round-topped.
+0,-1700,0,700,120 | 0,-900,0,900,70 | !0,-240 *0.7576 | -40,250 *0.6364 | 0,480 | 0,350,0,1100,40
+unit e_fl a foot 2000 egyptian-spear -2050,-3300,45,60,500 Infantry, northern wing :: Foot soldiers who followed the chariots.
+-500,-1750,0,400,100 | -1100,-620,25,420,70 | -900,-120,30 *0.7576 | -700,350 | -850,800,60 | -950,1250,110,600,40
+unit e_fr a foot 2000 egyptian-spear -2200,-3500,45,60,500 Infantry, southern wing :: Foot soldiers who followed the chariots.
+500,-1750,0,400,100 | 1100,-600,-25,420,70 | 880,-120,-30 *0.7576 | 650,350 | 550,800,-60 | 500,1300,-120,600,40
+unit e_arc a light 1000 egyptian-archer -1420,-2150,45,60,240 Archers and scouts :: Light troops who cleared the pass first.
+0,-1150,0,600,60 | 0,-560,0,900,50 | !0,-40 *0.7576 | -40,330 | 0,600 | 0,420
+unit c_ch b chariot 500 canaanite-chariot 0,350,180,900,60 Canaanite chariots, centre :: Princes and nobles of the allied cities.
+. | . | !0,240 *0.8 | ~-150,850 *0.4 | ~-200,960,180,200,80 *0.25 | *0.25
+unit c_chl b chariot 250 canaanite-chariot 800,450,185,360,60 Chariots, eastern end :: Part of the allied line.
+. | . | !760,360 *0.8 | ~200,900 *0.4 | ~-100,1000 *0.25 | *0.25
+unit c_chr b chariot 250 canaanite-chariot -800,450,175,360,60 Chariots, western end :: Part of the allied line.
+. | . | !-740,360 *0.8 | ~-450,900 *0.4 | ~-320,1000 *0.25 | *0.25
+unit c_ft b foot 7000 canaanite-spear 0,520,180,1500,80 Canaanite infantry :: Townsmen and levies from many cities.
+. | . | !. *0.9124 | ~-150,920,180,900,200 *0.6498 | ~-250,1060,180,320,200 *0.212 | *0.1244
+unit c_tn b foot 2000 canaanite-spear 1900,-1400,180,400,80 Troops at Taanach :: Posted on the wrong road, to the south-east.
+. | 1500,200,220 | 1300,420 | ~900,1100 *0.8249 | ~1100,2100 *0.6498 | ~1300,3000 *0.4746
+unit c_gar b light 800 canaanite-archer -250,1120,180,320,60 Men on the walls :: Townspeople and archers in Megiddo.
+. | . | . | . | !. | *0.8249
+doubt disputed The year :: 1457 BC follows the low dating of Thutmose III's reign. Other systems give 1479 or 1482 BC.

@@ -1,0 +1,35 @@
+# dead 40 953
+at 31.3153 35.3536
+bearing 90
+scale 0.6
+exag 1.6
+cover desert
+clock days
+where Masada, by the Dead Sea :: A flat-topped rock 400 m above the shore, with Herod's palace on it. The Roman ramp, camps and wall can still be seen. :: The rock, the ramp and the camps are certain.
+city Jerusalem 31.778 35.235 Fell to Titus three years earlier
+city En Gedi 31.461 35.392 Town raided by the rebels for food
+wall 4 -1520,-174 -1334,856 -500,1411 797,1331 1631,618 1446,-412 890,-1014 -222,-919 -964,-729 -1520,-174 Siege wall :: A stone wall right round the rock, so that nobody could slip away.
+wall 5 -556,-95 -315,254 241,254 649,-16 426,-222 -130,-222 -556,-95 Herod's wall :: The wall round the edge of the summit.
+place town -463 -63 Northern palace :: Built by Herod on three ledges.
+place hill -19 -412 The ramp :: On a spur of rock on the western side.
+place camp -463 -1014 Silva's camp :: The main legion camp.
+phase 150 06:00 The last fortress :: Jerusalem has fallen, but a group of rebels called the Sicarii still lives on this rock with their families. Silva arrives with the Tenth Legion and builds eight camps. :: attested=The Tenth Legion under Silva, and about 960 people on the rock.
+phase 150 A wall in the desert :: The Romans close the rock in with a stone wall. Water and food have to be carried in from far away. The people above have full cisterns and stores. :: attested=The wall round the rock.
+phase 180 Building the ramp :: On the western side, the Romans pile earth and stones on a natural spur until it reaches the wall. Thousands of labourers carry the loads. :: attested=The ramp on the western side. ; approximate=The number of labourers.
+phase 120 Tower and ram :: A tower covered with iron is pushed up the ramp, and its ram breaks the wall. The defenders build a second wall of wood and earth. The Romans set it on fire. :: attested=The siege tower with its ram, and the breach. ; approximate=The burning second wall is told only by Josephus.
+phase 120 Silence on the summit :: Next morning the Romans climb in and nobody fights them. Josephus writes that the defenders had chosen to die rather than be taken. Two women and five children were found alive. :: attested=The seven survivors, as told by Josephus. ; disputed=What happened in the last night. Digs have found few remains, and many scholars doubt parts of the story.
+phase 90 The war is over :: The Great Revolt ends here, in the spring of 73 or 74. Much later Masada becomes one of Israel's best-known places. :: disputed=The year. The traditional date is April 73; inscriptions about Silva point to 74.
+unit s_l a foot 4800 legionary -463,-919,0,420,90 Tenth Legion :: The same legion that had camped on the Mount of Olives.
+. | . | -93,-793,0,360,90 | !-37,-571,0,150,220 *0.9917 | 0,32,0,200,200 | .
+unit s_a a foot 1200 roman-imperial -500,1522,180,420,60 Auxiliaries, east side :: They watched the Snake Path from below.
+. | . | . | . | . | .
+unit s_b a foot 1000 roman-imperial 1260,-697,310,360,60 Auxiliaries, south side :: In the smaller camps along the wall.
+. | . | . | . | . | .
+unit s_w a foot 1500 citizen 56,-1125,0,300,120 Ramp builders :: Soldiers and labourers. Thousands more, probably prisoners, are not drawn.
+. | 19,-888 | -19,-523,0,70,280 | 56,-919,180 | . | .
+unit s_t a gun 1 siege-tower -19,-888,0,30,30 Siege tower :: About 28 m high, says Josephus, with a ram inside.
+. | . | . | !-19,-254 @0-0.7 | . | .
+unit d_m b foot 300 hoplite 19,-159,180,220,30 Fighting men :: Under Eleazar ben Ya'ir.
+. | . | . | !. | -222,-16 *0.02 | .
+unit d_f b foot 660 citizen -222,63,180,160,60 Families :: Women, children and old people.
+. | . | . | . | *0.02 | .

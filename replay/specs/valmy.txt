@@ -1,0 +1,42 @@
+at 49.0800 4.7650
+bearing 250
+scale 1.2
+exag 2
+cover fields
+dead 300 200
+level outline
+where Valmy, Champagne, eastern France :: Bare chalk hills with a windmill on one of them, soaked by weeks of rain. :: The mill has been rebuilt on the hill. The lines are approximate.
+city Paris 48.857 2.352 About 170 km to the west
+city Verdun 49.160 5.387 Taken by the Prussians two weeks earlier
+place hill -109 -219 Mill hill :: Kellermann's centre stood round the windmill.
+place town 0 -900 Valmy :: 
+place hill -353 3000 La Lune :: The Prussian guns stood near this inn.
+view 1 0,900,4200,-35,32
+side a #1668a8
+side b #26406e
+phase 120 07:00 An army in the way :: Prussian and Austrian troops, with French nobles, are marching on Paris to save King Louis XVI. They have gone past the French army, so both sides now fight the wrong way round, with the French facing west. :: attested=The invasion and the turned front.
+phase 180 The fog lifts :: Goethe is there and watches it. When the fog lifts the Prussians see long blue and white lines round a windmill. They had expected a mob. :: attested=Kellermann's position round the mill. ; approximate=About half of his men were trained soldiers of the old army.
+phase 120 The cannonade :: About a hundred guns fire at each other all day. The wet ground swallows most of the balls. Then a shell blows up three French powder wagons, and the lines shake. :: attested=The gun duel and the three exploding wagons.
+phase 60 "Vive la nation!" :: The Prussian infantry starts to march. Kellermann puts his hat on his sword and shouts "Long live the nation!" The whole line takes up the cry and sings. :: attested=The hat, the shout and the singing.
+phase 60 The attack stops :: The Duke of Brunswick looks at the hill, stops the attack and says that they will not fight here. :: attested=The halted attack. ; disputed=His exact words and his reasons.
+phase 120 From here and today :: Only about 500 men are lost, but ten days later the invaders go home. On the day after the battle France becomes a republic. :: attested=The retreat at the end of September. The monarchy was abolished on 21 September.
+unit f_c a foot 11000 french-line,french-1700 -100,-150,0,1500,120 Kellermann's centre :: Old regiments in white and new volunteers in blue.
+. | . | !. *0.995 | !. | !. | .
+unit f_l a foot 6000 french-line,french-1700 -1150,-300,15,800,100 Left wing :: 
+. | . | !. | . | . | .
+unit f_r a foot 6000 french-line,french-1700 1000,-300,-15,800,100 Right wing on Mont Yron :: Under Stengel.
+. | . | !. | . | . | .
+unit f_v a foot 8000 french-line 100,-1100,0,1100,120 Reserve :: Troops lent by Dumouriez.
+. | 100,-800 | . | 100,-600 | . | .
+unit f_h a horse 5000 french-horse-1700 -500,-700,0,1100,90 Cavalry :: 
+. | . | . | . | . | .
+unit f_g a gun 40 field-gun -100,0,0,1700,20 French guns :: Served by the best gunners in Europe.
+. | !. | !. | !. | !. | .
+unit p_1 b foot 13000 prussian-1700 -200,4300,180,1700,120 Prussian infantry, first line :: The army that Frederick the Great had made.
+-200,3000 | -200,2300 | !. *0.995 | !-150,1300 | !-150,1200 | -300,2800
+unit p_2 b foot 9000 prussian-1700 -200,4800,180,1500,120 Second line :: 
+-200,3500 | -200,2800 | . | -200,2000 | . | -300,3400
+unit p_h b horse 11000 prussian-horse-1700,cuirassier -1300,4600,170,1500,120 Prussian cavalry :: 
+-1200,3200 | -1200,2300 | !. | . | . | -1300,3200
+unit p_g b gun 54 field-gun -300,3900,180,1500,20 Prussian guns :: 
+-300,2700 | !-250,2000 | !-250,1700 | !. | !. | -300,2700

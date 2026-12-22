@@ -1,0 +1,45 @@
+at 51.4178 12.3778
+bearing 180
+scale 1.3
+exag 2.5
+cover fields
+dead 5500 16600
+level outline
+where Breitenfeld, just north of Leipzig :: Wide open farmland with a gentle rise, the Galgenberg, on the southern side. :: The field is certain. The lines on it are a reconstruction from modern accounts.
+city Leipzig 51.340 12.375 Taken by Tilly shortly before the battle
+city Magdeburg 52.131 11.640 Burnt by Tilly's army in May 1631
+place hill 0 650 Galgenberg :: The low hill where Tilly placed his guns.
+place town 300 1700 Breitenfeld :: The village behind the imperial army.
+side a #1668a8
+side b #b8232f
+phase 120 12:00 Two hours of guns :: Gustavus Adolphus of Sweden has joined the Elector of Saxony. Count Tilly waits on the rise with his deep, heavy squares. The Swedes stand in thin lines with many light guns and fire three times as fast. :: attested=The two-hour duel of the guns and Torstensson's advantage. ; approximate=The rate of fire.
+phase 60 Pappenheim charges :: Pappenheim loses patience and leads his black riders round the Swedish right. Johan Banér beats them off, again and again. :: attested=The seven attacks of Pappenheim's cavalry. ; disputed=Whether he acted without orders.
+phase 60 The Saxons run :: On the other side the imperial cavalry rides at the Saxons. The whole Saxon army, nearly half the allied force, runs away. :: attested=The flight of the Saxons at about four o'clock.
+phase 60 Horn turns the line :: Tilly swings his infantry round to strike the open Swedish side. Gustav Horn is faster. He turns his men and builds a new front along a road with ditches. :: attested=Tilly's wheel and Horn's new front on the Düben road.
+phase 60 The king takes the hill :: Gustavus rides up the Galgenberg with his right wing and captures Tilly's guns. They are turned round and fire into the imperial squares. :: attested=The capture of the hill and the guns.
+phase 90 The squares die :: The squares are shot to pieces until dark. Tilly escapes, wounded. Protestant Germany has its first great victory. :: attested=Tilly's wound and the end of the battle at night.
+unit s_ba a horse 4000 cuirassier-1600 1050,-500,0,750,110 Banér's cavalry :: Swedish and Finnish riders, with musketeers between them.
+. | !1150,-430,30 *0.97 | !1200,-400,40 *0.94 | 900,0 | !500,600,-30 *0.92 | !200,650,-70 *0.9
+unit s_i1 a foot 7500 swede-1700,musketeer-1600 100,-450,0,1000,70 Swedish brigades, first line :: Smaller units than the enemy's, able to turn quickly.
+!. *0.99 | . | . | 100,-250 | !50,250,-20 *0.96 | !-100,500,-60 *0.94
+unit s_i2 a foot 5500 swede-1700,musketeer-1600 100,-750,0,900,70 Swedish brigades, second line :: Hepburn's Scots stood here.
+. | . | . | !-550,-450,-80,500,70 *0.97 | !-650,-250,-70 *0.93 | !-600,0,-60 *0.91
+unit s_ho a horse 3500 cuirassier-1600 -750,-500,0,500,110 Horn's cavalry :: The left wing of the Swedes.
+. | . | . | !-750,-420,-75 *0.95 | !-800,-250,-70 *0.9 | !-850,50,-45 *0.86
+unit s_g a gun 60 cannon 100,-400,0,1500,20 Swedish guns :: Many were light enough to be pulled by a few men.
+!. | !. | !. | . | !100,250 | !.
+unit s_x a foot 12000 pikeman-tercio,musketeer-1600 -1650,-450,0,800,130 Saxon infantry :: Newly raised regiments.
+!. *0.99 | . | !~-1700,-1300,180 *0.88 | ~-1800,-3200 *0.86 | - | -
+unit s_xh a horse 4500 cuirassier-1600 -1700,-650,0,1000,90 Saxon cavalry :: 
+. | . | !~-1750,-1600,180 *0.95 | ~-1800,-3800 | - | -
+unit t_p b horse 5000 cuirassier-1600 1200,550,180,800,110 Pappenheim's cuirassiers :: In black armour, from which people later took the phrase "I know my Pappenheimers".
+. | !1300,-250,190 *0.88 | !1350,-180,200 *0.7 | ~1300,700,0 *0.65 | ~1400,1900 *0.62 | ~1600,3200
+unit t_i1 b foot 10000 pikeman-tercio,arquebusier 250,600,180,800,220 Tilly's squares, left :: 
+!. *0.97 | . | -300,150,180 | !-900,-150,140 *0.93 | !-800,0,120 *0.7 | !*0.38
+unit t_i2 b foot 10500 pikeman-tercio,arquebusier -650,600,180,800,220 Tilly's squares, right :: 
+!. *0.98 | . | !-1450,-80,180 *0.96 | !-1200,-420,100 *0.9 | !-1050,-280,100 *0.66 | !*0.36
+unit t_f b horse 4500 cuirassier-1600 -1650,500,180,800,110 Fürstenberg's cavalry :: Imperial riders and Isolani's Croats.
+. | . | !-1650,-300 *0.97 | !-1150,-750,80,600,110 *0.88 | !~-1500,200,20 *0.75 | ~-1500,2200 *0.7
+unit t_g b gun 27 cannon 0,480,180,900,20 Imperial guns :: They could not follow the army once it moved.
+!. | !. | !. | . | *0.1 | .
+doubt disputed Losses :: Figures for the imperial dead run from about 7,000 to 12,000, and thousands of prisoners joined the Swedes. Both are counted as lost here.

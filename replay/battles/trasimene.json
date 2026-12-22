@@ -1,0 +1,977 @@
+{
+ "id": "trasimene",
+ "title": "Lake Trasimene, 217 BC",
+ "summary": "Hannibal hides a whole army in the hills above a misty lake and destroys the consul Flaminius on the march.",
+ "date": "21 June 217 BC by the Roman calendar of the time",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Umbria, central Italy",
+  "text": "The north shore of Lake Trasimene in Umbria, around modern Tuoro sul Trasimeno. The road from Cortona squeezes between the hills and the water at a narrow pass, now called Malpasso, then opens into a bowl of flat ground closed in by hills.",
+  "note": "The lake is certain, the exact stretch of shore is not. This replay uses the bowl between Malpasso and Tuoro, as Brizzi and Gambini do. Zoom in to see another proposal.",
+  "at": [43.201,12.062],
+  "label": "Battle of Lake Trasimene",
+  "views": [
+   ["Italy",42.2,12.3,1],
+   ["Umbria",43.18,12.1,9],
+   ["Battlefield",43.2,12.068,62]
+  ],
+  "images": [
+   {
+    "file": "maps/italy.jpg",
+    "x": 0.513885498046875,
+    "y": 0.35333251953125,
+    "w": 0.04052734375,
+    "h": 0.041717529296875
+   },
+   {
+    "file": "maps/trasimene-region.jpg",
+    "x": 0.5308303833007812,
+    "y": 0.3645820617675781,
+    "w": 0.005138397216796875,
+    "h": 0.00418853759765625
+   },
+   {
+    "file": "maps/trasimene-field.jpg",
+    "x": 0.5332775115966797,
+    "y": 0.36645936965942383,
+    "w": 0.0005273818969726562,
+    "h": 0.0004949569702148438
+   }
+  ],
+  "places": [
+   [
+    "Rome",
+    41.893,
+    12.483,
+    "city",
+    0.6,
+    "Capital of the Republic"
+   ],
+   [
+    "Trebia, 218 BC",
+    45.05,
+    9.6,
+    "past",
+    0.6,
+    "Hannibal's victory of the winter before"
+   ],
+   [
+    "Cannae, 216 BC",
+    41.306,
+    16.146,
+    "past",
+    0.6,
+    "Hannibal's greatest victory, a year later"
+   ],
+   [
+    "Ariminum",
+    44.06,
+    12.565,
+    "city",
+    2,
+    "Modern Rimini, where the other consul, Servilius, was posted"
+   ],
+   [
+    "Arretium",
+    43.463,
+    11.88,
+    "city",
+    4,
+    "Modern Arezzo. Flaminius was camped here when Hannibal marched past"
+   ],
+   [
+    "Cortona",
+    43.275,
+    11.985,
+    "city",
+    7,
+    "Hannibal burned the farmland below it to draw Flaminius on"
+   ],
+   [
+    "Perusia",
+    43.112,
+    12.389,
+    "city",
+    6,
+    "Modern Perugia"
+   ],
+   [
+    "Tuoro",
+    43.2068,
+    12.0746,
+    "now",
+    25,
+    "Modern town on the hill where Hannibal probably camped"
+   ],
+   [
+    "Malpasso",
+    43.1897,
+    12.0465,
+    "now",
+    30,
+    "The narrow pass between the hill and the lake"
+   ],
+   [
+    "Passignano",
+    43.1847,
+    12.1368,
+    "now",
+    18,
+    "Modern town. Kromayer placed the battle east of here"
+   ]
+  ]
+ },
+ "terrain": "battles/trasimene-terrain.json",
+ "exaggeration": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the valley floor. r = east, f = north. h = the way a unit faces, in degrees clockwise from north.",
+  "bearing": 0
+ },
+ "figure": {
+  "men": 15,
+  "height": 10
+ },
+ "sides": {
+  "rome": {
+   "name": "Rome and allies",
+   "color": "#b8232f",
+   "short": "Rome",
+   "leaders": [
+    [
+     "Gaius Flaminius",
+     "Consul in command",
+     "Killed"
+    ]
+   ]
+  },
+  "carthage": {
+   "name": "Hannibal's army",
+   "color": "#1668a8",
+   "short": "Hannibal",
+   "leaders": [
+    [
+     "Hannibal Barca",
+     "Commander",
+     "Survived"
+    ],
+    [
+     "Maharbal",
+     "Cavalry officer",
+     "Survived"
+    ]
+   ]
+  }
+ },
+ "mist": [
+  ["02:30",0.25],
+  ["04:15",0.5],
+  ["05:15",0.8],
+  ["05:45",1],
+  ["08:45",1],
+  ["09:30",0.35],
+  ["10:00",0],
+  ["12:00",0]
+ ],
+ "clockNote": "Clock times are estimates. The sources give only a march at first light, about three hours of fighting (Livy), and mist that lifted as the sun grew hot.",
+ "phases": [
+  {
+   "start": "02:30",
+   "end": "04:15",
+   "play": 18,
+   "title": "The trap is laid by night",
+   "text": "Hannibal has marched past Flaminius and camped in plain sight on a hill by the lake. In the dark he sends the rest of his army round behind the hills. Gauls line the slopes above the pass, cavalry waits on both sides of the ridge, and slingers hide beyond the camp.",
+   "sure": [
+    [
+     "attested",
+     "The night march and the hidden ring of troops (Polybius 3.83, Livy 22.4)."
+    ],
+    [
+     "disputed",
+     "Who stood where. Polybius puts the cavalry with the Gauls along the hills, Livy at the mouth of the pass."
+    ],
+    [
+     "guess",
+     "The routes taken in the dark."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 300,
+    "dist": 3900,
+    "turn": -25,
+    "tilt": 27
+   }
+  },
+  {
+   "start": "04:15",
+   "end": "05:15",
+   "play": 21,
+   "title": "The Romans reach the pass",
+   "text": "Flaminius camped by the lake at sunset and sent out no scouts. At first light he sets off after Hannibal, along the narrow strip between the hill and the water.",
+   "sure": [
+    [
+     "attested",
+     "The night camp by the lake and the start at first light (Polybius 3.83, Livy 22.4)."
+    ],
+    [
+     "guess",
+     "The position of the Roman camp."
+    ]
+   ],
+   "camera": {
+    "r": -1900,
+    "f": -1050,
+    "dist": 1700,
+    "turn": 60,
+    "tilt": 14
+   }
+  },
+  {
+   "start": "05:15",
+   "end": "06:15",
+   "play": 34,
+   "title": "Into the mist",
+   "text": "The column files through the pass and out onto the valley floor. Thick mist lies over the lake and the low ground, while the hilltops stand clear. Nobody sees the men waiting above.",
+   "sure": [
+    [
+     "attested",
+     "No scouting, and mist thicker on the plain than on the hills (Livy 22.4)."
+    ],
+    [
+     "disputed",
+     "Some modern historians suspect the mist was exaggerated to excuse the Romans."
+    ],
+    [
+     "approximate",
+     "The marching order. Three columns side by side is a modern reconstruction."
+    ]
+   ],
+   "camera": {
+    "r": -900,
+    "f": -950,
+    "dist": 1900,
+    "turn": 38,
+    "tilt": 15
+   }
+  },
+  {
+   "start": "06:15",
+   "end": "06:45",
+   "play": 22,
+   "title": "The signal",
+   "text": "When the head of the column runs into Hannibal's own division, he gives the signal. The hidden troops charge down from the hills together. The Romans hear the shouting before they see anyone, and have no time to form a line.",
+   "sure": [
+    [
+     "attested",
+     "The attack from several sides at once, on men still in marching order (Polybius 3.84, Livy 22.4)."
+    ]
+   ],
+   "camera": {
+    "r": -100,
+    "f": -500,
+    "dist": 2100,
+    "turn": -150,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:45",
+   "end": "07:30",
+   "play": 19,
+   "title": "Six thousand break through",
+   "text": "The men at the front of the column cut their way past the slingers and spearmen and climb to high ground. In the mist they cannot tell how the battle is going behind them.",
+   "sure": [
+    [
+     "attested",
+     "About 6,000 men broke out and could not see the battle (Polybius 3.84, Livy 22.6)."
+    ],
+    [
+     "guess",
+     "Their route. Brizzi and Gambini think they made for Castelluccio, in the hills to the north."
+    ]
+   ],
+   "camera": {
+    "r": 1500,
+    "f": -100,
+    "dist": 1300,
+    "turn": 35,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "08:45",
+   "play": 18,
+   "title": "Three hours in the fog",
+   "text": "The middle of the column fights wherever men can gather. Flaminius rallies them until a Gallic horseman, Ducarius of the Insubres, rides him down. Livy says an earthquake shook Italy during the fight and nobody there noticed.",
+   "sure": [
+    [
+     "attested",
+     "About three hours of fighting, hardest around the consul (Livy 22.6)."
+    ],
+    [
+     "disputed",
+     "Only Livy names Ducarius. Polybius says a group of Gauls killed Flaminius."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -600,
+    "dist": 900,
+    "turn": -35,
+    "tilt": 19
+   }
+  },
+  {
+   "start": "08:45",
+   "end": "09:30",
+   "play": 15,
+   "title": "Driven into the lake",
+   "text": "The rear of the column is still caught between the hill and the water. Men wade out in armour until only their heads show. Horsemen follow them into the shallows.",
+   "sure": [
+    [
+     "attested",
+     "The slaughter in the water (Polybius 3.84, Livy 22.6)."
+    ],
+    [
+     "approximate",
+     "The shoreline. The modern one is drawn; surveys suggest the ancient lake was slightly smaller."
+    ]
+   ],
+   "camera": {
+    "r": -750,
+    "f": -1100,
+    "dist": 1000,
+    "turn": 25,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "10:30",
+   "play": 14,
+   "title": "The mist lifts",
+   "text": "The sun burns the mist away. From their hill the 6,000 see the valley covered with the dead, and hurry off to a nearby village.",
+   "sure": [
+    [
+     "attested",
+     "The sight from the hill once the mist had cleared (Polybius 3.84, Livy 22.6)."
+    ]
+   ],
+   "camera": {
+    "r": 1300,
+    "f": 1300,
+    "dist": 2900,
+    "turn": 200,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:00",
+   "play": 14,
+   "title": "Aftermath",
+   "text": "About 15,000 Romans are dead, against 1,500 of Hannibal's men by Polybius's count, most of them Gauls. Maharbal surrounds the 6,000 the next day and they surrender. Hannibal looks for the consul's body to bury it, but never finds it.",
+   "sure": [
+    [
+     "attested",
+     "15,000 Roman dead, in both Polybius (3.84) and Livy (22.7)."
+    ],
+    [
+     "disputed",
+     "Hannibal's losses: 1,500 in Polybius, 2,500 in Livy. The replay follows Polybius."
+    ],
+    [
+     "disputed",
+     "Brizzi and Gambini put the Roman dead lower, at 9,000 to 10,000."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": -100,
+    "dist": 3600,
+    "turn": -20,
+    "tilt": 30
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_van",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Roman vanguard",
+   "men": 6000,
+   "led": "Not recorded",
+   "about": "The front of the column. They cut their way out, then surrendered to Maharbal the next day. Whether Maharbal's promise to free them held was argued over: Hannibal kept the Romans and released the allies.",
+   "sure": "approximate",
+   "source": "Number from Polybius 3.84 and Livy 22.6; the route is a guess.",
+   "track": [
+    ["02:30",-2750,-1000,90,320,250,0,0,1,0.1],
+    ["04:15",-2750,-1000,92,320,250,0,0,1,0.1],
+    ["04:42",-2100,-1130,95,90,560,0,0,1,0.1],
+    ["05:15",-1200,-1230,85,80,700,0,0,1,0.1],
+    ["05:35",-480,-860,62,80,700,0,0,1,0.1],
+    ["06:15",900,-480,78,85,700,0,0,1,0.1],
+    ["06:27",980,-460,78,110,680,0,0,0.995,0.25],
+    ["06:45",1080,-380,70,230,420,0,0,0.98,0.35],
+    ["07:05",1330,-60,35,240,330,0,0,0.955,0.35],
+    ["07:30",1680,620,20,220,420,0,0,0.94,0.4],
+    ["08:45",1950,1750,8,240,360,0,0,0.935,0.35],
+    ["09:30",1980,2350,190,420,140,0,0,0.933,0.2],
+    ["09:50",1980,2340,190,420,140,0,0,0.933,0.2],
+    ["10:30",1960,2850,0,200,420,0,0,0.933,0.3],
+    ["12:00",1970,3700,0,260,220,0,0,0.933,0.2]
+   ],
+   "look": [
+    ["legionary",3],
+    ["legionaryMail",1]
+   ],
+   "fight": [
+    [
+     "06:27",
+     "07:10",
+     "all"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "r_centre",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Legions with Flaminius",
+   "men": 9000,
+   "led": "Gaius Flaminius, consul",
+   "about": "The middle of the column, caught in marching order on the valley floor.",
+   "sure": "approximate",
+   "source": "A share of the modern total of about 25,000.",
+   "track": [
+    ["02:30",-3080,-1000,90,320,300,0,0,1,0.1],
+    ["04:30",-3050,-1000,92,320,300,0,0,1,0.1],
+    ["04:50",-2650,-1080,95,100,700,0,0,1,0.1],
+    ["05:15",-2020,-1140,95,85,800,0,0,1,0.1],
+    ["05:38",-1200,-1230,85,85,800,0,0,1,0.1],
+    ["06:00",-420,-830,62,85,800,0,0,1,0.1],
+    ["06:15",130,-690,66,90,800,0,0,1,0.1],
+    ["06:27",190,-680,68,120,790,0,0,0.99,0.3],
+    ["06:45",180,-660,70,170,760,0,0,0.93,0.45],
+    ["07:30",150,-630,72,210,620,0,0,0.7,0.5],
+    ["08:15",110,-630,74,220,460,0,0,0.45,0.5],
+    ["08:45",70,-640,75,200,340,0,0,0.27,0.55],
+    ["09:30",40,-680,75,160,240,0,0,0.1667,0.6],
+    ["12:00",40,-680,75,150,220,0,0,0.1667,0.6]
+   ],
+   "look": [
+    ["legionary",3],
+    ["legionaryMail",1]
+   ],
+   "fight": [
+    [
+     "06:33",
+     "09:30",
+     "edges"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "r_rear",
+   "side": "rome",
+   "kind": "foot",
+   "label": "Allied infantry at the rear",
+   "men": 5600,
+   "led": "Not recorded",
+   "about": "Italian allies still in the pass when the attack came. Many died in the lake.",
+   "sure": "approximate",
+   "source": "A share of the modern total; the deaths in the water are in Polybius 3.84 and Livy 22.6.",
+   "track": [
+    ["02:30",-3420,-1000,90,320,260,0,0,1,0.1],
+    ["04:45",-3400,-1000,92,320,260,0,0,1,0.1],
+    ["05:15",-2880,-1080,95,90,600,0,0,1,0.1],
+    ["05:40",-2000,-1140,95,80,680,0,0,1,0.1],
+    ["06:02",-1200,-1230,85,80,680,0,0,1,0.1],
+    ["06:15",-690,-985,62,80,700,0,0,1,0.1],
+    ["06:27",-660,-1000,62,90,690,0,0,0.98,0.3],
+    ["06:45",-680,-1040,62,120,680,0,0,0.88,0.45],
+    ["07:30",-690,-1090,62,130,640,0,0,0.62,0.5],
+    ["08:15",-680,-1160,62,140,600,0,0,0.42,0.55],
+    ["08:45",-650,-1240,63,150,540,0,0,0.3,0.6],
+    ["09:30",-600,-1340,65,150,420,0,0,0.1071,0.7],
+    ["12:00",-600,-1340,65,150,420,0,0,0.1071,0.7]
+   ],
+   "look": [
+    ["legionary",4],
+    ["legionaryMail",1]
+   ],
+   "fight": [
+    [
+     "06:33",
+     "09:30",
+     "edges"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "r_light",
+   "side": "rome",
+   "kind": "light",
+   "label": "Skirmishers",
+   "men": 2000,
+   "led": "Not recorded",
+   "about": "Light javelin men and archers marching beside the column.",
+   "sure": "approximate",
+   "source": "Livius.org gives 1,000 archers and 1,000 light infantry.",
+   "track": [
+    ["02:30",-2850,-1230,90,260,120,0,0,1,0.3],
+    ["04:20",-2800,-1220,92,200,160,0,0,1,0.3],
+    ["05:15",-1450,-1200,90,50,420,0,0,1,0.3],
+    ["05:35",-750,-880,62,50,450,0,0,1,0.3],
+    ["06:15",480,-450,72,55,500,0,0,1,0.3],
+    ["06:45",480,-470,60,200,460,0,0,0.85,0.6],
+    ["07:30",430,-560,70,200,400,0,0,0.68,0.6],
+    ["08:45",370,-690,75,180,320,0,0,0.55,0.7],
+    ["09:30",330,-800,80,160,240,0,0,0.55,0.8],
+    ["12:00",330,-800,80,160,240,0,0,0.55,0.8]
+   ],
+   "look": [
+    ["veles",1],
+    ["velesPlain",2]
+   ],
+   "fight": [
+    [
+     "06:33",
+     "09:20",
+     "all"
+    ]
+   ]
+  },
+  {
+   "id": "r_cav",
+   "side": "rome",
+   "kind": "horse",
+   "label": "Roman and allied cavalry",
+   "men": 2400,
+   "led": "Not recorded",
+   "about": "Their place in the column is not recorded. They are drawn near the front.",
+   "sure": "guess",
+   "source": "Number from the usual strength of two Roman and two allied legions.",
+   "track": [
+    ["02:30",-2700,-720,90,300,90,0,0,1,0.1],
+    ["04:15",-2650,-800,95,200,140,0,0,1,0.1],
+    ["04:32",-2300,-1080,97,70,300,0,0,1,0.1],
+    ["05:15",-900,-1080,65,60,320,0,0,1,0.1],
+    ["05:30",-300,-680,68,60,320,0,0,1,0.1],
+    ["06:15",1260,-400,78,65,320,0,0,1,0.1],
+    ["06:30",1330,-380,60,160,200,0,0,0.93,0.4],
+    ["06:55",1200,-420,290,220,160,0,0,0.78,0.6],
+    ["07:30",960,-600,260,240,150,0,0,0.65,0.7],
+    ["08:15",800,-720,220,220,140,0,0,0.55,0.7],
+    ["09:00",760,-880,190,200,150,0,0,0.5,0.8],
+    ["12:00",760,-880,190,200,150,0,0,0.5,0.8]
+   ],
+   "look": [
+    ["eques",1],
+    ["allyRider",2]
+   ],
+   "fight": [
+    [
+     "06:33",
+     "09:00",
+     "all"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_lib",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Libyans",
+   "men": 10000,
+   "led": "Hannibal",
+   "about": "Veteran heavy infantry on the camp hill, in full view of the road.",
+   "sure": "approximate",
+   "source": "Place from Polybius 3.83. About 15,000 to 18,000 Libyans and Spaniards together; the split is a guess.",
+   "track": [
+    ["02:30",880,1000,195,480,150,0,0,1,0.05],
+    ["05:30",860,880,195,560,120,0,0,1,0.05],
+    ["06:15",820,640,200,600,110,0,0,1,0.05],
+    ["06:27",640,120,195,600,110,0,0,1,0.12],
+    ["06:40",430,-400,192,600,110,0,0,0.999,0.15],
+    ["07:30",400,-470,195,560,110,0,0,0.992,0.18],
+    ["08:45",330,-530,200,520,110,0,0,0.988,0.2],
+    ["09:30",280,-550,205,520,120,0,0,0.985,0.25],
+    ["12:00",500,-150,200,600,160,0,0,0.985,0.3]
+   ],
+   "look": [
+    ["libyan",1]
+   ],
+   "fight": [
+    [
+     "06:38",
+     "09:20",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "c_spa",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Spaniards",
+   "men": 6000,
+   "led": "Hannibal",
+   "about": "Infantry from Spain, camped on the hill with the Libyans.",
+   "sure": "approximate",
+   "source": "Place from Polybius 3.83; the number is a guess.",
+   "track": [
+    ["02:30",1090,1250,180,340,150,0,0,1,0.05],
+    ["05:30",1180,820,175,380,110,0,0,1,0.05],
+    ["06:15",1180,560,180,380,110,0,0,1,0.05],
+    ["06:28",1050,80,185,400,100,0,0,1,0.12],
+    ["06:42",900,-310,188,420,100,0,0,0.997,0.2],
+    ["07:30",860,-440,200,400,100,0,0,0.99,0.2],
+    ["08:45",790,-560,210,360,110,0,0,0.985,0.25],
+    ["09:30",780,-590,210,360,120,0,0,0.985,0.3],
+    ["12:00",1000,-150,200,420,150,0,0,0.985,0.3]
+   ],
+   "look": [
+    ["spaniard",1]
+   ],
+   "fight": [
+    [
+     "06:38",
+     "09:20",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "c_gaul",
+   "side": "carthage",
+   "kind": "foot",
+   "label": "Gauls",
+   "men": 15000,
+   "led": "Not recorded",
+   "about": "Northern Italian Gauls on the slopes above the pass. They took most of Hannibal's losses.",
+   "sure": "approximate",
+   "source": "Place from Polybius 3.83 and 3.84; the number is a modern estimate.",
+   "track": [
+    ["02:30",-560,560,150,620,380,0,0,1,0.2],
+    ["03:30",-800,250,120,1050,180,0,0,1,0.2],
+    ["04:15",-880,80,108,1250,110,0,0,1,0.1],
+    ["06:15",-880,80,108,1250,110,0,0,1,0.08],
+    ["06:27",-660,-260,124,1250,110,0,0,1,0.25],
+    ["06:38",-470,-650,142,1250,110,0,0,0.996,0.3],
+    ["07:30",-440,-740,146,1200,120,0,0,0.97,0.3],
+    ["08:15",-410,-790,148,1100,130,0,0,0.95,0.3],
+    ["08:45",-420,-830,150,1000,140,0,0,0.94,0.32],
+    ["09:30",-420,-880,150,900,150,0,0,0.9333,0.35],
+    ["12:00",-450,-600,150,900,220,0,0,0.9333,0.4]
+   ],
+   "look": [
+    ["gaul",2],
+    ["gaulPlaid",1]
+   ],
+   "fight": [
+    [
+     "06:34",
+     "09:30",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_heavy",
+   "side": "carthage",
+   "kind": "horse",
+   "label": "Gallic and Spanish cavalry",
+   "men": 5500,
+   "led": "Not recorded",
+   "about": "Hidden in the side valley of Sanguineto, then sent down onto the column.",
+   "sure": "approximate",
+   "source": "Brizzi and Gambini's placing; the number is a modern estimate.",
+   "track": [
+    ["02:30",60,1850,185,220,420,0,0,1,0.1],
+    ["03:45",0,1100,183,340,220,0,0,1,0.08],
+    ["06:15",0,1050,180,340,220,0,0,1,0.08],
+    ["06:25",-20,300,180,400,170,0,0,1,0.3],
+    ["06:36",-90,-440,170,480,120,0,0,0.997,0.35],
+    ["07:30",-120,-540,165,460,120,0,0,0.985,0.35],
+    ["08:45",-100,-620,165,420,130,0,0,0.975,0.35],
+    ["09:30",-60,-590,165,400,150,0,0,0.97,0.35],
+    ["12:00",-60,-300,165,420,180,0,0,0.97,0.35]
+   ],
+   "look": [
+    ["celtRider",3],
+    ["spanishRider",2]
+   ],
+   "fight": [
+    [
+     "06:34",
+     "09:30",
+     "front"
+    ]
+   ],
+   "companies": 9
+  },
+  {
+   "id": "c_num",
+   "side": "carthage",
+   "kind": "horse",
+   "label": "Numidian cavalry",
+   "men": 3500,
+   "led": "Maharbal, perhaps",
+   "about": "Light North African horsemen. Here they shut the pass behind the Romans.",
+   "sure": "guess",
+   "source": "Livy 22.4 has cavalry hidden near the mouth of the pass. That it was the Numidians, and their hiding place west of the ridge, are guesses.",
+   "track": [
+    ["02:30",-2500,1500,170,240,300,0,0,1,0.2],
+    ["04:15",-2520,900,175,280,220,0,0,1,0.15],
+    ["06:15",-2520,850,170,280,220,0,0,1,0.15],
+    ["06:32",-2350,-450,155,200,260,0,0,1,0.5],
+    ["06:45",-2100,-1050,100,180,260,0,0,1,0.5],
+    ["07:04",-1500,-1180,80,170,220,0,0,0.999,0.5],
+    ["07:30",-1430,-1180,78,170,200,0,0,0.995,0.5],
+    ["08:45",-1300,-1200,75,160,200,0,0,0.99,0.5],
+    ["09:30",-1200,-1150,70,160,220,0,0,0.99,0.5],
+    ["12:00",-700,-700,60,220,400,0,0,0.99,0.4]
+   ],
+   "look": [
+    ["numidian",1]
+   ],
+   "fight": [
+    [
+     "07:02",
+     "09:20",
+     "front"
+    ]
+   ]
+  },
+  {
+   "id": "c_light",
+   "side": "carthage",
+   "kind": "light",
+   "label": "Balearic slingers and spearmen",
+   "men": 8000,
+   "led": "Not recorded",
+   "about": "Hidden behind the Tuoro hill, then thrown across the road ahead of the Romans.",
+   "sure": "approximate",
+   "source": "Polybius 3.83; the number is a modern estimate.",
+   "track": [
+    ["02:30",1330,1450,175,300,350,0,0,1,0.3],
+    ["03:45",1480,900,178,420,200,0,0,1,0.3],
+    ["06:15",1480,820,185,420,200,0,0,1,0.3],
+    ["06:30",1540,100,222,480,130,0,0,1,0.5],
+    ["06:45",1500,-160,240,520,110,0,0,0.998,0.6],
+    ["07:02",1620,-330,275,420,130,0,0,0.994,0.7],
+    ["07:30",1420,-330,265,440,130,0,0,0.992,0.6],
+    ["08:45",1150,-480,258,400,120,0,0,0.99,0.5],
+    ["12:00",1300,-150,245,440,160,0,0,0.99,0.5]
+   ],
+   "look": [
+    ["slinger",1],
+    ["spearman",2]
+   ],
+   "fight": [
+    [
+     "06:36",
+     "08:45",
+     "front"
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Lake Trasimene",
+   "kind": "water",
+   "r": 900,
+   "f": -3000,
+   "note": "A shallow lake, about 6 m deep at most. Surveys suggest it was slightly smaller in Roman times than now."
+  },
+  {
+   "name": "Malpasso, the narrow pass",
+   "kind": "pass",
+   "r": -1330,
+   "f": -1330,
+   "note": "The gap between the foot of Monte Gualandro and the water, about 400 m long."
+  },
+  {
+   "name": "Monte Gualandro",
+   "kind": "hill",
+   "r": -1930,
+   "f": 480,
+   "note": "The ridge that hides the valley from anyone coming from the west."
+  },
+  {
+   "name": "Hannibal's camp",
+   "kind": "camp",
+   "side": "carthage",
+   "r": 930,
+   "f": 1350,
+   "size": 420,
+   "note": "On the hill of modern Tuoro, in plain sight of the Romans. Position from Brizzi and Gambini."
+  },
+  {
+   "name": "Roman night camp",
+   "kind": "camp",
+   "side": "rome",
+   "r": -3150,
+   "f": -880,
+   "size": 420,
+   "note": "Flaminius camped by the lake at sunset, before the pass. Position guessed, near modern Borghetto."
+  },
+  {
+   "name": "Castelluccio",
+   "kind": "hill",
+   "r": 1970,
+   "f": 3690,
+   "note": "The height where the 6,000 may have gone, according to Brizzi and Gambini."
+  }
+ ],
+ "alternatives": [
+  {
+   "name": "Kromayer's site",
+   "r": 6300,
+   "f": -1900,
+   "note": "Johannes Kromayer placed the ambush further along the shore, from Passignano towards Montecolognola. Marker placed roughly, near Passignano."
+  }
+ ],
+ "doubts": [
+  [
+   "disputed",
+   "Where along the shore",
+   "Since the 1500s scholars have argued for different stretches. This replay follows Giovanni Brizzi and Ermanno Gambini: the bowl between the Malpasso and Tuoro. Kromayer preferred the shore east of Passignano."
+  ],
+  [
+   "approximate",
+   "The lake's edge",
+   "The modern shoreline is drawn. Giancarlo Susini believed the ancient lake was much larger, but later geological surveys found it was slightly smaller than today."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn one and a half times taller than life. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "How many Romans",
+   "About 25,000 is the usual modern estimate for two Roman and two allied legions."
+  ],
+  [
+   "approximate",
+   "How many with Hannibal",
+   "No ancient source says. The unit sizes here add up to 48,000 and rest on modern estimates."
+  ],
+  [
+   "disputed",
+   "The dead and captured",
+   "Polybius's 15,000 dead plus more than 15,000 prisoners is more than the army is thought to have held. The replay shows 15,000 dead."
+  ],
+  [
+   "guess",
+   "Clock times and distances moved",
+   "Nobody recorded them, apart from the start at first light and Livy's three hours."
+  ],
+  [
+   "approximate",
+   "The date",
+   "21 June comes from the poet Ovid and is a date in the Roman calendar, which may not have matched ours."
+  ]
+ ],
+ "sources": [
+  [
+   "Polybius, Histories 3.80 to 3.85, and Livy, History of Rome 22.3 to 22.7",
+   "The two main ancient accounts, side by side",
+   "https://johndclare.net/AncientHistory/Hannibal_Sources4.html"
+  ],
+  [
+   "Battaglia del lago Trasimeno, Italian Wikipedia",
+   "The fullest summary of the site debate, including Brizzi and Gambini",
+   "https://it.wikipedia.org/wiki/Battaglia_del_lago_Trasimeno"
+  ],
+  [
+   "Battle of Lake Trasimene, Wikipedia",
+   "Army sizes and marching order",
+   "https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene"
+  ],
+  [
+   "Lake Trasimene (217 BCE), Livius.org",
+   "Photographs of the ground, and the light troops",
+   "https://www.livius.org/articles/battle/lake-trasimene/"
+  ],
+  [
+   "Overture Maps, from OpenStreetMap contributors",
+   "Modern place names and hilltops",
+   "https://overturemaps.org"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation. Produced using Copernicus data and information funded by the European Union (EU-DEM layers); SRTM courtesy of the U.S. Geological Survey; ETOPO1 from NOAA",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "numbers": {
+  "table": [
+   [
+    "Men",
+    "About 25,000",
+    "About 48,000"
+   ],
+   [
+    "Killed",
+    "About 15,000",
+    "1,500 to 2,500"
+   ],
+   [
+    "Captured",
+    "6,000 to 15,000",
+    "Not recorded"
+   ]
+  ],
+  "note": "About 25,000 is a modern estimate. Polybius and Livy both give 15,000 dead. Polybius adds more than 15,000 prisoners, which is too many for an army of this size. No ancient figure survives. Modern estimates run from about 45,000 to over 50,000. Polybius gives 1,500 dead, Livy 2,500."
+ },
+ "dress": "Clothing follows Polybius's description of the Roman army and modern reconstructions of Hannibal's troops. The Libyans carry captured Roman gear only from this battle onwards, so some of what they wear here is a simplification.",
+ "land": {
+  "soil": "#a8925e",
+  "scrub": "#6f7d45",
+  "rock": "#a39a80",
+  "damp": "#7d9150",
+  "grass": "#8f9a55",
+  "waterColor": "#5f8f99",
+  "water": 0,
+  "base": 0,
+  "sea": [
+   [-7200,-1600],
+   [7200,-3000],
+   [7200,-16000],
+   [-7200,-16000]
+  ],
+  "fields": 0.15,
+  "cover": {
+   "oak": 0.6,
+   "olive": 0.8,
+   "bush": 0.7,
+   "stone": 0.2,
+   "groves": 50,
+   "open": 3068,
+   "hills": 45
+  }
+ }
+}

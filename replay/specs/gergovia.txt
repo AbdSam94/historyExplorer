@@ -1,0 +1,38 @@
+# dead 1000 3000
+at 45.7050 3.1250
+bearing 180
+scale 1.1
+exag 1.4
+cover woods
+where Near Clermont-Ferrand, central France :: A steep flat-topped hill about 360 m above the plain. :: The plateau now called Gergovie is the accepted site, backed by Roman ditches found below it.
+city Alesia 47.537 4.500 Where the war was decided later that year
+city Avaricum 47.081 2.399 Stormed by Caesar a few weeks before
+place town 0 -500 Gergovia :: The town of the Arverni, 1,500 m long.
+place camp -2800 300 Main Roman camp :: In the plain to the east.
+place camp -250 1500 Small Roman camp :: On a hill taken by night, linked to the main camp by a double ditch.
+phase 90 08:00 A stronghold on a hill :: Caesar follows Vercingetorix to his home town. The Gauls camp all over the upper slope behind a stone wall. An assault looks hopeless, so Caesar takes a small hill to cut off water. :: attested=The two camps and the double ditch (Caesar).
+phase 60 The trick :: Caesar sends mule drivers with helmets round the west side to look like cavalry. The Gauls rush to fortify that end, and the slope facing the small camp is left almost empty. :: attested=The false cavalry and the empty camps.
+phase 40 Too good to stop :: Three legions climb the slope, jump the wall and take three camps. Caesar has the trumpets blown to call them back. Most do not hear, or do not want to. :: attested=The ignored recall. ; disputed=Some historians think Caesar invented the recall to excuse a failed assault.
+phase 45 At the gates :: The soldiers reach the town wall without ladders. A centurion, Fabius, is lifted up on to it and thrown down dead. Then the Gauls come running back, on foot and on horse. :: attested=The centurion on the wall and the return of the Gauls.
+phase 40 Friends taken for foes :: Caesar's allies, the Aedui, climb up on the right to help. The tired legionaries take them for the enemy and panic. They are driven down the hill. :: attested=The mistake about the Aedui.
+phase 45 The Tenth holds the bottom :: The Tenth Legion stops the pursuit in the plain. Caesar admits 746 dead, his worst day in Gaul. He gives up the siege, and most of the tribes now join Vercingetorix. :: attested=700 legionaries and 46 centurions, by Caesar's own count. ; disputed=Modern writers suspect several thousand.
+unit g_m a foot 14000 gaul,gaulPlaid 150,-50,180,1100,80 Gallic army :: Men of the Arverni and their allies, camped by tribes.
+0,0,0 | 1500,-500,-90,500,200 | . | !300,-330,20,900,100 @0-0.8 *0.9865 | !200,250,0 *0.9797 | 150,600 *0.973
+unit g_t a foot 6000 gaul -100,-420,0,900,30 People and guards of the town :: Women on the wall begged for mercy, then cheered their men on.
+. | . | . | !. *0.9865 | . | .
+unit g_s a foot 5000 gaulPlaid -500,60,0,500,60 Tribes in the lower camps :: King Teutomatus was surprised in his midday sleep and fled half dressed.
+. | . | !~-450,-330 *0.9527 | !-450,-340 *0.9324 | !-350,200 *0.9257 | -300,550 *0.9189
+unit g_cv a horse 5000 celtRider 1200,-700,0,350,100 Vercingetorix's cavalry :: The first to come back.
+. | 1700,-700 | . | !350,-100,-20 @0-0.7 *0.9865 | !200,400,0 *0.9797 | 200,800 *0.973
+unit r_8 b foot 9000 legionaryMail -250,1600,180,500,100 Three attacking legions :: The Eighth among them, whose centurion died on the wall.
+. | . | !-250,150 | !-150,-300 *0.9038 | !~-200,700 *0.7306 | -200,1700 *0.7113
+unit r_10 b foot 4500 legionaryMail -250,1750,180,400,60 Tenth Legion :: Caesar's favourite, with him in the middle.
+. | . | -200,900 | . | . | !-150,1050 *0.9856
+unit r_13 b foot 1500 legionaryMail -600,1800,180,250,50 Cohorts of the Thirteenth :: Led out of the small camp to help.
+. | . | . | . | -500,1250 | !-500,1150 *0.9808
+unit r_ae b foot 8000 gaul -1500,1300,200,400,120 Aedui :: Gallic allies of Rome, whose loyalty was already doubtful.
+. | . | -1300,900 | -900,300,215 | ~-700,850 *0.9711 | -900,1500 *0.9615
+unit r_mc b foot 7000 legionaryMail -2800,300,250,500,150 Garrison of the main camp :: Two more legions.
+. | . | . | . | . | .
+unit r_ml b light 600 levy -1700,900,180,160,60 Mule drivers :: Told to ride about with helmets on.
+. | 1600,1200,120 @0-1 | . | . | . | .

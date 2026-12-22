@@ -1,0 +1,42 @@
+at 59.3750 28.1600
+bearing 90
+scale 1.4
+exag 1.5
+cover snow
+dead 1900 9500
+level outline
+where Narva, on today's border of Estonia and Russia :: Snowy fields west of the fortress town, inside a bend of the Narva river. :: The town and the river are certain. The line of the Russian works is approximate.
+city Tallinn 59.437 24.754 Swedish base, then called Reval
+city Novgorod 58.522 31.275 Where Tsar Peter had gone the day before
+river 170 -4500,2700 -1500,1900 0,1650 1200,1500 2300,700 4500,300 Narva :: The river closed the back of the Russian camp. Its line is approximate here.
+place town -150 1330 Narva :: The besieged Swedish fortress.
+wall 6 1900,250 1300,0 600,-60 0,-40 -700,40 -1300,300 -1750,900 Outer rampart :: About 6 km of earth walls and ditches. The line is approximate.
+place hill 0 60 Goldenhof hill :: The strongest point of the Russian line.
+side a #1668a8
+side b #2f7d4f
+phase 240 10:00 Ten thousand against a camp :: King Charles XII is 18. He has marched for a week through burnt country to save Narva. About 10,500 tired men stand in front of a fortified camp with more than three times as many Russians. Tsar Peter left the day before. :: attested=The numbers, the ramparts and Peter's departure.
+phase 60 The snow turns :: At two in the afternoon a snowstorm begins and blows straight into Russian faces. They cannot see thirty paces. The Swedes throw bundles of sticks into the ditch. :: attested=The storm, the hour and the bundles of sticks.
+phase 45 Two holes :: Within a quarter of an hour the Swedes are inside in two places. They turn left and right and roll up the line. :: attested=The two breakthroughs. ; approximate=The quarter of an hour.
+phase 60 The bridge breaks :: The Russian cavalry swims away. The infantry runs for the only bridge, which breaks under the weight. Hundreds drown. :: attested=The broken bridge at Kamperholm.
+phase 60 Two regiments :: Two young guard regiments make a fort of wagons and hold until dark. In the south General Weide's men also stand. But they cannot reach each other. :: attested=The stand of the Preobrazhensky and Semyonovsky regiments and of Weide's division.
+phase 60 A lesson :: In the night the Russians give up. They may go home, but without their guns. Peter builds a new army, and nine years later it beats Charles at Poltava. :: attested=The surrender of about 20,000 men and all the guns.
+unit s_v a foot 5000 swede-1700 -650,-1500,0,500,90 Vellingk's column :: The right wing.
+-650,-650 | !-650,-20 *0.98 | !-900,350,40 *0.95 | !-1000,500,40 *0.90 | !. *0.86 | -900,500
+unit s_r a foot 4000 swede-1700 650,-1500,0,450,90 Rehnskiöld's column :: The left wing. The king was with it.
+650,-650 | !650,-60 *0.98 | !900,300,-40 *0.95 | !1050,700,-20 *0.86 | !1100,850 *0.75 | 1000,750
+unit s_h1 a horse 1300 swede-horse-1700 -1400,-1500,0,350,80 Cavalry, right :: 
+-1500,-700 | . | -1500,-300 | !-1500,-50,60 *0.98 | . | .
+unit s_h2 a horse 1200 swede-horse-1700 1500,-1500,0,350,80 Cavalry, left :: 
+1700,-700 | . | 2000,-200 | . | . | .
+unit s_g a gun 37 cannon 0,-1300,0,700,20 Swedish guns :: On a small rise in front of the camp.
+!0,-700 | !. | . | . | . | .
+unit r_n b foot 12000 russian-1700 1100,250,180,1000,90 Golovin's division :: The northern part of the line.
+!. | !1100,150 *0.97 | !~1300,600,10 *0.86 | !~1350,1000,10,500,250 *0.72 | *0.68 | .
+unit r_g b foot 3000 russian-1700 1000,650,180,350,80 Guard regiments :: Preobrazhensky and Semyonovsky, founded by Peter as a boy.
+. | . | 1150,850,190 | !1150,1000,200 *0.96 | !1150,1000,200,250,200 *0.86 | *0.84
+unit r_t b foot 8000 russian-1700 0,130,180,1000,80 Trubetskoy's division :: The thinnest part of the line.
+!. | !. *0.95 | !~350,700,20 *0.82 | ~1000,1050,30,500,200 *0.68 | *0.62 | .
+unit r_w b foot 9000 russian-1700 -1100,500,200,800,90 Weide's division :: The southern part of the line.
+!. | !-1050,450 *0.98 | !-1150,650,240 *0.93 | !-1200,800,230 *0.89 | !*0.86 | *0.84
+unit r_h b horse 5000 russian-horse-1700,rider -1500,1100,210,500,120 Sheremetev's cavalry :: They fled across the river, and many drowned.
+. | . | ~-1700,1300,120 | ~-2100,2300,60 *0.86 | - | -

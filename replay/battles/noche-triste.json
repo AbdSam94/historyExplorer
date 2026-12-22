@@ -1,0 +1,2208 @@
+{
+ "id": "noche-triste",
+ "title": "La Noche Triste, 1520",
+ "summary": "The Spanish tried to slip out of Tenochtitlan by night and were caught on its causeways.",
+ "date": "30 June 1520",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Tlacopan causeway, today in the middle of Mexico City",
+  "text": "A stone road through shallow Lake Texcoco, from the island city of Tenochtitlan to the western shore.",
+  "note": "The lake is gone. The road still runs along the line of the old causeway, but the shore drawn here is approximate.",
+  "at": [
+   19.447,
+   -99.16
+  ],
+  "label": "La Noche Triste",
+  "views": [
+   [
+    "Region",
+    19.447,
+    -99.16,
+    2.4
+   ],
+   [
+    "Battlefield",
+    19.447,
+    -99.16,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/noche-triste-region.jpg",
+    "x": 0.214813232421875,
+    "y": 0.437469482421875,
+    "w": 0.019439697265625,
+    "h": 0.01470947265625
+   },
+   {
+    "file": "maps/noche-triste-field.jpg",
+    "x": 0.22433805465698242,
+    "y": 0.4447512626647949,
+    "w": 0.00043487548828125,
+    "h": 0.00032210350036621094
+   }
+  ],
+  "places": [
+   [
+    "Otumba",
+    19.698,
+    -98.755,
+    "city",
+    1,
+    "Where the survivors won a battle a week later"
+   ],
+   [
+    "Tlaxcala",
+    19.318,
+    -98.238,
+    "city",
+    1,
+    "City of Cortés's main allies"
+   ]
+  ]
+ },
+ "terrain": "battles/noche-triste-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 283.0
+ },
+ "figure": {
+  "men": 7,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mexica (Aztecs)",
+   "short": "Mexica (Aztecs)",
+   "color": "#2f8f6a",
+   "leaders": [
+    [
+     "Cuitláhuac",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Spain and Tlaxcala",
+   "short": "Spain and Tlaxcala",
+   "color": "#a8322c",
+   "leaders": [
+    [
+     "Hernán Cortés",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Unknown, many thousands",
+    "About 1,300 Spaniards and several thousand allies"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "400 to 1,000 Spaniards and 2,000 or more allies killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 14,400 and 6,390. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 2100,
+   "hills": 6
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "00:00",
+   "end": "01:00",
+   "play": 21,
+   "title": "Out in the rain",
+   "text": "After the death of Moctezuma the Spanish are trapped in the city. On a dark, rainy night Cortés tries to slip away along the western causeway. His men carry a wooden bridge for the gaps, and as much gold as they can.",
+   "sure": [
+    [
+     "attested",
+     "The rain, the causeway and the portable bridge."
+    ],
+    [
+     "disputed",
+     "The date: the night of 30 June or of 1 July."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -1100,
+    "dist": 1700,
+    "turn": -30,
+    "tilt": 28
+   }
+  },
+  {
+   "start": "01:00",
+   "end": "01:40",
+   "play": 28,
+   "title": "The alarm",
+   "text": "They are seen, and drums sound from the temples. Hundreds of canoes close in on both sides.",
+   "sure": [
+    [
+     "attested",
+     "The alarm and the canoes."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -500,
+    "dist": 1100,
+    "turn": 40,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "01:40",
+   "end": "02:30",
+   "play": 17,
+   "title": "The bridge sticks",
+   "text": "The bridge gets stuck at the first gap. The people behind have to cross the next ones over fallen horses, baggage and bodies.",
+   "sure": [
+    [
+     "attested",
+     "The loss of the bridge and the crowding at the gaps."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -300,
+    "dist": 900,
+    "turn": -40,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "02:30",
+   "end": "03:30",
+   "play": 20,
+   "title": "The rear is cut off",
+   "text": "Mexica warriors attack from the city and climb up from the canoes. Whole groups at the back never get out.",
+   "sure": [
+    [
+     "attested",
+     "The heaviest losses were in the rear, under Alvarado."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 300,
+    "dist": 1000,
+    "turn": 35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "03:30",
+   "end": "04:30",
+   "play": 23,
+   "title": "Tlacopan",
+   "text": "The front reaches the shore at dawn. Cortés rides back and finds Alvarado on foot and wounded. A year later the Spanish come back, with many more allies.",
+   "sure": [
+    [
+     "attested",
+     "The meeting with Alvarado and the return."
+    ],
+    [
+     "disputed",
+     "The tree under which Cortés is said to have wept."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 1500,
+    "dist": 1600,
+    "turn": -30,
+    "tilt": 28
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Warriors from the city",
+   "men": 9000,
+   "led": "Cuitláhuac",
+   "about": "Eagle and jaguar warriors led the attack.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "aztec",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -1900.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -1900.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -1900.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     -1450.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:40",
+     0.0,
+     -1450.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:42",
+     0.0,
+     -1450.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:20",
+     0.0,
+     -850.0,
+     0.0,
+     130.0,
+     400.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     -850.0,
+     0.0,
+     130.0,
+     400.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     -850.0,
+     0.0,
+     130.0,
+     400.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     -350.0,
+     0.0,
+     130.0,
+     600.0,
+     0,
+     0,
+     0.984,
+     0.25
+    ],
+    [
+     "03:30",
+     0.0,
+     -350.0,
+     0.0,
+     130.0,
+     600.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "03:33",
+     0.0,
+     -350.0,
+     0.0,
+     130.0,
+     600.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "04:18",
+     0.0,
+     500.0,
+     0.0,
+     130.0,
+     600.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ],
+    [
+     "04:30",
+     0.0,
+     500.0,
+     0.0,
+     130.0,
+     600.0,
+     0,
+     0,
+     0.97,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men of Tlacopan",
+   "men": 5000,
+   "led": "Cuitláhuac",
+   "about": "They waited on the shore.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "aztec",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ],
+    [
+     "04:15",
+     "04:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     700.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:00",
+     700.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:40",
+     700.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:30",
+     700.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "02:33",
+     700.0,
+     2350.0,
+     200.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "03:18",
+     450.0,
+     2150.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "03:30",
+     450.0,
+     2150.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "03:33",
+     450.0,
+     2150.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "04:18",
+     350.0,
+     2050.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.984,
+     0.25
+    ],
+    [
+     "04:30",
+     350.0,
+     2050.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "m_c1",
+   "side": "a",
+   "kind": "ship",
+   "label": "Canoes, south side",
+   "men": 200,
+   "led": "Cuitláhuac",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "canoe",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     -900.0,
+     -900.0,
+     60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:00",
+     -900.0,
+     -900.0,
+     60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     -900.0,
+     -900.0,
+     60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     -280.0,
+     -300.0,
+     90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "01:40",
+     -280.0,
+     -300.0,
+     90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "01:42",
+     -280.0,
+     -300.0,
+     90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "02:20",
+     -200.0,
+     0.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "02:30",
+     -200.0,
+     0.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "02:33",
+     -200.0,
+     0.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "03:18",
+     -190.0,
+     350.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "03:30",
+     -190.0,
+     350.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "03:33",
+     -190.0,
+     350.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "04:18",
+     -200.0,
+     900.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "04:30",
+     -200.0,
+     900.0,
+     90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_c2",
+   "side": "a",
+   "kind": "ship",
+   "label": "Canoes, north side",
+   "men": 200,
+   "led": "Cuitláhuac",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "canoe",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     900.0,
+     -900.0,
+     -60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:00",
+     900.0,
+     -900.0,
+     -60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     900.0,
+     -900.0,
+     -60.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     280.0,
+     -300.0,
+     -90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "01:40",
+     280.0,
+     -300.0,
+     -90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "01:42",
+     280.0,
+     -300.0,
+     -90.0,
+     1500.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "02:20",
+     200.0,
+     0.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "02:30",
+     200.0,
+     0.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "02:33",
+     200.0,
+     0.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "03:18",
+     190.0,
+     350.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "03:30",
+     190.0,
+     350.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "03:33",
+     190.0,
+     350.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "04:18",
+     200.0,
+     900.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ],
+    [
+     "04:30",
+     200.0,
+     900.0,
+     -90.0,
+     1700.0,
+     120.0,
+     0,
+     0,
+     0.95,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_v",
+   "side": "b",
+   "kind": "foot",
+   "label": "Vanguard",
+   "men": 600,
+   "led": "Hernán Cortés",
+   "about": "Under Gonzalo de Sandoval, with the wooden bridge.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -1300.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:03",
+     0.0,
+     -1300.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:48",
+     0.0,
+     -500.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -500.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -500.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     150.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "01:40",
+     0.0,
+     150.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "01:42",
+     0.0,
+     150.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "02:20",
+     0.0,
+     900.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     900.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     900.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     1800.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.8425,
+     0.05
+    ],
+    [
+     "03:30",
+     0.0,
+     1800.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "03:33",
+     0.0,
+     1800.0,
+     0.0,
+     90.0,
+     200.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "04:18",
+     0.0,
+     2400.0,
+     0.0,
+     200.0,
+     100.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ],
+    [
+     "04:30",
+     0.0,
+     2400.0,
+     0.0,
+     200.0,
+     100.0,
+     0,
+     0,
+     0.8,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Horsemen",
+   "men": 90,
+   "led": "Hernán Cortés",
+   "about": "Horses were almost useless on the narrow road.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -1520.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:03",
+     0.0,
+     -1520.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:48",
+     0.0,
+     -720.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -720.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -720.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     -60.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "01:40",
+     0.0,
+     -60.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "01:42",
+     0.0,
+     -60.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "02:20",
+     0.0,
+     680.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.81,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     680.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     680.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     1550.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.5625,
+     0.05
+    ],
+    [
+     "03:30",
+     0.0,
+     1550.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.35,
+     0.05
+    ],
+    [
+     "03:33",
+     0.0,
+     1550.0,
+     0.0,
+     60.0,
+     120.0,
+     0,
+     0,
+     0.35,
+     0.05
+    ],
+    [
+     "04:18",
+     0.0,
+     2200.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.338,
+     0.05
+    ],
+    [
+     "04:30",
+     0.0,
+     2200.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.27,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Centre with Cortés",
+   "men": 400,
+   "led": "Hernán Cortés",
+   "about": "With the treasure, the guns and the captives.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -1660.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:03",
+     0.0,
+     -1660.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:48",
+     0.0,
+     -860.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -860.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -860.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     -200.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "01:40",
+     0.0,
+     -200.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "01:42",
+     0.0,
+     -200.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "02:20",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.81,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.6,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     1350.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.555,
+     0.25
+    ],
+    [
+     "03:30",
+     0.0,
+     1350.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "03:33",
+     0.0,
+     1350.0,
+     0.0,
+     90.0,
+     160.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "04:18",
+     0.0,
+     2100.0,
+     0.0,
+     200.0,
+     100.0,
+     0,
+     0,
+     0.45,
+     0.05
+    ],
+    [
+     "04:30",
+     0.0,
+     2100.0,
+     0.0,
+     200.0,
+     100.0,
+     0,
+     0,
+     0.45,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_t",
+   "side": "b",
+   "kind": "foot",
+   "label": "Tlaxcalan allies",
+   "men": 5000,
+   "led": "Hernán Cortés",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tlaxcalan",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -1850.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:03",
+     0.0,
+     -1850.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:48",
+     0.0,
+     -1050.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -1050.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -1050.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     -420.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "01:40",
+     0.0,
+     -420.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "01:42",
+     0.0,
+     -420.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "02:20",
+     0.0,
+     200.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.89,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     200.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     200.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     1000.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.675,
+     0.25
+    ],
+    [
+     "03:30",
+     0.0,
+     1000.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "03:33",
+     0.0,
+     1000.0,
+     0.0,
+     110.0,
+     500.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "04:18",
+     0.0,
+     1900.0,
+     0.0,
+     200.0,
+     300.0,
+     0,
+     0,
+     0.488,
+     0.85
+    ],
+    [
+     "04:30",
+     0.0,
+     1900.0,
+     0.0,
+     200.0,
+     300.0,
+     0,
+     0,
+     0.42,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "s_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Rearguard",
+   "men": 300,
+   "led": "Hernán Cortés",
+   "about": "Under Pedro de Alvarado.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "01:30",
+     "01:39",
+     "front"
+    ],
+    [
+     "02:18",
+     "02:29",
+     "front"
+    ],
+    [
+     "03:15",
+     "03:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "00:00",
+     0.0,
+     -2380.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:03",
+     0.0,
+     -2380.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "00:48",
+     0.0,
+     -1580.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "01:00",
+     0.0,
+     -1580.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:02",
+     0.0,
+     -1580.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "01:32",
+     0.0,
+     -950.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "01:40",
+     0.0,
+     -950.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "01:42",
+     0.0,
+     -950.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "02:20",
+     0.0,
+     -350.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.765,
+     0.25
+    ],
+    [
+     "02:30",
+     0.0,
+     -350.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "02:33",
+     0.0,
+     -350.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "03:18",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.36,
+     0.85
+    ],
+    [
+     "03:30",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.15,
+     0.85
+    ],
+    [
+     "03:33",
+     0.0,
+     450.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.15,
+     0.85
+    ],
+    [
+     "04:18",
+     0.0,
+     1500.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.1425,
+     0.85
+    ],
+    [
+     "04:30",
+     0.0,
+     1500.0,
+     0.0,
+     90.0,
+     150.0,
+     0,
+     0,
+     0.1,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Tenochtitlan",
+   "kind": "town",
+   "r": 200.0,
+   "f": -2700.0,
+   "note": "The sacred square and the palaces were in the middle of the island."
+  },
+  {
+   "name": "Tlacopan",
+   "kind": "town",
+   "r": 100.0,
+   "f": 2500.0,
+   "note": "The town at the end of the causeway, today called Tacuba."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Losses",
+   "Early writers give between 150 and 1,170 Spanish dead and between 1,000 and 4,000 allies."
+  ],
+  [
+   "approximate",
+   "The causeway",
+   "It is drawn far wider than it was, and the gaps in it are too small to show. The Mexica bar adds canoes and warriors."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ],
+  [
+   "guess",
+   "Losses of Mexica (Aztecs)",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "La Noche Triste, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/La_Noche_Triste"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ]
+}

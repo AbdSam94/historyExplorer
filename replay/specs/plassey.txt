@@ -1,0 +1,45 @@
+at 23.8000 88.2500
+bearing 0
+scale 1
+exag 1
+cover tropical
+dead 75 500
+level outline
+where Palashi, West Bengal, India :: Flat land beside the Bhagirathi river, with a large mango grove called Laksha Bagh. :: The river has since washed the old grove away. The field drawn here is a reconstruction.
+city Kolkata 22.573 88.364 The Company's base, then called Calcutta
+city Murshidabad 24.176 88.268 The Nawab's capital
+river 220 -1500,-4500 -1050,-1200 -800,0 -1150,1300 -900,4500 Bhagirathi :: An arm of the Ganges. It has moved since 1757.
+place water -250 520 Larger tank :: A pond with banks of earth. The French guns stood here.
+place camp -300 1900 Nawab's camp :: 
+wood -650,-900 150,-820 100,-300 -600,-420
+trench 7 -750,1050 -150,1050 150,1150 900,1700 1800,2600 Entrenchments :: The Nawab's earth walls, running back from the river.
+side a #b8322c
+side b #2f7d4f
+phase 120 07:30 Three thousand in a grove :: Robert Clive works for a trading company. With about 3,000 men he faces the Nawab of Bengal, who has around 50,000. But Clive has made a secret deal with Mir Jafar, one of the Nawab's generals. :: attested=The mango grove and the secret deal. ; disputed=The size of the Nawab's army.
+phase 150 Behind the bank :: French gunners in the Nawab's service fire first. After half an hour Clive pulls his men back behind the mud bank of the grove. :: attested=The first shot at eight o'clock and the retreat into the grove.
+phase 90 Rain :: At midday a heavy storm soaks the Nawab's powder. The Company's gunners have covered theirs. Mir Madan charges, thinking that all guns are wet, and is killed. :: attested=The rainstorm and the death of Mir Madan.
+phase 90 Half an army stands still :: The Nawab loses his nerve and orders a retreat. Mir Jafar's huge force on the eastern side never moves against the British. :: attested=The order to retreat and Mir Jafar's inaction.
+phase 120 The bank is taken :: Clive's men storm the pond, a small hill and the earth walls. By five it is over. :: attested=The capture of the entrenchments by five o'clock.
+phase 60 A company rules a country :: The Nawab is caught and killed. Mir Jafar takes his place and pays. The East India Company starts to turn into the ruler of India. :: attested=Mir Jafar became the new Nawab.
+unit c_e a foot 950 redcoat-1700 -230,-180,0,330,50 Europeans :: Company soldiers and men of the 39th Foot in the centre.
+. | !. *0.97 | !-230,-420 *0.95 | . | !-250,480 *0.9 @0-0.6 | !-100,1250
+unit c_s1 a foot 1050 sepoy -560,-190,0,260,50 Sepoys, left :: Indian soldiers of the Company.
+. | !. *0.985 | !-500,-440 *0.98 | . | !-560,430 *0.97 @0-0.6 | -500,1250
+unit c_s2 a foot 1050 sepoy 110,-190,0,260,50 Sepoys, right :: 
+. | !. *0.985 | !50,-420 *0.98 | . | !150,480 *0.97 @0-0.6 | 300,1300
+unit c_g a gun 10 field-gun -230,-140,0,500,20 Company guns :: Eight cannon and two howitzers.
+. | !. | !-230,-390 | . | !-230,400 @0-0.6 | .
+unit n_g b gun 45 field-gun 200,680,180,1300,30 Nawab's guns :: Heavy cannon on platforms pulled by oxen.
+. | !. | !. *0.9 | 200,1500 | *0.6 | .
+unit n_fr b gun 4 field-gun -250,560,180,120,20 French guns at the tank :: Served by about 50 Frenchmen under St. Frais.
+. | !. | !. | !. | !-300,1050 | *0.5
+unit n_m b foot 7000 afghan-foot,afghan-musket -150,900,180,700,140 Mir Madan's men :: The Nawab's loyal troops.
+. | . | !-200,250 *0.96 | ~-250,1100 *0.95 | !. *0.93 | ~-200,2800,0
+unit n_mc b horse 5000 afghan-rider 450,950,180,500,130 Mohan Lal's horsemen :: 
+. | . | !200,300 *0.97 | 350,1200 | . | ~200,3000,0
+unit n_r b foot 12000 afghan-foot 1100,850,200,800,200 Rai Durlabh's division :: 
+. | . | . | . | 1300,1500 | ~800,3200,0
+unit n_y b horse 9000 afghan-rider 1700,300,240,900,170 Yar Lutuf Khan's division :: He too was in the plot.
+. | . | . | . | . | 1900,900,30
+unit n_j b horse 13000 afghan-rider 1650,-650,270,1200,200 Mir Jafar's division :: Close enough to destroy Clive. It did nothing.
+. | . | . | 1350,-750 | 1500,-600 | 1700,100,0

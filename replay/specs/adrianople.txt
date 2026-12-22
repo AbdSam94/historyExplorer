@@ -1,0 +1,37 @@
+# dead 2500 14000
+at 41.8050 26.5200
+bearing 180
+scale 1.6
+exag 1.8
+cover fields
+where North of Edirne, in European Turkey :: Rolling, open farmland. The Goths had put their wagons in a ring on a hill. :: The battle was about 13 km from the city. The exact hill is not known.
+city Adrianople 41.677 26.556 Now Edirne. Valens left his treasure here
+city Constantinople 41.008 28.978 The eastern capital
+place camp 0 -900 Gothic wagon ring :: Families and belongings inside, warriors in front.
+place town -500 3000 Road to Adrianople :: About 13 km to the city.
+phase 90 11:30 A hot march :: The emperor Valens will not wait for help from the west. His men march about 13 km under the August sun and find the Goths behind their wagons. They are thirsty and have not eaten. :: attested=The march in the heat and the arrival around midday. ; disputed=Roman numbers: from 15,000 to 30,000 in modern estimates.
+phase 90 Smoke and talks :: Fritigern plays for time, because his horsemen are away looking for food. He sends envoys and sets the dry fields on fire. :: attested=The talks, the fires and the missing cavalry.
+phase 40 Too early :: Roman archers and guardsmen under Bacurius attack without an order, and are thrown back. The talks are over. :: attested=The early attack by Bacurius's men.
+phase 50 The horsemen come back :: The Roman left reaches the wagons, but nobody is there to support it. At that moment the Gothic and Alan cavalry returns and strikes like lightning. :: attested=The left wing got as far as the wagons, and the cavalry of Alatheus and Saphrax then struck.
+phase 90 No room to lift a sword :: The Roman horsemen flee. The infantry is pushed together so tightly that many cannot use their weapons. :: attested=The crush, described by Ammianus.
+phase 150 An emperor lost :: The fight goes on until dark. Two thirds of the army and Valens himself are dead. His body is never found. The Goths stay inside the empire for good. :: attested=The loss of two thirds of the army and the death of Valens. ; disputed=One story says he burned to death in a farmhouse.
+unit g_1 a foot 6000 german 520,-600,0,700,60 Goths, right :: Fritigern's own people, the Tervingi.
+. | . | !500,-560 *0.9798 | !. *0.9291 | !560,80 *0.8785 | !520,700 *0.8381
+unit g_2 a foot 6000 german -520,-600,0,700,60 Goths, left :: Many carried Roman weapons bought or taken in the two years before.
+. | . | !-500,-560 *0.9798 | !. *0.9291 | !-480,60 *0.8785 | !-420,700 *0.8381
+unit g_c a horse 3500 german-rider 3600,-1900,90,400,100 Gothic cavalry :: Under Alatheus and Saphrax.
+. | . | 3000,-1500 | !1250,-150,300 @0.25-1 *0.9696 | !900,450,290 *0.919 | !500,1300,330 *0.8887
+unit g_a a horse 1500 hun 3900,-1700,90,300,100 Alans :: Horsemen from the steppe who had joined the Goths.
+. | . | 3300,-1300 | !1500,150,290 @0.25-1 *0.9696 | !700,1100,300 *0.919 | !-200,1900,20 *0.8887
+unit r_cr b horse 2500 allyRider -500,1300,180,400,80 Roman cavalry, right :: First on the field.
+-850,250 | . | !-850,-250 *0.9544 | !-900,-150 *0.8906 | ~-1300,1500,340 *0.7266 | ~-1200,3200,0 *0.6536
+unit r_sc b light 2000 archer -300,1300,180,360,50 Bacurius's archers and guards :: Bacurius was a prince from Iberia, now Georgia.
+-250,150 | . | !-200,-430 *0.8633 | ~-200,250,0 *0.7995 | !-200,350,180 *0.4531 | *0.2253
+unit r_i1 b foot 6000 late-roman 200,1900,180,600,60 Infantry, right :: Still arriving when the fighting began.
+-450,330,180 | . | -450,120 | !-440,-430 *0.9453 | !-330,330,180,380,100 *0.6354 | !~-300,1300,0 *0.3346
+unit r_i2 b foot 6000 late-roman 400,2700,180,600,60 Infantry, left :: Caught by the cavalry from the side.
+400,330,180 | . | 400,120 | !430,-430 *0.9271 | !250,350,180,380,100 *0.5443 | !~150,1300,0 *0.2891
+unit r_g b foot 2500 roman-imperial 0,2400,180,300,60 Lancearii and Mattiarii :: Guard regiments. They stood to the last around the emperor.
+0,650 | . | . | . | !0,620 *0.6354 | !. *0.1979
+unit r_cl b horse 2500 cataphract 700,3300,180,400,80 Roman cavalry, left :: Last in the column, it came up too late to form.
+1100,800,180 | 1050,300 | . | !900,-480 *0.8177 | ~1300,1700,10 *0.5443 | ~900,3300,0 *0.4714
