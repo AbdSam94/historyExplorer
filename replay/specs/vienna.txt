@@ -24,21 +24,21 @@ phase 210 The Poles come out of the woods :: In the early afternoon the Poles ap
 phase 130 The last slope :: Germans and Austrians close in on the Türkenschanze from the north. A small group of hussars charges first, to test the ground. :: attested=The test charge of about 120 hussars.
 phase 80 The great charge :: At about six Sobieski leads the cavalry down in four bodies, with some 3,000 winged hussars in front. The Ottoman line breaks. :: attested=The four bodies, the 3,000 hussars and the hour. ; disputed=The total of 18,000 riders.
 phase 90 "God conquered" :: Within three hours the camp is taken and the garrison breaks out to help. Kara Mustafa is executed in Belgrade. The Ottomans never threaten Vienna again. :: attested=The capture of the camp and the sortie from the city.
-unit c_l a foot 18000 musketeer-1600,pikeman-tercio -850,-1900,0,1000,150 Imperial and Saxon foot, left :: Under Charles of Lorraine.
+unit c_l a foot 18000 imperial-1683:.55,saxon-1683:.45 -850,-1900,0,1000,150 Imperial and Saxon foot, left :: Under Charles of Lorraine.
 !-850,-1000 *0.99 | !-900,-300 *0.97 | -850,0 | !-600,350 *0.96 | !-550,800 | -500,1300
-unit c_c a foot 14000 musketeer-1600,pikeman-tercio 150,-2000,0,900,150 Bavarians and Franconians, centre :: 
+unit c_c a foot 14000 bavarian-1683 150,-2000,0,900,150 Bavarians and Franconians, centre :: 
 150,-1300 | !100,-600 *0.99 | 100,-250 | !100,130 *0.97 | !100,650 *0.96 | 100,1500
 unit c_h a horse 11000 cuirassier-1600 -500,-2350,0,900,130 Imperial cavalry :: 
 -450,-1650 | -450,-900 | -400,-500 | . | !-400,450 *0.99 | -400,1100
-unit c_p a foot 9000 musketeer-1600 1250,-2500,0,900,130 Polish infantry :: They had dragged their guns through the woods.
+unit c_p a foot 9000 polish-foot-1683 1250,-2500,0,900,130 Polish infantry :: They had dragged their guns through the woods.
 1250,-2100 | 1250,-1500 | !1200,-500 *0.98 | !1150,-100 *0.97 | 1100,500 | 900,1500
 unit c_w a horse 3000 winged-hussar 1000,-2900,0,700,70 Winged hussars :: With King John Sobieski at their head.
 1000,-2500 | 1000,-1900 | 1000,-950 | !1000,-650 *0.99 | !700,1100,-10 *0.95 | 300,1900,-30
 unit c_k a horse 13000 rider,cuirassier-1600 1400,-3000,0,1200,150 Polish and German cavalry :: 
 1400,-2600 | 1400,-2000 | 1350,-1150 | . | !1050,850,-10 *0.98 | 600,1800,-20
-unit c_g a foot 10000 musketeer-1600 -700,2100,-20,500,200 Garrison :: Under Count Starhemberg.
+unit c_g a foot 10000 imperial-1683 -700,2100,-20,500,200 Garrison :: Under Count Starhemberg.
 !. *0.99 | !. *0.98 | !. *0.97 | !. | !. | !-250,1900,60,400,120
-unit c_v a gun 100 cannon 100,-1950,0,2200,20 Guns of the relief army :: Most of them could not be brought over the hills in time.
+unit c_v a gun 100 culverin@#8a7a62@slouch 100,-1950,0,2200,20 Guns of the relief army :: Most of them could not be brought over the hills in time.
 100,-1300 | !100,-700 | !100,-350 | !. | . | .
 unit o_v b foot 10000 azap,janissary -850,-700,180,1000,120 Troops by the Danube :: 
 !-850,-450 *0.95 | !-850,150 *0.85 | -800,350 | !-500,600 *0.78 | !~-200,1500,0 *0.66 | ~900,3600,-20 *0.58

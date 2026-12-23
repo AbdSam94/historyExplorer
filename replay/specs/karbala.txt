@@ -17,19 +17,19 @@ phase 120 Arrows and duels :: Volleys of arrows are followed by single fights. A
 phase 120 After the noon prayer :: The companions are surrounded and fall one after another. Then the men of the family go out, among them Husayn's son Ali al-Akbar and his brother Abbas. :: attested=The companions fell first, then the family. ; disputed=How Abbas died is told differently in the sources.
 phase 60 The death of Husayn :: Husayn is left alone, wounded many times, and is killed in the afternoon. The tents are plundered. :: attested=The death of Husayn on 10 Muharram.
 phase 90 Remembered every year :: The women and children are taken to Kufa and then to Damascus. Shia Muslims mourn this day every year as Ashura, and millions visit the shrine. :: attested=The captives were taken to Kufa and Damascus.
-unit u_r a foot 1000 saracen 420,-700,0,360,50 Right wing :: Under Amr ibn al-Hajjaj.
+unit u_r a foot 1000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 420,-700,0,360,50 Right wing :: Under Amr ibn al-Hajjaj.
 . | 380,-250 | !200,100,-20 *0.9815 | !160,330,-30,300,50 *0.9722 | !150,390,-30 *0.9676 | 300,-200
-unit u_l a foot 1000 saracen -420,-700,0,360,50 Left wing :: Under Shimr.
+unit u_l a foot 1000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -420,-700,0,360,50 Left wing :: Under Shimr.
 . | -380,-250 | !-200,100,20 *0.9815 | !-160,330,30,300,50 *0.9676 | !-150,390,30 *0.9629 | -300,-200
-unit u_c a foot 1000 saracen 0,-800,0,360,50 Centre :: Under Umar ibn Sa'd, the commander.
+unit u_c a foot 1000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,-800,0,360,50 Centre :: Under Umar ibn Sa'd, the commander.
 . | 0,-350 | 0,-250 | !0,150 *0.9861 | !0,300 *0.9815 | 0,-400
 unit u_a a light 500 archer 0,-620,0,560,30 Archers :: They shot down the horses.
 . | 0,-200 | !0,-120 | !0,-20 | . | 0,-600
-unit u_h a horse 500 saracen-rider 900,-1200,45,260,60 Horsemen on the road to the river :: They kept Husayn's people from the water.
+unit u_h a horse 500 arab-rider:0.75,arab-mail-rider:0.25 900,-1200,45,260,60 Horsemen on the road to the river :: They kept Husayn's people from the water.
 . | . | . | . | . | .
-unit h_r b foot 25 saracen 110,330,180,70,14 Right :: Under Zuhayr ibn al-Qayn.
+unit h_r b foot 25 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 110,330,180,70,14 Right :: Under Zuhayr ibn al-Qayn.
 . | . | !110,270 *0.02 | !100,340 *0.02 | *0.02 | .
-unit h_l b foot 25 saracen -110,330,180,70,14 Left :: Under the old man Habib ibn Muzahir.
+unit h_l b foot 25 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -110,330,180,70,14 Left :: Under the old man Habib ibn Muzahir.
 . | . | !-110,270 *0.02 | !-100,340 *0.02 | *0.02 | .
-unit h_c b foot 22 saracen 0,360,180,60,14 The family :: Husayn's sons, brothers, nephews and cousins. Abbas carried the standard.
+unit h_c b foot 22 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,360,180,60,14 The family :: Husayn's sons, brothers, nephews and cousins. Abbas carried the standard.
 . | . | . | !0,340 *0.02 | !. *0.02 | .

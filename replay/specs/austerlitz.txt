@@ -43,7 +43,7 @@ unit f_lan a foot 13000 french-line -2800,-1200,0,1100,170 Lannes's corps ::
 . | -2700,-500 | !-2650,0 *0.95 | !-2600,350 *0.9 | !-2600,900 *0.88 | .
 unit f_mur a horse 7500 cuirassier,hussar -2050,-900,0,900,120 Murat's cavalry :: 
 . | -2000,-450 | !-1900,0 *0.96 | !-1800,350 *0.92 | !-1800,1000 *0.9 | -1700,1700
-unit f_gun a gun 30 field-gun -1000,-1150,0,3600,40 French guns :: 
+unit f_gun a gun 30 field-cannon@#2b3a5c@shako -1000,-1150,0,3600,40 French guns :: 
 . | . | !-800,-300 | !-800,100 | !. | !700,300,60,1600,40
 unit r_k b foot 5000 austrian 2900,500,200,700,150 Kienmayer's vanguard :: Austrians, leading the way.
 2850,-300 | !2800,-950 *0.85 | !. *0.8 | . | !. *0.72 | ~3000,1500 *0.55
@@ -61,7 +61,7 @@ unit r_l b horse 5500 heavy-cavalry,hussar -1300,1800,185,900,120 Liechtenstein'
 -1500,1300 | -1700,900 | !-1750,350 *0.92 | !-1700,750 *0.84 | ~-1600,2000 *0.8 | -1500,3300
 unit r_b b foot 13000 russian,cossack:.3 -2700,1900,180,1200,200 Bagration's men :: 
 -2700,1200 | -2700,700 | !-2650,420 *0.94 | !-2650,750 *0.87 | !-2650,1400 *0.78 | -2500,3000
-unit r_gun b gun 40 field-gun 0,850,190,3600,40 Allied guns :: They lost 186 guns in all.
+unit r_gun b gun 40 field-cannon@#3f5a3c@shako 0,850,190,3600,40 Allied guns :: They lost 186 guns in all.
 . | !900,-250 | !. *0.8 | !*0.6 | *0.5 | !*0.2
 doubt disputed The ponds :: Napoleon's report said that 20,000 men drowned. When the ponds were emptied, only a few bodies were found.
 led f_leg,f_hil,f_van Marshal Soult

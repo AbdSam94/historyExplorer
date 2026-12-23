@@ -1695,7 +1695,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "sherman",
      1.0
     ]
    ],
@@ -2184,12 +2184,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
-     1.0
+     "flying-fortress",
+     0.4
     ],
     [
-     "plane",
-     1.0
+     "lancaster",
+     0.2
+    ],
+    [
+     "thunderbolt",
+     0.4
     ]
    ],
    "fight": [
@@ -3047,7 +3051,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
+     "panzer-iv-late",
      1.0
     ]
    ],
@@ -3253,7 +3257,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
+     "gun-122@#5f6a5c@coal",
      1.0
     ]
    ],

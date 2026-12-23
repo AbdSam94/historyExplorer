@@ -2236,12 +2236,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "rifled-gun@#b09a68@steel",
+     0.6
     ],
     [
-     "machine-gun",
-     1.0
+     "maxim-1898",
+     0.4
     ]
    ],
    "fight": [

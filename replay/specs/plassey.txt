@@ -27,11 +27,11 @@ unit c_s1 a foot 1050 sepoy -560,-190,0,260,50 Sepoys, left :: Indian soldiers o
 . | !. *0.985 | !-500,-440 *0.98 | . | !-560,430 *0.97 @0-0.6 | -500,1250
 unit c_s2 a foot 1050 sepoy 110,-190,0,260,50 Sepoys, right :: 
 . | !. *0.985 | !50,-420 *0.98 | . | !150,480 *0.97 @0-0.6 | 300,1300
-unit c_g a gun 10 field-gun -230,-140,0,500,20 Company guns :: Eight cannon and two howitzers.
+unit c_g a gun 10 field-cannon@#2b3a5c@tricorne -230,-140,0,500,20 Company guns :: Eight cannon and two howitzers.
 . | !. | !-230,-390 | . | !-230,400 @0-0.6 | .
-unit n_g b gun 45 field-gun 200,680,180,1300,30 Nawab's guns :: Heavy cannon on platforms pulled by oxen.
+unit n_g b gun 45 field-cannon@#e8dcc0@turban@#8f6242 200,680,180,1300,30 Nawab's guns :: Heavy cannon on platforms pulled by oxen.
 . | !. | !. *0.9 | 200,1500 | *0.6 | .
-unit n_fr b gun 4 field-gun -250,560,180,120,20 French guns at the tank :: Served by about 50 Frenchmen under St. Frais.
+unit n_fr b gun 4 field-cannon@#d8d4c6@tricorne -250,560,180,120,20 French guns at the tank :: Served by about 50 Frenchmen under St. Frais.
 . | !. | !. | !. | !-300,1050 | *0.5
 unit n_m b foot 7000 afghan-foot,afghan-musket -150,900,180,700,140 Mir Madan's men :: The Nawab's loyal troops.
 . | . | !-200,250 *0.96 | ~-250,1100 *0.95 | !. *0.93 | ~-200,2800,0

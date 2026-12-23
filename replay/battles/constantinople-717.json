@@ -953,8 +953,20 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "saracen",
-     1.0
+     "arab-foot",
+     0.35
+    ],
+    [
+     "arab-spear",
+     0.35
+    ],
+    [
+     "arab-bow",
+     0.15
+    ],
+    [
+     "arab-mail",
+     0.15
     ]
    ],
    "fight": [
@@ -1176,8 +1188,20 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "saracen",
-     1.0
+     "arab-foot",
+     0.35
+    ],
+    [
+     "arab-spear",
+     0.35
+    ],
+    [
+     "arab-bow",
+     0.15
+    ],
+    [
+     "arab-mail",
+     0.15
     ]
    ],
    "fight": [
@@ -1370,8 +1394,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "saracen-rider",
-     1.0
+     "arab-rider",
+     0.75
+    ],
+    [
+     "arab-mail-rider",
+     0.25
     ]
    ],
    "fight": [

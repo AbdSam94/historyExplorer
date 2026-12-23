@@ -705,7 +705,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34",
      1.0
     ]
    ],
@@ -1272,7 +1272,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34",
      1.0
     ]
    ],
@@ -1699,7 +1699,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34",
      1.0
     ]
    ],
@@ -2121,8 +2121,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iv-late",
+     0.8
+    ],
+    [
+     "tiger",
+     0.2
     ]
    ],
    "fight": [
@@ -2724,8 +2728,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iv-late",
+     0.85
+    ],
+    [
+     "tiger",
+     0.15
     ]
    ],
    "fight": [
@@ -3252,8 +3260,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iv-late",
+     0.8
+    ],
+    [
+     "tiger",
+     0.2
     ]
    ],
    "fight": [
@@ -3654,9 +3666,16 @@
    "sure": "assumed"
   },
   {
+   "at": "11:00",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Heavy showers in the afternoon of 12 July turned the roads to mud."
+  },
+  {
    "at": "11:30",
    "weather": "clear",
-   "ground": "dry",
+   "ground": "wet",
    "sure": "assumed"
   }
  ],

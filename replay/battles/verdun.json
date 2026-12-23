@@ -1148,7 +1148,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-75",
      1.0
     ]
    ],
@@ -1307,8 +1307,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.6
+    ],
+    [
      "german-1914",
-     1.0
+     0.4
     ]
    ],
    "fight": [
@@ -1499,8 +1503,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.6
+    ],
+    [
      "german-1914",
-     1.0
+     0.4
     ]
    ],
    "fight": [
@@ -1749,8 +1757,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.6
+    ],
+    [
      "german-1914",
-     1.0
+     0.4
     ]
    ],
    "fight": [
@@ -1999,8 +2011,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.6
+    ],
+    [
      "german-1914",
-     1.0
+     0.4
     ]
    ],
    "fight": [
@@ -2196,8 +2212,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.6
+    ],
+    [
      "german-1914",
-     1.0
+     0.4
     ]
    ],
    "fight": [
@@ -2340,8 +2360,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "howitzer-heavy@#6a705e@coal",
+     0.6
+    ],
+    [
+     "gun-77",
+     0.4
     ]
    ],
    "fight": [
@@ -2834,7 +2858,8 @@
    "at": "08:30",
    "weather": "rain",
    "ground": "mud",
-   "sure": "assumed"
+   "sure": "attested",
+   "note": "Constant spring rain turned the ground into a swamp."
   },
   {
    "at": "11:00",

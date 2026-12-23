@@ -960,12 +960,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
-     1.0
+     "flying-fortress",
+     0.35
     ],
     [
-     "plane-blue",
-     1.0
+     "dauntless",
+     0.65
     ]
    ],
    "fight": [
@@ -1113,7 +1113,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
+     "devastator",
      1.0
     ]
    ],
@@ -1298,7 +1298,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
+     "dauntless",
      1.0
     ]
    ],
@@ -1471,7 +1471,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
+     "dauntless",
      1.0
     ]
    ],
@@ -2315,8 +2315,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
-     1.0
+     "val",
+     0.33
+    ],
+    [
+     "kate",
+     0.33
+    ],
+    [
+     "zero",
+     0.33
     ]
    ],
    "fight": [
@@ -2475,7 +2483,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
+     "val",
      1.0
     ]
    ],
@@ -2624,7 +2632,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
+     "kate",
      1.0
     ]
    ],

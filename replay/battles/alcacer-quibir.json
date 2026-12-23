@@ -777,12 +777,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "moroccan-rider",
-     0.67
+     "moroccan-gun-rider",
+     0.5
     ],
     [
-     "moroccan-gun-rider",
-     0.33
+     "arab-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -1016,12 +1016,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "moroccan-rider",
-     0.67
+     "moroccan-gun-rider",
+     0.5
     ],
     [
-     "moroccan-gun-rider",
-     0.33
+     "arab-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -1725,7 +1725,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#e8e0cc@turban@#a8754f",
      1.0
     ]
    ],
@@ -3202,7 +3202,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#7a5a3a@slouch",
      1.0
     ]
    ],

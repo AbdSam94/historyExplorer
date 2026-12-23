@@ -24,7 +24,7 @@ unit m_l a foot 750 moroccan-gun -747,-2280,0,420,60 Gunmen from Granada :: Musl
 -747,-1668 | -693,-1223 | !. | !*0.9969 | !-640,-945 *0.9937 | -587,445
 unit m_r a foot 750 moroccan-gun 747,-2280,0,420,60 Converts :: Soldiers born as Christians, like their commander.
 747,-1668 | 693,-1223 | !. | !*0.9969 | !640,-945 *0.9937 | 587,445
-unit m_g a gun 8 cannon 0,-2224,0,700,30 Cannons :: Carried across the desert on camels. Texts give six to eight.
+unit m_g a gun 8 culverin@#e8e0cc@turban@#a8754f 0,-2224,0,700,30 Cannons :: Carried across the desert on camels. Texts give six to eight.
 0,-1557 | 0,-1112 | !. | !. | !. | .
 unit m_h a horse 750 saracen-rider 1600,-2335,0,450,110 Right-hand riders :: Between the gunmen and the river.
 1493,-1668 | 1386,-1223 | . | !1280,-667,0 *0.9874 | 1493,-1279 | !960,1779 *0.9811

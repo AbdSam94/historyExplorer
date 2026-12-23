@@ -41,7 +41,7 @@ unit p_f a horse 500 andes-grenadier -1500,-1200,0,250,60 Cazadores :: Ramón Fr
 . | -1500,-900 | -1500,-500 | !-1350,500 *0.88 | !-1000,1500,20 *0.83 | -1000,2500,60
 unit p_o a light 500 militia -200,-3900,0,400,90 O'Higgins's militia :: Bernardo O'Higgins was wounded from an earlier battle, but he came with the men he could find.
 - | - | - | . | -200,-1500 | -900,1700
-unit p_1 a gun 21 field-gun 100,-1100,0,1600,20 Patriot guns :: Under Blanco Encalada and Borgoño.
+unit p_1 a gun 21 field-cannon@#2b3a5c@shako 100,-1100,0,1600,20 Patriot guns :: Under Blanco Encalada and Borgoño.
 . | !. | !. | !. | 100,-200 @0-0.9 | !-250,1350,0,700,20 @0-0.6
 unit r_p b foot 1100 royalist-1818 900,650,190,600,70 Primo de Rivera :: On the hill in the west.
 . | . | !*0.93 | !*0.85 | ~!350,1500 *0.7 | !-150,2350 *0.25 @0-0.3
@@ -55,6 +55,6 @@ unit r_d b horse 450 royalist-rider 1650,750,185,260,60 Dragoons of the Frontier
 . | 1650,600 | !1500,-250 *0.8 @0-0.4 | ~1600,1700,10 *0.7 | ~1600,3500 *0.6 | ~1900,5300 *0.5
 unit r_l b horse 350 royalist-rider -1500,750,175,220,60 Horsemen of the right wing :: Lancers and dragoons.
 . | . | . | !-1450,350 *0.65 | ~-1700,3000 *0.5 | ~-1900,5300 *0.4
-unit r_g b gun 12 field-gun 200,560,180,1300,20 Royalist guns ::
+unit r_g b gun 12 field-cannon@#2b3a5c@shako 200,560,180,1300,20 Royalist guns ::
 . | !. | !. | !. | *0.4 | *0.05
 doubt approximate Losses :: One count gives the patriots 800 killed and 1,000 wounded, another 1,000 in all. The other side lost 1,500 dead and 2,289 prisoners. The replay adds them together.

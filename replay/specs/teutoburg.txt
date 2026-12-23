@@ -14,6 +14,7 @@ city Aliso 51.660 7.150 Roman fort; its exact place is debated
 place hill 100 -1150 Kalkriese Hill :: Wooded slopes south of the path.
 place water 200 1150 The Great Bog :: Wet ground that closed the northern side.
 wall 5 -900,-190 -640,-260 -380,-170 -120,-250 140,-160 400,-230 660,-170 Turf wall :: A zig-zag bank along the foot of the hill, 400 m of it dug up.
+marsh 1500,1150 1494,1324 850,1418 200,1440 -449,1418 -1094,1324 -1100,1150 -756,975 -450,881 199,859 850,881 1156,975
 phase 150 06:00 A column 15 kilometres long :: Three legions, with wagons and families, march through the forest on narrow, muddy tracks. Arminius, a German officer in Roman service, has told Governor Varus of a small revolt. It is a trap. :: attested=Arminius's false report and a column of 15 to 20 km.
 phase 150 The forest attacks :: Rain pours down. Germans throw spears from the trees on all sides, and the stretched-out column cannot form a line. :: attested=The attack from all sides in heavy rain. ; approximate=Units are drawn closer together than they really were.
 phase 150 A camp in the dark :: The Romans dig a camp for the night, burn wagons and count their losses. Then they march on, hoping to break out to the west. :: attested=The night camp and the attempt to break out.

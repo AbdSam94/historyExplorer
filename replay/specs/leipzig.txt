@@ -41,11 +41,13 @@ unit c_gy a foot 19000 austrian -3600,900,85,800,200 Gyulay's corps :: Sent to c
 !-2350,1050 *0.95 | . | . | . | -2600,700 | .
 unit c_bl a foot 54000 prussian,russian -1600,4200,170,1300,250 Blücher's army :: 
 -1500,3600 | . | !-1200,2650 *0.84 | . | !-700,1800,165 *0.8 | !-750,1250 *0.77
-unit c_be a foot 58000 swede-1700,russian,prussian 3600,3200,230,1700,200 Bernadotte's army :: Swedes, Russians and Prussians. Their leader had once been one of Napoleon's marshals.
+unit c_be a foot 58000 swede-1813,russian,prussian 3600,3200,230,1700,200 Bernadotte's army :: Swedes, Russians and Prussians. Their leader had once been one of Napoleon's marshals.
 - | - | - | 2600,2100 | !1000,1250,240 *0.93 | !-300,1000,250 *0.91
+unit c_ro a foot 200 rocket-1813 3000,2800,230,250,60 British rocket company :: Captain Bogue's company of the Rocket Brigade fought beside the Swedes.
+- | - | - | 2000,1900 | !450,1050,240 *0.93 | .
 unit c_bn a foot 50000 russian,austrian 4300,-1200,280,1500,200 Bennigsen's army :: 
 - | - | - | 2800,-700 | !1350,200,275 *0.92 | !-200,700,280 *0.9
-unit c_gun a gun 60 field-gun 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.
+unit c_gun a gun 60 field-cannon@#3f5a3c@shako 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.
 !0,-2500 | !. | . | . | !100,-1450 | 0,-600
 unit f_v b foot;dry 40000 french-line -500,-1750,175,1800,200 Victor's, Poniatowski's and Lauriston's corps :: The Poles of Poniatowski held the river bank.
 !. *0.88 | !-500,-1850 *0.82 | . | . | !-450,-750 *0.66 | ~-1300,900,300,700,300 *0.45
@@ -57,12 +59,12 @@ unit f_ma b foot;dry 20000 french-line -1150,2150,-10,900,180 Marmont's corps ::
 . | . | !-1100,2250 *0.7 | -500,1500,0 | !0,1350,40 *0.58 | ~-1300,1000,250 *0.45
 unit f_n b foot 30000 french-line 300,1800,0,1100,200 Ney's men :: 
 . | . | !-100,1900 *0.96 | 500,900,50 | !550,900,60 *0.8 | ~-1250,1000,260,700,250 *0.55
-unit f_s b foot 5000 austrian 1000,500,80,500,120 Saxons :: They wore white coats and went over to the allies on the third day.
+unit f_s b foot 5000 saxon-1813 1000,500,80,500,120 Saxons :: They went over to the allies on the third day.
 . | . | . | . | 1900,900,80 @0.4-0.9 | .
 unit f_g b foot 32000 imperial-guard,french-line -150,-300,180,900,250 Old and Young Guard :: 
 . | !-150,-1300 *0.95 | -200,-500 | . | !-150,-450 *0.86 | -2700,1300,275,500,500
 unit f_b b foot 15000 french-line -1700,1100,270,500,200 Bertrand's corps :: They kept the road to France open.
 !. *0.95 | . | . | . | -2600,1300,280 | -4100,1500,280
-unit f_gun b gun 45 field-gun -100,-1500,180,2200,40 French guns :: 
+unit f_gun b gun 45 field-cannon@#2b3a5c@shako -100,-1500,180,2200,40 French guns :: 
 !. | !-100,-1700 | . | -100,-550 | !. | *0.4
 doubt disputed The Saxons :: Between 3,000 and 5,000 Saxons and some Württembergers changed sides. French writers blamed them for the defeat, but the battle was already lost by weight of numbers.

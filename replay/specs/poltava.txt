@@ -39,7 +39,7 @@ unit r_d a foot 5500 russian-1700 100,-1600,0,400,120 Rentzel's detachment :: Se
 . | . | !-1250,-450,200,500,90 *0.96 | -1000,-500 | . | .
 unit r_h2 a horse 6000 russian-horse-1700 -200,-1500,0,600,110 Bauer's dragoons :: 
 . | 900,-1200 | . | -800,-750,0 | !-600,-150,30 *0.96 | -200,1300,40
-unit r_g a gun 86 field-gun 350,-960,0,700,20 Russian guns :: 
+unit r_g a gun 86 field-cannon@#9c3b2e@tricorne 350,-960,0,700,20 Russian guns :: 
 . | . | !. | 300,-650,0,1700,20 | !. | .
 unit s_r b foot 2600 swede-1700 -2300,300,90,350,90 Roos's column :: 
 -1900,280 | !-1100,250 *0.7 | !~-1300,-700,-60 *0.42 | *0.1 | . | .

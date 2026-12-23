@@ -153,7 +153,23 @@
    "groves": 50,
    "open": 3066,
    "hills": 42
-  }
+  },
+  "roads": [
+   [
+    [
+     -1806.0,
+     1381.0
+    ],
+    [
+     -622.0,
+     611.0
+    ],
+    [
+     972.0,
+     -171.0
+    ]
+   ]
+  ]
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
  "phases": [
@@ -1791,8 +1807,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "napoleon",
+     0.6
+    ],
+    [
+     "parrott",
+     0.4
     ]
    ],
    "fight": [
@@ -3551,8 +3571,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "napoleon@#8a8a80",
+     0.6
+    ],
+    [
+     "parrott@#8a8a80",
+     0.4
     ]
    ],
    "fight": [

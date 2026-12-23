@@ -56,6 +56,7 @@ button{cursor:pointer}
 #film{position:absolute;inset:0;z-index:20;display:grid;grid-template-rows:48px minmax(0,1fr);background:#14272e}#film[hidden]{display:none}#film.ready{grid-template-rows:minmax(0,1fr)}#film.ready header{display:none}
 #film header{display:flex;align-items:center;gap:14px;padding:0 8px;color:#fff}#film b{font:400 18px Marcellus,Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #back{min-height:44px;border:0;border-radius:6px;background:none;color:#fff;font-weight:700;padding:0 10px;white-space:nowrap}#back:hover{background:#ffffff22}
+#after{position:absolute;inset-inline:0;margin:auto;width:max-content;max-width:calc(100% - 24px);display:flex;align-items:stretch;background:var(--bg);color:var(--ink);border-radius:8px;box-shadow:0 2px 12px #0a171c66;overflow:hidden}#after[hidden]{display:none}#after button{border:0;background:none;color:inherit;font:inherit;min-height:44px}#after .go{display:grid;text-align:start;padding:8px 16px}#after .go small{color:var(--soft);font-size:14px}#after .go b{font:inherit;font-weight:700;color:var(--red)}#after .shut{width:44px;font-size:22px;border-inline-start:1px solid var(--line)}#after button:hover{background:var(--tint)}
 #stage{position:relative}#stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .trip{margin:12px 0 4px}.trip b{display:block;font-size:18px}
 .walk{position:sticky;top:-6px;z-index:2;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px;background:var(--bg);padding:8px 0;margin:0 0 -6px}
@@ -85,6 +86,7 @@ dl{margin:0;display:grid;gap:10px}dt{font-size:14px;color:var(--soft)}dd{margin:
 #bars{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
 #bars button{flex:1 0 46px;height:66px;border:0;border-radius:6px;background:none;padding:4px 2px;display:grid;grid-template-rows:1fr auto auto;justify-items:center;align-items:end;font-size:14px;line-height:1.1}
 #bars button:not([aria-pressed=true]):hover{background:var(--tint)}
+#bars button.in{box-shadow:inset 0 -3px var(--red)}
 #bars u{display:block;width:18px;background:#b8232f;border-radius:2px 2px 0 0;text-decoration:none}
 #bars em{font-style:normal;font-size:13px;opacity:.75}
 #zoom{position:absolute;inset-inline-end:12px;top:12px;display:grid;gap:6px}
@@ -149,7 +151,7 @@ html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Alegreya Sans",system-ui,
 <button id="nowtime"></button>
 </section>
 <aside id="panel"><div id="head"><div id="name"><h1 id="title">History explorer</h1><p id="sub"></p></div><button class="fold" data-fold="mapList"></button><input id="find" type="search" placeholder="Search battle, war, person, place, year" aria-label="Search"><div id="layers" role="group" aria-label="Map layers"></div></div><div id="view"></div></aside>
-<section id="film" aria-label="3D replay" hidden><header><button id="back">‹ World map</button><b id="filmname"></b></header><div id="stage"></div></section>
+<section id="film" aria-label="3D replay" hidden><header><button id="back">‹ World map</button><b id="filmname"></b></header><div id="stage"></div><div id="after" role="status" hidden></div></section>
 <div id="load"><h2>History explorer</h2><p id="loadp">Loading the map</p></div>
 <script src="lang/lang.js" data-load="ui battles wars engagements events campaigns borders"></script><script src="map.js"></script><script src="borders.js"></script><script src="campaigns.js"></script><script src="events.js"></script><script src="search.js"></script><script src="app.js"></script>
 </body></html>

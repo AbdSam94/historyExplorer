@@ -40,7 +40,7 @@ unit u_t a ship 7 carrier 2500,-2100,0,300,150 Taffy 3 :: Six slow escort carrie
 2300,-2150 | . | . | . | !2150,-2350,170 *0.72 | *0.6
 unit u_ta a ship 7 steam 2450,-1950,0,300,150 Destroyers of Taffy 3 :: Johnston, Hoel, Samuel B. Roberts and others.
 2250,-2000 | . | . | . | !2030,-1950,-50 *0.57 | .
-unit u_p a plane 500 plane-blue 2400,200,-100,700,400 American aircraft :: 
+unit u_p a plane 500 hellcat 2400,200,-100,700,400 American aircraft :: 
 - | !-900,-1100,-110 @0-0.6 | ~2200,0,70 | . | !2000,3700,0 | !2000,3900
 unit u_l a ship 100 steam 1600,-2700,-90,400,500 Landing fleet off Leyte :: 
 1350,-2700 | . | . | . | . | .
@@ -52,6 +52,6 @@ unit j_s b ship;wet 7 steam -2900,1500,190,120,300 Shima's force ::
 -2700,-1500 | -1300,-4300,100 @0-1 | 900,-4000,40 | ~-700,-4300,-100 *0.86 | . | .
 unit j_o b ship 17 carrier 2300,5300,180,300,500 Ozawa's decoy fleet :: 
 2100,4700 | 2100,4300 | . | 2100,4100 | !2050,4200,10 *0.7 | ~2100,4800 *0.58
-unit j_p b plane 120 plane-pale -2300,700,120,400,300 Aircraft from Luzon :: Among them the first kamikaze units.
+unit j_p b plane 120 zero -2300,700,120,400,300 Aircraft from Luzon :: Among them the first kamikaze units.
 - | !1600,400,100 *0.6 | ~-2000,500,-90 | . | !2050,-2250,150 @0.2-0.9 *0.3 | *0.1
 doubt disputed Halsey and Kurita :: Both men were criticised for the rest of their lives. Halsey said he could not leave carriers behind him. Kurita gave different reasons at different times.

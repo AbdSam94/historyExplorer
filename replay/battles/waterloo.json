@@ -150,7 +150,31 @@
    "groves": 50,
    "open": 1997,
    "hills": 60
-  }
+  },
+  "roads": [
+   [
+    [
+     644.0,
+     -2608.0
+    ],
+    [
+     235.0,
+     -1148.0
+    ],
+    [
+     20.0,
+     200.0
+    ],
+    [
+     280.0,
+     1110.0
+    ],
+    [
+     -1834.0,
+     5297.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -1679,7 +1703,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#2b3a5c@shako",
      1.0
     ]
    ],
@@ -2714,7 +2738,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#26324f@bearskin",
      1.0
     ]
    ],

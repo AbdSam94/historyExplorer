@@ -24,6 +24,7 @@ view 6 0,30,950,-50,18
 trench;from=3.5;until=6 2 525,-462 413,-657 301,-852 Breastworks on Culp's Hill :: Logs, earth and stones, put up by the Twelfth Corps on 2 July.
 side a #1668a8
 side b #7d6a55
+road -1806,1381 -622,611 972,-171
 phase 120 07:30 1 July, morning: the first shots :: Confederate infantry marches on Gettysburg and meets Union cavalry on the ridges west of town. The Union First Corps hurries up to help, and its commander, General Reynolds, is killed almost at once. :: attested=The start at about 7:30, the arrival of the First Corps and the death of Reynolds.
 phase 100 1 July, afternoon: through the town :: Two more Confederate divisions arrive from the north and hit the Union flank. Both Union corps are driven back through the streets to Cemetery Hill. Ewell decides not to attack the hill. :: attested=The retreat through the town. ; disputed=Whether Ewell should have attacked. Lee's order said to take the hill if practicable.
 phase 100 2 July: the Union left in danger :: The Union army now holds the ridge. General Sickles pushes his corps out to the Peach Orchard against orders, and Longstreet's men smash into it. The fighting spreads through the Wheatfield and Devil's Den. :: attested=Sickles's move and Longstreet's attack after about 4 in the afternoon. ; disputed=Whether Longstreet was to blame for the late start.
@@ -47,7 +48,7 @@ unit u_5 a foot 11000 union -200,-3300,45,300,200 Fifth Corps :: Sykes's corps. 
 . | 0,-2100,20 | -850,-150,0,500,60 | !-1080,60,0,500,50 *.82 | *.8 | . | .
 unit u_6 a foot 13800 union 300,-3700,45,300,200 Sixth Corps :: Sedgwick's corps, the last to arrive after a march of more than 30 miles.
 . | . | 100,-1500,20 | -500,-250,0,500,60 | *.985 | . | .
-unit u_g a gun 118 field-gun 300,-2300,0,300,80 Union guns :: More than 100 guns were on Cemetery Ridge and Cemetery Hill on 3 July.
+unit u_g a gun 118 napoleon:0.6,parrott:0.4 300,-2300,0,300,80 Union guns :: More than 100 guns were on Cemetery Ridge and Cemetery Hill on 3 July.
 . | 480,-300,10,300,40 | 150,-10,0,900,25 | !. *.96 | !. *.88 | !. *.85 | .
 unit u_cv a horse 8000 union-cavalry 1200,-2700,40,300,200 Union cavalry :: Gregg and Custer met Stuart's horsemen in the fields three miles east of the town on 3 July.
 . | . | 700,-2300 | . | !900,-2000,60 *.96 | !. *.93 | .
@@ -63,7 +64,7 @@ unit c_and b foot 7000 confederate 1500,2900,180,300,200 Anderson's division :: 
 . | 400,1500 | 50,850,180,600,50 | !50,220 *.75 | 0,850 | . | .
 unit c_pick b foot 5500 confederate 200,4200,180,250,200 Pickett's division :: Fresh Virginians who led the charge on 3 July. More than half were lost.
 . | . | 0,3000 | 0,1800 | -150,800,180,420,60 | !-20,20,172,260,80 *.5 @0-0.7 | ~-100,900 *.47
-unit c_g b gun 160 field-gun 900,1800,180,400,80 Confederate guns :: Between 150 and 170 guns fired before Pickett's Charge.
+unit c_g b gun 160 napoleon@#8a8a80:0.6,parrott@#8a8a80:0.4 900,1800,180,400,80 Confederate guns :: Between 150 and 170 guns fired before Pickett's Charge.
 . | 600,1000 | !-300,780,180,1300,25 | . | !-100,700,180,1300,25 *.95 | !. | .
 unit c_stu b horse 6000 confederate-cavalry 3200,-1600,200,250,200 Stuart's cavalry :: Away on a long ride, they arrived on 2 July, too late to scout for Lee.
 . | . | 2000,-900 | . | !1300,-1900,250 *.97 | !. *.95 | 1800,300

@@ -263,5 +263,6 @@
  "Estimated": "تقديري",
  "Estimated. {t}": "تقديري. {t}",
  "Each figure stands for about {n} men and is drawn about six times life size so you can see it. From far away fewer and larger figures are drawn, so the armies stay visible. In 2D every block stands for the same number, so more blocks means a larger army. Each group of blocks is as wide as the unit's front, and its depth follows from the number of blocks. Label colours tell the sides apart. {t} Distances on the ground are to scale. Heights are drawn {n2} times taller. Fallen figures stay where they fell. How each company moves inside its unit, and the ground at the far edges, are drawn from imagination.": "كل شخصية تمثل نحو {n} من الرجال، ورُسمت بنحو ستة أضعاف حجمها الحقيقي لتستطيع رؤيتها. ومن بعيد تُرسم شخصيات أقل وأكبر لتبقى الجيوش ظاهرة. في المخطط يمثل كل مربع العدد نفسه، فكلما زادت المربعات كبر الجيش. وعرض كل مجموعة مربعات هو عرض جبهة الوحدة، أما عمقها فيتبع عدد المربعات. وألوان الأسماء تميز بين الطرفين. {t} المسافات على الأرض بمقياسها الصحيح. والارتفاعات مضروبة في {n2}. ويبقى القتلى حيث سقطوا. أما حركة كل سرية داخل وحدتها والأرض عند الأطراف البعيدة فمرسومة من الخيال.",
- "Height lines every {n} m": "خطوط ارتفاع كل {n} م"
+ "Height lines every {n} m": "خطوط ارتفاع كل {n} م",
+ "Next battle": "المعركة التالية"
 }

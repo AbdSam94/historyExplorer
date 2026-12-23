@@ -22,7 +22,7 @@ phase 60 The thin centre :: Babur sees that the middle of the Rajput army has gr
 phase 45 A tower of skulls :: The last charge of the Rajputs fails too. The Mughals are too tired to follow. Babur has a tower built from the skulls of the dead. His family will rule in India for more than 300 years. :: attested=The last charge and the tower.
 unit m_b a horse 4000 mughal-rider 0,-1550,0,800,200 Babur :: He commands from the centre, behind the guns.
 . | . | . | . | !0,350 @0.2-1 *0.9161 | 0,650
-unit m_g a gun 20 bombard 0,-720,0,1500,40 Guns of Ustad Ali Quli :: The number is a guess.
+unit m_g a gun 20 great-gun@#b5683a@turban@#a8754f 0,-720,0,1500,40 Guns of Ustad Ali Quli :: The number is a guess.
 . | !. | !. | !. | !0,-350 | .
 unit m_m a foot 4000 mughal-gun 0,-780,0,2200,60 Men with muskets :: They shoot from behind the carts.
 . | !. *0.994 | !. *0.976 | !. | !0,-200 *0.9401 | 0,100

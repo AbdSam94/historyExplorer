@@ -25,7 +25,7 @@ unit l_r a ship 53 galley 1050,-900,0,850,60 Right wing :: Under Gianandrea Dori
 1050,-450 | 1300,-200 | 1650,-100 | 1800,0 | !1500,150,-40 *0.93 | 1300,300
 unit l_v a ship 38 galley 0,-1500,0,600,60 Reserve :: Under Álvaro de Bazán. He sent help wherever the line was weak.
 0,-900 | 0,-600 | -100,-420 | 200,-350 | !650,-60,50 *0.97 | 700,150
-unit l_g a ship 6 carrack 0,-560,0,2400,20 Galleasses :: Big rowing ships with guns on all sides. Two were meant for each division.
+unit l_g a ship 6 galleass 0,-560,0,2400,20 Galleasses :: Big rowing ships with guns on all sides. Two were meant for each division.
 0,-50 | !. | !. | !. | . | .
 unit o_r b ship 56 galley -1050,1600,180,850,70 Right wing :: Under Mehmed Siroco, governor of Alexandria.
 -1050,850 | !-1080,280 *0.9 | !-1150,140,160 *0.5 | *0.2 | *0.12 | .

@@ -37,7 +37,7 @@ unit p_s2 a foot 68000 prussian-1870 -5000,-400,80,1300,350 Second Army :: Under
 -4300,-200 | -3400,0 | -2300,300,85 | !-900,800,90 *0.98 | !-500,1100 *0.97 | 0,1900,60
 unit p_c a horse 15000 cuirassier,hussar 300,-2800,0,1200,150 Prussian cavalry :: 
 . | 200,-2000 | . | 200,-1300 | 300,-200 | !500,1900 *0.96
-unit p_gun a gun 60 field-gun 100,-1700,0,2600,30 Prussian guns :: 
+unit p_gun a gun 60 rifled-gun@#26324f@spike 100,-1700,0,2600,30 Prussian guns :: 
 !100,-1200 | !. | !. | !-200,-500 | !. | -100,900
 unit a_c b foot 55000 austrian -50,150,180,1300,200 Austrian centre :: The third and tenth corps.
 !. *0.98 | !. *0.95 | !. *0.91 | !. *0.84 | ~500,1700 *0.72 | 1500,3400
@@ -49,6 +49,6 @@ unit a_re b foot 50000 austrian 300,1500,185,1000,250 Reserve corps :: The first
 . | . | . | 200,1300,195 | !-100,850,195 *0.72 | ~1000,2500,30 *0.66
 unit a_h b horse 17000 cuirassier,hussar 700,2000,185,1300,150 Austrian cavalry :: 
 . | . | . | . | 500,1500 | !700,2000,200 *0.92
-unit a_g b gun 65 field-gun 0,80,180,2600,30 Austrian guns :: 187 of them were lost.
+unit a_g b gun 65 napoleon@#7a5a3c@shako 0,80,180,2600,30 Austrian guns :: 187 of them were lost.
 !. | !. | !. | !. *0.85 | !200,1300 *0.75 | !700,2100 *0.65
 doubt disputed The needle gun :: The Prussian rifle fired about four times as fast as the Austrian one. Historians also stress training, railways and Moltke's plan of marching separately and fighting together.

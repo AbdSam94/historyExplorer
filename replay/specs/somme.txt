@@ -33,29 +33,31 @@ phase 150 Woods and windmills :: Summer turns into a fight for single woods and 
 phase 120 15 September: the tank :: Near Flers something new crawls out of the mist. It is the first attack with tanks in history. Of 49 machines, many break down, but the front moves two kilometres. :: attested=The first tanks. ; estimated=Their number, usually given as 49.
 phase 150 Mud :: Thiepval falls at last, three months late. Rain turns the field into a swamp. The last attack, by the Ancre stream, ends in snow on 18 November. :: attested=The fall of Thiepval, the battle of the Ancre and the end on 18 November.
 phase 90 Ten kilometres :: The allies have gone forward about ten kilometres. More than a million men are dead, wounded or missing. In spring the Germans go back to a stronger line by themselves. :: attested=The later retreat to the Hindenburg Line. ; estimated=The losses and the depth of the advance.
-unit b_3 a foot 114000 british-1914 -4400,-1200,-5,1200,170 Third Army at Gommecourt :: An attack meant to draw off the enemy.
+unit b_3 a foot 114000 british-1916 -4400,-1200,-5,1200,170 Third Army at Gommecourt :: An attack meant to draw off the enemy.
 !-4300,-600 *0.8 | ~-4400,-1100 *0.79 | . | . | . | .
-unit b_n a foot 323000 british-1914 -2500,-1700,0,1700,180 Northern corps :: On 1 July the Newfoundland Regiment was nearly wiped out here in half an hour.
+unit b_n a foot 323000 british-1916 -2500,-1700,0,1700,180 Northern corps :: On 1 July the Newfoundland Regiment was nearly wiped out here in half an hour.
 !-2500,-1050 *0.72 | *0.7 | . | !-2300,-800 *0.65 | !-2700,-200 *0.48 | .
-unit b_c a foot 323000 british-1914,anzac:.3 -650,-2100,0,1200,180 British centre and Australians :: 
+unit b_c a foot 323000 british-1916,anzac -650,-2100,0,1200,180 British centre and Australians :: 
 !-650,-1450 *0.78 | !-600,-900 *0.72 | !-900,100 *0.58 | !-900,900 *0.52 | !-1100,1400 *0.46 | .
-unit b_s a foot 323000 british-1914 700,-900,0,1100,180 British right :: 
+unit b_s a foot 323000 british-1916 700,-900,0,1100,180 British right :: 
 !700,150 *0.88 | !200,700 *0.8 | !500,1350 *0.68 | !250,2100 *0.56 | !100,2600 *0.47 | .
 unit f_6 a foot 361000 french-1914 3000,-900,15,1900,180 French Sixth Army, Fayolle :: Led by General Foch.
 !3000,700 *0.94 | !3100,1300 *0.88 | !3000,1700 *0.8 | !2700,2200 *0.72 | !2600,2700 *0.62 | .
-unit b_t a tank 49 tank-ww1 100,-1500,0,900,100 First tanks :: They moved at the speed of a walking man.
-- | - | 100,500 | !50,1950 *0.4 @0.05-0.9 | *0.3 | .
-unit b_g a gun 80 siege-gun 200,-2400,0,5000,50 Allied guns :: They fired 1.5 million shells in the first week.
+unit b_t a tank 36 mark-i 100,-1500,0,900,100 First tanks :: They moved at the speed of a walking man.
+- | - | 100,500 | !50,1950 *0.45 @0.05-0.9 | *0.4 | .
+unit b_u a tank 13 mark-i -150,-1700,0,700,100 Tanks that broke down :: Of 49 tanks only 36 went forward.
+- | - | -200,420 | . | . | .
+unit b_g a gun 80 howitzer-heavy@#6f6845@brodie:0.5,gun-1900@#6f6845@brodie:0.5 200,-2400,0,5000,50 Allied guns :: They fired 1.5 million shells in the first week.
 !. | !300,-1500 | !300,-900 | !300,-300 | !300,300 | .
-unit g_1 b foot 171000 german-1914 -2600,-450,180,2200,130 Northern divisions :: 
+unit g_1 b foot 171000 german-1916:0.7,german-1914:0.3 -2600,-450,180,2200,130 Northern divisions :: 
 !. *0.92 | *0.88 | !*0.8 | !*0.7 | !-2300,500 *0.45 | .
-unit g_2 b foot 171000 german-1914 0,-600,180,1900,130 Middle divisions :: 
+unit g_2 b foot 171000 german-1916:0.7,german-1914:0.3 0,-600,180,1900,130 Middle divisions :: 
 !-100,-200 *0.8 | !-100,1000 *0.66 | !-300,1300 *0.55 | !-300,2500 *0.45 | !-300,3000 *0.36 | .
-unit g_3 b foot 152000 german-1914 3000,700,190,1900,130 Southern divisions :: 
+unit g_3 b foot 152000 german-1916:0.7,german-1914:0.3 3000,700,190,1900,130 Southern divisions :: 
 !~3000,1500 *0.7 | !3100,2000 *0.6 | !*0.5 | !2700,2900 *0.42 | !2600,3300 *0.36 | .
-unit g_r b foot 494000 german-1914 0,4800,180,2600,250 Fresh divisions :: They came from other parts of the front, many from Verdun.
+unit g_r b foot 494000 german-1916 0,4800,180,2600,250 Fresh divisions :: They came from other parts of the front, many from Verdun.
 . | 200,3200 | !400,2100 *0.85 | !300,3100 *0.7 | !100,3600,180,3600,180 *0.52 | .
-unit g_g b gun 60 field-gun 200,1500,180,4800,50 German guns :: 
+unit g_g b gun 60 gun-77:0.7,howitzer-heavy@#6a705e@coal:0.3 200,1500,180,4800,50 German guns :: 
 !. | !200,2300 | !. | !200,3500 | !200,4100 | .
 doubt disputed Lions led by donkeys? :: Many blamed General Haig for the losses. Others point out that the attack took pressure off Verdun, that the army learned from it, and that nobody on any side had yet found an answer to trenches.
 doubt approximate Strength :: The bars are a rough count of the men who passed through the battle in nearly five months. On a single day far fewer were there.

@@ -36,17 +36,17 @@ unit t_n a foot 76000 turkish-1914 3300,4300,210,900,160 Troops from the north :
 . | 2400,3600 | . | !700,3000,-95,900,140 *0.75 | *0.65 | .
 unit t_r a foot;dry 101000 turkish-1914 3000,600,250,900,200 Fifth Army reserves :: Under the German general Liman von Sanders.
 . | . | !1000,800,-100 *0.85 | !900,1200,-90 *0.55 | *0.42 | .
-unit t_g a gun;dry 40 field-gun 2100,-900,180,900,100 Forts and guns at the strait :: 
+unit t_g a gun;dry 40 howitzer-heavy@#7a7452:0.6,gun-1900@#7a7452:0.4 2100,-900,180,900,100 Forts and guns at the strait :: 
 !. | . | !1000,-1300,200,1800,40 | !. | . | .
 unit b_f b ship 16 battleship -500,-3900,40,600,700 Battleships :: The Queen Elizabeth was the newest of them.
 !1650,-2500,35,350,1000 *0.8 @0-0.7 | -2300,-3400,30,900,500 | -2300,-1500 | -1900,900,60 | . | .
 unit b_t b ship 40 steam -3600,-2500,60,1200,900 Transports and small ships :: They brought the army from the island of Lemnos.
 . | -2100,-2600,80 | -2500,-200,60 | -1800,2700,90 @0-1 | . | -3200,700,250 @0-1
-unit b_29 b foot 212000 british-1914 -2300,-3700,40,700,200 British and French at Helles :: The French also landed for a time on the Asian side.
+unit b_29 b foot 212000 british-1915 -2300,-3700,40,700,200 British and French at Helles :: The French also landed for a time on the Asian side.
 - | !-1350,-3000,20,650,150 *0.9 @0-0.6 | !-1050,-2750,15,900,150 *0.72 | !*0.6 | *0.5 | .
 unit b_an b foot 147000 anzac -900,1350,80,400,200 Australians and New Zealanders :: The Anzacs.
 - | !230,1500,70,450,110 *0.88 @0-0.5 | !*0.76 | !520,1750,50,600,110 *0.55 | 300,1550 *0.47 | .
-unit b_9 b foot 130000 british-1914 -1500,2900,90,700,250 British Ninth Corps :: Under General Stopford, who slept on his ship on the day of the landing.
+unit b_9 b foot 130000 british-1915 -1500,2900,90,700,250 British Ninth Corps :: Under General Stopford, who slept on his ship on the day of the landing.
 - | - | - | !-50,2850,80,900,130 *0.7 @0-0.5 | *0.6 | .
 doubt disputed Could it have worked? :: Winston Churchill, who had pushed for the attack, lost his post over it. Some still say that bolder leaders could have won. Others think that the plan was hopeless from the first day.
 doubt approximate Strength :: The bars count everybody who was sent there during the whole campaign, not the men present on one day. The losses include the sick, and many of them came back.

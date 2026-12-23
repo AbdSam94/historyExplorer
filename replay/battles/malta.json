@@ -747,7 +747,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#8e2430@morion",
      1.0
     ]
    ],
@@ -2312,8 +2312,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "culverin@#a8493a@turban@#a8754f",
+     0.7
+    ],
+    [
+     "great-gun@#a8493a@turban@#a8754f",
+     0.3
     ]
    ],
    "fight": [

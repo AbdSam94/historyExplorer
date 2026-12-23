@@ -17,6 +17,10 @@ view 3 500,-300,720,-45,20
 view 6 250,-1250,1200,35,30
 side a #b8232f
 side b #1668a8
+stakes;until=2.08 -745,-775 -275,-869
+stakes;until=2.08 275,-869 745,-775
+stakes;from=2.88 -745,-275 -275,-369
+stakes;from=2.88 275,-369 745,-275
 phase 170 07:00 Waiting in the mud :: Henry's small army stands across the gap between two woods: men-at-arms in the middle, archers with sharpened stakes on the wings. The French are drawn up in deep lines beyond the ploughed field. For about three hours nobody moves. :: attested=The long wait after sunrise and the archers' stakes. ; disputed=Numbers. Anne Curry puts the armies much closer in size than most others do.
 phase 25 The archers sting them :: Henry moves his line forward to within bowshot, plants the stakes again, and orders a volley. It is meant to make the French attack, and it does. :: attested=The advance and the first volley.
 phase 25 The horsemen fail :: French cavalry charges the archers on both wings. The woods stop them riding round, the stakes stop them riding through, and wounded horses bolt back over their own infantry. :: attested=The failure of the mounted charge and the damage to the men behind.

@@ -27,6 +27,9 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  view PHASE_NUMBER R,F,DIST,TURN,TILT   (optional; the camera otherwise finds the fighting itself; later values may be left out)
  count a|b WORD                        (what the strength bar counts, when it is not men)
  wood R,F R,F R,F ...                   (optional; outline of a wood)
+ marsh R,F R,F R,F ...                  (outline of wet ground that a source names)
+ road R,F R,F ...                       (a road that a source names)
+ stakes[;style=beach|abatis][;from=PHASE][;until=PHASE] R,F R,F   (sharpened stakes, no label; they point to the left of the line's direction)
 dead A B                               (optional; total losses of both sides; the shares below are stretched to fit)
 lossword WORD                          (optional; killed or lost, when the usual choice misleads)
  phase MINUTES CLOCKSTART? TITLE :: TEXT :: kind=claim ; kind=claim
@@ -49,7 +52,9 @@ if os.path.exists('extra.json'):D={**json.load(open('extra.json')),**D} # facts 
 COVER={'steppe':{'olive':.08,'oak':0,'bush':.35,'stone':.3,'groves':0},'mediterranean':{'olive':.6,'oak':.3,'bush':.7,'groves':40},'woods':{'olive':1,'oak':1,'bush':.6,'groves':90},'fields':{'olive':.7,'oak':.9,'bush':.4,'groves':50},'desert':{'olive':0,'oak':0,'poplar':.2,'bush':.12,'stone':.7,'groves':0},'snow':{'olive':.5,'oak':1,'bush':.2,'stone':.3,'groves':30},'tropical':{'olive':1,'oak':1,'bush':1,'groves':160},'sea':{'olive':.4,'oak':.5,'bush':.5,'groves':10}}
 SOIL={'steppe':('#b9a56b','#90915a','#a7a562'),'mediterranean':('#bfa266','#83854f','#a3a05c'),'woods':('#8f8a5c','#65744a','#7d9152'),'fields':('#a5985f','#6f7d4c','#8fa05a'),'desert':('#d3b680','#ab9866','#c2ab72'),'snow':('#e4e6e6','#a9aca4','#dfe3e2'),'tropical':('#8d7b50','#4f6f3d','#6f9148'),'sea':('#a5985f','#6f7d4c','#8fa05a')}
 MACHINES='cattle cattleBlack cattleWhite siege-tower catapult trebuchet field-gun siege-gun bombard machine-gun cannon howitzer chariot scythed-chariot galley canoe brigantine trireme round-ship carrack junk sail frigate steam ironclad battleship carrier tank tank-grey tank-sand tank-ww1 plane plane-blue plane-pale biplane bomber jet elephant'.split()
-KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
+NAMED=re.findall(r"[a-z0-9][a-z0-9-]*",re.search(r'^## Machines\n(.*?)^Plain names',open(P+'README.md').read(),re.S|re.M)[1]) # the types of tanks, guns, aircraft and ships in machines.js
+NAMED+=[l[0].split('@')[0] for b in json.load(open(P+'checks/new-looks.json'))['looks'].values() for u in b.values() for l in u]
+KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(NAMED)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
 def parse(id):
     S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],calm=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
@@ -70,6 +75,9 @@ def parse(id):
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['places'].append(dict(name=m[3],kind=k.split(';')[0],**{y.split('=')[0]:float(y.split('=')[1]) for y in k.split(';')[1:]},height=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()],r=float(m[2].split()[0].split(',')[0]),f=float(m[2].split()[0].split(',')[1]),note=c[1]))
         elif k.split(';')[0] in('chain','logroad'):
             m=re.match(r'(\S+(?: [-\d.,]+)*) (.+)',c[0]);q=[[float(y) for y in x.split(',')] for x in m[1].split()];S['places'].append(dict(name=m[2],kind=k.split(';')[0],**{y.split('=')[0]:float(y.split('=')[1]) for y in k.split(';')[1:]},line=q,r=q[0][0],f=q[0][1],note=c[1]))
+        elif k.split(';')[0]=='stakes':
+            q=[[float(y) for y in x.split(',')] for x in v.split()];S['places'].append(dict(kind='stakes',**{a:float(x) if re.fullmatch(r'[\d.]+',x) else x for a,x in(y.split('=') for y in k.split(';')[1:])},line=q,r=q[0][0],f=q[0][1]))
+        elif k in('marsh','road'):S.setdefault(k,[]).append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
         elif k=='calm':S['calm'].append([float(x) for x in v.split(',')])
@@ -112,11 +120,11 @@ def build(id,ground=True):
             if k in p:i=int(p[k]);p[k]=hm(t[i-1]+(p[k]-i)*ph[i-1]['min'])
     at=lambda x:(lambda i:hm(t[i-1]+(x-i)*ph[i-1]['min']) if i<=n else hm(t[n]))(int(x))
     for name,q in S.get('ruin',[]):
-        P_=[p for p in S['places'] if p['name']==name and p['kind'] in('town','city')];assert P_,(id,'no town for ruin',name);P_[0]['ruin']=[[at(x),y] for x,y in q]
+        P_=[p for p in S['places'] if p.get('name')==name and p['kind'] in('town','city')];assert P_,(id,'no town for ruin',name);P_[0]['ruin']=[[at(x),y] for x,y in q]
     need=[8+len(p['text'])/17 for p in ph];units=[];shore=[];act=[[] for _ in ph]
     for u in S['units']:
         assert len(u['cells'])==n,(id,u['id'],len(u['cells']),n)
-        bad=[l[0] for l in u['look'] if l[0] not in KNOWN];assert not bad,(id,u['id'],'unknown outfit',bad)
+        bad=[l[0] for l in u['look'] if l[0].split('@')[0] not in KNOWN];assert not bad,(id,u['id'],'unknown outfit',bad)
         r,f,h,w,d=u['pos'];al=1;loose=.4 if u['kind']=='light' else .05;base=loose;tr=[[t[0],r,f,h,w,d,0,0,1,loose]];fight=[]
         on=[k for k,c in enumerate(u['cells']) if c!='-']
         for k,cell in enumerate(u['cells']):
@@ -203,6 +211,8 @@ def build(id,ground=True):
     lv=S['level'];tot={x:sum(u['men'] for u in units if u['side']==x and u['kind']!='cattle') for x in 'ab'}
     fig=max(1,round(max(tot.values())/2200));land=dict(soil=s[0],scrub=s[1],rock='#a39a80',damp=s[2],grass=s[2],base=0,fields=.3 if S['cover']=='fields' else 0,cover=dict(COVER[S['cover']],**clearing(id,units)))
     if S['woods']:land['woods']=S['woods']
+    if S.get('marsh'):land['marsh']=S['marsh']
+    if S.get('road'):land['roads']=S['road']
     if S.get('lake') is not None or S['flood']:land.update(water=0,waterColor='#3f7f92')
     d0=[["approximate" if lv=='detailed' else "guess","How exact this replay is",("The main moves follow the written accounts. Unit sizes, distances and times are estimates." if lv=='detailed' else "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.")],["approximate","The ground","Hills are modern elevation data"+(f", shrunk {K:g} to 1 so the whole area fits" if K>1.5 else "")+f", drawn {S['exag']:g} times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."+(" The old shoreline is redrawn by hand here and is approximate." if S['flood'] or S['island'] else '')]]
     if S.get('ruin'):d0.append(['approximate','Damage to the houses','The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.'])

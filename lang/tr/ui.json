@@ -243,5 +243,6 @@
  "Estimated": "Tahminî",
  "Estimated. {t}": "Tahminî. {t}",
  "Each figure stands for about {n} men and is drawn about six times life size so you can see it. From far away fewer and larger figures are drawn, so the armies stay visible. In 2D every block stands for the same number, so more blocks means a larger army. Each group of blocks is as wide as the unit's front, and its depth follows from the number of blocks. Label colours tell the sides apart. {t} Distances on the ground are to scale. Heights are drawn {n2} times taller. Fallen figures stay where they fell. How each company moves inside its unit, and the ground at the far edges, are drawn from imagination.": "Her figür yaklaşık {n} kişiyi temsil eder ve görülebilsin diye gerçek boyunun yaklaşık altı katı çizilmiştir. Uzaktan daha az ve daha büyük figür çizilir, böylece ordular görünür kalır. 2B görünümde her blok aynı sayıyı gösterir; daha çok blok daha büyük ordu demektir. Her blok grubu birliğin cephesi kadar geniştir, derinliği ise blok sayısına bağlıdır. Ad renkleri tarafları ayırır. {t} Yerdeki uzaklıklar ölçeklidir. Yükseklikler {n2} kat büyütülmüştür. Düşen figürler düştükleri yerde kalır. Her bölüğün birlik içindeki hareketi ve uzak kenarlardaki arazi hayal gücüyle çizilmiştir.",
- "Height lines every {n} m": "Her {n} m'de bir yükselti çizgisi"
+ "Height lines every {n} m": "Her {n} m'de bir yükselti çizgisi",
+ "Next battle": "Sonraki muharebe"
 }

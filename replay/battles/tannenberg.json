@@ -118,7 +118,7 @@
     "About 70,000 to 120,000 killed, wounded or captured"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 149,040 and 176,640. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 149,041 and 176,640. Men who drop out include the wounded and captured, not only the dead."
  },
  "clock": "days",
  "lossWord": "lost",
@@ -197,9 +197,9 @@
     ]
    ],
    "camera": {
-    "r": -663,
-    "f": -1018,
-    "dist": 2061,
+    "r": -662,
+    "f": -1020,
+    "dist": 2060,
     "turn": -35,
     "tilt": 24
    }
@@ -301,8 +301,8 @@
     ]
    ],
    "camera": {
-    "r": -663,
-    "f": -1018,
+    "r": -662,
+    "f": -1020,
     "dist": 1500,
     "turn": 55,
     "tilt": 26
@@ -1157,7 +1157,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-77@#6a705e@spike",
      1.0
     ]
    ],
@@ -1341,6 +1341,232 @@
      0.05
     ]
    ]
+  },
+  {
+   "id": "g_a",
+   "side": "a",
+   "kind": "plane",
+   "label": "German scout aircraft",
+   "men": 1,
+   "led": "Paul von Hindenburg, Erich Ludendorff",
+   "about": "Airmen looked for the Russian columns and reported where they were.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "biplane",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:00",
+     -3200.0,
+     900.0,
+     150.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     -3200.0,
+     900.0,
+     150.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -300.0,
+     -1900.0,
+     170.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -300.0,
+     -1900.0,
+     170.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:36",
+     -300.0,
+     -1900.0,
+     170.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:40",
+     -300.0,
+     -1900.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:06",
+     -900.0,
+     -900.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -900.0,
+     -900.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     -900.0,
+     -900.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     300.0,
+     1500.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     300.0,
+     1500.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:08",
+     300.0,
+     1500.0,
+     20.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:09",
+     300.0,
+     1500.0,
+     -90.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -2500.0,
+     1500.0,
+     -90.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -2500.0,
+     1500.0,
+     -90.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:30",
+     -2500.0,
+     1500.0,
+     -90.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:30",
+     -2500.0,
+     1500.0,
+     -90.0,
+     40.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "13:30"
   },
   {
    "id": "r_1",
@@ -2416,7 +2642,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-1900",
      1.0
     ]
    ],

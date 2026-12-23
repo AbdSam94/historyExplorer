@@ -44,9 +44,9 @@ unit c_t2 a foot 20000 chinese-1944 1700,5000,180,1400,250 Tang Enbo's second co
 2500,5000 | . | . | !1900,4300,200 *0.96 | !300,3200,180 *0.9 | -100,4500,0 *0.88
 unit c_55 a foot 13000 chinese-1944 -4700,600,60,1000,200 55th Corps :: They crossed the canal by surprise and cut the railway.
 . | . | -4200,1500,70 | !-3000,2300,80 *0.96 | !-1500,2300,90 *0.9 | !-1700,3300,40 *0.88
-unit c_a a gun 40 field-gun 0,-1700,0,1400,20 Chinese guns :: Some were new anti-tank guns from Germany.
+unit c_a a gun 40 gun-77@#7a7f86@coal 0,-1700,0,1400,20 Chinese guns :: Some were new anti-tank guns from Germany.
 . | !. | !. | !. | !. | 0,-1200
-unit c_p a plane;bombs=500 24 fighter -4500,-4500,45,700,200 Chinese aircraft :: Mostly Soviet machines.
+unit c_p a plane;bombs=500 24 i-16:0.5,i-15:0.5 -4500,-4500,45,700,200 Chinese aircraft :: Mostly Soviet machines.
 - | - | - | - | !1500,3500,45 @0-1 | -
 unit j_s1 b foot 8000 japanese-1944 -300,3700,180,800,200 Seya force, first regiment :: Part of the 10th Division under Rensuke Isogai.
 -100,1700 | !250,320,200,500,120 *0.88 | !250,60,205,650,200 *0.65 | !150,-150,205,700,200 *0.5 | !200,0,200 *0.35 | ~100,3300,0 *0.28 @0-0.95
@@ -54,9 +54,9 @@ unit j_s2 b foot 6000 japanese-1944 900,4000,180,800,200 Seya force, second regi
 1000,1900 | !1300,500,180 *0.93 | !1350,200 *0.82 | !1400,-250 *0.7 | !1000,500,40 *0.5 | ~500,3700,0 *0.42 @0-0.95
 unit j_k b foot 7000 japanese-1944 4900,1800,-60,700,150 Sakamoto force :: Sent by Seishiro Itagaki's 5th Division to help. It was drawn into the ring.
 - | - | . | !3200,1300,-80 *0.92 | !1900,900,30 *0.68 | ~1200,4500,-20 *0.6
-unit j_t b tank 80 tank-sand 200,3400,180,700,100 Tanks and armoured cars :: 
+unit j_t b tank 80 chi-ha 200,3400,180,700,100 Tanks and armoured cars :: 
 300,1600 | !600,480 *0.95 | !750,50 *0.7 | !1000,-450,190 *0.55 | *0.3 | ~400,3500,0 *0.2 @0-0.95
-unit j_g b gun 60 howitzer 200,4200,180,1000,30 Japanese guns :: 
+unit j_g b gun 60 gun-1900@#8a7a4c:0.6,howitzer-heavy@#8a7a4c:0.4 200,4200,180,1000,30 Japanese guns :: 
 200,2200 | !. | !. | !. | !*0.7 | ~100,4300,0 *0.4 @0-0.95
 doubt disputed How many soldiers :: Chinese numbers go from 100,000 to 288,000 for the whole campaign, Japanese ones from 17,000 to 60,000. The replay shows 90,000 and about 21,000 around the town.
 doubt disputed Japanese losses :: Japanese records name fewer than 2,500 dead. Western writers speak of 20,000 killed and wounded, and Chinese ones of more. The replay takes a middle number, which is a guess.

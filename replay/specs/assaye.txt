@@ -37,7 +37,7 @@ unit e_74 a foot 650 highlander,sepoy:.3 -1950,-1950,-90,200,50 74th Highlanders
 . | 230,-650,0,250,40 | !480,150,20 *0.8 | !560,350,20,60,60 *0.35 | . | .
 unit e_c a horse 1200 light-dragoon:.3,madras-cavalry:.7 -2050,-450,-90,350,80 Maxwell's cavalry :: The 19th Light Dragoons and three regiments of Madras cavalry.
 . | 0,-1150,0,400,80 | 250,-650 | !700,300,20 *0.92 @0.1-0.6 | !650,1500,30 *0.82 | 500,1750
-unit e_g a gun 17 field-gun -1950,-2250,-90,200,30 British guns :: Drawn by bullocks. Most of the animals and gunners were hit at once.
+unit e_g a gun 17 field-cannon@#2b3a5c@shako -1950,-2250,-90,200,30 British guns :: Drawn by bullocks. Most of the animals and gunners were hit at once.
 . | -150,-480,0,700,20 | !-150,-300,0 *0.6 | *0.5 | . | .
 unit e_a a horse 5000 maratha-rider -2700,400,-20,900,200 Mysore and Maratha allies :: Horsemen on the Company's side. They stayed south of the river, because in the fight nobody could have told them from the enemy.
 . | -2350,900,30 | . | . | . | .
@@ -47,7 +47,7 @@ unit m_s b foot 3500 sepoy-maratha -50,2300,-90,700,70 Saleur's brigade :: Five 
 . | 0,1150,200 | !0,720,180,500,80 *0.9 | !300,1400,200 *0.8 | !550,1900,190 *0.7 | ~1300,2900,20 *0.62
 unit m_d b foot 2300 sepoy-maratha 350,600,-90,500,70 Dupont's brigade :: Four battalions.
 . | . | !450,720,180,350,80 *0.92 | !650,1500,190 *0.82 | !800,1750,190 *0.72 | ~1700,2700,20 *0.65
-unit m_g b gun 100 cannon -50,1550,-90,2200,30 Maratha guns :: More than a hundred, served by the best gunners in India.
+unit m_g b gun 100 field-cannon@#e8dcc0@turban@#8f6242 -50,1550,-90,2200,30 Maratha guns :: More than a hundred, served by the best gunners in India.
 . | !-150,850,180,1500,30 *0.98 | !-100,600,180 *0.6 | *0.5 | !*0.1 | *0.02
 unit m_v b foot 10000 maratha 850,1250,180,450,250 Garrison of Assaye :: Irregular foot soldiers of the Raja of Berar.
 . | . | !800,980 *0.98 | !*0.93 | !*0.9 | ~2400,2100,20 *0.88

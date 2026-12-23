@@ -153,7 +153,109 @@
    "groves": 0,
    "open": 1801,
    "hills": 56
-  }
+  },
+  "marsh": [
+   [
+    [
+     -640.0,
+     -100.0
+    ],
+    [
+     -641.0,
+     122.0
+    ],
+    [
+     -770.0,
+     241.0
+    ],
+    [
+     -900.0,
+     269.0
+    ],
+    [
+     -1030.0,
+     241.0
+    ],
+    [
+     -1158.0,
+     122.0
+    ],
+    [
+     -1160.0,
+     -99.0
+    ],
+    [
+     -1091.0,
+     -322.0
+    ],
+    [
+     -1030.0,
+     -441.0
+    ],
+    [
+     -900.0,
+     -469.0
+    ],
+    [
+     -770.0,
+     -441.0
+    ],
+    [
+     -708.0,
+     -322.0
+    ]
+   ],
+   [
+    [
+     1160.0,
+     -100.0
+    ],
+    [
+     1158.0,
+     122.0
+    ],
+    [
+     1030.0,
+     241.0
+    ],
+    [
+     900.0,
+     269.0
+    ],
+    [
+     770.0,
+     241.0
+    ],
+    [
+     641.0,
+     122.0
+    ],
+    [
+     640.0,
+     -99.0
+    ],
+    [
+     708.0,
+     -322.0
+    ],
+    [
+     769.0,
+     -441.0
+    ],
+    [
+     900.0,
+     -469.0
+    ],
+    [
+     1030.0,
+     -441.0
+    ],
+    [
+     1091.0,
+     -322.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -832,7 +934,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
+     "rifled-gun@#2b3a5c",
      1.0
     ]
    ],
@@ -947,7 +1049,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "howitzer",
+     "siege-mortar@#2b3a5c",
      1.0
     ]
    ],
@@ -1062,7 +1164,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#2b3a5c@kepi",
      1.0
     ]
    ],

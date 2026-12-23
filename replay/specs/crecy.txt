@@ -28,7 +28,7 @@ unit e_b a foot 1200 longbow -780,120,10,320,60 Arundel's archers :: They shot a
 . | !. | !*0.9934 | !*0.9868 | !*0.9803 | .
 unit e_k a foot 4200 plate-man:.3,longbow:.4,levy:.3 0,-420,0,620,90 King Edward III and the reserve :: He refused to send more help too soon, says Froissart.
 . | . | . | 100,-250 *0.9868 | . | .
-unit e_g a gun 5 bombard 60,190,0,240,20 Small cannon :: Among the first used in a battle in Europe. The number is a guess.
+unit e_g a gun 5 culverin@#7a5a3a@kettle 60,190,0,240,20 Small cannon :: Among the first used in a battle in Europe. The number is a guess.
 . | !. | !. | !. | . | .
 unit f_x b foot 5000 crossbow 200,2100,180,1000,80 Genoese crossbowmen :: Their big shields were still on the wagons.
 200,1100 | !200,430 *0.9129 @0-0.5 | ~300,1350,0 @0-0.4 *0.7388 | ~500,2300,0 *0.7213 | . | .

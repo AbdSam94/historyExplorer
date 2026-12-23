@@ -39,7 +39,7 @@ unit f_c a foot 3600 french-1700 -200,-2900,0,800,100 French, centre :: In white
 -200,-1500 | !-100,-700,0,800,40 *0.98 | . | !-100,-240 *0.96 | !-100,-160 | 250,-1800,60,60,900
 unit f_d a foot 400 french-1700 500,-1900,0,120,80 Deux-Ponts's grenadiers :: 
 500,-1100 | 550,-700 | !625,90,0,110,60 *0.8 @0.2-0.7 | . | . | .
-unit f_g a gun 100 field-gun 0,-3000,0,1200,60 Siege guns :: French and American batteries.
+unit f_g a gun 100 field-cannon@#2b3a5c@tricorne:0.8,siege-mortar@#2b3a5c@tricorne:0.2 0,-3000,0,1200,60 Siege guns :: French and American batteries.
 0,-1700 | !200,-600,0,1500,20 | !. | !. | !50,-170,0,1000,20 | .
 unit f_s a ship 6 sail 4200,500,-60,300,700 French warships :: The main fleet stayed at the mouth of the bay.
 3600,700 | . | . | . | . | .
@@ -53,6 +53,6 @@ unit k_10 b foot 70 redcoat-1700 965,205,180,90,60 Garrison of redoubt 10 ::
 . | !. *0.95 | !*0.4 | *0.35 | . | .
 unit k_g b foot 1000 redcoat-1700 -350,3400,190,400,100 Tarleton's men at Gloucester :: Across the river, watched by French and American troops.
 . | . | . | . | . | .
-unit k_a b gun 65 field-gun 0,430,180,1300,20 British guns :: Most of them were knocked out in the first days.
+unit k_a b gun 65 field-cannon@#2b3a5c@tricorne 0,430,180,1300,20 British guns :: Most of them were knocked out in the first days.
 !. *0.9 | !*0.5 | !*0.4 | *0.3 | *0.15 | .
 doubt approximate Prisoners :: The bar counts killed and wounded. All others surrendered on 19 October.

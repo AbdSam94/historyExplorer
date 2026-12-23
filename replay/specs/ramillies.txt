@@ -37,7 +37,7 @@ unit a_k a horse 4000 austrian-horse-1700 -1200,-1900,0,500,120 Danish cavalry :
 -1200,-1450 | -1300,-1000 | -1250,-600 | !-1450,-100 *0.98 | !-900,700,60 *0.95 | 0,1900,30
 unit a_r a horse 8000 horse-1700 300,-1900,0,900,110 Cavalry of the right centre :: Brought across to the south during the battle.
 300,-1500 | . | -350,-900,-30 | !-450,-250,0 *0.97 | !-350,400 *0.95 | 100,1800
-unit a_g a gun 110 field-gun 100,-1100,0,2200,20 Allied guns :: Oxen pulled the heaviest ones into place.
+unit a_g a gun 110 field-cannon@#9c3b2e@tricorne 100,-1100,0,2200,20 Allied guns :: Oxen pulled the heaviest ones into place.
 100,-700 | !. | !100,-450 | !. | !. | .
 unit f_l b foot 14000 bavarian-1700,french-1700 1400,250,180,1500,110 Infantry of the left :: Walloons and Bavarians behind the stream.
 1400,50 | !1350,-120 *0.97 | !. *0.95 | . | !~1200,700,0 *0.85 | ~900,3000 *0.76
@@ -51,5 +51,5 @@ unit f_r b horse 12500 french-horse-1700 -800,450,180,1300,150 Cavalry of the ri
 -800,250 | -800,150 | !-780,-60 *0.92 | !-780,20 *0.86 | !~-300,900,20 *0.68 | ~200,3300 *0.6
 unit f_t b foot 3500 french-1700 -1520,-650,180,400,80 Garrison of Taviers :: Swiss soldiers.
 !. | !~-1400,-100,0 *0.7 | *0.55 | . | ~-900,900 *0.5 | ~0,3000
-unit f_g b gun 62 field-gun 300,120,180,2400,20 French guns :: 
+unit f_g b gun 62 field-cannon@#8f8c84@tricorne 300,120,180,2400,20 French guns :: 
 !. | !. | !. | !. | *0.4 | *0.16

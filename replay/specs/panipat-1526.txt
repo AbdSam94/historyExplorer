@@ -21,7 +21,7 @@ phase 75 The guns :: From behind the carts cannon and matchlocks fire into the p
 phase 60 A new empire :: By noon it is over. Ibrahim lies dead among his men. Babur takes Delhi and Agra and founds the Mughal Empire. :: attested=Ibrahim's death. ; approximate=The 15,000 to 20,000 dead.
 unit m_c a foot 3000 mughal 0,-60,0,900,50 Matchlock men and foot soldiers :: Behind the carts, with rests for their guns.
 . | !. | !. | !. *0.99 | 0,250
-unit m_g a gun 18 cannon 0,-25,0,1000,20 Guns :: Between 15 and 20 cannon under Ustad Ali and Mustafa.
+unit m_g a gun 18 culverin@#b5683a@turban@#a8754f 0,-25,0,1000,20 Guns :: Between 15 and 20 cannon under Ustad Ali and Mustafa.
 . | !. | !. | !. | .
 unit m_l a horse 2500 mughal-rider -700,-250,0,420,80 Left wing :: Horsemen behind the carts.
 . | . | !-650,130 *0.98 | !-600,200 *0.96 | -400,1000

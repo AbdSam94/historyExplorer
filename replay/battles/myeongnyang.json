@@ -279,7 +279,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -507,7 +507,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -730,7 +730,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -941,7 +941,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "sekibune",
      1.0
     ]
    ],
@@ -1145,8 +1145,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
-     1.0
+     "sekibune",
+     0.8
+    ],
+    [
+     "atakebune",
+     0.2
     ]
    ],
    "fight": [
@@ -1375,8 +1379,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
-     1.0
+     "sekibune",
+     0.8
+    ],
+    [
+     "atakebune",
+     0.2
     ]
    ],
    "fight": [],

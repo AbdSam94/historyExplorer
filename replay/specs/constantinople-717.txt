@@ -34,11 +34,11 @@ unit b_s a ship 100 galley 285,-1247,205,240,120 Leo's fire ships :: They blew b
 . | !-489,-1714,230,240,140 *0.9611 | 262,-1253,202,160,160 | !-2535,-3024,240,300,160 @0.2-0.9 *0.9222 | . | -311,-2117,270
 unit b_b a horse 12000 horse-archer 2980,3696,240,900,160 Tervel's Bulgars :: Horsemen from north of the Balkans.
 . | . | . | 2091,3360,240 | !845,2856,230,900,160 *0.8184 | 1423,3192
-unit a_1 b foot 36000 saracen 400,1882,190,1100,200 Maslama's army, north :: Syrians, the best troops of the caliphate.
+unit a_1 b foot 36000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 400,1882,190,1100,200 Maslama's army, north :: Syrians, the best troops of the caliphate.
 !356,1310 *0.966 | 400,1882 | . *0.6825 | . *0.5691 | !445,2251,30 *0.3877 | ~-356,4032,350 *0.3423
-unit a_2 b foot 34000 saracen -623,2016,180,1000,200 Maslama's army, south :: Close to the shore and the supply ships.
+unit a_2 b foot 34000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -623,2016,180,1000,200 Maslama's army, south :: Close to the shore and the supply ships.
 !-578,1378 *0.966 | -623,2016 | . *0.6825 | . *0.5691 | . *0.4897 | ~-934,4200,350 *0.433
-unit a_c b horse 10000 saracen-rider -133,2688,180,1000,120 Arab cavalry :: Most of the horses were eaten in the winter.
+unit a_c b horse 10000 arab-rider:0.75,arab-mail-rider:0.25 -133,2688,180,1000,120 Arab cavalry :: Most of the horses were eaten in the winter.
 . | . | . *0.433 | . *0.3764 | !445,2789,40 *0.2063 | ~-667,4368,350 *0.1723
 unit a_f b ship 700 galley -2180,1512,190,900,500 The Arab fleet :: Large transports and warships.
 . | !-890,-1915,110,320,700 *0.9093 | 1646,-3091,124,180,560 *0.8299 | . *0.7732 | . *0.7165 | ~-890,-1915,290,300,400 *0.3197

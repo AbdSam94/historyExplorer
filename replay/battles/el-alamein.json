@@ -1134,8 +1134,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
-     1.0
+     "sherman-sand",
+     0.5
+    ],
+    [
+     "crusader",
+     0.5
     ]
    ],
    "fight": [
@@ -1357,7 +1361,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
+     "crusader",
      1.0
     ]
    ],
@@ -1544,7 +1548,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "25-pounder",
      1.0
     ]
    ],
@@ -1717,8 +1721,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "kittyhawk",
+     0.4
+    ],
+    [
+     "hurricane-sand",
+     0.4
+    ],
+    [
+     "boston",
+     0.2
     ]
    ],
    "fight": [
@@ -1973,7 +1985,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "german-1944",
+     "desert-german",
      1.0
     ]
    ],
@@ -2218,7 +2230,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "italian-1896",
+     "italian-1942",
      1.0
     ]
    ],
@@ -2386,7 +2398,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "italian-1896",
+     "italian-1942",
      1.0
     ]
    ],
@@ -2549,8 +2561,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iii-sand",
+     0.7
+    ],
+    [
+     "panzer-iv-sand",
+     0.3
     ]
    ],
    "fight": [
@@ -2784,7 +2800,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
+     "m13-40",
      1.0
     ]
    ],
@@ -2947,7 +2963,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "flak-88@#a8935f",
      1.0
     ]
    ],

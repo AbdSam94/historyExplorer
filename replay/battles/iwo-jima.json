@@ -1173,7 +1173,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "sherman-late",
      1.0
     ]
    ],
@@ -1715,8 +1715,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "corsair",
+     0.5
+    ],
+    [
+     "hellcat",
+     0.5
     ]
    ],
    "fight": [
@@ -2783,7 +2787,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
+     "chi-ha",
      1.0
     ]
    ],
@@ -2899,8 +2903,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "howitzer",
-     1.0
+     "howitzer-105@#8a7a4c",
+     0.5
+    ],
+    [
+     "mortar@#8a7a4c",
+     0.5
     ]
    ],
    "fight": [

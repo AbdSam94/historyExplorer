@@ -19,7 +19,7 @@ phase 75 Ismail escapes :: The Shah is wounded and almost captured. His army lea
 phase 60 Tabriz :: Selim enters Tabriz on 7 September but cannot stay, because his soldiers refuse to go further. The border drawn in these years still runs close to the one between Turkey and Iran. :: attested=The date, and the unrest among the Janissaries.
 unit o_jan a foot 12000 janissary 0,-380,0,1200,70 Janissaries :: Foot soldiers with muskets and bows.
 . | . | !. | !. *0.985 | 0,-150 | 0,600
-unit o_gun a gun 150 cannon 0,-340,0,1250,20 Ottoman guns :: Between 100 and 200 cannon, by modern estimates.
+unit o_gun a gun 150 culverin@#a8493a@turban@#a8754f 0,-340,0,1250,20 Ottoman guns :: Between 100 and 200 cannon, by modern estimates.
 . | . | !. | !. | . | .
 unit o_l a horse 14000 sipahi -1150,-300,0,850,140 Left wing :: Horsemen from the European provinces.
 . | . | !-1200,-700 *0.93 | !-1150,-620 *0.9 | -900,300 | -500,1200

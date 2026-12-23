@@ -38,7 +38,7 @@ unit p_3 a foot 18000 polish-1920 5000,-4500,20,1200,120 Third Army ::
 . | . | . | 5000,-3200 | 5200,-1000 | .
 unit p_c a horse 3000 uhlan-1920 -3100,2500,20,300,100 Uhlans :: Polish cavalry.
 . | . | !-2900,3600 *0.93 | . | !-2100,4200,60 *0.88 | -1200,4700
-unit p_g a gun 25 field-gun -900,300,80,2000,40 Polish guns :: 
+unit p_g a gun 25 gun-75@#7a8060 -900,300,80,2000,40 Polish guns :: 
 . | !. | !. | . | 0,700 | .
 unit r_16 b foot 30000 russian-1914 1900,300,265,1700,140 Sixteenth Army :: 
 800,200 | !-150,350 *0.9 | !*0.83 | 700,550 *0.8 | ~!2200,950,80 *0.35 @0-1 | *0.28
@@ -52,6 +52,6 @@ unit r_k b horse 7000 cossack -2600,5000,250,600,140 Gai's cavalry corps ::
 -4300,4300 | -5000,3000 | . | . | !-3500,4600,70 *0.7 | ~-2400,5400 *0.1
 unit r_m b foot 7000 russian-1914 3600,-1500,220,1600,90 Mozyr group :: Only a few thousand men covered the wide gap in the south.
 3000,-2400 | . | . | !~3700,-1400,40 *0.45 | *0.2 | .
-unit r_g b gun 25 field-gun 1200,1100,255,1900,40 Soviet guns :: 
+unit r_g b gun 25 gun-1900 1200,1100,255,1900,40 Soviet guns :: 
 500,700 | !. | !. *0.9 | *0.8 | *0.3 | *0.15
 doubt disputed Whose plan was it? :: Piłsudski, his chief of staff Rozwadowski and the French general Weygand have all been called the author of the plan. Most historians give the credit to the two Poles.

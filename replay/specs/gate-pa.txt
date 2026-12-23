@@ -19,6 +19,8 @@ view 3 200,-150,800
 view 4 0,-120,560
 view 5 0,-200,600
 view 6 100,600,900
+marsh -640,-100 -641,122 -770,241 -900,269 -1030,241 -1158,122 -1160,-99 -1091,-322 -1030,-441 -900,-469 -770,-441 -708,-322
+marsh 1160,-100 1158,122 1030,241 900,269 770,241 641,122 640,-99 708,-322 769,-441 900,-469 1030,-441 1091,-322
 phase 180 04:00 Round the back in the dark :: The warriors of Ngāi Te Rangi have built a small fortress on the ridge and dared the British to come. In a dark and rainy night 700 men of the 68th Regiment wade through the swamp and close the way out behind it. :: attested=The night march of the 68th and the rain.
 phase 300 The heaviest guns of the war :: From early morning cannon, howitzers and mortars fire at the ridge. One of them is a giant 110-pounder. The defenders sit in bunkers under the earth and keep quiet. :: attested=The guns and the shelters.
 phase 240 A gap in the bank :: At noon a gun is dragged to high ground in the west and fires into the small redoubt. By the afternoon part of the front bank is broken down. It rains all day. :: attested=The gun that was moved, the gap and the rain.
@@ -31,11 +33,11 @@ unit m_t a foot 70 maori-taiaha 20,34,180,160,16 Pene Taka Tuaia :: He is said t
 . | . *0.98 | . *0.96 | !. *0.95 | !20,8 *0.8 | ~200,1150,340,140,50 @0.45-0.9
 unit m_s a foot 30 maori 185,26,180,50,18 Hēni Te Kiri Karamū :: She fought in the small redoubt with the Koheriki.
 . | . | . *0.93 | !. *0.9 | !. *0.8 | ~520,1100,340,60,30 @0.45-0.9
-unit b_a b gun 3 siege-gun 60,-1900,0,200,30 Armstrong guns :: One 110-pounder and two 40-pounders.
+unit b_a b gun 3 rifled-gun@#2b3a5c 60,-1900,0,200,30 Armstrong guns :: One 110-pounder and two 40-pounders.
 . | !. | !. | . | . | .
-unit b_h b gun 10 howitzer -180,-1100,0,260,30 Howitzers and mortars :: Two howitzers and eight mortars. They threw shells high into the air.
+unit b_h b gun 10 siege-mortar@#2b3a5c -180,-1100,0,260,30 Howitzers and mortars :: Two howitzers and eight mortars. They threw shells high into the air.
 . | !. | !. | . | . | .
-unit b_f b gun 2 field-gun 250,-1000,0,90,20 Six-pounders :: One of them was moved to the western height at noon.
+unit b_f b gun 2 field-cannon@#2b3a5c@kepi 250,-1000,0,90,20 Six-pounders :: One of them was moved to the western height at noon.
 . | !. | !560,-420,325 @0-0.3 | !. | . | .
 unit b_1 b foot 150 british-1864 -60,-1500,0,90,60 43rd Regiment :: Under Lieutenant Colonel Booth, who was mortally wounded.
 . | . | -40,-420,0,60,60 @0.7-1 | !-30,-20,0,60,60 *0.9 | !~-60,-620,180,120,90 *0.65 | -100,-1400,0

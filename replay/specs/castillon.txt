@@ -19,7 +19,7 @@ phase 45 Three hundred guns :: He attacks the camp on foot. Jean Bureau, the kin
 phase 60 More men, more guns :: The rest of the English come up in groups and run into the same fire. For more than an hour they try to climb the wall. :: attested=The attack in groups, for more than an hour.
 phase 45 The Bretons :: A thousand Breton horsemen charge the English from the side. Talbot's horse is hit and falls on him, and an archer kills him with an axe. His son dies beside him. :: attested=The Breton attack and the deaths of Talbot and his son. ; disputed=The details of Talbot's death.
 phase 45 The end of a long war :: The English run for the river. In October Bordeaux gives up. After 116 years the Hundred Years' War is over, and guns have decided its last battle. :: attested=The rout, and about 4,000 English killed or captured.
-unit f_b a gun 300 bombard -35,-409,0,1300,40 Jean Bureau's guns :: From big cannon to guns held by one man.
+unit f_b a gun 300 culverin@#3f5f9a@kettle:0.7,great-gun@#3f5f9a@kettle:0.3 -35,-409,0,1300,40 Jean Bureau's guns :: From big cannon to guns held by one man.
 . | . | !. | !. | !. | .
 unit f_c a foot 4200 crossbow,arquebusier 18,-530,0,1200,110 Men behind the wall :: Archers, crossbowmen and gunners.
 . | . | !*0.9963 | !*0.9926 | !. | !109,303 @0.2-1

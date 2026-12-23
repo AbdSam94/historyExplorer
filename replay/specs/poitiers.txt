@@ -14,6 +14,7 @@ place hill -100 -500 Wood of Nouaillé :: Baggage and horses stood here.
 place water 900 -250 Marsh :: It covered the archers on the left side.
 place town -964 -2638 Nouaillé abbey :: By the river crossing.
 wood -900,-300 -200,-350 500,-500 500,-1100 -900,-1100
+marsh 1100,-250 1099,-48 1000,59 900,84 800,59 700,-48 700,-249 752,-451 799,-559 900,-584 1000,-559 1047,-451
 phase 90 05:40 19 September 1356: a hedge with one gap :: Edward, the Black Prince, has raided central France with 6,000 men. A French army more than twice as large has caught him. His men stand behind a thick hedge with one gap in it. :: attested=The hedge, the gap and the two armies, about 6,000 against 14,000 to 16,000.
 phase 60 Horses first :: The French see a banner move and think that the English are leaving. Two marshals charge with picked horsemen. Archers in the marsh shoot the horses from the side. :: attested=The two mounted attacks and the archers who shot at the horses' hindquarters. ; disputed=Whether the English were really leaving.
 phase 90 The Dauphin on foot :: Now the French come on foot. The king's eldest son leads 4,000 men in armour against the hedge. They fight for about two hours and then go back in good order. :: attested=The Dauphin's attack of about two hours.

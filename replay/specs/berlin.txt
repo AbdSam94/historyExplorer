@@ -37,15 +37,15 @@ unit s_5 a foot 403000 soviet 300,-5300,0,1000,250 5th Shock Army :: From the ea
 400,-3300 | !450,-1500 *0.93 | !350,-500 *0.88 | !150,-50 *0.84 | !80,150 *0.83 | .
 unit s_8 a foot 465000 soviet -900,-5300,0,1200,250 8th Guards Army, Chuikov :: The men who had held Stalingrad.
 !-900,-3600 *0.9 | !-1000,-1500 *0.87 | !-900,-100,30 *0.82 | !-250,150,40 *0.79 | !-150,300,50 *0.78 | .
-unit s_1t a tank 700 tank -300,-5000,0,900,250 1st Guards Tank Army :: 
+unit s_1t a tank 700 t-34-85 -300,-5000,0,900,250 1st Guards Tank Army :: 
 !-400,-4000 *0.85 | -800,-2000 | !-650,-300,20 *0.65 | !-300,100,40 *0.55 | *0.5 | .
 unit s_k a foot 542000 soviet -4600,-4800,20,1300,250 Konev's front :: From the south.
 -3500,-3200,40 | -2700,-500,70 | !-1500,500,90 *0.92 | !-700,850,95 *0.88 | !-400,900,95 *0.86 | .
-unit s_kt a tank 700 tank -4300,-4400,20,900,200 3rd Guards Tank Army, Rybalko :: 
+unit s_kt a tank 700 t-34-85 -4300,-4400,20,900,200 3rd Guards Tank Army, Rybalko :: 
 -3200,-2700,40 | -2300,200,75 | !-1100,800,90 *0.75 | !-350,1000,100 *0.6 | *0.55 | .
 unit s_47 a foot 465000 soviet,polish-1920:.4 3100,-5200,10,1200,250 47th Army and Poles :: They went round the north of the city. The First Polish Army fought beside them.
 3000,-2500 | 2300,2600,140 @0-1 | !1100,2900,170 *0.94 | !700,2300,-160 *0.92 | !500,1700,-160 *0.91 | .
-unit s_g a gun 90 siege-gun 0,-4700,0,3500,80 Soviet guns :: More than 40,000 guns and mortars were used in the whole operation.
+unit s_g a gun 90 gun-122:0.6,katyusha:0.4 0,-4700,0,3500,80 Soviet guns :: More than 40,000 guns and mortars were used in the whole operation.
 !0,-4300 | !200,-2600 | !200,-1700 | !200,-1200 | !. | .
 unit g_9 b foot 320000 german-1944 -600,-3300,180,3400,220 Ninth Army :: Most of it was cut off in the woods south-east of the city.
 !-700,-3000 *0.7 | ~-3300,-2000,150,900,300 *0.5 @0-1 | !*0.2 | *0.1 | *0.05 | .
@@ -53,11 +53,11 @@ unit g_3 b foot 260000 german-1944 3500,-3300,180,1600,220 Third Panzer Army :: 
 !3500,-2900 *0.9 | !3700,-1500 *0.8 | ~4400,1500,0 *0.65 | ~4600,3500 *0.45 | - | -
 unit g_b b foot 95000 german-1944 300,-900,180,1700,200 Garrison of Berlin :: 
 . | !200,-700 *0.93 | !150,100 *0.7 | !150,350 *0.45 | !100,450 *0.25 | *0.03
-unit g_v b foot 45000 militia -200,-600,180,1700,150 People's Storm :: Old men and boys with an armband for a uniform.
+unit g_v b foot 45000 volkssturm -200,-600,180,1700,150 People's Storm :: Old men and boys with an armband for a uniform.
 . | . *0.95 | !-200,200 *0.65 | !0,500 *0.4 | !50,650 *0.2 | *0.03
-unit g_t b tank 60 tank-grey 0,-300,180,900,100 Last tanks :: 
+unit g_t b tank 60 panzer-iv-late:0.7,tiger:0.3 0,-300,180,900,100 Last tanks :: 
 . | !. *0.9 | !0,200 *0.6 | !50,450 *0.3 | *0.15 | *0
-unit g_f b gun 40 field-gun 100,300,180,1500,150 Flak and field guns :: 
+unit g_f b gun 40 flak-88:0.6,pak-40:0.4 100,300,180,1500,150 Flak and field guns :: 
 . | !. | !. *0.7 | !*0.4 | *0.2 | *0.02
 view 1 -200,-3700,3200,-15,28
 view 5 260,420,900,20,20

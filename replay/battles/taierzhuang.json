@@ -1940,7 +1940,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-77@#7a7f86@coal",
      1.0
     ]
    ],
@@ -2089,8 +2089,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "fighter",
-     1.0
+     "i-16",
+     0.5
+    ],
+    [
+     "i-15",
+     0.5
     ]
    ],
    "fight": [
@@ -2944,7 +2948,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
+     "chi-ha",
      1.0
     ]
    ],
@@ -3184,8 +3188,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "howitzer",
-     1.0
+     "gun-1900@#8a7a4c",
+     0.6
+    ],
+    [
+     "howitzer-heavy@#8a7a4c",
+     0.4
     ]
    ],
    "fight": [

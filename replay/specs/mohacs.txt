@@ -24,7 +24,7 @@ unit o_rum a horse 12000 sipahi 0,-700,0,1300,130 Troops of Rumelia :: Ibrahim P
 0,-450 | !0,-620 *0.97 | -900,-900,20,900,200 | !-800,-500,50 *0.965 | !-650,-150,60 | -300,900,20
 unit o_jan a foot 10000 janissary 0,-1700,0,1000,60 Janissaries :: The sultan's foot soldiers, with muskets.
 0,-1450 | 0,-1250 | . | !. *0.98 | !0,-1000 *0.97 | 0,0
-unit o_gun a gun 160 cannon 0,-1650,0,1100,20 Ottoman guns :: The number at the battle is not known.
+unit o_gun a gun 160 culverin@#a8493a@turban@#a8754f 0,-1650,0,1100,20 Ottoman guns :: The number at the battle is not known.
 0,-1400 | 0,-1190 | . | !. | !. | .
 unit o_ana a horse 12000 sipahi 1300,-1700,0,800,150 Troops of Anatolia :: The right wing.
 1250,-1400 | . | 1150,-1000,-25 | !800,-550,-50 *0.98 | !650,-150,-60 *0.97 | 400,900,-10
@@ -34,7 +34,7 @@ unit o_sul a horse 6000 sipahi 0,-2100,0,500,90 Suleiman and his guard :: The su
 0,-1800 | . | . | . | 0,-1500 | 0,-300
 unit h_c b foot 10000 swiss-pike,pikeman-tercio 0,950,180,900,80 Foot soldiers of the first line :: Mostly hired men, with the guns.
 . | 0,500 | 0,-250 | !0,-650 *0.8 | !0,-550,180,700,150 *0.3 | *0.12
-unit h_g b gun 60 cannon 0,900,180,850,20 Hungarian guns :: 53 or 85, depending on the source.
+unit h_g b gun 60 culverin@#7a5a3a@kettle 0,900,180,850,20 Hungarian guns :: 53 or 85, depending on the source.
 !. | !. | . | . | *0.5 | *0.1
 unit h_r b horse 4000 plate-rider 850,980,180,550,70 Heavy cavalry, left :: Armoured nobles and their men.
 . | !650,-280 | !600,-750 *0.85 | !500,-950 *0.5 | !~600,300 *0.35 | ~900,2500 *0.32

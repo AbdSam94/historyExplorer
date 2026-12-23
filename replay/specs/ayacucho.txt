@@ -27,7 +27,7 @@ unit p_r a foot 1700 french-line -100,-1700,0,600,110 Lara's reserve ::
 . | . | !-650,-1150,-10 *0.94 | . | -500,-300 *0.92 | -300,500
 unit p_m a horse 1000 hussar,cossack -50,-1100,0,500,90 Miller's cavalry :: William Miller was an Englishman. His riders came from Colombia, Peru and Argentina.
 . | . | . | !150,150 *0.96 | !150,900 *0.94 | 200,1300
-unit p_g a gun 1 field-gun 200,-800,0,20,10 One gun :: The patriots had only one gun left.
+unit p_g a gun 1 field-cannon@#2b3a5c@shako 200,-800,0,20,10 One gun :: The patriots had only one gun left.
 . | . | !. | !. | . | .
 unit r_v b foot 2006 royal-foot,redcoat -1700,1300,190,600,110 Valdés's vanguard :: 
 -1700,900 | . | !-1050,-650,190 *0.93 | !. *0.88 | ~-1500,800 *0.72 | *0.55
@@ -39,6 +39,6 @@ unit r_c b foot 1200 royal-foot 400,2300,180,500,120 Carratalá's reserve ::
 . | . | 400,1800 | 400,1400 | !*0.8 | *0.5
 unit r_f b horse 1300 hussar 300,2000,180,500,90 Ferraz's cavalry :: 
 . | . | 350,1600 | !300,600 *0.8 | ~300,2100 *0.65 | *0.5
-unit r_g b gun 14 field-gun 500,1500,180,600,20 Royalist guns :: 
+unit r_g b gun 14 field-cannon@#2b3a5c@shako 500,1500,180,600,20 Royalist guns :: 
 . | . | !. | !500,1000 | *0.1 | .
 doubt disputed A secret deal? :: Some later writers said that the royalists had agreed to lose. There is no proof for it, and the losses speak against it.

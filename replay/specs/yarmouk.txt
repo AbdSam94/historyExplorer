@@ -17,15 +17,15 @@ phase 120 Day three: the right again :: The Romans throw their weight at the Mus
 phase 150 Day four: the lost eyes :: Arrows fall so thickly on the left that Muslims call it the Day of Lost Eyes. Ikrima and 400 men swear to stand to the death, and nearly all of them fall. :: attested=The heavy archery and Ikrima's stand. ; approximate=The details come from later Muslim writers.
 phase 120 Day five: no truce :: Vahan, the Roman commander, asks for a few days of truce. Khalid says no. He gathers 8,000 horsemen in one mass, and at night 500 riders seize the bridge behind the Romans. :: attested=The refused truce, the massed cavalry and the capture of the bridge.
 phase 150 Day six: into the gorge :: Khalid's horsemen sweep round the northern end and drive off the Roman cavalry. The infantry is hit from the side and pushed west, until men fall into the ravines. Syria is lost for good. :: attested=The attack round the Roman left and the rout into the Ruqqad.
-unit m_am a foot 5000 saracen 1100,-200,0,640,50 Amr's corps, right :: Amr ibn al-As later conquered Egypt.
+unit m_am a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 1100,-200,0,640,50 Amr's corps, right :: Amr ibn al-As later conquered Egypt.
 !1100,-120 *0.987 | !1050,-420 *0.9348 | !1050,-350 *0.8957 | !1080,-250 *0.8565 | . | !900,450,-25 *0.8174
-unit m_sh a foot 5000 saracen 380,-200,0,640,50 Shurahbil's corps, right centre :: It took the worst of the Roman attacks.
+unit m_sh a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 380,-200,0,640,50 Shurahbil's corps, right centre :: It took the worst of the Roman attacks.
 !380,-120 *0.987 | !. *0.9478 | !380,-380 *0.8957 | !380,-300 *0.8435 | 380,-200 | !330,350,-10 *0.8043
-unit m_ab a foot 5000 saracen -380,-200,0,640,50 Abu Ubayda's corps, left centre :: The official commander, who left the battle to Khalid.
+unit m_ab a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -380,-200,0,640,50 Abu Ubayda's corps, left centre :: The official commander, who left the battle to Khalid.
 !-380,-120 *0.987 | !. *0.9609 | !. *0.9478 | !-380,-280 *0.8957 | -380,-200 | !-380,250 *0.8565
-unit m_ya a foot 5000 saracen -1100,-200,0,640,50 Yazid's corps, left :: His father Abu Sufyan fought here as an old man.
+unit m_ya a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -1100,-200,0,640,50 Yazid's corps, left :: His father Abu Sufyan fought here as an old man.
 !-1100,-120 *0.987 | !-1100,-450 *0.9348 | !-1100,-300 *0.9087 | !-1100,-380 *0.8174 | -1100,-200 | !-1080,200 *0.7783
-unit m_k a horse 5000 saracen-rider 0,-700,0,560,90 Khalid's mobile guard :: The cavalry reserve that decided the battle.
+unit m_k a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 0,-700,0,560,90 Khalid's mobile guard :: The cavalry reserve that decided the battle.
 . | !950,-120,-10 *0.9609 | !800,-80,-20 *0.9217 | !500,-150,-10 *0.8826 | 1500,-350,0,560,130 | !1250,800,250 *0.8435
 unit b_q b foot 9000 byzantine-early 1100,300,180,700,60 Qanatir's army, left :: Mostly Slavs.
 !1100,0 *0.9783 | !1080,-300 *0.924 | !1070,-230 *0.8698 | !1090,-130 *0.8155 | 1090,250 | !~973,1357,100,400,150 *0.2403

@@ -154,9 +154,9 @@
     ]
    ],
    "camera": {
-    "r": 97,
-    "f": -265,
-    "dist": 2299,
+    "r": 105,
+    "f": -263,
+    "dist": 2304,
     "turn": -35,
     "tilt": 24
    }
@@ -174,9 +174,9 @@
     ]
    ],
    "camera": {
-    "r": 133,
-    "f": 158,
-    "dist": 1238,
+    "r": 138,
+    "f": 159,
+    "dist": 1231,
     "turn": 28,
     "tilt": 18
    }
@@ -194,9 +194,9 @@
     ]
    ],
    "camera": {
-    "r": 133,
-    "f": 81,
-    "dist": 1238,
+    "r": 138,
+    "f": 83,
+    "dist": 1231,
     "turn": -55,
     "tilt": 20
    }
@@ -219,8 +219,8 @@
    ],
    "camera": {
     "r": 299,
-    "f": 93,
-    "dist": 1416,
+    "f": 94,
+    "dist": 1417,
     "turn": 40,
     "tilt": 23
    }
@@ -238,9 +238,9 @@
     ]
    ],
    "camera": {
-    "r": -148,
-    "f": 147,
-    "dist": 1326,
+    "r": -144,
+    "f": 146,
+    "dist": 1332,
     "turn": -20,
     "tilt": 17
    }
@@ -1273,7 +1273,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#3f6ba3@slouch",
      1.0
     ]
    ],
@@ -2544,14 +2544,14 @@
    "side": "b",
    "kind": "gun",
    "label": "Windmill battery",
-   "men": 40,
+   "men": 14,
    "led": "Albrecht von Wallenstein",
    "about": "",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#8a5a3a@slouch",
      1.0
     ]
    ],
@@ -2668,6 +2668,160 @@
      0.05
     ]
    ]
+  },
+  {
+   "id": "w_h",
+   "side": "b",
+   "kind": "gun",
+   "label": "Guns behind the road",
+   "men": 26,
+   "led": "Albrecht von Wallenstein",
+   "about": "Fourteen guns stood by the windmills, the others along the road.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "culverin@#8a5a3a@slouch",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:34",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:02",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:04",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "09:30",
+     350.0,
+     200.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     350.0,
+     200.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:00",
+     350.0,
+     200.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:03",
+     350.0,
+     200.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:48",
+     350.0,
+     170.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "13:00",
+     350.0,
+     170.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "15:00",
+     350.0,
+     170.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:30",
+     350.0,
+     170.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.4,
+     0.25
+    ],
+    [
+     "17:30",
+     350.0,
+     170.0,
+     180.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ]
+   ]
   }
  ],
  "places": [
@@ -2679,16 +2833,16 @@
    "note": "Set on fire by Wallenstein's men, so that smoke blew over the field.",
    "ruin": [
     [
-     "10:15",
-     0.0
+     "09:30",
+     0.15
     ],
     [
      "12:00",
      0.5
     ],
     [
-     "15:00",
-     0.6
+     "16:30",
+     0.7
     ]
    ]
   },

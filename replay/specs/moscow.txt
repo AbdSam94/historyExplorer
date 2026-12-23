@@ -30,27 +30,27 @@ unit s_v a foot 420000 soviet 500,-4300,185,2400,200 Western and Reserve Fronts 
 !700,-3700 *0.3 | ~1000,-3300 *0.05 | - | - | - | -
 unit s_b a foot 180000 soviet 4300,-4200,185,1400,200 Bryansk Front :: 
 !4500,-3500 *0.5 | ~3600,-1500,40 *0.4 | !3500,300,200 *0.36 | !3500,650 *0.3 | !3300,300,200 *0.27 | !3000,-600 *0.24
-unit s_z a foot 260000 soviet 300,-600,180,2800,180 Zhukov's Western Front :: 
+unit s_z a foot 260000 soviet-winter:0.6,soviet-snow:0.4 300,-600,180,2800,180 Zhukov's Western Front :: 
 . | !400,-1150 *0.9 | !300,-900 *0.85 | !300,-300 *0.62 | !300,-450 *0.52 | !300,-1400 *0.4
-unit s_n a foot 180000 soviet -2700,-900,190,1300,180 Kalinin Front, Konev :: 
+unit s_n a foot 180000 soviet-winter:0.6,soviet-snow:0.4 -2700,-900,190,1300,180 Kalinin Front, Konev :: 
 . | !-2700,-1100 *0.88 | . | !-1900,200,190 *0.7 | !-2600,-1200 *0.6 | !-2500,-2500 *0.48
-unit s_r a foot 330000 soviet -500,3900,180,2200,250 Reserve armies :: They came by train from the east.
+unit s_r a foot 330000 soviet-winter:0.5,soviet-snow:0.5 -500,3900,180,2200,250 Reserve armies :: They came by train from the east.
 - | . | -500,3000 | -800,1500 | !-1100,-100,190,2000,200 *0.85 | !-1000,-1500 *0.7
-unit s_t a tank 900 tank 200,1700,180,1500,150 Soviet tanks :: The T-34 was better than any German tank of that winter.
+unit s_t a tank 900 t-34-white:0.6,kv-1:0.4 200,1700,180,1500,150 Soviet tanks :: The T-34 was better than any German tank of that winter.
 . | 500,300 | . | !-500,200 *0.7 | !-900,-200 *0.6 | !-700,-1500 *0.5
-unit s_p a plane 700 plane 500,2400,180,900,400 Soviet aircraft :: They flew from good airfields near the city.
+unit s_p a plane 700 il-2:0.4,yak-1:0.6 500,2400,180,900,400 Soviet aircraft :: They flew from good airfields near the city.
 - | - | 300,1500 | !0,-300 | !-400,-900 | !-300,-1900
-unit g_4 b foot 550000 german-1944 700,-5000,5,2600,250 German infantry armies :: 
+unit g_4 b foot 550000 german-winter 700,-5000,5,2600,250 German infantry armies :: 
 !800,-4300 *0.97 | !700,-1700 *0.93 | !600,-1350 *0.91 | !500,-650 *0.85 | !500,-1200 *0.79 | ~600,-2400 *0.73
-unit g_9 b foot 350000 german-1944 -1700,-5000,5,1600,220 Ninth Army :: 
+unit g_9 b foot 350000 german-winter -1700,-5000,5,1600,220 Ninth Army :: 
 -1700,-3700 | !-2100,-1900 *0.95 | . | !-1700,-900 *0.88 | !-2200,-2000 *0.8 | ~-2000,-3100 *0.74
-unit g_2 b foot 300000 german-1944 3600,-5200,5,1700,220 Second Army :: 
+unit g_2 b foot 300000 german-winter 3600,-5200,5,1700,220 Second Army :: 
 3900,-4700 | 3300,-1900 | . | !2700,-900 *0.94 | !3000,-1200 *0.88 | ~2700,-2000 *0.83
-unit g_t3 b tank 480 tank-grey -300,-5100,10,700,200 Third and Fourth Panzer Groups :: 
+unit g_t3 b tank 480 panzer-iii:0.6,panzer-iv:0.4 -300,-5100,10,700,200 Third and Fourth Panzer Groups :: 
 !600,-3300,40 *0.85 @0-1 | -700,-1900,-10 *0.7 | . | !-1150,300,30 *0.4 | ~-1300,-1000 *0.2 | ~-900,-2300 *0.12
-unit g_t2 b tank 330 tank-grey 5200,-4700,-10,600,200 Guderian's tanks :: 
+unit g_t2 b tank 330 panzer-iii:0.6,panzer-iv:0.4 5200,-4700,-10,600,200 Guderian's tanks :: 
 !4600,-3000,-40 *0.85 @0-1 | !4000,-200 *0.65 | . | !3100,1250,-30 *0.35 | ~3500,-300 *0.2 | ~3300,-1300 *0.12
-unit g_p b plane;bombs=800 550 plane 200,-5200,0,900,400 German aircraft :: 
+unit g_p b plane;bombs=800 550 stuka:0.4,he-111:0.3,bf-109:0.3 200,-5200,0,900,400 German aircraft :: 
 !600,-3500 | !300,-1700 *0.8 | . *0.7 | !100,-1200 *0.6 | *0.5 | ~300,-3500 *0.4
 view 1 700,-3800,3400,-20,30
 doubt disputed General Winter? :: Mud and frost hurt the Germans badly. But they hit both sides, and the German army was already short of men, fuel and trucks before the first snow.

@@ -17,11 +17,11 @@ phase 90 The fifth day :: Both armies press forward once more. Nothing seems dif
 phase 60 The Karluks change sides :: Suddenly the Karluks attack the Chinese from behind, while the Abbasids strike from the front. :: attested=The attack by the Karluks. ; disputed=Whether they switched that day or had been on the Arab side all along.
 phase 90 Until dark :: The Chinese hold out until night, surrounded on almost all sides. Then what is left breaks out to the camp. :: attested=The Tang army held until nightfall.
 phase 150 A blocked pass :: Li Siye, Gao's officer, cuts a way through a pass crowded with fleeing allies. About 2,000 men get home. China soon has a civil war and never comes back this far. :: attested=Li Siye at the pass and the few survivors. ; disputed=That captured Chinese brought papermaking west is probably a legend.
-unit a_c a foot;dry 14000 saracen 0,-900,0,1200,80 Abbasid infantry :: Men of Khurasan, who had just put the new dynasty in power.
+unit a_c a foot;dry 14000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,-900,0,1200,80 Abbasid infantry :: Men of Khurasan, who had just put the new dynasty in power.
 0,-350 | !0,-90 *0.9481 | !0,-70 *0.917 | !0,-20 *0.8651 | !0,150 *0.8133 | 0,1500
-unit a_l a horse 5000 saracen-rider -950,-1000,0,600,90 Cavalry, left :: From Merv and Samarkand.
+unit a_l a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 -950,-1000,0,600,90 Cavalry, left :: From Merv and Samarkand.
 -950,-450 | !-850,-120 *0.9481 | !. *0.917 | !-850,120,20 *0.8651 | !-600,420,60 *0.8237 | -300,2300,0
-unit a_r a horse 5000 saracen-rider 950,-1000,0,600,90 Cavalry, right :: Arab horsemen under Ziyad ibn Salih.
+unit a_r a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 950,-1000,0,600,90 Cavalry, right :: Arab horsemen under Ziyad ibn Salih.
 950,-450 | !850,-120 *0.9481 | !. *0.917 | !850,120,-20 *0.8651 | !600,420,-60 *0.8237 | 300,2300,0
 unit a_k a horse 6000 horse-archer -500,1300,180,900,150 Karluks :: Turkish horsemen who came with the Chinese. They are drawn in the winner's colour from the start.
 -500,900 | . | . | !-150,480 *0.9378 | !-50,520 *0.8963 | -200,2100,0

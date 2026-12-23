@@ -38,31 +38,31 @@ unit a_n a foot 250000 soviet 0,2380,0,2400,160 Central Front, northern side :: 
 . | !0,2250 *0.96 | !0,2120 *0.9 | . *0.87 | . | 0,2350 | 0,2700
 unit a_w a foot 460000 soviet -2900,900,-90,2300,200 Central Front, western side :: The rest of Rokossovsky's front.
 . | . | . | . | . | . | -3050,900
-unit a_nt a tank 1785 tank 200,1700,0,1500,200 Central Front tanks :: Tanks and self-propelled guns held behind the northern line.
+unit a_nt a tank 1785 t-34 200,1700,0,1500,200 Central Front tanks :: Tanks and self-propelled guns held behind the northern line.
 . | . | !100,2080 *0.85 | . *0.8 | . | 100,2300 | 100,2650
 unit a_s a foot 400000 soviet 300,-3520,180,2600,160 Voronezh Front, southern side :: Vatutin's armies facing Hoth and Kempf.
 . | !300,-3330 *0.96 | . *0.93 | !300,-2950 *0.88 | !300,-2820 *0.83 | . *0.82 | !400,-3700 *0.8
 unit a_sw a foot 225000 soviet -2700,-1900,-125,1600,160 Voronezh Front, western side :: The quieter part of Vatutin's front.
 . | . | . | . | . | . | -2850,-2050
-unit a_st a tank 1704 tank 200,-2700,180,1700,200 Voronezh Front tanks :: Many were dug in, with only the turret showing.
+unit a_st a tank 1704 t-34 200,-2700,180,1700,200 Voronezh Front tanks :: Many were dug in, with only the turret showing.
 . | !200,-3050 *0.95 | . *0.9 | !100,-2680 *0.78 | !-100,-2560 *0.7 | . | !100,-3350 *0.66
 unit a_re a foot 573000 soviet 3700,-900,-110,2200,400 Steppe Front :: Konev's reserve behind the bulge.
 . | . | . | 3000,-1500,-125 | 2500,-2000,-135 *0.93 | *0.9 | !1900,-3300,-150 *0.88
-unit a_5g a tank 800 tank 4300,-900,-100,500,250 5th Guards Tank Army :: Rotmistrov's tanks, which drove hundreds of kilometres to reach the battle.
+unit a_5g a tank 800 t-34 4300,-900,-100,500,250 5th Guards Tank Army :: Rotmistrov's tanks, which drove hundreds of kilometres to reach the battle.
 . | . | 3000,-1700,-120 @0-1 | 1750,-2550,-125 @0-1 | !1330,-2900,-125 *0.55 | 1450,-2800 *0.5 | !1250,-3700,-170 *0.45
 unit b_9 b foot 335000 german-1944 0,2860,180,2400,180 Ninth Army :: Model's army, north of Kursk.
 . | !0,2480 *0.98 | !0,2340 *0.95 | . *0.94 | . | ~0,2800 *0.935 | 0,3700
-unit b_9t b tank 988 tank-grey 100,3150,180,1300,150 Ninth Army tanks :: Tanks and assault guns, held back in the first days.
+unit b_9t b tank 988 panzer-iv-late:0.8,tiger:0.2 100,3150,180,1300,150 Ninth Army tanks :: Tanks and assault guns, held back in the first days.
 . | !100,2560 *0.95 | !150,2380 *0.8 | *0.76 | . | 100,3300,0 | 200,4200
 unit b_2 b foot 110000 german-1944 -3900,-200,90,3000,150 Second Army :: Thinly spread along the western side.
 . | . | . | . | . | . | .
 unit b_4 b foot 224000 german-1944 100,-4000,0,1900,180 Fourth Panzer Army :: Hoth's army, with the SS tank corps.
 . | !100,-3600 *0.98 | 150,-3400 | !250,-3100 *0.92 | !300,-3000 *0.88 | . *0.87 | ~100,-4400 *0.82
-unit b_4t b tank 900 tank-grey 300,-4200,0,900,150 Hoth's tanks :: Including Tigers and the first Panthers.
+unit b_4t b tank 900 panzer-iv-late:0.85,tiger:0.15 300,-4200,0,900,150 Hoth's tanks :: Including Tigers and the first Panthers.
 . | !300,-3500 *0.95 | 450,-3250,20 *0.9 | !850,-3080,35 *0.85 | !1080,-3040,45,600,150 *0.72 | 900,-3200 *0.7 | ~600,-4500 *0.6
 unit b_k b foot 105000 german-1944 1500,-4350,0,900,150 Army Detachment Kempf :: It covered Hoth's right side and fell behind.
 . | !1500,-4100 *0.98 | 1500,-3950 | !1520,-3750 *0.94 | !1530,-3650 *0.92 | . | ~1300,-4700 *0.87
-unit b_kt b tank 477 tank-grey 1550,-4500,0,500,120 Kempf's tanks :: Three tank divisions and a Tiger battalion.
+unit b_kt b tank 477 panzer-iv-late:0.8,tiger:0.2 1550,-4500,0,500,120 Kempf's tanks :: Three tank divisions and a Tiger battalion.
 . | !1550,-4000 *0.95 | 1550,-3850 | !1500,-3650 *0.85 | !1480,-3500 *0.75 | . | ~1300,-4800 *0.65
 doubt approximate Losses shown :: Men who drop out follow the figures for the German attack, about 178,000 Soviet and 54,000 German, with a rough share of the August fighting. The full losses to 23 August were several times higher.
 doubt approximate What is left out :: The Soviet armies that attacked Orel from the north and east stood outside the area drawn here. The huge air battle is not shown.

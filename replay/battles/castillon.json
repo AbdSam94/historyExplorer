@@ -298,8 +298,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bombard",
-     1.0
+     "culverin@#3f5f9a@kettle",
+     0.7
+    ],
+    [
+     "great-gun@#3f5f9a@kettle",
+     0.3
     ]
    ],
    "fight": [

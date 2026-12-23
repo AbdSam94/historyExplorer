@@ -30,7 +30,7 @@ unit f_v a foot 8000 french-line 100,-1100,0,1100,120 Reserve :: Troops lent by 
 . | 100,-800 | . | 100,-600 | . | .
 unit f_h a horse 5000 french-horse-1700 -500,-700,0,1100,90 Cavalry :: 
 . | . | . | . | . | .
-unit f_g a gun 40 field-gun -100,0,0,1700,20 French guns :: Served by the best gunners in Europe.
+unit f_g a gun 40 field-cannon@#2b3a5c@bicorne -100,0,0,1700,20 French guns :: Served by the best gunners in Europe.
 . | !. | !. | !. | !. | .
 unit p_1 b foot 13000 prussian-1700 -200,4300,180,1700,120 Prussian infantry, first line :: The army that Frederick the Great had made.
 -200,3000 | -200,2300 | !. *0.995 | !-150,1300 | !-150,1200 | -300,2800
@@ -38,5 +38,5 @@ unit p_2 b foot 9000 prussian-1700 -200,4800,180,1500,120 Second line ::
 -200,3500 | -200,2800 | . | -200,2000 | . | -300,3400
 unit p_h b horse 11000 prussian-horse-1700,cuirassier -1300,4600,170,1500,120 Prussian cavalry :: 
 -1200,3200 | -1200,2300 | !. | . | . | -1300,3200
-unit p_g b gun 54 field-gun -300,3900,180,1500,20 Prussian guns :: 
+unit p_g b gun 54 field-cannon@#2f4168@tricorne -300,3900,180,1500,20 Prussian guns :: 
 -300,2700 | !-250,2000 | !-250,1700 | !. | !. | -300,2700

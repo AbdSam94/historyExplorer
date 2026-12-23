@@ -25,11 +25,11 @@ unit f_r a foot 4500 viking -480,-440,0,340,100 Men from beyond the Rhine :: Ale
 . | !. *0.9835 | !. *0.9615 | !. *0.9505 | !-470,-380 *0.9394 | -450,-120
 unit f_o a horse 2000 aquitaine-rider 1300,-650,0,300,80 Odo of Aquitaine :: Beaten at Bordeaux, he had asked his old rival Charles for help.
 . | . | 1400,300,10 | !500,1750,-40 @0.1-1 *0.945 | 1200,900,-20 | 700,900,0
-unit u_1 b horse 6000 saracen-rider -520,900,180,620,100 Berber cavalry :: Light horsemen from North Africa.
+unit u_1 b horse 6000 arab-rider:0.75,arab-mail-rider:0.25 -520,900,180,620,100 Berber cavalry :: Light horsemen from North Africa.
 -480,250 | !-420,-270 *0.9357 | !-420,-250 @0.4-1 *0.8714 | !-420,-150 *0.8393 | ~-350,900,0 *0.7643 | ~-300,3600 *0.7214
-unit u_2 b horse 6000 saracen-rider 520,900,180,620,100 Arab cavalry :: Among them Abd al-Rahman.
+unit u_2 b horse 6000 arab-rider:0.75,arab-mail-rider:0.25 520,900,180,620,100 Arab cavalry :: Among them Abd al-Rahman.
 480,250 | !420,-270 *0.9357 | !420,-250 @0.4-1 *0.8714 | ~350,1500,0 @0.2-1 *0.85 | !300,900,180 *0.6786 | ~250,3700,0 *0.6357
-unit u_3 b horse 4000 saracen-rider 0,1100,180,560,100 Second line :: Fresh horses for the later charges.
+unit u_3 b horse 4000 arab-rider:0.75,arab-mail-rider:0.25 0,1100,180,560,100 Second line :: Fresh horses for the later charges.
 0,450 | . | !0,-240 *0.9143 | !0,-150 *0.8714 | ~50,1000,0 *0.7643 | ~50,3500 *0.7214
-unit u_f b foot 8000 saracen 0,1900,180,900,90 Infantry and archers :: They guarded the camp.
+unit u_f b foot 8000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,1900,180,900,90 Infantry and archers :: They guarded the camp.
 0,1500 | . | . | . | !100,1450 *0.925 | ~0,3900,0 *0.8714

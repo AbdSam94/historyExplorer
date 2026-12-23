@@ -228,7 +228,7 @@
   {
    "start": "08:30",
    "end": "11:00",
-   "play": 28,
+   "play": 30,
    "title": "Woods and windmills",
    "text": "Summer turns into a fight for single woods and hills. South Africans hold Delville Wood for six days. Australians take the ruins of Pozières.",
    "sure": [
@@ -339,7 +339,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1916",
      1.0
     ]
    ],
@@ -497,7 +497,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1916",
      1.0
     ]
    ],
@@ -689,12 +689,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1916",
      1.0
     ],
     [
      "anzac",
-     0.3
+     1.0
     ]
    ],
    "fight": [
@@ -943,7 +943,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1916",
      1.0
     ]
    ],
@@ -1092,7 +1092,7 @@
      180.0,
      0,
      0,
-     0.706,
+     0.7059,
      0.25
     ],
     [
@@ -1104,7 +1104,7 @@
      180.0,
      0,
      0,
-     0.706,
+     0.7059,
      0.25
     ],
     [
@@ -1436,14 +1436,14 @@
    "side": "a",
    "kind": "tank",
    "label": "First tanks",
-   "men": 49,
+   "men": 36,
    "led": "Douglas Haig, Ferdinand Foch",
    "about": "They moved at the speed of a walking man.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-ww1",
+     "mark-i",
      1.0
     ]
    ],
@@ -1548,7 +1548,7 @@
      100.0,
      0,
      0,
-     0.8346,
+     0.8484,
      0.25
     ],
     [
@@ -1560,7 +1560,7 @@
      100.0,
      0,
      0,
-     0.4487,
+     0.4946,
      0.25
     ],
     [
@@ -1572,7 +1572,7 @@
      100.0,
      0,
      0,
-     0.3568,
+     0.4487,
      0.05
     ],
     [
@@ -1584,7 +1584,136 @@
      100.0,
      0,
      0,
-     0.3568,
+     0.4487,
+     0.05
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "b_u",
+   "side": "a",
+   "kind": "tank",
+   "label": "Tanks that broke down",
+   "men": 13,
+   "led": "Douglas Haig, Ferdinand Foch",
+   "about": "Of 49 tanks only 36 went forward.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mark-i",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:00",
+     -150.0,
+     -1700.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -150.0,
+     -1700.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -150.0,
+     -1700.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     -150.0,
+     -1700.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -200.0,
+     420.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -200.0,
+     420.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -200.0,
+     420.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:30",
+     -200.0,
+     420.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:00",
+     -200.0,
+     420.0,
+     0.0,
+     700.0,
+     100.0,
+     0,
+     0,
+     1.0,
      0.05
     ]
    ],
@@ -1602,8 +1731,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "howitzer-heavy@#6f6845@brodie",
+     0.5
+    ],
+    [
+     "gun-1900@#6f6845@brodie",
+     0.5
     ]
    ],
    "fight": [
@@ -1828,8 +1961,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.7
+    ],
+    [
      "german-1914",
-     1.0
+     0.3
     ]
    ],
    "fight": [
@@ -1977,8 +2114,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.7
+    ],
+    [
      "german-1914",
-     1.0
+     0.3
     ]
    ],
    "fight": [
@@ -2227,8 +2368,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "german-1916",
+     0.7
+    ],
+    [
      "german-1914",
-     1.0
+     0.3
     ]
    ],
    "fight": [
@@ -2453,7 +2598,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "german-1914",
+     "german-1916",
      1.0
     ]
    ],
@@ -2669,8 +2814,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "gun-77",
+     0.7
+    ],
+    [
+     "howitzer-heavy@#6a705e@coal",
+     0.3
     ]
    ],
    "fight": [

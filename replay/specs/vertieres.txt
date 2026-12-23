@@ -30,7 +30,7 @@ unit h_v a foot 6000 french-line -900,-2300,10,700,150 Clervaux's men ::
 -800,-1400 | !-650,-1050 *0.96 | !-560,-700 *0.93 | !-450,-250 *0.9 | . | 100,1500
 unit h_d a foot 9000 french-line,militia 0,-3500,0,1200,200 Dessalines's main force :: Dessalines had been a slave himself.
 0,-2800 | . | . | 0,-2000 | . | 200,300
-unit h_k a gun 12 field-gun -500,-2400,0,300,30 Rebel guns :: 
+unit h_k a gun 12 field-cannon@#2b3a5c@bicorne -500,-2400,0,300,30 Rebel guns :: 
 -600,-1450 | !. | !. | !-300,-1000 | !. | .
 unit f_v b foot 700 french-line 0,190,180,220,120 Garrison of Vertières :: 
 . | . | !. *0.93 | !. *0.86 | !. *0.84 | 900,3200,20
@@ -42,6 +42,6 @@ unit f_r b foot 900 imperial-guard,french-line 500,1700,190,350,80 Rochambeau's 
 . | 100,700 | . | !400,350 *0.8 | 300,800 | 1200,3500,20
 unit f_o b foot 1600 french-line 900,2900,200,600,100 Garrison of the town :: Many were sick.
 . | . | . | . | . | .
-unit f_g b gun 14 field-gun 100,120,180,700,20 French guns :: 
+unit f_g b gun 14 field-cannon@#2b3a5c@bicorne 100,120,180,700,20 French guns :: 
 . | !. | !. | !. | *0.5 | *0.1
 doubt disputed French numbers :: The figures differ. The French had about 5,000 men in and around the town, of whom some 2,000 fought.

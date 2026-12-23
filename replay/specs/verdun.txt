@@ -37,19 +37,19 @@ unit f_7 a foot 299000 french-1914 3300,3300,190,1300,180 Troops on the west ban
 3300,2500 | 3400,2200 | !3600,2100 *0.7 | !*0.62 | !*0.55 | !3500,1700 *0.5
 unit f_m a foot 207000 french-1914 -1500,3900,190,900,220 Mangin's divisions :: With soldiers from Morocco and Senegal.
 - | - | -1500,2600 | !-1300,1000 *0.85 | !*0.7 | !-1500,-100 *0.55
-unit f_g a gun 60 field-gun 100,1500,180,3800,40 French guns :: 
+unit f_g a gun 60 gun-75 100,1500,180,3800,40 French guns :: 
 !. *0.8 | !. | !. | !. | !. | !100,900
-unit g_7 b foot 162000 german-1914 1300,-2700,0,1100,180 Seventh Reserve Corps :: 
+unit g_7 b foot 162000 german-1916:0.6,german-1914:0.4 1300,-2700,0,1100,180 Seventh Reserve Corps :: 
 !1200,-1300 *0.9 | !1400,-300 *0.8 | *0.74 | . | . | !1300,-1200 *0.6
-unit g_18 b foot 162000 german-1914 200,-2800,0,1000,180 Eighteenth Corps :: 
+unit g_18 b foot 162000 german-1916:0.6,german-1914:0.4 200,-2800,0,1000,180 Eighteenth Corps :: 
 !100,-1100 *0.88 | !50,0 *0.76 | !*0.68 | !-100,250 *0.6 | !-200,600 *0.5 | ~100,-900 *0.42
-unit g_3 b foot 162000 german-1914 -900,-2700,0,1000,180 Third Corps :: The men of Brandenburg who entered Douaumont.
+unit g_3 b foot 162000 german-1916:0.6,german-1914:0.4 -900,-2700,0,1000,180 Third Corps :: The men of Brandenburg who entered Douaumont.
 !-800,-1200 *0.9 | !-650,0 *0.78 | !*0.7 | !-1100,250 *0.6 | !-900,700 *0.48 | ~-900,-900 *0.4
-unit g_15 b foot 126000 german-1914 -2700,-2300,20,900,180 Eastern group :: 
+unit g_15 b foot 126000 german-1916:0.6,german-1914:0.4 -2700,-2300,20,900,180 Eastern group :: 
 . | !-2300,-500 *0.92 | !*0.85 | !-1700,50 *0.72 | !*0.62 | ~-1900,-900 *0.52
-unit g_w b foot 162000 german-1914 3900,-1700,0,1200,180 Western group :: 
+unit g_w b foot 162000 german-1916:0.6,german-1914:0.4 3900,-1700,0,1200,180 Western group :: 
 . | . | !3750,1500 *0.75 | !*0.68 | !*0.62 | *0.58
-unit g_g b gun 80 siege-gun 300,-3500,0,4200,50 German heavy guns :: 
+unit g_g b gun 80 howitzer-heavy@#6a705e@coal:0.6,gun-77:0.4 300,-3500,0,4200,50 German heavy guns :: 
 !. | !300,-2300 | !. | !. | !. *0.8 | !*0.7
 doubt disputed Falkenhayn's plan :: After the war the German commander wrote that he had only wanted to "bleed France white". Many historians think he invented this plan later, to explain why Verdun was not taken.
 doubt approximate Strength :: The bars count the men who passed through the battle in ten months, estimated from about 75 French and 50 German divisions. On a single day far fewer were there.

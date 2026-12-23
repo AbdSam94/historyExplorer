@@ -31,7 +31,7 @@ unit a_u a foot 1200 uruguayan 0,350,0,350,70 Uruguayans under Flores :: The pre
 . | !0,100 *0.8 | ~250,-750,180 *0.65 | . | . | .
 unit a_v a foot 2200 brazilian -400,150,0,450,70 Vanguard ::
 . | !-350,-50 *0.92 | ~-500,-750,180 *0.88 | !-700,-500,-20 *0.82 | . | .
-unit a_m a gun 28 field-gun 0,-420,0,850,20 Mallet's guns :: Emílio Mallet was born in France. Today he is the patron of the Brazilian artillery.
+unit a_m a gun 28 napoleon@#2f4168 0,-420,0,850,20 Mallet's guns :: Emílio Mallet was born in France. Today he is the patron of the Brazilian artillery.
 . | !. | !. *0.97 | !. | !. | .
 unit a_s a foot 5000 brazilian -950,-750,-10,700,120 Sampaio's division :: Antônio de Sampaio had joined as a common soldier. He died of his wounds.
 . | -950,-550 | !-1050,-350,-20 *0.93 | !-1150,-300,-40 *0.8 | !*0.78 | -1100,-100

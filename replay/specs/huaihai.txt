@@ -36,7 +36,7 @@ unit c_c2 a foot 60000 chinese-1950 -3700,-2600,90,900,200 Central army, souther
 -2500,-3000 | -1300,-3000 | !-100,-4000,0,900,180 *0.9 | !50,-3750 *0.78 | 700,-3900,170 | .
 unit c_p a foot 60000 militia 3800,5000,200,1500,400 Farmers with carts :: Here only a few of the millions.
 . | 4600,3900 | . | 1500,-300,215 @0-1 | -1800,1600,-60 @0-1 | .
-unit c_g a gun 60 field-gun 4000,4800,190,1500,60 Guns :: Many had been captured in earlier battles.
+unit c_g a gun 60 howitzer-105@#8a8a5c@cap 4000,4800,190,1500,60 Guns :: Many had been captured in earlier battles.
 4400,3900 | !4200,3100 | . | !-300,-2500,180 @0-1 | !-2600,1100,-160 | !.
 unit k_7 b foot 120000 chinese-1944 5000,2600,-90,900,250 Seventh Army, Huang Baitao :: 
 4700,2500 | !4150,2300,0,500,300 *0.05 | *0.03 | . | . | .
@@ -52,8 +52,8 @@ unit k_6 b foot 110000 chinese-1944 2500,-5300,0,1300,220 Sixth and Eighth Armie
 . | 2300,-4400 | !1900,-3900,-40 *0.95 | !*0.9 | ~2700,-5300,150 *0.88 | .
 unit k_3 b foot 60000 chinese-1944 3100,3200,20,900,180 Third Pacification Area :: Most of these men went over to the Communists.
 . | ~2900,4300,-10 *0.25 | *0.2 | - | - | -
-unit k_t b tank 150 tank-sand 1100,1800,60,500,120 Tanks :: Led by Chiang's younger son.
+unit k_t b tank 150 chaffee-nationalist 1100,1800,60,500,120 Tanks :: Led by Chiang's younger son.
 . | !2400,1950 *0.85 | 1500,1600 | . | !-3000,-200,90 *0.5 @0-1 | *0.05
-unit k_p b plane;bombs=700 150 plane 2600,-4800,-20,600,400 Air force :: It dropped food, and much of it fell on the wrong side.
+unit k_p b plane;bombs=700 150 mustang-china 2600,-4800,-20,600,400 Air force :: It dropped food, and much of it fell on the wrong side.
 - | !4000,2000,40 | !-100,-3000,-100 | !0,-3000 | !-2900,100 | ~2000,-5000,120
 doubt disputed The numbers :: Chinese historians on both sides count differently, for example whether men who changed sides belong to the losses.

@@ -10,9 +10,9 @@ city Mecca 21.423 39.826 Home of the Quraysh
 place water -180 -330 The well :: The Muslims held this one and filled in the others.
 place camp 150 -900 The shelter :: Muhammad led the battle from here. He is not shown as a figure in this replay.
 place hill 100 1500 Far dune :: The Quraysh came over it.
-duel 3 0.03-0.5 -110,85,0 :: a d_ha saracen;light Hamza lives :: b d_sh saracen Shayba ibn Rabia dies :: Hamza was Muhammad's uncle. Shayba was one of the leading men of Mecca.
-duel 3 0.03-0.6 20,85,0 :: a d_al saracen;light Ali lives :: b d_wa saracen Al-Walid ibn Utba dies :: Ali was Muhammad's young cousin. Al-Walid was the son of Utba.
-duel 3 0.03-0.9 150,85,0 :: a d_ub saracen;light Ubayda ibn al-Harith lives :: b d_ut saracen Utba ibn Rabia dies :: They wounded each other. Hamza and Ali then came to help. Ubayda died of the wound on the way home.
+duel 3 0.03-0.5 -110,85,0 :: a d_ha arab-foot;light Hamza lives :: b d_sh arab-foot Shayba ibn Rabia dies :: Hamza was Muhammad's uncle. Shayba was one of the leading men of Mecca.
+duel 3 0.03-0.6 20,85,0 :: a d_al arab-foot;light Ali lives :: b d_wa arab-foot Al-Walid ibn Utba dies :: Ali was Muhammad's young cousin. Al-Walid was the son of Utba.
+duel 3 0.03-0.9 150,85,0 :: a d_ub arab-foot;light Ubayda ibn al-Harith lives :: b d_ut arab-foot Utba ibn Rabia dies :: They wounded each other. Hamza and Ali then came to help. Ubayda died of the wound on the way home.
 play 3 34
 view 3 25,85,300,-50,17
 phase 120 01:00 The wells :: The Quraysh of Mecca have marched out to protect a rich caravan. It has already escaped, but they come on. The Muslims take the well nearest to them and stop up the rest. It has rained in the night. :: attested=The choice of the well and the rain.
@@ -21,16 +21,16 @@ phase 45 Three against three :: Three Meccan nobles come forward and call for eq
 phase 60 Arrows, then a charge :: The Muslims stay in line, as ordered, and shoot. The Meccans charge and cannot break them. :: attested=The arrows first and the charge after them.
 phase 60 The line goes forward :: On Muhammad's order the Muslims attack. Abu Jahl, the Meccan leader, is killed, and his men run for the hills. :: attested=The counterattack and the death of Abu Jahl.
 phase 90 Seventy and seventy :: By early afternoon it is over. About 70 Meccans are dead and 70 are prisoners. The Muslims have lost 14. A small community in Medina has become a power in Arabia. :: attested=The 14 and 70 dead and the 70 prisoners.
-unit m_r a foot 95 saracen 230,-420,0,150,24 Right :: Under Zubayr.
+unit m_r a foot 95 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 230,-420,0,150,24 Right :: Under Zubayr.
 230,-160 | . | . | !. *0.9642 | !220,330 *0.9553 | 200,800
-unit m_c a foot 125 saracen 20,-420,0,190,24 Centre :: Ansar of Medina and emigrants from Mecca, among them Ali and Hamza.
+unit m_c a foot 125 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 20,-420,0,190,24 Centre :: Ansar of Medina and emigrants from Mecca, among them Ali and Hamza.
 20,-160 | . | . | !. *0.9642 | !20,350 *0.9553 | 20,820
-unit m_l a foot 90 saracen -190,-420,0,150,24 Left :: Under Miqdad.
+unit m_l a foot 90 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -190,-420,0,150,24 Left :: Under Miqdad.
 -190,-160 | . | . | !. *0.9642 | !-180,330 *0.9553 | -160,800
-unit q_c b foot 517 saracen 20,1500,180,430,50 Quraysh :: Merchants and nobles of Mecca with their men.
+unit q_c b foot 517 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 20,1500,180,430,50 Quraysh :: Merchants and nobles of Mecca with their men.
 20,900 | 20,330 | . | !20,-110 *0.9748 | !~40,900,0 *0.9243 | ~150,2300,10
 unit q_l b foot 330 levy -330,1600,180,270,50 Allied clans :: Some had wanted to turn back once the caravan was safe.
 -300,1000 | -290,380 | . | !-230,-90 *0.9748 | !~-300,1000,0 *0.9327 | ~-250,2400
-unit q_h b horse 100 saracen-rider 420,1600,180,220,50 Horsemen :: Of little use in the deep sand.
+unit q_h b horse 100 arab-rider:0.75,arab-mail-rider:0.25 420,1600,180,220,50 Horsemen :: Of little use in the deep sand.
 390,1000 | 380,420 | . | !330,-60 *0.9663 | !~420,1300,0 *0.9159 | ~500,2700
 source Sunan Abi Dawud, hadith 2665 :: The other account of who fought whom in the duels :: https://sunnah.com/abudawud:2665

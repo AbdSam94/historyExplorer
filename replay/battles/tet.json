@@ -877,7 +877,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "arvn",
      1.0
     ]
    ],
@@ -992,7 +992,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "arvn",
      1.0
     ]
    ],
@@ -1107,7 +1107,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "arvn",
      1.0
     ]
    ],
@@ -1227,7 +1227,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "patton",
      1.0
     ]
    ],
@@ -1361,12 +1361,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "jet",
-     1.0
+     "phantom",
+     0.35
     ],
     [
-     "plane",
-     1.0
+     "skyraider",
+     0.2
+    ],
+    [
+     "huey",
+     0.45
     ]
    ],
    "fight": [

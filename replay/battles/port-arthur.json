@@ -1345,8 +1345,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "howitzer-heavy@#3a3f52",
+     0.6
+    ],
+    [
+     "gun-1900@#3a3f52",
+     0.4
     ]
    ],
    "fight": [
@@ -1499,7 +1503,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "howitzer",
+     "howitzer-11-inch@#3a3f52",
      1.0
     ]
    ],
@@ -2244,8 +2248,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "gun-1900",
+     0.7
+    ],
+    [
+     "maxim",
+     0.3
     ]
    ],
    "fight": [

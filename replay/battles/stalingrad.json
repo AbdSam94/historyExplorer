@@ -1024,8 +1024,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet",
-     1.0
+     "soviet-winter",
+     0.6
+    ],
+    [
+     "soviet-snow",
+     0.4
     ]
    ],
    "fight": [
@@ -1250,8 +1254,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet",
-     1.0
+     "soviet-winter",
+     0.6
+    ],
+    [
+     "soviet-snow",
+     0.4
     ]
    ],
    "fight": [
@@ -1419,8 +1427,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet",
-     1.0
+     "soviet-winter",
+     0.6
+    ],
+    [
+     "soviet-snow",
+     0.4
     ]
    ],
    "fight": [
@@ -1588,7 +1600,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34",
      1.0
     ]
    ],
@@ -1757,8 +1769,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "gun-122",
+     0.6
+    ],
+    [
+     "katyusha",
+     0.4
     ]
    ],
    "fight": [
@@ -2399,8 +2415,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iii",
+     0.6
+    ],
+    [
+     "panzer-iv",
+     0.4
     ]
    ],
    "fight": [
@@ -2603,8 +2623,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
-     1.0
+     "he-111",
+     0.5
+    ],
+    [
+     "ju-88",
+     0.5
     ]
    ],
    "fight": [
@@ -2789,7 +2813,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane",
+     "stuka",
      1.0
     ]
    ],
@@ -2975,7 +2999,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
+     "ju-52",
      1.0
     ]
    ],
@@ -3177,7 +3201,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "german-1944",
+     "romanian-winter",
      1.0
     ]
    ],
@@ -3311,7 +3335,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "german-1944",
+     "romanian-winter",
      1.0
     ]
    ],
@@ -3457,8 +3481,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iv",
+     0.6
+    ],
+    [
+     "panzer-iii",
+     0.4
     ]
    ],
    "fight": [

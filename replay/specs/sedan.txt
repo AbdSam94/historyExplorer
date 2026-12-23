@@ -40,11 +40,11 @@ unit g_c a horse 12000 hussar,cuirassier -3400,-1900,0,600,150 German cavalry ::
 -3000,-700 | -2800,1100,20 | -1100,2400,110 | . | . | .
 unit g_w a foot 8000 prussian-1870 -2200,-2700,20,700,150 Württembergers and reserves :: 
 -1800,-1800 | . | . | . | . | .
-unit g_g1 a gun 40 field-gun -600,-1900,20,1500,30 Guns on the south bank :: 
+unit g_g1 a gun 40 rifled-gun@#26324f@spike -600,-1900,20,1500,30 Guns on the south bank :: 
 !. | !. | !. | !. | !. | .
-unit g_g2 a gun 40 field-gun 2700,-1500,-60,1500,30 Guns in the east :: 
+unit g_g2 a gun 40 rifled-gun@#26324f@spike 2700,-1500,-60,1500,30 Guns in the east :: 
 2300,-1100 | !1900,-500,-80 | !1700,300,-90 | !. | !. | .
-unit g_g3 a gun 40 field-gun -3000,-1500,0,600,40 Guns in the west :: 
+unit g_g3 a gun 40 rifled-gun@#26324f@spike -3000,-1500,0,600,40 Guns in the west :: 
 . | -2200,900,60 | !-1500,1650,120,1300,30 | !. | !. | .
 unit f_12 b foot 38000 french-1870 800,-1450,150,900,200 Lebrun's corps :: With the marines, called the Blue Division.
 !950,-1650 *0.95 | !850,-1450 *0.9 | !650,-1150 *0.86 | . | !350,-700 *0.8 | -100,-350,190,700,350 *0.02
@@ -56,7 +56,7 @@ unit f_5 b foot 15000 french-1870 0,-150,0,700,200 Wimpffen's corps ::
 . | . | !200,400 *0.95 | . | !450,-750,150 *0.82 | -100,-400,190 *0.02
 unit f_ca b horse 2500 hussar,cuirassier 150,1000,-20,500,120 Margueritte's cavalry :: 
 . | . | . | !-750,650,-60 *0.45 @0.05-0.5 | ~-100,300,120 *0.42 | *0.02
-unit f_g b gun 45 field-gun 200,300,0,1400,30 French guns :: 
+unit f_g b gun 45 napoleon@#26324f 200,300,0,1400,30 French guns :: 
 . | !. | !. *0.8 | !*0.65 | *0.5 | *0.02
 view 3 0,0,4300,-20,30
 view 6 -200,-300,2600,10,28

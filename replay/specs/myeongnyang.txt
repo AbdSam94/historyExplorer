@@ -15,15 +15,15 @@ phase 75 Alone :: The current runs against Yi. His captains hang back in fear. F
 phase 60 The others come :: An Wi's ship comes up first, then Kim Ŭngham's, then the rest. The body of the Japanese commander Kurushima Michifusa is pulled from the water. :: attested=The order in which the ships joined, and Kurushima's death.
 phase 75 The tide turns :: The current changes direction and pushes the crowded Japanese ships into one another. The Koreans row in with cannon and rams. :: attested=The turning tide and the collisions. ; disputed=Iron chains across the strait, which Yi's diary does not mention.
 phase 60 Nobody expected this :: About 31 ships are smashed, and Japan's fleet turns back. Not one Korean ship is lost. :: attested=The 31 ships and the Korean fleet without a loss.
-unit k_f a ship 1 junk 80,-450,0,40,30 Yi Sun-sin's flagship :: A heavy two-decked warship with cannon.
+unit k_f a ship 1 panokseon 80,-450,0,40,30 Yi Sun-sin's flagship :: A heavy two-decked warship with cannon.
 80,-200 | !100,-60 | !100,-20 | !120,120 | 120,300
-unit k_2 a ship 2 junk 80,-800,0,150,40 An Wi and Kim Ŭngham :: The first captains to come forward.
+unit k_2 a ship 2 panokseon 80,-800,0,150,40 An Wi and Kim Ŭngham :: The first captains to come forward.
 80,-650 | 80,-560 | !80,-110,0,180,40 | !120,60 | 120,230
-unit k_r a ship 10 junk 0,-1050,0,360,80 The other ships :: They kept their distance in the first hours.
+unit k_r a ship 10 panokseon 0,-1050,0,360,80 The other ships :: They kept their distance in the first hours.
 50,-850 | 60,-800 | !60,-230,0,300,60 @0.3-1 | !100,-60 | 120,120
-unit j_v b ship 31 junk 150,900,180,240,320 Kurushima's vanguard :: The first ships into the narrows.
+unit j_v b ship 31 sekibune 150,900,180,240,320 Kurushima's vanguard :: The first ships into the narrows.
 150,380 | !120,70 *0.94 | !120,110 *0.75 | !150,350,180,240,350 *0.1 | *0.03
-unit j_m b ship 60 junk 170,1500,180,250,650 Tōdō Takatora's ships :: Only a few at a time could reach the front.
+unit j_m b ship 60 sekibune:0.8,atakebune:0.2 170,1500,180,250,650 Tōdō Takatora's ships :: Only a few at a time could reach the front.
 150,780 | 150,480 | 150,520 | !150,800 *0.99 | 150,1300,0
-unit j_r b ship 42 junk 200,2450,180,500,300 Rear squadrons :: Under Katō Yoshiaki, Wakizaka Yasuharu and others.
+unit j_r b ship 42 sekibune:0.8,atakebune:0.2 200,2450,180,500,300 Rear squadrons :: Under Katō Yoshiaki, Wakizaka Yasuharu and others.
 170,1700,180,250,500 | 150,1250 | . | 170,1650 | 300,2700,0,700,300

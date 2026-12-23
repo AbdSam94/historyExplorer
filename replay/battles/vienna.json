@@ -319,12 +319,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "musketeer-1600",
-     1.0
+     "imperial-1683",
+     0.55
     ],
     [
-     "pikeman-tercio",
-     1.0
+     "saxon-1683",
+     0.45
     ]
    ],
    "fight": [
@@ -592,11 +592,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "musketeer-1600",
-     1.0
-    ],
-    [
-     "pikeman-tercio",
+     "bavarian-1683",
      1.0
     ]
    ],
@@ -1090,7 +1086,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "musketeer-1600",
+     "polish-foot-1683",
      1.0
     ]
    ],
@@ -1842,7 +1838,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "musketeer-1600",
+     "imperial-1683",
      1.0
     ]
    ],
@@ -2001,7 +1997,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cannon",
+     "culverin@#8a7a62@slouch",
      1.0
     ]
    ],
@@ -3584,17 +3580,10 @@
  "sky": [
   {
    "at": "05:00",
-   "weather": "haze",
-   "ground": "dry",
-   "sure": "assumed",
-   "note": "Morning haze on the hills is assumed."
-  },
-  {
-   "at": "08:00",
    "weather": "clear",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "Clear September weather is assumed."
+   "sure": "attested",
+   "note": "A sunny, clear and warm day."
   }
  ],
  "month": 9

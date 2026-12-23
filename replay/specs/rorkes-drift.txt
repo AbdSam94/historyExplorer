@@ -29,11 +29,11 @@ view 3 -200,80,800,-40,22
 view 4 250,0,800,40,24
 view 5 200,0,750,-140,22
 view 6 100,-100,1700,110,24
-phase 90 06:00 22 January 1879: bags and boxes :: At noon a Zulu army destroys the British camp at Isandlwana, 10 km away. Riders bring the news to the small post at Rorke's Drift. Lieutenants Chard and Bromhead decide to stay. Their men build walls from bags of maize and biscuit boxes. :: attested=The news, the decision and the walls.
-phase 90 About 150 men are left :: At half past four the Zulus come round the hill, 3,000 to 4,000 men under Prince Dabulamanzi. About 100 African riders and a company of African soldiers leave when they see them. Only some 150 men stay behind the walls. :: attested=The hour, the men who left and the numbers.
-phase 120 The burning hospital :: The Zulus grab at the rifles over the wall and stab with their short spears. At six Chard gives up half the yard. The hospital roof burns. Inside, a few soldiers cut holes from room to room and pull the patients out. Nine of eleven reach the yard. :: attested=The retreat behind the boxes, the fire and the rescue. ; approximate=The hour of the fire.
-phase 90 The kraal :: In the dark the attacks grow stronger. By ten o'clock the stone cattle pen is lost too. The defenders hold only the storehouse and a small round wall of bags beside it. :: attested=The loss of the pen and the last wall.
-phase 90 Nine hundred bullets :: The attacks go on until two in the morning, and the shooting until four. Almost every man is hurt. Of 20,000 spare cartridges 900 are left. The Zulus have marched for days and have hardly eaten. :: attested=The hours, the 900 cartridges and the hungry attackers.
+phase 60 15:30 22 January 1879: bags and boxes :: At noon a Zulu army destroys the British camp at Isandlwana, 10 km away. Riders bring the news to the small post at Rorke's Drift. Lieutenants Chard and Bromhead decide to stay. Their men build walls from bags of maize and biscuit boxes. :: attested=The news, the decision and the walls.
+phase 60 Half past four: about 150 men are left :: At half past four the Zulus come round the hill, 3,000 to 4,000 men under Prince Dabulamanzi. About 100 African riders and a company of African soldiers leave when they see them. Only some 150 men stay behind the walls. :: attested=The hour, the men who left and the numbers.
+phase 120 Six o'clock: the burning hospital :: The Zulus grab at the rifles over the wall and stab with their short spears. At six Chard gives up half the yard. The hospital roof burns. Inside, a few soldiers cut holes from room to room and pull the patients out. Nine of eleven reach the yard. :: attested=The retreat behind the boxes, the fire and the rescue. ; approximate=The hour of the fire.
+phase 100 Ten at night: the kraal :: In the dark the attacks grow stronger. By ten o'clock the stone cattle pen is lost too. The defenders hold only the storehouse and a small round wall of bags beside it. :: attested=The loss of the pen and the last wall.
+phase 100 Until four in the morning: nine hundred bullets :: The attacks go on until two in the morning, and the shooting until four. Almost every man is hurt. Of 20,000 spare cartridges 900 are left. The Zulus have marched for days and have hardly eaten. :: attested=The hours, the 900 cartridges and the hungry attackers.
 phase 60 The morning after :: The Zulus come once more, look, and go home. An hour later British troops arrive. Seventeen defenders are dead. The British count 351 dead Zulus and then kill many of the wounded. Eleven defenders get the Victoria Cross. :: attested=The numbers, the killing of wounded men and the eleven medals. ; disputed=All Zulu dead: estimates go from 351 to more than 800.
 unit g_n a foot 70 british-colonial -90,60,0,420,14 North wall :: Men of B Company, 24th Regiment, under Gonville Bromhead.
 . | !*0.97 | !190,60,0,230,14 *0.9 @0.45-0.7 | !*0.88 | !*0.87 | .
@@ -47,8 +47,10 @@ unit g_c a foot 250 natal-native 390,20,0,110,90 Stevenson's African company :: 
 . | ~-2000,1300,-60 @0-0.9 | - | - | - | -
 unit g_r a horse 100 boer:.3,natal-carbine-rider:.7 700,-300,150,160,50 Natal Native Horse :: African riders who had already fought at Isandlwana that day. Not counted in the 150.
 1000,-1500 | ~-1700,1500,-50 @0-1 | - | - | - | -
-unit g_v a horse 200 lancer-khaki,boer:.5 2400,1900,-120,250,60 Relief :: The first men of Lord Chelmsford's column. Not counted in the 150.
+unit g_v a horse 200 mounted-infantry-1879,boer:.3 2400,1900,-120,250,60 Relief, mounted men :: Riders with rifles, the first men of Lord Chelmsford's column. Not counted in the 150.
 - | - | - | - | - | 700,500 @0.3-1
+unit g_w a foot 400 british-colonial 2700,2300,-120,300,80 Relief, foot soldiers :: The red-coated foot of the same column. Not counted in the 150.
+- | - | - | - | - | 1000,700 @0.3-1
 unit z_i b foot 600 zulu 1000,-3500,-10,350,120 iNdluyengwe :: Young unmarried men. They attacked first, from the south.
 700,-2300 | !-20,-230,0,380,70 *0.88 @0-0.7 | !-420,-60,60,240,90 *0.75 | !-150,-150,40 *0.7 | !20,-150,20 *0.66 | ~800,-2600,170 *0.65 @0-1
 unit z_u b foot 1100 zulu-veteran 1300,-3900,-10,450,150 uThulwana :: Married men of 30 to 45 years.

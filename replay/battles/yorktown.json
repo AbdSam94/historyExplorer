@@ -1758,8 +1758,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "field-cannon@#2b3a5c@tricorne",
+     0.8
+    ],
+    [
+     "siege-mortar@#2b3a5c@tricorne",
+     0.2
     ]
    ],
    "fight": [
@@ -2719,7 +2723,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#2b3a5c@tricorne",
      1.0
     ]
    ],

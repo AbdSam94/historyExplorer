@@ -11,6 +11,7 @@ city Eretria 38.398 23.790 Burned by the Persians a few days earlier
 place hill 0 0 Burial mound :: The Soros, about 9 m high, raised over the 192 Athenian dead.
 place camp -650 -900 Athenian camp :: On a spur of Mount Agrieliki, by a shrine of Heracles. Position approximate.
 place water -150 3300 Great marsh :: Drained today. Many Persians died in it.
+marsh -900,2700 -300,2550 300,2650 550,3000 500,3600 100,4200 -600,4100 -950,3500
 phase 120 05:30 Five days of waiting :: The Persians have landed 25,000 men on the beach. About 10,000 Athenians and 1,000 Plataeans block the roads out. Sparta will not march until its festival ends. Miltiades persuades the other generals to fight now. :: attested=The wait and the debate among the generals (Herodotus). ; disputed=Why they fought that day. One theory is that the Persian cavalry had left.
 phase 40 The long line :: To match the Persian front, the Greeks thin their centre to four ranks and keep eight on the wings. The gap between the armies is about 1,500 m. :: attested=A weak centre and strong wings. The distance is the eight stadia of Herodotus.
 phase 20 The charge :: The hoplites advance at a walk, then run the last 200 m or so to get through the arrows. The Persians think they are mad. :: attested=The Greeks charged at a run (Herodotus). ; approximate=Running only the last stretch is a modern view.

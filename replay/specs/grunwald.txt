@@ -40,5 +40,5 @@ unit t_u b horse 3500 knight 200,1500,180,700,120 Ulrich von Jungingen's reserve
 . | . | . | 700,900,200 | !450,-20,230 *0.8335 | !*0.4671
 unit t_f b foot 5000 crossbow,swordsman 0,1000,180,1700,110 Foot soldiers and crossbowmen :: Farmers and townsmen of Prussia.
 . | . *0.98 | 0,1150 *0.9467 | . *0.9201 | . *0.8801 | !~-250,1900,0 *0.6669
-unit t_g b gun 60 bombard 400,680,180,1200,30 Guns :: They fired two shots. The number is a guess.
+unit t_g b gun 60 great-gun@#e8e4d8@kettle 400,680,180,1200,30 Guns :: They fired two shots. The number is a guess.
 . | !. | . | . | . | .

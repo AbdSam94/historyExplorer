@@ -1441,8 +1441,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
-     1.0
+     "t-55",
+     0.6
+    ],
+    [
+     "t-62",
+     0.4
     ]
    ],
    "fight": [
@@ -1669,8 +1673,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
-     1.0
+     "t-55",
+     0.6
+    ],
+    [
+     "t-62",
+     0.4
     ]
    ],
    "fight": [
@@ -1868,7 +1876,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
+     "gun-122@#a8935f",
      1.0
     ]
    ],
@@ -1998,8 +2006,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "jet",
-     1.0
+     "mig-21",
+     0.5
+    ],
+    [
+     "mig-17",
+     0.25
+    ],
+    [
+     "su-7",
+     0.25
     ]
    ],
    "fight": [
@@ -2413,7 +2429,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
+     "patton-sand",
      1.0
     ]
    ],
@@ -2629,8 +2645,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
-     1.0
+     "centurion",
+     0.7
+    ],
+    [
+     "patton-sand",
+     0.3
     ]
    ],
    "fight": [
@@ -2812,8 +2832,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-sand",
-     1.0
+     "patton-sand",
+     0.7
+    ],
+    [
+     "super-sherman",
+     0.3
     ]
    ],
    "fight": [
@@ -3235,8 +3259,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "jet",
-     1.0
+     "phantom-israel",
+     0.4
+    ],
+    [
+     "skyhawk",
+     0.4
+    ],
+    [
+     "mirage",
+     0.2
     ]
    ],
    "fight": [

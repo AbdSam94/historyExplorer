@@ -117,7 +117,7 @@
     "2,403 killed, 1,178 wounded, 4 battleships sunk"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 353 and 297. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 353 and 298. Men who drop out include the wounded and captured, not only the dead."
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -159,9 +159,9 @@
     ]
    ],
    "camera": {
-    "r": -422,
-    "f": 1168,
-    "dist": 2241,
+    "r": -417,
+    "f": 1132,
+    "dist": 2180,
     "turn": -35,
     "tilt": 24
    }
@@ -203,9 +203,9 @@
     ]
    ],
    "camera": {
-    "r": -480,
-    "f": 1059,
-    "dist": 1324,
+    "r": -476,
+    "f": 1042,
+    "dist": 1318,
     "turn": -55,
     "tilt": 20
    }
@@ -223,9 +223,9 @@
     ]
    ],
    "camera": {
-    "r": -417,
-    "f": 1291,
-    "dist": 1238,
+    "r": -412,
+    "f": 1248,
+    "dist": 1231,
     "turn": 40,
     "tilt": 23
    }
@@ -300,7 +300,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
+     "kate",
      1.0
     ]
    ],
@@ -477,7 +477,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
+     "kate",
      1.0
     ]
    ],
@@ -697,7 +697,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane",
+     "val",
      1.0
     ]
    ],
@@ -910,7 +910,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
+     "zero",
      1.0
     ]
    ],
@@ -1123,8 +1123,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-pale",
-     1.0
+     "val",
+     0.48
+    ],
+    [
+     "kate",
+     0.31
+    ],
+    [
+     "zero",
+     0.21
     ]
    ],
    "fight": [
@@ -1386,7 +1394,7 @@
      620.0,
      0,
      0,
-     0.6558,
+     0.6585,
      0.25
     ],
     [
@@ -1537,7 +1545,7 @@
      60.0,
      0,
      0,
-     0.9484,
+     0.9488,
      0.25
     ],
     [
@@ -1549,7 +1557,7 @@
      60.0,
      0,
      0,
-     0.8279,
+     0.8293,
      0.25
     ],
     [
@@ -1561,7 +1569,7 @@
      60.0,
      0,
      0,
-     0.8279,
+     0.8293,
      0.05
     ],
     [
@@ -1573,7 +1581,122 @@
      60.0,
      0,
      0,
-     0.8279,
+     0.8293,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_p",
+   "side": "b",
+   "kind": "ship",
+   "label": "Pennsylvania",
+   "men": 1,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "She lay in dry dock, with two destroyers that burned in front of her.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "battleship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:16",
+     "08:39",
+     "front"
+    ],
+    [
+     "08:41",
+     "09:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:40",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:20",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.9146,
+     0.25
+    ],
+    [
+     "10:00",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.9146,
+     0.05
+    ],
+    [
+     "10:30",
+     -310.0,
+     350.0,
+     0.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.9146,
      0.05
     ]
    ]
@@ -1652,7 +1775,7 @@
      500.0,
      0,
      0,
-     0.9139,
+     0.9146,
      0.25
     ],
     [
@@ -1664,7 +1787,7 @@
      500.0,
      0,
      0,
-     0.8795,
+     0.8805,
      0.25
     ],
     [
@@ -1676,7 +1799,7 @@
      500.0,
      0,
      0,
-     0.8795,
+     0.8805,
      0.05
     ],
     [
@@ -1688,7 +1811,7 @@
      500.0,
      0,
      0,
-     0.8795,
+     0.8805,
      0.05
     ]
    ]
@@ -1705,7 +1828,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
+     "p-40",
      1.0
     ]
    ],
@@ -1760,7 +1883,7 @@
      300.0,
      0,
      0,
-     0.4837,
+     0.4878,
      0.25
     ],
     [
@@ -1826,7 +1949,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "flak-88@#6b6547",
      1.0
     ]
    ],

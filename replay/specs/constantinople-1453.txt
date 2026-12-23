@@ -49,7 +49,7 @@ unit o_rum a foot 16000 azap -850,-250,0,700,130 European army :: Karadja Pasha'
 . | !-830,-80 *.98 | . | !-850,90,0,560,120 *.92 | !. *.88 | -560,850,15,200,450 @0.3-0.95 | .
 unit o_zag a foot 7000 azap -2100,900,75,400,120 Zagan Pasha's men :: Posted across the Golden Horn.
 . | . | -1950,1200 | . | . | . | .
-unit o_gun a gun 70 bombard -60,-420,0,1100,20 Ottoman guns :: About 70 cannon, among them Orban's great bombard.
+unit o_gun a gun 70 great-gun@#a8493a@turban@#a8754f:0.5,culverin@#a8493a@turban@#a8754f:0.5 -60,-420,0,1100,20 Ottoman guns :: About 70 cannon, among them Orban's great bombard.
 . | !. | !. | !. | !. | . | .
 unit o_flt a ship 100 galley -1250,2750,200,500,250 Ottoman fleet :: Galleys and smaller boats in the Bosporus.
 . | !-800,2330,215,300,250 *.97 | -1250,2750,200,500,250 | . | . | -850,2500,200,400,250 | .

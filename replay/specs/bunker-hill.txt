@@ -37,7 +37,7 @@ unit k_m a foot 650 redcoat-1700 -300,-1950,0,300,80 Marines and 47th :: Major P
 -450,-1050 | . | !-330,-300,10 *0.95 | !-280,-200 *0.8 | !-180,30,20 *0.65 | -200,700,0
 unit k_r a foot 400 redcoat-1700 300,-3400,0,300,80 Reserves with Clinton :: He crossed over when he saw that things went badly.
 - | - | - | 200,-1700 | !-200,-250 | 100,700
-unit k_a a gun 12 field-gun 300,-2000,0,400,20 British guns :: Some of them had been sent the wrong size of shot.
+unit k_a a gun 12 field-cannon@#2b3a5c@tricorne 300,-2000,0,400,20 British guns :: Some of them had been sent the wrong size of shot.
 250,-1300 | !. | !. | !500,-600 | !600,-150 | .
 unit k_s a ship;wet 5 frigate -1900,-1500,20,500,150 Warships :: They fired at the hill and at Charlestown.
 !. | !. | !. | !. | !. | .

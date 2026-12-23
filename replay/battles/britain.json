@@ -301,8 +301,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "hurricane",
+     0.6
+    ],
+    [
+     "spitfire",
+     0.4
     ]
    ],
    "fight": [
@@ -576,8 +580,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "hurricane",
+     0.6
+    ],
+    [
+     "spitfire",
+     0.4
     ]
    ],
    "fight": [
@@ -793,8 +801,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "hurricane",
+     0.6
+    ],
+    [
+     "spitfire",
+     0.4
     ]
    ],
    "fight": [
@@ -1034,8 +1046,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane-blue",
-     1.0
+     "hurricane",
+     0.6
+    ],
+    [
+     "spitfire",
+     0.4
     ]
    ],
    "fight": [
@@ -1241,8 +1257,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
-     1.0
+     "he-111",
+     0.5
+    ],
+    [
+     "ju-88",
+     0.5
     ]
    ],
    "fight": [
@@ -1532,7 +1552,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane",
+     "bf-109",
      1.0
     ]
    ],
@@ -1819,8 +1839,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "bomber",
-     1.0
+     "he-111",
+     0.5
+    ],
+    [
+     "ju-88",
+     0.5
     ]
    ],
    "fight": [
@@ -2105,7 +2129,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plane",
+     "stuka",
      1.0
     ]
    ],

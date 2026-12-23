@@ -44,13 +44,13 @@ unit u_4 a foot 21000 marine-1945 -900,-3300,0,1100,240 4th Marine Division :: U
 - | !-900,-700,20 *0.88 @0-0.7 | !200,-350,40 *0.82 | !1250,-450,60,900,220 *0.68 @0-0.6 | !2000,-500,70 *0.62 | 2200,-600
 unit u_3 a foot 17000 marine-1945 -1700,-4300,0,900,220 3rd Marine Division :: Graves Erskine's men came as the reserve and took the middle.
 - | - | -1500,-600,20 @0-0.8 | !700,250,50,800,200 *0.88 @0-0.6 | !1900,900,45 *0.77 @0-0.7 | !2050,1350,0 *0.74
-unit u_t a tank 150 tank -1700,-3500,0,900,150 Sherman tanks :: Eight of them had flamethrowers instead of a gun.
+unit u_t a tank 150 sherman-late -1700,-3500,0,900,150 Sherman tanks :: Eight of them had flamethrowers instead of a gun.
 - | !-1600,-700,20 *0.85 @0.2-0.8 | -900,-250,45 *0.8 | !700,150,45 *0.65 | !1500,700,45 *0.55 | 1700,1300
 unit u_l a ship 60 steam -1700,-3700,0,2300,500 Landing ships ::
 -1700,-2500 | -1700,-2100 | -1700,-3000 | . | . | .
 unit u_n a ship 40 battleship -1500,-4700,90,500,3800 Fleet :: More than 500 ships in all. Only the nearest are drawn.
 !. | !. | !. | !. | . | .
-unit u_p a plane;bombs=700 60 plane-blue -2600,-5000,45,900,300 Navy and Marine aircraft :: From aircraft carriers.
+unit u_p a plane;bombs=700 60 corsair:0.5,hellcat:0.5 -2600,-5000,45,900,300 Navy and Marine aircraft :: From aircraft carriers.
 !-300,0 | !1200,300 | !-3500,-300,-90 | !1500,300,45 | !2100,1200 | 2600,2000
 unit j_s b foot 1900 japanese-1944 -4250,-200,90,350,250 Suribachi :: The tunnel to the rest of the island was never finished.
 . | !*0.8 | !*0.1 | *0.05 | - | -
@@ -64,9 +64,9 @@ unit j_w b foot 3300 japanese-1944 1100,1500,200,700,350 Hill 362 ::
 . | . | . | !*0.7 | !*0.25 | *0.05
 unit j_k b foot 3400 japanese-1944 1950,1950,200,600,300 Kuribayashi :: Tadamichi Kuribayashi led the defence to the end.
 . | . | . | . | !*0.8 | !1950,1950 *0.12
-unit j_t b tank 23 tank-grey 1700,600,210,700,150 Tanks of Takeichi Nishi :: Dug in as guns. Takeichi Nishi commanded them.
+unit j_t b tank 23 chi-ha 1700,600,210,700,150 Tanks of Takeichi Nishi :: Dug in as guns. Takeichi Nishi commanded them.
 . | . | . | !*0.5 | !*0.1 | -
-unit j_g b gun 120 howitzer 1100,300,200,1700,400 Guns and mortars :: Hidden behind steel doors and in caves.
+unit j_g b gun 120 howitzer-105@#8a7a4c:0.5,mortar@#8a7a4c:0.5 1100,300,200,1700,400 Guns and mortars :: Hidden behind steel doors and in caves.
 . | !. | !*0.85 | !*0.5 | !*0.15 | *0.03
 doubt approximate Who is counted :: The table counts 110,000 Americans of all services. The replay shows the men of the three Marine divisions who landed, about 60,000. The loss count holds dead and wounded together.
 doubt approximate The last Japanese :: Perhaps 3,000 men still hid in caves when the battle was declared over. Many died there or were captured later.

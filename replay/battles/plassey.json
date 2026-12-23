@@ -851,7 +851,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#2b3a5c@tricorne",
      1.0
     ]
    ],
@@ -1007,7 +1007,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#e8dcc0@turban@#8f6242",
      1.0
     ]
    ],
@@ -1146,7 +1146,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "field-cannon@#d8d4c6@tricorne",
      1.0
     ]
    ],

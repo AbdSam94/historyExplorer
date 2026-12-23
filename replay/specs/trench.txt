@@ -17,7 +17,7 @@ place opencamp -250 -120 Muslim camp :: Muhammad led the defence from here. He i
 place opencamp;size=420 -950 2150 Camp of the Quraysh :: Position approximate.
 place opencamp;size=420 1000 2350 Camp of the Ghatafan :: Position approximate.
 place town;size=500;style=desert;landmark=null 200 -1750 Medina :: The town was a group of villages between palm gardens.
-duel 4 0.32-0.9 80,265,0 :: a d_al saracen;light Ali lives :: b d_am saracen Amr ibn Abd al-Wudd dies :: Amr was an old and famous fighter. He called for a duel, and Ali met him.
+duel 4 0.32-0.9 80,265,0 :: a d_al arab-foot;light Ali lives :: b d_am arab-foot Amr ibn Abd al-Wudd dies :: Amr was an old and famous fighter. He called for a duel, and Ali met him.
 play 4 30
 view 4 80,265,240,-60,16
 phase 90 06:00 Six days of digging :: The Quraysh of Mecca have brought many tribes together against Medina. Salman the Persian advises Muhammad to dig a trench. All who can work dig on the open side of the town for six days. The harvest is brought in early. :: attested=The trench, the six days and Salman's advice, in the early Muslim accounts.
@@ -26,25 +26,25 @@ phase 120 Arrows and insults :: Day after day the two sides shoot and shout at e
 phase 45 A few riders jump across :: At a narrow place near Mount Sal' the famous fighter Amr ibn Abd al-Wudd gets over with a few riders. Ali meets him alone and kills him. The others flee back across. :: attested=The crossing and the duel of Ali and Amr. ; disputed=How the duel went. The accounts differ.
 phase 105 Doubt in both camps :: The Banu Qurayza, a Jewish tribe in the south of the town, talk with the attackers. Men are sent back to guard the houses. A secret Muslim named Nuaym goes from camp to camp and makes the allies suspect each other. :: attested=The guard in the town and the trick of Nuaym, in the early Muslim accounts. ; disputed=What the Banu Qurayza had agreed to.
 phase 90 Wind in the night :: It is cold and wet, food runs out, and a strong wind blows over tents and fires. In the night the attackers go home. The Banu Qurayza are then besieged. By the early Muslim accounts they give up, their men are killed, and the women and children are made slaves. :: attested=The retreat in bad weather. ; disputed=The number of the Qurayza who were killed. Some modern writers doubt the whole account.
-unit m_c a foot 899 saracen -80,250,0,560,120 Centre :: Men of Medina and emigrants from Mecca, among them Ali.
+unit m_c a foot 899 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -80,250,0,560,120 Centre :: Men of Medina and emigrants from Mecca, among them Ali.
 . | 0,240,0,620,60 | !. *0.998 | 30,190,0,560,70 *0.996 @0-0.3 | 0,220,0,620,60 | .
-unit m_e a foot 850 saracen 850,300,0,560,120 East side :: Every ten men had dug a piece of the trench.
+unit m_e a foot 850 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 850,300,0,560,120 East side :: Every ten men had dug a piece of the trench.
 . | 880,330,10,640,60 | !. | . | . | .
-unit m_w a foot 750 saracen -950,-70,335,560,120 West side :: They watched the ground near the lava fields.
+unit m_w a foot 750 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -950,-70,335,560,120 West side :: They watched the ground near the lava fields.
 . | -960,-60,335,620,60 | !. | . | . | .
 unit m_a a light 200 archer 380,300,0,320,50 Archers :: Both sides mostly fought with bows.
 . | 400,330,0,400,40 | !. *0.99 | !. | . | .
-unit m_g a foot 300 saracen 300,-420,0,260,60 Guard of the town :: First 100 men, later 300.
+unit m_g a foot 300 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 300,-420,0,260,60 Guard of the town :: First 100 men, later 300.
 . | . | . | . | 260,-1330,180 | .
 unit q_f b foot 3700 levy -900,3600,180,900,220 Quraysh and their allies :: Under Abu Sufyan, the leader of Mecca.
 - | -800,1000,180 | . | . | -820,1300,180 | ~-1300,3500,340 @0.1-1
-unit q_h b horse 300 saracen-rider -100,3500,180,420,80 Riders of the Quraysh :: Among them Khalid ibn al-Walid and Ikrimah.
+unit q_h b horse 300 arab-rider:0.75,arab-mail-rider:0.25 -100,3500,180,420,80 Riders of the Quraysh :: Among them Khalid ibn al-Walid and Ikrimah.
 - | -150,850,180 | !300,760,180 @0-0.6 | -200,900,180 | -250,1250,180 | ~-700,3700,340 @0.1-1
-unit q_a b horse 23 saracen-rider 100,3300,180,90,40 Riders of Amr :: They crossed the trench with Amr ibn Abd al-Wudd and fled when he was dead.
+unit q_a b horse 23 arab-rider:0.75,arab-mail-rider:0.25 100,3300,180,90,40 Riders of Amr :: They crossed the trench with Amr ibn Abd al-Wudd and fled when he was dead.
 - | 80,800,180 | . | 80,340,180,70,30 @0-0.3 *0.88 | 0,1150,180 | ~-600,3600,340 @0.1-1
 unit g_f b foot 1700 levy 1000,3800,180,620,170 Ghatafan :: Under Uyayna ibn Hisn. They had been promised half the harvest of Khaybar.
 - | 1000,1250,190 | . | . | 1020,1500,180 | ~1900,3800,30 @0.1-1
-unit g_h b horse 300 saracen-rider 1500,3700,190,380,80 Riders of the Ghatafan :: 300 horsemen.
+unit g_h b horse 300 arab-rider:0.75,arab-mail-rider:0.25 1500,3700,190,380,80 Riders of the Ghatafan :: 300 horsemen.
 - | 1420,1200,200 | !1250,1050,190 @0-0.6 | . | 1400,1450,190 | ~2300,3900,30 @0.1-1
 unit s_f b foot 1900 levy 250,4000,180,700,170 Sulaym, Asad and other tribes :: Bedouin from the lands round Medina.
 - | 200,1300,180 | . | . | 200,1550,180 | ~400,3800,10 @0.1-1

@@ -61,7 +61,7 @@ unit f_b a foot;dry 4500 french-line 1000,-4950,0,330,130 Bon :: Louis André Bo
 . | -1500,-900 @0-0.95 | . | !. *0.99 | !-2250,1450,0,420,130 *0.965 @0.05-0.6 | -2350,2700
 unit f_t a foot 500 french-line 2500,-3700,20,150,50 Men sent to Biktil :: A small group from Desaix's division.
 . | 2050,750 @0-0.95 | !. *0.98 | !*0.97 | . | .
-unit f_g a gun 40 field-gun 2200,-3950,0,2000,40 French guns :: At the corners of the squares.
+unit f_g a gun 40 field-cannon@#2b3a5c@bicorne 2200,-3950,0,2000,40 French guns :: At the corners of the squares.
 . | 700,-480,8,2700,40 @0-0.95 | !. | !. | . | 0,900
 unit m_m b horse 2700 mamluk-1798,mamluk-1798-green:.4 300,2900,180,1500,130 Murad Bey :: The most powerful man in Egypt.
 . | 300,1700 | !300,150 *0.95 | !~-200,500 *0.72 | ~600,3300 *0.66 | ~2900,5300 *0.63
@@ -73,7 +73,7 @@ unit m_f b foot 6000 fellah,ottoman-1798:.3 -2500,2150,180,900,140 Garrison of E
 . | . | . | !*0.97 | !~-3000,2300,-150 *0.35 @0.5-1 | ~-2700,4200 *0.28
 unit m_h b light 5000 fellah 600,3100,180,1900,130 Foot soldiers behind the horsemen :: Mostly farmers from the villages.
 . | 600,2500 | . | . | ~900,3700 *0.93 | ~1900,5400 *0.9
-unit m_g b gun 40 cannon -2500,1750,180,1000,20 Guns of Embabeh :: Old guns on fixed stands.
+unit m_g b gun 40 culverin@#c9973a@turban@#a8754f -2500,1750,180,1000,20 Guns of Embabeh :: Old guns on fixed stands.
 . | . | . | !. | *0.05 | .
 unit i_b b light 4000 mamluk-1798:.3,fellah,ottoman-1798:.3 -4750,3200,-90,1000,130 Ibrahim Bey's army :: On the Cairo side of the river. It could not cross.
 . | . | . | . | . | ~-5000,4400

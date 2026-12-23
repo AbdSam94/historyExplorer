@@ -18,6 +18,7 @@ view 6 330,0,900,35,20
 ruin Hougoumont :: 3.43=0 5=.5
 side a #b8232f
 side b #1668a8
+road 644,-2608 235,-1148 20,200 280,1110 -1834,5297
 phase 120 11:30 The fight for Hougoumont :: Rain has left the ground soaked. Reille's men attack the walled farm in front of Wellington's right, perhaps only to draw off his reserves. It turns into a battle of its own that lasts all day. :: disputed=The starting time. Witnesses say anything from 10:00 to 11:50. ; disputed=Whether the attack was a feint.
 phase 45 D'Erlon's great attack :: After a bombardment by massed guns, some 16,000 infantry cross the valley towards Wellington's left. They reach the crest, and General Picton is shot dead as he counter-attacks. :: attested=The attack of d'Erlon's corps at about 13:30 and Picton's death.
 phase 105 The heavy cavalry charges :: British heavy cavalry crashes through the French infantry and takes two eagles. Then the riders go too far, reach the French guns, and are cut to pieces by fresh cavalry. :: attested=The charge at about 14:00. ; disputed=How badly the British cavalry was ruined.
@@ -41,7 +42,7 @@ unit w_cv a horse 9000 hussar 300,-450,0,1100,90 Allied cavalry :: Light cavalry
 . | . | . | !300,-250 *.92 | *.9 | . | 300,1300,0 *.88
 unit w_res a foot 9000 redcoat,dutch 500,-500,0,700,80 Reserves :: Infantry held back behind the right and centre, including Chassé's Dutch and Belgians.
 . | . | . | 450,-250 | . *.96 | !350,-90 *.93 | 350,900
-unit w_g a gun 160 field-gun 200,10,0,1500,20 Allied guns :: About 160 guns along the crest.
+unit w_g a gun 160 field-cannon@#2b3a5c@shako 200,10,0,1500,20 Allied guns :: About 160 guns along the crest.
 !. | !. | . | !. *.9 | !. *.8 | !. | .
 unit pr_b a foot 28000 prussian -3000,800,90,500,300 Bülow's Prussians :: The first Prussian corps to arrive, after a day on muddy roads.
 . | . | -2700,900,75 | !-1500,1150,75,800,200 *.97 | !-950,1400,75,700,150 *.85 | !-930,1420 *.8 | -500,1700,60 *.78
@@ -51,7 +52,7 @@ unit f_rei b foot 13000 french-line 900,1150,180,900,90 Reille's corps :: The Fr
 !860,900 *.94 | !. *.88 | !. *.84 | !. *.8 | !. *.76 | !*.74 | ~700,2000 *.68
 unit f_der b foot 16000 french-line -480,1000,180,1050,120 D'Erlon's corps :: Four divisions on the French right.
 . | !-480,30 *.9 | ~-480,900 *.72 | -480,700,180 *.7 | !-350,250 *.62 | !. *.58 | ~-200,2000 *.5
-unit f_gbt b gun 80 field-gun -300,700,180,900,20 The grand battery :: About 80 French guns massed in the centre.
+unit f_gbt b gun 80 field-cannon@#26324f@bearskin -300,700,180,900,20 The grand battery :: About 80 French guns massed in the centre.
 !. | !. | !*.7 | !. | !. | !. | *.4
 unit f_cav b horse 9000 cuirassier:.5,light-lancer:.25,light-hussar:.25 400,1350,180,1200,120 French cavalry :: Cuirassiers, lancers and the Guard cavalry, led by Ney.
 . | . | !-150,800,180 *.98 | !450,20,180,650,300 *.7 | ~420,900 *.62 | . | ~300,2200 *.55

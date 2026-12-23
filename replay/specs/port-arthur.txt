@@ -38,9 +38,9 @@ unit j_7 a foot 18000 japanese-1904 2600,-3400,0,700,250 7th Division :: From Ho
 - | - | !2300,450,-10 *0.66 | 2250,650 | . | 1700,1200
 unit j_re a foot 34000 japanese-1904 200,-2900,0,1200,250 Reserve brigades :: 
 200,-1500 *0.96 | 200,-1100 | . | . | !20,-600 *0.85 | 50,200
-unit j_g a gun 60 siege-gun -200,-2300,5,2600,40 Siege guns :: 
+unit j_g a gun 60 howitzer-heavy@#3a3f52:0.6,gun-1900@#3a3f52:0.4 -200,-2300,5,2600,40 Siege guns :: 
 !. | !-200,-1900 | !. | !. | !. | .
-unit j_h a gun 18 howitzer 300,-2600,0,900,40 11-inch howitzers :: Taken from the coast forts of Japan.
+unit j_h a gun 18 howitzer-11-inch@#3a3f52 300,-2600,0,900,40 11-inch howitzers :: Taken from the coast forts of Japan.
 - | !. | !. | !. | !. | .
 unit r_e b foot 15000 russian-1914 -900,150,180,1900,120 Eastern forts :: Led by General Kondratenko, the soul of the defence, until a shell killed him on 15 December.
 !. *0.9 | !. *0.84 | !. *0.8 | . | !-800,350 *0.62 | .
@@ -50,7 +50,7 @@ unit r_w b foot 9000 russian-1914 1950,850,190,900,150 Western hills ::
 !. *0.92 | . *0.9 | !2050,870 *0.5 | 1100,1000 *0.45 | . | .
 unit r_r b foot 11000 russian-1914 -200,1100,180,900,200 Reserve and sailors :: 
 . | *0.95 | !1500,1050 *0.72 | 0,1100 | *0.66 | .
-unit r_g b gun 60 siege-gun -300,0,180,2700,30 Russian guns :: 
+unit r_g b gun 60 gun-1900:0.7,maxim:0.3 -300,0,180,2700,30 Russian guns :: 
 !. *0.95 | !. *0.9 | !. *0.85 | . *0.8 | !*0.6 | .
 unit r_s b ship;wet 5 battleship -480,1800,60,500,250 Russian battleships :: The Sevastopol went out to sea and was sunk by her own captain.
 . | . | . | !*0.2 | . | .

@@ -1036,7 +1036,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34-85",
      1.0
     ]
    ],
@@ -1492,7 +1492,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank",
+     "t-34-85",
      1.0
     ]
    ],
@@ -1935,8 +1935,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "gun-122",
+     0.6
+    ],
+    [
+     "katyusha",
+     0.4
     ]
    ],
    "fight": [
@@ -2745,7 +2749,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "militia",
+     "volkssturm",
      1.0
     ]
    ],
@@ -2937,8 +2941,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "tank-grey",
-     1.0
+     "panzer-iv-late",
+     0.7
+    ],
+    [
+     "tiger",
+     0.3
     ]
    ],
    "fight": [
@@ -3105,8 +3113,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "flak-88",
+     0.6
+    ],
+    [
+     "pak-40",
+     0.4
     ]
    ],
    "fight": [
@@ -3571,22 +3583,43 @@
   {
    "at": "04:00",
    "light": "night",
-   "weather": "haze",
+   "weather": "rain",
    "ground": "wet",
-   "sure": "assumed",
-   "note": "The attack began before dawn, under searchlights. The hour is recorded, the weather is assumed."
+   "sure": "attested",
+   "note": "It rained on the first day. The attack began before dawn, under searchlights."
   },
   {
    "at": "05:05",
    "light": "day",
-   "weather": "haze",
+   "weather": "rain",
    "ground": "wet",
-   "sure": "assumed"
+   "sure": "attested"
+  },
+  {
+   "at": "06:10",
+   "weather": "clear",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The next morning was clearer."
   },
   {
    "at": "08:20",
    "weather": "haze",
    "ground": "dry",
+   "sure": "assumed",
+   "note": "Smoke from the burning city."
+  },
+  {
+   "at": "08:44",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Thunderstorms on 26 April."
+  },
+  {
+   "at": "09:32",
+   "weather": "haze",
+   "ground": "wet",
    "sure": "assumed",
    "note": "Smoke from the burning city."
   },

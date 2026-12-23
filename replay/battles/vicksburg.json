@@ -1121,8 +1121,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "siege-gun",
-     1.0
+     "parrott",
+     0.7
+    ],
+    [
+     "siege-mortar",
+     0.3
     ]
    ],
    "fight": [
@@ -2124,7 +2128,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "napoleon@#8a8a80",
      1.0
     ]
    ],

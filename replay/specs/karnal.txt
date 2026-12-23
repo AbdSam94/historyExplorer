@@ -51,7 +51,7 @@ unit i_c b foot 35000 mughal -300,-3100,0,1800,250 The emperor's centre :: Muham
 . | . | . | -300,-2300,0,2200,200 | . | -300,-2900
 unit i_n b horse 20000 mughal-rider -1700,-3100,0,1300,250 Nizam-ul-Mulk :: The most experienced Mughal general. He did nothing all day, and people wondered why.
 . | . | . | -1700,-2300 | . | -1500,-2900
-unit i_g b gun 300 cannon -300,-2350,0,2600,30 Heavy guns :: Oxen needed hours to move them, so they stayed by the camp.
+unit i_g b gun 300 culverin@#e8dcc0@turban@#8f6242 -300,-2350,0,2600,30 Heavy guns :: Oxen needed hours to move them, so they stayed by the camp.
 . | . | . | . | . | .
 doubt disputed How many people were in the camp :: Old accounts speak of 300,000 people, 2,000 elephants and 3,000 guns. Most were not soldiers. The fighting army is estimated at about 75,000, and most of it never fought.
 doubt disputed Mughal losses :: Writers of the time name 20,000 to 30,000 dead. A modern estimate is 10,000, and the replay follows it.

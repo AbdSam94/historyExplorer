@@ -28,7 +28,7 @@ unit a_s2 a foot 350 continental -900,-3300,-5,100,300 Fermoy's brigade :: Sent 
 -1200,-2200 | -1500,-1300 | -1700,-500,-60,300,60 | !-1750,0,-60 | . | .
 unit a_s a foot 1050 continental 3200,-700,-60,120,700 Sullivan's column :: Along the river road.
 2200,150 | !1200,750,-75,120,600 | !150,950,-80 | !-500,1400,-30,300,120 | !-900,1200,-60 | .
-unit a_k a gun 18 field-gun -400,-3400,0,100,500 Knox's guns :: Henry Knox was a bookseller who had learned about guns from books.
+unit a_k a gun 18 field-cannon@#5a4a38@tricorne -400,-3400,0,100,500 Knox's guns :: Henry Knox was a bookseller who had learned about guns from books.
 -480,-2300 | !-530,-1350,0,350,30 | !. | !. | !-700,-700 | .
 unit h_p b foot 50 prussian-1700 -500,-1700,180,80,30 Outpost :: At a cooper's shop on the road.
 . | !-450,-900 | !-400,-300 | !-1000,200 *0.95 | *0.9 | .
@@ -40,6 +40,6 @@ unit h_k b foot 430 prussian-1700 -450,750,180,150,200 Knyphausen regiment ::
 . | . | -900,700,90 | !-1050,1150,150 *0.97 | !-1000,1350 *0.96 | .
 unit h_o b foot 60 hussar 200,900,90,100,40 Riders and guards :: Some got away over the bridge.
 . | . | ~-600,1500,-100 | ~-900,2700,180 | ~-1000,4000 | .
-unit h_g b gun 6 field-gun -400,-350,180,100,40 Hessian guns :: 
+unit h_g b gun 6 field-cannon@#2f4168@tricorne -400,-350,180,100,40 Hessian guns :: 
 . | !. | !. *0.5 | !-900,700,290 *0.4 | *0.3 | .
 doubt approximate Prisoners :: The bar counts killed and wounded. About 900 Hessians were taken prisoner on top of that.

@@ -44,27 +44,27 @@ unit e_7 a foot;dry 14000 egyptian-1973 2750,200,20,600,200 7th Division ::
 2750,500 | !2900,950,15 *0.99 @0-0.8 | !2950,1080 | !3000,1250 *0.98 | !3050,1500 *0.97 | .
 unit e_19 a foot;dry 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
 4050,650 | !4050,1150 *0.99 @0-0.8 | . | !4050,1300 *0.98 | !4000,1550 *0.97 | .
-unit e_t a tank 500 tank -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
+unit e_t a tank 500 t-55:0.6,t-62:0.4 -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
 -1300,-1800 | -1300,-1100 | !-1300,-450 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
-unit e_t3 a tank 300 tank 3400,-900,10,1700,250 Egyptian tanks of the Third Army :: 
+unit e_t3 a tank 300 t-55:0.6,t-62:0.4 3400,-900,10,1700,250 Egyptian tanks of the Third Army :: 
 3400,-400 | 3400,300 | . | !3450,950 @0-0.7 | !3500,1200 *0.98 | .
-unit e_g a gun 100 siege-gun -300,-1700,0,7600,60 Egyptian guns :: 
+unit e_g a gun 100 gun-122@#a8935f -300,-1700,0,7600,60 Egyptian guns :: 
 !. | !. | !. | !. | !. | .
-unit e_p a plane 200 jet -1000,-4300,10,2500,600 Egyptian aircraft :: Hosni Mubarak led the air force.
+unit e_p a plane 200 mig-21:0.5,mig-17:0.25,su-7:0.25 -1000,-4300,10,2500,600 Egyptian aircraft :: Hosni Mubarak led the air force.
 !-300,2200 @0.3-0.95 | ~-1000,-3800,190 | - | - | - | -
 unit e_b a ship 80 canoe -300,-900,0,7000,120 Rubber boats :: More than a thousand of them.
 - | -300,-590 @0-0.5 | . | - | - | -
 unit i_f b foot 450 israeli -100,-430,180,8200,20 Men in the forts :: Reservists from Jerusalem.
 !*0.95 | !*0.75 | !*0.6 | *0.45 | !*0.3 | *0.2
-unit i_1 b tank 290 tank-sand 200,3300,180,5200,200 Mandler's tanks :: Avraham Mandler was killed a week later.
+unit i_1 b tank 290 patton-sand 200,3300,180,5200,200 Mandler's tanks :: Avraham Mandler was killed a week later.
 . | !300,900 *0.85 | !300,400 *0.55 | !300,600 *0.32 | 500,2300 | .
-unit i_a b tank 180 tank-sand -3300,5300,190,1500,200 Adan's division :: 
+unit i_a b tank 180 centurion:0.7,patton-sand:0.3 -3300,5300,190,1500,200 Adan's division :: 
 - | - | - | -2600,3300 | !-1900,600,195 *0.55 | -1900,2300 *0.52
-unit i_s b tank 200 tank-sand 900,5400,185,1300,200 Sharon's division :: 
+unit i_s b tank 200 patton-sand:0.7,super-sherman:0.3 900,5400,185,1300,200 Sharon's division :: 
 - | - | - | 900,3700 | !500,1500 *0.93 | 600,1900
 unit i_x b foot 18000 israeli 500,4700,180,5600,250 Israeli soldiers in the Sinai :: Behind the forts, and called up in a hurry.
 . | 500,3700 | !500,1900 *0.96 | !500,1400 *0.92 | !500,1200 *0.86 | 500,2000 *0.85
-unit i_p b plane;bombs=600 120 jet 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.
+unit i_p b plane;bombs=600 120 phantom-israel:0.4,skyhawk:0.4,mirage:0.2 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.
 - | !300,300 *0.96 @0.1-0.9 | - | - | - | -
 view 2 -1300,-450,1700,-25,22
 view 3 -1350,-450,1100,30,20

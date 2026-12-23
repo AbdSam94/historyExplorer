@@ -40,7 +40,7 @@ unit v_304 a foot 8000 viet-minh -3900,-900,-10,800,180 304th Division ::
 . | -3700,300 | !-3500,1300 *0.95 | !*0.88 | !*0.82 | !-3450,1500 *0.78
 unit v_l a foot 8000 viet-minh -200,-4400,0,1500,250 Porters and reserves :: 
 . | . | -200,-3000 | -200,-1800 | . | .
-unit v_g a gun 48 howitzer 300,-2700,0,3000,60 Guns in the hills :: Each stood in its own tunnel.
+unit v_g a gun 48 howitzer-105@#5a6a42@straw 300,-2700,0,3000,60 Guns in the hills :: Each stood in its own tunnel.
 . | !. | !. | !. | !. | !.
 unit v_f a gun 36 machine-gun 700,-2200,0,2600,60 Anti-aircraft guns :: 
 . | . | !500,-1500 | !. | !300,-1000 | .
@@ -54,10 +54,10 @@ unit f_h b foot 4200 french-1954 700,600,0,900,150 Huguette and Claudine :: Many
 . | . | *0.96 | !400,550 *0.75 | !200,450 *0.5 | *0.03
 unit f_i b foot 1800 french-1954 -3392,1700,160,300,200 Isabelle :: 
 . | . | !*0.95 | !*0.85 | !*0.75 | *0.05
-unit f_gu b gun 28 howitzer 100,350,180,700,150 French guns :: 
+unit f_gu b gun 28 howitzer-105 100,350,180,700,150 French guns :: 
 . | !. | !*0.9 | !*0.6 | !*0.3 | *0
-unit f_t b tank 10 tank 200,250,180,200,100 Tanks :: Flown in as parts and put together in the valley.
+unit f_t b tank 10 chaffee 200,250,180,200,100 Tanks :: Flown in as parts and put together in the valley.
 . | !700,-300 | . | !-100,150 *0.7 | !*0.3 | *0
-unit f_p b plane;bombs=700 60 plane-blue,bomber:.4 -1000,4800,170,700,400 Aircraft :: 
+unit f_p b plane;bombs=700 60 bearcat:0.5,invader:0.25,dakota:0.25 -1000,4800,170,700,400 Aircraft :: 
 500,1500 | !1500,-300 | !300,600 | !300,300 | !0,-300 | 0,3500,0
 doubt approximate Viet Minh losses :: The Vietnamese give about 4,000 dead and 9,000 wounded, the French estimate twice as many. The replay uses a number in between, with the wounded.

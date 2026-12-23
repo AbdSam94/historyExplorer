@@ -32,8 +32,8 @@ view 3 300,100,1400,-60,20
 view 4 -1900,-900,2300,50,24
 view 5 -950,-350,1500,-50,20
 view 6 -300,300,3200,-150,28
-phase 60 05:15 The road to Moscow :: Since June Napoleon has marched into Russia, and the Russians have only retreated. On 7 September 1812 old Mikhail Kutuzov makes a stand at the village of Borodino. About 250,000 men and more than a thousand guns stand on a few kilometres of ground. :: attested=The size of the armies and the place.
-phase 190 Bagration's arrowheads :: At six a hundred French guns open fire. Davout attacks three small earthworks on the Russian left, the flèches. They change hands again and again. Davout's horse is killed under him, and General Rapp is wounded for the 22nd time in his life. :: attested=The hour, the guns, the attacks and the wounds of Davout's officers.
+phase 45 05:15 The road to Moscow :: Since June Napoleon has marched into Russia, and the Russians have only retreated. On 7 September 1812 old Mikhail Kutuzov makes a stand at the village of Borodino. About 250,000 men and more than a thousand guns stand on a few kilometres of ground. :: attested=The size of the armies and the place.
+phase 205 Bagration's arrowheads :: At six a hundred French guns open fire. Davout attacks three small earthworks on the Russian left, the flèches. They change hands again and again. Davout's horse is killed under him, and General Rapp is wounded for the 22nd time in his life. :: attested=The hour, the guns, the attacks and the wounds of Davout's officers.
 phase 150 Prince Bagration falls :: Ney, Murat and Davout attack seven times in all. Prince Bagration leads the counterattacks himself until a splinter of a cannonball hits his leg. His men lose heart and give up the earthworks. In the middle one French brigade takes the great redoubt and is thrown out with the bayonet. :: attested=The seven attacks, Bagration's wound and the first fight for the redoubt. ; approximate=The order of events in the smoke.
 phase 150 Cossacks in the rear :: Far in the north Platov's Cossacks and Uvarov's riders cross the river and appear behind the French. They win no fight. But Eugène stops his next attack for two hours, and the Russians can fill the holes in their line. :: attested=The raid of about 8,000 riders and the delay of two hours.
 phase 90 The great redoubt :: At two o'clock Eugène's foot soldiers attack from the front, and heavy horsemen ride in from the back. General Caulaincourt is killed at the entrance. Saxon and Polish riders force their horses in through the gaps for the guns. The redoubt falls. :: attested=The hour, Caulaincourt's death and the ride through the gaps. ; approximate=The end came at about half past three.
@@ -56,7 +56,7 @@ unit f_k a horse 9000 cuirassier,saxon-cuirassier:.4 -500,-3000,0,1000,190 Caula
 . | -700,-1700 | -600,-1300 | !-600,-900 *0.86 | !-880,-150,-45 *0.6 | -900,300,-10
 unit f_g a foot 18500 imperial-guard 300,-3600,0,1200,260 Imperial Guard :: The last reserve. It never fought that day.
 . | 300,-2700 | . | . | . | 200,-1900
-unit f_a a gun 580 field-gun -100,-1700,0,2700,60 French guns :: Napoleon had 587 of them.
+unit f_a a gun 580 field-cannon@#2b3a5c@shako -100,-1700,0,2700,60 French guns :: Napoleon had 587 of them.
 . | !100,-900,0,2500,60 | !*0.97 | !-200,-600,-5 | !-300,-450,0,2300,60 *0.95 | !-200,-100 *0.94
 unit f_h a foot 10000 westphalian:.5,french-line -1500,-4000,0,900,220 Other troops :: They guarded the roads and the camp.
 . | . | . | -2000,-2600,-60 | . | .
@@ -84,7 +84,7 @@ unit r_u b horse 8000 cossack,hussar:.4 -3700,1700,190,900,170 Platov and Uvarov
 . | -3900,1000 | -3700,-300,190 @0.2-1 | !-2300,-1600,130 *0.95 @0-0.5 | -3300,300,30 | -2800,1700,180
 unit r_e b horse 9000 hussar,cossack:.2 -1300,1200,180,1000,170 Light cavalry :: Riders of three cavalry corps.
 . | . | -900,800 | !-1000,300 *0.85 | !*0.72 | -1000,2300
-unit r_a b gun 630 field-gun -400,350,185,3000,60 Russian guns :: Many of them stood unused in the reserve after their commander Kutaisov was killed.
+unit r_a b gun 630 field-cannon@#3f5a3c@shako -400,350,185,3000,60 Russian guns :: Many of them stood unused in the reserve after their commander Kutaisov was killed.
 . | !. *0.99 | !-450,500 *0.97 | !. *0.96 | !-450,650 *0.93 | -400,2200
 doubt disputed Losses :: The French losses are given between 30,000 and 42,000 and the Russian ones between 40,000 and 53,000. The replay shows 35,000 and 45,000.
 doubt approximate The Russian numbers :: The replay shows about 124,000 men. Among them are 10,000 militiamen, who did not fight.

@@ -1366,7 +1366,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-1900",
      1.0
     ]
    ],
@@ -2345,11 +2345,11 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
+     "gun-75@#7a7452@cap",
      1.0
     ],
     [
-     "howitzer",
+     "howitzer-heavy@#7a7452",
      0.3
     ]
    ],

@@ -21,23 +21,25 @@ phase 90 The horns of the buffalo :: They attack in an old formation. The chest 
 phase 45 The line breaks :: Durnford's riders hold a stream bed against the left horn until their bullets run low. When they go back, the line is open. The chest rises and charges. :: attested=Durnford's stand and retreat. ; disputed=Whether the other companies ran out of ammunition.
 phase 45 In the camp :: The right horn has already come round behind the rock. Men fight back to back among the tents. At this hour the sun goes dark in an eclipse. :: attested=The way back cut off, the last stands and the eclipse at about half past two.
 phase 60 News for London :: Some 1,300 of the soldiers and their African allies are dead. It is the worst defeat of the empire by an African army. The British come back with more men, and by July they burn Ulundi. :: attested=The losses and the end of the war in July.
-unit z_ch a foot 8000 zulu -300,-4200,0,1200,200 The chest :: Several regiments, led by Ntshingwayo kaMahole.
+unit z_ch a foot 8000 zulu:.9,zulu-gunner:.1 -300,-4200,0,1200,200 The chest :: Several regiments, led by Ntshingwayo kaMahole.
 . | -300,-2300,0,1700,180 | !-150,-1150,0,1400,150 *0.93 | !0,-330 *0.87 | !200,0,0,900,250 *0.84 | .
-unit z_l a foot 5000 zulu -1300,-4200,0,700,200 The left horn :: Young men of the iNgobamakhosi and others.
+unit z_l a foot 5000 zulu:.9,zulu-gunner:.1 -1300,-4200,0,700,200 The left horn :: Young men of the iNgobamakhosi and others.
 . | -1700,-2300,0,800,150 | !-1950,300,60,800,130 *0.95 | !-1100,650,70 *0.9 | !0,450,80 *0.86 | .
-unit z_r a foot 4000 zulu 700,-4300,0,600,180 The right horn :: They ran round behind the hill.
+unit z_r a foot 4000 zulu:.9,zulu-gunner:.1 700,-4300,0,600,180 The right horn :: They ran round behind the hill.
 . | 900,-2700,10 | 1500,-900,0 | 1350,500,-30 | !750,500,-90 *0.94 | .
-unit z_re a foot 3500 zulu 200,-4700,0,800,180 The reserve :: The older men. They went on to attack Rorke's Drift.
+unit z_re a foot 3500 zulu:.9,zulu-gunner:.1 200,-4700,0,800,180 The reserve :: The older men. They went on to attack Rorke's Drift.
 . | 700,-3300 | 1700,-1700 | 2100,-200 | 2400,1100,30 | 3600,2700,40
 unit b_24 b foot 580 british-colonial 250,-60,180,350,40 24th Regiment :: Five companies and one more, under Henry Pulleine.
 . | 100,-250 | !100,-560,175,1200,20 *0.95 | !100,-250,175,900,30 *0.6 | !400,120,175,300,120 *0.05 | *0
-unit b_n b foot 700 natal-native 100,100,180,400,60 Natal Native Contingent :: African soldiers on the British side. Only one man in ten had a gun.
+unit b_n b foot 700 natal-native:.75,natal-native-gun:.25 100,100,180,400,60 Natal Native Contingent :: African soldiers on the British side. Only one man in ten had a gun.
 . | -200,-300 | !-350,-480,170,300,40 *0.9 | ~250,100,40 *0.6 | ~800,700,45 *0.35 | *0.3
 unit b_d b horse 450 boer:.4,natal-carbine-rider:.6 900,1000,-60,120,100 Durnford's riders :: Mostly African horsemen from Natal, who fought very well.
 400,300 @0.5-0.95 | -1500,-300,-60 | !-1300,600,-90,400,40 *0.92 | ~0,350,80 *0.7 | ~!900,900,50 *0.45 | *0.3
+unit b_r b foot 10 rocket-1879 950,950,-60,60,30 Rocket battery :: A few men with Hale rockets, who followed Durnford and were overrun.
+350,250 @0.5-0.95 | -1100,-450,-60 | !. *0.2 @0-0.3 | ~!700,700,50 *0.15 | . | *0
 unit b_m b foot 70 british-colonial 200,60,180,120,60 Men of the camp :: Cooks, clerks, drivers and medical staff.
 . | . | . | . | !*0.1 | *0
-unit b_g b gun 2 field-gun 150,-80,180,40,10 Two guns :: 
+unit b_g b gun 2 rifled-gun@#2b3a5c@steel 150,-80,180,40,10 Two guns :: 
 . | -100,-350 | !-50,-560,175 | 200,100 | ~900,900,40 *0.1 | *0
 view 2 -200,-2500,2600,150,24
 doubt disputed The bullets :: An old story says the quartermasters would not open the boxes. Finds on the field show that the main line had cartridges. Durnford's men, far from the camp, did run short.

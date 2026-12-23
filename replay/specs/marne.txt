@@ -20,6 +20,7 @@ place town 5000 1061 Verdun :: Really a little further east.
 river 40 5000,-1500 3257,-1162 1500,400 200,650 -665,455 -1700,-50 -2393,51 -3500,-300 -4400,-600 River Marne :: 
 side a #1668a8
 side b #4d5a52
+marsh 480,-790 700,-740 1100,-750 1320,-800 1280,-870 900,-880 560,-860
 phase 150 04:00 5 September 1914: the turn :: In one month the German army has marched through Belgium almost to Paris. Its soldiers are worn out. Joffre, the French commander, stops the retreat and gives the order to attack. Near the Ourcq the first shots fall a day early. :: attested=Joffre's order for 6 September and the first clash on the 5th.
 phase 150 Kluck turns west :: To meet the danger from Paris, General Kluck swings his army round. Between him and his neighbour Bülow a gap opens, about 50 km wide. French airmen see it. :: attested=The turn, the gap and the reports of the airmen.
 phase 120 Taxis to the front :: In the night of 7 September about 600 Paris taxis drive soldiers to the front. They are few among so many, but the whole country hears of it. :: attested=The taxis. ; disputed=Whether they made any difference to the battle.
@@ -38,7 +39,7 @@ unit f_4 a foot 190000 french-1870 2600,-1700,0,1200,160 Fourth Army ::
 !2600,-1500 *0.95 | !*0.88 | !*0.83 | !*0.78 | !2600,-1300 *0.74 | 2700,300
 unit f_3 a foot 200000 french-1870 4400,-500,-20,1200,160 Third Army, Sarrail :: It held on to Verdun.
 !. *0.95 | !*0.89 | !*0.84 | !*0.79 | !*0.75 | 4200,200
-unit f_g a gun 60 field-gun 1000,-1900,0,6500,40 French guns :: The famous 75, faster than any other gun of its day.
+unit f_g a gun 60 gun-75@#26324f@kepi 1000,-1900,0,6500,40 French guns :: The famous 75, faster than any other gun of its day.
 !. | !. | !. | !. | !1000,-1500 | 1200,300
 unit g_1 b foot 190000 german-1914 -1500,-450,190,1000,200 First Army, Kluck :: 
 -1500,-800 | !-2050,650,250,900,170 *0.9 @0.1-0.95 | !*0.84 | !*0.79 | ~-1500,1500,20 *0.77 | -1300,2700,190
@@ -50,6 +51,6 @@ unit g_4 b foot 170000 german-1914 2500,-300,180,1200,160 Fourth Army ::
 !2600,-1000 *0.94 | !*0.87 | !*0.82 | !*0.77 | !*0.74 | 2800,1100,180
 unit g_5 b foot 170000 german-1914 3800,700,160,1200,160 Fifth Army :: Led by the German Crown Prince.
 !4000,200 *0.95 | !*0.89 | !*0.84 | !*0.79 | !*0.76 | 4000,1000,170
-unit g_g b gun 60 field-gun 900,200,180,6000,40 German guns :: 
+unit g_g b gun 60 gun-77@#6a705e@spike 900,200,180,6000,40 German guns :: 
 !900,-250 | !. | !. | !. | 1000,900 | 1200,2200
 doubt disputed Who won it? :: Joffre, Gallieni and Foch all had their supporters. Asked about it, Joffre is said to have answered that he did not know who won, but he knew who would have been blamed for losing.

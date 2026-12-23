@@ -274,7 +274,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -497,8 +497,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
-     1.0
+     "panokseon",
+     0.85
+    ],
+    [
+     "turtle-ship",
+     0.15
     ]
    ],
    "fight": [
@@ -691,7 +695,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -897,7 +901,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "panokseon",
      1.0
     ]
    ],
@@ -1091,7 +1095,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "atakebune",
      1.0
     ]
    ],
@@ -1290,7 +1294,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
+     "sekibune",
      1.0
     ]
    ],
@@ -1489,8 +1493,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "junk",
-     1.0
+     "atakebune",
+     0.4
+    ],
+    [
+     "sekibune",
+     0.6
     ]
    ],
    "fight": [],

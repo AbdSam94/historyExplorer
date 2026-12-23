@@ -29,7 +29,7 @@ unit s_h1 a horse 1300 swede-horse-1700 -1400,-1500,0,350,80 Cavalry, right ::
 -1500,-700 | . | -1500,-300 | !-1500,-50,60 *0.98 | . | .
 unit s_h2 a horse 1200 swede-horse-1700 1500,-1500,0,350,80 Cavalry, left :: 
 1700,-700 | . | 2000,-200 | . | . | .
-unit s_g a gun 37 cannon 0,-1300,0,700,20 Swedish guns :: On a small rise in front of the camp.
+unit s_g a gun 37 field-cannon@#3f5f9a@tricorne 0,-1300,0,700,20 Swedish guns :: On a small rise in front of the camp.
 !0,-700 | !. | . | . | . | .
 unit r_n b foot 12000 russian-1700 1100,250,180,1000,90 Golovin's division :: The northern part of the line.
 !. | !1100,150 *0.97 | !~1300,600,10 *0.86 | !~1350,1000,10,500,250 *0.72 | *0.68 | .

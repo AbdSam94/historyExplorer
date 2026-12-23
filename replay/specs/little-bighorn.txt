@@ -27,20 +27,20 @@ view 4 100,50,1000,-140,24
 view 5 -1050,550,900,-40,22
 view 6 2500,-200,900,40,24
 phase 180 12:10 Dust behind the hills :: Gold has been found in the Black Hills, land that a treaty had promised to the Lakota. The army is sent to force them into reservations. On 25 June 1876 George Custer finds a huge camp by the river. He has some 600 riders and splits them into parts. :: attested=The treaty, the gold and the divided regiment.
-phase 45 Reno stops :: Major Reno's men ride at the southern end of the camp. When he sees how large it is, he lets them get down and form a thin line. Hundreds of warriors ride out and come round its open end. :: attested=The halt, the line and the attack on its left.
-phase 45 Up the bluffs :: Reno's men fall back into the trees by the river. Then they ride for their lives through the water and up the steep bank. More than thirty are killed. Captain Benteen finds the rest on the hill. :: attested=The flight across the river and Benteen's arrival. ; approximate=The numbers.
-phase 45 Custer looks for a way in :: Custer has gone north behind the bluffs with five companies. His last message says: "Come on. Big village. Be quick. Bring packs." Some of his riders come down to a ford. Warriors from the whole camp now turn against him. :: attested=The message, which the trumpeter Martin carried. ; disputed=Whether Custer himself was at the ford.
-phase 60 Last Stand Hill :: Gall comes from the south, Crazy Horse from the other side. The companies are broken one after another. The last forty or fifty men lie behind dead horses on a hilltop. Within an hour or so all 210 are dead. :: attested=The end of all five companies. ; disputed=Whether there was a last stand or a sudden collapse.
-phase 180 The hill in the south :: Reno and Benteen hold their hill until the next evening. Then the whole camp moves away, because more soldiers are coming. It is the greatest victory of the Plains nations. A year later most of them have been forced to give up. :: attested=The siege until 26 June and the march away.
-unit l_h a horse 500 native-american-rider 1000,-1250,90,350,120 Hunkpapa, Gall :: Two of Gall's wives and three of his children were killed in the first attack on the camp.
+phase 20 Reno stops :: Major Reno's men ride at the southern end of the camp. When he sees how large it is, he lets them get down and form a thin line. Hundreds of warriors ride out and come round its open end. :: attested=The halt, the line and the attack on its left.
+phase 40 Up the bluffs :: Reno's men fall back into the trees by the river. Then they ride for their lives through the water and up the steep bank. More than thirty are killed. Captain Benteen finds the rest on the hill. :: attested=The flight across the river and Benteen's arrival. ; approximate=The numbers.
+phase 25 Custer looks for a way in :: Custer has gone north behind the bluffs with five companies. His last message says: "Come on. Big village. Be quick. Bring packs." Some of his riders come down to a ford. Warriors from the whole camp now turn against him. :: attested=The message, which the trumpeter Martin carried. ; disputed=Whether Custer himself was at the ford.
+phase 50 Last Stand Hill :: Gall comes from the south, Crazy Horse from the other side. The companies are broken one after another. The last forty or fifty men lie behind dead horses on a hilltop. Within an hour or so all 210 are dead. :: attested=The end of all five companies. ; disputed=Whether there was a last stand or a sudden collapse.
+phase 215 The hill in the south :: Reno and Benteen hold their hill until the next evening. Then the whole camp moves away, because more soldiers are coming. It is the greatest victory of the Plains nations. A year later most of them have been forced to give up. :: attested=The siege until 26 June and the march away.
+unit l_h a horse 500 native-american-rider,native-american-bow-rider 1000,-1250,90,350,120 Hunkpapa, Gall :: Two of Gall's wives and three of his children were killed in the first attack on the camp.
 . | !1550,-1350,90,450,120 *0.98 | !2250,-650,60,250,120 *0.97 @0-0.7 | 250,150,0,300,100 @0.2-0.95 | !-420,480,-20,350,100 *0.92 @0-0.4 | !2300,200,170,350,100 @0.2-0.9
-unit l_o a horse 450 native-american-rider 350,-1000,90,350,120 Oglala, Crazy Horse :: He was famous for riding close along the enemy's line.
+unit l_o a horse 450 native-american-rider,native-american-bow-rider 350,-1000,90,350,120 Oglala, Crazy Horse :: He was famous for riding close along the enemy's line.
 . | !1600,-1700,75,400,100 *0.98 | !2250,-1100,50,300,120 *0.97 @0-0.7 | -1300,-300,-20,250,120 @0.1-0.95 | !-950,850,200,350,100 *0.92 @0-0.4 | !2800,150,190,300,100 @0.2-0.9
-unit l_c a horse 350 native-american-rider -900,-700,90,300,120 Cheyenne :: Led by Two Moons and Lame White Man, who was killed here.
+unit l_c a horse 350 native-american-rider,native-american-bow-rider -900,-700,90,300,120 Cheyenne :: Led by Two Moons and Lame White Man, who was killed here.
 . | -500,-650 | -300,-400,20 | !-250,-220,30 *0.99 | !-1500,330,10,300,100 *0.9 @0-0.4 | -1000,-600,150
-unit l_f a foot 450 native-american 100,-900,90,400,120 Men on foot :: They crept close through the grass and the gullies.
+unit l_f a foot 450 native-american,native-american-bow 100,-900,90,400,120 Men on foot :: They crept close through the grass and the gullies.
 . | . | 100,-500,30 | !50,-250,20 *0.99 | !-900,350,10,600,100 *0.9 @0-0.6 | -200,-700,150
-unit l_b a horse 350 native-american-rider -200,-1300,90,300,120 Miniconjou, Sans Arc and others ::
+unit l_b a horse 350 native-american-rider,native-american-bow-rider -200,-1300,90,300,120 Miniconjou, Sans Arc and others ::
 . | !1500,-1050,95 *0.99 | !2000,-450,60 *0.98 @0-0.7 | 300,450,-20 @0.2-0.95 | !-500,850,210,300,80 *0.93 @0-0.4 | !2250,-500,60,350,100 @0.2-0.9
 unit c_r b horse 175 cavalry-carbine-1876 5450,-250,-120,60,130 Reno's battalion :: Three companies and most of the scouts, who were Arikara and Crow.
 3900,-1900 | !2000,-1500,-90,50,60 *0.96 @0-0.5 | !~2520,-300,20,120,80 *0.68 | . | . | !. *0.62
@@ -53,5 +53,6 @@ unit c_b b horse 120 cavalry-carbine-1876 5600,-400,-130,40,120 Benteen's battal
 unit c_p b horse 130 cavalry-carbine-1876 5900,100,-120,40,200 Pack train :: Mules with ammunition and food, and one company to guard them.
 5500,-250 | 4700,-900 | 3500,-300,-80 | 2700,-250,-80,60,120 | . | !. *0.92
 doubt disputed What happened to Custer :: No soldier with him lived to tell it. The warriors' stories differ, and historians have added traces found in the ground. The replay shows one common version.
+doubt disputed The hours :: Nobody agrees on the exact times. One account says that the fight on Last Stand Hill may have been over by about 17:25, and the replay follows it.
 doubt disputed How many warriors :: Estimates go from 900 to 2,500 and more. The replay shows 2,100.
 doubt disputed Losses of the Lakota and Cheyenne :: Counts go from 31 killed to about 100, and nobody knows the number of wounded for certain.

@@ -60,7 +60,7 @@ lutzen | 1 fog/wet + Thick fog cost the Swedes the morning. ; 2 haze/wet + The f
 shanhai-pass | 1 cloud/dry ~ Grey weather is assumed. ; 4 dust/dry + A violent sandstorm is described late in the day.
 marston-moor | 1 cloud/dry ~ ; 2 storm/wet + The attack began in a thunderstorm. ; 3 cloud/wet ~ ; 5 clear/wet + The end came under a bright moon.
 naseby | 1 fog/wet + Mist lay over the ground early in the morning. ; 1.7 clear/dry ~
-vienna | 1 haze/dry ~ Morning haze on the hills is assumed. ; 2 clear/dry ~ Clear September weather is assumed.
+vienna | 1 clear/dry + A sunny, clear and warm day.
 narva | 1 cloud/snow ~ ; 2 snow/snow + A snowstorm blew into the faces of the Russians. ; 5 cloud/snow ~
 blenheim | 1 fog/dry + Morning mist hid the allied army. ; 1.4 clear/dry ~
 poltava | 1 clear/dry ~ Clear summer weather is assumed. The attack began before sunrise.
@@ -85,13 +85,13 @@ gettysburg | 1 cloud/dry/day + 1 July was cloudy. ; 3 cloud/dry/day + 2 July was
 vicksburg | 1 clear/dry/day ~ Hot, dry weather is assumed.
 koniggratz | 1 rain/wet + Rain and fog in the morning. ; 2 fog/wet + Rain and fog lasted into the morning. ; 4 cloud/wet ~
 sedan | 1 fog/dry + Mist lay in the valley at dawn. ; 3 clear/dry ~
-isandlwana | 1 clear/dry ~ Clear weather is assumed. ; 5 haze/dry/dusk + A partial eclipse of the sun at about half past two. ; 5.9 clear/dry/day ~
+isandlwana | 1 clear/dry ~ Clear weather is assumed. ; 5 haze/dry/dusk + A partial eclipse of the sun at about half past two. ; 5.9 clear/dry/day + The afternoon was very hot.
 port-arthur | 1 clear/dry/day ~ ; 2 cloud/dry/day ~ ; 3 cloud/snow/day ~ Winter weather is assumed. ; 5 cloud/snow/day ~
 tsushima | 1 haze/dry + Mist, poor visibility and high waves are recorded.
 marne | 1 haze/dry/day ~ Late summer heat is assumed. ; 3 clear/dry/night ~ The taxis drove at night. The hour is recorded, the weather is assumed. ; 4 clear/dry/day ~ ; 6 rain/mud/day ~
 tannenberg | 1 clear/dry/day ~ Hot, dry weather is assumed. ; 5.6 clear/dry/night ~ Samsonov died at night. The hour is recorded, the weather is assumed.
-gallipoli | 1 clear/dry/day ~ ; 2 clear/dry/dawn ~ The landings began at dawn. The hour is recorded, the weather is assumed. ; 2.4 clear/dry/day ~ ; 4 haze/dry/day ~ Summer heat. ; 5.5 storm/mud/day + A storm in late November flooded the trenches. ; 6 clear/dry/night ~ The army left at night. The hour is recorded, the weather is assumed.
-verdun | 1 cloud/snow/day ~ Cold weather is assumed for the first day. ; 2 snow/snow/dusk + Fort Douaumont was taken at twilight in falling snow. ; 2.6 cloud/mud/day + A thaw turned the ground into a swamp. ; 3 rain/mud/day ~ ; 4 clear/dry/day ~ Summer weather is assumed. ; 6 fog/mud/day ~ Fog on 24 October is described in some accounts. ; 6.6 rain/mud/day + The last attacks were made in very bad weather.
+gallipoli | 1 clear/dry/day ~ ; 2 clear/dry/dawn ~ The landings began at dawn. The hour is recorded, the weather is assumed. ; 2.4 clear/dry/day ~ ; 4 haze/dry/day + Summer heat. ; 5.5 storm/mud/day + A storm in late November flooded the trenches. ; 6 clear/dry/night ~ The army left at night. The hour is recorded, the weather is assumed.
+verdun | 1 cloud/snow/day ~ Cold weather is assumed for the first day. ; 2 snow/snow/dusk + Fort Douaumont was taken at twilight in falling snow. ; 2.6 cloud/mud/day + A thaw turned the ground into a swamp. ; 3 rain/mud/day + Constant spring rain turned the ground into a swamp. ; 4 clear/dry/day ~ Summer weather is assumed. ; 6 fog/mud/day ~ Fog on 24 October is described in some accounts. ; 6.6 rain/mud/day + The last attacks were made in very bad weather.
 jutland | 1 haze/dry + Mist made it hard to see all day.
 somme | 1 clear/dry/day ~ A clear, hot day is usually described. ; 2 clear/dry/dawn ~ The second attack began before dawn. The hour is recorded, the weather is assumed. ; 2.4 clear/dry/day ~ ; 4 fog/dry/day + The tanks came out of the mist. ; 4.6 clear/dry/day ~ ; 5 rain/mud/day + Rain turned the field into a swamp. ; 5.8 snow/mud/day + The battle ended in snow. ; 6 cloud/mud/day ~
 warsaw | 1 clear/dry/day ~ Summer weather is assumed.
@@ -101,10 +101,10 @@ pearl-harbor | 1 clear/dry ~ Broken cloud and sunshine are assumed. ; 3 haze/dry
 midway | 1 cloud/dry ~ Broken cloud is described over the Japanese fleet. How much is assumed.
 el-alamein | 1 clear/dry/day ~ ; 2 clear/dry/night + The attack began under a full moon. ; 3 dust/dry/day + Dust and traffic jams in the minefields. ; 4 clear/dry/night ~ The Australians attacked at night. The hour is recorded, the weather is assumed. ; 5 dust/dry/day ~ ; 6.6 rain/mud/day ~ Rain slowed the pursuit after the battle.
 stalingrad | 1 clear/dry/day ~ Hot, dry summer weather is assumed. ; 2 haze/dry/day ~ Smoke over the city. ; 3 haze/dry/day ~ ; 4 fog/snow/day + The attack began in thick fog, with snow on the ground. ; 4.6 snow/snow/day + A blizzard blinded the tank crews. ; 5 snow/snow/day ~ ; 6 cloud/snow/day ~ Hard winter weather is assumed.
-kursk | 1 clear/dry/day ~ ; 4 storm/mud/day ~ Thunderstorms are described in several accounts. ; 5 cloud/wet/day ~ ; 6 clear/dry/day ~
+kursk | 1 clear/dry/day ~ ; 4 storm/mud/day ~ Thunderstorms are described in several accounts. ; 5 cloud/wet/day ~ ; 5.5 rain/mud/day + Heavy showers in the afternoon of 12 July turned the roads to mud. ; 6 clear/wet/day ~
 normandy | 1 cloud/wet + Clouds and wind scattered the parachutists. ; 2 cloud/wet + Clouds hid the beaches from the bombers. ; 4 cloud/wet ~
 leyte-gulf | 1 clear/dry/dawn ~ The submarines attacked at dawn. The hour is recorded, the weather is assumed. ; 1.4 clear/dry/day ~ ; 3 clear/dry/night ~ The strait was fought over at night. The hour is recorded, the weather is assumed. ; 4 cloud/dry/night ~ Kurita came through in the dark. The clouds are assumed. ; 5 cloud/dry/dawn ~ ; 5.3 rain/dry/day + Low cloud and rain squalls hid the American carriers for a while. ; 6 clear/dry/day ~
-berlin | 1 haze/wet/night ~ The attack began before dawn, under searchlights. The hour is recorded, the weather is assumed. ; 1.5 haze/wet/day ~ ; 3 haze/dry/day ~ Smoke from the burning city. ; 5 haze/dry/dusk ~ ; 5.5 haze/dry/night ~ The building was entered in the evening. The hour is recorded, the weather is assumed. ; 6 rain/wet/day ~
+berlin | 1 rain/wet/night + It rained on the first day. The attack began before dawn, under searchlights. ; 1.5 rain/wet/day + ; 2 clear/wet/day + The next morning was clearer. ; 3 haze/dry/day ~ Smoke from the burning city. ; 3.2 storm/wet/day + Thunderstorms on 26 April. ; 3.6 haze/wet/day ~ Smoke from the burning city. ; 5 haze/dry/dusk ~ ; 5.5 haze/dry/night ~ The building was entered in the evening. The hour is recorded, the weather is assumed. ; 6 rain/wet/day ~
 huaihai | 1 cloud/dry/day ~ Grey weather is assumed. ; 5 snow/snow/day + Snow fell for days on the trapped army. ; 6 cloud/snow/day ~
 inchon | 1 cloud/dry/day ~ ; 2 cloud/dry/dawn ~ The first landing was at half past six in the morning. The hour is recorded, the weather is assumed. ; 2.5 cloud/dry/day ~ ; 3 rain/wet/dusk ~ Smoke and showers are assumed for the evening landing. ; 4 clear/dry/day ~
 chosin | 1 cloud/snow/day + Hard frost. ; 2 snow/snow/night + The attack came at night. ; 3 snow/snow/day ~ ; 4 cloud/snow/day ~ ; 5 snow/snow/day ~ ; 5.5 clear/snow/day ~ ; 6 cloud/snow/day ~
@@ -193,10 +193,10 @@ trench | 1 clear/dry/day ~ Clear weather is assumed. ; 5 cloud/wet/day + It was 
 mactan | 1 clear/dry ~ Clear weather is assumed. The start before daylight is recorded.
 nong-sarai | 1 clear/dry ~ Dry winter weather is assumed. ; 2 dust/dry ~ Dust over the fields is assumed. ; 5 clear/dry ~
 gate-pa | 1 rain/mud + The night was dark and rainy. ; 3 rain/mud + It rained steadily through the day.
-borodino | 1 haze/dry ~ Morning haze is assumed. ; 2 clear/dry ~ Dust and gun smoke covered the field, as witnesses wrote.
+borodino | 1 fog/dry + Thick mist lay on the field in the early morning. ; 2.45 clear/dry ~ ; 3 haze/dry + Later dust and haze covered the field.
 balaclava | 1 clear/dry/dawn ~ Clear autumn weather is assumed. Lord Raglan could see the whole valley. ; 2 =clock
 sagrajas | 1 clear/dry/dawn ~ Clear weather is assumed. ; 2 =clock ; 6 =dusk The king escaped in the dark.
 malta | 1 clear/dry/day ~ Clear, hot summer weather is assumed. ; 6 cloud/dry/day ~ At the beginning of September the weather was turning.
-rorkes-drift | 1 clear/dry/day ~ Clear weather is assumed. ; 3 clear/dry/dusk ~ The hospital burned as night fell. ; 4 clear/dry/night ~ The attacks went on in the dark. ; 6 clear/dry/dawn ~
+rorkes-drift | 1 clear/dry/day ~ Clear weather is assumed. ; 3 clear/dry/dusk ~ The hospital burned as night fell. ; 3.7 clear/dry/night ~ The attacks went on in the dark. ; 6 clear/dry/dawn ~ ; 6.4 clear/dry/day ~
 sakarya | 1 clear/dry/day ~ Hot, dry August weather is assumed. ; 6 cloud/dry/day ~ Clouds are assumed.
 iwo-jima | 1 clear/dry/day + The first day was clear and bright. ; 2 clear/dry/day ~ Smoke and dust hang over the beach. ; 5 clear/dry/night + The night attacks are recorded. The sky is assumed. ; 6 clear/dry/dawn ~ The last attack came before sunrise.

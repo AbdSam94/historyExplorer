@@ -21,7 +21,7 @@ phase 50 A throne on the field :: Rama Raya leaves his litter and sits on a rich
 phase 40 The regent is taken :: Riders cut their way to the throne, and the men who carry it run away. Rama Raya is caught and beheaded. His huge army falls apart, and his capital is plundered and never rebuilt. :: attested=The capture and death of Rama Raya and the end of the capital. ; disputed=Whether two of his generals changed sides.
 unit s_n a foot 18000 deccan-foot -1500,-3150,0,1500,260 Hussain Nizam Shah, centre :: Sultan of Ahmadnagar.
 1300,-3150 @0-1 | 0,-1250 @0-1 | . *0.9784 | !. *0.9461 | !. *0.8922 | !0,-300 *0.8706
-unit s_g a gun 60 bombard -1500,-2950,0,900,120 The hidden guns :: Large ones in front, small ones behind. The number is a guess.
+unit s_g a gun 60 great-gun@#c9973a@turban@#8f6242 -1500,-2950,0,900,120 The hidden guns :: Large ones in front, small ones behind. The number is a guess.
 1300,-2980 @0-1 | 0,-900 @0-1 | . | !. | !. | .
 unit s_a a light 2000 deccan-bow -1500,-2800,0,1200,60 Archers :: They stood in front of the guns and hid them.
 1300,-2850 @0-1 | 0,-700 @0-1 | !. | 1000,-1150 @0-0.3 | . | .
@@ -41,7 +41,7 @@ unit v_k b horse 4000 vijaya-rider 0,-1000,180,700,180 Rama Raya :: The real rul
 800,-1000 | 0,1500 @0-1 | . | 0,1100 | . | !~-200,1900 *0.3969
 unit v_e b elephant 100 war-elephant 0,-1250,180,1200,120 War elephants :: The number is a guess.
 800,-1250 | 0,1000 @0-1 | . | !0,250 *0.6984 | . *0.5979 | ~100,2300
-unit v_g b gun 40 cannon 0,-1700,180,1600,50 Cannons :: The number is a guess.
+unit v_g b gun 40 culverin@#e8dcc0@turban@#8f6242 0,-1700,180,1600,50 Cannons :: The number is a guess.
 900,-1700 | 0,250 @0-1 | !. | . | . | .
 unit v_t b foot 24000 vijaya-foot 2200,-1500,180,1200,300 Tirumala, left :: Brother of Rama Raya. He fled with what was left of the army.
 2800,-1500 | 1900,500 @0-1 | !1900,-150 *0.9497 | !1900,-650 *0.8995 | . *0.8593 | ~1900,2100 *0.6984

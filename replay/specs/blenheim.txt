@@ -31,11 +31,11 @@ unit a_c2 a horse 9500 horse-1700,dutch-horse-1700 -350,-1400,0,1300,130 Marlbor
 -350,-750 | -350,-420 | !-400,250 *0.96 | !-450,900 *0.92 | !-900,1500,-50 *0.91 | -1300,1400,-60
 unit a_h a foot 5500 dutch-1700 350,-1100,0,450,110 Holstein-Beck's men :: Dutch and Hanoverian infantry against Oberglauheim.
 350,-400 | !300,-150 *0.95 | !220,-60 *0.72 | !220,0 *0.7 | 300,400 | 300,900
-unit a_e1 a foot;dry 9500 prussian-1700,imperial-guard 1900,-1500,0,900,120 Eugene's infantry :: Prussians and Danes.
+unit a_e1 a foot;dry 9500 prussian-1700 1900,-1500,0,900,120 Eugene's infantry :: Prussians and Danes.
 2000,-200 | !2100,420 *0.93 | !2050,250 *0.85 | !2150,520 *0.8 | !2250,800 *0.75 | 2000,1700
 unit a_e2 a horse;dry 6500 austrian-horse-1700 1100,-1500,0,900,120 Eugene's cavalry :: 
 1150,-250 | !1200,250 *0.92 | !850,120,-30 *0.87 | !1200,350,0 *0.83 | 1250,900 | 1200,1800
-unit a_g a gun 66 field-gun -200,-900,0,2600,20 Allied guns :: 
+unit a_g a gun 66 field-cannon@#9c3b2e@tricorne -200,-900,0,2600,20 Allied guns :: 
 !-200,-350 | !. | !-200,-250 | !. | . | .
 unit f_b b foot 13000 french-1700 -1385,350,180,650,200 Garrison of Blenheim :: Under Clérambault, who drowned in the Danube.
 !. *0.99 | !-1385,280 *0.94 | !. *0.92 | !. *0.9 | !. *0.86 | *0.12
@@ -49,5 +49,5 @@ unit f_m b horse 9000 french-horse-1700 900,950,180,1200,130 Marsin's and the El
 . | !1100,500 *0.95 | !900,420 *0.9 | . | 900,1300,0 | 700,3200
 unit f_l b foot 12000 bavarian-1700,french-1700 2150,900,180,900,130 Bavarians at Lutzingen :: With a large battery beside the village.
 !. | !2150,650 *0.95 | !. *0.9 | !. *0.86 | !2100,1300,0 *0.82 | 1500,3300
-unit f_g b gun 90 field-gun 300,250,180,3400,20 French and Bavarian guns :: 
+unit f_g b gun 90 field-cannon@#8f8c84@tricorne 300,250,180,3400,20 French and Bavarian guns :: 
 !. | !. | !. | !*0.7 | *0.4 | .

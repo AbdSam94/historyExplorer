@@ -34,7 +34,7 @@ unit v_e a foot 150 voortrekker 52,-215,90,90,14 Boers, river side ::
 . | . | !. | . | . | .
 unit v_s a foot 150 voortrekker-servant -30,-225,0,70,30 Servants :: Black and mixed-race helpers and drivers. Their names are mostly lost.
 . | . | !. | . | . | .
-unit v_g a gun 2 field-gun 0,-155,0,60,8 Two small cannon :: One was called Grietjie.
+unit v_g a gun 2 field-cannon@#7a6a50@slouch 0,-155,0,60,8 Two small cannon :: One was called Grietjie.
 . | . | !. | . | . | .
 unit v_r a horse 250 boer-rider 0,-225,0,60,40 Riders with Pretorius :: Before this they had fought at the wagons.
 - | - | - | !150,250,20,250,40 @0.1-0.6 | !900,1100,30,400,50 @0-0.9 | 100,-20,180,120,40

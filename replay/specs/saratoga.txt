@@ -36,7 +36,7 @@ unit u_b a foot 3000 militia 200,-2300,0,700,100 Ten Broeck's militia :: They ca
 . | . | . | !350,300 @0.3-1 *0.99 | !200,900 *0.97 | 300,1700
 unit u_r a foot 4000 continental 1200,-2000,0,700,100 Troops above the river :: They stayed in their works.
 . | . | . | . | . | 1500,900
-unit u_g a gun 22 field-gun 300,-1330,0,1600,20 American guns :: 
+unit u_g a gun 22 field-cannon@#5a4a38@tricorne 300,-1330,0,1600,20 American guns :: 
 . | . | . | . | . | .
 unit k_f b foot 2000 redcoat-1700 -900,2700,170,250,500 Fraser's column :: Grenadiers and light infantry on high ground in the west.
 -800,1500,150 | !-600,1050,160,500,60 *0.93 | -300,1250,180,500,60 | !-500,850,190 *0.75 | !-250,1200 *0.68 | ~900,3300,20
@@ -48,6 +48,6 @@ unit k_b b foot 500 prussian-1700 -700,3000,170,120,250 Breymann's men ::
 -700,1900 | . | -780,1500,200,260,40 | . | !*0.5 | *0.4
 unit k_n b light 1600 native-musket,militia -1300,2900,170,400,120 Loyalists and Native allies :: Most of the Native warriors went home after the first battle.
 -1100,1700 | !-1000,1150 *0.97 | ~-700,2300,0 *0.96 | . | . | ~600,3700,20
-unit k_g b gun 40 field-gun 100,2900,180,300,100 British guns :: 
+unit k_g b gun 40 field-cannon@#2b3a5c@tricorne 100,2900,180,300,100 British guns :: 
 100,1700 | !0,1000,180,250,30 | 0,1300 | !100,880 *0.8 | *0.6 | 1100,3200,20
 doubt approximate Prisoners :: The bar counts killed and wounded. The 6,000 men who surrendered on 17 October come on top.

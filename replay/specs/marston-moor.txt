@@ -31,7 +31,7 @@ unit a_f a horse 3200 ironside 1200,-500,0,600,130 Fairfax's cavalry :: They had
 . | !1200,-60 *0.95 | !~1150,-500 *0.86 | ~900,-1900,190 *0.84 | ~700,-3000 | .
 unit a_y a foot 3000 musketeer-1600 700,-700,0,450,100 Yorkshire foot :: 
 . | !700,-150 *0.97 | !700,-100 *0.92 | !~600,-1100,180 *0.86 | ~600,-2200 | .
-unit a_g a gun 30 cannon -100,-600,0,1500,20 Allied guns :: 
+unit a_g a gun 30 culverin@#8a5a3a@slouch -100,-600,0,1500,20 Allied guns :: 
 !. | . | . | . | . | .
 unit r_b b horse 2900 cavalier -1250,250,180,700,130 Byron's cavalry :: The right wing.
 . | !-1250,300 *0.92 | !~-1200,900,0 *0.8 | ~-700,2600,30 *0.72 | ~200,4300 | .

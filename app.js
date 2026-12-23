@@ -85,11 +85,23 @@ function pick(b) { // a pin or a row
 
 // ---------- views ----------
 // The replay is the viewer's own page (replay/), shown in a frame so the two stay independent.
+// When a replay has played to its end, a small card offers what comes next: the next stop of the campaign, the next battle of the war, or the next one in time.
+function follows(b) {
+  const trip = backTo?.campaign && trips.of[backTo.campaign], stop = trip?.stops[backTo.stop]; if (trip) return stop ? ['Next stop', `${stop.name}, ${stop.short}`, () => open({ campaign: trip.id, stop: stop.num })] : null;
+  const later = l => l.slice(l.indexOf(b) + 1).find(o => o.replay), next = later(inWar[b.war]) || later(battles); return next ? ['Next battle', `${next.name}, ${yr(next.year)}`, () => toBattle(next, backTo)] : null;
+}
+let watch = 0;
+function watchEnd(f, b) {
+  const card = $('after'); let ran = false; clearInterval(watch); card.hidden = true; if (!f) return;
+  watch = setInterval(() => { let s = null; try { s = f.contentWindow.explorer?.state; } catch { return clearInterval(watch); } if (!s) return;
+    if (s.sec < s.total - 0.05) { ran ||= s.playing; card.hidden = true; } else if (ran) { ran = false; const next = follows(b); if (!next) return; const [kind, name, go] = next, close = btn('shut', () => { card.hidden = true; f.focus(); }, '×'); close.setAttribute('aria-label', 'Close');
+      card.style.bottom = `calc(${getComputedStyle(f.contentDocument.documentElement).getPropertyValue('--dock') || '112px'} + 12px)`; card.replaceChildren(btn('go', go, el('small', '', kind), el('b', '', name)), close); card.hidden = false; } }, 400);
+}
 function showReplay() {
   const box = $('film'), b = at.replay && battleOf[at.battle];
-  if (!b) { if (!box.hidden) { box.hidden = true; $('stage').replaceChildren(); } return; }
+  if (!b) { watchEnd(); if (!box.hidden) { box.hidden = true; $('stage').replaceChildren(); } return; }
   $('filmname').textContent = `${b.name}, ${yr(b.year)}`; if (!box.hidden && box.dataset.id === b.id) return;
-  const f = el('iframe'); f.title = `3D replay of ${b.name}`; f.allow = 'fullscreen; autoplay'; f.src = `replay/index.html#${b.id}`; f.onload = () => { box.className = 'ready'; try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && !f.contentDocument.querySelector('dialog[open], #menu:not([hidden]), #info:not([hidden])')) leaveReplay(); }); } catch { /* the replay lives elsewhere: its own way back remains */ } if (document.activeElement === $('back') || document.activeElement === document.body) f.focus(); }; box.className = ''; $('stage').replaceChildren(f); box.dataset.id = b.id; box.hidden = false; $('back').focus(); // our own way back shows only until the viewer, which has one, is there
+  const f = el('iframe'); f.title = `3D replay of ${b.name}`; f.allow = 'fullscreen; autoplay'; f.src = `replay/index.html#${b.id}`; f.onload = () => { box.className = 'ready'; try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && !f.contentDocument.querySelector('dialog[open], #menu:not([hidden]), #info:not([hidden])')) leaveReplay(); }); } catch { /* the replay lives elsewhere: its own way back remains */ } if (document.activeElement === $('back') || document.activeElement === document.body) f.focus(); }; box.className = ''; $('stage').replaceChildren(f); watchEnd(f, b); box.dataset.id = b.id; box.hidden = false; $('back').focus(); // our own way back shows only until the viewer, which has one, is there
 }
 const found = b => !at.century || b.century === at.century;
 const layerOf = b => b.layer || 'battle', seen = b => at.layers.has(layerOf(b)) && (!at.kind || !b.layer && (b.kind || 'land') === at.kind);
@@ -111,10 +123,11 @@ function showList() {
   list = everything().filter(b => found(b) && seen(b)); const fights = list.filter(b => !b.layer), groups = new Map(); for (const b of fights) groups.set(b.war, [...groups.get(b.war) || [], b]);
   const war = at.layers.has('battle'), others = list.length - fights.length, told = [war && (fights.length || !others) && many(fights.length, 'battle', 'battles'), others && many(others, 'event', 'events')].filter(Boolean).join(' and ') || many(0, 'event', 'events');
   const count = el('p', '', at.century ? `${age(at.century)[0].toUpperCase() + age(at.century).slice(1)}: ${told}` : `${told}.${war ? ' Choose a war to see its other battles and sieges.' : ''}`); count.id = 'count';
-  $('view').replaceChildren(...[...(at.kind || !war ? [] : trips.links(c => !at.century || trips.touches(c, at.century))), count, war ? kinds() : null].filter(Boolean),
-    ...past.layers.map(l => [l, list.filter(e => e.layer === l[0])]).filter(([, es]) => es.length).map(([l, es]) => layerSection(l, es)),
-    ...[...groups].map(([id, bs]) => { const w = warOf[id], n = inWar[id].length;
-      return el('section', 'war', btn('warname', () => open({ war: id }), el('span', '', el('h3', '', w.name), el('small', '', span(w))), el('i', '', n > bs.length ? `Show all ${n}` : 'View war')), el('div', bs.length > 3 ? 'rows' : '', ...bs.map(b => row(b)))); }));
+  const rest = past.layers.map(l => [l, list.filter(e => e.layer === l[0])]).filter(([, es]) => es.length).map(([l, es]) => layerSection(l, es));
+  const fought = [war ? kinds() : null, ...[...groups].map(([id, bs]) => { const w = warOf[id], n = inWar[id].length;
+    return el('section', 'war', btn('warname', () => open({ war: id }), el('span', '', el('h3', '', w.name), el('small', '', span(w))), el('i', '', n > bs.length ? `Show all ${n}` : 'View war')), el('div', bs.length > 3 ? 'rows' : '', ...bs.map(b => row(b)))); })].filter(Boolean);
+  // in the full list the folded layers stand first; in one century, where they are open, the battles do
+  $('view').replaceChildren(...(at.kind || !war ? [] : trips.links(c => !at.century || trips.touches(c, at.century))), count, ...(at.century ? [...fought, ...rest] : [...rest, ...fought]));
   map.setPins(list.map(b => Object.assign(b, { num: 0, rank: 5 + (b.replay ? 1 : 0) }))); map.fit(list, 7);
 }
 // ---------- search ----------
@@ -195,7 +208,9 @@ function show(keep) {
   if (at.battle) showBattle(); else if (at.event) past.show(at.event, everything().filter(o => o.century === past.of[at.event].century && at.layers.has(layerOf(o))), $('view')); else if (at.campaign) trips.show(at.campaign, at.stop); else if (at.war) showWar(); else showList(); showBorders();
   const c = at.battle ? battleOf[at.battle].century : at.event ? past.of[at.event].century : at.war || at.campaign ? null : at.q ? null : at.century;
   $('every').setAttribute('aria-pressed', !at.battle && !at.event && !at.war && !at.campaign && !at.century && !at.q);
-  for (const b of $('bars').children) { const on = +b.dataset.c === c; b.setAttribute('aria-pressed', on); if (on) b.scrollIntoView({ inline: 'center', block: 'nearest' }); }
+  const w = !at.battle && (at.war ? warOf[at.war] : trips.of[at.campaign]), cent = y => y < 0 ? -Math.ceil(-y / 100) : Math.ceil(y / 100); let first = null;
+  for (const b of $('bars').children) { const n = +b.dataset.c, on = n === c, spans = !!w && n >= cent(w.start) && n <= cent(w.end); b.setAttribute('aria-pressed', on); b.classList.toggle('in', spans); if (on || spans) first ||= b; }
+  first?.scrollIntoView({ inline: 'center', block: 'nearest' });
   if (up && tops.get(now.page)) $('view').scrollTop = tops.get(now.page); shown = now;
   folds();
 }

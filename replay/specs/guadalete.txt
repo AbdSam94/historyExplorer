@@ -14,19 +14,19 @@ phase 60 A wing stands aside :: On the last day part of the Visigoth cavalry doe
 phase 60 Into the gap :: Tariq's armoured horsemen charge into the open flank, and his infantry follows. :: attested=The cavalry charge, as reconstructed by David Lewis. ; guess=Which wing it was.
 phase 90 The last king :: The line breaks, and Roderic is killed with many nobles. Only his horse and a golden boot are found, a later story says. :: attested=The death of Roderic. ; disputed=The story of the boot.
 phase 90 Seven years :: With no king and no army left, town after town opens its gates. Within about seven years most of the peninsula is under Muslim rule. :: approximate=The length of the conquest.
-unit t_b1 a horse 2600 saracen-rider -700,-1000,0,520,70 Berber horsemen, left :: Newly converted to Islam.
+unit t_b1 a horse 2600 arab-rider:0.75,arab-mail-rider:0.25 -700,-1000,0,520,70 Berber horsemen, left :: Newly converted to Islam.
 -700,-450 | !-650,-250 *0.9066 | -700,-330 | !-600,120 *0.8249 | !-450,700,20 *0.7082 | -300,1700
-unit t_b2 a horse 2400 saracen-rider 700,-1000,0,520,70 Berber horsemen, right :: They fought with javelins and short spears.
+unit t_b2 a horse 2400 arab-rider:0.75,arab-mail-rider:0.25 700,-1000,0,520,70 Berber horsemen, right :: They fought with javelins and short spears.
 700,-450 | !650,-250 *0.9066 | 750,-330 | !800,250,-40 *0.8249 | !450,750,-50 *0.7082 | 300,1800
-unit t_m a horse 1500 saracen-rider 1100,-1300,0,300,70 Armoured cavalry :: In light mail, with turbans over iron caps.
+unit t_m a horse 1500 arab-mail-rider 1100,-1300,0,300,70 Armoured cavalry :: In light mail, with turbans over iron caps.
 1000,-700 | . | 1000,-500 | !700,420,-60 *0.8249 | !200,650,-60 *0.6732 | 100,1600,0
-unit t_f a foot 2500 saracen 0,-1100,0,620,60 Infantry :: Tariq commanded from here.
+unit t_f a foot 2500 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,-1100,0,620,60 Infantry :: Tariq commanded from here.
 0,-550 | !. *0.9416 | 0,-450 | !0,40 *0.7665 | !0,520 *0.5798 | 0,1200
 unit v_c b foot 8000 fyrd 0,1000,180,1000,90 Levies :: Free men and serfs from the royal lands.
 0,380 | !0,300 *0.9527 | 0,280 | !0,260 *0.8107 | !~-50,1000,0 *0.5266 | ~-100,2300 *0.432
-unit v_l b horse 2500 norman-knight -900,1000,180,460,80 Visigoth cavalry, right :: Nobles with their followers.
+unit v_l b horse 2500 visigoth-rider -900,1000,180,460,80 Visigoth cavalry, right :: Nobles with their followers.
 -900,400 | !-850,260 *0.9337 | -850,300 | !-700,280 *0.7633 | !~-700,1000,340 *0.5266 | ~-900,2400 *0.432
-unit v_r b horse 2500 norman-knight 900,1000,180,460,80 Visigoth cavalry, left :: Said to have gone over or simply stood aside.
+unit v_r b horse 2500 visigoth-rider 900,1000,180,460,80 Visigoth cavalry, left :: Said to have gone over or simply stood aside.
 900,400 | !850,260 *0.9527 | 1500,1000,60 | 2100,1500,60 *0.9053 | . | 2600,2100
 unit v_k b horse 2000 housecarl 0,1250,180,360,80 Roderic and his guard :: The king himself was in the middle.
 0,650 | . | . | !50,560 *0.7633 | !50,820 *0.1479 | *0.1006

@@ -932,8 +932,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "field-gun",
-     1.0
+     "howitzer-heavy@#7a7452",
+     0.6
+    ],
+    [
+     "gun-1900@#7a7452",
+     0.4
     ]
    ],
    "fight": [
@@ -1446,7 +1450,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1915",
      1.0
     ]
    ],
@@ -1784,7 +1788,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "british-1914",
+     "british-1915",
      1.0
     ]
    ],
@@ -2053,7 +2057,7 @@
    "at": "11:00",
    "weather": "haze",
    "ground": "dry",
-   "sure": "assumed",
+   "sure": "attested",
    "note": "Summer heat."
   },
   {

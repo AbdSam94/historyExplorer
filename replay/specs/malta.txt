@@ -46,7 +46,7 @@ unit k_b a foot 2400 arquebusier:.4,maltese:.4,malta-knight:.2 -780,330,0,560,60
 . | . | . | !*0.95 | !-780,430 *0.72 | -780,280
 unit k_s a foot 1500 arquebusier:.45,maltese:.4,malta-knight:.15 0,500,0,380,50 Senglea and St Michael :: Melchor de Robles came in July with 600 more men.
 . | . | . | !*0.88 | !*0.6 | .
-unit k_g a gun;dry 5 cannon -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
+unit k_g a gun;dry 5 culverin@#8e2430@morion -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
 . | . | . | !. | . | .
 unit k_m a horse 150 light-spear-rider 5200,400,-90,120,60 Riders from Mdina :: Captain Vincenzo Anastagi's horsemen.
 . | . | . | . | !3500,1700,120 @0-0.7 | 4800,600
@@ -64,7 +64,7 @@ unit o_c b foot 1500 azap,saracen:.5 4200,1500,170,350,120 Corsairs from Algiers
 . | !1900,-1300,90 *0.9 @0-0.95 | . *0.85 | !30,850,180 *0.6 | 900,1300 *0.45 | ~3700,3600 *0.4 @0-1
 unit o_b b ship;hauled 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissaries :: Pulled over the hill to get past the guns of St Angelo.
 - | - | - | !700,-80,-90 *0.05 @0-0.6 | - | -
-unit o_g b gun 65 siege-gun 3300,1650,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
+unit o_g b gun 65 culverin@#a8493a@turban@#a8754f:0.7,great-gun@#a8493a@turban@#a8754f:0.3 3300,1650,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
 2200,-700 | !900,-1700,90,500,40 | !. | !0,1500,180,1200,40 @0-1 | !. | ~2700,3200,120 @0-1
 unit o_f b ship;wet 130 galley -1000,-4200,120,500,400 Ottoman fleet :: It lay in a southern bay first and came to the harbour north of Sciberras when St Elmo had fallen.
 - | - | - | 2300,-3500,180,300,500 | . | .

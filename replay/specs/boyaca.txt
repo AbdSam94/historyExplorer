@@ -36,6 +36,6 @@ unit r_m b foot 1350 royal-foot,redcoat 3300,-900,270,150,450 Barreiro's main bo
 2300,-850 | 1500,-800,230 | !1350,-700,200,450,90 *0.94 | !1450,-600 *0.65 | *0.5 | *0.2
 unit r_c b horse 400 hussar 3700,-900,270,120,150 Royalist cavalry :: 
 2800,-700 | 2000,-600 | !1900,-650,200 *0.95 | ~2700,-300 *0.85 | ~4200,-200 | .
-unit r_g b gun 3 field-gun 3400,-800,270,80,20 Three guns :: 
+unit r_g b gun 3 field-cannon@#2b3a5c@shako 3400,-800,270,80,20 Three guns :: 
 2400,-800 | 1500,-750 | !1300,-730,200 | !*0.05 | . | .
 doubt disputed A battle or a skirmish? :: Few men died here, and some historians call it a small fight. Its result was large: it opened the way to the capital.

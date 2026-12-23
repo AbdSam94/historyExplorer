@@ -39,5 +39,5 @@ unit f_l b foot 400 french-1700,militia 700,2100,180,250,60 Troops by the river 
 . | 750,900 | !720,230 | !~700,500 *0.75 | ~600,1500,0 *0.7 | .
 unit f_b b foot 1500 french-1700,militia 300,-5200,0,250,200 Bougainville's force :: On the march from Cap-Rouge. Not counted in the 3,400.
 - | - | . | . | 300,-2900 | !300,-1700 *0.99
-unit f_g b gun 4 field-gun 100,1000,180,300,20 French guns :: Only a handful reached the field.
+unit f_g b gun 4 field-cannon@#d8d4c6@tricorne 100,1000,180,300,20 French guns :: Only a handful reached the field.
 . | !100,850 | !. | !. | *0.2 | .
