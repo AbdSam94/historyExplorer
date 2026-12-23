@@ -125,6 +125,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 16,606 and 8,065. Men who drop out include the wounded and captured, not only the dead."
  },
+ "clock": "days",
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2831,8 +2832,8 @@
   {
    "name": "Yorktown",
    "kind": "town",
-   "r": 0.0,
-   "f": 900.0,
+   "r": 100.0,
+   "f": 520.0,
    "note": "Shot to pieces during the siege."
   },
   {
@@ -3007,5 +3008,53 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear autumn weather is assumed."
+  },
+  {
+   "at": "08:30",
+   "light": "night",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The first trench was dug at night in stormy weather, under heavy cloud."
+  },
+  {
+   "at": "09:24",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "10:00",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The two forts were stormed after dark. The clouds are assumed."
+  },
+  {
+   "at": "11:00",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "A squall scattered the boats."
+  },
+  {
+   "at": "12:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 9
 }

@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   11.18
+  ],
+  [
+   12.78,
+   12.63
+  ],
+  [
+   26.21,
+   11.95
+  ],
+  [
+   38.95,
+   11.39
+  ],
+  [
+   51.15,
+   7.64
+  ],
+  [
+   59.58,
+   10.67
+  ]
+ ],
+ "lines": [
+  "July, eighteen sixty-six. Prussia and Austria fight, over who will lead Germany. In rain and fog, a Prussian army crosses a stream, at the village of Sadowa.",
+  "In a wood, on the left, one Prussian division stands against two Austrian corps. The Prussians have a rifle that can be loaded lying down. Whole Austrian battalions are shot to pieces.",
+  "But the Austrian guns are better. In the middle, the Prussians cannot move forward, and their king is worried. His general, Moltke, tells him that he will win not only the battle, but the war.",
+  "The Crown Prince has marched since morning, with a hundred thousand more men. At about half past two, they hit the open Austrian flank, and the Guard takes the village on the hill.",
+  "The Austrian commander sends his last reserves uphill, to win it back. In twenty minutes, they lose thousands of men.",
+  "Austrian horsemen and gunners stay behind, and let the army escape, over the river. Seven weeks after it began, the war is over. Prussia now leads Germany."
+ ]
+}

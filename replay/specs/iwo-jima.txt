@@ -1,0 +1,72 @@
+at 24.7798 141.3185
+bearing 315
+scale 1
+exag 1.5
+sea
+calm 1750,2280,150
+flood -5600,480 -4300,480 -3450,780 -2650,1000 -2450,1330 -2050,1580 -1850,1850 -1750,2250 -1000,2330 300,2330 600,2560 1500,2560 1700,2450 3500,2430 3500,5600 -5600,5600
+flood -5600,-450 -3450,-480 -3250,-700 -2250,-950 -1200,-1150 -200,-1450 150,-1700 900,-2250 2200,-2250 2200,-5600 -5600,-5600
+cover desert
+clock days
+level detailed
+lossword lost
+dead 26038 18500
+where Iwo Jima, a small island south of Tokyo :: A bare volcanic island, 8 km long. In the south stands the volcano Suribachi. The north is a rocky plateau. :: Built on modern elevation data. The island has risen since 1945 and its beaches have grown, so the shore was closer to the airfields.
+city Tokyo 35.68 139.69
+city Saipan 15.19 145.75 American bombers started here
+city Okinawa 26.33 127.8 The next battle
+place hill -4369 -223 Mount Suribachi :: A volcano.
+place pass -1822 -35 Airfield No. 1 ::
+place pass 614 43 Airfield No. 2 ::
+place pass 2158 228 Airfield No. 3 :: Not finished.
+place hill 1833 -311 Hill 382 :: Part of the "Meatgrinder".
+place hill 800 1586 Hill 362 ::
+place pass 875 -900 The Quarry ::
+side a #4f7a3a
+side b #b8322c
+view 1 -1300,-1700,3300,-35,26
+view 2 -1700,-800,1700,-40,22
+view 3 -3700,-300,1300,-60,24
+view 4 1000,0,2300,-40,26
+view 5 1800,1100,2300,-40,26
+view 6 1600,1700,1900,-60,26
+phase 60 06:00 19 February 1945: a clear morning :: The Americans want the airfields of Iwo Jima, halfway to Tokyo. General Kuribayashi knows that he cannot win. He has put 21,000 men into bunkers, caves and tunnels. At one minute before nine the first Marines land. :: attested=The minute, the clear weather and the tunnels.
+phase 120 Black ash :: For an hour almost nothing happens. The beach fills up with men and vehicles that sink into the loose ash. Then the Japanese open fire from everywhere. By evening 30,000 Marines are on land. At the Quarry one battalion has 150 of its 900 men left. :: attested=The hour of quiet, the ash and the losses at the Quarry.
+phase 90 The flag on Suribachi :: The 28th Marines cut off the volcano on the first day. On 23 February a patrol reaches the top and raises a flag on a water pipe. Later a bigger one goes up, and Joe Rosenthal takes the most famous picture of the war. Three of the six men in it are killed before the battle ends. :: attested=The date, the two flags and the fate of the six men.
+phase 120 The Meatgrinder :: The worst part is still to come. On the plateau in the north every bunker is joined to others by tunnels. Marines take a hill, and the enemy comes up again behind them. Flamethrowers and tanks that spit fire go in front. :: attested=The tunnels, the hills and the flamethrowers.
+phase 120 Night attacks :: The 9th Marines attack in the dark without any shelling and surprise their enemy. On 8 March a Japanese officer leads 1,000 men in a charge against his general's orders. In the morning 784 of them are dead. Marines reach the north coast. :: attested=The night attack, the charge and the numbers.
+phase 120 The gorge :: Kuribayashi's last men hold a gorge in the north-west. On 26 March some 300 come out in silence and attack the soldiers near the airfield. Then it is over. Some 6,800 Americans are dead and almost all of the Japanese. Only 216 are captured. :: attested=The last attack, the numbers of dead and the 216 prisoners. ; disputed=Whether Kuribayashi led the last attack himself.
+unit u_28 a foot 5500 marine-1945 -3150,-3200,0,500,150 28th Marines :: Harry Liversedge's regiment. It cut the island in two at its narrowest point.
+- | !-3300,-150,-30 *0.93 @0-0.7 | !-4050,-250,-90,350,150 *0.83 @0-0.7 | -2000,300,30 | !400,1500,20 *0.65 | !1400,1650,30 *0.55
+unit u_5 a foot 17000 marine-1945 -2400,-3300,0,800,220 5th Marine Division :: Under Keller Rockey. It fought its way up the west coast.
+- | !-2300,-450,10 *0.94 @0-0.7 | -1500,150,40 *0.9 | !300,900,45,900,200 *0.78 @0-0.6 | !900,1300,40 *0.7 | !1000,1450,30 *0.63
+unit u_4 a foot 21000 marine-1945 -900,-3300,0,1100,240 4th Marine Division :: Under Clifton Cates. It had the Quarry and later the Meatgrinder in front of it.
+- | !-900,-700,20 *0.88 @0-0.7 | !200,-350,40 *0.82 | !1250,-450,60,900,220 *0.68 @0-0.6 | !2000,-500,70 *0.62 | 2200,-600
+unit u_3 a foot 17000 marine-1945 -1700,-4300,0,900,220 3rd Marine Division :: Graves Erskine's men came as the reserve and took the middle.
+- | - | -1500,-600,20 @0-0.8 | !700,250,50,800,200 *0.88 @0-0.6 | !1900,900,45 *0.77 @0-0.7 | !2050,1350,0 *0.74
+unit u_t a tank 150 tank -1700,-3500,0,900,150 Sherman tanks :: Eight of them had flamethrowers instead of a gun.
+- | !-1600,-700,20 *0.85 @0.2-0.8 | -900,-250,45 *0.8 | !700,150,45 *0.65 | !1500,700,45 *0.55 | 1700,1300
+unit u_l a ship 60 steam -1700,-3700,0,2300,500 Landing ships ::
+-1700,-2500 | -1700,-2100 | -1700,-3000 | . | . | .
+unit u_n a ship 40 battleship -1500,-4700,90,500,3800 Fleet :: More than 500 ships in all. Only the nearest are drawn.
+!. | !. | !. | !. | . | .
+unit u_p a plane 60 plane-blue -2600,-5000,45,900,300 Navy and Marine aircraft :: From aircraft carriers.
+!-300,0 | !1200,300 | !-3500,-300,-90 | !1500,300,45 | !2100,1200 | 2600,2000
+unit j_s b foot 1900 japanese-1944 -4250,-200,90,350,250 Suribachi :: The tunnel to the rest of the island was never finished.
+. | !*0.8 | !*0.1 | *0.05 | - | -
+unit j_b b foot 1800 japanese-1944 -1500,-150,180,1700,200 Beach and Airfield No. 1 ::
+. | !*0.6 | !-500,100 *0.4 | !*0.1 | *0.03 | -
+unit j_c b foot 5500 japanese-1944 900,150,200,1300,350 Line at Airfield No. 2 :: The first main line across the island.
+. | !. *0.97 | !*0.9 | !*0.45 | !*0.12 | *0.03
+unit j_e b foot 5000 japanese-1944 1900,-450,220,700,350 Hill 382 and Turkey Knob :: The Marines called it the Meatgrinder.
+. | !*0.97 | !*0.95 | !*0.55 | !1950,-200 *0.12 | *0.04
+unit j_w b foot 3300 japanese-1944 1100,1500,200,700,350 Hill 362 ::
+. | . | . | !*0.7 | !*0.25 | *0.05
+unit j_k b foot 3400 japanese-1944 1950,1950,200,600,300 Kuribayashi :: Tadamichi Kuribayashi led the defence to the end.
+. | . | . | . | !*0.8 | !1950,1950 *0.12
+unit j_t b tank 23 tank-grey 1700,600,210,700,150 Tanks of Takeichi Nishi :: Dug in as guns. Takeichi Nishi commanded them.
+. | . | . | !*0.5 | !*0.1 | -
+unit j_g b gun 120 howitzer 1100,300,200,1700,400 Guns and mortars :: Hidden behind steel doors and in caves.
+. | !. | !*0.85 | !*0.5 | !*0.15 | *0.03
+doubt approximate Who is counted :: The table counts 110,000 Americans of all services. The replay shows the men of the three Marine divisions who landed, about 60,000. The loss count holds dead and wounded together.
+doubt approximate The last Japanese :: Perhaps 3,000 men still hid in caves when the battle was declared over. Many died there or were captured later.

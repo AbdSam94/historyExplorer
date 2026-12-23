@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   14.36
+  ],
+  [
+   15.96,
+   14.66
+  ],
+  [
+   31.41,
+   10.47
+  ],
+  [
+   42.69,
+   8.94
+  ],
+  [
+   52.43,
+   7.4
+  ],
+  [
+   60.63,
+   13.38
+  ]
+ ],
+ "lines": [
+  "September, eighteen seventy. A French army is resting at Sedan, and with it, the emperor, Napoleon the Third. Before sunrise, Bavarian troops cross the river, and fight for every house of the village of Bazeilles.",
+  "The French marshal is wounded, at the very start. A second general takes over, and orders a retreat. Then a third one shows a letter from Paris, takes over, and cancels it. Meanwhile, the Germans march round both sides.",
+  "By noon, the ring is closed. More than four hundred German guns stand on the hills, and fire into the crowded French army. They reach further than any French gun.",
+  "To open a way out, French horsemen charge down the hill, three times. Oh, the brave men, says the king of Prussia, as he watches them.",
+  "The last woods fall. A final attempt to break out fails. Napoleon has a white flag raised over the town.",
+  "The next morning, the whole army surrenders, a hundred and four thousand men, and the emperor with it. In Paris, a republic is declared. Four months later, a German Empire is founded, at Versailles."
+ ]
+}

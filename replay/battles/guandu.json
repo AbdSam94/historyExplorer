@@ -115,6 +115,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 110,000."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2313,5 +2314,37 @@
     3171
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey autumn weather is assumed."
+  },
+  {
+   "at": "12:15",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The raid on Wuchao was made at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "13:54",
+   "light": "dawn",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "14:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ]
 }

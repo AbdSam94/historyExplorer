@@ -115,11 +115,12 @@
    [
     "Losses",
     "Unknown",
-    "About 80,000 as recorded"
+    "About 80,000 killed, 20,000 captured, as recorded"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 295,000 and 100,000."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -1952,6 +1953,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 4 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Han",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -1965,5 +1971,38 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed."
+  },
+  {
+   "at": "11:30",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The songs were sung at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "14:00",
+   "light": "dawn",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "14:48",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 1
 }

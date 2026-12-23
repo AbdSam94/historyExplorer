@@ -1,0 +1,2256 @@
+{
+ "id": "ayacucho",
+ "title": "Ayacucho, 1824",
+ "summary": "Sucre's outnumbered army captured the Spanish viceroy.",
+ "date": "9 December 1824",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The plain of Quinua, near Ayacucho, Peru",
+  "text": "A small grass plain 3,300 metres above the sea, under the steep Condorcunca.",
+  "note": "The plain is a historic site with a monument. Positions follow the usual battle plans.",
+  "at": [
+   -13.04,
+   -74.13
+  ],
+  "label": "Ayacucho",
+  "views": [
+   [
+    "Region",
+    -13.04,
+    -74.13,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -13.04,
+    -74.13,
+    68.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/ayacucho-region.jpg",
+    "x": 0.284332275390625,
+    "y": 0.5294189453125,
+    "w": 0.019439697265625,
+    "h": 0.014251708984375
+   },
+   {
+    "file": "maps/ayacucho-field.jpg",
+    "x": 0.293914794921875,
+    "y": 0.5364141464233398,
+    "w": 0.00033664703369140625,
+    "h": 0.0002493858337402344
+   }
+  ],
+  "places": [
+   [
+    "Lima",
+    -12.046,
+    -77.043,
+    "city",
+    1,
+    "Capital of Peru"
+   ],
+   [
+    "Cusco",
+    -13.532,
+    -71.967,
+    "city",
+    1,
+    "Last seat of the Spanish viceroy"
+   ]
+  ]
+ },
+ "terrain": "battles/ayacucho-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 0.8,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.8 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 4,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Patriots",
+   "short": "Patriots",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Antonio José de Sucre",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Royalists",
+   "short": "Royalists",
+   "color": "#b88a1e",
+   "leaders": [
+    [
+     "José de la Serna",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "5,800 to 8,500",
+    "6,900 to 9,300"
+   ],
+   [
+    "Losses",
+    "370 killed, 609 wounded",
+    "About 1,800 killed, 700 wounded, 2,000 or more captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 6,581 and 8,220. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 2203,
+   "hills": 903
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "08:00",
+   "end": "09:15",
+   "play": 20,
+   "title": "Under the mountain",
+   "text": "On 9 December 1824 the last Spanish viceroy in South America, José de la Serna, holds the heights. His men have food for less than five days. Antonio José de Sucre waits for him on the plain below.",
+   "sure": [
+    [
+     "attested",
+     "The hungry royalists on the heights."
+    ],
+    [
+     "estimated",
+     "5,800 to 8,500 patriots and 6,900 to 9,300 royalists."
+    ]
+   ],
+   "camera": {
+    "r": -48,
+    "f": -1143,
+    "dist": 1959,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:15",
+   "end": "10:15",
+   "play": 16,
+   "title": "Friends say goodbye",
+   "text": "Before the fight, officers and brothers from both armies meet between the lines and embrace. Most of the royalist soldiers were born in Peru.",
+   "sure": [
+    [
+     "attested",
+     "The meeting before the battle."
+    ],
+    [
+     "attested",
+     "Few of the royalists came from Spain."
+    ]
+   ],
+   "camera": {
+    "r": -48,
+    "f": -1143,
+    "dist": 1500,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:15",
+   "end": "11:15",
+   "play": 37,
+   "title": "Valdés attacks",
+   "text": "The royalist general Valdés comes round through a valley and strikes the patriot left, held by La Mar's Peruvians. They bend but do not break, and get help from the reserve.",
+   "sure": [
+    [
+     "attested",
+     "The attack of Valdés on La Mar."
+    ]
+   ],
+   "camera": {
+    "r": -871,
+    "f": -909,
+    "dist": 704,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:15",
+   "end": "12:15",
+   "play": 30,
+   "title": "At the pace of victors",
+   "text": "The rest of the royalists come down the slope in long lines. General Córdova, 25 years old, lifts his hat and calls his men forward. They strike before the enemy can form.",
+   "sure": [
+    [
+     "attested",
+     "Córdova's attack on troops still coming down."
+    ],
+    [
+     "tradition",
+     "His order, \"arms as you please, at the pace of victors\"."
+    ]
+   ],
+   "camera": {
+    "r": 388,
+    "f": 519,
+    "dist": 862,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:15",
+   "end": "13:15",
+   "play": 34,
+   "title": "The viceroy falls",
+   "text": "Miller's cavalry charges in the middle. The viceroy is wounded and captured. By one o'clock the royalists are running back up the mountain.",
+   "sure": [
+    [
+     "attested",
+     "The capture of the viceroy and the end at about one."
+    ]
+   ],
+   "camera": {
+    "r": 415,
+    "f": 1094,
+    "dist": 723,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:15",
+   "end": "14:15",
+   "play": 18,
+   "title": "The end of an empire",
+   "text": "General Canterac signs the surrender. After three hundred years, Spanish rule on the mainland of South America is over, except for a few forts.",
+   "sure": [
+    [
+     "attested",
+     "The surrender signed by Canterac."
+    ]
+   ],
+   "camera": {
+    "r": 391,
+    "f": 1305,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "p_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Córdova's Colombians",
+   "men": 2300,
+   "led": "Antonio José de Sucre",
+   "about": "The right wing.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ],
+    [
+     "13:00",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     700.0,
+     -900.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     700.0,
+     -900.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     700.0,
+     -900.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     700.0,
+     -900.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     700.0,
+     -900.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     650.0,
+     450.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.9704,
+     0.25
+    ],
+    [
+     "12:15",
+     650.0,
+     450.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.9013,
+     0.25
+    ],
+    [
+     "12:18",
+     650.0,
+     450.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.9013,
+     0.25
+    ],
+    [
+     "13:03",
+     600.0,
+     1000.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8887,
+     0.25
+    ],
+    [
+     "13:15",
+     600.0,
+     1000.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8591,
+     0.25
+    ],
+    [
+     "13:18",
+     600.0,
+     1000.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8591,
+     0.25
+    ],
+    [
+     "14:03",
+     500.0,
+     1500.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8591,
+     0.05
+    ],
+    [
+     "14:15",
+     500.0,
+     1500.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8591,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "La Mar's Peruvians",
+   "men": 1580,
+   "led": "Antonio José de Sucre",
+   "about": "The left wing.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "militia",
+     1.0
+    ],
+    [
+     "french-line",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:00",
+     "11:14",
+     "front"
+    ],
+    [
+     "11:17",
+     "12:14",
+     "front"
+    ],
+    [
+     "13:00",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -900.0,
+     -900.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     -900.0,
+     -900.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     -900.0,
+     -900.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     -900.0,
+     -900.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     -900.0,
+     -950.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.945,
+     0.25
+    ],
+    [
+     "11:15",
+     -900.0,
+     -950.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8168,
+     0.25
+    ],
+    [
+     "12:15",
+     -900.0,
+     -950.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7745,
+     0.25
+    ],
+    [
+     "12:18",
+     -900.0,
+     -950.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7745,
+     0.25
+    ],
+    [
+     "13:03",
+     -1000.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7703,
+     0.25
+    ],
+    [
+     "13:15",
+     -1000.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7604,
+     0.25
+    ],
+    [
+     "13:18",
+     -1000.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7604,
+     0.25
+    ],
+    [
+     "14:03",
+     -900.0,
+     400.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7604,
+     0.05
+    ],
+    [
+     "14:15",
+     -900.0,
+     400.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7604,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Lara's reserve",
+   "men": 1700,
+   "led": "Antonio José de Sucre",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-line",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:00",
+     "11:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -100.0,
+     -1700.0,
+     0.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     -100.0,
+     -1700.0,
+     0.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     -100.0,
+     -1700.0,
+     0.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     -100.0,
+     -1700.0,
+     0.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     -650.0,
+     -1150.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9746,
+     0.25
+    ],
+    [
+     "11:15",
+     -650.0,
+     -1150.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9154,
+     0.25
+    ],
+    [
+     "12:15",
+     -650.0,
+     -1150.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9154,
+     0.05
+    ],
+    [
+     "12:18",
+     -650.0,
+     -1150.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9154,
+     0.05
+    ],
+    [
+     "13:03",
+     -500.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9112,
+     0.05
+    ],
+    [
+     "13:15",
+     -500.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8872,
+     0.05
+    ],
+    [
+     "13:18",
+     -500.0,
+     -300.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8872,
+     0.05
+    ],
+    [
+     "14:03",
+     -300.0,
+     500.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8872,
+     0.05
+    ],
+    [
+     "14:15",
+     -300.0,
+     500.0,
+     -10.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8872,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_m",
+   "side": "a",
+   "kind": "horse",
+   "label": "Miller's cavalry",
+   "men": 1000,
+   "led": "Antonio José de Sucre",
+   "about": "William Miller was an Englishman. His riders came from Colombia, Peru and Argentina.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hussar",
+     1.0
+    ],
+    [
+     "cossack",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ],
+    [
+     "13:00",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -50.0,
+     -1100.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     -50.0,
+     -1100.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     -50.0,
+     -1100.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     -50.0,
+     -1100.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     -50.0,
+     -1100.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     150.0,
+     150.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9831,
+     0.25
+    ],
+    [
+     "12:15",
+     150.0,
+     150.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9436,
+     0.25
+    ],
+    [
+     "12:18",
+     150.0,
+     150.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9436,
+     0.25
+    ],
+    [
+     "13:03",
+     150.0,
+     900.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9352,
+     0.25
+    ],
+    [
+     "13:15",
+     150.0,
+     900.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9154,
+     0.25
+    ],
+    [
+     "13:18",
+     150.0,
+     900.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9154,
+     0.25
+    ],
+    [
+     "14:03",
+     200.0,
+     1300.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9154,
+     0.05
+    ],
+    [
+     "14:15",
+     200.0,
+     1300.0,
+     0.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9154,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "p_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "One gun",
+   "men": 1,
+   "led": "Antonio José de Sucre",
+   "about": "The patriots had only one gun left.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:17",
+     "11:14",
+     "front"
+    ],
+    [
+     "11:17",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:15",
+     200.0,
+     -800.0,
+     0.0,
+     20.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_v",
+   "side": "b",
+   "kind": "foot",
+   "label": "Valdés's vanguard",
+   "men": 2006,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "royal-foot",
+     1.0
+    ],
+    [
+     "redcoat",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:00",
+     "11:14",
+     "front"
+    ],
+    [
+     "11:17",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -1700.0,
+     1300.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:04",
+     -1700.0,
+     1300.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1700.0,
+     900.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     -1700.0,
+     900.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     -1700.0,
+     900.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     -1700.0,
+     900.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     -1050.0,
+     -650.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9779,
+     0.25
+    ],
+    [
+     "11:15",
+     -1050.0,
+     -650.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9265,
+     0.25
+    ],
+    [
+     "12:15",
+     -1050.0,
+     -650.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.874,
+     0.25
+    ],
+    [
+     "12:18",
+     -1050.0,
+     -650.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.874,
+     0.25
+    ],
+    [
+     "13:03",
+     -1500.0,
+     800.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.8488,
+     0.85
+    ],
+    [
+     "13:15",
+     -1500.0,
+     800.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.706,
+     0.85
+    ],
+    [
+     "14:15",
+     -1500.0,
+     800.0,
+     190.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.5275,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_m",
+   "side": "b",
+   "kind": "foot",
+   "label": "Monet's division",
+   "men": 2000,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "royal-foot",
+     1.0
+    ],
+    [
+     "redcoat",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     0.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     0.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     0.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     0.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     50.0,
+     600.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9212,
+     0.25
+    ],
+    [
+     "12:15",
+     50.0,
+     600.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.7375,
+     0.25
+    ],
+    [
+     "12:18",
+     50.0,
+     600.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.7375,
+     0.25
+    ],
+    [
+     "13:03",
+     -100.0,
+     1900.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.7138,
+     0.85
+    ],
+    [
+     "13:15",
+     -100.0,
+     1900.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.58,
+     0.85
+    ],
+    [
+     "14:15",
+     -100.0,
+     1900.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.4224,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_vi",
+   "side": "b",
+   "kind": "foot",
+   "label": "Villalobos's division",
+   "men": 1700,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "royal-foot",
+     1.0
+    ],
+    [
+     "redcoat",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     800.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     800.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     800.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     800.0,
+     1700.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     800.0,
+     1200.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     800.0,
+     1200.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     800.0,
+     1200.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     700.0,
+     680.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.8897,
+     0.25
+    ],
+    [
+     "12:15",
+     700.0,
+     680.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.6325,
+     0.25
+    ],
+    [
+     "12:18",
+     700.0,
+     680.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.6325,
+     0.25
+    ],
+    [
+     "13:03",
+     600.0,
+     2000.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.612,
+     0.85
+    ],
+    [
+     "13:15",
+     600.0,
+     2000.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.496,
+     0.85
+    ],
+    [
+     "14:15",
+     600.0,
+     2000.0,
+     180.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.3699,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Carratalá's reserve",
+   "men": 1200,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "royal-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:17",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     400.0,
+     2300.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     400.0,
+     2300.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     400.0,
+     2300.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     400.0,
+     2300.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     400.0,
+     1800.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     400.0,
+     1800.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     400.0,
+     1800.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     400.0,
+     1400.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:15",
+     400.0,
+     1400.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:15",
+     400.0,
+     1400.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.79,
+     0.25
+    ],
+    [
+     "14:15",
+     400.0,
+     1400.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.4749,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_f",
+   "side": "b",
+   "kind": "horse",
+   "label": "Ferraz's cavalry",
+   "men": 1300,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hussar",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     300.0,
+     2000.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     300.0,
+     2000.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     300.0,
+     2000.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     300.0,
+     2000.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:03",
+     350.0,
+     1600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     350.0,
+     1600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:18",
+     350.0,
+     1600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:03",
+     300.0,
+     600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.937,
+     0.25
+    ],
+    [
+     "12:15",
+     300.0,
+     600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.79,
+     0.25
+    ],
+    [
+     "12:18",
+     300.0,
+     600.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.79,
+     0.25
+    ],
+    [
+     "13:03",
+     300.0,
+     2100.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.7664,
+     0.85
+    ],
+    [
+     "13:15",
+     300.0,
+     2100.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.6325,
+     0.85
+    ],
+    [
+     "14:15",
+     300.0,
+     2100.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.4749,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_g",
+   "side": "b",
+   "kind": "gun",
+   "label": "Royalist guns",
+   "men": 14,
+   "led": "José de la Serna",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:17",
+     "11:14",
+     "front"
+    ],
+    [
+     "12:00",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     500.0,
+     1500.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     500.0,
+     1500.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:15",
+     500.0,
+     1500.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     500.0,
+     1500.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:18",
+     500.0,
+     1500.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:03",
+     500.0,
+     1000.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:15",
+     500.0,
+     1000.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:15",
+     500.0,
+     1000.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     0.0549,
+     0.05
+    ],
+    [
+     "14:15",
+     500.0,
+     1000.0,
+     180.0,
+     600.0,
+     20.0,
+     0,
+     0,
+     0.0549,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Quinua",
+   "kind": "town",
+   "r": 1389.0,
+   "f": -1356.0,
+   "note": ""
+  },
+  {
+   "name": "Condorcunca",
+   "kind": "hill",
+   "r": -300.0,
+   "f": 1500.0,
+   "note": "The mountain where the royalists had camped."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "A secret deal?",
+   "Some later writers said that the royalists had agreed to lose. There is no proof for it, and the losses speak against it."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Ayacucho, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Ayacucho"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 12
+}

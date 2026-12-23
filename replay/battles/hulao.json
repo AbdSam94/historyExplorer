@@ -1,0 +1,2803 @@
+{
+ "id": "hulao",
+ "title": "Hulao, 621",
+ "summary": "Li Shimin let a far larger army wait in line for a whole morning. When it grew tired and thirsty, he charged.",
+ "date": "28 May 621",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Hulao Pass, in Henan, China",
+  "text": "Steep hills in the west, a flat valley with a stream, then a cliff and the great plain. The Yellow River runs in the north.",
+  "note": "The valley is certain. The lines are approximate.",
+  "at": [
+   34.8405,
+   113.223
+  ],
+  "label": "Hulao",
+  "views": [
+   [
+    "Region",
+    34.8405,
+    113.223,
+    2.4
+   ],
+   [
+    "Battlefield",
+    34.8405,
+    113.223,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/hulao-region.jpg",
+    "x": 0.804779052734375,
+    "y": 0.388031005859375,
+    "w": 0.019439697265625,
+    "h": 0.01690673828125
+   },
+   {
+    "file": "maps/hulao-field.jpg",
+    "x": 0.8142580986022949,
+    "y": 0.3964529037475586,
+    "w": 0.000499725341796875,
+    "h": 0.000370025634765625
+   }
+  ],
+  "places": [
+   [
+    "Luoyang",
+    34.62,
+    112.454,
+    "city",
+    1,
+    "Under siege by the Tang since the summer before"
+   ],
+   [
+    "Chang'an",
+    34.264,
+    108.944,
+    "city",
+    1,
+    "Capital of the Tang, today Xi'an"
+   ],
+   [
+    "Kaifeng",
+    34.797,
+    114.307,
+    "city",
+    1,
+    "A city on the plain in the east"
+   ]
+  ]
+ },
+ "terrain": "battles/hulao-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 35.0
+ },
+ "figure": {
+  "men": 46,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Tang",
+   "short": "Tang",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Li Shimin",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Xia",
+   "short": "Xia",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Dou Jiande",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Probably under 10,000",
+    "100,000 to 120,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "3,000 killed, about 50,000 captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 9,500 and 102,300."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 2210,
+   "hills": 52
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 20,
+   "title": "Spring 621: the gate to Luoyang",
+   "text": "Prince Li Shimin of the Tang is besieging Luoyang. Now Dou Jiande of Xia comes to save the city, with more than 100,000 men. Li Shimin leaves most of his army behind, takes 3,500 men and closes the pass of Hulao.",
+   "sure": [
+    [
+     "attested",
+     "The siege, the relief army and the march to the pass."
+    ]
+   ],
+   "camera": {
+    "r": 82,
+    "f": 2334,
+    "dist": 2885,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 41,
+   "title": "28 May: the empty meadow",
+   "text": "He sends 1,000 horses across the Yellow River, so that Dou thinks the riders have left. In the night they come back. In the morning Dou lines up his army along the stream and offers battle.",
+   "sure": [
+    [
+     "attested",
+     "The trick with the horses."
+    ]
+   ],
+   "camera": {
+    "r": -127,
+    "f": 630,
+    "dist": 1500,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "12:30",
+   "play": 17,
+   "title": "Let them stand",
+   "text": "The Tang do not come down. They stay in the hills and wait, from about eight until noon. Only a few hundred riders of each side fight a duel by the water.",
+   "sure": [
+    [
+     "attested",
+     "The long wait and the fight of 200 against 300 riders."
+    ]
+   ],
+   "camera": {
+    "r": -321,
+    "f": -497,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "13:15",
+   "play": 19,
+   "title": "Noon: thirst",
+   "text": "The men of Xia are tired and thirsty. Some sit down, some walk to the stream to drink. Li Shimin sees it from above. He sends 300 riders to test them, and the line falls into confusion.",
+   "sure": [
+    [
+     "attested",
+     "The thirst and the first attack."
+    ]
+   ],
+   "camera": {
+    "r": -47,
+    "f": 306,
+    "dist": 810,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:15",
+   "end": "14:05",
+   "play": 22,
+   "title": "Everyone at once",
+   "text": "Now Li Shimin charges with all his riders. Dou orders his army back to the cliff, but the order does not reach everyone. A young cousin of the prince rides through the enemy and back, again and again, until his armour is full of arrows.",
+   "sure": [
+    [
+     "attested",
+     "The charge, the failed retreat and the ride of Li Daoxuan."
+    ]
+   ],
+   "camera": {
+    "r": 610,
+    "f": 756,
+    "dist": 1500,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:05",
+   "end": "14:55",
+   "play": 22,
+   "title": "Tang flags on the cliff",
+   "text": "The prince breaks through and plants his flags on the cliff behind the enemy. Then the army of Xia falls apart. 3,000 are killed, and 50,000 are taken, among them Dou himself. A week later Luoyang gives up too.",
+   "sure": [
+    [
+     "attested",
+     "The flags, the numbers and the capture of Dou Jiande."
+    ]
+   ],
+   "camera": {
+    "r": 102,
+    "f": 393,
+    "dist": 792,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "t_k",
+   "side": "a",
+   "kind": "horse",
+   "label": "Li Shimin",
+   "men": 1000,
+   "led": "Li Shimin",
+   "about": "The prince with his best riders, in heavy armour.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tang-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:53",
+     "14:04",
+     "front"
+    ],
+    [
+     "14:43",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -345.0,
+     -1260.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -345.0,
+     -1260.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -345.0,
+     -1260.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:10",
+     -345.0,
+     -1260.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     -398.0,
+     -1025.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -398.0,
+     -1025.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -398.0,
+     -1025.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     -398.0,
+     -1025.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:55",
+     -410.0,
+     188.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9855,
+     0.25
+    ],
+    [
+     "14:05",
+     -410.0,
+     188.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9517,
+     0.25
+    ],
+    [
+     "14:08",
+     -410.0,
+     188.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9517,
+     0.25
+    ],
+    [
+     "14:45",
+     -301.0,
+     1147.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9408,
+     0.25
+    ],
+    [
+     "14:55",
+     -301.0,
+     1147.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9155,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "t_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Tang cavalry",
+   "men": 1500,
+   "led": "Li Shimin",
+   "about": "Some of the best horsemen in China.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tang-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:53",
+     "14:04",
+     "front"
+    ],
+    [
+     "14:43",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     221.0,
+     -1271.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     221.0,
+     -1271.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     221.0,
+     -1271.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:10",
+     221.0,
+     -1271.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     72.0,
+     -900.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     72.0,
+     -900.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     72.0,
+     -900.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     72.0,
+     -900.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:55",
+     172.0,
+     392.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.9819,
+     0.25
+    ],
+    [
+     "14:05",
+     172.0,
+     392.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "14:08",
+     172.0,
+     392.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "14:45",
+     319.0,
+     1377.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.9287,
+     0.25
+    ],
+    [
+     "14:55",
+     319.0,
+     1377.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.9034,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "t_y",
+   "side": "a",
+   "kind": "horse",
+   "label": "Yuwen Shiji",
+   "men": 300,
+   "led": "Li Shimin",
+   "about": "The 300 who made the first attack.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tang-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:12",
+     "13:14",
+     "front"
+    ],
+    [
+     "13:53",
+     "14:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     728.0,
+     -1119.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     728.0,
+     -1119.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     728.0,
+     -1119.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:10",
+     728.0,
+     -1119.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     516.0,
+     -657.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     516.0,
+     -657.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     516.0,
+     -657.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     651.0,
+     185.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "13:18",
+     651.0,
+     185.0,
+     0.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "13:55",
+     1207.0,
+     506.0,
+     60.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.9215,
+     0.25
+    ],
+    [
+     "14:05",
+     1207.0,
+     506.0,
+     60.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.8792,
+     0.25
+    ],
+    [
+     "14:08",
+     1207.0,
+     506.0,
+     60.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.8792,
+     0.25
+    ],
+    [
+     "14:45",
+     1401.0,
+     1185.0,
+     30.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.8792,
+     0.05
+    ],
+    [
+     "14:55",
+     1401.0,
+     1185.0,
+     30.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.8792,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_d",
+   "side": "a",
+   "kind": "horse",
+   "label": "Li Daoxuan",
+   "men": 500,
+   "led": "Li Shimin",
+   "about": "18 years old, a cousin of the prince.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tang-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:53",
+     "14:04",
+     "front"
+    ],
+    [
+     "14:43",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1086.0,
+     -1072.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1086.0,
+     -1072.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     1086.0,
+     -1072.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:10",
+     1086.0,
+     -1072.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     873.0,
+     -610.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     873.0,
+     -610.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     873.0,
+     -610.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     873.0,
+     -610.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:55",
+     606.0,
+     967.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9819,
+     0.25
+    ],
+    [
+     "14:05",
+     606.0,
+     967.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "14:08",
+     606.0,
+     967.0,
+     0.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "14:21",
+     606.0,
+     967.0,
+     200.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9396,
+     0.25
+    ],
+    [
+     "14:45",
+     209.0,
+     418.0,
+     200.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9287,
+     0.25
+    ],
+    [
+     "14:55",
+     209.0,
+     418.0,
+     200.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9034,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "t_n",
+   "side": "a",
+   "kind": "horse",
+   "label": "The horses across the river",
+   "men": 1000,
+   "led": "Li Shimin",
+   "about": "Sent over the Yellow River and brought back at night.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:53",
+     "14:04",
+     "front"
+    ],
+    [
+     "14:43",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2116.0,
+     -1278.0,
+     330.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:27",
+     -2116.0,
+     -1278.0,
+     330.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -2654.0,
+     -908.0,
+     330.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -1178.0,
+     -1504.0,
+     60.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1178.0,
+     -1504.0,
+     60.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:10",
+     -1178.0,
+     -1504.0,
+     60.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     -1055.0,
+     -1281.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -1055.0,
+     -1281.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -1055.0,
+     -1281.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     -1055.0,
+     -1281.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:55",
+     -1120.0,
+     166.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9855,
+     0.25
+    ],
+    [
+     "14:05",
+     -1120.0,
+     166.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9517,
+     0.25
+    ],
+    [
+     "14:08",
+     -1120.0,
+     166.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9517,
+     0.25
+    ],
+    [
+     "14:45",
+     -1048.0,
+     1099.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9408,
+     0.25
+    ],
+    [
+     "14:55",
+     -1048.0,
+     1099.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9155,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "t_f",
+   "side": "a",
+   "kind": "foot",
+   "label": "Foot soldiers on the heights",
+   "men": 4200,
+   "led": "Li Shimin",
+   "about": "They held the hills for a month.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tang-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:43",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     -57.0,
+     -1194.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:55",
+     -12.0,
+     -620.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:05",
+     -12.0,
+     -620.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:08",
+     -12.0,
+     -620.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:45",
+     65.0,
+     385.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     0.9927,
+     0.25
+    ],
+    [
+     "14:55",
+     65.0,
+     385.0,
+     0.0,
+     1100.0,
+     90.0,
+     0,
+     0,
+     0.9758,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "t_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Garrison of Sishui",
+   "men": 1000,
+   "led": "Li Shimin",
+   "about": "Men with crossbows by the town.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:05",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:08",
+     -1294.0,
+     -1178.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:45",
+     -1101.0,
+     -499.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:55",
+     -1101.0,
+     -499.0,
+     0.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_k",
+   "side": "b",
+   "kind": "horse",
+   "label": "Dou Jiande",
+   "men": 3000,
+   "led": "Dou Jiande",
+   "about": "Once a farmer, now ruler of the north-east.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:52",
+     "14:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -132.0,
+     2419.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -132.0,
+     2419.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -132.0,
+     2419.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -50.0,
+     1187.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -50.0,
+     1187.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -50.0,
+     1187.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -50.0,
+     1187.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:05",
+     -49.0,
+     1663.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.9623,
+     0.85
+    ],
+    [
+     "14:55",
+     -858.0,
+     2182.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.8924,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "x_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Xia right wing",
+   "men": 22000,
+   "led": "Dou Jiande",
+   "about": "Men of many rebel leaders whom Dou had beaten.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:02",
+     "14:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1371.0,
+     1958.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -1371.0,
+     1958.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -1371.0,
+     1958.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -1189.0,
+     185.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1189.0,
+     185.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -1189.0,
+     185.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -1189.0,
+     185.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9995,
+     0.05
+    ],
+    [
+     "14:05",
+     -1124.0,
+     570.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9892,
+     0.85
+    ],
+    [
+     "14:55",
+     -1127.0,
+     1451.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9785,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "x_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Xia centre",
+   "men": 24000,
+   "led": "Dou Jiande",
+   "about": "From eight o'clock they stood in the sun.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:32",
+     "13:14",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -304.0,
+     2027.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -304.0,
+     2027.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -304.0,
+     2027.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -47.0,
+     306.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -47.0,
+     306.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -47.0,
+     306.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     -47.0,
+     306.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9989,
+     0.25
+    ],
+    [
+     "14:05",
+     18.0,
+     691.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9839,
+     0.85
+    ],
+    [
+     "14:55",
+     101.0,
+     1767.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9677,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "x_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Xia left wing",
+   "men": 22000,
+   "led": "Dou Jiande",
+   "about": "The Tang came round this end.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:32",
+     "13:14",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     902.0,
+     2057.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     902.0,
+     2057.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     902.0,
+     2057.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     1127.0,
+     382.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1127.0,
+     382.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     1127.0,
+     382.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     1127.0,
+     382.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9978,
+     0.25
+    ],
+    [
+     "14:05",
+     1229.0,
+     793.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9785,
+     0.85
+    ],
+    [
+     "14:55",
+     1382.0,
+     1850.0,
+     180.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     0.9623,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "x_b",
+   "side": "b",
+   "kind": "light",
+   "label": "Crossbowmen",
+   "men": 9000,
+   "led": "Dou Jiande",
+   "about": "In front, near the water.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-bow",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -315.0,
+     1884.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:30",
+     -315.0,
+     1884.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:34",
+     -315.0,
+     1884.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:42",
+     -60.0,
+     53.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "09:00",
+     -60.0,
+     53.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:30",
+     -60.0,
+     53.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:15",
+     -60.0,
+     53.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     0.9989,
+     0.4
+    ],
+    [
+     "14:05",
+     34.0,
+     907.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     0.9839,
+     0.85
+    ],
+    [
+     "14:55",
+     187.0,
+     1963.0,
+     180.0,
+     2600.0,
+     80.0,
+     0,
+     0,
+     0.9731,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "x_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "The 300 of the duel",
+   "men": 300,
+   "led": "Dou Jiande",
+   "about": "They crossed the stream to draw the Tang out.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:19",
+     "12:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -82.0,
+     1232.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -82.0,
+     1232.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -82.0,
+     1232.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -352.0,
+     25.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -352.0,
+     25.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:24",
+     -321.0,
+     -497.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9968,
+     0.25
+    ],
+    [
+     "12:30",
+     -321.0,
+     -497.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.25
+    ],
+    [
+     "12:32",
+     -321.0,
+     -497.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.25
+    ],
+    [
+     "13:06",
+     -335.0,
+     240.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.05
+    ],
+    [
+     "13:15",
+     -335.0,
+     240.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.05
+    ],
+    [
+     "14:05",
+     -232.0,
+     1127.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.85
+    ],
+    [
+     "14:55",
+     -232.0,
+     1127.0,
+     180.0,
+     220.0,
+     70.0,
+     0,
+     0,
+     0.9892,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "The rest of the army",
+   "men": 22000,
+   "led": "Dou Jiande",
+   "about": "On the plain above the cliff, with the baggage.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "xia-foot",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -2.0,
+     3189.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -2.0,
+     3189.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -2.0,
+     3189.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     127.0,
+     1650.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     127.0,
+     1650.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     127.0,
+     1650.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:15",
+     127.0,
+     1650.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:05",
+     127.0,
+     1650.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     0.9946,
+     0.05
+    ],
+    [
+     "14:55",
+     189.0,
+     2915.0,
+     180.0,
+     2400.0,
+     260.0,
+     0,
+     0,
+     0.9839,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Sishui",
+   "kind": "town",
+   "r": -1699.0,
+   "f": -918.0,
+   "note": "The small walled town by the pass."
+  },
+  {
+   "name": "Tang camp",
+   "kind": "camp",
+   "r": -666.0,
+   "f": -1756.0,
+   "note": "High in the hills. The place is a guess.",
+   "open": true
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Old Chinese books give Dou 100,000 or 120,000 men. The Tang were probably fewer than 10,000. The replay shows about 102,000 and 9,500."
+  ],
+  [
+   "approximate",
+   "The prisoners",
+   "More than 50,000 men were captured. They are drawn here as running away."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ],
+  [
+   "guess",
+   "Losses of Tang",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Hulao, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Hulao"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Sishui",
+  "note": "A small stream in a wide, flat valley with steep edges. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    4638,
+    -3419
+   ],
+   [
+    4459,
+    -3178
+   ],
+   [
+    4264,
+    -2950
+   ],
+   [
+    4048,
+    -2737
+   ],
+   [
+    3841,
+    -2537
+   ],
+   [
+    3660,
+    -2317
+   ],
+   [
+    3506,
+    -2075
+   ],
+   [
+    3365,
+    -1824
+   ],
+   [
+    3200,
+    -1591
+   ],
+   [
+    3026,
+    -1365
+   ],
+   [
+    2857,
+    -1135
+   ],
+   [
+    2733,
+    -911
+   ],
+   [
+    2519,
+    -772
+   ],
+   [
+    2298,
+    -649
+   ],
+   [
+    2070,
+    -549
+   ],
+   [
+    2131,
+    -305
+   ],
+   [
+    2206,
+    -66
+   ],
+   [
+    2321,
+    145
+   ],
+   [
+    2021,
+    147
+   ],
+   [
+    1720,
+    141
+   ],
+   [
+    1434,
+    95
+   ],
+   [
+    1072,
+    133
+   ],
+   [
+    724,
+    177
+   ],
+   [
+    473,
+    111
+   ],
+   [
+    224,
+    36
+   ],
+   [
+    -8,
+    -36
+   ],
+   [
+    -240,
+    -234
+   ],
+   [
+    -481,
+    -421
+   ],
+   [
+    -777,
+    -602
+   ],
+   [
+    -1135,
+    -568
+   ],
+   [
+    -1496,
+    -538
+   ],
+   [
+    -1742,
+    -385
+   ],
+   [
+    -1997,
+    -250
+   ],
+   [
+    -2244,
+    -99
+   ],
+   [
+    -2500,
+    33
+   ],
+   [
+    -2769,
+    138
+   ],
+   [
+    -3049,
+    249
+   ],
+   [
+    -3331,
+    354
+   ],
+   [
+    -3608,
+    470
+   ],
+   [
+    -3876,
+    606
+   ],
+   [
+    -4134,
+    760
+   ],
+   [
+    -4396,
+    909
+   ],
+   [
+    -4672,
+    1027
+   ],
+   [
+    -4957,
+    1127
+   ],
+   [
+    -5241,
+    1229
+   ],
+   [
+    -5508,
+    1365
+   ],
+   [
+    -5765,
+    1523
+   ],
+   [
+    -6012,
+    1701
+   ],
+   [
+    -6281,
+    1834
+   ],
+   [
+    -6556,
+    1954
+   ],
+   [
+    -6833,
+    2070
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The Xia soldiers grew thirsty, so a clear, warm day is assumed."
+  }
+ ],
+ "month": 5
+}

@@ -1,0 +1,2419 @@
+{
+ "id": "britain",
+ "title": "Battle of Britain, 1940",
+ "summary": "RAF fighters guided by radar held off the German air force.",
+ "date": "10 July to 31 October 1940",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "South-east England and the Channel",
+  "text": "The sky between London and the French coast.",
+  "note": "Each block stands for a group of squadrons. The aircraft are drawn far too large, so that they can be seen.",
+  "at": [
+   51.2,
+   0.5
+  ],
+  "label": "Battle of Britain",
+  "views": [
+   [
+    "Region",
+    51.2,
+    0.5,
+    1
+   ],
+   [
+    "Battlefield",
+    51.2,
+    0.5,
+    2.3
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/britain-region.jpg",
+    "x": 0.47802734375,
+    "y": 0.3052978515625,
+    "w": 0.046630859375,
+    "h": 0.0535888671875
+   },
+   {
+    "file": "maps/britain-field.jpg",
+    "x": 0.4935302734375,
+    "y": 0.3279876708984375,
+    "w": 0.0157012939453125,
+    "h": 0.011627197265625
+   }
+  ],
+  "places": [
+   [
+    "London",
+    51.507,
+    -0.128,
+    "city",
+    1,
+    "The capital, bombed from 7 September"
+   ],
+   [
+    "Paris",
+    48.857,
+    2.352,
+    "city",
+    1,
+    "In German hands since June"
+   ]
+  ]
+ },
+ "terrain": "battles/britain-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 24.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 24 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 330.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Britain and allies",
+   "short": "Britain and allies",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Hugh Dowding",
+     "",
+     ""
+    ],
+    [
+     "Keith Park",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "aircraft"
+  },
+  "b": {
+   "name": "Germany and Italy",
+   "short": "Germany and Italy",
+   "color": "#4d5a52",
+   "leaders": [
+    [
+     "Hermann Göring",
+     "",
+     ""
+    ],
+    [
+     "Albert Kesselring",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "aircraft"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "1,963 aircraft",
+    "2,550 aircraft"
+   ],
+   [
+    "Losses",
+    "1,542 aircrew killed, 1,744 aircraft",
+    "2,585 aircrew killed, 1,977 aircraft; about 43,000 civilians died in the wider bombing of Britain"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 1,963 and 2,550. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 32
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "05:00",
+   "end": "06:40",
+   "play": 17,
+   "title": "July 1940: the Channel",
+   "text": "France has fallen. Britain and its empire stand alone against Hitler. German aircraft attack ships in the Channel to draw out the British fighters.",
+   "sure": [
+    [
+     "attested",
+     "The attacks on ships from early July."
+    ]
+   ],
+   "camera": {
+    "r": 1681,
+    "f": -1317,
+    "dist": 1583,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:40",
+   "end": "08:30",
+   "play": 20,
+   "title": "13 August: Eagle Day",
+   "text": "Göring wants to destroy the Royal Air Force in a few days. But a chain of radar towers and thousands of watchers on the ground see every raid coming. Hugh Dowding's fighters wait until the right moment.",
+   "sure": [
+    [
+     "attested",
+     "Eagle Day, the radar chain and the observers."
+    ]
+   ],
+   "camera": {
+    "r": 1277,
+    "f": -300,
+    "dist": 1116,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 22,
+   "title": "The airfields",
+   "text": "For two weeks the bombers hit the airfields round London. Young pilots fly four or five times a day. More of them are killed than the schools can replace. One in five comes from abroad, among them Poles, Czechs, New Zealanders and Canadians.",
+   "sure": [
+    [
+     "attested",
+     "The attacks on the airfields and the many foreign pilots."
+    ],
+    [
+     "approximate",
+     "How close the RAF came to breaking."
+    ]
+   ],
+   "camera": {
+    "r": -117,
+    "f": 936,
+    "dist": 1306,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:10",
+   "play": 18,
+   "title": "7 September: London",
+   "text": "Now Hitler wants to break the city instead. Hundreds of bombers set the docks on fire. For London it is terrible, but the airfields get time to breathe.",
+   "sure": [
+    [
+     "attested",
+     "The change to London on 7 September."
+    ]
+   ],
+   "camera": {
+    "r": -513,
+    "f": 1806,
+    "dist": 1097,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:10",
+   "end": "14:10",
+   "play": 22,
+   "title": "15 September",
+   "text": "Two great raids come on one Sunday. Squadrons meet them over Kent, and a big formation from Duxford waits over the city. In the bunker Churchill asks what reserves there are. \"There are none,\" says Park. Some 58 German aircraft do not come back.",
+   "sure": [
+    [
+     "attested",
+     "The two raids, the losses and the answer to Churchill."
+    ]
+   ],
+   "camera": {
+    "r": -440,
+    "f": 1900,
+    "dist": 959,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:10",
+   "end": "15:40",
+   "play": 46,
+   "title": "The few",
+   "text": "Two days later Hitler puts off the invasion. The bombing goes on by night until May. It is the first time that Hitler's plans have failed.",
+   "sure": [
+    [
+     "attested",
+     "The delay on 17 September and the night bombing until May 1941."
+    ]
+   ],
+   "camera": {
+    "r": 1859,
+    "f": -2138,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_11",
+   "side": "a",
+   "kind": "plane",
+   "label": "11 Group, Park",
+   "men": 700,
+   "led": "Hugh Dowding, Keith Park",
+   "about": "Hurricanes and Spitfires round London. Keith Park came from New Zealand.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:16",
+     "06:39",
+     "front"
+    ],
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:46",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     700.0,
+     700.0,
+     160.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:05",
+     700.0,
+     700.0,
+     160.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     1400.0,
+     -900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.9602,
+     0.25
+    ],
+    [
+     "06:40",
+     1400.0,
+     -900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.8675,
+     0.25
+    ],
+    [
+     "06:46",
+     1400.0,
+     -900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.8675,
+     0.25
+    ],
+    [
+     "08:08",
+     1100.0,
+     -500.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.8039,
+     0.25
+    ],
+    [
+     "08:30",
+     1100.0,
+     -500.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.6554,
+     0.25
+    ],
+    [
+     "08:36",
+     1100.0,
+     -500.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.6554,
+     0.25
+    ],
+    [
+     "10:06",
+     200.0,
+     700.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.5401,
+     0.25
+    ],
+    [
+     "10:30",
+     200.0,
+     700.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.25
+    ],
+    [
+     "10:35",
+     200.0,
+     700.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.25
+    ],
+    [
+     "11:50",
+     300.0,
+     900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.2314,
+     0.25
+    ],
+    [
+     "12:10",
+     300.0,
+     900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.1386,
+     0.25
+    ],
+    [
+     "12:16",
+     300.0,
+     900.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.1386,
+     0.25
+    ],
+    [
+     "13:46",
+     700.0,
+     300.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.0869,
+     0.25
+    ],
+    [
+     "14:10",
+     700.0,
+     300.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "14:14",
+     700.0,
+     300.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "15:22",
+     0.0,
+     1200.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "15:40",
+     0.0,
+     1200.0,
+     155.0,
+     1300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "r_12",
+   "side": "a",
+   "kind": "plane",
+   "label": "12 Group, Leigh-Mallory",
+   "men": 400,
+   "led": "Hugh Dowding, Keith Park",
+   "about": "The wing from Duxford was led by Douglas Bader, who had lost both legs.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:46",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     1100.0,
+     4600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:40",
+     1100.0,
+     4600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1100.0,
+     4600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     1100.0,
+     4600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:06",
+     700.0,
+     2600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9006,
+     0.25
+    ],
+    [
+     "10:30",
+     700.0,
+     2600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6687,
+     0.25
+    ],
+    [
+     "10:35",
+     700.0,
+     2600.0,
+     175.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6687,
+     0.25
+    ],
+    [
+     "11:50",
+     200.0,
+     2300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6091,
+     0.25
+    ],
+    [
+     "12:10",
+     200.0,
+     2300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "12:16",
+     200.0,
+     2300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "13:46",
+     -200.0,
+     1900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.3984,
+     0.25
+    ],
+    [
+     "14:10",
+     -200.0,
+     1900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2314,
+     0.25
+    ],
+    [
+     "14:14",
+     -200.0,
+     1900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2314,
+     0.25
+    ],
+    [
+     "15:22",
+     1000.0,
+     4000.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2274,
+     0.05
+    ],
+    [
+     "15:40",
+     1000.0,
+     4000.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2049,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "r_10",
+   "side": "a",
+   "kind": "plane",
+   "label": "10 Group, Brand",
+   "men": 450,
+   "led": "Hugh Dowding, Keith Park",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     -4300.0,
+     1500.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:40",
+     -4300.0,
+     1500.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:46",
+     -4300.0,
+     1500.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     -3900.0,
+     -300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9205,
+     0.25
+    ],
+    [
+     "08:30",
+     -3900.0,
+     -300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.735,
+     0.25
+    ],
+    [
+     "08:36",
+     -3900.0,
+     -300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.735,
+     0.25
+    ],
+    [
+     "10:06",
+     -3500.0,
+     300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.6554,
+     0.25
+    ],
+    [
+     "10:30",
+     -3500.0,
+     300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "10:35",
+     -3500.0,
+     300.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "11:50",
+     -3300.0,
+     900.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.05
+    ],
+    [
+     "12:10",
+     -3300.0,
+     900.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.05
+    ],
+    [
+     "12:16",
+     -3300.0,
+     900.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.05
+    ],
+    [
+     "13:46",
+     -3500.0,
+     -200.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4103,
+     0.25
+    ],
+    [
+     "14:10",
+     -3500.0,
+     -200.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.25
+    ],
+    [
+     "14:14",
+     -3500.0,
+     -200.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.25
+    ],
+    [
+     "15:22",
+     -4000.0,
+     1200.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2652,
+     0.05
+    ],
+    [
+     "15:40",
+     -4000.0,
+     1200.0,
+     160.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2314,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "r_13",
+   "side": "a",
+   "kind": "plane",
+   "label": "Squadrons from the north",
+   "men": 413,
+   "led": "Hugh Dowding, Keith Park",
+   "about": "Tired squadrons went north to rest, and fresh ones came south.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     3400.0,
+     4800.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:40",
+     3400.0,
+     4800.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:46",
+     3400.0,
+     4800.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     3000.0,
+     4300.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.9702,
+     0.05
+    ],
+    [
+     "08:30",
+     3000.0,
+     4300.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8012,
+     0.05
+    ],
+    [
+     "08:36",
+     3000.0,
+     4300.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.8012,
+     0.05
+    ],
+    [
+     "10:06",
+     1900.0,
+     2600.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.7515,
+     0.05
+    ],
+    [
+     "10:30",
+     1900.0,
+     2600.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.4699,
+     0.05
+    ],
+    [
+     "12:10",
+     1900.0,
+     2600.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.05
+    ],
+    [
+     "12:16",
+     1900.0,
+     2600.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2711,
+     0.05
+    ],
+    [
+     "13:46",
+     1500.0,
+     900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.2115,
+     0.25
+    ],
+    [
+     "14:10",
+     1500.0,
+     900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.0723,
+     0.25
+    ],
+    [
+     "14:14",
+     1500.0,
+     900.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.0723,
+     0.25
+    ],
+    [
+     "15:22",
+     2500.0,
+     3500.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.0684,
+     0.05
+    ],
+    [
+     "15:40",
+     2500.0,
+     3500.0,
+     150.0,
+     900.0,
+     300.0,
+     0,
+     0,
+     0.0458,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "l_2b",
+   "side": "b",
+   "kind": "plane",
+   "label": "Bombers of Air Fleet 2",
+   "men": 900,
+   "led": "Hermann Göring, Albert Kesselring",
+   "about": "Heinkels, Dorniers and Junkers under Albert Kesselring.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "bomber",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:16",
+     "06:39",
+     "front"
+    ],
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:46",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     3000.0,
+     -3700.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:05",
+     3000.0,
+     -3700.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     2000.0,
+     -1700.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.9788,
+     0.25
+    ],
+    [
+     "06:40",
+     2000.0,
+     -1700.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "06:46",
+     2000.0,
+     -1700.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "08:08",
+     1500.0,
+     -300.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.884,
+     0.25
+    ],
+    [
+     "08:30",
+     1500.0,
+     -300.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.7781,
+     0.25
+    ],
+    [
+     "08:36",
+     1500.0,
+     -300.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.7781,
+     0.25
+    ],
+    [
+     "10:06",
+     -500.0,
+     1000.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.7086,
+     0.25
+    ],
+    [
+     "10:30",
+     -500.0,
+     1000.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.5462,
+     0.25
+    ],
+    [
+     "10:35",
+     -500.0,
+     1000.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.5462,
+     0.25
+    ],
+    [
+     "11:50",
+     -700.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.5069,
+     0.25
+    ],
+    [
+     "12:10",
+     -700.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.4151,
+     0.25
+    ],
+    [
+     "12:16",
+     -700.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.4151,
+     0.25
+    ],
+    [
+     "13:46",
+     -600.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.3607,
+     0.25
+    ],
+    [
+     "14:10",
+     -600.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.2336,
+     0.25
+    ],
+    [
+     "14:14",
+     -600.0,
+     1900.0,
+     -25.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.2336,
+     0.25
+    ],
+    [
+     "14:29",
+     -600.0,
+     1900.0,
+     150.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.2336,
+     0.85
+    ],
+    [
+     "15:22",
+     2600.0,
+     -3500.0,
+     150.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.2276,
+     0.85
+    ],
+    [
+     "15:40",
+     2600.0,
+     -3500.0,
+     150.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.1933,
+     0.85
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "l_2f",
+   "side": "b",
+   "kind": "plane",
+   "label": "Fighters, Messerschmitt 109",
+   "men": 700,
+   "led": "Hermann Göring, Albert Kesselring",
+   "about": "Over London they had fuel for only about ten minutes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:16",
+     "06:39",
+     "front"
+    ],
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:46",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     2300.0,
+     -3300.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:05",
+     2300.0,
+     -3300.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     1600.0,
+     -1300.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.9758,
+     0.25
+    ],
+    [
+     "06:40",
+     1600.0,
+     -1300.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.9193,
+     0.25
+    ],
+    [
+     "06:46",
+     1600.0,
+     -1300.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.9193,
+     0.25
+    ],
+    [
+     "08:08",
+     1200.0,
+     -100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.8709,
+     0.25
+    ],
+    [
+     "08:30",
+     1200.0,
+     -100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "08:36",
+     1200.0,
+     -100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "10:06",
+     0.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.6854,
+     0.25
+    ],
+    [
+     "10:30",
+     0.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.516,
+     0.25
+    ],
+    [
+     "10:35",
+     0.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.516,
+     0.25
+    ],
+    [
+     "11:50",
+     -300.0,
+     1700.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.4797,
+     0.25
+    ],
+    [
+     "12:10",
+     -300.0,
+     1700.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.395,
+     0.25
+    ],
+    [
+     "12:16",
+     -300.0,
+     1700.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.395,
+     0.25
+    ],
+    [
+     "13:46",
+     200.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.3465,
+     0.25
+    ],
+    [
+     "14:10",
+     200.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.2336,
+     0.25
+    ],
+    [
+     "14:14",
+     200.0,
+     1100.0,
+     -25.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.2336,
+     0.25
+    ],
+    [
+     "14:33",
+     200.0,
+     1100.0,
+     150.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.2336,
+     0.85
+    ],
+    [
+     "15:22",
+     2500.0,
+     -3200.0,
+     150.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.2276,
+     0.85
+    ],
+    [
+     "15:40",
+     2500.0,
+     -3200.0,
+     150.0,
+     1200.0,
+     300.0,
+     0,
+     0,
+     0.1933,
+     0.85
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "l_3b",
+   "side": "b",
+   "kind": "plane",
+   "label": "Air Fleet 3, Sperrle",
+   "men": 700,
+   "led": "Hermann Göring, Albert Kesselring",
+   "about": "It flew from Normandy.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "bomber",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:16",
+     "06:39",
+     "front"
+    ],
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:41",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     -3300.0,
+     -4600.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:05",
+     -3300.0,
+     -4600.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     -3300.0,
+     -2600.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.9788,
+     0.25
+    ],
+    [
+     "06:40",
+     -3300.0,
+     -2600.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "06:46",
+     -3300.0,
+     -2600.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "08:08",
+     -3700.0,
+     -500.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.875,
+     0.25
+    ],
+    [
+     "08:30",
+     -3700.0,
+     -500.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.7479,
+     0.25
+    ],
+    [
+     "08:36",
+     -3700.0,
+     -500.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.7479,
+     0.25
+    ],
+    [
+     "10:06",
+     -3200.0,
+     0.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.6874,
+     0.25
+    ],
+    [
+     "10:30",
+     -3200.0,
+     0.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.5462,
+     0.25
+    ],
+    [
+     "10:35",
+     -3200.0,
+     0.0,
+     -10.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.5462,
+     0.25
+    ],
+    [
+     "11:50",
+     -3000.0,
+     -3000.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.5386,
+     0.05
+    ],
+    [
+     "12:10",
+     -3000.0,
+     -3000.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.4958,
+     0.05
+    ],
+    [
+     "12:16",
+     -3000.0,
+     -3000.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.4958,
+     0.05
+    ],
+    [
+     "13:46",
+     -3600.0,
+     -900.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.4353,
+     0.25
+    ],
+    [
+     "14:10",
+     -3600.0,
+     -900.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.2941,
+     0.25
+    ],
+    [
+     "14:14",
+     -3600.0,
+     -900.0,
+     -5.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.2941,
+     0.25
+    ],
+    [
+     "14:35",
+     -3600.0,
+     -900.0,
+     175.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.2941,
+     0.85
+    ],
+    [
+     "15:22",
+     -3300.0,
+     -4600.0,
+     175.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.2881,
+     0.85
+    ],
+    [
+     "15:40",
+     -3300.0,
+     -4600.0,
+     175.0,
+     1000.0,
+     500.0,
+     0,
+     0,
+     0.2538,
+     0.85
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "l_s",
+   "side": "b",
+   "kind": "plane",
+   "label": "Stukas and heavy fighters",
+   "men": 250,
+   "led": "Hermann Göring, Albert Kesselring",
+   "about": "They were so slow that they were taken out of the battle in August.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:16",
+     "06:39",
+     "front"
+    ],
+    [
+     "08:03",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     900.0,
+     -3600.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:05",
+     900.0,
+     -3600.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     700.0,
+     -2000.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.9546,
+     0.25
+    ],
+    [
+     "06:40",
+     700.0,
+     -2000.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.8487,
+     0.25
+    ],
+    [
+     "06:46",
+     700.0,
+     -2000.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.8487,
+     0.25
+    ],
+    [
+     "08:08",
+     500.0,
+     -900.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.7126,
+     0.25
+    ],
+    [
+     "08:30",
+     500.0,
+     -900.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.395,
+     0.25
+    ],
+    [
+     "08:36",
+     500.0,
+     -900.0,
+     -15.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.395,
+     0.25
+    ],
+    [
+     "09:01",
+     500.0,
+     -900.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.395,
+     0.85
+    ],
+    [
+     "10:06",
+     700.0,
+     -3600.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.3874,
+     0.85
+    ],
+    [
+     "10:30",
+     700.0,
+     -3600.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.3445,
+     0.85
+    ],
+    [
+     "12:10",
+     700.0,
+     -3600.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.3445,
+     0.05
+    ],
+    [
+     "14:10",
+     700.0,
+     -3600.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.3445,
+     0.05
+    ],
+    [
+     "15:40",
+     700.0,
+     -3600.0,
+     170.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     0.3445,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  }
+ ],
+ "places": [
+  {
+   "name": "London",
+   "kind": "city",
+   "r": -799.0,
+   "f": 2103.0,
+   "note": ""
+  },
+  {
+   "name": "Dover",
+   "kind": "town",
+   "r": 1877.0,
+   "f": -1458.0,
+   "note": ""
+  },
+  {
+   "name": "Calais",
+   "kind": "town",
+   "r": 2844.0,
+   "f": -2979.0,
+   "note": ""
+  },
+  {
+   "name": "Canterbury",
+   "kind": "town",
+   "r": 1645.0,
+   "f": -522.0,
+   "note": ""
+  },
+  {
+   "name": "Biggin Hill",
+   "kind": "town",
+   "r": -882.0,
+   "f": 1204.0,
+   "note": "One of the most bombed airfields."
+  },
+  {
+   "name": "Duxford",
+   "kind": "town",
+   "r": 1129.0,
+   "f": 4107.0,
+   "note": "Base of the northern squadrons."
+  },
+  {
+   "name": "Tangmere",
+   "kind": "town",
+   "r": -3856.0,
+   "f": 355.0,
+   "note": ""
+  },
+  {
+   "name": "Radar towers",
+   "kind": "hill",
+   "r": 1900.0,
+   "f": -1200.0,
+   "note": "They saw aircraft over France, 100 km away and more."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "Strength",
+   "The bars count down from the aircraft that each side had at the start. In truth factories sent new ones all the time, and the British ended the battle with more fighters than before."
+  ],
+  [
+   "disputed",
+   "How close was it?",
+   "The old story says that the RAF was nearly beaten when the bombers turned to London. Newer studies show that British factories built more fighters than the German ones and that the Luftwaffe was wearing out faster."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 24 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Battle of Britain, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Britain"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "05:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear summer weather is assumed."
+  },
+  {
+   "at": "06:40",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "Low cloud and bad weather spoiled the start of Eagle Day."
+  },
+  {
+   "at": "08:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "12:10",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "14:10",
+   "light": "dusk",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 7
+}

@@ -1,0 +1,34 @@
+# dead 12 210
+at 20.9300 106.7660
+bearing 180
+scale 2
+exag 1.5
+sea
+cover tropical
+lossword lost
+where The Bach Dang River, east of Haiphong, Vietnam :: A wide, muddy river close to the sea. The tide lifts it by several metres. :: The course of the river has moved. This replay uses the river of today, near the stake fields found by archaeologists.
+city Haiphong 20.845 106.688
+city Co Loa 21.113 105.871 Ngô Quyền's later capital
+city Guangzhou 23.129 113.264 Capital of Southern Han
+place water -156 723 Iron-tipped stakes :: Tree trunks driven into the river bed, hidden at high tide.
+place water 572 2780 To the sea :: The fleet came in this way.
+phase 90 06:00 A trap under water :: Southern Han sends a fleet to take northern Vietnam, led by Prince Liu Hongcao. Ngô Quyền has sharp trunks tipped with iron driven into the river bed. At high tide nobody can see them. :: attested=The iron-tipped stakes and the prince's fleet. ; approximate=The number of ships, worked out from 20,000 men at 50 in each ship.
+phase 90 The bait :: On the rising tide small Vietnamese boats row up to the big ships, start a fight and flee upstream. The prince chases them, straight over the hidden stakes. :: attested=The small boats that lured the fleet upstream at high tide.
+phase 90 The water falls :: The tide turns. Now Ngô Quyền's whole fleet comes out and attacks. The heavy ships try to get back to the sea. :: attested=The counterattack as the tide fell. ; guess=Where the Vietnamese boats waited.
+phase 90 On the stakes :: The falling water carries the ships back onto the points. They stick fast, break and roll over. :: attested=The ships caught and broken on the stakes.
+phase 90 Half an army drowned :: About half of the Han soldiers die, most of them in the water. Prince Liu Hongcao is among the dead. :: attested=The death of the prince and of about half his men.
+phase 90 A king again :: The emperor of Southern Han turns back with his other troops. In 939 Ngô Quyền becomes king. It ends about a thousand years of Chinese rule. :: attested=The retreat of the emperor and Ngô Quyền's kingship in 939.
+unit v_1 a ship 60 galley -218,500,0,200,200 Small boats :: Light and flat, made to be fast.
+. | !-10,1334 *0.9679 @0-0.4 | !-62,-1056,0 @0.3-1 *0.9464 | !-99,-189 *0.925 | -62,111 | .
+unit v_2 a ship 70 galley -114,-2002,0,200,260 Fleet from upstream :: It waited round the bend.
+. | . | !-244,-1168 *0.9786 | !-322,-278 *0.9464 | -322,0 | .
+unit v_3 a ship 70 galley -676,-250,90,120,260 Fleet from the side river :: Hidden behind the trees.
+. | . | !-483,-189,90 @0.2-1 *0.9786 | !-421,445,60 *0.9464 | -426,500,60 | .
+unit h_1 b ship 100 junk 224,1835,180,260,220 Prince Liu Hongcao :: The emperor's young son, in front.
+94,1446 | !-140,-723 | !-166,-445 *0.8793 | !~-244,667 *0.4368 | *0.292 | .
+unit h_2 b ship 100 junk 442,2263,180,260,220 Second squadron :: Each ship carried about 50 men.
+224,1835 | -166,-334 | !-166,-111 *0.9195 | !~-192,834 *0.477 | *0.3161 | .
+unit h_3 b ship 100 junk 613,2613,180,240,220 Third squadron :: Soldiers from the south of China.
+442,2263 | -192,111 | -192,334 *0.9598 | !~-114,1001 *0.5575 | ~182,1707 *0.4368 | ~613,2669 *0.4207
+unit h_4 b ship 100 junk 613,3002,180,240,220 Rear squadron :: The last to come in and the first to get out.
+613,2613 | -218,667 | -73,1212 *0.9759 | ~328,2024 *0.9034 | ~613,2891 *0.8713 | ~613,3336

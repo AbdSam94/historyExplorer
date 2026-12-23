@@ -87,3 +87,39 @@ colombia-independence|Colombian War of Independence|1810|1825|Spanish American w
 austro-prussian|Austro-Prussian War|1866|1866||Prussia and Austria fight for leadership of Germany.
 anglo-zulu|Anglo-Zulu War|1879|1879||Britain invades and destroys the Zulu Kingdom.
 yom-kippur|Yom Kippur War (October War)|1973|1973||Egypt and Syria attack Israel to regain land lost in 1967.
+mongol-xia|Mongol conquest of Western Xia|1205|1227|Mongol conquests|Genghis Khan raids, humbles and at last destroys the Tangut state on the Yellow River.
+mongol-jin|Mongol conquest of the Jin|1211|1234|Mongol conquests|The Mongols take northern China from the Jin dynasty in a war of 23 years.
+mongol-khwarazm|Mongol invasion of Khwarazm|1219|1221|Mongol conquests|Genghis Khan crosses Asia and destroys the richest empire of Central Asia in two years.
+mongol-rus|Mongol invasions of Rus|1223|1240|Mongol conquests|The Mongols beat the princes of Rus at the Kalka, and come back 14 years later to conquer them.
+mali-rise|Rise of the Mali Empire|1235|1235||Sundiata Keita frees the Mandinka from the Sosso and founds an empire.
+ethiopian-adal|Ethiopian–Adal War|1529|1543||The Adal Sultanate conquers most of Ethiopia, until Ethiopia and Portugal win the last battle.
+moroccan-portuguese|Portugal's wars in Morocco|1415|1769||Portugal takes ports on the coast of Morocco, tries to go inland and is driven out.
+moroccan-songhai|Moroccan invasion of the Songhai Empire|1590|1599||Morocco sends an army across the Sahara to take the gold trade of West Africa.
+zulu-boer|Voortrekker–Zulu War|1838|1840|Great Trek|Boers who left the Cape Colony fight King Dingane for land in Natal.
+mahdist|Mahdist War|1881|1899||The Mahdi and his successor drive Egypt and Britain out of Sudan, until a new army comes up the Nile.
+mauryan|Conquests of the Maurya Empire|-321|-261||Three emperors, from Chandragupta to Ashoka, unite most of India.
+deccan-vijayanagara|Wars of Vijayanagara and the Deccan sultanates|1520|1565||The great empire of southern India fights the sultanates north of the river Krishna.
+nader-india|Nader Shah's invasion of India|1738|1739||The ruler of Persia takes Kabul and Lahore, beats the Mughals and plunders Delhi.
+anglo-maratha-2|Second Anglo-Maratha War|1803|1805|Anglo-Maratha Wars|The East India Company fights the Maratha rulers for control of India.
+sui-tang|Transition from Sui to Tang|613|628||The Sui dynasty falls apart, and the Tang beat all rivals for China.
+ming-founding|Red Turban Rebellions|1351|1368||Rebels drive the Mongol Yuan dynasty out of China and fight each other for the throne.
+ming-oirat|Oirat invasion of Ming China|1449|1450||Esen Taishi attacks China in three columns and carries off its emperor.
+sino-japanese-2|Second Sino-Japanese War|1937|1945||Japan invades China. The war lasts eight years and becomes part of the Second World War.
+jenkins-ear|War of Jenkins' Ear|1739|1748||Britain and Spain fight over trade in the Caribbean.
+mexico-french|French intervention in Mexico|1861|1867||France puts an Austrian prince on a Mexican throne. The republic of Juárez wins it back.
+paraguayan|Paraguayan War|1864|1870||Paraguay fights Brazil, Argentina and Uruguay, and loses a large part of its people.
+great-sioux|Great Sioux War|1876|1877||The United States takes the Black Hills from the Lakota and the Cheyenne.
+sennacherib|Sennacherib's campaign in the Levant|-701|-701||The king of Assyria marches against Judah and other states that refuse to pay him.
+dacian|Trajan's Dacian Wars|101|106||Rome conquers Dacia, north of the Danube.
+iberian|Iberian War|526|532||Byzantium and Persia fight over Iberia in the Caucasus and over the border fortresses.
+crusade-3|Third Crusade|1189|1192|Crusades|Kings of Europe try to win back Jerusalem from Saladin.
+magellan|Magellan's voyage|1519|1522||A Spanish fleet looks for a western way to the Spice Islands and becomes the first to sail round the world.
+spanish-ottoman|Spanish–Ottoman wars|1515|1577|Ottoman wars in Europe|Spain and the Ottoman Empire fight over the Mediterranean and the coast of North Africa.
+sengoku|Wars of the Sengoku period|1467|1590||Rival lords fight over Japan until Oda Nobunaga and Toyotomi Hideyoshi unite it.
+siam|Burmese–Siamese War|1584|1593||Siam breaks away from Burma under Naresuan and beats back five invasions.
+egypt-1798|French campaign in Egypt and Syria|1798|1801|French Revolutionary Wars|Napoleon lands in Egypt to hurt British trade with India.
+russia-1812|French invasion of Russia|1812|1812|Napoleonic Wars|Napoleon marches to Moscow and loses almost his whole army on the way back.
+chile-independence|Chilean War of Independence|1812|1826|Spanish American wars of independence|Chile breaks away from Spain with help from across the Andes.
+crimean|Crimean War|1853|1856||Britain, France, the Ottomans and Sardinia stop Russia on the Black Sea.
+new-zealand|New Zealand Wars|1845|1872||Māori groups fight the British colony over land and self-rule.
+turkish-independence|Turkish War of Independence|1919|1923||After the First World War, the Ankara government fights Greek, French and Armenian forces for Anatolia.

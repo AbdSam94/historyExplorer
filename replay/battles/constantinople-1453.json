@@ -109,17 +109,18 @@
   "table": [
    [
     "Strength",
-    "About 100,000",
-    "About 8,000"
+    "50,000 to 80,000 (modern estimates); older sources say far more",
+    "7,000 to 10,000 soldiers, with armed citizens"
    ],
    [
     "Losses",
     "Unknown, heavy",
-    "About 4,000 killed, 30,000 enslaved"
+    "About 4,500 killed, 30,000 to 50,000 enslaved"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 67,240 and 7,026."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -160,9 +161,9 @@
     ]
    ],
    "camera": {
-    "r": -294,
-    "f": -89,
-    "dist": 3000,
+    "r": 55,
+    "f": -460,
+    "dist": 2371,
     "turn": -35,
     "tilt": 24
    }
@@ -194,7 +195,7 @@
   {
    "start": "10:00",
    "end": "12:00",
-   "play": 31,
+   "play": 33,
    "title": "22 April: ships over the hill",
    "text": "A chain keeps the Ottoman fleet out of the harbour. So Mehmed has some of his ships dragged on greased logs over the hill behind Galata and slid into the Golden Horn. The defenders must now man that wall too.",
    "sure": [
@@ -288,7 +289,7 @@
    "end": "16:30",
    "play": 22,
    "title": "The end of an empire",
-   "text": "About 4,000 of the defenders and citizens are dead and about 30,000 are enslaved. Mehmed makes the city his capital.",
+   "text": "About 4,500 of the defenders and citizens are dead and 30,000 to 50,000 are enslaved. Mehmed makes the city his capital.",
    "sure": [
     [
      "approximate",
@@ -296,9 +297,9 @@
     ]
    ],
    "camera": {
-    "r": 0,
-    "f": 2000,
-    "dist": 1000,
+    "r": -15,
+    "f": 1750,
+    "dist": 1250,
     "turn": -35,
     "tilt": 24
    }
@@ -1669,7 +1670,7 @@
      0.05
     ],
     [
-     "10:19",
+     "10:25",
      -2050.0,
      2400.0,
      130.0,
@@ -2478,7 +2479,7 @@
      0.05
     ],
     [
-     "14:13",
+     "14:22",
      -560.0,
      2120.0,
      80.0,
@@ -2622,6 +2623,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Ottomans",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2635,5 +2641,54 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear spring weather is assumed."
+  },
+  {
+   "at": "09:24",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The walls were mended at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "10:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "12:00",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The last assault began in the dark. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "13:30",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "14:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 4
 }

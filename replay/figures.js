@@ -170,6 +170,15 @@ function steed(k, o) {
     k.at(low, 0.56, z, 0.3).limb(V(x, 0.31, z + (back ? 0.03 : 0)), V(x, 0.05, z), 0.036, 0.027, c, 1).limb(V(x, 0.055, z), V(x, 0, z - 0.012), 0.03, 0.042, dark, 1);
   }
 }
+// ---- cattle: heavier and lower than a horse, head held forward, two pale horns
+function cow(k, o) {
+  const c = o.coat, d = o.patch || c, hoof = '#2a211b';
+  k.at(J.horse).ball(V(0, 0.55, 0.04), [0.4, 0.42, 0.96], c).ball(V(0, 0.6, -0.3), [0.34, 0.4, 0.36], d).ball(V(0, 0.58, 0.38), [0.37, 0.36, 0.34], c).ball(V(0, 0.78, -0.26), [0.16, 0.16, 0.24], d); // the last is the hump of West African cattle
+  k.at(J.neck, 0.64, -0.42).limb(V(0, 0.62, -0.4), V(0, 0.7, -0.68), 0.14, 0.095, d, 1.35).limb(V(0, 0.73, -0.68), V(0, 0.55, -0.93), 0.095, 0.06, d, 1.1).ball(V(0, 0.55, -0.93), [0.12, 0.1, 0.09], '#4a3a32');
+  for (const x of [-1, 1]) { k.limb(V(x * 0.05, 0.79, -0.67), V(x * 0.2, 0.86, -0.7), 0.028, 0.022, '#e6dcc0', 1, 5).limb(V(x * 0.2, 0.86, -0.7), V(x * 0.24, 1.08, -0.74), 0.022, 0.005, '#e6dcc0', 1, 5); if (k.hi) k.limb(V(x * 0.08, 0.74, -0.66), V(x * 0.2, 0.71, -0.64), 0.03, 0.012, d, 1, 4); }
+  k.at(J.tail, 0.7, 0.52).limb(V(0, 0.7, 0.52), V(0, 0.3, 0.6), 0.02, 0.012, c).ball(V(0, 0.27, 0.6), [0.05, 0.12, 0.05], hoof);
+  for (const [x, z, up, low] of [[-0.12, -0.34, J.legFL, J.footFL], [0.12, -0.34, J.legFR, J.footFR], [-0.13, 0.38, J.legBL, J.footBL], [0.13, 0.38, J.legBR, J.footBR]]) { k.at(up, 0.5, z).limb(V(x, 0.54, z), V(x, 0.26, z), 0.085, 0.045, c, 1.2); k.at(low, 0.5, z, 0.26).limb(V(x, 0.27, z), V(x, 0.05, z), 0.044, 0.034, c).limb(V(x, 0.055, z), V(x, 0, z - 0.012), 0.036, 0.046, hoof); }
+}
 function rider(k, o) {
   steed(k, o);
   k.at(J.horse); if (!o.bareback) k.box(V(0, 0.785, 0.03), [0.25, 0.03, 0.34], o.cloth || '#7b2a23').box(V(-0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, -0.14).box(V(0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, 0.14);
@@ -223,6 +232,7 @@ const looks = {
   carthaginian: k => man(k, { tunic: '#e8dfc9', hem: '#6d2a78', chest: '#ddd3ba', greaves: true, head: 'helmet', plume: Bl, skin: '#b07f58', beard: true, hair: '#1f1611', weapon: 'spear', shield: round(Bl, 0.46, bone) }),
   triarius: k => man(k, { tunic: '#9c3b2e', mail: true, chest: mail, greaves: true, head: 'helmet', plume: '#2a1b2f', weapon: 'spear', shield: oval(R, bone, '#d9b14a') }),
   elephant: k => elephant(k, { cloth: Bl }),
+  cattle: k => cow(k, { coat: '#75492c' }), cattleBlack: k => cow(k, { coat: '#2b2522' }), cattleWhite: k => cow(k, { coat: '#ddd3c0', patch: '#6b4a33' }),
   numidian: k => rider(k, { tunic: '#a9c0cf', head: 'bare', hair: '#19110c', beard: true, skin: '#7d5236', weapon: 'javelin', shield: round('#3a78ad', 0.34, '#d8c08c'), bareback: true, pony: true, coat: '#a57f55', mane: '#3b2818' })
 };
 // how the weapon arm fights: 1 thrust, 2 slash, 3 throw, 4 sling
@@ -278,7 +288,7 @@ void act(inout vec3 p, inout vec3 n){
   if (uHorse > .5) { if (t < 11. || t == 15. || t == 16.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
   else { turnX(p, n, -(.13 * g + .14 * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
 }`;
-const clock = { value: 0 }, rig = { elephant: 1 }, smoke = {}; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
+const clock = { value: 0 }, rig = { elephant: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = {}, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
 for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
 function animate(material, horse, st) {
   material.onBeforeCompile = s => {
@@ -300,16 +310,19 @@ function plain(o) {
 }
 window.Figures = {
   clock, get looks() { return Object.keys(looks); },
-  smoke, kit: { J, V, man, steed, wood, iron, steel },
+  smoke,
+  // what a look sends at the enemy: arrow, javelin, sling, stone, shot (musket), bullet (rifle), shell (guns, tanks, warships), bomb (aircraft) or nothing
+  shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
   model(name, kind, draw, puff = 0) { looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {
     const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };
     for (const name of Object.keys(outfits)) {
-      const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; } continue; }
+      const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
       const fires = /musket|rifle|smg/.test(o.weapon); smoke[name] = fires && !mount ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
+      throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
       style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }
   },

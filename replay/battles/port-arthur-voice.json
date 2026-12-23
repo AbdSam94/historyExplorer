@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.13
+  ],
+  [
+   16.73,
+   11.93
+  ],
+  [
+   29.45,
+   14.42
+  ],
+  [
+   44.67,
+   9.77
+  ],
+  [
+   55.24,
+   4.89
+  ],
+  [
+   60.93,
+   14.27
+  ]
+ ],
+ "lines": [
+  "August, nineteen oh four. Japan and Russia fight over Manchuria, and Korea. Ten years ago, General Nogi took this town in one day. Now he storms the forts again. In six days, about sixteen thousand of his men fall.",
+  "In autumn, his men dig towards the forts, as in the old sieges. Huge guns are brought from Japan. Machine guns, searchlights, and barbed wire make every attack a slaughter.",
+  "At the end of November, the attack turns to a bare hill in the west. For nine days, it is taken, and lost, and taken again. About eight thousand Japanese die there, or are wounded. One of the dead is Nogi's own son.",
+  "On the fifth of December, the hill is Japanese. From the top, a few men direct the guns. One by one, the Russian battleships sink, at anchor.",
+  "Miners dig below the forts, and blow them up. Fort after fort falls.",
+  "On New Year's Day, the Russian general asks for terms, to the surprise of his own officers. Tens of thousands of men go into captivity. Ten years later, all of Europe learns what trenches and machine guns can do."
+ ]
+}

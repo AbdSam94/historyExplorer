@@ -1,0 +1,44 @@
+# dead 300 9000
+at 50.2600 1.8980
+bearing 125
+scale 0.8
+exag 1.6
+cover fields
+where Crécy-en-Ponthieu, northern France :: A gentle slope with a long view, between the village of Crécy and the hamlet of Wadicourt. :: The traditional site. A few historians look for it elsewhere.
+city Abbeville 50.106 1.836 The French army spent the night here
+city Paris 48.857 2.352
+city Calais 50.951 1.858 Edward besieged it next
+place town 1664 -681 Crécy :: The English right rested on it.
+place town -1877 -228 Wadicourt :: The English left ended here.
+place camp -463 -1519 English wagons :: Set in a ring behind the hill.
+place hill -200 -683 The windmill :: Edward III watched from here, says tradition.
+phase 90 14:00 26 August 1346: on the hill :: Edward III has burned his way across northern France. Now he stops and waits. His knights stand on foot. Archers stand at the sides, and small pits are dug in front. :: attested=The position, the dismounted knights and the pits. ; disputed=Army sizes and the number of guns.
+phase 60 Rain and crossbows :: Late in the afternoon Philip VI attacks, against advice, with men who have marched all day. After a shower of rain the Genoese crossbowmen go first. English arrows drive them back. :: attested=The late attack, the rain and the retreat of the crossbowmen. ; disputed=Whether rain spoiled the crossbows.
+phase 90 The charges :: The Count of Alençon's knights ride forward, over their own crossbowmen. Arrows hit the horses. The knights come back again and again, uphill and in mud. :: attested=The repeated charges. ; disputed=How many there were.
+phase 60 The prince on his knees :: The king's son Edward, 16 years old, leads the front line. He is beaten to his knees, and men come to help him. :: attested=The danger to the prince and the help sent to him.
+phase 60 The blind king :: King John of Bohemia is blind. He has his horse tied to those of his knights and rides into the fight. All are found dead the next day. :: attested=The death of John of Bohemia, his horse tied to the others.
+phase 90 Midnight and morning :: Philip, with an arrow wound in his face, leaves the field in the dark. In the morning fresh French troops arrive in the fog and are beaten too. :: attested=Philip's wound and the fight next morning. ; approximate=The fog. ; disputed=The total of French dead. Heralds counted 1,542 knights and squires.
+unit e_p a foot 1800 plate-man,knight 420,100,0,420,60 The Prince of Wales :: 800 knights on foot with Welsh spearmen behind them.
+. | . | !*0.9868 | !*0.9342 | !*0.9211 | .
+unit e_a a foot 2000 longbow 780,170,350,380,60 The prince's archers :: A trained man could shoot ten arrows a minute.
+. | !. | !*0.9934 | !*0.9803 | !*0.9737 | .
+unit e_l a foot 800 plate-man,knight -480,60,0,300,50 Left division, Arundel :: A little higher up the slope.
+. | . | !*0.9934 | !*0.9737 | !*0.9671 | .
+unit e_b a foot 1200 longbow -780,120,10,320,60 Arundel's archers :: They shot across the front of the line.
+. | !. | !*0.9934 | !*0.9868 | !*0.9803 | .
+unit e_k a foot 4200 plate-man:.3,longbow:.4,levy:.3 0,-420,0,620,90 King Edward III and the reserve :: He refused to send more help too soon, says Froissart.
+. | . | . | 100,-250 *0.9868 | . | .
+unit e_g a gun 5 bombard 60,190,0,240,20 Small cannon :: Among the first used in a battle in Europe. The number is a guess.
+. | !. | !. | !. | . | .
+unit f_x b foot 5000 crossbow 200,2100,180,1000,80 Genoese crossbowmen :: Their big shields were still on the wagons.
+200,1100 | !200,430 *0.9129 @0-0.5 | ~300,1350,0 @0-0.4 *0.7388 | ~500,2300,0 *0.7213 | . | .
+unit f_a b horse 2500 plate-rider,knight 200,2600,180,700,90 First charge, Alençon :: The king's brother.
+200,1700 | 200,950 | !380,210 @0-0.5 *0.6081 | !400,190 *0.434 | ~400,1300,0 *0.3469 | ~600,2600,0 *0.3208
+unit f_b b horse 2500 plate-rider,knight -200,3000,180,700,90 Second charge, Lorraine and Blois :: They arrived in groups and attacked in groups.
+-200,2100 | -200,1500 | -200,900 | !-250,210 @0-0.6 *0.5646 | ~-300,1500,0 *0.434 | ~-400,2800,0 *0.4078
+unit f_j b horse 300 knight 500,2700,180,180,60 John of Bohemia :: His son became Emperor Charles IV.
+500,1800 | 500,1300 | 480,900 | . | !440,210 @0-0.5 *0.2163 | .
+unit f_k b horse 2700 knight,plate-rider 100,3500,180,700,90 King Philip VI :: Two horses were killed under him.
+100,2700 | 100,2100 | 100,1500 | 100,1200 | !200,300 @0-0.6 *0.6691 | ~300,2900,0 *0.6081
+unit f_f b foot 12000 levy 0,4300,180,1800,140 Foot soldiers from the towns :: Many arrived after dark.
+0,3800 | 0,3300 | 0,2900 | . | . *0.9565 | !0,2700 *0.7388

@@ -9,7 +9,7 @@ river 90 -6000,1200 -2500,1300 0,1150 2500,1300 6000,1150 The Ateeq :: A branch 
 where South of Kufa, Iraq :: Flat, open ground at the edge of the desert, with a river behind the Persian army. :: Old satellite photos helped to find the likely site in 2024. The lines are an estimate.
 city Ctesiphon 33.094 44.581 Capital of the Sasanian empire
 city Medina 24.468 39.611 Where the caliph Umar waited for news
-place town -100 -1150 Old palace :: Sa'd was ill and led the battle from its roof.
+place town;count=1 -100 -1150 Old palace :: Sa'd was ill and led the battle from its roof.
 place pass 0 1150 Causeway :: The Persians filled in the canal here to cross.
 phase 120 09:00 Day one: elephants :: Rostam, the Persian commander, brings 33 elephants to the front. Arab horses will not go near them, and the right begins to break. Archers cut the straps of the saddles, and the towers fall. :: attested=The elephant attack and the cut girths. ; disputed=Persian numbers. Modern estimates go down to 30,000 for each side.
 phase 120 Day two: men from Syria :: Al-Qa'qa arrives at noon with the first riders from Syria. He sends them in by small groups, so that they look like many. Camels in strange covers frighten the Persian horses. :: attested=The arrival from Syria and the camels.

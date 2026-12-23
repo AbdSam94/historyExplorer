@@ -1,0 +1,2790 @@
+{
+ "id": "sarmizegetusa",
+ "title": "Sarmizegetusa, 106",
+ "summary": "The legions closed in on the mountain capital of Dacia and cut off its water.",
+ "date": "106",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Sarmizegetusa Regia, in the mountains of Transylvania",
+  "text": "A fortress of stone and wood on a ridge about 1,000 m high, with holy places and houses on terraces around it.",
+  "note": "The fortress, the paved road and the round sanctuary have been dug out. The Roman lines are an estimate.",
+  "at": [
+   45.622,
+   23.309
+  ],
+  "label": "Sarmizegetusa",
+  "views": [
+   [
+    "Region",
+    45.622,
+    23.309,
+    2.4
+   ],
+   [
+    "Battlefield",
+    45.622,
+    23.309,
+    110.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/sarmizegetusa-region.jpg",
+    "x": 0.555023193359375,
+    "y": 0.34710693359375,
+    "w": 0.019439697265625,
+    "h": 0.019866943359375
+   },
+   {
+    "file": "maps/sarmizegetusa-field.jpg",
+    "x": 0.5646004676818848,
+    "y": 0.3571593761444092,
+    "w": 0.0002930164337158203,
+    "h": 0.00021719932556152344
+   }
+  ],
+  "places": [
+   [
+    "Drobeta",
+    44.624,
+    22.669,
+    "city",
+    1,
+    "Trajan's great bridge over the Danube"
+   ],
+   [
+    "Tibiscum",
+    45.466,
+    22.189,
+    "city",
+    1,
+    "The first Roman column passed here"
+   ],
+   [
+    "Porolissum",
+    47.18,
+    23.158,
+    "city",
+    1,
+    "The last battle of the war was fought here"
+   ]
+  ]
+ },
+ "terrain": "battles/sarmizegetusa-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 0.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 7,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Rome",
+   "short": "Rome",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Trajan",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Dacia",
+   "short": "Dacia",
+   "color": "#1f7a8c",
+   "leaders": [
+    [
+     "Decebalus",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Up to 12 legions in the whole war",
+    "18,000 to 20,800"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Unknown"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 15,012 and 16,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 1480,
+   "hills": 567
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 22,
+   "title": "Summer 106: three columns",
+   "text": "King Decebalus broke the peace that he had made with Rome. Emperor Trajan comes back over his new bridge on the Danube. Three columns march into the mountains, take one fort after another and meet below the capital.",
+   "sure": [
+    [
+     "attested",
+     "The columns and the legions that took part."
+    ],
+    [
+     "approximate",
+     "The routes near the city."
+    ]
+   ],
+   "camera": {
+    "r": -77,
+    "f": -75,
+    "dist": 1950,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "09:00",
+   "play": 18,
+   "title": "The first attack fails",
+   "text": "The legions climb the steep slope with ladders. The Dacians throw stones and swing the falx, a curved blade that cuts through shields and helmets. The Romans fall back.",
+   "sure": [
+    [
+     "attested",
+     "The failed first attack, read from the pictures on Trajan's Column."
+    ]
+   ],
+   "camera": {
+    "r": -34,
+    "f": 16,
+    "dist": 694,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 16,
+   "title": "A ring round the mountain",
+   "text": "The Romans build a wall right round the city. Catapults shoot stones at the fortress while soldiers raise a platform against its wall.",
+   "sure": [
+    [
+     "approximate",
+     "The siege wall, the catapults and the platform are read from Trajan's Column."
+    ]
+   ],
+   "camera": {
+    "r": -71,
+    "f": -46,
+    "dist": 755,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:30",
+   "play": 15,
+   "title": "No water",
+   "text": "The Romans find the pipes that bring water to the city and break them. Inside the walls people begin to suffer from thirst.",
+   "sure": [
+    [
+     "approximate",
+     "The broken pipes are part of most modern accounts."
+    ]
+   ],
+   "camera": {
+    "r": -470,
+    "f": -330,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 33,
+   "title": "The city burns",
+   "text": "The Dacians set their own houses on fire. Some of the leaders take their own lives. Others try to break out through the forest with the king.",
+   "sure": [
+    [
+     "attested",
+     "The fire and the king's escape."
+    ],
+    [
+     "approximate",
+     "The moment of the escape."
+    ]
+   ],
+   "camera": {
+    "r": -30,
+    "f": 5,
+    "dist": 857,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 23,
+   "title": "A Roman province",
+   "text": "The Romans enter the holy place and pull the fortress down. Roman riders catch up with Decebalus, who kills himself rather than be captured. His treasure is found under a river, and Dacia becomes Roman.",
+   "sure": [
+    [
+     "attested",
+     "The end of Decebalus and the treasure."
+    ],
+    [
+     "disputed",
+     "The size of the treasure."
+    ]
+   ],
+   "camera": {
+    "r": -38,
+    "f": -27,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_t",
+   "side": "a",
+   "kind": "foot",
+   "label": "Trajan",
+   "men": 1200,
+   "led": "Trajan",
+   "about": "The emperor led the war himself.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "roman-imperial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1500.0,
+     -1300.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -1500.0,
+     -1300.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:03",
+     -950.0,
+     -700.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:48",
+     -260.0,
+     -170.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     -260.0,
+     -170.0,
+     40.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_2",
+   "side": "a",
+   "kind": "foot",
+   "label": "II Adiutrix",
+   "men": 4200,
+   "led": "Trajan",
+   "about": "One of the three legions that are known to have been here.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:45",
+     "08:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1700.0,
+     -500.0,
+     70.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -1700.0,
+     -500.0,
+     70.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -900.0,
+     -60.0,
+     80.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -900.0,
+     -60.0,
+     80.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     -900.0,
+     -60.0,
+     80.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     -330.0,
+     40.0,
+     80.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     -330.0,
+     40.0,
+     80.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     -330.0,
+     40.0,
+     80.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     -640.0,
+     40.0,
+     80.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9485,
+     0.05
+    ],
+    [
+     "11:00",
+     -640.0,
+     40.0,
+     80.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "12:30",
+     -640.0,
+     40.0,
+     80.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:00",
+     -640.0,
+     40.0,
+     80.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:03",
+     -640.0,
+     40.0,
+     80.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:48",
+     -230.0,
+     60.0,
+     80.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.937,
+     0.25
+    ],
+    [
+     "15:00",
+     -230.0,
+     60.0,
+     80.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_4",
+   "side": "a",
+   "kind": "foot",
+   "label": "IV Flavia Felix",
+   "men": 4200,
+   "led": "Trajan",
+   "about": "It stayed behind as the garrison of the ruins.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:45",
+     "08:59",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -500.0,
+     -1700.0,
+     10.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -500.0,
+     -1700.0,
+     10.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -180.0,
+     -900.0,
+     10.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -180.0,
+     -900.0,
+     10.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     -180.0,
+     -900.0,
+     10.0,
+     520.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     -60.0,
+     -390.0,
+     10.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     -60.0,
+     -390.0,
+     10.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     -60.0,
+     -390.0,
+     10.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     -100.0,
+     -560.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9485,
+     0.05
+    ],
+    [
+     "11:00",
+     -100.0,
+     -560.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "12:30",
+     -100.0,
+     -560.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "12:34",
+     -100.0,
+     -560.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "13:42",
+     -60.0,
+     -420.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.937,
+     0.25
+    ],
+    [
+     "14:00",
+     -60.0,
+     -420.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:03",
+     -60.0,
+     -420.0,
+     10.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:48",
+     0.0,
+     -240.0,
+     10.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.927,
+     0.25
+    ],
+    [
+     "15:00",
+     0.0,
+     -240.0,
+     10.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_6",
+   "side": "a",
+   "kind": "foot",
+   "label": "VI Ferrata, part",
+   "men": 1800,
+   "led": "Trajan",
+   "about": "A detachment that had come from the province of Judaea.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "legionary",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:45",
+     "08:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1500.0,
+     500.0,
+     260.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1500.0,
+     500.0,
+     260.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     700.0,
+     -60.0,
+     270.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     700.0,
+     -60.0,
+     270.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     700.0,
+     -60.0,
+     270.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     340.0,
+     40.0,
+     270.0,
+     280.0,
+     80.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     340.0,
+     40.0,
+     270.0,
+     280.0,
+     80.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     340.0,
+     40.0,
+     270.0,
+     280.0,
+     80.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     560.0,
+     40.0,
+     270.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     0.9485,
+     0.05
+    ],
+    [
+     "11:00",
+     560.0,
+     40.0,
+     270.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "12:30",
+     560.0,
+     40.0,
+     270.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:00",
+     560.0,
+     40.0,
+     270.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:03",
+     560.0,
+     40.0,
+     270.0,
+     320.0,
+     70.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:48",
+     260.0,
+     60.0,
+     270.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.937,
+     0.25
+    ],
+    [
+     "15:00",
+     260.0,
+     60.0,
+     270.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_a",
+   "side": "a",
+   "kind": "foot",
+   "label": "Auxiliaries",
+   "men": 3000,
+   "led": "Trajan",
+   "about": "Soldiers from the provinces. They closed the ridge in the north.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "roman-imperial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:45",
+     "08:59",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     500.0,
+     1700.0,
+     190.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     500.0,
+     1700.0,
+     190.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     230.0,
+     1000.0,
+     190.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     230.0,
+     1000.0,
+     190.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     230.0,
+     1000.0,
+     190.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     110.0,
+     430.0,
+     190.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     110.0,
+     430.0,
+     190.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     110.0,
+     430.0,
+     190.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     100.0,
+     640.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9485,
+     0.05
+    ],
+    [
+     "11:00",
+     100.0,
+     640.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "12:30",
+     100.0,
+     640.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.94,
+     0.05
+    ],
+    [
+     "14:00",
+     100.0,
+     640.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:03",
+     100.0,
+     640.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:48",
+     100.0,
+     430.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "15:00",
+     100.0,
+     430.0,
+     190.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_c",
+   "side": "a",
+   "kind": "gun",
+   "label": "Catapults",
+   "men": 12,
+   "led": "Trajan",
+   "about": "Machines that threw stones and heavy bolts.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "12:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1300.0,
+     -1100.0,
+     40.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -1300.0,
+     -1100.0,
+     40.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -650.0,
+     -420.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -650.0,
+     -420.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -650.0,
+     -420.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:06",
+     -650.0,
+     -420.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     -470.0,
+     -330.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     -470.0,
+     -330.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:30",
+     -470.0,
+     -330.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:00",
+     -470.0,
+     -330.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:00",
+     -470.0,
+     -330.0,
+     50.0,
+     320.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Roman riders",
+   "men": 600,
+   "led": "Trajan",
+   "about": "Later they hunted the king through the mountains.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1300.0,
+     -900.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1300.0,
+     -900.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     900.0,
+     -520.0,
+     300.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     800.0,
+     760.0,
+     20.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:48",
+     1300.0,
+     1500.0,
+     40.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     1300.0,
+     1500.0,
+     40.0,
+     340.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "d_k",
+   "side": "b",
+   "kind": "foot",
+   "label": "Decebalus",
+   "men": 700,
+   "led": "Decebalus",
+   "about": "King of the Dacians. He had made peace with Rome and then broken it.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "dacian-noble",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:02",
+     0.0,
+     60.0,
+     190.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:13",
+     0.0,
+     60.0,
+     40.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:00",
+     620.0,
+     900.0,
+     40.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.6,
+     0.85
+    ],
+    [
+     "14:48",
+     1450.0,
+     1650.0,
+     40.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.5175,
+     0.85
+    ],
+    [
+     "15:00",
+     1450.0,
+     1650.0,
+     40.0,
+     200.0,
+     70.0,
+     0,
+     0,
+     0.05,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "d_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western wall",
+   "men": 3600,
+   "led": "Decebalus",
+   "about": "Spearmen with oval shields.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "dacian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:02",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -230.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -230.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     -230.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     -250.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     -250.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     -250.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     -170.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.935,
+     0.25
+    ],
+    [
+     "11:00",
+     -170.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "12:30",
+     -170.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.87,
+     0.05
+    ],
+    [
+     "14:00",
+     -170.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:03",
+     -170.0,
+     20.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:48",
+     -60.0,
+     60.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.711,
+     0.25
+    ],
+    [
+     "15:00",
+     -60.0,
+     60.0,
+     250.0,
+     420.0,
+     60.0,
+     0,
+     0,
+     0.62,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "d_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern terraces",
+   "men": 3600,
+   "led": "Decebalus",
+   "about": "Men with the falx, the curved blade that the Romans feared.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "dacian-falx",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:02",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:45",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -20.0,
+     -280.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -20.0,
+     -280.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     -20.0,
+     -280.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     -30.0,
+     -300.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     -30.0,
+     -300.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     -30.0,
+     -300.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     -20.0,
+     -190.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.935,
+     0.25
+    ],
+    [
+     "11:00",
+     -20.0,
+     -190.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "12:30",
+     -20.0,
+     -190.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.87,
+     0.05
+    ],
+    [
+     "14:00",
+     -20.0,
+     -190.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:03",
+     -20.0,
+     -190.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:48",
+     20.0,
+     -40.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.711,
+     0.25
+    ],
+    [
+     "15:00",
+     20.0,
+     -40.0,
+     190.0,
+     360.0,
+     60.0,
+     0,
+     0,
+     0.62,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "d_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern ridge",
+   "men": 2600,
+   "led": "Decebalus",
+   "about": "The easiest way up led along this ridge.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "dacian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:02",
+     "08:59",
+     "front"
+    ],
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     330.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     100.0,
+     330.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:03",
+     100.0,
+     330.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:48",
+     100.0,
+     340.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "09:00",
+     100.0,
+     340.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "09:06",
+     100.0,
+     340.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "10:36",
+     90.0,
+     240.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.947,
+     0.05
+    ],
+    [
+     "11:00",
+     90.0,
+     240.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "12:30",
+     90.0,
+     240.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "12:57",
+     90.0,
+     240.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "14:00",
+     360.0,
+     860.0,
+     30.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ],
+    [
+     "15:00",
+     700.0,
+     2100.0,
+     20.0,
+     340.0,
+     60.0,
+     0,
+     0,
+     0.7,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "d_a",
+   "side": "b",
+   "kind": "light",
+   "label": "Archers",
+   "men": 1500,
+   "led": "Decebalus",
+   "about": "They shot from the towers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "dacian-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:02",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "11:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "12:30",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "14:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "15:00",
+     40.0,
+     100.0,
+     200.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.65,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "d_p",
+   "side": "b",
+   "kind": "light",
+   "label": "People of the city",
+   "men": 4000,
+   "led": "Decebalus",
+   "about": "Smiths, farmers, priests and their families.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.99,
+     0.4
+    ],
+    [
+     "12:30",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.96,
+     0.4
+    ],
+    [
+     "14:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.85,
+     0.4
+    ],
+    [
+     "15:00",
+     60.0,
+     -40.0,
+     200.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Dacian wall",
+   "kind": "wall",
+   "height": 5,
+   "line": [
+    [
+     -190.0,
+     120.0
+    ],
+    [
+     -60.0,
+     290.0
+    ],
+    [
+     120.0,
+     300.0
+    ],
+    [
+     210.0,
+     130.0
+    ],
+    [
+     190.0,
+     -110.0
+    ],
+    [
+     40.0,
+     -230.0
+    ],
+    [
+     -130.0,
+     -170.0
+    ],
+    [
+     -190.0,
+     120.0
+    ]
+   ],
+   "r": -190.0,
+   "f": 120.0,
+   "note": "Two faces of cut stone tied together with wooden beams, 3 m thick."
+  },
+  {
+   "name": "Roman siege wall",
+   "kind": "wall",
+   "height": 3,
+   "line": [
+    [
+     -760.0,
+     150.0
+    ],
+    [
+     -520.0,
+     560.0
+    ],
+    [
+     -60.0,
+     780.0
+    ],
+    [
+     420.0,
+     700.0
+    ],
+    [
+     720.0,
+     330.0
+    ],
+    [
+     640.0,
+     -250.0
+    ],
+    [
+     250.0,
+     -640.0
+    ],
+    [
+     -330.0,
+     -660.0
+    ],
+    [
+     -700.0,
+     -330.0
+    ],
+    [
+     -760.0,
+     150.0
+    ]
+   ],
+   "r": -760.0,
+   "f": 150.0,
+   "note": "A wall right round the city, shown on Trajan's Column. Its line here is a guess."
+  },
+  {
+   "name": "Sarmizegetusa",
+   "kind": "town",
+   "r": 0.0,
+   "f": 30.0,
+   "note": "The seat of King Decebalus.",
+   "size": 300,
+   "style": "thatch",
+   "landmark": "hall"
+  },
+  {
+   "name": "Sacred terraces",
+   "kind": "temple",
+   "r": -40.0,
+   "f": -380.0,
+   "note": "In truth they lie just east of the fortress, below its gate. A paved road led down to them."
+  },
+  {
+   "name": "Roman camp",
+   "kind": "camp",
+   "r": -1050.0,
+   "f": -560.0,
+   "note": "Position approximate."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Was there a siege at all?",
+   "The only record is a row of pictures on Trajan's Column in Rome, without words. Some historians think that the Dacians burned and left their capital before the Romans arrived. Most think that there was a siege."
+  ],
+  [
+   "disputed",
+   "The place of the fortress on the column",
+   "The pictures could show several different forts. How each step is matched to this place is modern reading."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Rome",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Dacia",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Sarmizegetusa, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Sarmizegetusa"
+  ],
+  [
+   "Trajan's Second Dacian War, Wikipedia",
+   "The end of the siege, the flight of the king and the treasure",
+   "https://en.wikipedia.org/wiki/Trajan%27s_Second_Dacian_War"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear summer weather is assumed."
+  },
+  {
+   "at": "08:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "11:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "12:30",
+   "light": "dusk",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Smoke of the burning houses."
+  },
+  {
+   "at": "14:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ]
+}

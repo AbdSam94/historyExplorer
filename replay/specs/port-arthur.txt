@@ -1,0 +1,59 @@
+at 38.835 121.250
+bearing 190
+scale 2.2
+exag 1.3
+sea
+cover steppe
+dead 57500 31000
+lossword lost
+level outline
+clock days
+where Port Arthur, today Lüshunkou, China :: A harbour with a narrow mouth, ringed by bare hills full of forts. :: The hills are real. Five months are pressed into one replay.
+city Dalian 38.914 121.614 The Japanese supply port, then Dalny
+city Mukden 41.796 123.429 Where the main armies faced each other, today Shenyang
+place city -263 1492 Port Arthur :: 
+place hill 2071 852 203 Metre Hill :: From its top the whole harbour can be seen.
+place hill 2274 42 174 Metre Hill :: 
+place hill -404 -430 Erhlung fort :: 
+place hill 1 -461 Sungshu fort :: 
+place hill -1134 -149 Chikuan fort :: 
+place hill -724 -205 Wantai :: 
+trench 3 -2100,900 -1700,300 -1134,-190 -760,-280 -404,-470 1,-500 500,-300 1100,-100 Russian line :: Concrete forts, trenches and barbed wire.
+trench 2 1700,500 2071,700 2450,600 Trenches on 203 Metre Hill :: 
+side a #b8322c
+side b #2f6f4f
+phase 120 04:00 August 1904: the first assault :: Japan and Russia fight over Manchuria and Korea. General Nogi, who took this town in one day ten years before, storms the forts. In six days about 16,000 of his men fall. :: attested=The assault of 19 to 24 August and its cost.
+phase 120 Autumn: digging :: Nogi's men dig towards the forts, as in old sieges. Guns are brought from Japan that throw shells of 220 kilograms. Machine guns, searchlights and barbed wire make every attack a slaughter. :: attested=The trenches and the 11-inch howitzers from October.
+phase 150 203 Metre Hill :: On 27 November the attack turns to a bare hill in the west. For nine days it is taken, lost and taken again. About 8,000 Japanese die or are wounded there. One of the dead is Nogi's second son. :: attested=The nine days, the hill and the death of Nogi's son. ; estimated=The losses.
+phase 90 The fleet dies :: On 5 December the hill is Japanese. From the top a few men direct the guns, and one by one the Russian battleships sink at anchor. :: attested=The capture of the hill and the sinking of the fleet.
+phase 120 Under the forts :: Miners dig below the forts and blow them up. Fort after fort falls between 18 December and New Year's Day. :: attested=The mines at Chikuan, Erhlung and Sungshu.
+phase 90 Surrender :: On 1 January 1905 General Stessel asks for terms, to the surprise of his own officers. About 33,000 men go into captivity. Ten years later all of Europe learns what trenches and machine guns can do. :: attested=The offer to surrender and the anger of his officers. ; estimated=The number of prisoners, given as 24,000 to 33,000.
+unit j_11 a foot 32000 japanese-1904 -1900,-2300,10,900,250 11th Division :: From Shikoku.
+!-1250,-420,10 *0.82 | -1300,-600 | . | . | !-1130,-230 *0.72 | .
+unit j_9 a foot 32000 japanese-1904 -600,-2400,5,900,250 9th Division :: From Kanazawa.
+!-650,-600,5 *0.78 | -550,-750 | !-450,-620 *0.72 | . | !-420,-450 *0.66 | -300,300
+unit j_1 a foot 32000 japanese-1904 1500,-2300,0,1000,250 1st Division :: From Tokyo.
+!1900,-300,0 *0.86 | 1950,-150 | !2050,500,0,800,250 *0.62 | 2050,700 | . | 1200,1100
+unit j_7 a foot 18000 japanese-1904 2600,-3400,0,700,250 7th Division :: From Hokkaido, sent in November.
+- | - | !2300,450,-10 *0.66 | 2250,650 | . | 1700,1200
+unit j_re a foot 34000 japanese-1904 200,-2900,0,1200,250 Reserve brigades :: 
+200,-1500 *0.96 | 200,-1100 | . | . | !20,-600 *0.85 | 50,200
+unit j_g a gun 60 siege-gun -200,-2300,5,2600,40 Siege guns :: 
+!. | !-200,-1900 | !. | !. | !. | .
+unit j_h a gun 18 howitzer 300,-2600,0,900,40 11-inch howitzers :: Taken from the coast forts of Japan.
+- | !. | !. | !. | !. | .
+unit r_e b foot 15000 russian-1914 -900,150,180,1900,120 Eastern forts :: Led by General Kondratenko, the soul of the defence, until a shell killed him on 15 December.
+!. *0.9 | !. *0.84 | !. *0.8 | . | !-800,350 *0.62 | .
+unit r_n b foot 9000 russian-1914 200,-150,180,1100,120 Northern forts :: 
+!. *0.93 | !. *0.88 | !. *0.83 | . | !150,150 *0.66 | .
+unit r_w b foot 9000 russian-1914 1950,850,190,900,150 Western hills :: 
+!. *0.92 | . *0.9 | !2050,870 *0.5 | 1100,1000 *0.45 | . | .
+unit r_r b foot 11000 russian-1914 -200,1100,180,900,200 Reserve and sailors :: 
+. | *0.95 | !1500,1050 *0.72 | 0,1100 | *0.66 | .
+unit r_g b gun 60 siege-gun -300,0,180,2700,30 Russian guns :: 
+!. *0.95 | !. *0.9 | !. *0.85 | . *0.8 | !*0.6 | .
+unit r_s b ship 5 battleship -480,1800,60,500,250 Russian battleships :: The Sevastopol went out to sea and was sunk by her own captain.
+. | . | . | !*0.2 | . | .
+view 1 0,-300,4300,-20,28
+view 4 200,1300,2600,20,28
+doubt disputed General Stessel :: He still had food and ammunition when he gave up. A Russian court condemned him to death for it, and the tsar pardoned him.

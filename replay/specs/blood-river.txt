@@ -1,0 +1,52 @@
+at -28.1053 30.5400
+bearing 270
+scale 1
+exag 1
+cover steppe
+level detailed
+lossword lost
+dead 3 3000
+river 70 -1911,-216 -1378,-353 -822,-353 -545,-462 -300,-412 244,-393 578,-363 1045,-177 1222,353 1478,383 1689,177 2223,49 2623,-422 3045,-295 3667,-1080 Ncome :: Since that day it has also been called Blood River.
+where The Ncome river, KwaZulu-Natal, South Africa :: A grass plain with a small river, a deep pool and a dry gully. :: The place is certain. Today a ring of bronze wagons stands on one side of the river and a Zulu museum on the other.
+city Durban -29.858 31.022 The port of Natal
+city Ulundi -28.335 31.417 King Dingane's capital was not far from here
+place hill -1500 2150 Vechtkop :: 
+place water -130 -330 Hippo pool :: A deep part of the river below a bank eight metres high.
+wall 9 20,-290 55,-260 65,-215 45,-170 5,-150 -40,-155 -75,-185 -80,-230 -60,-270 -20,-292 20,-290 Ring of 64 wagons :: Tied together, with wooden gates in the gaps.
+trench 6 -120,-360 -130,-270 -125,-190 -120,-80 -160,60 Gully :: Steep, and too deep to jump over.
+side a #c98a1a
+side b #7a2f2f
+view 1 0,-200,800,-150,26
+view 2 0,-50,900,-40,26
+view 3 0,-120,560,-60,22
+view 4 60,0,750,40,24
+view 5 500,500,1500,-30,26
+view 6 0,-200,500,-35,24
+phase 150 03:30 Mist over the river :: In February 1838 King Dingane had the Boer leader Piet Retief and his men killed. Now Andries Pretorius leads 464 Boers into Zulu country. On the night to 16 December they sit in a ring of wagons between a river and a gully. The fog is thick. They hang lamps on whips. :: attested=The deaths of Retief's party, the place of the ring, the fog and the lamps.
+phase 60 Clear light :: In the dark thousands of Zulu soldiers have crossed the river. When the sun comes up the sky is clear, and they are sitting close to the wagons, row behind row. Others are still on the far bank. :: attested=The crossing at night, the clear dawn and the part that stayed behind. ; disputed=How many there were.
+phase 90 Four attacks in two hours :: The Zulu have to come over the one open side. Boers, their servants and two small cannon fire into the crowd as fast as they can load. Again and again the men with spears get up to the wagons and fall back. :: attested=The four waves and the two hours. ; estimated=The guns each man had ready.
+phase 45 The gates open :: Pretorius sends out riders to break the crowd apart. Ndlela now brings his best regiments, the Black and the White Shields, to the river, but the men who flee run into them. :: attested=The attack on horseback and the late arrival of the veterans.
+phase 90 Red water :: Many try to hide in the river and in the gully, and are shot there. The water turns red. Boers on horseback hunt the rest for three hours. :: attested=The deaths in the water and the pursuit.
+phase 60 Two memories :: The Boers count more than 3,000 dead Zulu. Of themselves three are wounded, Pretorius among them. For Boers 16 December became a holy day, for others a day of conquest. Since 1995 South Africa has kept it as the Day of Reconciliation. :: attested=The three wounded and the Boer count. ; disputed=The Zulu dead, which Zulu tradition puts far lower. ; disputed=The vow to God before the battle: whether it was made, when, and in which words.
+unit v_w a foot 260 voortrekker -5,-165,0,120,14 Boers, open side :: Every man had more than one gun, and others loaded for him.
+. | . | !. | . | . | .
+unit v_e a foot 150 voortrekker 52,-215,90,90,14 Boers, river side ::
+. | . | !. | . | . | .
+unit v_s a foot 150 voortrekker-servant -30,-225,0,70,30 Servants :: Black and mixed-race helpers and drivers. Their names are mostly lost.
+. | . | !. | . | . | .
+unit v_g a gun 2 field-gun 0,-155,0,60,8 Two small cannon :: One was called Grietjie.
+. | . | !. | . | . | .
+unit v_r a horse 250 boer-rider 0,-225,0,60,40 Riders with Pretorius :: Before this they had fought at the wagons.
+- | - | - | !150,250,20,250,40 @0.1-0.6 | !900,1100,30,400,50 @0-0.9 | 100,-20,180,120,40
+unit z_1 b foot 6000 zulu 900,-2300,-90,900,150 First regiments :: Young men with short stabbing spears.
+350,650,-120,900,150 | 150,320,190,500,120 | !60,-20,185,350,130 *0.75 | !~500,700,20 *0.68 | !~1100,1700,30 *0.55 | -
+unit z_2 b foot 6000 zulu 1600,-2300,-90,900,150 Second line :: 
+-200,900,-150,900,150 | -100,560,180,600,130 | !-40,100,180,450,130 *0.88 | !~-250,900,0 *0.84 | !~-700,2300,-10 *0.76 | -
+unit z_3 b foot 5000 zulu 1700,-2800,-90,900,150 Third line ::
+700,1100,-130,900,150 | 500,750,200,600,130 | !250,180,215,350,120 *0.9 | !~800,900,40 *0.86 | !~1700,1500,45 *0.78 | -
+unit z_4 b foot 3000 zulu 500,-1900,-60,500,120 Men in the gully :: They tried to come up out of it at the southern side.
+-300,450,170 | !-190,40,170,140,200 | !-170,-120,120,60,220 *0.75 | *0.6 | !~-500,900,-20 *0.45 | -
+unit z_v b foot 5000 zulu-veteran 300,-2600,0,900,150 Black and White Shields :: The older, best regiments, with Ndlela himself.
+. | 200,-1500 | 150,-1000 | !350,-560,0,600,120 *0.98 | !~900,-2300,150 *0.94 | ~1500,-4300
+doubt disputed How many Zulu :: The Boers wrote of 25,000 or more. Some historians think there were far fewer. The replay shows 25,000.
+doubt disputed Who tells the story :: Most detailed accounts of the fight come from the side of the Boers.

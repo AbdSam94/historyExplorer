@@ -1,0 +1,61 @@
+at 48.72 44.52
+bearing 90
+scale 4
+exag 1.5
+cover steppe
+clock days
+dead 1130000 800000
+lossword lost
+level outline
+where Stalingrad, today Volgograd, Russia :: A narrow city, 35 km long, squeezed between the open steppe and the Volga. :: The ring round the city closed at Kalach, 75 km to the west, outside this field. Its two arms are shown here at the edge.
+city Kalach 48.690 43.530 Where the ring closed on 23 November
+city Rostov 47.235 39.700 The way out for the armies in the Caucasus
+river 330 -5000,2300 -3400,2200 -2223,1950 -1667,1560 -1250,1300 -611,820 100,620 900,150 1900,-50 3300,300 5000,200 River Volga :: More than a kilometre wide. Everything the defenders needed came over it at night.
+place city 194 -92 City centre :: 
+place city;landmark=works -1300 780 Factories :: The tractor works, Barrikady and Red October.
+place hill -611 312 Mamayev Kurgan :: The hill over the city. Today a giant statue stands on it.
+place town;landmark=hall;count=1 917 -643 Grain elevator :: Fifty men held it for days.
+place town;count=1 111 202 Pavlov's House :: Held for about two months.
+side a #b8322c
+side b #4d5a52
+phase 130 04:00 23 August 1942 :: Hitler wants the oil in the south, and the city that has Stalin's name. On 23 August his aircraft turn Stalingrad into ruins in one day. Thousands of people are still inside. That evening the first tanks reach the Volga in the north. :: attested=The bombing and the arrival at the river. ; disputed=The number of dead, from 955 to 40,000.
+phase 130 House by house :: In September General Paulus pushes into the city. Rodimtsev's guards cross the burning river under fire, and most of them die in a few days. They fight for floors, stairs and cellars. The station changes hands five times in one day. :: attested=The attack from 13 September, the crossing and the station.
+phase 130 The factories :: On 14 October comes the hardest day. The tractor works fall while tanks are still being built in them. General Chuikov's army holds a few strips of river bank, in places only 200 metres deep. :: attested=The great attack of 14 October. ; approximate=The depth of the last strips.
+phase 130 19 November: Uranus :: But Zhukov has gathered a million men on both sides, far out in the steppe. They break through where Romanian armies stand without good anti-tank guns. After four days the ring is closed. Some 300,000 men are inside. :: attested=The attack on 19 and 20 November and the closed ring. ; estimated=The number of trapped men, from 250,000 to 330,000.
+phase 110 Winter Storm :: Göring promises to feed them by air and brings less than a quarter of what they need. Manstein's tanks come within 48 km and must turn back. Hitler forbids Paulus to break out. :: attested=The failed air lift, the relief attack and the order.
+phase 110 2 February 1943 :: Starving and frozen, the last men give up. Of 91,000 prisoners about 6,000 ever come home. From now on the war in the east goes the other way. :: attested=The surrender. ; estimated=The number who came home, usually given as 5,000 to 6,000.
+unit s_62 a foot 81000 soviet 0,350,180,2600,100 62nd Army, Chuikov :: 
+!*0.8 | !-300,420 *0.45 | !-500,560 *0.2 | . | !*0.15 | -300,200 *0.14
+unit s_64 a foot 122000 soviet 2700,-700,190,1600,160 64th Army, Shumilov :: 
+!*0.85 | !2600,-600 *0.7 | !*0.6 | . | !2300,-700,-60 *0.5 | !900,-700,-20 *0.4
+unit s_13 a foot 14000 soviet 350,1500,180,500,120 13th Guards, Rodimtsev :: 
+- | !100,330 *0.15 @0-0.5 | *0.08 | . | . | .
+unit s_r a foot 243000 soviet -1300,3300,180,2200,200 Fresh divisions from the east bank :: They were sent over the river one after the other.
+. | -700,1800 *0.85 | !-900,900,180,1900,100 *0.35 @0-0.6 | *0.33 | !*0.3 | !-900,400 *0.27
+unit s_n a foot 446000 soviet -4300,-900,120,1700,250 Don Front, Rokossovsky :: 
+. | !-3900,-300,100 *0.8 | !*0.7 | !-3700,-1500,80 *0.62 | !-3300,-1500,80 *0.55 | !-1500,-500,60 *0.42
+unit s_w a foot 446000 soviet -4700,-4900,90,900,300 South-western Front, Vatutin :: With the tanks that closed the ring.
+- | - | - | !-1000,-5000,100 *0.85 @0-1 | !-900,-3900,0 *0.75 | !-500,-1700,0 *0.65
+unit s_s a foot 405000 soviet 4900,-2500,-90,900,300 Stalingrad Front, Yeryomenko :: 
+- | - | - | !1900,-4800,-100 *0.85 @0-1 | !1900,-3600,-10 *0.75 | !1200,-1700,0 *0.65
+unit s_t a tank 900 tank -4800,-3900,95,700,250 Soviet tanks :: 
+- | - | - | !-600,-4400,90 *0.7 @0-1 | !-300,-3500,10 *0.6 | !0,-1900,0 *0.5
+unit s_g a gun 90 siege-gun -300,1700,180,3800,60 Guns on the east bank :: 
+!. | !. | !. | !. | !. | .
+unit g_6 b foot 300000 german-1944 -900,-3300,0,2200,250 6th Army, Paulus :: 
+!-1000,-900 *0.95 | !-700,100 *0.8 | !-900,480 *0.62 | !-700,-300 *0.55 | *0.4 | !-300,-200 *0.08
+unit g_4 b foot 180000 german-1944 1700,-3500,10,1300,220 4th Panzer Army :: 
+!1500,-1500 *0.95 | !900,-300 *0.82 | !700,-100 *0.72 | !900,-900,180 *0.6 | *0.45 | !500,-300 *0.08
+unit g_t b tank 350 tank-grey -2500,-3600,30,700,200 German tanks :: 
+!-2300,900 *0.9 @0-1 | !-1500,300 *0.6 | !-1900,1000 *0.35 | -900,-1500,200 *0.25 | *0.1 | *0
+unit g_p b plane 600 bomber,plane -800,-5000,10,900,600 Luftwaffe :: Under Wolfram von Richthofen.
+!-300,300 @0-0.6 | !0,0 *0.9 | !-1200,600 *0.8 | - | - | -
+unit g_ro b foot 390000 german-1944 -3000,-4700,-20,1500,220 Romanian and other allied armies :: Romanians, Italians and Hungarians guarded the long flanks.
+. | . | . | !~-2700,-5000 *0.5 | *0.3 | .
+unit g_ro2 b foot 150000 german-1944 3900,-3900,20,1200,200 Romanians in the south :: 
+. | . | . | !~3300,-4700,200 *0.5 | *0.4 | .
+unit g_m b tank 230 tank-grey 5000,-5300,-10,600,200 Manstein's relief force :: 
+- | - | - | - | !3900,-4600,-10 *0.6 | ~5200,-5300,150 *0.4
+view 4 -200,-3500,4600,-15,30
+doubt approximate Strength :: The bars count everybody who fought there from August to February, not the men present on one day.
+doubt approximate Two battles in one :: The ring was drawn far outside the city. The positions of the armies that closed it are pulled in, so that everything fits on one field.

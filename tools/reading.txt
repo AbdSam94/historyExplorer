@@ -1,0 +1,617 @@
+# Books, sources and videos for each battle. Every line was copied from a search result, never from memory.
+# battle | b book, t source or article, v video | title | author | Goodreads number, YouTube id or address
+megiddo|b|The Battles of Armageddon: Megiddo and the Jezreel Valley from the Bronze Age to the Nuclear Age|Eric H. Cline|1249573
+megiddo|v|Battle of Megiddo (1479 BCE)||7r62HtTNhcA
+kadesh|b|Qadesh 1300 BC: Clash of the Warrior Kings|Mark Healy|374853
+kadesh|v|Battle of Kadesh, 1274 BC: Clash of the Ancient Superpowers||Ba0OEN-G4cE
+muye|b|Ancient Chinese Warfare|Ralph D. Sawyer|10646108
+muye|v|The Battle of Muye: The Zenith of the Zhou||V7_oOdf_snE
+marathon|b|The Battle of Marathon|Peter Krentz|8454890
+marathon|b|Marathon: How One Battle Changed Western Civilization|Richard A. Billows|8454892
+marathon|t|Battle of Marathon|World History Encyclopedia|https://www.worldhistory.org/marathon/
+marathon|v|The Battle of Marathon (490 B.C.), Greco-Persian Wars||qsvHFwIvQzY
+thermopylae|b|Thermopylae: The Battle That Changed the World|Paul Cartledge|314722
+salamis|b|The Battle of Salamis: The Naval Encounter that Saved Greece, and Western Civilization|Barry Strauss|91024
+salamis|b|Salamis 480 BC: The naval campaign that saved Greece|William Shepherd|7546390
+plataea|b|Plataea 479 BC: The most glorious victory ever seen|William Shepherd|13136163
+plataea|b|After Thermopylae: The Oath of Plataea and the End of the Graeco-Persian Wars|Paul Cartledge|16248478
+leuctra|b|Leuctra 371 BC: The Destruction of Spartan Dominance|Murray Dahm|53470755
+leuctra|b|The Sacred Band: Three Hundred Theban Lovers Fighting to Save Greek Freedom|James Romm|56530363
+chaeronea|b|Philip II of Macedon: A Life From the Ancient Sources|Alfred S. Bradford|3174880
+chaeronea|b|The Sacred Band: Three Hundred Theban Lovers Fighting to Save Greek Freedom|James Romm|56530363
+changping|b|To Rule All under Heaven: A History of Classical China, from Confucius to the First Emperor|Andrew Seth Meyer|226461473
+changping|b|The Early Chinese Empires: Qin and Han|Mark Edward Lewis|643835
+syracuse|b|Syracuse 415-413 BC: Destruction of the Athenian Imperial Fleet|Nic Fields|2423714
+syracuse|b|History of the Peloponnesian War, books 6 and 7|Thucydides|261243
+metaurus|b|The War with Hannibal, book 27|Livy|40003
+gaixia|b|Records of the Grand Historian: Han Dynasty I|Sima Qian|1575208
+carthage|b|Carthage Must Be Destroyed: The Rise and Fall of an Ancient Civilization|Richard Miles|10133950
+carthage|b|The Fall of Carthage: The Punic Wars 265-146 BC|Adrian Goldsworthy|55151
+carrhae|b|The Defeat of Rome in the East: Crassus, the Parthians, and the Disastrous Battle of Carrhae, 53 BC|Gareth C. Sampson|4462588
+pharsalus|b|The Battle of Pharsalus (48 BC): Caesar, Pompey and their Final Clash in the Third Roman Civil War|Gareth C. Sampson|63067720
+pharsalus|b|The Civil War|Julius Caesar|56781
+actium|b|The War That Made the Roman Empire: Antony, Cleopatra, and Octavian at Actium|Barry Strauss|55711554
+actium|b|Actium 31 BC: Downfall of Antony and Cleopatra|Si Sheppard|5441940
+teutoburg|b|The Battle That Stopped Rome: Emperor Augustus, Arminius, and the Slaughter of the Legions in the Teutoburg Forest|Peter S. Wells|1034820
+teutoburg|b|Teutoburg Forest AD 9: The destruction of Varus and his legions|Michael McNally|9079762
+jerusalem-70|b|The Jewish War|Flavius Josephus|415654
+masada|b|Masada: From Jewish Revolt to Modern Myth|Jodi Magness|42585087
+masada|b|Masada: Herod's Fortress and the Zealots' Last Stand|Yigael Yadin|2218954
+guandu|b|Imperial Warlord: A Biography of Cao Cao 155-220 AD|Rafe de Crespigny|18065360
+red-cliffs|b|Imperial Warlord: A Biography of Cao Cao 155-220 AD|Rafe de Crespigny|18065360
+red-cliffs|b|Three Kingdoms: A Historical Novel|Luo Guanzhong|158770
+milvian-bridge|b|Remembering Constantine at the Milvian Bridge|Raymond Van Dam|11512951
+milvian-bridge|b|Constantine at the Bridge|Stephen Dando-Collins|57630221
+adrianople|b|The Day of the Barbarians: The Battle That Led to the Fall of the Roman Empire|Alessandro Barbero|796892
+fei-river|b|Medieval Chinese Warfare 300-900|David A. Graff|2050245
+catalaunian-plains|b|The Battle of the Catalaunian Fields AD 451|Evan Michael Schultheis|41093440
+badr|b|Muhammad: Islam's First Great General|Richard A. Gabriel|1541962
+badr|b|The Battles of the Prophet|Ibn Kathir|51213853
+uhud|b|Muhammad: Islam's First Great General|Richard A. Gabriel|1541962
+uhud|b|The Battles of the Prophet|Ibn Kathir|51213853
+yarmouk|b|Yarmuk AD 636: The Muslim conquest of Syria|David Nicolle|2093386
+yarmouk|b|The Great Arab Conquests: How the Spread of Islam Changed the World We Live In|Hugh Kennedy|1446800
+qadisiyyah|b|The History of al-Tabari, volume 12: The Battle of al-Qadisiyyah and the Conquest of Syria and Palestine|Translated by Yohanan Friedmann|1092586
+qadisiyyah|b|The Great Arab Conquests: How the Spread of Islam Changed the World We Live In|Hugh Kennedy|1446800
+karbala|b|After the Prophet: The Epic Story of the Shia-Sunni Split in Islam|Lesley Hazleton|6533039
+guadalete|b|The Arab Conquest of Spain: 710-797|Roger Collins|1165941
+guadalete|b|Kingdoms of Faith: A New History of Islamic Spain|Brian Catlos|36204371
+constantinople-717|b|Emperor Leo III the Isaurian: Imperial Saviour, Christian Icon Breaker?|Peter Crawford|217507929
+tours|b|Poitiers AD 732: Charles Martel Turns the Islamic Tide|David Nicolle|1363676
+tours|b|The Path of the Martyrs: Charles Martel, The Battle of Tours and the Birth of Europe|Ed West|43877264
+talas|b|Lost Enlightenment: Central Asia's Golden Age from the Arab Conquest to Tamerlane|S. Frederick Starr|23528909
+edington|b|The Viking Wars of Alfred the Great|Paul Hill|6728485
+edington|b|Alfred the Great: Asser's Life of King Alfred and Other Contemporary Sources|Asser|808043
+bach-dang|b|The Birth of Vietnam|Keith Weller Taylor|1129092
+bach-dang|b|Viet Nam: A History from Earliest Times to the Present|Ben Kiernan|12781033
+lechfeld|b|The Battle of Lechfeld and its Aftermath, August 955|Charles R. Bowlus|3516147
+hastings|b|The Norman Conquest: The Battle of Hastings and the Fall of Anglo-Saxon England|Marc Morris|16255210
+hastings|b|1066: The Battles of York, Stamford Bridge and Hastings|Peter Marren|55038
+stamford-bridge|b|The Last Viking: The True Story of King Harald Hardrada and the End of the Norsemen|Don Hollway|53470750
+stamford-bridge|b|1066: The Battles of York, Stamford Bridge and Hastings|Peter Marren|55038
+manzikert|b|Manzikert 1071: The breaking of Byzantium|David Nicolle|17262821
+antioch|b|The First Crusade: A New History|Thomas Asbridge|64536
+jerusalem-1099|b|The First Crusade: A New History|Thomas Asbridge|64536
+jerusalem-1099|b|The Crusades: The Authoritative History of the War for the Holy Land|Thomas Asbridge|7282903
+ichi-no-tani|b|The Gempei War 1180-85: The Great Samurai Civil War|Stephen Turnbull|26072991
+ichi-no-tani|b|The Tale of the Heike|Translated by Helen Craig McCullough|56853428
+dan-no-ura|b|The Gempei War 1180-85: The Great Samurai Civil War|Stephen Turnbull|26072991
+dan-no-ura|b|The Tale of the Heike|Translated by Helen Craig McCullough|56853428
+tarain|b|Prithviraj Chauhan: A Light on the Mist in History|Virendra S. Rathore|55527866
+las-navas|b|Reconquest and Crusade in Medieval Spain|Joseph F. O'Callaghan|752202
+baghdad|b|Baghdad: City of Peace, City of Blood|Justin Marozzi|18740976
+baghdad|b|The Mongol Storm: Making and Breaking Empires in the Medieval Near East|Nicholas Morton|60568511
+ain-jalut|b|Mongols and Mamluks: The Mamluk-Ilkhanid War, 1260-1281|Reuven Amitai-Preiss|4625557
+ain-jalut|b|The Mongol Storm: Making and Breaking Empires in the Medieval Near East|Nicholas Morton|60568511
+xiangyang|b|Defending Heaven: China's Mongol Wars, 1209-1370|James Waterson|20875170
+yamen|b|Defending Heaven: China's Mongol Wars, 1209-1370|James Waterson|20875170
+yamen|b|Emperor of the Seas: Kublai Khan and the Making of China|Jack Weatherford|208185055
+koan|b|The Mongol Invasions of Japan, 1274 and 1281|Stephen Turnbull|7029055
+koan|b|Khubilai Khan's Lost Fleet: In Search of a Legendary Armada|James P. Delgado|6095187
+bannockburn|b|Bannockburn|Alistair Moffat|22611819
+bannockburn|b|The Brus|John Barbour|64987349
+sluys|b|England Expects: The Battle of Sluys|Gordon Corrigan|29813236
+sluys|b|Trial by Battle: The Hundred Years War, volume 1|Jonathan Sumption|1406751
+crecy|b|Crécy: Battle of Five Kings|Michael Livingston|58532206
+crecy|b|Trial by Battle: The Hundred Years War, volume 1|Jonathan Sumption|1406751
+poitiers|b|The Black Prince and the Capture of a King: Poitiers 1356|Morgen Witzel|36215950
+poitiers|b|Poitiers 1356: The capture of a king|David Nicolle|977808
+kosovo|b|The Battle of Kosovo 1389: An Albanian Epic|Anna Di Lellio|6792275
+kosovo|b|Elegy for Kosovo (stories)|Ismail Kadare|17903
+nicopolis|b|Nicopolis 1396: The Last Crusade|David Nicolle|1105678
+nicopolis|b|A Distant Mirror: The Calamitous 14th Century|Barbara W. Tuchman|369050
+ankara|b|Tamerlane: Sword of Islam, Conqueror of the World|Justin Marozzi|456267
+ankara|b|The Sons of Bayezid: Empire Building and Representation in the Ottoman Civil War of 1402-13|Dimitris J. Kastritsis|2804409
+grunwald|b|Tannenberg 1410: Disaster for the Teutonic Knights|Stephen Turnbull|778363
+grunwald|b|The Last Years of the Teutonic Knights: Lithuania, Poland and the Teutonic Order|William L. Urban|41098055
+agincourt|b|Agincourt: A New History|Anne Curry|1856971
+agincourt|b|Agincourt: Henry V and the Battle that Made England|Juliet Barker|633927
+orleans|b|Orléans 1429: France turns the tide|David Nicolle|1839548
+orleans|b|Joan of Arc: A History|Helen Castor|23131105
+varna|b|The Crusade of Varna, 1443-45|Colin Imber|3371771
+varna|b|The Holy Wars of King Wladislas and Sultan Murad: The Ottoman-Christian Conflict from 1438-1444|John Jefferson|16636485
+constantinople-1453|b|1453: The Holy War for Constantinople and the Clash of Islam and the West|Roger Crowley|227354
+constantinople-1453|b|The Fall of Constantinople 1453|Steven Runciman|428521
+castillon|b|The Fall of English France 1449-53|David Nicolle|13069364
+castillon|b|John Talbot and the War in France 1427-1453|A.J. Pollard|752214
+chaldiran|b|The Last Muslim Conquest: The Ottoman Empire and Its Wars in Europe|Gábor Ágoston|55849777
+chaldiran|b|God's Shadow: Sultan Selim, His Ottoman Empire, and the Making of the Modern World|Alan Mikhail|53121648
+noche-triste|b|The Conquest of New Spain|Bernal Díaz del Castillo|108490
+noche-triste|b|Conquest: Montezuma, Cortés, and the Fall of Old Mexico|Hugh Thomas|1418569
+tenochtitlan|b|Conquest: Montezuma, Cortés, and the Fall of Old Mexico|Hugh Thomas|1418569
+tenochtitlan|b|The Conquest of New Spain|Bernal Díaz del Castillo|108490
+panipat-1526|b|The Baburnama: Memoirs of Babur, Prince and Emperor|Babur|139673
+mohacs|b|From Nicopolis to Mohács: A History of Ottoman-Hungarian Warfare, 1389-1526|Tamás Pálosfalvi|42177879
+cajamarca|b|The Last Days of the Incas|Kim MacQuarrie|354038
+panipat-1556|b|Akbar: The Great Mughal|Ira Mukhoty|51745971
+panipat-1556|b|The History of Akbar, volume 2|Abu al-Fazl|26264783
+lepanto|b|Empires of the Sea: The Siege of Malta, the Battle of Lepanto, and the Contest for the Center of the World|Roger Crowley|2449097
+lepanto|b|Victory of the West: The Great Christian-Muslim Clash at the Battle of Lepanto|Niccolò Capponi|867909
+armada|b|Armada: The Spanish Enterprise and England's Deliverance in 1588|Colin Martin and Geoffrey Parker|60747397
+armada|b|The Armada|Garrett Mattingly|320844
+hansan|b|The Imjin War: Japan's Sixteenth-Century Invasion of Korea and Attempt to Conquer China|Samuel Hawley|23150183
+hansan|b|Nanjung Ilgi: War Diary of Admiral Yi Sun-sin|Yi Sun-sin|3146909
+myeongnyang|b|Nanjung Ilgi: War Diary of Admiral Yi Sun-sin|Yi Sun-sin|3146909
+myeongnyang|b|The Imjin War: Japan's Sixteenth-Century Invasion of Korea and Attempt to Conquer China|Samuel Hawley|23150183
+sekigahara|b|Sekigahara 1600: The final struggle for power|Anthony J. Bryant|2682958
+white-mountain|b|The Thirty Years War: Europe's Tragedy|Peter H. Wilson|6640471
+breitenfeld|b|The Thirty Years War: Europe's Tragedy|Peter H. Wilson|6640471
+lutzen|b|Lützen|Peter H. Wilson|36620869
+rocroi|b|The Battle of Rocroi 1643: Clash of Seventeenth Century Superpowers|Alberto Raúl Esteban Ribas|91304990
+rocroi|b|The Road to Rocroi: Class, Culture and Command in the Spanish Army of Flanders, 1567-1659|Fernando González de León|7343267
+shanhai-pass|b|The Great Enterprise, volume 1: The Manchu Reconstruction of Imperial Order in Seventeenth-Century China|Frederic E. Wakeman Jr.|1535597
+marston-moor|b|The Road to Marston Moor|David Cooke|6268717
+marston-moor|b|The Battle for York: Marston Moor 1644|John Barratt|1236848
+naseby|b|Naseby: The Decisive Campaign|Glenn Foard|882032
+vienna|b|The Enemy at the Gate: Habsburgs, Ottomans and the Battle for Europe|Andrew Wheatcroft|2768797
+vienna|b|The Siege of Vienna: The Last Great Trial Between Cross and Crescent|John Stoye|2414982
+poltava|b|Poltava 1709: The Battle and the Myth|Serhii Plokhy|7379338
+blenheim|b|Blenheim 1704: Marlborough's Greatest Victory|James Falkner|548605
+ramillies|b|Ramillies 1706: The Year of Miracles|James Falkner|18823466
+ramillies|b|Ramillies 1706: Marlborough's tactical masterpiece|Michael McNally|20718045
+plassey|b|The Anarchy: The East India Company, Corporate Violence, and the Pillage of an Empire|William Dalrymple|42972023
+rossbach|b|Prussia's Glory: Rossbach and Leuthen|Christopher Duffy|2191367
+leuthen|b|Prussia's Glory: Rossbach and Leuthen|Christopher Duffy|2191367
+leuthen|b|Frederick the Great: King of Prussia|Timothy Blanning|25640992
+narva|b|The Northern Wars: War, State and Society in Northeastern Europe, 1558-1721|Robert I. Frost|686134
+narva|b|A Warrior Dynasty: The Rise and Fall of Sweden as a Military Superpower, 1611-1721|Henrik O. Lunde|19156293
+quebec|b|Northern Armageddon: The Battle of the Plains of Abraham|D. Peter MacLeod|6064659
+quebec|b|Quebec, 1759: The Siege and the Battle|C.P. Stacey|4153099
+quiberon-bay|b|The Battle of Quiberon Bay, 1759: Hawke and the Defeat of the French Invasion|Nicholas Tracy|11179924
+panipat-1761|b|Solstice at Panipat: 14 January 1761|Uday S. Kulkarni|11090612
+bunker-hill|b|Bunker Hill: A City, a Siege, a Revolution|Nathaniel Philbrick|16158546
+trenton|b|Washington's Crossing|David Hackett Fischer|779508
+saratoga|b|Saratoga|Richard M. Ketchum|17614123
+saratoga|b|1777: Tipping Point at Saratoga|Dean Snow|29417484
+yorktown|b|In the Hurricane's Eye: The Genius of George Washington and the Victory at Yorktown|Nathaniel Philbrick|38363272
+yorktown|b|The Guns of Independence: The Siege of Yorktown, 1781|Jerome A. Greene|1721838
+valmy|b|The Fifteen Decisive Battles of the World: From Marathon to Waterloo|Edward Shepherd Creasy|1442344
+vertieres|b|Avengers of the New World: The Story of the Haitian Revolution|Laurent Dubois|69835
+trafalgar|b|Seize the Fire: Heroism, Duty, and Nelson's Battle of Trafalgar|Adam Nicolson|42498
+trafalgar|b|Nelson's Trafalgar: The Battle That Changed the World|Roy A. Adkins|1073205
+boyaca|b|Bolívar: American Liberator|Marie Arana|15802011
+ayacucho|b|Bolívar: American Liberator|Marie Arana|15802011
+antietam|b|Landscape Turned Red: The Battle of Antietam|Stephen W. Sears|681617
+gettysburg|b|Gettysburg: The Last Invasion|Allen C. Guelzo|16071719
+gettysburg|b|Gettysburg|Stephen W. Sears|681614
+vicksburg|b|Vicksburg: Grant's Campaign That Broke the Confederacy|Donald L. Miller|43822830
+koniggratz|b|The Battle of Königgrätz: Prussia's Victory over Austria, 1866|Gordon A. Craig|1282307
+koniggratz|b|The Austro-Prussian War: Austria's War with Prussia and Italy in 1866|Geoffrey Wawro|1054646
+sedan|b|The Franco-Prussian War: The German Conquest of France in 1870-1871|Geoffrey Wawro|388797
+sedan|b|The Franco-Prussian War|Michael Howard|25863
+isandlwana|b|Zulu Rising: The Epic Story of iSandlwana and Rorke's Drift|Ian Knight|7969395
+adwa|b|The Battle of Adwa: African Victory in the Age of Empire|Raymond Jonas|12645386
+port-arthur|b|Rising Sun and Tumbling Bear: Russia's War With Japan|Richard Connaughton|2858602
+port-arthur|b|The Russo-Japanese War 1904-1905|Geoffrey Jukes|12371
+tsushima|b|Tsushima 1905: Death of a Russian Fleet|Mark Lardas|37941837
+tsushima|b|Rising Sun and Tumbling Bear: Russia's War With Japan|Richard Connaughton|2858602
+marne|b|The Marne, 1914: The Opening of World War I and the Battle That Changed the World|Holger H. Herwig|6723363
+tannenberg|b|Tannenberg: Clash of Empires 1914|Dennis E. Showalter|354034
+tannenberg|b|Collision of Empires: The War on the Eastern Front in 1914|Prit Buttar|18525874
+gallipoli|b|Gallipoli|Alan Moorehead|877614
+gallipoli|b|Gallipoli|Peter Hart|10879533
+verdun|b|The Price of Glory: Verdun 1916|Alistair Horne|406776
+verdun|b|Verdun: The Longest Battle of the Great War|Paul Jankowski|17847469
+jutland|b|Castles of Steel: Britain, Germany and the Winning of the Great War at Sea|Robert K. Massie|209881
+jutland|b|Jutland: The Unfinished Battle|Nicholas Jellicoe|32331581
+somme|b|The First Day on the Somme|Martin Middlebrook|100911
+warsaw|b|Warsaw 1920: Lenin's Failed Conquest of Europe|Adam Zamoyski|2138623
+warsaw|b|White Eagle, Red Star: The Polish-Soviet War 1919-20|Norman Davies|6458665
+britain|b|The Most Dangerous Enemy: A History of the Battle of Britain|Stephen Bungay|236420
+moscow|b|Moscow 1941: A City and Its People at War|Rodric Braithwaite|1217899
+moscow|b|The Battle for Moscow|David Stahel|23340875
+pearl-harbor|b|At Dawn We Slept: The Untold Story of Pearl Harbor|Gordon W. Prange|1091734
+midway|b|Shattered Sword: The Untold Story of the Battle of Midway|Jonathan Parshall and Anthony Tully|34658
+midway|b|The Battle of Midway|Craig L. Symonds|11472008
+el-alamein|b|Pendulum of War: The Three Battles of El Alamein|Niall Barr|376898
+el-alamein|b|Alamein: War Without Hate|John Bierman and Colin Smith|19600008
+stalingrad|b|Stalingrad: The Fateful Siege, 1942-1943|Antony Beevor|542389
+kursk|b|The Battle of Kursk|David M. Glantz and Jonathan House|1226071
+kursk|b|Kursk 1943: The Greatest Battle of the Second World War|Roman Töppel|36027295
+normandy|b|D-Day: The Battle for Normandy|Antony Beevor|2455549
+normandy|b|The Longest Day: June 6, 1944|Cornelius Ryan|161156
+leyte-gulf|b|The Last Stand of the Tin Can Sailors|James D. Hornfischer|5400
+berlin|b|The Fall of Berlin 1945|Antony Beevor|42661
+berlin|b|The Last Battle: The Classic History of the Battle for Berlin|Cornelius Ryan|84370
+huaihai|b|Decisive Encounters: The Chinese Civil War, 1946-1950|Odd Arne Westad|2238166
+huaihai|b|Moving the Enemy: Operational Art in the Chinese PLA's Huai Hai Campaign|Gary J. Bjorge|9680751
+chosin|b|On Desperate Ground: The Marines at the Reservoir, the Korean War's Greatest Battle|Hampton Sides|37922709
+chosin|b|Breakout: The Chosin Reservoir Campaign, Korea 1950|Martin Russ|625135
+dien-bien-phu|b|Hell in a Very Small Place: The Siege of Dien Bien Phu|Bernard B. Fall|113486
+dien-bien-phu|b|The Last Valley: Dien Bien Phu and the French Defeat in Vietnam|Martin Windrow|754635
+tet|b|Huế 1968: A Turning Point of the American War in Vietnam|Mark Bowden|34928902
+tet|b|Tet! The Turning Point in the Vietnam War|Don Oberdorfer|768364
+suez-crossing|b|The Crossing of the Suez|Saad El Shazly|726815
+suez-crossing|b|The Yom Kippur War: The Epic Encounter That Transformed the Middle East|Abraham Rabinovich|400047
+thermopylae|v|The Battle of Thermopylae, The True Story||wkfxkWHZpmY
+salamis|v|Battle of Salamis (480 BC): Greeks vs Persians||gXjccXRSUYU
+plataea|v|The Battle of Plataea (479 B.C.), Greco-Persian Wars||JO2sJ-aBAnE
+chaeronea|v|Alexander's First Battle: The Battle of Chaeronea (338 BCE)||XiqLUFjQPGI
+changping|v|How Qin Crushed Zhao: The Battle of Changping Revealed||38bMMMe7fcw
+syracuse|v|Sicilian Expedition: Night Raid, Eclipse and the Destruction at Syracuse||E0VaRjfV1W8
+gaixia|v|How Han Won It All: Gaixia 202 BCE Unveiled||s3kZmGPIYaU
+carthage|v|Carthage Must be Destroyed, Third Punic War (Part 1)||HvEgsZb3fPY
+carrhae|v|Rome's Worst Military Disaster: Historical Battle of Carrhae 53 BCE||UhvHswpLepc
+actium|v|Battle of Actium (31 BC), Final War of the Roman Republic||Q5KhUhN8geo
+teutoburg|v|The Battle of the Teutoburg Forest (9 AD): Rome's Greatest Defeat||ALew89LN3E4
+jerusalem-70|v|The Siege of Jerusalem (70 AD), The Great Jewish Revolt||y741QbT1YEo
+masada|v|The Fortress of Masada||wHcpPJzfrfQ
+guandu|v|The Battle of Guandu and Aftermath (199-208)||pip714EfUUg
+red-cliffs|v|Battle of Red Cliffs||_kQLUSrR5u0
+milvian-bridge|v|How Constantine Won Rome: Battle of the Milvian Bridge (AD 312)||WDukEWcsv-I
+adrianople|v|The Battle of Adrianople 378 AD||wEDVg6KHKjM
+fei-river|v|The Battle of the Fei River (383 AD)||3GCFBXrh75s
+catalaunian-plains|v|Battle of the Catalaunian Plains 451, Aetius vs. Attila||1KMHlGxm9K8
+badr|v|The Rise of Islam: Battle of Badr 624 AD||h8BQUbbWvGE
+uhud|v|Battle of Uhud (625)||TD1i_J2eBkM
+yarmouk|v|Battle of Yarmouk 636 AD: How Khalid ibn al-Walid Encircled the Byzantine Army||tVzlq_6wERs
+qadisiyyah|v|Battle of al-Qadisiyyah 636, Muslim-Sassanid War of 633-654||01z7hTGDNco
+karbala|v|Battle of Karbala: What Really Happened?||Njsrc3hhIgw
+guadalete|v|The Battle of Guadalete 711/712||u42lg86-EjQ
+leuctra|v|Battle of Leuctra: Thebes vs. Sparta, 371 BCE||o1Jb_w-FnUY
+pharsalus|v|Decisive Battles: Battle of Pharsalus||c05suBvDQNY
+constantinople-717|v|Siege of Constantinople 717-718, Arab-Byzantine Wars||n4BtmRMwYmw
+tours|v|Behind the Shield Wall: The True Story of the Battle of Tours||WPIvsn2EiWU
+edington|v|Alfred the Great vs. Guthrum the Viking, Battle of Edington, 878||txxpsaOIy-k
+bach-dang|v|China vs Vietnam: Ancient Naval Battle at Bach Dang River in 938 AD||fibuxb4cvxg
+lechfeld|v|Magyars vs. Germans: The Battle of Lechfeld, 955||V_d3ZiQBVJY
+hastings|v|William the Conqueror and the Battle of Hastings, 1066||6CUyv6CuwFQ
+stamford-bridge|v|Harald Hardrada, The Battle of Stamford Bridge (1066)||5dethsJ03ZU
+manzikert|v|Battle of Manzikert 1071, Byzantine-Seljuq Wars||rn85RHrShrI
+antioch|v|Siege of Antioch 1097-98, First Crusade||2yvVPfUpGRc
+jerusalem-1099|v|First Crusade: Siege of Jerusalem 1099 AD||NlEa9d1lKtw
+ichi-no-tani|v|The Battle of Ichinotani||ZIBWPLAC13I
+dan-no-ura|v|Dan no Ura and the Fall of the Heike, 1185||f1YjsHLaTME
+las-navas|v|Battle of Las Navas de Tolosa (1212)||k_HvIbN-ZuM
+baghdad|v|Siege of Baghdad: The End of the Islamic Golden Age||JhmFrHjoFJ8
+ain-jalut|v|Battle of Ain Jalut, 1260 AD||Tr7RlqGLEr4
+xiangyang|v|Siege of Xiangyang (1273)||cBkMHcHGjfM
+yamen|v|Mongols: Civil Wars and Conquest of China, Battle of Yamen 1279||vNB4R47nRTw
+koan|v|The Mongol Invasion of Japan 1274 and 1281 CE||UYv63DcQ6lc
+crecy|v|Battle of Crecy, 1346, Legend of the Black Prince is born||NLgvH3cvpxE
+poitiers|v|Battle of Poitiers 1356 AD, Hundred Years' War||5b38sEfw6tw
+agincourt|v|The Battle of Agincourt (1415)||7bYlAhlbfZY
+kosovo|v|Battle of Kosovo 1389, Serbian-Ottoman Wars||NAxqGBjuBnQ
+nicopolis|v|Battle of Nicopolis 1396, Hungarian Crusade||v_0-Vc7uA4g
+ankara|v|Battle of Ankara 1402, Ottoman-Timurid War||Nc4MCFrPiUg
+sluys|v|This Medieval Naval Battle Changed Europe Forever||HLFWc7KabvY
+talas|v|Battle of Talas (751): Tang China vs the Abbasid Caliphate||fwj3Tp6jwis
+tarain|v|Prithviraj Chauhan: How He Defeated Muhammad Ghori in 1191 But Lost in 1192||LbQIBuIoOkI
+orleans|v|The Siege of Orléans: Joan of Arc's Victory||qcFOOG8Hvzg
+varna|v|Battle of Varna 1444 AD||fUvyKMZOFzU
+constantinople-1453|v|The Fall of Constantinople 1453||L-uhXvGpqfw
+castillon|v|Battle of Castillon 1453 AD, Hundred Years' War||bDv9bBbYKvY
+noche-triste|v|The Night of Sorrows: How the Aztecs Nearly Defeated the Spanish Conquistadors||ZJGh9NFYjNY
+tenochtitlan|v|The Fall of Tenochtitlán: The End of the Aztec Empire||qq8YHoysv6s
+panipat-1556|v|The Second Battle of Panipat||03OkiRJYYzA
+mohacs|v|The Battle That Changed Europe Forever: Mohács 1526||CIRU5Eb7A74
+cajamarca|v|The Battle of Cajamarca: How 168 Spaniards Defeated an Empire||FVp9-mfZdgc
+lepanto|v|Battle of Lepanto 1571, Ottoman Wars||0Z0S8eSbDjQ
+hansan|v|The Naval Triumph of Hansan Island||MDE8IEyzwUk
+myeongnyang|v|Battle of Myeongnyang 1597: How 13 Korean Ships Defeated 133 Japanese Vessels||Oyr1EpBkOSU
+sekigahara|v|Battle of Sekigahara 1600, Sengoku Jidai||6Ks2xj17IjY
+breitenfeld|v|Gustavus Adolphus, Breitenfeld 1631, 30 Years' War||56mj5OqcqdU
+lutzen|v|Lützen 1632, Thirty Years' War||gvbM9xO5LWI
+rocroi|v|Clash of Seventeenth Century Superpowers: The Battle of Rocroi, 1643 AD||RCmj2B5JmkY
+marston-moor|v|Campaigns In History: The Battle Of Marston Moor||VAPH18e38F8
+naseby|v|The English Civil War: The Battle of Naseby 1645||KpLk-1gbbBg
+vienna|v|Battle of Vienna 1683||XcHSA_r9XuY
+narva|v|The Battle of Narva 1700, The Battles of The Great Northern War, episode 1||ydSsKnne83s
+blenheim|v|The Battle of Blenheim 1704: Duke of Marlborough Defeats The French||TTm2fjXpy2c
+metaurus|v|Second Punic War: Battle of the Metaurus||jslZi0Zm_Nc
+grunwald|v|Battle of Grunwald, 1410: The Downfall of the Teutonic Order||Hgl77ZdyxvE
+chaldiran|v|Battle of Chaldiran, Ottomans vs Safavids (1514)||GnxN4WsyOEY
+panipat-1526|v|First Battle of Panipat (1526)||kk3FOczTFA4
+armada|v|Battlefield Britain: Spanish Armada||-Jvb82l1dss
+shanhai-pass|v|Wu Sangui Opened the Gate and Changed China Forever||KZXkCdMAEik
+ramillies|v|Marlborough's Masterpiece: The Battle of Ramillies (1706)||WALZDAfq3QA
+poltava|v|Battle of Poltava 1709: How Russia Crushed Sweden (animated map)||iNwQvxnt-R4
+plassey|v|Battle of Plassey: The Betrayal That Changed India Forever (1757)||7FFUF3X3-10
+leuthen|v|How Frederick the Great Beat an Army Twice His Size (Leuthen, 1757)||IK0qvyCfvbA
+quebec|v|Battle of Plains of Abraham (Battle for Canada 1759, Seven Years War)||wX6adinbJNc
+panipat-1761|v|Third Battle of Panipat 1761: Maratha Confederacy vs Ahmad Shah Abdali||JymSUIcBAv0
+trenton|v|Battle of Trenton 1776, American Independence War||WTC8vdLGAtE
+saratoga|v|American Revolution: The Battle of Saratoga, 1777||iYpkaSpxRww
+yorktown|v|"We Will Fight Like Lions": The Yorktown Campaign, 1781, U.S. Army Museum||ZHlL1ETQeoY
+vertieres|v|Hidden History of Haiti: Battle of Vertières||f3ZG-SFzFDE
+trafalgar|v|Napoleonic Wars: Battle of Trafalgar 1805||sRtUrvmok-c
+boyaca|v|Echoes of Freedom: The Epic Battle of Boyacá, 1819||ctlFUk1zEfM
+ayacucho|v|Ayacucho 1824: The Battle That Ended Spanish Rule||PmtmgkijjXo
+antietam|v|Antietam: Animated Battle Map||_8ybkoGmHww
+gettysburg|v|Gettysburg: Animated Battle Map||DUXpCfcJ7Ng
+vicksburg|v|Vicksburg: Animated Battle Map||1eSgimZ8GKQ
+koniggratz|v|Battle of Königgrätz 1866, Austro-Prussian War||wFHmmCpW1yY
+isandlwana|v|The Battle of Isandlwana 22 January 1879||2LCbD0h35E0
+white-mountain|v|The Battle of White Mountain||Gvw4lTH0r5A
+rossbach|v|Seven Years War: Battle of Rossbach 1757||eFSzz-0wAA0
+quiberon-bay|v|The Royal Navy's Finest Hour: The Battle of Quiberon Bay (1759)||X1dua2A-p8U
+bunker-hill|v|The Battle of Bunker Hill in 28 Minutes||lpatpsEKmPo
+bannockburn|v|Robert the Bruce's Masterpiece: Battle of the Bannockburn 1314||tSMO1o6LjCw
+sedan|v|Battle of Sedan (1870)||LBZM1W1Nm5s
+adwa|v|When Africa Defeated a Colonial Power: Battle of Adwa||0ve3eKh7seQ
+port-arthur|v|The Japanese Siege of Russian held Port Arthur 1904||Aou_9b8C3r8
+marne|v|The ENTIRE History of the Battle of the Marne||0Dm57Em7BvI
+tannenberg|v|The ENTIRE History of the Battle of Tannenberg (1914)||CHFw8RGNg8M
+gallipoli|v|Why the Allies Lost the Battle of Gallipoli 1915||c7ANy_reF5s
+verdun|v|1916, Total War: The Battle of Verdun||QEqPvqaATgI
+jutland|v|Jutland 1916: The North Sea's Bloodiest Battle||bCbvFU1j99U
+somme|v|Original film footage: Battle of the Somme 1916, Geoffrey Malins and John McDowell||jsfEOXeglBI
+warsaw|v|Battle of Warsaw: Turning Point of Polish-Soviet War||3uRzN57qusI
+britain|v|Battle of Britain: 13 Hours that Saved Britain||QTZO41DO2RU
+pearl-harbor|v|Pearl Harbor: 110 Minutes That Changed History||zaLX08trYZg
+midway|v|The Battle of Midway 1942: Told from the Japanese Perspective (1/3)||Bd8_vO5zrjo
+stalingrad|v|The Battle of Stalingrad: The Deadliest Battle in History||TtAcX3rQW6w
+normandy|v|The Normandy Landings: The Story of D-Day and Operation Overlord||H1cNY0F0WK8
+berlin|v|Downfall: The Battle of Berlin 1945||srA-oiDfYZY
+inchon|b|Inch'on 1950: The last great amphibious assault|Gordon L. Rottman|211391
+inchon|v|The Landing That Changed the Korean War: Inchon 1950||NFnxkXVgSJ0
+chosin|v|The Battle of Chosin Reservoir: From the Chinese Perspective||bCilJkkcgzo
+dien-bien-phu|v|Why France Lost The Battle of Dien Bien Phu 1954||dZUmgavuC68
+tet|v|Vietnam in HD, episode 3: The Tet Offensive (1968)||D1COM-W3RWc
+suez-crossing|v|Operation Badr (1973)||BjNkODXOz9c
+valmy|v|Valmy 1792: The Cannonade That Saved the French Revolution||WJ6FWLrFUsc
+tsushima|v|The Battle of Tsushima||6JDsTcPKzEQ
+moscow|v|The Battle of Moscow, Day by Day (1941)||Irb_GK_Lcgc
+el-alamein|v|BBC Battlefields: Alamein||qJL7Ny2VXM0
+kursk|v|Tank Battles of WW2: The Battle of Prokhorovka, Kursk 1943||Qq8qosO4L3c
+leyte-gulf|v|The Biggest Naval Battle in History: Leyte Gulf 1944||LA-sBbMopEM
+huaihai|v|The Battle of Huai Hai: Decisive Clash of the Chinese Civil War||eqSprnoFtSo
+thermopylae|t|Battle of Thermopylae|World History Encyclopedia|https://www.worldhistory.org/thermopylae/
+yarmouk|t|Battle of Yarmouk|World History Encyclopedia|https://www.worldhistory.org/article/1563/battle-of-yarmouk/
+red-cliffs|t|Battle of Red Cliffs|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Red_Cliffs/
+adrianople|t|Battle of Adrianople|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Adrianople/
+hastings|t|Battle of Hastings|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Hastings/
+manzikert|t|Battle of Manzikert|World History Encyclopedia|https://www.worldhistory.org/article/1189/battle-of-manzikert/
+crecy|t|Battle of Crécy|World History Encyclopedia|https://www.worldhistory.org/article/1510/battle-of-crecy/
+constantinople-1453|t|1453: The Fall of Constantinople|World History Encyclopedia|https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/
+plassey|t|Battle of Plassey|World History Encyclopedia|https://www.worldhistory.org/article/2107/battle-of-plassey/
+bunker-hill|t|Battle of Bunker Hill|World History Encyclopedia|https://www.worldhistory.org/article/2345/battle-of-bunker-hill/
+saratoga|t|Battles of Saratoga|World History Encyclopedia|https://www.worldhistory.org/article/2386/battles-of-saratoga/
+yorktown|t|Siege of Yorktown|World History Encyclopedia|https://www.worldhistory.org/article/2532/siege-of-yorktown/
+salamis|t|The Greek Strategy at the Battle of Salamis 480 BCE|World History Encyclopedia|https://www.worldhistory.org/article/671/the-greek-strategy-at-the-battle-of-salamis-480-bc/
+plataea|t|Battle of Plataea|World History Encyclopedia|https://www.worldhistory.org/Plataea/
+kadesh|t|The Battle of Kadesh and the Poem of Pentaur|World History Encyclopedia|https://www.worldhistory.org/article/147/the-battle-of-kadesh--the-poem-of-pentaur/
+actium|t|Battle of Actium|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Actium/
+carrhae|t|Battle of Carrhae, 53 BCE|World History Encyclopedia|https://www.worldhistory.org/article/1406/battle-of-carrhae-53-bce/
+teutoburg|t|Battle of Teutoburg Forest|World History Encyclopedia|https://www.worldhistory.org/article/1010/battle-of-teutoburg-forest/
+masada|t|Masada|World History Encyclopedia|https://www.worldhistory.org/Masada/
+jerusalem-70|t|The Siege of Jerusalem in 70 CE|World History Encyclopedia|https://www.worldhistory.org/article/1993/the-siege-of-jerusalem-in-70-ce/
+antioch|t|The Siege of Antioch, 1097-98 CE|World History Encyclopedia|https://www.worldhistory.org/article/1252/the-siege-of-antioch-1097-98-ce/
+stamford-bridge|t|Battle of Stamford Bridge|World History Encyclopedia|https://www.worldhistory.org/article/1306/battle-of-stamford-bridge/
+armada|t|Spanish Armada|World History Encyclopedia|https://www.worldhistory.org/Spanish_Armada/
+marston-moor|t|Battle of Marston Moor|World History Encyclopedia|https://www.worldhistory.org/article/1906/battle-of-marston-moor/
+naseby|t|Battle of Naseby|World History Encyclopedia|https://www.worldhistory.org/article/1923/battle-of-naseby/
+poitiers|t|Battle of Poitiers, 1356 CE|World History Encyclopedia|https://www.worldhistory.org/article/1511/battle-of-poitiers-1356-ce/
+agincourt|t|Battle of Agincourt|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Agincourt/
+koan|t|The Mongol Invasions of Japan, 1274 and 1281|World History Encyclopedia|https://www.worldhistory.org/article/1415/the-mongol-invasions-of-japan-1274-and-1281/
+dan-no-ura|t|Genpei War|World History Encyclopedia|https://www.worldhistory.org/Genpei_War/
+ichi-no-tani|t|Genpei War|World History Encyclopedia|https://www.worldhistory.org/Genpei_War/
+tenochtitlan|t|The Fall of Tenochtitlan|World History Encyclopedia|https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/
+noche-triste|t|Cortés and the Fall of the Aztec Empire|World History Encyclopedia|https://www.worldhistory.org/article/916/cortes--the-fall-of-the-aztec-empire/
+cajamarca|t|Pizarro and Atahualpa: The Curse of the Lost Inca Gold|World History Encyclopedia|https://www.worldhistory.org/article/704/pizarro-and-atahualpa-the-curse-of-the-lost-inca-g/
+quebec|t|French and Indian War: The Final Clash of Empires in North America|World History Encyclopedia|https://www.worldhistory.org/French_and_Indian_War/
+trenton|t|Battle of Trenton|World History Encyclopedia|https://www.worldhistory.org/article/2365/battle-of-trenton/
+valmy|t|Battle of Valmy|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Valmy/
+trafalgar|t|HMS Victory: Nelson's Flagship|World History Encyclopedia|https://www.worldhistory.org/article/2831/hms-victory/
+britain|t|Battle of Britain|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Britain/
+stalingrad|t|Battle of Stalingrad: The Destruction of Germany's Sixth Army|World History Encyclopedia|https://www.worldhistory.org/article/2696/battle-of-stalingrad/
+moscow|t|Battle of Moscow in 1941-2: The USSR's First Victory|World History Encyclopedia|https://www.worldhistory.org/article/2686/battle-of-moscow-in-1941-2/
+normandy|t|D-Day|World History Encyclopedia|https://www.worldhistory.org/D-Day/
+hansan|t|The Japanese Invasion of Korea, 1592-8 CE|World History Encyclopedia|https://www.worldhistory.org/article/1398/the-japanese-invasion-of-korea-1592-8-ce/
+myeongnyang|t|The Japanese Invasion of Korea, 1592-8 CE|World History Encyclopedia|https://www.worldhistory.org/article/1398/the-japanese-invasion-of-korea-1592-8-ce/
+tours|t|The Legacy of Charles Martel and the Battle of Tours|World History Encyclopedia|https://www.worldhistory.org/article/1809/the-legacy-of-charles-martel--the-battle-of-tours/
+qadisiyyah|t|Early Muslim Conquests (622-656 CE)|World History Encyclopedia|https://www.worldhistory.org/article/1571/early-muslim-conquests-622-656-ce/
+vienna|t|Battles and Conquests of the Ottoman Empire (1299-1683)|World History Encyclopedia|https://www.worldhistory.org/article/1791/battles--conquests-of-the-ottoman-empire-1299-1683/
+leuctra|t|Battle of Leuctra|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Leuctra/
+chaeronea|t|Philip II of Macedon|World History Encyclopedia|https://www.worldhistory.org/Philip_II_of_Macedon/
+syracuse|t|Syracuse|World History Encyclopedia|https://www.worldhistory.org/syracuse/
+carthage|t|Third Punic War|World History Encyclopedia|https://www.worldhistory.org/Third_Punic_War/
+catalaunian-plains|t|The Battle of the Catalaunian Fields|World History Encyclopedia|https://www.worldhistory.org/article/995/the-battle-of-the-catalaunian-fields/
+gaixia|t|Battle of Gaixia|World History Encyclopedia|https://www.worldhistory.org/Battle_of_Gaixia/
+changping|t|Warring States Period|World History Encyclopedia|https://www.worldhistory.org/Warring_States_Period/
+muye|t|Ancient Chinese Warfare|World History Encyclopedia|https://www.worldhistory.org/Chinese_Warfare/
+edington|t|Battle of Edington|World History Encyclopedia|https://www.worldhistory.org/article/2691/battle-of-edington/
+austerlitz|t|War of the Third Coalition|World History Encyclopedia|https://www.worldhistory.org/War_of_the_Third_Coalition/
+leipzig|t|Battle of Leipzig|World History Encyclopedia|https://www.worldhistory.org/article/2287/battle-of-leipzig/
+verdun|t|Battle of Verdun: The Longest Battle of World War I|World History Encyclopedia|https://www.worldhistory.org/article/2878/battle-of-verdun/
+marne|t|First Battle of the Marne: How Paris was Saved in World War I|World History Encyclopedia|https://www.worldhistory.org/article/2891/first-battle-of-the-marne/
+kursk|t|Battle of Kursk: Largest Tank Battle in History|World History Encyclopedia|https://www.worldhistory.org/article/2704/battle-of-kursk/
+blenheim|t|War of the Spanish Succession|World History Encyclopedia|https://www.worldhistory.org/War_of_the_Spanish_Succession/
+ramillies|t|War of the Spanish Succession|World History Encyclopedia|https://www.worldhistory.org/War_of_the_Spanish_Succession/
+narva|t|Great Northern War|World History Encyclopedia|https://www.worldhistory.org/Great_Northern_War/
+poltava|t|Great Northern War|World History Encyclopedia|https://www.worldhistory.org/Great_Northern_War/
+rossbach|t|Frederick the Great: Forging the Prussian State|World History Encyclopedia|https://www.worldhistory.org/Frederick_the_Great/
+leuthen|t|Frederick the Great: Forging the Prussian State|World History Encyclopedia|https://www.worldhistory.org/Frederick_the_Great/
+quiberon-bay|t|Seven Years' War: The 18th-Century World War|World History Encyclopedia|https://www.worldhistory.org/Seven_Years'_War/
+karbala|t|Battle of Karbala|World History Encyclopedia|https://www.worldhistory.org/article/1645/battle-of-karbala/
+badr|t|Prophet Muhammad|World History Encyclopedia|https://www.worldhistory.org/Prophet_Muhammad/
+uhud|t|Prophet Muhammad|World History Encyclopedia|https://www.worldhistory.org/Prophet_Muhammad/
+orleans|t|Joan of Arc|World History Encyclopedia|https://www.worldhistory.org/Joan_of_Arc/
+sluys|t|Hundred Years' War|World History Encyclopedia|https://www.worldhistory.org/Hundred_Years'_War/
+castillon|t|The Hundred Years' War: Consequences and Effects|World History Encyclopedia|https://www.worldhistory.org/article/1520/the-hundred-years-war-consequences--effects/
+bannockburn|t|Robert the Bruce|World History Encyclopedia|https://www.worldhistory.org/Robert_the_Bruce/
+las-navas|t|Reconquista|World History Encyclopedia|https://www.worldhistory.org/Reconquista/
+breitenfeld|t|Gustavus Adolphus|World History Encyclopedia|https://www.worldhistory.org/Gustavus_Adolphus/
+lutzen|t|Gustavus Adolphus|World History Encyclopedia|https://www.worldhistory.org/Gustavus_Adolphus/
+white-mountain|t|Thirty Years' War|World History Encyclopedia|https://www.worldhistory.org/Thirty_Years'_War/
+rocroi|t|Thirty Years' War|World History Encyclopedia|https://www.worldhistory.org/Thirty_Years'_War/
+xiangyang|t|Kublai Khan|World History Encyclopedia|https://www.worldhistory.org/Kublai_Khan/
+yamen|t|Song Dynasty|World History Encyclopedia|https://www.worldhistory.org/Song_Dynasty/
+baghdad|t|Mongol Warfare|World History Encyclopedia|https://www.worldhistory.org/Mongol_Warfare/
+ain-jalut|t|Ilkhanate|World History Encyclopedia|https://www.worldhistory.org/Ilkhanate/
+gettysburg|t|American Civil War: The Birthpangs of the United States|World History Encyclopedia|https://www.worldhistory.org/American_Civil_War/
+antietam|t|American Civil War: The Birthpangs of the United States|World History Encyclopedia|https://www.worldhistory.org/American_Civil_War/
+vicksburg|t|Ulysses S. Grant: The General Who Won the American Civil War|World History Encyclopedia|https://www.worldhistory.org/Ulysses_S._Grant/
+jerusalem-1099|t|The Capture of Jerusalem, 1099 CE|World History Encyclopedia|https://www.worldhistory.org/article/1254/the-capture-of-jerusalem-1099-ce/
+megiddo|t|Thutmose III|World History Encyclopedia|https://www.worldhistory.org/Thutmose_III/
+hattin|t|Saladin|World History Encyclopedia|https://www.worldhistory.org/Saladin/
+pearl-harbor|t|Eyewitness Accounts of the Pacific War: From Pearl Harbor to Hiroshima|World History Encyclopedia|https://www.worldhistory.org/article/2987/eyewitness-accounts-of-the-pacific-war/
+zhongxing|b|The Mongol Conquests: The Military Operations of Genghis Khan and Sübe'etei|Carl Fredrik Sverdrup|45724905
+zhongxing|b|Defending Heaven: China's Mongol Wars, 1209-1370|James Waterson|20875170
+zhongxing|v|Genghis Khan's first conquest. Mongol conquest of Western Xia (1205-1227)||v8xsp1t-mUk
+zhongxing|t|Genghis Khan|World History Encyclopedia|https://www.worldhistory.org/Genghis_Khan/
+yehuling|b|The Mongol Conquests: The Military Operations of Genghis Khan and Sübe'etei|Carl Fredrik Sverdrup|45724905
+yehuling|b|Defending Heaven: China's Mongol Wars, 1209-1370|James Waterson|20875170
+yehuling|v|How Did the Mongols Defeat a Superior Jin Army at Yehuling 1211?||yJ3geMQoC_Q
+yehuling|t|Mongol Warfare|World History Encyclopedia|https://www.worldhistory.org/Mongol_Warfare/
+zhongdu|b|Genghis Khan: His Conquests, His Empire, His Legacy|Frank McLynn|22928858
+zhongdu|b|Defending Heaven: China's Mongol Wars, 1209-1370|James Waterson|20875170
+zhongdu|v|Mongol Invasion of China (1209-14)||FuJKmAV_v1E
+zhongdu|t|Genghis Khan|World History Encyclopedia|https://www.worldhistory.org/Genghis_Khan/
+otrar|b|Genghis Khan: His Conquests, His Empire, His Legacy|Frank McLynn|22928858
+otrar|b|Genghis Khan: Life, Death, and Resurrection|John Man|93427
+otrar|v|The Siege of Otrar 1219 1220 CE||frY0OSI6-WY
+otrar|t|Mongol Warfare|World History Encyclopedia|https://www.worldhistory.org/Mongol_Warfare/
+bukhara|b|The Mongols and the Islamic World: From Conquest to Conversion|Peter Jackson|32073312
+bukhara|b|Lost Enlightenment: Central Asia's Golden Age from the Arab Conquest to Tamerlane|S. Frederick Starr|17847856
+bukhara|v|Siege Of Bukhara||5ICu3ihRokw
+bukhara|t|Genghis Khan|World History Encyclopedia|https://www.worldhistory.org/Genghis_Khan/
+samarkand|b|The Mongols and the Islamic World: From Conquest to Conversion|Peter Jackson|32073312
+samarkand|b|Lost Enlightenment: Central Asia's Golden Age from the Arab Conquest to Tamerlane|S. Frederick Starr|17847856
+samarkand|v|The Mongol Invasion of Persia: 1220 Battle of Samarkand||i6u_8Jn-GXY
+samarkand|t|Chagatai Khanate|World History Encyclopedia|https://www.worldhistory.org/Chagatai_Khanate/
+parwan|b|The Mongol Conquests: The Military Operations of Genghis Khan and Sübe'etei|Carl Fredrik Sverdrup|45724905
+parwan|b|The Mongols and the Islamic World: From Conquest to Conversion|Peter Jackson|32073312
+parwan|v|Battle of Parwan (1221)||Tteb5A16pgo
+parwan|t|Mongol Warfare|World History Encyclopedia|https://www.worldhistory.org/Mongol_Warfare/
+indus|b|The Mongol Conquests: The Military Operations of Genghis Khan and Sübe'etei|Carl Fredrik Sverdrup|45724905
+indus|b|Genghis Khan: Life, Death, and Resurrection|John Man|93427
+indus|v|Battle Of Indus 1221 AD||_I4sneXpVBA
+indus|t|Genghis Khan|World History Encyclopedia|https://www.worldhistory.org/Genghis_Khan/
+yellow-river|b|The Mongol Conquests: The Military Operations of Genghis Khan and Sübe'etei|Carl Fredrik Sverdrup|45724905
+yellow-river|b|Genghis Khan: Life, Death, and Resurrection|John Man|93427
+yellow-river|v|The Mongol Destruction of the Tangut Kingdom, 1226-1227||ruyFqgY4Jog
+yellow-river|t|Genghis Khan|World History Encyclopedia|https://www.worldhistory.org/Genghis_Khan/
+kalka|b|Kalka River 1223: Genghiz Khan's Mongols invade Russia|David Nicolle|781955
+kalka|b|The Devil's Horsemen: The Mongol Invasion of Europe|James Chambers|153288
+kalka|v|Battle of the Kalka River: How Subutai Annihilated the Rus Army?||veyDRB0yTtM
+kalka|t|The Mongol Invasion of Europe|World History Encyclopedia|https://www.worldhistory.org/article/1453/the-mongol-invasion-of-europe/
+kirina|b|Sundiata: An Epic of Old Mali|Djibril Tamsir Niane|469896
+kirina|b|African Dominion: A New History of Empire in Early and Medieval West Africa|Michael A. Gomez|34928286
+kirina|v|How the BATTLE of KIRINA Made SUNDIATA KEITA a Legend of MALI||j1owF1PP0mY
+shimbra-kure|b|The Conquest of Abyssinia: Futuh Al Habasa|Sihab ad-Din Ahmad bin Abd al-Qader|73430
+shimbra-kure|b|The Ethiopian Adal War, 1529-1543: The Conquest of Abyssinia|Jeffrey M. Shaw|58918217
+shimbra-kure|v|The Battle of Shimbra Kure: Ethiopian Resilience||NBAjaBpB_1M
+alcacer-quibir|b|Battle of Alcazar: an Account of the Defeat of Don Sebastian of Portugal at El-Ksar el-Kebir|E. W. Bovill|130365847
+alcacer-quibir|v|Battle of Alcácer Quibir (Battle of Three Kings) in 1578||FjksxDA88zc
+tondibi|b|African Dominion: A New History of Empire in Early and Medieval West Africa|Michael A. Gomez|34928286
+tondibi|b|The Golden Trade of the Moors: West African Kingdoms in the Fourteenth Century|E. W. Bovill|336859
+tondibi|v|The Moroccan Invasion of Songhai||WIeRNAfscVg
+omdurman|b|The River War|Winston S. Churchill|1262864
+omdurman|b|Omdurman|Philip Ziegler|4758824
+omdurman|v|Battle of Omdurman||NdOOtpsWR7A
+blood-river|b|The Zulu Kingdom and the Boer Invasion of 1837-1840|John Laband|59457339
+blood-river|b|The Washing of the Spears|Donald R. Morris|403124
+blood-river|v|Battle of Blood River||NEymNhkZ3fI
+kalinga|b|Ashoka in Ancient India|Nayanjot Lahiri|26014614
+kalinga|b|Ashoka: The Search for India's Lost Emperor|Charles Allen|13220954
+kalinga|v|Ashoka & The Kalinga War: Battle That Changed Indian History||HhfRVMUJUfA
+khanwa|b|The Baburnama: Memoirs of Babur, Prince and Emperor|Babur|139673
+khanwa|v|Battle of Khanwa (1527): Rana Sanga vs Babur||_q-ZIGaUfOY
+talikota|b|A Forgotten Empire: Vijayanagar; A Contribution To The History Of India|Robert Sewell|183770975
+talikota|b|India in the Persianate Age, 1000-1765|Richard M. Eaton|44128461
+talikota|v|The Battle of Talikota: A Turning Point||nPGWtHpDjFU
+karnal|b|The Sword of Persia: Nader Shah, from Tribal Warrior to Conquering Tyrant|Michael Axworthy|217521
+karnal|v|Battle of Karnal: Prelude to Nadir Shah's plunder of Delhi||TZmq2JfgEbU
+assaye|b|Assaye 1803: Wellington's Bloodiest Battle|Simon Millar|575880
+assaye|v|Battle of Assaye: September 1803||MEVAOpvaKR0
+jingxing|b|Records of the Grand Historian: Han Dynasty I|Sima Qian|1575208
+jingxing|v|Battle of Jingxing - One of the most humiliating military defeats in history||_O8e1JHSAQg
+hulao|b|Medieval Chinese Warfare 300-900|David A. Graff|2050245
+hulao|v|How Tang Taizong Created China's Golden Age - Tang Dynasty Origin (Compilation)||9RoTxet4puU
+poyang|b|The Troubled Empire: China in the Yuan and Ming Dynasties|Timothy Brook|7690166
+poyang|v|The Battle of Poyang Lake: Sun Tzu's Art of War||8jigeK7535Q
+tumu|b|The Great Wall of China: From History to Myth|Arthur Waldron|126341892
+tumu|v|The Captured Emperor - Ming Yingzong and the Tumu Crisis||TA-f2ZFiqdQ
+taierzhuang|b|China's War with Japan, 1937-1945: The Struggle for Survival|Rana Mitter|140315017
+taierzhuang|b|Storm Clouds over the Pacific, 1931-1941|Peter Harmsen|40068448
+taierzhuang|v|Battle of Taierzhuang: ROC's First Victory in the second Sino-Japanese war||x_xLW4iLGjs
+cusco|b|The Last Days of the Incas|Kim MacQuarrie|354038
+cusco|b|The Conquest of the Incas|John Hemming|174709
+cusco|v|Last Stand of the Inca Empire||k4qpQ6zwyhs
+cartagena|b|The War of Jenkins' Ear: The Forgotten War for North and South America 1739-1742|Robert Gaudi|56897683
+cartagena|v|Blas de Lezo, the hero of Cartagena de Indias||3Wg10E4Ung0
+puebla|b|Habsburgs on the Rio Grande: The Rise and Fall of the Second Mexican Empire|Raymond Jonas|197877707
+puebla|b|Maximilian & Juarez|Jasper Ridley|755718
+puebla|v|How Did France Lose to Mexico at the Battle of Puebla 1862 (Cinco de Mayo Complete Story)||5gtOdR9Zk78
+tuyuti|b|The Road to Armageddon: Paraguay Versus the Triple Alliance, 1866-70|Thomas L. Whigham|34610081
+tuyuti|v|Battle of Tuyuti: May 1866||iuiORl90a_8
+little-bighorn|b|The Last Stand: Custer, Sitting Bull, and the Battle of the Little Bighorn|Nathaniel Philbrick|7311907
+little-bighorn|b|Son of the Morning Star: Custer and the Little Bighorn|Evan S. Connell|423314
+little-bighorn|v|Custer's Last Stand Timeline Analysis Animation||849Qphu3LVU
+kirina|t|Sundiata Keita|World History Encyclopedia|https://www.worldhistory.org/Sundiata_Keita/
+tondibi|t|Songhai Empire|World History Encyclopedia|https://www.worldhistory.org/Songhai_Empire/
+kalinga|t|Ashoka the Great|World History Encyclopedia|https://www.worldhistory.org/Ashoka_the_Great/
+hulao|t|Emperor Taizong of Tang|World History Encyclopedia|https://www.worldhistory.org/Emperor_Taizong_of_Tang/
+poyang|t|Hongwu Emperor|World History Encyclopedia|https://www.worldhistory.org/Hongwu_Emperor/
+tumu|t|Ming Dynasty|World History Encyclopedia|https://www.worldhistory.org/Ming_Dynasty/
+cusco|t|The Siege of Cusco in 1536-7|World History Encyclopedia|https://www.worldhistory.org/article/2020/the-siege-of-cusco-in-1536-7/
+assaye|t|Anglo-Maratha Wars|World History Encyclopedia|https://www.worldhistory.org/Anglo-Maratha_Wars/
+little-bighorn|t|Battle of the Little Bighorn|World History Encyclopedia|https://www.worldhistory.org/Battle_of_the_Little_Bighorn/
+khanwa|t|Babur|World History Encyclopedia|https://www.worldhistory.org/Babur/
+karnal|t|Koh-i-Noor|World History Encyclopedia|https://www.worldhistory.org/Koh-i-Noor/
+blood-river|t|Zulu Kingdom|World History Encyclopedia|https://www.worldhistory.org/Zulu_Kingdom/
+omdurman|t|Battle of Omdurman|World History Encyclopedia|https://www.worldhistory.org/article/2916/battle-of-omdurman/
+jingxing|t|Han Dynasty|World History Encyclopedia|https://www.worldhistory.org/Han_Dynasty/
+cartagena|t|War of Jenkins' Ear|World History Encyclopedia|https://www.worldhistory.org/War_of_Jenkins'_Ear/
+lachish|b|The Conquest of Lachish by Sennacherib|David Ussishkin|3541857
+lachish|t|Sennacherib|World History Encyclopedia|https://www.worldhistory.org/sennacherib/
+lachish|v|History of Battle: The Siege of Lachish (701 BCE)||oOJj6RgYsxE
+granicus|b|Granicus 334 BC: Alexander's First Persian Victory|Michael Thompson|269201
+sarmizegetusa|b|Dacia: The Roman Wars: Volume I, Sarmizegetusa|Radu Oltean|58240251
+sarmizegetusa|b|Trajan's Column and the Dacian Wars|Lino Rossi|1916757
+sarmizegetusa|t|Legions of the Dacian Wars|World History Encyclopedia|https://www.worldhistory.org/article/1772/legions-of-the-dacian-wars/
+sarmizegetusa|v|Trajan's Dacian Wars: The Conquest of Dacia Explained (101-106 AD)||V59IeYMtoe8
+dara|b|History of the Wars, Volume I: Books 1-2 (Persian War)|Procopius|268692
+dara|b|In the Name of Rome: The Men Who Won the Roman Empire|Adrian Goldsworthy|60438
+dara|v|Battle of Dara (AD 530): Victory Against All Odds||7B7GOoC9O6k
+trench|b|Muhammad: Islam's First Great General|Richard A. Gabriel|1541962
+trench|b|Muhammad: His Life Based on the Earliest Sources|Martin Lings|144925
+trench|v|Battle of the Trench (627)||n3UEgttLX6M
+sagrajas|b|The Quest for El Cid|Richard Fletcher|261089
+sagrajas|b|The Tibyan: Memoirs of Abd Allah B. Buluggin, Last Zirid Amir of Granada|Abd Allah B. Buluggin|2168477
+sagrajas|v|The Almoravids and the Battle of Sagrajas, 1086||7k5YAAwB6OU
+arsuf|b|The Crusades: The Authoritative History of the War for the Holy Land|Thomas Asbridge|25720327
+arsuf|b|Warriors of God: Richard the Lionheart and Saladin in the Third Crusade|James Reston Jr.|55702
+stirling-bridge|b|Stirling Bridge and Falkirk 1297–98: William Wallace's Rebellion|Pete Armstrong|236378
+stirling-bridge|t|William Wallace|World History Encyclopedia|https://www.worldhistory.org/William_Wallace/
+stirling-bridge|v|Battle of Stirling Bridge, 1297||JvNQEv8GNXo
+mactan|b|Over the Edge of the World: Magellan's Terrifying Circumnavigation of the Globe|Laurence Bergreen|174354
+mactan|b|Magellan's Voyage Around the World|Antonio Pigafetta|12696850
+mactan|t|Ferdinand Magellan|World History Encyclopedia|https://www.worldhistory.org/Ferdinand_Magellan/
+mactan|v|The Battle of Mactan, April 27, 1521||1nLQ-7mLzHI
+malta|b|The Great Siege: Malta 1565|Ernle Bradford|371301
+malta|b|The Siege of Malta, 1565: Translated from the Spanish edition of 1568|Francisco Balbi di Correggio|1013889
+malta|t|Knights Hospitaller|World History Encyclopedia|https://www.worldhistory.org/Knights_Hospitaller/
+malta|v|The Great Siege of Malta: Ottoman Turks vs. Knights of St. John||dF4uz_oDHjQ
+nagashino|b|Nagashino 1575: Slaughter at the Barricades|Stephen Turnbull|1347852
+nagashino|b|Samurai vs Ashigaru: Japan 1543–75|Stephen Turnbull|45728253
+nagashino|t|Oda Nobunaga|World History Encyclopedia|https://www.worldhistory.org/Oda_Nobunaga/
+nagashino|v|Battle of Nagashino (1575)||7RafqxeX59A
+nong-sarai|b|A History of Ayutthaya: Siam in the Early Modern World|Chris Baker|35531711
+nong-sarai|b|Our Wars With The Burmese: Thai-Burmese Conflict 1539-1767|Rajanubhab Damrong|1689831
+nong-sarai|v|The Story of Thailand's Legendary Elephant Duel||JnuOivzvDqk
+pyramids|b|Bonaparte in Egypt|J. Christopher Herold|885160
+pyramids|b|Napoleon in Egypt: Al-Jabarti's Chronicle of the French Occupation, 1798|Abd al-Rahman al-Jabarti|20565898
+pyramids|t|Napoleon's Campaign in Egypt and Syria|World History Encyclopedia|https://www.worldhistory.org/Napoleon's_Campaign_in_Egypt_and_Syria/
+borodino|b|The Battle of Borodino: Napoleon Against Kutuzov|Alexander Mikaberidze|1236383
+borodino|b|Borodino 1812: Napoleon's great gamble|Philip J. Haythornthwaite|13330285
+borodino|v|The Battle of Borodino 1812||QrfSFnLn6BA
+maipu|b|San Martin: Argentine Soldier, American Hero|John Lynch|6495910
+maipu|v|José de San Martín: Batalla de Maipú (in Spanish)||xKNskeLTH7c
+balaclava|b|The Reason Why: The Story of the Fatal Charge of the Light Brigade|Cecil Woodham-Smith|955102
+balaclava|b|The Charge: The Real Reason Why the Light Brigade Was Lost|Mark Adkin|241611
+balaclava|v|Harrowing Eye-Witness Accounts Of The Battle Of Balaclava||x-4jZaTwBs8
+gate-pa|b|Victory at Gate Pa?|Buddy Mikaere|45045767
+gate-pa|b|The New Zealand Wars|James Belich|4886502
+gate-pa|t|The battle of Gate Pā|NZHistory|https://nzhistory.govt.nz/war/war-in-tauranga/gate-pa
+gate-pa|v|The battle of Gate Pā (Pukehinahina), 29 April 1864||FARNaDZAtYg
+rorkes-drift|b|Rorke's Drift 1879: 'Pinned Like Rats in a Hole'|Ian Knight|1417295
+rorkes-drift|b|Zulu Rising: The Epic Story of iSandlwana and Rorke's Drift|Ian Knight|10130512
+rorkes-drift|v|Rorke's Drift (1879): Animated Documentary||R5CMv2sI10U
+sakarya|b|Ionian Vision: Greece in Asia Minor, 1919-1922|Michael Llewellyn Smith|1670577
+sakarya|b|Atatürk|Andrew Mango|1203695
+sakarya|v|Battle of Sakarya (Battle of the Sangarios)||OFQ8AtacvoU
+iwo-jima|b|Iwo Jima: Legacy of Valor|Bill D. Ross|276425
+iwo-jima|b|Flags of Our Fathers|James D. Bradley|10061
+iwo-jima|v|Battle of Iwo Jima: Complete Animated Documentary||g9rMTlJNcIQ

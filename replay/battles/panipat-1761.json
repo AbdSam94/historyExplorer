@@ -117,7 +117,7 @@
    ],
    [
     "Losses",
-    "15,000 to 20,000 killed",
+    "About 20,000 killed or wounded",
     "30,000 to 40,000 killed in battle; many civilians after"
    ]
   ],
@@ -173,7 +173,7 @@
    "end": "12:00",
    "play": 15,
    "title": "Ibrahim Gardi's infantry",
-   "text": "On the Maratha left 9,000 infantry drilled in the French way march on the Rohillas and shoot them down in rows.",
+   "text": "On the Maratha left 8,000 infantry drilled in the French way march on the Rohillas and shoot them down in rows.",
    "sure": [
     [
      "attested",
@@ -3050,5 +3050,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Winter haze is assumed."
+  }
+ ],
+ "month": 1
 }

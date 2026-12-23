@@ -3098,5 +3098,34 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "17:30",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "19:00",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The attack began in a thunderstorm."
+  },
+  {
+   "at": "19:40",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  },
+  {
+   "at": "21:00",
+   "weather": "clear",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The end came under a bright moon."
+  }
+ ],
+ "month": 7
 }

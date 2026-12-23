@@ -115,6 +115,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 22,000 and 19,500."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2449,5 +2450,44 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The narrow, muddy tracks are recorded."
+  },
+  {
+   "at": "08:30",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Cassius Dio describes rain and strong wind."
+  },
+  {
+   "at": "11:00",
+   "light": "dusk",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "assumed"
+  },
+  {
+   "at": "13:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "assumed"
+  },
+  {
+   "at": "16:30",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The rain came back."
+  }
+ ],
+ "month": 9
 }

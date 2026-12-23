@@ -1,0 +1,47 @@
+# dead 8000 25000
+at 20.1830 85.8330
+bearing 90
+scale 1
+exag 2.5
+cover tropical
+river 90 -3180,1034 -2991,125 -2013,679 -1145,136 467,-157 2758,-700 Daya :: A river of the coast plain. Tradition says that its water turned red.
+where Dhauli, near Bhubaneswar in India :: Green lowland by the river Daya, with one small rocky hill. :: Tradition places the battle here. No old text names the field.
+city Pataliputra 25.611 85.144 Capital of the Maurya Empire, today Patna
+city Ujjain 23.182 75.777 A great city of the empire in the west
+place hill -945 575 Dhauli hill :: Ashoka had some of his edicts carved here.
+place opencamp 0 -2612 Maurya camp :: The place is a guess.
+place opencamp 222 2403 Kalinga camp :: The place is a guess.
+phase 40 07:00 261 BC: the last free kingdom :: Ashoka has been king of the Maurya Empire for eight years. It covers almost all of India. Only Kalinga on the east coast is still free. Ashoka comes to take it. :: attested=The eighth year of his reign and the conquest, from his own edict. ; guess=Every position in this replay.
+phase 40 At the river Daya :: Tradition says that the armies met by the river Daya, below the hill of Dhauli. Nobody knows the name of Kalinga's leader. :: disputed=The place, which comes from tradition.
+phase 60 Elephants in the water :: Kalinga is no weak enemy. A Greek ambassador once wrote of its strong army of foot soldiers, riders and elephants. The Mauryas push across the river under a rain of arrows. :: attested=The parts of the Kalinga army, from Megasthenes. ; guess=The crossing.
+phase 60 The lines are broken :: The fight is long and bloody. In the end the larger army breaks through, and the men of Kalinga are cut down as they run. :: attested=The Maurya victory. ; guess=How the lines broke.
+phase 45 100,000 dead :: Ashoka himself gives the count. 150,000 people were taken away from their homes, 100,000 were killed, and many more died later. :: attested=The numbers in Ashoka's edict. ; disputed=Whether the numbers are exact.
+phase 40 A king who is sorry :: Then Ashoka does something rare. He has his regret carved in stone for all to read. He turns to the teaching of the Buddha and fights no more wars of conquest. The rock at Dhauli leaves the story out: here lived the people he had hurt. :: attested=His words of regret, and their absence at Dhauli. ; approximate=The reason for leaving them out.
+unit m_a a elephant 60 war-elephant 0,-2100,0,500,120 Ashoka :: The king with his guard of elephants.
+0,-1500 | 0,-1100 | . | 0,-350 @0.3-1 | 0,300 | 200,700
+unit m_e a elephant 240 war-elephant 0,-1700,0,1500,120 War elephants :: The number is a guess.
+0,-1000 | 0,-600 | !0,150 *0.9322 | !100,650 *0.8547 | . | .
+unit m_c a chariot 200 indian-chariot 1900,-1800,0,500,160 Chariots :: Indian armies still used them in this time.
+1700,-1200 | 1600,-800 | . | 1500,-200 @0.4-1 | . | .
+unit m_b a light 12000 indian-foot 0,-1500,0,2200,100 Archers :: Long bows as tall as a man, shot from the ground.
+0,-800 | 0,-400 | !0,-250 *0.9516 | 0,0 *0.9419 | . | .
+unit m_f a foot 15000 maurya-foot -900,-1850,0,1200,240 Foot soldiers, left :: With long shields and spears.
+-850,-1150 | -850,-750 | !-800,200 *0.8837 | !-700,750 *0.7868 | -700,900 | .
+unit m_g a foot 15000 maurya-foot 900,-1850,0,1200,240 Foot soldiers, right :: From every part of a very large empire.
+850,-1150 | 850,-750 | !850,150 *0.8837 | !850,700 *0.7868 | 850,850 | .
+unit m_r a horse 7500 indian-rider 2700,-1700,0,700,200 Riders :: They closed the way to the coast.
+2600,-1000 | 2500,-600 | !2300,300 *0.9419 | !2000,1300,330 *0.8837 | 1700,1900,300 | .
+unit k_e b elephant 120 war-elephant 0,1700,180,900,120 Elephants of Kalinga :: The land was famous for its elephants.
+0,1300 | 0,1000 | !0,520 *0.7419 | !~200,1100 *0.3805 | - | -
+unit k_f b foot 11000 kalinga-foot -900,1600,180,1200,220 Foot soldiers, north :: Below the hill of Dhauli.
+-850,1150 | -850,800 | !-800,450 *0.7935 | !-700,900 *0.4011 | ~-600,2300 @0-1 *0.3598 | -
+unit k_g b foot 11000 kalinga-foot 900,1600,180,1200,220 Foot soldiers, south :: They fought for their own fields.
+850,1150 | 850,800 | !850,400 *0.7935 | !850,850 *0.4011 | ~800,2200 @0-1 *0.3598 | -
+unit k_b b light 8000 kalinga-bow 0,1400,180,2200,100 Archers :: They shot at the men in the water.
+0,950 | 0,600 | !0,420 *0.8451 | ~100,1500 @0-0.7 *0.4837 | *0.4321 | .
+unit k_r b horse 4000 indian-rider 2300,1600,180,600,180 Riders :: The number is a guess.
+2200,1200 | 2150,900 | !2150,550 *0.7419 | ~1900,1900 *0.4837 | ~1500,3200 *0.4321 | -
+unit k_t b foot 6000 kalinga-foot 300,2300,180,900,200 The last line :: Men called from the villages.
+. | 300,2000 | . | !200,1250 @0-0.5 *0.4837 | ~100,2300 @0-1 *0.3288 | -
+doubt guess How many fought :: No source gives the size of the armies. This replay shows 50,000 against 40,000 as a guess.
+doubt disputed The dead :: The 100,000 in the edict are for the whole war, and may include people who did not fight. The replay shows 25,000 dead of Kalinga on this one day, which is a guess.

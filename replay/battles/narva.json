@@ -115,7 +115,7 @@
    [
     "Losses",
     "About 670 killed, 1,250 wounded",
-    "About 8,000 to 10,000, and most of the rest surrendered"
+    "8,000 to 9,000 killed, wounded or drowned; about 20,000 surrendered"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 11,537 and 37,000. Men who drop out include the wounded and captured, not only the dead."
@@ -2440,5 +2440,27 @@
     143
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "10:00",
+   "weather": "cloud",
+   "ground": "snow",
+   "sure": "assumed"
+  },
+  {
+   "at": "14:00",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "A snowstorm blew into the faces of the Russians."
+  },
+  {
+   "at": "16:45",
+   "weather": "cloud",
+   "ground": "snow",
+   "sure": "assumed"
+  }
+ ],
+ "month": 11
 }

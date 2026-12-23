@@ -104,13 +104,13 @@
   "table": [
    [
     "Strength",
-    "Unknown, many thousands",
-    "About 1,300 Spaniards and several thousand allies"
+    "20,000 or more",
+    "1,000 to 2,000 Spaniards and about 12,000 allies"
    ],
    [
     "Losses",
     "Unknown",
-    "400 to 1,000 Spaniards and 2,000 or more allies killed"
+    "450 to 1,200 Spaniards and 1,000 to 4,000 allies"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 14,400 and 6,390. Men who drop out include the wounded and captured, not only the dead."
@@ -2204,5 +2204,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "00:00",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The Spanish left on a dark and rainy night."
+  }
+ ],
+ "month": 6
 }

@@ -1,0 +1,59 @@
+at 33.95 116.90
+bearing 0
+scale 18
+exag 2
+cover fields
+clock days
+dead 134000 550000
+lossword lost
+level outline
+where Round Xuzhou, eastern China :: A flat plain where two great railways cross. :: Each block stands for an army. Nine weeks are pressed into one replay.
+city Nanjing 32.060 118.797 Capital of the Nationalist government
+city Beijing 39.904 116.407 It changed hands three weeks later, then called Beiping
+place city 1488 1914 Xuzhou :: The railway town that everybody wanted.
+place town 4104 2346 Nianzhuang :: 
+place town 0 -3272 Shuangduiji :: 
+place town -3078 185 Chenguanzhuang :: 
+place town 359 -1914 Suxian :: Today Suzhou in Anhui.
+place town 2155 -3890 Guzhen :: 
+side a #b8322c
+side b #1668a8
+phase 120 04:00 November 1948: the plain :: China's civil war has lasted for years. Chiang Kai-shek has more men, tanks and aircraft. The Communists have the villages. Su Yu proposes to destroy the armies round Xuzhou, one after the other. :: attested=Su Yu's plan and the strengths of about 660,000 and 800,000.
+phase 130 Nianzhuang :: An army under Huang Baitao loses days at a single bridge over the Grand Canal. On the way 23,000 of its neighbours change sides. It is surrounded in a few villages and destroyed. Huang shoots himself. :: attested=The delay, the change of sides and the end on 22 November. ; approximate=The number who changed sides.
+phase 130 The second ring :: Liu Bocheng and Deng Xiaoping cut the railway at Suxian. Another army comes to help and walks into a ring of its own at Shuangduiji. :: attested=The fall of Suxian on 16 November and the second ring.
+phase 130 Carts :: Millions of farmers bring rice and shells to the front, in wheelbarrows. Later the Communist general Chen Yi says that the battle was won by them. :: attested=The help of the farmers. ; estimated=More than five million are counted.
+phase 120 Snow :: The last armies leave Xuzhou and are caught in open fields. For weeks they sit in snow without food, while the other side calls over with warm meals. Every night men walk across. :: attested=The third ring at Chenguanzhuang and the men who gave up.
+phase 110 The road to Beijing :: On 10 January 1949 it is over. The Nationalists have lost 550,000 men. On 1 October Mao Zedong proclaims the People's Republic, and Chiang goes to Taiwan. :: attested=The end of the battle, the losses and the republic.
+unit c_e1 a foot 180000 chinese-1950 4300,4600,185,1700,220 Su Yu's eastern army, first group :: Chen Yi was its commander, Su Yu led it in the field.
+4500,3500 | !4100,2650,180,900,200 *0.82 | 2700,900,230 | . | !-2400,1000,220,1000,180 *0.76 @0-1 | !-2850,500 *0.68
+unit c_e2 a foot 180000 chinese-1950 5200,900,-60,1500,220 Second group :: It came from the south-east.
+5000,1500 | !4500,2000,-50,900,200 *0.83 | 2600,200,-110 | . | !-2500,-400,-50,1000,180 *0.76 @0-1 | !-2800,-100 *0.68
+unit c_e3 a foot 110000 chinese-1950 1200,4300,190,1300,200 Third group :: It kept the help from Xuzhou away.
+1700,3200 | !3000,2200,270 *0.93 | . | 800,2700 | !-3700,1100,150,900,180 *0.87 @0-1 | !-3400,500 *0.8
+unit c_c a foot 150000 chinese-1950 -3900,-500,90,1600,220 Central army :: Under Liu Bocheng and Deng Xiaoping.
+-2500,-1500 | -200,-1900 *0.98 | !-450,-3000,130,900,200 *0.92 | !-350,-3100 *0.8 | . | .
+unit c_c2 a foot 60000 chinese-1950 -3700,-2600,90,900,200 Central army, southern group :: 
+-2500,-3000 | -1300,-3000 | !-100,-4000,0,900,180 *0.9 | !50,-3750 *0.78 | 700,-3900,170 | .
+unit c_p a foot 60000 militia 3800,5000,200,1500,400 Farmers with carts :: Here only a few of the millions.
+. | 4600,3900 | . | 1500,-300,215 @0-1 | -1800,1600,-60 @0-1 | .
+unit c_g a gun 60 field-gun 4000,4800,190,1500,60 Guns :: Many had been captured in earlier battles.
+4400,3900 | !4200,3100 | . | !-300,-2500,180 @0-1 | !-2600,1100,-160 | !.
+unit k_7 b foot 120000 chinese-1944 5000,2600,-90,900,250 Seventh Army, Huang Baitao :: 
+4700,2500 | !4150,2300,0,500,300 *0.05 | *0.03 | . | . | .
+unit k_2 b foot 130000 chinese-1944 300,2400,90,900,220 Second Army, Qiu Qingquan :: 
+. | !2500,2150 *0.93 | 1800,1900 | . *0.92 | !-2950,100,60,500,250 *0.65 @0-1 | !*0.04
+unit k_13 b foot 110000 chinese-1944 1700,2300,90,900,220 Thirteenth Army, Li Mi :: 
+. | !2600,1800 *0.93 | 1700,1500 | . *0.92 | !-3150,250,-60,500,250 *0.65 @0-1 | !*0.04
+unit k_16 b foot 40000 chinese-1944 1500,1700,180,700,200 Sixteenth Army, Sun Yuanliang :: 
+. | 1300,900 | . | . | !-3400,-100,230,400,200 *0.15 @0-1 | *0.05
+unit k_12 b foot 120000 chinese-1944 -4900,-4900,70,900,250 Twelfth Army, Huang Wei :: It came 500 km from the west.
+. | -2900,-4100 | !0,-3350,0,500,300 *0.75 @0-1 | !*0.2 | *0.03 | .
+unit k_6 b foot 110000 chinese-1944 2500,-5300,0,1300,220 Sixth and Eighth Armies :: They tried to come up from the south.
+. | 2300,-4400 | !1900,-3900,-40 *0.95 | !*0.9 | ~2700,-5300,150 *0.88 | .
+unit k_3 b foot 60000 chinese-1944 3100,3200,20,900,180 Third Pacification Area :: Most of these men went over to the Communists.
+. | ~2900,4300,-10 *0.25 | *0.2 | - | - | -
+unit k_t b tank 150 tank-sand 1100,1800,60,500,120 Tanks :: Led by Chiang's younger son.
+. | !2400,1950 *0.85 | 1500,1600 | . | !-3000,-200,90 *0.5 @0-1 | *0.05
+unit k_p b plane 150 plane 2600,-4800,-20,600,400 Air force :: It dropped food, and much of it fell on the wrong side.
+- | !4000,2000,40 | !-100,-3000,-100 | !0,-3000 | !-2900,100 | ~2000,-5000,120
+doubt disputed The numbers :: Chinese historians on both sides count differently, for example whether men who changed sides belong to the losses.

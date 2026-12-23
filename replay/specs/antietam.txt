@@ -1,0 +1,63 @@
+at 39.470 -77.742
+bearing 270
+scale 1.5
+exag 1.8
+cover fields
+dead 12400 10300
+lossword lost
+level detailed
+where Sharpsburg, Maryland, United States :: Farm fields and woods between the Antietam creek and the Potomac. :: The field is a national park and looks much as it did.
+city Washington 38.907 -77.037 The Union capital
+city Richmond 37.541 -77.436 The Confederate capital
+river 30 5000,-2200 3000,-1500 1500,-1250 445,-1100 -500,-850 -1489,-590 -2600,100 -4200,900 Antietam Creek :: Slow and shallow, with steep banks and three stone bridges.
+place town 830 344 The Cornfield :: David Miller's field. It changed hands many times in the morning.
+place town;landmark=church;count=1 356 269 Dunker Church :: A small white church of a peaceful sect.
+place pass -22 -86 Sunken Road :: Called Bloody Lane since that day.
+place pass -1489 -590 Burnside Bridge :: 
+place town -926 372 Sharpsburg :: 
+place hill 445 -1661 Pry house :: McClellan watched the battle from here.
+wood 850,-150 1250,-100 1250,220 800,180
+wood 350,380 850,480 1000,800 400,750
+wood 1350,250 1700,300 1600,700 1300,600
+trench 2 -260,-20 -120,-90 60,-80 230,60 Sunken Road :: A farm lane, worn down by wagons, that made a ready trench.
+side a #2b4f9a
+side b #8a7a4a
+phase 90 05:30 The Cornfield :: On 17 September 1862 Robert E. Lee has carried the war into the North. At first light Hooker's corps attacks through a field of high corn. Both sides are cut down in rows. :: attested=The attack at dawn and the fight in the corn.
+phase 105 Back and forth :: Hood's Texans throw Hooker back and lose more than half their men. Mansfield's corps comes up. Mansfield is killed. In the West Woods, 2,200 of Sedgwick's men fall in less than half an hour. :: attested=Hood's attack, Mansfield's death and Sedgwick's losses.
+phase 195 Bloody Lane :: In the middle, Confederates under D. H. Hill hold a sunken road. For more than three hours wave after wave comes on. Then the lane is taken from the side, and the dead lie in it in heaps. :: attested=The time, from about 9:30 to 13:00, and about 5,600 losses here.
+phase 90 Burnside's bridge :: In the south a few hundred Georgians have held a narrow bridge all morning against a whole corps. At one o'clock they run out of bullets and the bridge is taken. :: attested=The defence by Toombs's Georgians and the fall of the bridge.
+phase 90 A. P. Hill arrives :: Burnside's 8,000 men climb to the edge of Sharpsburg. Lee is about to be cut off. Then A. P. Hill's division comes up after a march of 27 km and drives them back. :: attested=The attack at three, and Hill's arrival at about 15:40.
+phase 60 The bloodiest day :: Nearly 23,000 men are dead, wounded or missing. McClellan never used his reserves. Lee goes home the next night, and Lincoln announces freedom for the slaves of the rebel states. :: attested=The losses, the unused corps, the retreat and the proclamation of 22 September.
+unit u_1 a foot 8600 union 1900,-50,315,700,250 Hooker's corps :: Joseph Hooker was shot in the foot.
+!950,250,290 *0.75 | ~1700,0,120 *0.7 | . | . | . | .
+unit u_12 a foot 7200 union 2100,-800,300,500,300 Mansfield's corps :: 
+1700,-450 | !700,150,280,700,120 *0.78 | !500,150 *0.75 | . | . | .
+unit u_s a foot 5400 union 900,-1500,280,500,200 Sedgwick's division :: 
+600,-1000 | !600,400,270,500,140 *0.6 | ~1000,-300,90 *0.59 | . | . | .
+unit u_2 a foot 10000 union 500,-1800,270,900,200 French's and Richardson's divisions :: The Irish Brigade fought here.
+300,-1300 | 100,-700 | !-20,-150 *0.72 | . | . | .
+unit u_9 a foot 12500 union -1500,-1500,275,900,250 Burnside's corps :: 
+. | !-1450,-900 | !. *0.97 | !-1450,-450 *0.95 | !-1150,120,290,1000,150 *0.82 | -1350,-400 *0.81
+unit u_r a foot 33000 union 100,-2200,270,1700,300 Two corps and other troops in reserve :: Porter's and Franklin's men. Most of them never fired a shot.
+. | . | . | . | . | .
+unit u_c a horse 3500 union -200,-1700,270,500,120 Pleasonton's cavalry :: 
+. | . | -200,-900 | . | . | .
+unit u_g a gun 50 field-gun 200,-1350,270,2200,30 Union guns :: The heavy guns fired across the creek.
+!. | !. | !. | !. | !. | .
+unit c_j b foot 8000 confederate 700,420,60,900,120 Jackson's men :: 
+!. *0.68 | !550,520,60 *0.6 | 550,600 | . | . | .
+unit c_h b foot 2300 confederate 350,600,80,400,100 Hood's division :: "Dead on the field," said Hood, when he was asked where his division was.
+500,520 | !900,250,60 *0.5 @0-0.5 | 300,700 *0.48 | . | . | .
+unit c_m b foot 6500 confederate -700,1200,80,500,200 McLaws's and Walker's divisions :: 
+. | !450,560,70,700,120 *0.85 | !. *0.75 | . | . | .
+unit c_d b foot 6500 confederate 0,60,90,650,90 D. H. Hill's and Anderson's men :: 
+. | !-20,-40 | !-20,-40 *0.62 @0-0.1 | -100,300 | . | .
+unit c_l b foot 6000 confederate -1000,60,95,900,100 Longstreet's right :: 
+. | . | . | !-1050,80 | !-1000,230 *0.8 | -1000,100 *0.79
+unit c_t b foot 450 confederate -1480,-480,90,200,50 Toombs's Georgians :: 
+. | !. *0.93 | !. *0.75 | ~-1300,150,280 *0.7 | . | .
+unit c_ap b foot 3300 confederate -3200,2700,60,250,300 A. P. Hill's division :: They marched from Harpers Ferry in seven hours.
+- | - | - | -2300,1500 | !-1500,300,70,600,120 *0.87 | !-1500,0
+unit c_gun b gun 40 field-gun 200,450,80,1800,30 Confederate guns :: 
+!. | !. | !. *0.85 | . | !. | *0.8
+doubt disputed Who won? :: Neither army left the field that day. Lee went back to Virginia, so the North called it a victory.

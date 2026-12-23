@@ -130,7 +130,7 @@
    [
     "Losses",
     "458 killed, 1,208 wounded, no ships",
-    "About 4,400 killed, 2,500 wounded, 22 ships"
+    "About 4,400 killed, 2,500 wounded, 18 ships"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27 and 33. Men who drop out include the wounded and captured, not only the dead."
@@ -1391,5 +1391,22 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "11:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "A very light wind and a long swell."
+  },
+  {
+   "at": "16:15",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "A storm began that night."
+  }
+ ],
+ "month": 10
 }

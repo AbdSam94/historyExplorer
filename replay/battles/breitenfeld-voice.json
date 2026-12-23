@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   17.6
+  ],
+  [
+   19.2,
+   9.94
+  ],
+  [
+   29.94,
+   8.94
+  ],
+  [
+   39.68,
+   11.29
+  ],
+  [
+   51.77,
+   8.94
+  ],
+  [
+   61.5,
+   8.09
+  ]
+ ],
+ "lines": [
+  "September, sixteen thirty-one. The king of Sweden, Gustavus Adolphus, has joined the Elector of Saxony. On the rise waits Count Tilly, with his deep and heavy squares. The Swedes stand in thin lines, with many light guns, and for two hours, the guns fire.",
+  "Pappenheim, who leads the imperial horsemen on the left, loses patience, and rides round the Swedish right. Again and again, the Swedes beat him off.",
+  "On the other side, the imperial cavalry rides at the Saxons. The whole Saxon army, nearly half of the allied force, runs away.",
+  "Tilly swings his infantry round, to strike the open Swedish side. But Gustav Horn is faster. He turns his men, and builds a new front, along a road with ditches.",
+  "Now the king rides up the hill, with his right wing, and captures Tilly's guns. They are turned round, and fire into the imperial squares.",
+  "Until dark, the squares are shot to pieces. Tilly escapes, wounded. Protestant Germany has its first great victory."
+ ]
+}

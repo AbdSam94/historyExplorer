@@ -1,0 +1,2259 @@
+{
+ "id": "lechfeld",
+ "title": "Lechfeld, 955",
+ "summary": "Otto's heavy cavalry defeated the Magyar horse archers near Augsburg.",
+ "date": "10 to 12 August 955",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Lechfeld, south of Augsburg, Germany",
+  "text": "A flat plain beside the River Lech, with wooded hills to the west.",
+  "note": "Sources from the time are short. The order of the fighting is a reconstruction.",
+  "at": [
+   48.335,
+   10.87
+  ],
+  "label": "Lechfeld",
+  "views": [
+   [
+    "Region",
+    48.335,
+    10.87,
+    2.4
+   ],
+   [
+    "Battlefield",
+    48.335,
+    10.87,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/lechfeld-region.jpg",
+    "x": 0.52044677734375,
+    "y": 0.335479736328125,
+    "w": 0.019439697265625,
+    "h": 0.020904541015625
+   },
+   {
+    "file": "maps/lechfeld-field.jpg",
+    "x": 0.5295772552490234,
+    "y": 0.3457612991333008,
+    "w": 0.0012331008911132812,
+    "h": 0.0009136199951171875
+   }
+  ],
+  "places": [
+   [
+    "Regensburg",
+    49.013,
+    12.102,
+    "city",
+    1,
+    "Chief town of Bavaria"
+   ],
+   [
+    "Ulm",
+    48.401,
+    9.988,
+    "city",
+    1,
+    "Near where Otto's army gathered"
+   ]
+  ]
+ },
+ "terrain": "battles/lechfeld-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 110.0
+ },
+ "figure": {
+  "men": 4,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Germany",
+   "short": "Germany",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Otto I",
+     "",
+     ""
+    ],
+    [
+     "Conrad of Lorraine",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Hungary",
+   "short": "Hungary",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Bulcsú",
+     "",
+     ""
+    ],
+    [
+     "Lél",
+     "",
+     ""
+    ],
+    [
+     "Súr",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "7,000 to 9,000",
+    "8,000 to 10,000"
+   ],
+   [
+    "Losses",
+    "Heavy",
+    "Heavy; many killed in the pursuit"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 9,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 77
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:30",
+   "play": 19,
+   "title": "8 August: the walls of Augsburg",
+   "text": "Hungarian horsemen have raided Germany for half a century. This time they bring foot soldiers and siege machines, and storm Augsburg's east gate. Bishop Ulrich and his men hold it.",
+   "sure": [
+    [
+     "attested",
+     "The attack on the east gate and Bishop Ulrich's defence."
+    ]
+   ],
+   "camera": {
+    "r": -1457,
+    "f": 1159,
+    "dist": 1451,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "12:00",
+   "play": 55,
+   "title": "9 August: help is near",
+   "text": "King Otto comes from the north-west with about eight divisions of a thousand horsemen each: Bavarians, Franks, Swabians, Bohemians and his own men. The Hungarians leave the town to meet him.",
+   "sure": [
+    [
+     "attested",
+     "The eight divisions and the end of the siege."
+    ],
+    [
+     "approximate",
+     "Their size."
+    ]
+   ],
+   "camera": {
+    "r": -173,
+    "f": 1554,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 52,
+   "title": "10 August: hit from behind",
+   "text": "A Hungarian force rides round the column and showers its rear with arrows. The Bohemians break, then the Swabians. But the riders stop to plunder the baggage.",
+   "sure": [
+    [
+     "attested",
+     "The attack on the rear and the plundering of the baggage."
+    ],
+    [
+     "guess",
+     "The way they rode."
+    ]
+   ],
+   "camera": {
+    "r": -648,
+    "f": -2283,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "14:30",
+   "play": 27,
+   "title": "Conrad strikes back",
+   "text": "Otto sends Duke Conrad with the Franks. He drives off the plunderers and frees the prisoners.",
+   "sure": [
+    [
+     "attested",
+     "Conrad's counterattack."
+    ]
+   ],
+   "camera": {
+    "r": 1587,
+    "f": -2572,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:00",
+   "play": 55,
+   "title": "The charge",
+   "text": "Now Otto attacks the main army. Hand to hand, light riders with bows cannot stop men in mail with lances. Conrad is killed.",
+   "sure": [
+    [
+     "attested",
+     "Otto's attack and Conrad's death."
+    ],
+    [
+     "approximate",
+     "Where the lines met."
+    ]
+   ],
+   "camera": {
+    "r": 303,
+    "f": 1182,
+    "dist": 1187,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:30",
+   "play": 39,
+   "title": "11 and 12 August: the crossings",
+   "text": "The Hungarians get away over the Lech, but rain has filled the rivers and the crossings are guarded. Most are caught there. Their leaders are hanged. The great raids end, and in 962 Otto becomes emperor.",
+   "sure": [
+    [
+     "attested",
+     "The floods, the guarded crossings and the hanged leaders."
+    ]
+   ],
+   "camera": {
+    "r": 408,
+    "f": 1832,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "g_b",
+   "side": "a",
+   "kind": "horse",
+   "label": "Bavarians",
+   "men": 3000,
+   "led": "Otto I, Conrad of Lorraine",
+   "about": "Three divisions. Their duke was too ill to come.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1473.0,
+     -4080.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1473.0,
+     -4080.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -1473.0,
+     -4080.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     749.0,
+     -594.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     749.0,
+     -594.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     749.0,
+     -594.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     749.0,
+     -594.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:34",
+     749.0,
+     -594.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:42",
+     1012.0,
+     959.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.9119,
+     0.25
+    ],
+    [
+     "16:00",
+     1012.0,
+     959.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7063,
+     0.25
+    ],
+    [
+     "16:08",
+     1012.0,
+     959.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7063,
+     0.25
+    ],
+    [
+     "18:00",
+     816.0,
+     2148.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.7032,
+     0.05
+    ],
+    [
+     "18:30",
+     816.0,
+     2148.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     0.6853,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_o",
+   "side": "a",
+   "kind": "horse",
+   "label": "King Otto",
+   "men": 1200,
+   "led": "Otto I, Conrad of Lorraine",
+   "about": "The largest division, with picked young men from all others.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1648.0,
+     -4577.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1648.0,
+     -4577.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -1648.0,
+     -4577.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     225.0,
+     -942.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     225.0,
+     -942.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     225.0,
+     -942.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     225.0,
+     -942.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:34",
+     225.0,
+     -942.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:42",
+     336.0,
+     1028.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     0.9182,
+     0.25
+    ],
+    [
+     "16:00",
+     336.0,
+     1028.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     0.7273,
+     0.25
+    ],
+    [
+     "16:08",
+     336.0,
+     1028.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     0.7273,
+     0.25
+    ],
+    [
+     "18:00",
+     230.0,
+     2131.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     0.7241,
+     0.05
+    ],
+    [
+     "18:30",
+     230.0,
+     2131.0,
+     0.0,
+     360.0,
+     120.0,
+     0,
+     0,
+     0.7063,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_f",
+   "side": "a",
+   "kind": "horse",
+   "label": "Conrad's Franks",
+   "men": 1000,
+   "led": "Otto I, Conrad of Lorraine",
+   "about": "Conrad had once rebelled against Otto, his father-in-law.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1795.0,
+     -4985.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1795.0,
+     -4985.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -1795.0,
+     -4985.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -170.0,
+     -1322.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -170.0,
+     -1322.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     -170.0,
+     -1322.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:33",
+     -170.0,
+     -1322.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:44",
+     -170.0,
+     -1322.0,
+     190.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:18",
+     115.0,
+     -2754.0,
+     190.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.9622,
+     0.25
+    ],
+    [
+     "14:30",
+     115.0,
+     -2754.0,
+     190.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.8741,
+     0.25
+    ],
+    [
+     "14:34",
+     115.0,
+     -2754.0,
+     190.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.8741,
+     0.25
+    ],
+    [
+     "14:42",
+     115.0,
+     -2754.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.8741,
+     0.25
+    ],
+    [
+     "15:42",
+     -225.0,
+     942.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.7923,
+     0.25
+    ],
+    [
+     "16:00",
+     -225.0,
+     942.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.6014,
+     0.25
+    ],
+    [
+     "16:08",
+     -225.0,
+     942.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.6014,
+     0.25
+    ],
+    [
+     "18:00",
+     -213.0,
+     2049.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.5983,
+     0.05
+    ],
+    [
+     "18:30",
+     -213.0,
+     2049.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.5804,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_s",
+   "side": "a",
+   "kind": "horse",
+   "label": "Swabians",
+   "men": 1900,
+   "led": "Otto I, Conrad of Lorraine",
+   "about": "Two divisions under Duke Burchard.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:25",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1957.0,
+     -5516.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1957.0,
+     -5516.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -1957.0,
+     -5516.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -142.0,
+     -2375.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -142.0,
+     -2375.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:36",
+     -142.0,
+     -2375.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     -648.0,
+     -2283.0,
+     340.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6643,
+     0.85
+    ],
+    [
+     "13:33",
+     -648.0,
+     -2283.0,
+     340.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6643,
+     0.85
+    ],
+    [
+     "14:18",
+     -502.0,
+     -2034.0,
+     20.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6643,
+     0.05
+    ],
+    [
+     "14:30",
+     -502.0,
+     -2034.0,
+     20.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6643,
+     0.05
+    ],
+    [
+     "14:34",
+     -502.0,
+     -2034.0,
+     20.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6643,
+     0.05
+    ],
+    [
+     "15:42",
+     -426.0,
+     -943.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.658,
+     0.05
+    ],
+    [
+     "16:00",
+     -426.0,
+     -943.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6224,
+     0.05
+    ],
+    [
+     "18:30",
+     -426.0,
+     -943.0,
+     0.0,
+     480.0,
+     110.0,
+     0,
+     0,
+     0.6224,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Bohemians",
+   "men": 900,
+   "led": "Otto I, Conrad of Lorraine",
+   "about": "At the rear, with the baggage.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:25",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2118.0,
+     -6047.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -2118.0,
+     -6047.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -2118.0,
+     -6047.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -204.0,
+     -3342.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -204.0,
+     -3342.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:09",
+     -204.0,
+     -3342.0,
+     0.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     -976.0,
+     -3820.0,
+     290.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.3916,
+     0.85
+    ],
+    [
+     "14:30",
+     -976.0,
+     -3820.0,
+     290.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.3916,
+     0.05
+    ],
+    [
+     "16:00",
+     -976.0,
+     -3820.0,
+     290.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.3706,
+     0.05
+    ],
+    [
+     "18:30",
+     -976.0,
+     -3820.0,
+     290.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.3706,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_1",
+   "side": "b",
+   "kind": "horse",
+   "label": "Bulcsú's horsemen",
+   "men": 3700,
+   "led": "Bulcsú, Lél, Súr",
+   "about": "Fast riders who shot from the saddle.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:07",
+     "09:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1743.0,
+     1374.0,
+     220.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1743.0,
+     1374.0,
+     220.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.25
+    ],
+    [
+     "09:38",
+     -1743.0,
+     1374.0,
+     220.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.25
+    ],
+    [
+     "11:30",
+     460.0,
+     1664.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "12:00",
+     460.0,
+     1664.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "13:30",
+     460.0,
+     1664.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "14:30",
+     460.0,
+     1664.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "14:34",
+     460.0,
+     1664.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "15:42",
+     833.0,
+     1288.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9232,
+     0.25
+    ],
+    [
+     "16:00",
+     833.0,
+     1288.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.7667,
+     0.25
+    ],
+    [
+     "16:08",
+     833.0,
+     1288.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.7667,
+     0.25
+    ],
+    [
+     "18:00",
+     835.0,
+     4045.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.7171,
+     0.85
+    ],
+    [
+     "18:30",
+     835.0,
+     4045.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.4363,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_2",
+   "side": "b",
+   "kind": "horse",
+   "label": "Lél's horsemen",
+   "men": 3000,
+   "led": "Bulcsú, Lél, Súr",
+   "about": "Lél is remembered in a famous legend about his horn.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:07",
+     "09:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1223.0,
+     1248.0,
+     220.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -1223.0,
+     1248.0,
+     220.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.25
+    ],
+    [
+     "09:38",
+     -1223.0,
+     1248.0,
+     220.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.25
+    ],
+    [
+     "11:30",
+     -297.0,
+     1467.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "12:00",
+     -297.0,
+     1467.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "13:30",
+     -297.0,
+     1467.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "14:30",
+     -297.0,
+     1467.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "14:34",
+     -297.0,
+     1467.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9903,
+     0.05
+    ],
+    [
+     "15:42",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9232,
+     0.25
+    ],
+    [
+     "16:00",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.7667,
+     0.25
+    ],
+    [
+     "16:08",
+     0.0,
+     1300.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.7667,
+     0.25
+    ],
+    [
+     "18:00",
+     -545.0,
+     3936.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.7142,
+     0.85
+    ],
+    [
+     "18:30",
+     -545.0,
+     3936.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.4168,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_f",
+   "side": "b",
+   "kind": "horse",
+   "label": "The flanking force",
+   "men": 1500,
+   "led": "Bulcsú, Lél, Súr",
+   "about": "Sent round to strike the baggage.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:51",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -809.0,
+     1084.0,
+     220.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -809.0,
+     1084.0,
+     220.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:38",
+     -809.0,
+     1084.0,
+     220.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1614.0,
+     -1184.0,
+     150.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     1614.0,
+     -1184.0,
+     150.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:08",
+     1614.0,
+     -1184.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:54",
+     -148.0,
+     -3007.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.9883,
+     0.25
+    ],
+    [
+     "13:30",
+     -148.0,
+     -3007.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.9611,
+     0.25
+    ],
+    [
+     "13:33",
+     -148.0,
+     -3007.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.9611,
+     0.25
+    ],
+    [
+     "14:18",
+     1587.0,
+     -2572.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.8124,
+     0.85
+    ],
+    [
+     "14:30",
+     1587.0,
+     -2572.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4654,
+     0.85
+    ],
+    [
+     "14:34",
+     1587.0,
+     -2572.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4654,
+     0.85
+    ],
+    [
+     "15:42",
+     2723.0,
+     -978.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4581,
+     0.85
+    ],
+    [
+     "16:00",
+     2723.0,
+     -978.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4168,
+     0.85
+    ],
+    [
+     "16:08",
+     2723.0,
+     -978.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4168,
+     0.85
+    ],
+    [
+     "18:00",
+     3269.0,
+     1584.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.4022,
+     0.85
+    ],
+    [
+     "18:30",
+     3269.0,
+     1584.0,
+     270.0,
+     400.0,
+     160.0,
+     0,
+     0,
+     0.3197,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_i",
+   "side": "b",
+   "kind": "foot",
+   "label": "Foot with siege machines",
+   "men": 800,
+   "led": "Bulcsú, Lél, Súr",
+   "about": "Driven forward with whips, says one writer.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:54",
+     "09:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2151.0,
+     871.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:08",
+     -2151.0,
+     871.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -2180.0,
+     624.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.9563,
+     0.25
+    ],
+    [
+     "09:30",
+     -2180.0,
+     624.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.25
+    ],
+    [
+     "12:00",
+     1180.0,
+     2123.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.05
+    ],
+    [
+     "13:30",
+     1180.0,
+     2123.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.05
+    ],
+    [
+     "14:30",
+     1180.0,
+     2123.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.05
+    ],
+    [
+     "16:00",
+     1180.0,
+     2123.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.05
+    ],
+    [
+     "16:08",
+     1180.0,
+     2123.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.8542,
+     0.05
+    ],
+    [
+     "18:00",
+     1309.0,
+     3233.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.774,
+     0.85
+    ],
+    [
+     "18:30",
+     1309.0,
+     3233.0,
+     180.0,
+     260.0,
+     90.0,
+     0,
+     0,
+     0.3197,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Augsburg",
+   "kind": "town",
+   "r": -2131.0,
+   "f": 327.0,
+   "note": "Its low walls had no towers."
+  },
+  {
+   "name": "Hungarian camp",
+   "kind": "camp",
+   "r": 1478.0,
+   "f": 1955.0,
+   "note": "On the open plain."
+  },
+  {
+   "name": "German camp",
+   "kind": "camp",
+   "r": -1339.0,
+   "f": -3637.0,
+   "note": "North-west of the plain."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Germany",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Hungary",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Lechfeld, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Lechfeld"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Lech",
+  "note": "Drawn along today's course. It had many arms then. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    4840,
+    2897
+   ],
+   [
+    4550,
+    2907
+   ],
+   [
+    4262,
+    2901
+   ],
+   [
+    3975,
+    2876
+   ],
+   [
+    3689,
+    2846
+   ],
+   [
+    3402,
+    2831
+   ],
+   [
+    3113,
+    2830
+   ],
+   [
+    2825,
+    2827
+   ],
+   [
+    2539,
+    2794
+   ],
+   [
+    2253,
+    2763
+   ],
+   [
+    1964,
+    2762
+   ],
+   [
+    1670,
+    2820
+   ],
+   [
+    1377,
+    2861
+   ],
+   [
+    1091,
+    2835
+   ],
+   [
+    810,
+    2739
+   ],
+   [
+    534,
+    2594
+   ],
+   [
+    252,
+    2516
+   ],
+   [
+    -24,
+    2493
+   ],
+   [
+    -301,
+    2448
+   ],
+   [
+    -574,
+    2388
+   ],
+   [
+    -844,
+    2319
+   ],
+   [
+    -1104,
+    2217
+   ],
+   [
+    -1366,
+    2121
+   ],
+   [
+    -1624,
+    2063
+   ],
+   [
+    -1812,
+    1855
+   ],
+   [
+    -1987,
+    1635
+   ],
+   [
+    -2147,
+    1404
+   ],
+   [
+    -2313,
+    1178
+   ],
+   [
+    -2494,
+    963
+   ],
+   [
+    -2678,
+    751
+   ],
+   [
+    -2831,
+    512
+   ],
+   [
+    -2998,
+    237
+   ],
+   [
+    -3173,
+    -32
+   ],
+   [
+    -3381,
+    -274
+   ],
+   [
+    -3635,
+    -474
+   ],
+   [
+    -3905,
+    -660
+   ],
+   [
+    -4154,
+    -837
+   ],
+   [
+    -4416,
+    -961
+   ],
+   [
+    -4665,
+    -1103
+   ],
+   [
+    -4919,
+    -1240
+   ],
+   [
+    -5177,
+    -1370
+   ],
+   [
+    -5430,
+    -1507
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear August weather is assumed."
+  },
+  {
+   "at": "16:00",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Heavy rain had filled the rivers."
+  }
+ ],
+ "month": 8
+}

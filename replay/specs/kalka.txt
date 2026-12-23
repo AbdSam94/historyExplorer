@@ -1,0 +1,43 @@
+at 47.25 37.49
+bearing 270
+scale 1
+exag 1.6
+cover steppe
+level outline
+dead 1000 14000
+river 60 5001,-38 2423,1587 1745,1678 1445,1111 1289,869 833,756 433,257 -33,-204 -433,-166 -1178,-128 -1889,-91 -2456,-242 -3112,-929 -3745,-741 -5412,-612 Kalka :: Probably the river now called Kalchyk.
+where The steppe north of the Sea of Azov, Ukraine :: Open grassland cut by a small river, with low, bare hills on both sides. :: The exact place is unknown. The river is probably today's Kalchyk, and the field shown here is Claude's choice along it.
+city Kyiv 50.450 30.524 Seat of the senior prince
+city Halych 49.120 24.730 Home of Mstislav the Bold
+city Chernihiv 51.498 31.289 Its prince died in the battle
+city Sudak 44.850 34.975 The Mongols had raided it a few months earlier
+place camp -900 3300 Camp of Mstislav of Kiev :: A fence of stakes on a hill above the river. The hill is a guess.
+view 6 -900,3200,900,-35,28
+phase 90 07:00 Nine days of running :: Jebe and Subutai have ridden round the Caspian Sea with some 20,000 men. The princes of Rus kill their envoys and march against them. The Mongols give up a rearguard and ride away for nine days, into the steppe. :: attested=The killed envoys, the lost rearguard and the long retreat. ; disputed=Nine days or only several.
+phase 60 Not a word to Kiev :: The Mongols stop behind the Kalka. Mstislav the Bold crosses with the Cumans and young Daniel of Volhynia, and tells nobody. The others are still on the road. :: attested=The attack before the rest had come up. ; guess=The order in which the princes crossed.
+phase 45 Arrows from three sides :: The Mongols turn round. Horse archers shoot, ride off and come back. Daniel is wounded and fights on. The Cumans have had enough. :: attested=Daniel's wound and the flight of the Cumans. ; disputed=Whether the Cumans fought at all before they fled.
+phase 45 Friends in the way :: The Cumans ride straight through the men of Chernigov, who are just coming over the river. Heavy Mongol lancers charge into the gap. :: attested=The collision between the Cumans and the men of Chernigov. ; approximate=The charge of the heavy horsemen.
+phase 75 Every prince for himself :: The army of Rus runs for the Dnieper. Mstislav of Chernigov is killed. Mstislav the Bold gets away and destroys the boats behind him, so that nobody can follow. :: attested=The death of the prince of Chernigov and the boats on the Dnieper.
+phase 120 The feast on the planks :: Mstislav of Kiev has watched it all from a hill. He holds his camp for three days and gives up when his life is promised. The Mongols lay the princes under boards and hold their feast on top. Then they vanish for 14 years. :: attested=The siege of three days and the broken promise. ; approximate=The place of the camp, which some put near the Dnieper.
+unit m_s a horse 7000 mongol 300,-1500,0,900,170 Subutai :: He led armies for Genghis Khan and his son for over forty years.
+200,-2100 | 200,-1700 | !300,-900 *0.98 | !500,-250 *0.96 | !700,1700 *0.95 | !-300,2700,320 *0.94
+unit m_j a horse 5000 horse-archer -1300,-1300,0,800,150 Jebe's archers :: Jebe had once shot Genghis Khan's horse and was forgiven.
+-1200,-2000 | -1300,-1500 | !-850,-900,20 *0.98 | !-700,-300,10 *0.97 | !-1000,1600,0 *0.96 | !-1500,3100,60 *0.95
+unit m_r a horse 5000 horse-archer 1900,-1200,0,800,150 Right wing :: Light riders with two or three horses each.
+1700,-1900 | 1800,-1400 | !1250,-800,340 *0.98 | !1300,-100,350 *0.97 | !1500,1900,0 *0.96 | -300,4100,180 *0.96
+unit m_h a horse 3000 mongol-lancer 300,-2300,0,500,150 Heavy horsemen :: Men and horses in lamellar armour.
+200,-3000 | 200,-2600 | 300,-1500 | !200,-150 @0.1-0.7 *0.96 | !0,1900 *0.95 | -900,2300 *0.95
+unit r_c b horse 5000 horse-archer 700,900,180,900,160 Cumans, Khan Köten :: Nomads of this steppe. Köten was the father-in-law of Mstislav the Bold.
+600,200 | !500,-900 | !450,-650 *0.9 | !~700,1300,0 *0.75 | ~1300,5200,0 *0.65 | -
+unit r_b b horse 3000 norman-knight 0,1200,180,600,130 Mstislav the Bold :: Prince of Galich, the best known soldier among them.
+0,500 | !-100,-800 | !-150,-550 *0.85 | !~-200,700,0 *0.6 | ~300,4900,0 *0.4 | -
+unit r_d b horse 2000 norman-knight 1300,1500,180,450,120 Daniel of Volhynia :: Eighteen or a little older. He did not notice his wound until he stopped to drink.
+1200,800 | !1050,-650 | !1000,-450 *0.85 | !~1200,900,0 *0.65 | ~1700,5000,0 *0.45 | -
+unit r_k b foot 2000 fyrd -900,1600,180,450,110 Kursk :: Townsmen and the prince's own men.
+-800,900 | -750,300 | !-700,100 *0.85 | !~-900,800,0 *0.5 | ~-500,3100,0 *0.25 | -
+unit r_s b foot 4000 fyrd,housecarl 200,3600,180,800,130 Chernigov, Mstislav Svyatoslavich :: He was killed with his son.
+200,2600 | 200,1200 | 200,450 | !200,650 *0.7 | !~300,3000,0 *0.3 | -
+unit r_g b foot 6000 housecarl,fyrd -700,5000,180,900,150 Kiev, Mstislav Romanovich :: He did not get on with the other Mstislav.
+-800,4000 | -900,3500 | -900,3300,180,400,300 | . | !*0.95 | !*0.02
+doubt disputed How many fought :: Older books give 80,000 men of Rus. Newer estimates go from 8,000 to 30,000 with the Cumans. The replay shows about 22,000.
+doubt disputed What the chronicles leave out :: The chronicles of Rus blame the Cumans or the quarrels of the princes, and they contradict each other. No Mongol account describes the battle in detail.

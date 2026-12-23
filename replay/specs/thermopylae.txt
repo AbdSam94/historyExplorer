@@ -13,7 +13,7 @@ place hill 40 -330 Kolonos hill :: The small hill of the last stand, full of Per
 place water 330 600 Malian Gulf :: The sea once came almost to the road. It is dry land today.
 place camp 100 3300 Persian camp :: On the plain near Trachis. Position approximate.
 wall 6 -160,0 170,30 Phocian wall :: An old wall across the pass, repaired by the Greeks.
-phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 40,000 to 300,000.
+phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 120,000 to 300,000.
 phase 120 Day one: the Medes attack :: Medes and men of Cissia attack in waves of about 10,000. Their spears are short and their shields light. In the narrow pass numbers do not help them. :: attested=The attacks by Medes and Cissians and their failure. ; disputed=Persian losses.
 phase 120 The Immortals fail too :: Xerxes sends his own guard. The Spartans pretend to run, then turn on the men who chase them. The second day goes no better for the Persians. :: attested=The attack by the Immortals and the false retreats (Herodotus).
 phase 180 The path over the mountain :: A local man, Ephialtes, shows the Persians the mountain track. Hydarnes leads the Immortals over it by night. The surprised Phocians draw back to a hilltop and are passed by. :: attested=Ephialtes, the night march and the Phocians' retreat.
@@ -44,3 +44,4 @@ unit p_ar b light 4000 persian-archer 150,2100,180,240,120 Archers :: Their arro
 60,700 | !40,420 | 60,700 | . | 40,650 | !20,560 | !20,-130 *0.8752
 unit p_xe b foot 1000 persian-guard 200,3000,180,160,50 Xerxes and his court :: The king watched from a throne and is said to have jumped up three times in fear for his army.
 . | 150,2050 | . | . | . | . | 80,900
+doubt approximate The size of the Persian army :: The replay shows about 55,000 of the king's men, fewer than half of the lowest modern estimate. Most of the army waited outside the pass.

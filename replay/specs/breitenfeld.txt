@@ -3,7 +3,7 @@ bearing 180
 scale 1.3
 exag 2.5
 cover fields
-dead 5500 16600
+dead 5500 13600
 level outline
 where Breitenfeld, just north of Leipzig :: Wide open farmland with a gentle rise, the Galgenberg, on the southern side. :: The field is certain. The lines on it are a reconstruction from modern accounts.
 city Leipzig 51.340 12.375 Taken by Tilly shortly before the battle

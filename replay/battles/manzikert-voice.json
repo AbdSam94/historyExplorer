@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.13
+  ],
+  [
+   16.73,
+   11.97
+  ],
+  [
+   29.49,
+   8.02
+  ],
+  [
+   38.31,
+   13.33
+  ],
+  [
+   52.45,
+   8.6
+  ],
+  [
+   61.85,
+   13.21
+  ]
+ ],
+ "lines": [
+  "August, ten seventy-one. The emperor Romanos wants to drive the Turks out of Armenia. But he has sent about half of his army away, and it never returns. Turkish riders in his pay have changed sides. He attacks all the same.",
+  "The Byzantines advance, in one long line. The horsemen of Sultan Alp Arslan form a half moon. Its middle slowly falls back, while its tips shoot arrows into both ends of the line.",
+  "Late in the afternoon, the emperor reaches the Turkish camp. There is nobody there to fight. And his wings have suffered badly.",
+  "As it gets dark, Romanos orders the army to turn back. The right wing does not understand the signal. And the man who leads the rear, Andronikos Doukas, hates the emperor. He simply marches away.",
+  "The Turks charge. The right wing breaks first, and then the left. In the middle, the emperor is surrounded, with his Varangian guards.",
+  "Romanos is wounded, and taken prisoner. Alp Arslan treats him well, and lets him go, for a ransom. But civil war breaks out in the empire. Within twenty years, most of Anatolia is Turkish."
+ ]
+}

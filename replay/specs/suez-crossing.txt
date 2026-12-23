@@ -1,0 +1,63 @@
+at 30.50 32.42
+bearing 90
+scale 14
+exag 1.5
+cover desert
+clock days
+dead 900 2950
+lossword lost
+level outline
+where The Suez Canal, Egypt :: A straight canal through the desert, with a sand wall as high as a house on the eastern side. :: The canal has been widened since. The lakes are drawn by hand.
+city Cairo 30.044 31.236 Capital of Egypt
+city Tel Aviv 32.080 34.780 The Israeli high command
+river 45 -5954,-800 -2818,-690 -1469,-600 -794,-760 300,-560 794,-411 1349,-274 2700,650 3175,900 4207,950 Suez Canal :: About 180 metres wide.
+flood 850,-500 1300,-350 1900,100 2350,550 1900,450 1300,150 900,-250
+place water 1500 0 Great Bitter Lake :: 
+place town -794 -1050 Ismailia :: 
+place town -2818 -600 El Qantara :: 
+place town 4207 850 Suez :: 
+wall 9 -5400,-690 -2818,-560 -1469,-480 -700,-560 700,-350 Bar-Lev Line, north :: A sand wall up to 25 metres high, with small forts.
+wall 9 2650,850 3175,1020 4150,1060 Bar-Lev Line, south :: 
+side a #b8322c
+side b #1668a8
+phase 90 13:00 6 October 1973 :: Since the war of 1967 Israel has held the Sinai, up to the canal. It is Yom Kippur, the quietest day of the Jewish year, and also Ramadan. At two in the afternoon 200 Egyptian aircraft fly over, and 2,000 guns open fire. :: attested=The date, the air attack and the guns.
+phase 90 Rubber boats :: Twenty minutes later the first 4,000 men row across, with ladders and rockets against tanks. In front of them stand some 450 Israeli reserve soldiers in a few small forts. By evening 32,000 men are over. :: attested=The first wave at 14:20 and the numbers.
+phase 120 Water against sand :: Nobody can blow a way through the sand wall fast enough. An Egyptian engineer had a simple idea: pumps. They wash some 60 gaps into the wall in a few hours. At night tanks roll over the first bridges. :: attested=The pumps and the bridges by about midnight. ; attested=The idea is credited to the officer Baki Zaki Yousef.
+phase 110 Rockets :: Israeli tanks rush to the canal, as in earlier wars, and are hit by small rockets that a single soldier can fire. By the next morning about 200 of 290 are lost. :: attested=The losses of the first night. ; estimated=The exact number of tanks.
+phase 110 8 October :: The Israeli reserves attack in small groups, without a clear order, and are beaten again. The five Egyptian bridgeheads grow together. :: attested=The failed counterattack of 8 October.
+phase 90 War and peace :: A week later Israel crosses the canal the other way, and Egypt is in danger. The war ends in a ceasefire. Six years later the two countries make peace, and the Sinai goes back to Egypt. :: attested=The later crossing by Sharon's division, the ceasefire and the treaty of 1979.
+unit e_18 a foot 14000 egyptian-1973 -2850,-1300,0,700,200 18th Division :: 
+-2850,-950 | !-2800,-480 *0.99 @0-0.8 | !-2800,-300 | !-2800,-150 *0.98 | !-2700,50 *0.975 | .
+unit e_2 a foot 14000 egyptian-1973 -1550,-1250,0,700,200 2nd Division :: 
+-1550,-850 | !-1450,-400 *0.99 @0-0.8 | !-1450,-200 | !-1400,0 *0.98 | !-1300,300 *0.97 | .
+unit e_16 a foot 14000 egyptian-1973 -100,-1200,0,700,200 16th Division :: 
+-100,-900 | !0,-350 *0.99 @0-0.8 | !50,-200 | !100,0 *0.98 | !150,350 *0.97 | .
+unit e_7 a foot 14000 egyptian-1973 2750,200,20,600,200 7th Division :: 
+2750,500 | !2900,950,15 *0.99 @0-0.8 | !2950,1080 | !3000,1250 *0.98 | !3050,1500 *0.97 | .
+unit e_19 a foot 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
+4050,650 | !4050,1150 *0.99 @0-0.8 | . | !4050,1300 *0.98 | !4000,1550 *0.97 | .
+unit e_t a tank 500 tank -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
+-1300,-1800 | -1300,-1100 | !-1300,-450 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
+unit e_t3 a tank 300 tank 3400,-900,10,1700,250 Egyptian tanks of the Third Army :: 
+3400,-400 | 3400,300 | . | !3450,950 @0-0.7 | !3500,1200 *0.98 | .
+unit e_g a gun 100 siege-gun -300,-1700,0,7600,60 Egyptian guns :: 
+!. | !. | !. | !. | !. | .
+unit e_p a plane 200 jet -1000,-4300,10,2500,600 Egyptian aircraft :: Hosni Mubarak led the air force.
+!-300,2200 @0.3-0.95 | ~-1000,-3800,190 | - | - | - | -
+unit e_b a ship 80 canoe -300,-900,0,7000,120 Rubber boats :: More than a thousand of them.
+- | -300,-590 @0-0.5 | . | - | - | -
+unit i_f b foot 450 israeli -100,-430,180,8200,20 Men in the forts :: Reservists from Jerusalem.
+!*0.95 | !*0.75 | !*0.6 | *0.45 | !*0.3 | *0.2
+unit i_1 b tank 290 tank-sand 200,3300,180,5200,200 Mandler's tanks :: Avraham Mandler was killed a week later.
+. | !300,900 *0.85 | !300,400 *0.55 | !300,600 *0.32 | 500,2300 | .
+unit i_a b tank 180 tank-sand -3300,5300,190,1500,200 Adan's division :: 
+- | - | - | -2600,3300 | !-1900,600,195 *0.55 | -1900,2300 *0.52
+unit i_s b tank 200 tank-sand 900,5400,185,1300,200 Sharon's division :: 
+- | - | - | 900,3700 | !500,1500 *0.93 | 600,1900
+unit i_x b foot 18000 israeli 500,4700,180,5600,250 Israeli soldiers in the Sinai :: Behind the forts, and called up in a hurry.
+. | 500,3700 | !500,1900 *0.96 | !500,1400 *0.92 | !500,1200 *0.86 | 500,2000 *0.85
+unit i_p b plane 120 jet 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.
+- | !300,300 *0.96 @0.1-0.9 | - | - | - | -
+view 2 -1300,-450,1700,-25,22
+view 3 -1350,-450,1100,30,20
+doubt disputed Egyptian losses :: Egypt gives 280 dead for the crossing itself. The replay also counts wounded men and the next two days, and that number is an estimate.

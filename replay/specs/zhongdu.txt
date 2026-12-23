@@ -1,0 +1,56 @@
+# dead 6000 32000
+at 39.8830 116.3430
+bearing 0
+scale 2
+exag 1.2
+cover fields
+clock days
+where Zhongdu, the south-west of modern Beijing :: A flat plain, with hills far to the west and a great wall around the city. :: The walls are drawn from the known lines of the Jin capital. The four fort villages are placed by guess, one on each side.
+city Beijing 39.904 116.407 The later city, north-east of Zhongdu
+city Kaifeng 34.797 114.307 The Jin court fled here in 1214
+city Shanghai 31.230 121.473 For comparison on the map
+wall 13 -1281,1029 1239,1029 1239,-1112 -1281,-1112 -1281,1029 Walls of Zhongdu :: 12 m high and almost 15 m thick at the foot, with 13 gates and more than 900 towers.
+place town -256 56 Imperial palace :: Home of the Jin emperors, burned in 1215.
+place town 555 -389 Zhongdu :: The capital of northern China, with several hundred thousand people.
+place camp 0 1835 Northern fort village :: One of four outside the walls, each with 4,000 men.
+place camp 0 -1890 Southern fort village :: Joined to the city by a tunnel.
+place camp 1965 -56 Eastern fort village :: With its own stores.
+place camp -2007 -56 Western fort village :: On the road to the mountains.
+phase 90 06:00 Early 1214: at the walls of the emperor :: In three years the Mongols have beaten every Jin army in the field. Now Genghis Khan camps outside the capital. His men attack the walls and fail. Shots from the towers and the four forts catch them from both sides. :: attested=The walls, the four forts and the failed attacks.
+phase 90 Spring 1214: peace for a princess :: Sickness spreads in the Mongol camp, and there is little to eat. The new emperor offers gold, silk, horses and a princess. Genghis Khan takes them and rides away. :: attested=The epidemic, the tribute and the princess.
+phase 90 Summer 1214: the emperor leaves :: The emperor no longer feels safe here. He moves his court to Kaifeng, far in the south. Genghis Khan calls it a broken promise and sends his men back. :: attested=The move to Kaifeng and the return of the Mongols.
+phase 120 The long winter :: Samuqa and Shimo Ming'an, a general who has changed sides, close every road. They do not storm the walls. They wait for hunger. :: attested=The blockade under Samuqa and Shimo Ming'an.
+phase 90 Spring 1215: no bread gets through :: Two armies come from the south with grain. The Mongols catch them on the road. Inside the walls people starve, and some eat the dead. :: attested=The beaten relief and the famine. ; approximate=The road and the place of the fight.
+phase 120 June 1215: the gates open :: The governor of the city takes poison. The general flees by night. The gates open, and the city is robbed and burned for weeks. A traveller later wrote of a white hill made of bones. :: attested=The suicide, the flight and the sack. ; disputed=The hill of bones, told by an envoy to the Persian writer Juzjani.
+unit m_g a horse 20000 mongol -555,3169,180,1400,260 Genghis Khan :: He left before the second siege and waited in the cool north.
+!-555,2446 *0.9463 | -555,3114,0 | - | - | - | -
+unit m_s a horse 15000 mongol-lancer -3331,667,90,1100,240 Samuqa's riders :: A Mongol general of the Salji'ut clan.
+!-2563,389 *0.9463 | -2862,2335,0 *0.9104 | -2734,111,90 @0.4-1 | . *0.8925 | !-1196,-2280,150 *0.8567 | -1495,-723,90
+unit m_j a foot 15000 chinese-ancient 2221,2613,220,1100,240 Shimo Ming'an's northern Chinese :: Khitan and Chinese soldiers who had left the Jin.
+!1708,1946,225 *0.9284 | 2093,2446,0 *0.8925 | 2007,1390,225 @0.2-1 | *0.8746 | . | 1495,667,250
+unit m_e a horse 10000 horse-archer 2648,-1835,270,900,220 Riders on the southern roads :: They let no wagon through.
+!2136,-1279,300 *0.9642 | 2862,389,0 | 1837,-1724,250 @0.4-1 | . | !427,-2446,180 *0.9104 | 726,-1390,0
+unit m_t a gun 30 catapult 214,2780,180,700,50 Stone throwers :: Built by Chinese engineers. The number is a guess.
+!214,2224 | 214,3058 | - | - | - | -
+unit j_n b foot 6000 chinese-crossbow 0,973,0,2200,60 Northern wall :: Crossbows, stone throwers and pots of burning oil.
+!*0.9689 | . | . | *0.8055 | *0.611 | ~299,389,180,900,200 *0.3153
+unit j_w b foot 5000 chinese-crossbow -1217,-56,270,1900,60 Western wall :: More than 900 towers stood along the four sides.
+!*0.9767 | . | . | *0.8055 | *0.611 | ~-641,-167,90,900,200 *0.3153
+unit j_e b foot 5000 chinese-ancient 1175,-56,90,1900,60 Eastern wall :: Soldiers and townsmen.
+!*0.9844 | . | . | *0.8288 | *0.6265 | ~726,-278,270,900,200 *0.3153
+unit j_s b foot 5000 chinese-ancient 0,-1056,180,2200,60 Southern wall :: From here the last general slipped away.
+. | . | . | *0.8288 | *0.6265 | ~-555,-1390,220,600,160 *0.3387
+unit j_f1 b foot 4000 chinese-crossbow 0,1835,0,500,140 Northern fort :: 4,000 men.
+!*0.9222 | . | . | *0.7666 | *0.5332 | *0.2998
+unit j_f2 b foot 4000 chinese-crossbow -2007,-56,270,500,140 Western fort :: 4,000 men.
+!*0.9378 | . | . | *0.7666 | *0.5332 | *0.2998
+unit j_f3 b foot 4000 chinese-ancient 1965,-56,90,500,140 Eastern fort :: 4,000 men.
+!*0.9533 | . | . | *0.7666 | *0.5332 | *0.2998
+unit j_f4 b foot 4000 chinese-ancient 0,-1890,180,500,140 Southern fort :: 4,000 men.
+. | . | . | *0.8055 | *0.611 | *0.2998
+unit j_c b horse 3000 cataphract -128,-222,180,500,140 The imperial guard :: They go south with the court.
+. | . | -128,-2947,180 | - | - | -
+unit j_r b foot 12000 chinese-ancient -555,-3336,10,900,240 Relief army with grain :: Men who carried sacks of food as well as weapons.
+- | - | - | - | !-470,-2780,10 @0-0.35 *0.4943 | ~-769,-3447,180 *0.4554
+doubt guess How many fought :: The accounts do not say how large either army was. Only the four forts are counted, with 4,000 men each. The other numbers are guesses, so that the siege can be shown.
+doubt disputed How the city fell :: Older books tell of a storm and of thousands of women who jumped from the walls. The Chinese records speak of hunger, a suicide and open gates.

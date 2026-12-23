@@ -1,0 +1,67 @@
+at 49.34 -0.75
+bearing 190
+scale 9
+exag 1.5
+sea
+cover fields
+dead 10300 6500
+lossword lost
+level outline
+where The coast of Normandy, France :: Five beaches along 80 km of coast, seen here from the sea side. :: The coast is modern. The beaches were almost the same.
+city Caen 49.183 -0.370 A goal of the first day, taken only in July
+city Portsmouth 50.800 -1.090 Where the fleet gathered
+place pass 3534 -317 Utah :: 
+place pass 1015 -185 Omaha :: 
+place pass -1422 -288 Gold :: 
+place pass -2789 -429 Juno :: 
+place pass -3737 -157 Sword :: 
+place hill 2017 -347 Pointe du Hoc :: A cliff 30 metres high.
+place town -3359 1414 Caen :: 
+place town -534 708 Bayeux :: The first town to be freed, on 7 June.
+place town 4650 -58 Sainte-Mère-Église :: 
+place pass -3988 526 Pegasus Bridge :: 
+side a #1668a8
+side b #4d5a52
+phase 300 00:10 6 June 1944: from the sky :: Shortly after midnight gliders land beside a bridge near Caen, and the British take it in ten minutes. Some 13,000 American paratroopers jump in the west. Wind and clouds scatter them over half the country. :: attested=The bridge and the scattered jump. ; approximate=The ten minutes.
+phase 90 The greatest fleet :: At dawn German soldiers see ships as far as the eye can reach, nearly 7,000 of them. The guns of the warships open fire. Bombers fly over in endless rows, but at Omaha their bombs fall too far inland. :: attested=The fleet, the shelling and the missed bombs.
+phase 120 Omaha :: At half past six the Americans land. At Utah the current brings them to the wrong place, and it is lucky. At Omaha almost every tank sinks, and machine guns fire from the cliffs. Whole companies are gone in minutes. :: attested=The landing at 6:30, the current and the lost tanks.
+phase 150 Gold, Juno and Sword :: An hour later British and Canadian soldiers land further east. Special tanks clear mines and climb walls. At Omaha small groups find ways up between the strong points, and by noon the ridge is theirs. :: attested=The landings from 7:25 and the climb from the beach.
+phase 330 The tanks from Caen :: Only one German tank division is near. At about four it attacks between Juno and Sword. A few men reach the sea and go back again. Hitler had slept late, and nobody had dared to send the other tanks without him. :: attested=The attack of the 21st Panzer Division. ; tradition=That his staff did not dare to wake him.
+phase 240 The door is open :: By night about 156,000 men are ashore. More than 4,400 of them have died. Caen is still in German hands, and it will take eleven weeks to reach Paris. :: attested=The numbers of the first day.
+unit a_ab a foot 13100 american-1944 4600,-400,0,900,500 American paratroopers :: The 82nd and 101st Airborne Divisions.
+!4500,150 *0.95 | !*0.92 | !*0.89 | !*0.86 | !*0.83 | 4400,250 *0.81
+unit a_6 a foot 8500 british-1944 -4100,150,10,450,200 British paratroopers :: The 6th Airborne Division.
+!-4100,450 *0.97 | !*0.95 | . | !*0.92 | !*0.9 | .
+unit a_ut a foot 23000 american-1944 3500,-330,5,350,160 Utah beach :: Theodore Roosevelt's son, 56 and ill, led them ashore with a walking stick.
+- | - | !3550,-150 *0.995 | 3650,50 | !3800,200 *0.99 | .
+unit a_om a foot 34000 american-1944 1050,-240,0,600,120 Omaha beach :: 
+- | - | !1050,-170 *0.96 | !1050,-70 *0.94 | !1000,40 *0.93 | .
+unit a_ra a foot 225 american-1944 2020,-390,0,60,30 Rangers at Pointe du Hoc :: They climbed the cliff on ropes.
+- | - | !2015,-330 *0.8 | !2010,-250 *0.65 | !*0.45 | .
+unit a_go a foot 25000 british-1944 -1420,-330,0,500,150 Gold beach :: 
+- | - | - | !-1350,-50 *0.98 | !-1000,350 *0.96 | -900,420
+unit a_ju a foot 21400 british-1944 -2790,-470,0,450,150 Juno beach :: Canadians.
+- | - | - | !-2750,-150 *0.97 | !-2700,500 *0.955 | .
+unit a_sw a foot 28800 british-1944 -3740,-210,0,450,150 Sword beach :: With 177 French commandos.
+- | - | - | !-3750,50 *0.98 | !-3700,700 *0.965 | .
+unit a_t a tank 300 tank -2600,-420,0,2400,80 Tanks on the beaches :: Some could swim, others carried chains to beat the ground for mines.
+- | - | - | !-2600,-150 *0.85 | !-2500,350 *0.75 | .
+unit a_f a ship 200 steam 0,-3900,0,7600,900 Landing fleet :: Nearly 7,000 ships and boats in all. Each one here stands for many.
+. | 0,-2000 | 0,-1250 | . | . | .
+unit a_w a ship 7 battleship 500,-3300,0,5200,200 Battleships :: With cruisers and destroyers they fired at the coast.
+. | !500,-1700 | !500,-1300 | !. | !. | .
+unit a_p a plane 400 bomber,plane 0,-5000,0,5000,700 Allied aircraft :: They flew 14,000 times that day.
+- | !0,700 | !0,2500 @0-0.6 | - | - | -
+unit g_716 b foot 9000 german-1944 -2700,-200,180,3000,60 716th Division :: Older men and soldiers from the occupied east.
+. | !*0.95 | . | !-2700,-50 *0.55 | ~-2700,900 *0.35 | *0.3
+unit g_352 b foot 12500 german-1944 1100,-60,180,2100,70 352nd Division :: The attackers had not known that it was there.
+. | !*0.98 | !*0.94 | !1000,50 *0.86 | !1000,250 *0.8 | *0.78
+unit g_709 b foot 12000 german-1944 3900,0,185,1000,150 709th and 91st Divisions :: 
+!*0.96 | !. | !*0.92 | !*0.87 | !4000,350 *0.82 | *0.8
+unit g_21 b foot 16000 german-1944 -3000,2500,185,900,200 21st Panzer Division :: 
+!-3800,1500 *0.99 | . | . | -3400,1700 | !-3150,450,180,500,250 *0.93 | -3300,1200 *0.91
+unit g_21t b tank 120 tank-grey -3000,2700,185,500,150 Tanks of the 21st :: 
+-3500,2000 | . | . | -3300,1500 | !-3100,300,180 *0.45 | -3300,1000 *0.4
+unit g_g b gun 40 siege-gun 0,150,180,7000,40 Coast guns :: 
+. | !. | !*0.8 | !*0.55 | !*0.4 | .
+doubt disputed Why did the Germans react so late? :: They expected the real landing near Calais, because the allies had built a false army there with rubber tanks and fake radio messages. Rommel was at home for his wife's birthday.

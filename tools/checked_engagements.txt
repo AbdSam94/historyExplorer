@@ -1,0 +1,1144 @@
+# Smaller battles whose date was compared with Wikipedia (October 2025 edition).
+# war-id|name
+egypt-hittite|Siege of Dapur
+persian-1|Siege of Naxos
+persian-1|Siege of Eretria
+persian-2|Artemisium
+persian-2|Siege of Potidaea
+persian-2|Mycale
+persian-2|Siege of Sestos
+theban-spartan|Tegyra
+theban-spartan|Naxos
+theban-spartan|Cynoscephalae
+theban-spartan|Mantinea
+philip|Siege of Methone
+philip|Crocus Field
+philip|Siege of Olynthus
+philip|Siege of Perinthus
+philip|Siege of Byzantium
+alexander|Siege of Thebes
+alexander|Granicus
+alexander|Siege of Miletus
+alexander|Siege of Halicarnassus
+alexander|Siege of Gaza
+alexander|Persian Gate
+alexander|Jaxartes
+alexander|Sogdian Rock
+alexander|Siege of Aornos
+alexander|Mallian campaign
+warring-states|Guiling
+warring-states|Maling
+warring-states|Yique
+warring-states|Huayang
+warring-states|Siege of Handan
+warring-states|Feiti
+punic-2|Siege of Saguntum
+punic-2|Rhône Crossing
+punic-2|Ticinus
+punic-2|Cissa
+punic-2|Ebro River
+punic-2|Ager Falernus
+punic-2|First Battle of Nola
+punic-2|Dertosa
+punic-2|First Battle of Capua
+punic-2|Second Battle of Capua
+punic-2|Upper Baetis
+punic-2|Siege of Tarentum
+punic-2|New Carthage
+punic-2|Asculum
+punic-2|Baecula
+punic-2|Ilipa
+punic-2|Crotona
+punic-2|Siege of Utica
+punic-2|Great Plains
+punic-3|Lake Tunis
+punic-3|First Battle of Nepheris
+punic-3|Port of Carthage
+punic-3|Second Battle of Nepheris
+chu-han|Pengcheng
+chu-han|Xingyang
+chu-han|Jingxing
+chu-han|Wei River
+roman-parthian|Cilician Gates
+roman-parthian|Mount Gindarus
+roman-parthian|Antony's siege of Phraaspa
+roman-parthian|Rhandeia
+roman-parthian|Sack of Ctesiphon (Severus)
+roman-parthian|Nisibis
+gallic|Bibracte
+gallic|Vosges
+gallic|Axona
+gallic|Sabis
+gallic|Morbihan Gulf
+gallic|Ambiorix's revolt at Atuatuca
+gallic|Siege of Avaricum
+gallic|Lutetia
+gallic|Siege of Uxellodunum
+caesar-civil|Siege of Brundisium
+caesar-civil|Siege of Massilia
+caesar-civil|Ilerda
+caesar-civil|Bagradas
+caesar-civil|Dyrrhachium
+caesar-civil|Siege of Alexandria
+caesar-civil|The Nile
+caesar-civil|Zela
+caesar-civil|Ruspina
+caesar-civil|Thapsus
+caesar-civil|Munda
+actium-war|Alexandria
+germania|Lupia River
+germania|Pontes Longi
+germania|Idistaviso
+germania|Angrivarian Wall
+jewish-roman-1|Beth Horon
+jewish-roman-1|Siege of Yodfat
+jewish-roman-1|Siege of Gamla
+end-of-han|Hulao Pass campaign
+end-of-han|Jieqiao
+end-of-han|Siege of Yijing
+end-of-han|Xiapi
+end-of-han|White Wolf Mountain
+end-of-han|Changban
+end-of-han|Jiangling
+end-of-han|Tong Pass
+end-of-han|Xiaoyao Ford
+end-of-han|Mount Dingjun
+end-of-han|Siege of Fancheng
+tetrarchy|Siege of Segusio
+tetrarchy|Turin
+tetrarchy|Verona
+tetrarchy|Tzirallum
+tetrarchy|Cibalae
+tetrarchy|Mardia
+tetrarchy|Adrianople (324)
+tetrarchy|Hellespont
+tetrarchy|Chrysopolis
+jin-former-qin|Siege of Xiangyang
+gothic-376|Marcianople
+gothic-376|The Willows (Ad Salices)
+gothic-376|Siege of Adrianople
+gothic-376|Thessalonica
+hunnic-gaul|Sack of Metz
+hunnic-gaul|Siege of Aurelianum (Orléans)
+muslim-quraysh|The Trench
+muslim-quraysh|Conquest of Mecca
+conquest-syria|Ajnadayn
+conquest-syria|Siege of Damascus
+conquest-syria|Fahl (Pella)
+conquest-syria|Siege of Emesa
+conquest-syria|Siege of Jerusalem
+conquest-syria|Siege of Aleppo
+conquest-syria|Iron Bridge
+conquest-persia|Chains
+conquest-persia|Walaja
+conquest-persia|Ullais
+conquest-persia|Siege of Hira
+conquest-persia|Firaz
+conquest-persia|The Bridge
+conquest-persia|Siege of Ctesiphon
+conquest-persia|Jalula
+conquest-persia|Nahavand
+second-fitna|Al-Harra
+second-fitna|First siege of Mecca
+second-fitna|Marj Rahit
+second-fitna|Ayn al-Warda
+second-fitna|Khazir
+second-fitna|Maskin
+second-fitna|Second siege of Mecca
+conquest-iberia|Écija
+conquest-iberia|Capture of Córdoba
+conquest-iberia|Siege of Mérida
+conquest-iberia|Covadonga
+arab-byzantine|Mu'tah
+arab-byzantine|Siege of Babylon Fortress
+arab-byzantine|Siege of Alexandria
+arab-byzantine|The Masts
+arab-byzantine|First siege of Constantinople
+arab-byzantine|Sebastopolis
+arab-byzantine|Carthage
+arab-byzantine|Akroinon
+arab-byzantine|Krasos
+arab-byzantine|Sack of Amorium
+arab-byzantine|Lalakaon
+arab-byzantine|Siege of Chandax
+arab-byzantine|Siege of Aleppo
+arab-byzantine|Siege of Antioch
+arab-byzantine|Azaz
+umayyad-gaul|Toulouse
+umayyad-gaul|River Garonne
+umayyad-gaul|Siege of Avignon
+umayyad-gaul|Siege of Narbonne
+umayyad-gaul|River Berre
+umayyad-gaul|Fall of Narbonne
+transoxiana|Siege of Samarkand
+transoxiana|Aksu
+transoxiana|Day of Thirst
+transoxiana|The Baggage
+transoxiana|Siege of Kamarja
+transoxiana|The Defile
+transoxiana|Kharistan
+viking-england|York
+viking-england|Englefield
+viking-england|Reading
+viking-england|Ashdown
+viking-england|Meretun
+viking-england|Cynwit
+viking-england|Siege of Rochester
+viking-england|Farnham
+viking-england|Buttington
+viking-england|Tettenhall
+viking-england|Derby
+viking-england|Tempsford
+viking-england|Brunanburh
+hungarian-raids|Brenta
+hungarian-raids|Pressburg
+hungarian-raids|Eisenach
+hungarian-raids|First Battle of Lechfeld
+hungarian-raids|Riade
+hungarian-raids|Arcadiopolis
+norman-conquest|Fulford
+norman-conquest|Southwark
+norman-conquest|Siege of Exeter
+byzantine-seljuk|Kapetron
+byzantine-seljuk|Siege of Manzikert
+byzantine-seljuk|Siege of Ani
+byzantine-seljuk|Caesarea
+byzantine-seljuk|Philomelion
+byzantine-seljuk|Siege of Sozopolis
+byzantine-seljuk|Myriokephalon
+byzantine-seljuk|Hyelion and Leimocheir
+byzantine-seljuk|Siege of Antalya
+crusade-1|Civetot
+crusade-1|Siege of Nicaea
+crusade-1|Dorylaeum
+crusade-1|Antioch (relief army)
+crusade-1|Siege of Ma'arrat al-Numan
+crusade-1|Siege of Arqa
+crusade-1|Ascalon
+ayyubid-crusader|Montgisard
+ayyubid-crusader|Marj Ayyun
+ayyubid-crusader|Jacob's Ford
+ayyubid-crusader|Belvoir Castle
+ayyubid-crusader|Siege of Kerak
+ayyubid-crusader|Cresson
+ayyubid-crusader|Siege of Jerusalem
+ayyubid-crusader|Siege of Tyre
+genpei|First Battle of Uji
+genpei|Siege of Nara
+genpei|Ishibashiyama
+genpei|Fujigawa
+genpei|Sunomata-gawa
+genpei|Kurikara
+genpei|Shinohara
+genpei|Mizushima
+genpei|Second Battle of Uji
+genpei|Awazu
+genpei|Kojima
+genpei|Yashima
+ghurid|Kasahrada (Mount Abu)
+ghurid|Siege of Lahore
+ghurid|First Battle of Tarain
+ghurid|Chandawar
+ghurid|Siege of Gwalior
+ghurid|Andkhud
+reconquista|Covadonga
+reconquista|Simancas
+reconquista|Siege of Toledo
+reconquista|Sagrajas
+reconquista|Siege of Valencia
+reconquista|Uclés
+reconquista|Siege of Zaragoza
+reconquista|Fraga
+reconquista|Ourique
+reconquista|Siege of Lisbon
+reconquista|Siege of Almería
+reconquista|Alarcos
+reconquista|Siege of Córdoba
+reconquista|Siege of Seville
+reconquista|Río Salado
+reconquista|Siege of Algeciras
+reconquista|Siege of Málaga
+reconquista|Siege of Granada
+mongol-west|Siege of Alamut and Maymun-Diz
+mongol-west|Siege of Mayyafariqin
+mongol-west|Siege of Aleppo
+mongol-west|Capture of Damascus
+mongol-west|First Battle of Homs
+song-yuan|Siege of Diaoyu Castle
+song-yuan|Siege of Ezhou
+song-yuan|Changzhou
+song-yuan|Fall of Lin'an (Hangzhou)
+mongol-japan|Tsushima landing
+mongol-japan|Iki Island
+mongol-japan|Bun'ei (Hakata Bay)
+hundred-years|Cadzand
+hundred-years|Morlaix
+hundred-years|Auberoche
+hundred-years|Caen
+hundred-years|Blanchetaque
+hundred-years|Siege of Calais
+hundred-years|Winchelsea
+hundred-years|Siege of Reims
+hundred-years|Cocherel
+hundred-years|Auray
+hundred-years|Nájera
+hundred-years|Siege of Limoges
+hundred-years|Pontvallain
+hundred-years|La Rochelle
+hundred-years|Siege of Harfleur
+hundred-years|Siege of Rouen
+hundred-years|Baugé
+hundred-years|Cravant
+hundred-years|Verneuil
+hundred-years|Jargeau
+hundred-years|Patay
+hundred-years|Siege of Compiègne
+hundred-years|Formigny
+serbian-ottoman|Maritsa
+serbian-ottoman|Pločnik
+serbian-ottoman|Bileća
+serbian-ottoman|Tripolje
+serbian-ottoman|Siege of Novo Brdo
+serbian-ottoman|Siege of Smederevo
+timurid|Siege of Balkh
+timurid|Siege of Isfahan
+timurid|Kondurcha River
+timurid|Terek River
+timurid|Sack of Delhi
+timurid|Siege of Sivas
+timurid|Aleppo
+timurid|Siege of Damascus
+timurid|Siege of Baghdad
+teutonic-1409|Siege of Marienburg
+teutonic-1409|Koronowo
+byzantine-ottoman|Bapheus
+byzantine-ottoman|Siege of Bursa
+byzantine-ottoman|Pelekanon
+byzantine-ottoman|Siege of Nicaea
+byzantine-ottoman|Siege of Nicomedia
+byzantine-ottoman|Blockade of Constantinople
+byzantine-ottoman|Siege of Constantinople (1422)
+byzantine-ottoman|Siege of Thessalonica
+ottoman-persian|Turnadağ
+ottoman-persian|Koçhisar
+aztec|Cholula massacre
+aztec|Cempoala
+aztec|Otumba
+inca|Puná
+inca|Vilcaconga
+inca|Cuzco
+inca|Siege of Cusco
+inca|Ollantaytambo
+inca|Fall of Vilcabamba
+mughal|Khanwa
+mughal|Siege of Chanderi
+mughal|Ghaghra
+mughal|Siege of Chittor
+mughal|Chausa
+mughal|Kannauj
+mughal|Sirhind
+hungarian-ottoman|Siege of Golubac
+hungarian-ottoman|Siege of Belgrade (1440)
+hungarian-ottoman|Second Battle of Kosovo
+hungarian-ottoman|Siege of Belgrade (1456)
+hungarian-ottoman|Siege of Jajce
+hungarian-ottoman|Breadfield
+hungarian-ottoman|Siege of Belgrade (1521)
+venetian-4|Siege of Nicosia
+venetian-4|Siege of Famagusta
+venetian-4|Capture of Tunis
+anglo-spanish|Sack of Santo Domingo
+anglo-spanish|Zutphen
+anglo-spanish|Raid on Cádiz
+anglo-spanish|English Armada at Corunna
+anglo-spanish|Flores
+anglo-spanish|San Juan
+anglo-spanish|Capture of Cádiz
+anglo-spanish|Siege of Ostend
+anglo-spanish|Siege of Kinsale
+anglo-spanish|Sesimbra Bay
+imjin|Siege of Busan
+imjin|Siege of Dongnae
+imjin|Sangju
+imjin|Chungju
+imjin|Okpo
+imjin|Sacheon
+imjin|Danghangpo
+imjin|Siege of Jinju
+imjin|Siege of Pyongyang
+imjin|Byeokjegwan
+imjin|Haengju
+imjin|Second siege of Jinju
+imjin|Chilcheollyang
+imjin|Siege of Namwon
+imjin|Siege of Ulsan
+imjin|Siege of Suncheon
+imjin|Noryang
+sekigahara-campaign|Siege of Fushimi
+sekigahara-campaign|Siege of Gifu
+sekigahara-campaign|Siege of Ueda
+sekigahara-campaign|Siege of Ōtsu
+sekigahara-campaign|Siege of Hasedō
+thirty-years|Siege of Heidelberg
+thirty-years|Wimpfen
+thirty-years|Höchst
+thirty-years|Fleurus
+thirty-years|Stadtlohn
+thirty-years|Siege of Breda
+thirty-years|Dessau Bridge
+thirty-years|Lutter
+thirty-years|Siege of Stralsund
+thirty-years|Sack of Magdeburg
+thirty-years|Rain
+thirty-years|Alte Veste
+thirty-years|Nördlingen
+thirty-years|Wittstock
+thirty-years|Siege of Breisach
+thirty-years|The Downs
+thirty-years|Second Breitenfeld
+thirty-years|Freiburg
+thirty-years|Jankau
+thirty-years|Second Nördlingen
+thirty-years|Zusmarshausen
+thirty-years|Siege of Prague
+thirty-years|Lens
+ming-qing|Fushun
+ming-qing|Sarhu
+ming-qing|Shenyang and Liaoyang
+ming-qing|Ningyuan
+ming-qing|Siege of Dalinghe
+ming-qing|Songjin (Songshan)
+ming-qing|Fall of Beijing to Li Zicheng
+ming-qing|Siege of Yangzhou
+ming-qing|Jiangyin
+ming-qing|Siege of Fort Zeelandia
+ming-qing|Penghu
+english-civil-1|Edgehill
+english-civil-1|Turnham Green
+english-civil-1|Adwalton Moor
+english-civil-1|Lansdowne
+english-civil-1|Roundway Down
+english-civil-1|Siege of Bristol
+english-civil-1|Siege of Gloucester
+english-civil-1|First Battle of Newbury
+english-civil-1|Cheriton
+english-civil-1|Siege of York
+english-civil-1|Cropredy Bridge
+english-civil-1|Lostwithiel
+english-civil-1|Second Battle of Newbury
+english-civil-1|Langport
+english-civil-1|Rowton Heath
+english-civil-1|Torrington
+english-civil-1|Stow-on-the-Wold
+english-civil-1|Siege of Oxford
+great-turkish|Párkány
+great-turkish|Siege of Buda
+great-turkish|Second Mohács (Nagyharsány)
+great-turkish|Siege of Athens (Acropolis)
+great-turkish|Siege of Belgrade
+great-turkish|Slankamen
+great-turkish|Siege of Azov
+great-turkish|Zenta
+great-turkish|Podhajce
+spanish-succession|Carpi
+spanish-succession|Chiari
+spanish-succession|Cremona
+spanish-succession|Luzzara
+spanish-succession|Vigo Bay
+spanish-succession|Friedlingen
+spanish-succession|First Höchstädt
+spanish-succession|Schellenberg
+spanish-succession|Capture of Gibraltar
+spanish-succession|Málaga
+spanish-succession|Cassano
+spanish-succession|Siege of Barcelona
+spanish-succession|Siege of Turin
+spanish-succession|Almansa
+spanish-succession|Siege of Toulon
+spanish-succession|Oudenarde
+spanish-succession|Siege of Lille
+spanish-succession|Malplaquet
+spanish-succession|Almenar
+spanish-succession|Zaragoza
+spanish-succession|Brihuega
+spanish-succession|Villaviciosa
+spanish-succession|Denain
+spanish-succession|Siege of Barcelona (1713–1714)
+great-northern|Siege of Riga
+great-northern|Düna
+great-northern|Kliszów
+great-northern|Pułtusk
+great-northern|Siege of Narva
+great-northern|Fraustadt
+great-northern|Kalisz
+great-northern|Holowczyn
+great-northern|Lesnaya
+great-northern|Siege of Viborg
+great-northern|Helsingborg
+great-northern|Gadebusch
+great-northern|Siege of Tönning
+great-northern|Gangut
+great-northern|Storkyro
+great-northern|Siege of Stralsund
+great-northern|Siege of Fredriksten
+great-northern|Grengam
+seven-years|Minorca
+seven-years|Fort Oswego
+seven-years|Lobositz
+seven-years|Calcutta
+seven-years|Prague
+seven-years|Kolín
+seven-years|Hastenbeck
+seven-years|Fort William Henry
+seven-years|Gross-Jägersdorf
+seven-years|Krefeld
+seven-years|Louisbourg
+seven-years|Fort Carillon (Ticonderoga)
+seven-years|Zorndorf
+seven-years|Hochkirch
+seven-years|Fort Niagara
+seven-years|Minden
+seven-years|Kunersdorf
+seven-years|Lagos
+seven-years|Wandiwash
+seven-years|Sainte-Foy
+seven-years|Liegnitz
+seven-years|Montreal
+seven-years|Torgau
+seven-years|Pondicherry
+seven-years|Villinghausen
+seven-years|Havana
+seven-years|Burkersdorf
+seven-years|Manila
+seven-years|Freiberg
+afghan-maratha|Attock
+afghan-maratha|Barari Ghat
+afghan-maratha|Sikandarabad
+afghan-maratha|Kunjpura
+american-revolution|Lexington and Concord
+american-revolution|Fort Ticonderoga
+american-revolution|Quebec
+american-revolution|Siege of Boston
+american-revolution|Sullivan's Island
+american-revolution|Long Island
+american-revolution|Valcour Island
+american-revolution|White Plains
+american-revolution|Fort Washington
+american-revolution|Princeton
+american-revolution|Oriskany
+american-revolution|Bennington
+american-revolution|Brandywine
+american-revolution|Germantown
+american-revolution|Monmouth
+american-revolution|Savannah
+american-revolution|Flamborough Head
+american-revolution|Siege of Gibraltar
+american-revolution|Charleston
+american-revolution|Camden
+american-revolution|Kings Mountain
+american-revolution|Cowpens
+american-revolution|Guilford Court House
+american-revolution|Chesapeake
+american-revolution|Eutaw Springs
+american-revolution|The Saintes
+coalition-1|Siege of Lille
+coalition-1|Jemappes
+coalition-1|Neerwinden
+coalition-1|Siege of Mainz
+coalition-1|Hondschoote
+coalition-1|Wattignies
+coalition-1|Siege of Toulon
+coalition-1|Tourcoing
+coalition-1|Glorious First of June
+coalition-1|Fleurus
+coalition-1|Loano
+coalition-1|Montenotte
+coalition-1|Lodi
+coalition-1|Siege of Mantua
+coalition-1|Castiglione
+coalition-1|Würzburg
+coalition-1|Arcole
+coalition-1|Rivoli
+coalition-1|Cape St Vincent
+haitian|Croix-des-Bouquets
+haitian|Cap-Français
+haitian|Siege of Port-au-Prince
+haitian|Siege of Jacmel
+haitian|Ravine-à-Couleuvres
+haitian|Crête-à-Pierrot
+haitian|Siege of Port-au-Prince (1803)
+coalition-3|Cape Finisterre
+coalition-3|Wertingen
+coalition-3|Elchingen
+coalition-3|Ulm
+coalition-3|Caldiero
+coalition-3|Cape Ortegal
+coalition-3|Dürenstein
+coalition-3|Schöngrabern
+coalition-3|Campo Tenese
+coalition-3|Siege of Gaeta
+coalition-3|Maida
+coalition-6|Lützen
+coalition-6|Bautzen
+coalition-6|Vitoria
+coalition-6|Siege of San Sebastián
+coalition-6|Grossbeeren
+coalition-6|Katzbach
+coalition-6|Dresden
+coalition-6|Kulm
+coalition-6|Dennewitz
+coalition-6|Hanau
+coalition-6|Siege of Hamburg
+coalition-6|Brienne
+coalition-6|La Rothière
+coalition-6|Champaubert
+coalition-6|Montmirail
+coalition-6|Montereau
+coalition-6|Craonne
+coalition-6|Laon
+coalition-6|Arcis-sur-Aube
+coalition-6|Paris
+coalition-6|Toulouse
+hundred-days|Tolentino
+hundred-days|Quatre Bras
+hundred-days|Ligny
+hundred-days|Wavre
+hundred-days|La Suffel
+hundred-days|Issy
+peru-independence|Guaqui
+peru-independence|Umachiri
+peru-independence|Cerro de Pasco
+peru-independence|Siege of Callao
+peru-independence|Ica
+peru-independence|Torata
+peru-independence|Moquegua
+peru-independence|Zepita
+peru-independence|Junín
+peru-independence|Second siege of Callao
+us-civil|Fort Sumter
+us-civil|First Bull Run
+us-civil|Wilson's Creek
+us-civil|Fort Donelson
+us-civil|Hampton Roads
+us-civil|Pea Ridge
+us-civil|Shiloh
+us-civil|New Orleans
+us-civil|Seven Pines
+us-civil|Seven Days
+us-civil|Second Bull Run
+us-civil|Perryville
+us-civil|Fredericksburg
+us-civil|Stones River
+us-civil|Chancellorsville
+us-civil|Port Hudson
+us-civil|Fort Wagner
+us-civil|Chickamauga
+us-civil|Chattanooga
+us-civil|Wilderness
+us-civil|Spotsylvania
+us-civil|Cold Harbor
+us-civil|Siege of Petersburg
+us-civil|Atlanta
+us-civil|Mobile Bay
+us-civil|Cedar Creek
+us-civil|Franklin
+us-civil|Nashville
+us-civil|Fort Fisher
+us-civil|Bentonville
+us-civil|Appomattox Court House
+franco-prussian|Wissembourg
+franco-prussian|Spicheren
+franco-prussian|Wörth
+franco-prussian|Borny-Colombey
+franco-prussian|Mars-la-Tour
+franco-prussian|Gravelotte
+franco-prussian|Siege of Strasbourg
+franco-prussian|Siege of Metz
+franco-prussian|Siege of Paris
+franco-prussian|Coulmiers
+franco-prussian|Siege of Belfort
+franco-prussian|Orléans
+franco-prussian|Bapaume
+franco-prussian|Le Mans
+franco-prussian|Lisaine
+franco-prussian|Saint-Quentin
+italo-ethiopian-1|Coatit
+italo-ethiopian-1|Amba Alagi
+italo-ethiopian-1|Siege of Mekelle
+russo-japanese|Port Arthur (naval)
+russo-japanese|Chemulpo Bay
+russo-japanese|Yalu River
+russo-japanese|Nanshan
+russo-japanese|Te-li-ssu
+russo-japanese|Yellow Sea
+russo-japanese|Ulsan
+russo-japanese|Liaoyang
+russo-japanese|Shaho
+russo-japanese|Sandepu
+russo-japanese|Mukden
+ww1|Siege of Liège
+ww1|Galicia (Lemberg)
+ww1|Siege of Tsingtao
+ww1|First Battle of Ypres
+ww1|Coronel
+ww1|Falkland Islands
+ww1|Siege of Przemyśl
+ww1|Second Battle of Ypres
+ww1|Gorlice–Tarnów
+ww1|First Battle of the Isonzo
+ww1|Siege of Kut
+ww1|Erzurum
+ww1|Brusilov offensive
+ww1|Arras
+ww1|Vimy Ridge
+ww1|Messines
+ww1|Passchendaele
+ww1|Caporetto
+ww1|Beersheba
+ww1|Cambrai
+ww1|Jerusalem
+ww1|German spring offensive
+ww1|Second Battle of the Marne
+ww1|Amiens
+ww1|Megiddo (1918)
+ww1|Meuse–Argonne
+ww1|Vittorio Veneto
+polish-soviet|Dyneburg (Daugavpils)
+polish-soviet|Kiev
+polish-soviet|Berezina
+polish-soviet|Lwów
+polish-soviet|Zadwórze
+polish-soviet|Komarów
+polish-soviet|Niemen River
+ww2|Siege of Warsaw
+ww2|Narvik
+ww2|Battle of France (Sedan)
+ww2|Dunkirk
+ww2|Taranto
+ww2|Crete
+ww2|Denmark Strait
+ww2|Siege of Tobruk
+ww2|Kiev
+ww2|Siege of Leningrad
+ww2|Siege of Sevastopol
+ww2|Hong Kong
+ww2|Singapore
+ww2|Java Sea
+ww2|Bataan
+ww2|Coral Sea
+ww2|Dieppe Raid
+ww2|Guadalcanal
+ww2|Kasserine Pass
+ww2|Sicily
+ww2|Salerno
+ww2|Tarawa
+ww2|Monte Cassino
+ww2|Anzio
+ww2|Imphal and Kohima
+ww2|Philippine Sea
+ww2|Saipan
+ww2|Operation Bagration
+ww2|Warsaw Uprising
+ww2|Arnhem
+ww2|Ardennes (the Bulge)
+ww2|Siege of Budapest
+ww2|Manila
+ww2|Iwo Jima
+ww2|Okinawa
+chinese-civil|Nanchang Uprising
+chinese-civil|Encirclement campaigns, Jiangxi
+chinese-civil|Luding Bridge
+chinese-civil|Shangdang
+chinese-civil|Siping
+chinese-civil|Menglianggu
+chinese-civil|Siege of Changchun
+chinese-civil|Jinan
+chinese-civil|Liaoshen (Jinzhou)
+chinese-civil|Pingjin (Beiping and Tianjin)
+chinese-civil|Yangtze crossing (Nanjing)
+chinese-civil|Shanghai
+chinese-civil|Guningtou (Kinmen)
+korean|First Battle of Seoul
+korean|Osan
+korean|Taejon
+korean|Pusan Perimeter
+korean|Second Battle of Seoul
+korean|Ch'ongch'on River
+korean|Third Battle of Seoul
+korean|Chipyong-ni
+korean|Imjin River
+korean|Kapyong
+korean|Bloody Ridge and Heartbreak Ridge
+korean|Triangle Hill
+korean|Pork Chop Hill
+indochina-1|Hanoi
+indochina-1|Operation Léa
+indochina-1|Route Coloniale 4 (Cao Bằng)
+indochina-1|Vĩnh Yên
+indochina-1|Mạo Khê
+indochina-1|Day River
+indochina-1|Hòa Bình
+indochina-1|Nà Sản
+indochina-1|Mang Yang Pass
+vietnam|Ấp Bắc
+vietnam|Gulf of Tonkin incident
+vietnam|Bình Giã
+vietnam|Đồng Xoài
+vietnam|Ia Drang
+vietnam|Operation Cedar Falls
+vietnam|Đắk Tô
+vietnam|Khe Sanh
+vietnam|Huế
+vietnam|Hamburger Hill
+vietnam|Easter Offensive (Quảng Trị)
+vietnam|An Lộc
+vietnam|Buôn Ma Thuột
+vietnam|Xuân Lộc
+vietnam|Fall of Saigon
+scottish-1|Dunbar
+scottish-1|Stirling Bridge
+scottish-1|Falkirk
+scottish-1|Siege of Stirling Castle
+scottish-1|Methven
+scottish-1|Loudoun Hill
+scottish-1|Siege of Berwick
+scottish-1|Myton
+scottish-1|Byland
+scottish-1|Stanhope Park
+colombia-independence|Siege of Cartagena
+colombia-independence|Cuchilla del Tambo
+colombia-independence|Pantano de Vargas
+colombia-independence|Lake Maracaibo
+austro-prussian|Custoza
+austro-prussian|Langensalza
+austro-prussian|Trautenau
+austro-prussian|Náchod
+austro-prussian|Skalitz
+austro-prussian|Gitschin
+austro-prussian|Lissa
+anglo-zulu|Rorke's Drift
+anglo-zulu|Nyezane
+anglo-zulu|Siege of Eshowe
+anglo-zulu|Intombe
+anglo-zulu|Hlobane
+anglo-zulu|Kambula
+anglo-zulu|Gingindlovu
+anglo-zulu|Ulundi
+yom-kippur|Latakia
+yom-kippur|Baltim
+yom-kippur|Mount Hermon
+yom-kippur|Chinese Farm
+yom-kippur|Ismailia
+yom-kippur|Suez
+mongol-xia|Wulahai
+mongol-xia|Khara-Khoto
+mongol-xia|Siege of Lingwu
+mongol-xia|Fall of Zhongxing
+mongol-jin|Datong
+mongol-jin|Sanfengshan
+mongol-jin|Siege of Kaifeng
+mongol-jin|Siege of Caizhou
+mongol-khwarazm|Khujand
+mongol-khwarazm|Merv
+mongol-khwarazm|Urgench
+mongol-khwarazm|Nishapur
+mongol-khwarazm|Bamiyan
+mongol-khwarazm|Herat
+mongol-rus|Ryazan
+mongol-rus|Kolomna
+mongol-rus|Vladimir
+mongol-rus|Sit River
+mongol-rus|Kozelsk
+mongol-rus|Chernihiv
+mongol-rus|Kyiv
+vietnam|Lam Sơn 719
+theban-spartan|Alyzeia
+philip|Siege of Amphipolis
+warring-states|Siege of Yan (Yancheng)
+warring-states|Siege of Jimo
+warring-states|Yanyu
+chu-han|Chenggao
+chu-han|Guling
+roman-parthian|Capture of Ctesiphon
+roman-parthian|Siege of Hatra
+actium-war|Methone
+jewish-roman-1|Siege of Machaerus
+jin-former-qin|Luo Creek
+conquest-persia|Siege of Shushtar
+arab-byzantine|Edessa
+viking-england|Wareham
+norman-conquest|York
+norman-conquest|Siege of Ely
+byzantine-seljuk|Antioch on the Meander
+ghurid|Siege of Nadiya
+reconquista|Calatañazor
+timurid|Siege of Smyrna
+ottoman-persian|Siege of Kemah
+aztec|Centla
+aztec|Siege of Iztapalapa
+inca|Siege of Lima
+hungarian-ottoman|Hermannstadt
+hungarian-ottoman|Siege of Petrovaradin
+ming-qing|Nanjing (Koxinga)
+colombia-independence|Calibío
+colombia-independence|Bomboná
+yom-kippur|Golan Heights
+mongol-xia|Ganzhou
+ethiopian-adal|Antukyah
+ethiopian-adal|Amba Sel
+ethiopian-adal|Sahart
+ethiopian-adal|Baçente
+ethiopian-adal|Jarte
+ethiopian-adal|Wofla
+ethiopian-adal|Wayna Daga
+moroccan-portuguese|Ceuta
+moroccan-portuguese|Siege of Tangier
+moroccan-portuguese|Asilah
+moroccan-portuguese|Fall of Agadir
+moroccan-portuguese|Siege of Mazagan
+moroccan-songhai|Jenné
+zulu-boer|Italeni
+zulu-boer|Veglaer
+zulu-boer|White Umfolozi
+zulu-boer|Maqongqe
+mahdist|Shaykan
+mahdist|Tamai
+mahdist|Abu Klea
+mahdist|Fall of Khartoum
+mahdist|Tofrek
+mahdist|Ginnis
+mahdist|Suakin
+mahdist|Gallabat
+mahdist|Toski
+mahdist|Agordat
+mahdist|Kassala
+mahdist|Ferkeh
+mahdist|Abu Hamed
+mahdist|Atbara
+mahdist|Umm Diwaykarat
+deccan-vijayanagara|Raichur
+nader-india|Siege of Kandahar
+nader-india|Khyber Pass
+anglo-maratha-2|Ahmednagar
+anglo-maratha-2|Aligarh
+anglo-maratha-2|Delhi
+anglo-maratha-2|Laswari
+anglo-maratha-2|Argaon
+anglo-maratha-2|Gawilghur
+anglo-maratha-2|Deeg
+anglo-maratha-2|Farrukhabad
+anglo-maratha-2|Siege of Bharatpur
+sui-tang|Huoyi
+sui-tang|Fall of Chang'an
+sui-tang|Yanshi
+sui-tang|Qianshuiyuan
+sui-tang|Siege of Luoyang
+ming-founding|Nanjing
+ming-founding|Siege of Nanchang
+ming-founding|Siege of Suzhou
+ming-oirat|Yanghe
+ming-oirat|Yao'er Gorge
+ming-oirat|Defence of Beijing
+sino-japanese-2|Beiping and Tianjin
+sino-japanese-2|Shanghai
+sino-japanese-2|Pingxingguan
+sino-japanese-2|Xinkou
+sino-japanese-2|Taiyuan
+sino-japanese-2|Nanjing
+sino-japanese-2|Xuzhou
+sino-japanese-2|Lanfeng
+sino-japanese-2|Wuhan
+sino-japanese-2|Wanjialing
+sino-japanese-2|Guangzhou
+sino-japanese-2|Nanchang
+sino-japanese-2|Suixian and Zaoyang
+sino-japanese-2|Changsha (first)
+sino-japanese-2|South Guangxi
+sino-japanese-2|Kunlun Pass
+sino-japanese-2|Zaoyang and Yichang
+sino-japanese-2|Hundred Regiments Offensive
+sino-japanese-2|South Shanxi
+sino-japanese-2|Changsha (second)
+sino-japanese-2|Changsha (third)
+sino-japanese-2|Changde
+sino-japanese-2|Changsha and Hengyang
+sino-japanese-2|Guilin and Liuzhou
+sino-japanese-2|West Hunan
+jenkins-ear|Porto Bello
+jenkins-ear|Fort Mose
+jenkins-ear|Siege of St. Augustine
+jenkins-ear|Bloody Marsh
+jenkins-ear|La Guaira
+jenkins-ear|Puerto Cabello
+jenkins-ear|Santiago de Cuba
+jenkins-ear|Havana
+mexico-french|Camarón
+mexico-french|Siege of Puebla
+mexico-french|Mexico City
+mexico-french|Tacámbaro
+mexico-french|Miahuatlán
+mexico-french|La Carbonera
+mexico-french|Siege of Querétaro
+paraguayan|Riachuelo
+paraguayan|Yatay
+paraguayan|Siege of Uruguaiana
+paraguayan|Estero Bellaco
+paraguayan|Boquerón
+paraguayan|Curuzú
+paraguayan|Curupayty
+paraguayan|Second Battle of Tuyutí
+paraguayan|Siege of Humaitá
+paraguayan|Ytororó
+paraguayan|Avay
+paraguayan|Lomas Valentinas
+paraguayan|Piribebuy
+paraguayan|Acosta Ñu
+paraguayan|Cerro Corá
+great-sioux|Powder River
+great-sioux|Rosebud
+great-sioux|Warbonnet Creek
+great-sioux|Slim Buttes
+great-sioux|Dull Knife Fight
+great-sioux|Wolf Mountain
+sennacherib|Siege of Azekah
+sennacherib|Siege of Jerusalem
+dacian|Tapae
+dacian|Adamclisi
+iberian|Thannuris
+iberian|Satala
+iberian|Callinicum
+iberian|Siege of Martyropolis
+crusade-3|Siege of Acre
+crusade-3|Philomelion
+crusade-3|Iconium
+crusade-3|Capture of Messina
+crusade-3|Siege of Darum
+crusade-3|Jaffa
+spanish-ottoman|Capture of Algiers
+spanish-ottoman|Siege of the Peñón of Algiers
+spanish-ottoman|Ottoman capture of Tunis
+spanish-ottoman|Conquest of Tunis (1535)
+spanish-ottoman|Preveza
+spanish-ottoman|Siege of Castelnuovo
+spanish-ottoman|Girolata
+spanish-ottoman|Alborán
+spanish-ottoman|Siege of Algiers (1541)
+spanish-ottoman|Siege of Mahdia
+spanish-ottoman|Invasion of Gozo
+spanish-ottoman|Siege of Tripoli
+spanish-ottoman|Ponza
+spanish-ottoman|Mostaganem
+spanish-ottoman|Djerba
+spanish-ottoman|Siege of Oran
+spanish-ottoman|Siege of Tunis (1574)
+sengoku|Siege of Kawagoe Castle
+sengoku|Okehazama
+sengoku|Fourth Battle of Kawanakajima
+sengoku|Siege of Inabayama Castle
+sengoku|Anegawa
+sengoku|Siege of Ishiyama Hongan-ji
+sengoku|Siege of Mount Hiei
+sengoku|Mikatagahara
+sengoku|Siege of Odani Castle
+sengoku|Siege of Miki
+sengoku|Tenshō Iga War
+sengoku|Tenmokuzan
+sengoku|Siege of Takamatsu
+sengoku|Honnō-ji Incident
+sengoku|Yamazaki
+sengoku|Shizugatake
+sengoku|Komaki and Nagakute
+sengoku|Okitanawate
+sengoku|Siege of Odawara
+siam|Sittaung River
+siam|Siege of Lampang
+siam|Siege of Ayutthaya
+siam|Lampang
+egypt-1798|French capture of Malta
+egypt-1798|Shubra Khit
+egypt-1798|The Nile (Aboukir Bay)
+egypt-1798|Siege of El Arish
+egypt-1798|Siege of Jaffa
+egypt-1798|Siege of Acre
+egypt-1798|Mount Tabor
+egypt-1798|Abukir
+egypt-1798|Heliopolis
+egypt-1798|Abukir (1801)
+egypt-1798|Mandora
+egypt-1798|Alexandria
+egypt-1798|Siege of Cairo
+egypt-1798|Siege of Alexandria
+russia-1812|Mir
+russia-1812|Saltanovka
+russia-1812|Ostrovno
+russia-1812|Vitebsk
+russia-1812|Klyastitsy
+russia-1812|Siege of Riga
+russia-1812|Gorodechno
+russia-1812|Smolensk
+russia-1812|First Battle of Polotsk
+russia-1812|Valutino
+russia-1812|Shevardino
+russia-1812|Tarutino
+russia-1812|Second Battle of Polotsk
+russia-1812|Maloyaroslavets
+russia-1812|Vyazma
+russia-1812|Smoliani
+russia-1812|Borisov
+russia-1812|Berezina
+chile-independence|Yerbas Buenas
+chile-independence|Siege of Chillán
+chile-independence|El Roble
+chile-independence|El Quilo
+chile-independence|Membrillar
+chile-independence|Rancagua
+chile-independence|Chacabuco
+chile-independence|Cancha Rayada
+chile-independence|Capture of Valdivia
+chile-independence|Agüi
+chile-independence|Tarpellanca
+chile-independence|Mocopulli
+chile-independence|Pudeto
+chile-independence|Bellavista
+crimean|Oltenița
+crimean|Sinop
+crimean|Başgedikler
+crimean|Cetate
+crimean|Bomarsund
+crimean|Kürekdere
+crimean|Siege of Petropavlovsk
+crimean|Alma
+crimean|Siege of Sevastopol
+crimean|Inkerman
+crimean|Eupatoria
+crimean|Siege of Taganrog
+crimean|Siege of Kars
+crimean|Chernaya
+crimean|Malakoff
+crimean|Great Redan
+crimean|Kinburn
+new-zealand|Kororāreka
+new-zealand|Puketutu
+new-zealand|Ōhaeawai
+new-zealand|Siege of Ruapekapeka
+new-zealand|Waireka
+new-zealand|Puketakauere
+new-zealand|Rangiriri
+new-zealand|Ōrākau
+new-zealand|Te Ranga
+new-zealand|Siege of Ngātapa
+turkish-independence|Greek landing at Smyrna
+turkish-independence|Bergama
+turkish-independence|Aydın
+turkish-independence|Marash
+turkish-independence|Urfa
+turkish-independence|Siege of Aintab
+turkish-independence|Oltu
+turkish-independence|Sarikamish
+turkish-independence|Kars
+turkish-independence|Alexandropol
+turkish-independence|First İnönü
+turkish-independence|Second İnönü
+turkish-independence|Kütahya and Eskişehir
+turkish-independence|Dumlupınar
+turkish-independence|Capture of İzmir

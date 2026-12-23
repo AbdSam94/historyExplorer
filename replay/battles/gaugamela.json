@@ -172,9 +172,9 @@
     ]
    ],
    "camera": {
-    "r": 144,
-    "f": -277,
-    "dist": 2964,
+    "r": 415,
+    "f": 71,
+    "dist": 2916,
     "turn": -35,
     "tilt": 24
    }
@@ -266,7 +266,7 @@
   {
    "start": "11:40",
    "end": "12:20",
-   "play": 33,
+   "play": 36,
    "title": "Alexander turns back",
    "text": "Alexander gives up the chase to help Parmenion and runs into the returning Persian horsemen. It is the fiercest cavalry fight of the day, and about 60 Companions die. The Thessalians drive off Mazaeus.",
    "sure": [
@@ -286,7 +286,7 @@
   {
    "start": "12:20",
    "end": "13:20",
-   "play": 30,
+   "play": 32,
    "title": "The empire falls",
    "text": "The Persian army breaks up and runs. Darius escapes to the east and is murdered by Bessus the next year. Alexander is now master of Persia.",
    "sure": [
@@ -296,8 +296,8 @@
     ]
    ],
    "camera": {
-    "r": 83,
-    "f": 3871,
+    "r": 75,
+    "f": 3555,
     "dist": 1500,
     "turn": -35,
     "tilt": 24
@@ -4274,7 +4274,7 @@
      0.25
     ],
     [
-     "11:45",
+     "11:46",
      -190.0,
      -1500.0,
      0.0,
@@ -4844,6 +4844,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Persia",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -4867,5 +4872,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Haze and dry ground are assumed for the season."
+  }
+ ],
+ "month": 10
 }

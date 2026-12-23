@@ -2736,5 +2736,35 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "09:30",
+   "weather": "fog",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Thick fog cost the Swedes the morning."
+  },
+  {
+   "at": "11:00",
+   "weather": "haze",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The fog lifted at about eleven."
+  },
+  {
+   "at": "13:00",
+   "weather": "fog",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Fog and smoke came back."
+  },
+  {
+   "at": "16:30",
+   "weather": "haze",
+   "ground": "wet",
+   "sure": "assumed"
+  }
+ ],
+ "month": 11
 }

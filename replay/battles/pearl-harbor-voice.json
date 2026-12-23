@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   17.96
+  ],
+  [
+   19.56,
+   12.33
+  ],
+  [
+   32.69,
+   12.54
+  ],
+  [
+   46.04,
+   12.27
+  ],
+  [
+   59.1,
+   11.63
+  ],
+  [
+   71.53,
+   16.64
+  ]
+ ],
+ "lines": [
+  "Sunday morning, the seventh of December, nineteen forty-one. Six Japanese aircraft carriers lie north of Hawaii. They have crossed the ocean in secret. A radar station sees a cloud of aircraft. The officer on duty thinks that they are American, and says not to worry.",
+  "At twelve minutes to eight, a hundred and eighty-three aircraft arrive. Torpedo bombers fly low over the water, towards the battleships. Others hit the airfields. No war has been declared.",
+  "A few minutes after eight, a bomb goes deep into the battleship Arizona, and sets off her ammunition. More than eleven hundred men die on her. The Oklahoma rolls over, with hundreds inside.",
+  "Nearly an hour later, a hundred and seventy more aircraft come. The battleship Nevada tries to reach the open sea, under fire. She runs herself aground, so that she will not block the channel.",
+  "Admiral Nagumo does not send a third wave. The docks, and the fuel, are untouched. And the American aircraft carriers were at sea. Six of the eight battleships will fight again.",
+  "More than two thousand four hundred Americans are dead. The next day, the United States is at war with Japan. Three days later, it is at war with Germany and Italy too. And at home, a hundred and twenty thousand people of Japanese descent will be locked up."
+ ]
+}

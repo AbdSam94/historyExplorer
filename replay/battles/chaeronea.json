@@ -124,8 +124,8 @@
    ],
    [
     "Losses",
-    "Unknown",
-    "About 2,000 killed, 4,000 captured"
+    "Low",
+    "Over 1,000 Athenians killed and 2,000 captured; Thebans similar"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 31,800 and 36,000."
@@ -2399,6 +2399,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Macedon",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2591,5 +2596,15 @@
     5800
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 8
 }

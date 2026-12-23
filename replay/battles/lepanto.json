@@ -125,12 +125,12 @@
    [
     "Strength",
     "212 ships",
-    "274 ships"
+    "About 278 ships"
    ],
    [
     "Losses",
-    "About 7,500 killed, 13 ships",
-    "About 20,000 killed or captured, 180 or more ships"
+    "7,500 to 10,000 killed, 13 ships",
+    "20,000 to 25,000 killed, 180 or more ships"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 212 and 274. Men who drop out include the wounded and captured, not only the dead."
@@ -163,7 +163,7 @@
    "end": "10:30",
    "play": 20,
    "title": "Two fleets at sunrise",
-   "text": "The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 270. Together they carry well over 100,000 men, many of them chained to the oars.",
+   "text": "The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 280. Together they carry well over 100,000 men, many of them chained to the oars.",
    "sure": [
     [
      "attested",
@@ -2314,5 +2314,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "09:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The day turned calm and clear, and the wind changed to help the League."
+  }
+ ],
+ "month": 10
 }

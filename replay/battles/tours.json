@@ -2203,5 +2203,19 @@
     5453
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Cool autumn weather is assumed."
+  },
+  {
+   "at": "15:00",
+   "light": "dawn"
+  }
+ ],
+ "month": 10
 }

@@ -1,0 +1,498 @@
+# What to read and watch for each event: id|book, text or video|title|author or site|address
+# B:<n> is a book page on goodreads.com, Y:<id> a video on youtube.com. Every address came from a search result or a book catalogue.
+everest|book|High Adventure: The True Story of the First Ascent of Everest|Edmund Hillary|B:318754
+everest|text|Sir Edmund Hillary and Tenzing Norgay, 1953|National Geographic|https://www.nationalgeographic.com/adventure/article/sir-edmund-hillary-tenzing-norgay-1953
+everest|video|Sir Edmund Hillary: The Race for Everest|YouTube|Y:nDbE00gV20k
+columbus|book|Columbus: The Four Voyages|Laurence Bergreen|B:11510594
+columbus|book|1491: New Revelations of the Americas Before Columbus|Charles C. Mann|B:39020
+columbus|video|Christopher Columbus: Hero or Villain of the New World|YouTube|Y:BoOkKx03nWo
+magellan|book|Over the Edge of the World|Laurence Bergreen|B:174354
+typewriter|book|Typewriter: The History, the Machines, the Writers|Tony Allan|B:26822317
+typewriter|text|Where did the QWERTY keyboard come from?|Smithsonian Magazine|https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/
+typewriter|video|Who Invented the Typewriter?|YouTube|Y:BPTHsiEwf1Q
+leif-erikson|book|The Vikings and America|Erik Wahlgren|B:1699151
+leif-erikson|text|Review of American Vikings|World History Encyclopedia|https://www.worldhistory.org/review/377/american-vikings-how-the-norse-sailed-into-the-lan/
+marco-polo|book|The Travels|Marco Polo|B:22814478
+marco-polo|book|Marco Polo: From Venice to Xanadu|Laurence Bergreen|B:5718131
+marco-polo|video|Marco Polo: The Great Explorer of the Medieval World|YouTube|Y:FxfTwqQ6QjY
+ibn-battuta|book|The Travels of Ibn Battutah|Ibn Battuta|B:517598
+ibn-battuta|video|Ibn Battuta: The Man Who Walked Across the World, part 1|YouTube|Y:b1d5qcVP7ig
+zheng-he|book|When China Ruled the Seas|Louise Levathes|B:178801
+zheng-he|video|Admiral Zheng He's Mysterious Expeditions|Slice History|Y:4-xAoe9jQHA
+da-gama|book|A Journal of the First Voyage of Vasco da Gama, 1497-1499|Written by a member of the crew|B:67596237
+da-gama|video|Vasco da Gama: A Short Animated Biographical Video|YouTube|Y:osz7yL-bGrY
+cook|book|Captain Cook's Journal during His First Voyage Round the World|James Cook|B:20535297
+cook|book|Endeavour: The Ship and the Attitude That Changed the World|Peter Moore|B:42849301
+cook|text|Joseph Banks and Australia's plants|Smithsonian Magazine|https://www.smithsonianmag.com/smithsonian-institution/250-years-ago-joseph-banks-documented-australias-glorious-botanical-bounty-180974245/
+cook|video|The First Voyage of James Cook|YouTube|Y:WVYueGy0IMQ
+lewis-clark|book|Undaunted Courage|Stephen E. Ambrose|B:45546
+lewis-clark|video|The Undaunted Courage of Lewis & Clark|YouTube|Y:snMtW4jUWYQ
+south-pole|book|The Last Place on Earth: Scott and Amundsen's Race to the South Pole|Roland Huntford|B:549488
+south-pole|book|Race to the South Pole|Roald Amundsen|B:397060
+south-pole|video|The Race to the South Pole: Amundsen and Scott|YouTube|Y:BgSvenvmheQ
+moon|book|A Man on the Moon|Andrew Chaikin|B:896458
+moon|text|The best books about the Apollo program|Smithsonian Magazine|https://www.smithsonianmag.com/science-nature/best-books-about-apollo-program-and-landing-moon-180972653/
+moon|video|NASA Apollo 11: Man on the Moon|YouTube|Y:hFhsEsynRhQ
+gagarin|book|Beyond: The First Human to Leave Our Planet|Stephen Walker|B:52716724
+gutenberg|video|The Gutenberg Bible: A Virtual Tour|YouTube|Y:cIteWBHSa00
+gutenberg|video|How does a Gutenberg printing press work?|YouTube|Y:D7OK3FOM5gU
+flight|book|The Wright Brothers|David McCullough|B:22609391
+flight|video|David McCullough on the Wright Brothers|YouTube|Y:1CvmgdjM-zc
+pyramid|book|Building the Great Pyramid|Kevin Jackson|B:6098259
+pyramid|text|Great Pyramid of Giza|World History Encyclopedia|https://www.worldhistory.org/Great_Pyramid_of_Giza/
+pyramid|video|Khufu: Builder of the Great Pyramid|YouTube|Y:hQZ2eW0HqI4
+titanic|book|A Night to Remember|Walter Lord|B:61834
+black-death|book|A Distant Mirror: The Calamitous 14th Century|Barbara W. Tuchman|B:568236
+black-death|book|The Black Death: A New History of the Great Mortality in Europe|John Aberth|B:53272887
+black-death|video|The Black Death: Europe's Deadliest Plague|YouTube|Y:fWeNhwIFba8
+turkish-republic|book|Atatürk|Andrew Mango|B:190401
+turkish-republic|book|The Speech (Nutuk)|Mustafa Kemal Atatürk|B:50543179
+turkish-republic|video|Ataturk: Father of the Turks|YouTube|Y:6YPuTsfjZkg
+ottoman-founded|book|Osman's Dream: The History of the Ottoman Empire|Caroline Finkel|B:361130
+ottoman-founded|video|The Birth of the Ottoman Empire: Osman's Dream, 1300|YouTube|Y:EEEoKQiiKew
+hagia-sophia|book|Hagia Sophia: Architecture, Structure and Liturgy of Justinian's Great Church|Rowland J. Mainstone|B:524578
+hagia-sophia|video|Justinian's Hagia Sophia|YouTube|Y:btGE4MjtwOA
+hijra|book|Muhammad at Medina|W. Montgomery Watt|B:579091
+hijra|text|Prophet Muhammad|World History Encyclopedia|https://www.worldhistory.org/Prophet_Muhammad/
+hijra|video|The Hijra: How Prophet Muhammad's Journey Changed Islamic History|YouTube|Y:Gq0V9jU_jwk
+house-of-wisdom|book|The House of Wisdom|Jim Al-Khalili|B:10379376
+house-of-wisdom|video|Science and Islam, episode 1: The Language of Science|BBC series, on YouTube|Y:zXTXSHxoUuY
+algebra|book|The House of Wisdom|Jim Al-Khalili|B:10379376
+algebra|video|Science and Islam, episode 1: The Language of Science|BBC series, on YouTube|Y:zXTXSHxoUuY
+optics|video|Science and Islam, episode 3: The Power of Doubt|BBC series, on YouTube|Y:A9BfVEnYI-A
+bastille|book|The Bastille Falls|Simon Schama|B:1426361
+october|video|1917: Why the Russian Revolution Matters|YouTube|Y:5c6YmHHbwHw
+berlin-wall|book|1989 The Berlin Wall: My Part in Its Downfall|Peter Millar|B:6332199
+berlin-wall|video|The Fall of the Berlin Wall: Summer and Winter 1989|YouTube|Y:doMcmzobu_s
+darwin|book|A Naturalist's Voyage Round the World: The Voyage of the Beagle|Charles Darwin|B:18210988
+darwin|book|The Origin of Species|Charles Darwin|B:22463
+darwin|text|The Evolution of Charles Darwin|Smithsonian Magazine|https://www.smithsonianmag.com/science-nature/the-evolution-of-charles-darwin-110234034/
+darwin|video|Charles Darwin: Early Life and the Voyage of the Beagle|YouTube|Y:YRQJ07xzkfA
+dna|book|The Secret of Life: Rosalind Franklin, James Watson, Francis Crick|Howard Markel|B:56769579
+dna|book|The Double Helix|James D. Watson|B:126061
+dna|video|How Three Scientists "Found the Secret of Life"|YouTube|Y:VHcPLIccT34
+hiroshima|book|Hiroshima|John Hersey|B:27323
+rumi|book|The Masnavi, Book One|Rumi|B:83262
+rumi|book|The Essential Rumi|Rumi|B:304079
+rumi|text|Rumi|World History Encyclopedia|https://www.worldhistory.org/Rumi/
+homer|book|The Iliad|Homer|B:1371
+homer|book|The Odyssey|Homer|B:1381
+gilgamesh|book|The Epic of Gilgamesh|Unknown|B:19351
+hamlet|book|Hamlet|William Shakespeare|B:1420
+don-quixote|book|Don Quixote|Miguel de Cervantes|B:3836
+dante|book|The Divine Comedy|Dante Alighieri|B:6656
+tolstoy|book|War and Peace|Leo Tolstoy|B:656
+garcia-marquez|book|One Hundred Years of Solitude|Gabriel García Márquez|B:320
+starry-night|book|The Letters of Vincent van Gogh|Vincent van Gogh|B:395233
+mona-lisa|book|Leonardo's Notebooks|Leonardo da Vinci|B:24096
+sistine|book|Michelangelo and the Pope's Ceiling|Ross King|B:737957
+beatles|book|The Beatles Anthology|The Beatles|B:676555
+beatles|book|The Beatles: The Biography|Bob Spitz|B:35539
+independence|book|1776|David McCullough|B:1067
+independence|book|Common Sense|Thomas Paine|B:161744
+wealth-of-nations|book|The Wealth of Nations|Adam Smith|B:25698
+revolutions-1848|book|The Communist Manifesto|Karl Marx and Friedrich Engels|B:30474
+cholera|book|The Ghost Map|Steven Johnson|B:36086
+krakatoa|book|Krakatoa: The Day the World Exploded|Simon Winchester|B:25017
+spanish-flu|book|The Great Influenza|John M. Barry|B:29036
+aids|book|And the Band Played On|Randy Shilts|B:28212
+september-11|book|The Looming Tower: Al-Qaeda and the Road to 9/11|Lawrence Wright|B:110890
+hitler|book|The Rise and Fall of the Third Reich|William L. Shirer|B:767171
+auschwitz|book|Survival in Auschwitz|Primo Levi|B:6174
+auschwitz|book|Man's Search for Meaning|Viktor E. Frankl|B:4069
+sarajevo|book|The Guns of August|Barbara W. Tuchman|B:11366
+trinity|book|The Making of the Atomic Bomb|Richard Rhodes|B:16884
+india|book|India After Gandhi|Ramachandra Guha|B:356824
+mandela|book|Long Walk to Freedom|Nelson Mandela|B:318431
+rwanda|book|We Wish to Inform You That Tomorrow We Will Be Killed with Our Families|Philip Gourevitch|B:11472
+rwanda|book|Left to Tell|Immaculée Ilibagiza|B:408615
+abolition|book|Narrative of the Life of Frederick Douglass|Frederick Douglass|B:36529
+abolition|book|Team of Rivals: The Political Genius of Abraham Lincoln|Doris Kearns Goodwin|B:2199
+abolition|book|Incidents in the Life of a Slave Girl|Harriet Jacobs|B:152519
+slave-trade|book|Roots: The Saga of an American Family (a novel)|Alex Haley|B:546018
+berlin-conference|book|King Leopold's Ghost|Adam Hochschild|B:347610
+dream|book|The Autobiography of Martin Luther King, Jr.|Martin Luther King Jr.|B:42547
+genghis|book|Genghis Khan and the Making of the Modern World|Jack Weatherford|B:93426
+caesar|book|Rubicon: The Last Years of the Roman Republic|Tom Holland|B:91017
+caesar|book|The Twelve Caesars|Suetonius|B:29022
+augustus|book|The Twelve Caesars|Suetonius|B:29022
+confucius|book|The Analects|Confucius|B:27297
+panama|book|The Path Between the Seas|David McCullough|B:2372
+machu-picchu|book|Turn Right at Machu Picchu|Mark Adams|B:10111087
+china-1949|book|Wild Swans: Three Daughters of China|Jung Chang|B:1848
+iran|book|The Complete Persepolis (a graphic memoir)|Marjane Satrapi|B:991197
+farming|book|Guns, Germs, and Steel|Jared Diamond|B:1842
+farming|book|Sapiens: A Brief History of Humankind|Yuval Noah Harari|B:23692271
+smallpox-mexico|book|1491: New Revelations of the Americas Before Columbus|Charles C. Mann|B:39020
+galileo|book|Galileo's Daughter|Dava Sobel|B:18646
+einstein|book|Einstein: His Life and Universe|Walter Isaacson|B:10884
+einstein|book|Relativity: The Special and the General Theory|Albert Einstein|B:15852
+periodic-table|book|The Disappearing Spoon|Sam Kean|B:7247854
+radio|book|Thunderstruck|Erik Larson|B:40067
+lindbergh|book|One Summer: America, 1927|Bill Bryson|B:17262366
+apple|book|Steve Jobs|Walter Isaacson|B:11084145
+iphone|book|Steve Jobs|Walter Isaacson|B:11084145
+internet|book|The Innovators|Walter Isaacson|B:21856367
+web|book|The Innovators|Walter Isaacson|B:21856367
+eniac|book|The Innovators|Walter Isaacson|B:21856367
+transistor|book|The Innovators|Walter Isaacson|B:21856367
+genome|book|The Selfish Gene|Richard Dawkins|B:61535
+everest|book|Everest 1953|Mick Conefrey|B:24605731
+columbus|book|The Log of Christopher Columbus' First Voyage|Christopher Columbus|B:782128
+magellan|video|The Edge of the World: Magellan's First Voyage Around the Globe|YouTube|Y:scfVwi8VJ9U
+leif-erikson|video|1000 Year Old Viking Settlement|YouTube|Y:ZOFoAva6TeU
+gagarin|book|Starman|Piers Bizony and Jamie Doran|B:1767720
+gagarin|video|Yuri Gagarin: The First Man in Space|YouTube|Y:6YSgIjSJHII
+optics|book|The House of Wisdom|Jim Al-Khalili|B:10379376
+ibn-sina|book|The House of Wisdom|Jim Al-Khalili|B:10379376
+bastille|video|Storming of the Bastille, 14 July 1789|YouTube|Y:4eWhu2jQaIs
+october|video|October (film, 1928)|YouTube|Y:8E90TakX0fk
+tutankhamun|book|The Discovery of the Tomb of Tutankhamen|Howard Carter|B:910019
+tutankhamun|video|Howard Carter and the Discovery of Tutankhamun|YouTube|Y:AoqtH5OFaDQ
+gutenberg|book|The Gutenberg Revolution|John Man|B:876988
+telephone|video|The Genius of Alexander Graham Bell: Inventor of the Telephone|YouTube|Y:ULk5wuQ20x0
+telephone|video|The Machines That Built America: Alexander Graham Bell|YouTube|Y:oJ8Kkgf4J3Y
+light-bulb|book|The Age of Edison|Ernest Freeberg|B:15792102
+light-bulb|book|Empires of Light: Edison, Tesla, Westinghouse|Jill Jonnes|B:507952
+light-bulb|video|Who Actually Invented the Light Bulb?|YouTube|Y:2UhZyUHzHLI
+pompeii|book|The Fires of Vesuvius: Pompeii Lost and Found|Mary Beard|B:4678790
+pompeii|text|The people who made it out of Pompeii alive|Smithsonian Magazine|https://www.smithsonianmag.com/history/we-all-know-the-story-of-the-pompeii-victims-who-died-when-mount-vesuvius-erupted-2000-years-ago-archaeologists-are-still-learning-about-those-who-made-it-out-alive-180989207/
+pompeii|video|What Happened the Day Pompeii Died?|YouTube|Y:gpv8BK_zgoY
+chernobyl|book|Midnight in Chernobyl|Adam Higginbotham|B:40538681
+magna-carta|book|1215: The Year of Magna Carta|Danny Danziger|B:760238
+magna-carta|video|Magna Carta, 1215|YouTube|Y:z7nUOKiNLEA
+taj-mahal|book|Taj Mahal: A Love Affair at the Heart of the Moghul Empire|Diana Preston|B:55121
+taj-mahal|video|Shah Jahan: The Emperor Who Built the Taj Mahal|YouTube|Y:sWuoFA0HyMs
+suleymaniye|book|Sinan: Architect of Süleyman the Magnificent|John Freely|B:1736237
+suleymaniye|video|Turkey: The Splendor of the Süleymaniye Mosque|YouTube|Y:ko-UemIV9MU
+gobekli|book|Sie bauten die ersten Tempel (in German)|Klaus Schmidt|B:36316243
+gobekli|text|Gobekli Tepe: The World's First Temple?|Smithsonian Magazine|https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/
+gobekli|text|Göbekli Tepe|World History Encyclopedia|https://www.worldhistory.org/G%C3%B6bekli_Tepe/
+mansa-musa|book|Mansa Musa and the Empire of Mali|P. James Oliver|B:19053954
+mansa-musa|video|Mansa Musa: History's Richest Man|YouTube|Y:89s1_wBPQb8
+luther|book|Martin Luther's Ninety-Five Theses|Martin Luther|B:178747
+luther|video|Ninety-Five Theses of 1517|YouTube|Y:s5iUe-ZNOBA
+haiti|book|Toussaint Louverture: A Revolutionary Life|Philippe Girard|B:29771477
+haiti|video|Egalité for All: Toussaint Louverture and the Haitian Revolution|YouTube|Y:pBdlwuEoCCU
+terracotta|book|The Terracotta Army|John Man|B:17427648
+terracotta|book|China's First Emperor and His Terracotta Warriors|Frances Wood|B:3301573
+qin|book|The First Emperor: China's Terracotta Army|Jane Portal|B:1533386
+qin|video|Qin Shi Huang: The First Emperor of China|YouTube|Y:2VqfcGQ4oog
+penicillin|video|The accident that changed the world|Allison Ramsey and Mary Staicu, on YouTube|Y:CNbnLgetqHs
+penicillin|video|The discovery of penicillin (1964)|YouTube|Y:7qeZLLhx5kU
+curie|book|Madame Curie|Ève Curie|B:1543991
+curie|book|The Elements of Marie Curie|Dava Sobel|B:208580608
+curie|video|Marie Curie: Double Nobel Prize Winner|YouTube|Y:Bf7wdUXuG-g
+sputnik|book|Sputnik: The Shock of the Century|Paul Dickson|B:783927
+sputnik|book|Red Moon Rising|Matthew Brzezinski|B:348190
+cuba|book|Reminiscences of the Cuban Revolutionary War|Ernesto Che Guevara|B:114072
+cuba|video|The 1959 Revolution in Cuba|YouTube|Y:XIgiaenlYRk
+soviet-end|book|The Last Empire: The Final Days of the Soviet Union|Serhii Plokhy|B:21857933
+soviet-end|book|Collapse: The Fall of the Soviet Union|Vladislav M. Zubok|B:57615568
+soviet-end|video|Serhii Plokhy on The Last Empire|Book TV, on YouTube|Y:TVYtqD8BF1U
+salt-march|video|How Gandhi's Salt March Started an Uprising|YouTube|Y:R6__2V2zRlY
+rosetta|book|The Rosetta Stone and the Rebirth of Ancient Egypt|John D. Ray|B:745025
+rosetta|book|Cracking Codes: The Rosetta Stone and Decipherment|R.B. Parkinson|B:745031
+rosetta|text|Understanding the Lasting Allure of the Rosetta Stone|Smithsonian Magazine|https://www.smithsonianmag.com/history/romancing-the-stone-rosetta--175445099/
+crucifixion|book|Zealot: The Life and Times of Jesus of Nazareth|Reza Aslan|B:17568801
+first-fleet|book|In a Sunburned Country|Bill Bryson|B:24
+wall-street|book|The Worst Hard Time|Timothy Egan|B:72223
+kennedy|book|Killing Kennedy|Bill O'Reilly|B:13538641
+tiananmen|book|Wild Swans: Three Daughters of China|Jung Chang|B:1848
+hubble|book|Pale Blue Dot|Carl Sagan|B:61663
+hubble|book|A Brief History of Time|Stephen Hawking|B:3869
+black-hole|book|A Brief History of Time|Stephen Hawking|B:3869
+higgs|book|Big Bang|Simon Singh|B:131304
+tereshkova|book|Packing for Mars|Mary Roach|B:7237456
+iss|book|An Astronaut's Guide to Life on Earth|Chris Hadfield|B:18170143
+cyrus|book|The Histories|Herodotus|B:1362
+paris-agreement|book|This Changes Everything|Naomi Klein|B:21913812
+tsunami|book|Wave (a survivor's memoir)|Sonali Deraniyagala|B:15771862
+rosetta|book|The Code Book|Simon Singh|B:17994
+copernicus|book|On the Revolutions of the Heavenly Spheres|Nicolaus Copernicus|B:34033784
+copernicus|text|Nicolaus Copernicus|World History Encyclopedia|https://www.worldhistory.org/Nicolaus_Copernicus/
+newton|book|The Principia|Isaac Newton|B:231083
+newton|book|Isaac Newton|Gale E. Christianson|B:477031
+newton|video|Newton and the Principia: The Book That Changed Science|YouTube|Y:XkNuRQ5-6VM
+vaccine|book|Angel of Death: The Story of Smallpox|Gareth Williams|B:8551594
+vaccine|video|Edward Jenner: The Man Who Invented Vaccines|YouTube|Y:JSmrCryATV0
+smallpox|book|Angel of Death: The Story of Smallpox|Gareth Williams|B:8551594
+smallpox|video|How the World Came Together to Beat Smallpox|YouTube|Y:ybVZ7vluYhQ
+stonehenge|book|Stonehenge: Making Sense of a Prehistoric Mystery|Mike Parker Pearson|B:28371173
+stonehenge|video|Who Built Stonehenge? New Clues from Archaeology|YouTube|Y:jrM7tzs6Rs0
+parthenon|book|The Parthenon|Mary Beard|B:536304
+parthenon|book|The Parthenon: Power and Politics on the Acropolis|David Stuttard|B:18474311
+parthenon|video|The Acropolis of Athens: The Masterpiece of Classical Greece|YouTube|Y:VLC0kgVLdLM
+colosseum|book|The Colosseum|Keith Hopkins|B:9612350
+colosseum|video|The History of the Roman Colosseum|YouTube|Y:za68edkjvHQ
+angkor-wat|book|Angkor: Heart of an Asian Empire|Bruno Dagens|B:1439589
+angkor-wat|video|The Architecture of the Khmer|YouTube|Y:dArswq2ooOc
+notre-dame|book|Notre Dame Cathedral: Nine Centuries of History|Dany Sandron|B:51575071
+notre-dame|book|Notre-Dame: A Short History of the Meaning of Cathedrals|Ken Follett|B:53087849
+notre-dame|video|Rebuilding Notre-Dame, part 1|YouTube|Y:TpDKgQnv_nA
+moai|book|The Statues That Walked|Terry L. Hunt|B:10955304
+moai|video|Easter Island: Who Really Built the Moai?|YouTube|Y:oPdXeC7zjgU
+forbidden-city|text|Forbidden No More|Smithsonian Magazine|https://www.smithsonianmag.com/travel/forbidden-no-more-21258651/
+forbidden-city|video|Inside the Forbidden City|YouTube|Y:aujiQhpO74Y
+suez|book|Parting the Desert: The Creation of the Suez Canal|Zachary Karabell|B:1266933
+suez|book|The History of the Suez Canal: A Personal Narrative|Ferdinand de Lesseps|B:55318196
+eiffel|book|Eiffel's Tower|Jill Jonnes|B:7427725
+eiffel|video|The History of the Eiffel Tower|YouTube|Y:yXSHfV2OXBM
+hammurabi|video|Hammurabi's Code Explained|YouTube|Y:7eCKd3fa-AM
+olympics|book|The Ancient Olympics: A History|Nigel Spivey|B:1060486
+olympics|book|The Naked Olympics|Tony Perrottet|B:236706
+olympics|video|The History and Origins of the Olympic Games|YouTube|Y:8pWqHb4u7y8
+buddha|video|The Life of the Buddha|BBC, on YouTube|Y:Heho8bXXLi4
+rome-476|video|The Fall of Rome: The End of an Empire (476 AD)|YouTube|Y:gOCwi5ZCQB8
+charlemagne|book|Two Lives of Charlemagne|Einhard|B:18976126
+charlemagne|book|King and Emperor: A New Life of Charlemagne|Janet L. Nelson|B:42607468
+charlemagne|video|Charlemagne: Father of the Holy Roman Empire|YouTube|Y:cK_RSgDqjX8
+meiji|book|The Meiji Restoration|William Gerald Beasley|B:2871340
+meiji|video|Emperor Meiji and the Meiji Restoration|YouTube|Y:oPgypU8iTYA
+lascaux|book|Lascaux: Movement, Space and Time|Norbert Aujoulat|B:859022
+lascaux|book|Cave Art|Jean Clottes|B:2266358
+izmit|video|The 1999 İzmit Earthquake: Turkey's Tragedy|YouTube|Y:2V4vOiwAONc
+london-fire|book|By Permission of Heaven: The True Story of the Great Fire of London|Adrian Tinniswood|B:1506051
+london-fire|book|The Great Fire of London|Samuel Pepys|B:24874313
+london-fire|video|1666: The Great Fire of London|YouTube|Y:ycTRAJJexd4
+irish-famine|book|The Irish Famine: A Documentary|Colm Tóibín and Diarmaid Ferriter|B:1505778
+irish-famine|video|When Ireland Starved|YouTube|Y:zZdSVVX1WpE
+great-wall|video|Who Built the Great Wall of China and Why?|YouTube|Y:ZU_ToQpLxjc
+piri-reis|book|The Piri Reis Map of 1513|Gregory C. McIntosh|B:1058744
+baghdad-founded|book|The House of Wisdom|Jim Al-Khalili|B:10379376
+pytheas|book|The Extraordinary Voyage of Pytheas the Greek|Barry Cunliffe|B:89246
+pytheas|text|On the Ocean: The Famous Voyage of Pytheas|World History Encyclopedia|https://www.worldhistory.org/article/1078/on-the-ocean-the-famous-voyage-of-pytheas/
+zhang-qian|video|The Tale of Zhang Qian: The Man Who Opened the Silk Road|YouTube|Y:_ZbHUzOW1ew
+xuanzang|book|Xuanzang: A Buddhist Pilgrim on the Silk Road|Sally Hovey Wriggins|B:814311
+xuanzang|book|The Great Tang Dynasty Record of the Western Regions|Xuanzang|B:1846269
+tasman|book|First Contact: Tasman's Arrival in Taitapu, 1642|Anne Salmond|B:22447040
+tasman|book|Abel Tasman: Mapping the Southern Lands|Maria Gill|B:36543177
+maori|book|Sea People: The Puzzle of Polynesia|Christina Thompson|B:40536236
+maori|book|Pathway of the Birds|Andrew Crowe|B:41112497
+maori|text|Polynesian Navigation and Settlement of the Pacific|World History Encyclopedia|https://www.worldhistory.org/article/1586/polynesian-navigation--settlement-of-the-pacific/
+mont-blanc|book|The Summits of Modern Man|Peter H. Hansen|B:16241462
+livingstone|book|Livingstone|Tim Jeal|B:16073300
+livingstone|book|Into Africa: The Epic Adventures of Stanley and Livingstone|Martin Dugard|B:595069
+livingstone|video|The First Expeditions of David Livingstone|YouTube|Y:Q3oYCCysDxk
+matterhorn|book|Scrambles Amongst the Alps|Edward Whymper|B:1259805
+matterhorn|text|The Tragic Story of the First Ascent of the Matterhorn|Smithsonian Magazine|https://www.smithsonianmag.com/smart-news/tragic-story-first-ascent-matterhorn-180962998/
+matterhorn|video|The Tragic First Ascent of the Matterhorn in 1865|YouTube|Y:JYQNiATkYIY
+kilimanjaro|book|Across East African Glaciers|Hans Meyer|B:2662933
+kilimanjaro|video|Kilimanjaro History and Mountaineering|YouTube|Y:e7ApBDW4qxc
+northwest-passage|book|The North-West Passage|Roald Amundsen|B:23981821
+denali|book|The Ascent of Denali|Hudson Stuck|B:2349057
+denali|book|Walter Harper, Alaska Native Son|Mary F. Ehrlander|B:34852471
+annapurna|book|Annapurna: The First Conquest of an 8,000-Meter Peak|Maurice Herzog|B:7112404
+k2|book|The Ghosts of K2: The Epic Saga of the First Ascent|Mick Conefrey|B:22750354
+k2|book|The Mountains of My Life|Walter Bonatti|B:1376687
+trieste|book|Seven Miles Down: The Story of the Bathyscaph Trieste|Jacques Piccard|B:2920557
+trieste|video|The First People to Reach the Bottom of the Ocean|YouTube|Y:wpMSKN2j06I
+writing|text|Cuneiform: The Writing System That Made History|World History Encyclopedia|https://www.worldhistory.org/cuneiform/
+writing|video|The World's Oldest Writing: Cuneiform in Ancient Sumer|YouTube|Y:epIN3idiXZA
+alphabet|book|Inventing the Alphabet|Johanna Drucker|B:59088791
+alphabet|text|Who Invented the Alphabet?|Smithsonian Magazine|https://www.smithsonianmag.com/history/inventing-alphabet-180976520/
+alphabet|video|How Archaeologists Uncovered the World's First Alphabet|YouTube|Y:pGvNs1xOfmA
+coins|book|The History of Money|Jack Weatherford|B:103226
+coins|video|When Money Talks: A History of Coins, with Frank Holt|YouTube|Y:ZRAx7lZBLQs
+paper|book|Cai Lun, The Creator of Paper (for children, in English and Chinese)|Jian Li|B:29093755
+paper|text|Paper in Ancient China|World History Encyclopedia|https://www.worldhistory.org/article/1120/paper-in-ancient-china/
+gunpowder|book|The Gunpowder Age|Tonio Andrade|B:25440222
+gunpowder|book|Gunpowder: The History of the Explosive That Changed the World|Jack Kelly|B:6560617
+diamond-sutra|book|Journeys on the Silk Road|Joyce Morgan|B:13593093
+diamond-sutra|video|Conservation of the Diamond Sutra|YouTube|Y:xVp7BUpUGUQ
+al-jazari|book|The Book of Knowledge of Ingenious Mechanical Devices|Ismail al-Jazari|B:1665135
+al-jazari|video|1001 Inventions and the Library of Secrets|YouTube|Y:3p6CZ8K0b68
+jikji|book|Jikji, and One NGO's Lonely Fight to Bring It Home|Richard Pennington|B:53541963
+jikji|video|Jikji, 78 years ahead of the Gutenberg Bible|YouTube|Y:cPAOUMTpI-8
+telescope|text|The Telescope and the Scientific Revolution|World History Encyclopedia|https://www.worldhistory.org/article/2270/the-telescope--the-scientific-revolution/
+telescope|video|Hans Lipperhey: First Inventor of the Telescope|YouTube|Y:-BDAWWwrrdg
+pendulum-clock|book|Dutch Light: Christiaan Huygens and the Making of Science in Europe|Hugh Aldersey-Williams|B:55223048
+pendulum-clock|text|Christiaan Huygens|World History Encyclopedia|https://www.worldhistory.org/Christiaan_Huygens/
+watt|book|James Watt and the History of Steam Power|Ivor B. Hart|B:5453755
+watt|video|James Watt and the Steam Engine|YouTube|Y:gCEpyXgwC8s
+newcomen|book|James Watt and the History of Steam Power|Ivor B. Hart|B:5453755
+silk-smuggling|book|Story of the Silk Road|Yiping Zhang|B:2266140
+balloon|book|Falling Upwards: How We Took to the Air|Richard Holmes|B:17316488
+balloon|book|The Montgolfier Brothers and the Invention of Aviation|Charles Coulston Gillispie|B:2264645
+battery|video|Invention of the Battery by Alessandro Volta (1800)|YouTube|Y:JFGLYCiY-XM
+railway|book|First in the World|John Wall|B:10859290
+railway|video|The World's First Railway|YouTube|Y:X2ZflpP0rRQ
+photograph|book|Latent Image: The Discovery of Photography|Beaumont Newhall|B:1523991
+photograph|video|Nicéphore Niépce, Louis Daguerre, and the Invention of Photography|YouTube|Y:R2gKoWCVTlM
+telegraph|book|The Victorian Internet|Tom Standage|B:52853
+telegraph|text|Review of The Victorian Internet|Smithsonian Magazine|https://www.smithsonianmag.com/arts-culture/review-of-the-victorian-internet-the-remarkable-story-of-the-telegraph-and-the-nineteenth-centurys-on-line-pioneers-162122762/
+car|book|Bertha Takes a Drive (for children)|Jan Adkins|B:33254772
+car|video|Bertha Benz's Joyride: How We Invented the World|YouTube|Y:WABBRTS3oQA
+assembly-line|video|Ford Model T Assembly Line (1919)|YouTube|Y:Pf8d4NE8XPw
+assembly-line|video|How Henry Ford's Assembly Line Built the Modern World|YouTube|Y:Ai6N0XtTwnE
+television|video|John Logie Baird: The Man Who Invented Television|YouTube|Y:llcZg6oml4Y
+eratosthenes|book|Circumference: Eratosthenes and the Ancient Quest to Measure the Globe|Nicholas Nicastro|B:5970945
+eratosthenes|video|How Eratosthenes Measured the Earth 2,200 Years Ago|YouTube|Y:1L_w6SFANvA
+archimedes|book|The Archimedes Codex|Reviel Netz|B:1699997
+archimedes|book|Eureka Man: The Life and Legacy of Archimedes|Alan W. Hirshfeld|B:20746475
+archimedes|text|Reading Between the Lines|Smithsonian Magazine|https://www.smithsonianmag.com/science-nature/reading-between-the-lines-148131057/
+aryabhata|video|History of Indian Mathematics, part 1|BBC, on YouTube|Y:pElvQdcaGXE
+zero|video|History of Indian Mathematics, part 2|BBC, on YouTube|Y:DeJbR_FdvFM
+microbes|book|Microbe Hunters|Paul de Kruif|B:59795874
+microbes|book|All in a Drop (for children)|Lori Alexander|B:36085919
+microbes|video|Seeing the Invisible: van Leeuwenhoek's First Glimpses of the Microbial World|YouTube|Y:nUjz5wJrkjo
+mendel|book|The Monk in the Garden|Robin Marantz Henig|B:529005
+mendel|video|Mendel: From the Garden to the Genome|YouTube|Y:6OPJnO9W_rQ
+x-rays|video|The Discovery of X-Rays|YouTube|Y:5AyqdV_zeYY
+heart|book|Every Second Counts: The Race to Transplant the First Human Heart|Donald McRae|B:112096
+heart|book|Heartbreaker: Christiaan Barnard and the First Heart Transplant|James-Brent Styan|B:36963385
+heart|video|The First Human Heart Transplant|YouTube|Y:YokmptAB6UE
+lucy|book|Lucy: The Beginnings of Humankind|Donald C. Johanson|B:189311
+dolly|book|After Dolly|Ian Wilmut|B:1086298
+dolly|book|Clone: The Road to Dolly and the Path Ahead|Gina Kolata|B:71217
+dolly|video|The Cloning of Dolly the Sheep|YouTube|Y:XZqv49MLHNs
+teotihuacan|video|Teotihuacan: The First Metropolis in the Americas|Slice History, on YouTube|Y:Dok_wYrKbzg
+dome-of-the-rock|book|The Dome of the Rock|Oleg Grabar|B:645459
+dome-of-the-rock|book|The Shape of the Holy: Early Islamic Jerusalem|Oleg Grabar|B:989157
+dome-of-the-rock|video|Dome of the Rock|YouTube|Y:LbNdj2Qufv0
+cordoba|book|The Ornament of the World|María Rosa Menocal|B:292846
+cordoba|video|The Mosque-Cathedral of Córdoba|YouTube|Y:pd93bby3o5A
+granada-1492|book|The Ornament of the World|María Rosa Menocal|B:292846
+borobudur|book|Borobudur: Golden Tales of the Buddhas|John N. Miksic|B:1091678
+borobudur|text|Borobudur|World History Encyclopedia|https://www.worldhistory.org/Borobudur/
+lalibela|book|Lalibela: Christian Art of Ethiopia|Jacques Mercier|B:14565488
+lalibela|video|Rock-Hewn Churches, Lalibela|YouTube|Y:JTpvaw6ywbE
+great-zimbabwe|video|Lost Kingdoms of Africa: Great Zimbabwe|BBC, on YouTube|Y:Ronz49AL8x8
+golden-spike|book|Nothing Like It in the World|Stephen E. Ambrose|B:49255
+golden-spike|video|How the Transcontinental Railroad United America|YouTube|Y:xbg4QMZ1Hj4
+liberty|book|Liberty's Torch: The Great Adventure to Build the Statue of Liberty|Elizabeth Mitchell|B:18722799
+sydney-opera|book|The House|Helen Pitt|B:41130971
+sydney-opera|video|Sydney Opera House by Jørn Utzon|YouTube|Y:lL4k2zgdhTY
+burj-khalifa|video|Burj Khalifa: Building the World's Tallest Skyscraper|YouTube|Y:rv_gnu9hUDA
+democracy|video|Athens: The Truth About Democracy|Bettany Hughes, on YouTube|Y:qPnUK176AR0
+milan|video|Constantine the Great: The Rebirth of the Roman Empire|YouTube|Y:Y_e2Jx2MG58
+rome-476|book|The Decline and Fall of the Roman Empire|Edward Gibbon|B:19400
+constantinople-founded|book|The Rise of Constantinople|Charles River Editors|B:42383274
+constantinople-founded|video|Constantine the Great: The Rebirth of the Roman Empire|YouTube|Y:Y_e2Jx2MG58
+suffrage|book|Women's Suffrage in New Zealand|Patricia Grimshaw|B:15516541
+suffrage|book|Kate Sheppard, a Biography|Judith Devaliant|B:4589847
+suffrage|video|Women Win the Vote, New Zealand 1893|YouTube|Y:gJ7oNt8a70k
+human-rights|book|A World Made New|Mary Ann Glendon|B:86019
+human-rights|book|The Autobiography of Eleanor Roosevelt|Eleanor Roosevelt|B:78510
+ghana|book|Ghana: The Autobiography of Kwame Nkrumah|Kwame Nkrumah|B:1156023
+nefertiti|book|Nefertiti's Face: The Creation of an Icon|Joyce A. Tyldesley|B:36738622
+nefertiti|video|The Mystery of Nefertiti's Bust|YouTube|Y:57YijZjZmsw
+akhenaten|book|Nefertiti, Queen and Pharaoh of Egypt|Aidan Dodson|B:53139071
+akhenaten|book|The Royal Women of Amarna|Dorothea Arnold|B:1171669
+greek-theatre|book|The Persians and Other Plays|Aeschylus|B:7814209
+shahnameh|book|Shahnameh: The Persian Book of Kings|Abolqasem Ferdowsi|B:157985
+shahnameh|text|Shahnameh|World History Encyclopedia|https://www.worldhistory.org/shahnameh/
+genji|book|The Tale of Genji|Murasaki Shikibu|B:7042
+genji|text|Tale of Genji|World History Encyclopedia|https://www.worldhistory.org/Tale_of_Genji/
+night-watch|video|The Night Watch and the Man Who Painted It|YouTube|Y:SRmqv1F7_Jg
+night-watch|video|Operation Night Watch|YouTube|Y:16MAmiDDJkg
+beethoven|book|The Ninth: Beethoven and the World in 1824|Harvey Sachs|B:7324333
+beethoven|video|Beethoven's Ninth: Symphony for the World|YouTube|Y:il4N9v92T50
+hokusai|book|Hokusai: He Saw the World in a Wave|Susie Hodge|B:57089069
+hokusai|video|Hokusai's "Great Wave"|YouTube|Y:dbPHPfVw6zQ
+guernica|book|Picasso's War|Russell Martin|B:282786
+guernica|book|The Genesis of a Painting: Picasso's Guernica|Rudolf Arnheim|B:287103
+guernica|video|The Power of Art: Picasso|YouTube|Y:tI4OABAP4Is
+world-cup|book|The Official History of the FIFA World Cup|FIFA World Football Museum|B:36210697
+world-cup|video|The First FIFA World Cup|YouTube|Y:-oZjbpXwG-I
+modern-olympics|book|Olympics in Athens 1896|Michael Llewellyn Smith|B:2760457
+modern-olympics|book|The Games: A Global History of the Olympics|David Goldblatt|B:35187177
+modern-olympics|video|The First Olympics, Athens 1896|YouTube|Y:amyexW1s-Xs
+thera|book|Santorini: Volcano, Natural History, Mythology|Walter L. Friedrich|B:10110098
+thera|text|Thera|World History Encyclopedia|https://www.worldhistory.org/thera/
+bronze-collapse|book|1177 B.C.: The Year Civilization Collapsed|Eric H. Cline|B:58133600
+bronze-collapse|text|Bronze Age Collapse|World History Encyclopedia|https://www.worldhistory.org/Bronze_Age_Collapse/
+justinian-plague|book|Justinian's Flea|William Rosen|B:469493
+justinian-plague|video|How the Plague of Justinian Shaped History|YouTube|Y:M65XAVtY1UE
+shaanxi|video|The Shaanxi Earthquake of 1556|YouTube|Y:F36_sDkGDpo
+lisbon|book|The Last Day|Nicholas Shrady|B:2372450
+lisbon|book|Wrath of God: The Great Lisbon Earthquake of 1755|Edward Paice|B:7722663
+lisbon|video|1755: The Lisbon Earthquake|YouTube|Y:ebcBepkxV4w
+tambora|book|Tambora: The Eruption That Changed the World|Gillen D'Arcy Wood|B:18607842
+tambora|book|The Year Without Summer|William K. Klingaman|B:15793085
+tambora|video|The Volcano That Caused a Year Without Summer|YouTube|Y:rX76GJEdI2Q
+san-francisco|book|The Longest Minute|Matthew J. Davenport|B:60784534
+san-francisco|video|San Francisco Earthquake and Fire: April 18, 1906|YouTube|Y:uOV4QSgh90c
+china-flood|book|The Nature of Disaster in China: The 1931 Yangzi River Flood|Chris Courtney|B:35863841
+bhopal|book|Five Past Midnight in Bhopal|Dominique Lapierre|B:183715
+fukushima|book|Fukushima: The Story of a Nuclear Disaster|David Lochbaum|B:17290891
+fukushima|book|On the Brink: The Inside Story of Fukushima Daiichi|Ryusho Kadota|B:23506005
+fukushima|video|Japan's Killer Quake|PBS NOVA, on YouTube|Y:WTmOYvQxrkg
+covid|book|COVID-19: A History|Jacalyn Duffin|B:60697463
+kahramanmaras|video|Turkey-Syria Earthquakes: A Disaster through Interdisciplinary Lenses|Geo-Congress 2023, on YouTube|Y:uI0wcnSz2i0
+mohenjo-daro|video|Mohenjodaro and the Indus Valley Civilisation|YouTube|Y:6Sbzn9OHO0s
+first-temple|video|The Babylonian Conquest and the Destruction of the First Temple|YouTube|Y:EYkcqpU85pE
+ashoka|book|Ashoka: The Search for India's Lost Emperor|Charles Allen|B:13220954
+wheel|book|The Horse, the Wheel, and Language|David W. Anthony|B:1831667
+iron|text|Timeline: Iron Age|World History Encyclopedia|https://www.worldhistory.org/timeline/Iron_Age/
+aqueduct|video|How Did Roman Aqueducts Work?|YouTube|Y:xGM1rsnbpE4
+petra|video|Petra and the Lost Kingdom of the Nabataeans|YouTube|Y:kcpb4w-VXtM
+al-qarawiyyin|text|Fatima al-Fihri and Al-Qarawiyyin University|World History Encyclopedia|https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/
+windmill|video|See the 1,000-Year-Old Windmills Still in Use Today|YouTube|Y:3qqifEdqf5g
+great-schism|video|History of Christianity 24: The East-West Schism|YouTube|Y:OSQvEvO9PR0
+crusade-call|book|The First Crusade: A New History|Thomas Asbridge|B:64536
+crusade-call|text|Council of Clermont|World History Encyclopedia|https://www.worldhistory.org/Council_of_Clermont/
+compass|book|The Riddle of the Compass|Amir D. Aczel|B:287802
+compass|book|Compass: A Story of Exploration and Innovation|Alan Gurney|B:1438730
+al-idrisi|text|Tabula Rogeriana|World History Encyclopedia|https://www.worldhistory.org/image/14129/tabula-rogeriana/
+al-idrisi|text|From Ptolemy to GPS, the Brief History of Maps|Smithsonian Magazine|https://www.smithsonianmag.com/innovation/brief-history-maps-180963685/
+ulugh-beg|video|Ulugh Beg: The Astronomer King of Samarkand|YouTube|Y:LGqR6dLzUU0
+timbuktu|text|The Race to Save Mali's Priceless Artifacts|Smithsonian Magazine|https://smithsonianmag.com/history/Race-Save-Mali-Artifacts-180947965/?all=
+timbuktu|video|The Lost Libraries of Timbuktu|BBC, on YouTube|Y:mWwTUvf1Qd0
+calendar|book|The Calendar|David Ewing Duncan|B:1346931
+jamestown|book|Love and Hate in Jamestown|David A. Price|B:264524
+jamestown|book|Before and After Jamestown: Virginia's Powhatans|Helen C. Rountree|B:4427112
+jamestown|video|1607: A Nation Takes Root|Jamestown museum film, on YouTube|Y:rnaLW7a559s
+potala|book|The Lhasa Atlas|Knud Larsen|B:1493811
+potala|video|Historic Ensemble of the Potala Palace, Lhasa|YouTube|Y:6c-EQHl1X9c
+westphalia|book|The Thirty Years War: A Documentary History|Tryntje Helfferich|B:6762349
+westphalia|video|The Peace of Westphalia: The Setting|YouTube|Y:jQt0IMWZL3w
+versailles|book|Versailles: A Biography of a Palace|Tony Spawforth|B:3752185
+versailles|video|The Real Versailles|BBC, on YouTube|Y:Y23pGlc6zBc
+bill-of-rights|book|The Glorious Revolution|Edward Vallance|B:1216122
+bill-of-rights|video|The Glorious Revolution and the Bill of Rights|YouTube|Y:LyQipaToaUQ
+cotton-mill|book|Who Stole the Secret to the Industrial Revolution?|Glynis Cooper|B:61816969
+cotton-mill|video|Meet the Mill Workers: Life at Cromford Mills|YouTube|Y:P1tSdedwmeE
+bolivar|book|Bolívar: American Liberator|Marie Arana|B:15802011
+ether|book|Ether Day|Julie M. Fenster|B:226245
+gold-rush|book|The Age of Gold|H.W. Brands|B:398884
+gold-rush|text|When a Carpenter in California Found a Nugget of Gold|Smithsonian Magazine|https://www.smithsonianmag.com/history/when-carpenter-california-found-nugget-gold-started-rush-toward-nothing-less-modern-world-180989283/
+red-cross|book|A Memory of Solferino|Henry Dunant|B:2534688
+dynamite|book|Alfred Nobel: A Biography|Kenne Fant|B:177106
+dynamite|book|A Most Damnable Invention|Stephen R. Bown|B:855156
+dynamite|video|Alfred Nobel: Founder of the Nobel Prizes|YouTube|Y:H39eoW-u4kM
+pasteur|book|Rabid: A Cultural History of the World's Most Diabolical Virus|Bill Wasik|B:15813506
+pasteur|video|Louis Pasteur's Rabies Vaccine|YouTube|Y:RuZ97vCFcbU
+brazil-abolition|book|Children of God's Fire: A Documentary History of Black Slavery in Brazil|Robert Edgar Conrad|B:98059
+brazil-abolition|book|The Abolition of Slavery and the Aftermath of Emancipation in Brazil|Rebecca J. Scott|B:838040
+cinema|video|The Lumière Brothers' First 10 Short Films (1895)|YouTube|Y:KTeQ5V8Sb1E
+aconcagua|book|Aconcagua and the Southern Andes (a climbing guide)|Jim Ryan|B:45274529
+mexican-revolution|book|Villa and Zapata: A History of the Mexican Revolution|Frank McLynn|B:59519
+mexican-revolution|book|The Mexican Revolution, 1910-1940|Michael J. Gonzales|B:458004
+xinhai|video|The Chinese Revolution of 1911|YouTube|Y:sPFy7OKvNE8
+fertiliser|book|The Alchemy of Air|Thomas Hager|B:3269091
+fertiliser|book|Enriching the Earth|Vaclav Smil|B:632904
+insulin|book|The Discovery of Insulin|Michael Bliss|B:1290513
+insulin|book|Breakthrough: Elizabeth Hughes and the Discovery of Insulin|Thea Cooper|B:7914228
+insulin|video|Glory Enough for All (film, 1988), part 1|YouTube|Y:hSEehz0DoOs
+empire-state|book|The Empire State Building: The Making of a Landmark|John Tauranac|B:125262
+empire-state|book|Men at Work|Glenn Kurtz|B:242208603
+empire-state|text|When the Empire State Building Was Just an Architect's Sketch|Smithsonian Magazine|https://www.smithsonianmag.com/us-history/empire-state-building-1929-31-180957195/
+united-nations|book|Act of Creation: The Founding of the United Nations|Stephen C. Schlesinger|B:244527
+united-nations|book|FDR and the Creation of the U.N.|Townsend Hoopes|B:229645
+israel|book|1948: The First Arab-Israeli War|Benny Morris|B:2320562
+israel|book|The Hundred Years' War on Palestine|Rashid Khalidi|B:41812831
+bandung|book|The Color Curtain: A Report on the Bandung Conference|Richard Wright|B:377905
+bandung|book|Indonesian Notebook|Brian Russell Roberts|B:31114701
+rome-treaty|video|The European Economic Community, 1957|YouTube|Y:DKduyRROz-s
+pill|book|The Birth of the Pill|Jonathan Eig|B:20663691
+aswan|book|Empress of the Nile|Lynne Olson|B:61239984
+aswan|video|The World Saves Abu Simbel (1972)|UNESCO Archives, on YouTube|Y:OhtMtoex2uA
+mobile-phone|book|Cutting the Cord|Martin Cooper|B:55711351
+mobile-phone|text|The Cellphone Celebrates 50 Years|Smithsonian Magazine|https://www.smithsonianmag.com/innovation/from-the-brick-to-the-iphone-the-cellphone-celebrates-50-years-180981910/
+channel-tunnel|book|The Chunnel|Drew Fetherston|B:386092
+channel-tunnel|book|The Tunnel: The Story of the Channel Tunnel 1802-1994|Donald Hunt|B:8097806
+channel-tunnel|video|How Britain and France Built the Channel Tunnel|YouTube|Y:as6hHAaTb-Y
+arab-spring|book|The Battle for the Arab Spring|Lin Noueihed|B:13435602
+arab-spring|book|Voices of the Arab Spring|Asaad Al-Saleh|B:22329458
+chatgpt|video|The 35 Year History of ChatGPT|YouTube|Y:OFS90-FX6pg

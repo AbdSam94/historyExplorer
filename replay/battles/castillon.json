@@ -1,0 +1,1995 @@
+{
+ "id": "castillon",
+ "title": "Castillon, 1453",
+ "summary": "French cannon in a fortified camp cut down an English attack.",
+ "date": "17 July 1453",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Castillon-la-Bataille, east of Bordeaux, France",
+  "text": "A flat plain between the Dordogne and low hills, with a small stream behind the camp.",
+  "note": "Where exactly the camp lay is still argued about. The replay shows it north of the river, by the stream.",
+  "at": [
+   44.857,
+   -0.02
+  ],
+  "label": "Castillon",
+  "views": [
+   [
+    "Region",
+    44.857,
+    -0.02,
+    2.4
+   ],
+   [
+    "Battlefield",
+    44.857,
+    -0.02,
+    91.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/castillon-region.jpg",
+    "x": 0.490203857421875,
+    "y": 0.350250244140625,
+    "w": 0.019439697265625,
+    "h": 0.01959228515625
+   },
+   {
+    "file": "maps/castillon-field.jpg",
+    "x": 0.4997706413269043,
+    "y": 0.3601572513580322,
+    "w": 0.000347137451171875,
+    "h": 0.0002570152282714844
+   }
+  ],
+  "places": [
+   [
+    "Bordeaux",
+    44.838,
+    -0.579,
+    "city",
+    1,
+    "English for 300 years"
+   ],
+   [
+    "Libourne",
+    44.913,
+    -0.243,
+    "city",
+    1,
+    "Where Talbot rested for a few hours"
+   ],
+   [
+    "Paris",
+    48.857,
+    2.352,
+    "city",
+    1,
+    ""
+   ]
+  ]
+ },
+ "terrain": "battles/castillon-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 0.6,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.6 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 215.0
+ },
+ "figure": {
+  "men": 4,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "France",
+   "short": "France",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Jean Bureau",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "England",
+   "short": "England",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "John Talbot",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "7,000 to 10,000",
+    "5,000 to 10,000"
+   ],
+   [
+    "Losses",
+    "About 100",
+    "About 4,000"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 7,000."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 114
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "05:30",
+   "end": "06:30",
+   "play": 28,
+   "title": "17 July 1453: a bad start for the archers",
+   "text": "The French besiege Castillon to win back the south-west. Old John Talbot rides through the night with 1,300 horsemen, surprises the archers in the priory and drives them out.",
+   "sure": [
+    [
+     "attested",
+     "The night ride and the fight at the priory."
+    ]
+   ],
+   "camera": {
+    "r": -12,
+    "f": -619,
+    "dist": 1145,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:30",
+   "end": "07:30",
+   "play": 52,
+   "title": "A cloud of dust",
+   "text": "Then somebody reports that the French are leaving, because dust rises behind the camp. It is only servants with the horses. Talbot does not wait for the rest of his army.",
+   "sure": [
+    [
+     "attested",
+     "The dust that was taken for a retreat."
+    ]
+   ],
+   "camera": {
+    "r": 2685,
+    "f": 1382,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "08:15",
+   "play": 41,
+   "title": "Three hundred guns",
+   "text": "He attacks the camp on foot. Jean Bureau, the king's master of artillery, has up to 300 guns behind the wall. One shot goes through several men.",
+   "sure": [
+    [
+     "attested",
+     "The attack on the camp and its guns."
+    ],
+    [
+     "disputed",
+     "The number of guns and their size."
+    ]
+   ],
+   "camera": {
+    "r": 7,
+    "f": -504,
+    "dist": 934,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "08:15",
+   "end": "09:15",
+   "play": 23,
+   "title": "More men, more guns",
+   "text": "The rest of the English come up in groups and run into the same fire. For more than an hour they try to climb the wall.",
+   "sure": [
+    [
+     "attested",
+     "The attack in groups, for more than an hour."
+    ]
+   ],
+   "camera": {
+    "r": 127,
+    "f": -187,
+    "dist": 1096,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "09:15",
+   "end": "10:00",
+   "play": 32,
+   "title": "The Bretons",
+   "text": "A thousand Breton horsemen charge the English from the side. Talbot's horse is hit and falls on him, and an archer kills him with an axe. His son dies beside him.",
+   "sure": [
+    [
+     "attested",
+     "The Breton attack and the deaths of Talbot and his son."
+    ],
+    [
+     "disputed",
+     "The details of Talbot's death."
+    ]
+   ],
+   "camera": {
+    "r": 127,
+    "f": -187,
+    "dist": 1096,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "10:45",
+   "play": 41,
+   "title": "The end of a long war",
+   "text": "The English run for the river. In October Bordeaux gives up. After 116 years the Hundred Years' War is over, and guns have decided its last battle.",
+   "sure": [
+    [
+     "attested",
+     "The rout, and about 4,000 English killed or captured."
+    ]
+   ],
+   "camera": {
+    "r": 277,
+    "f": 532,
+    "dist": 1037,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "f_b",
+   "side": "a",
+   "kind": "gun",
+   "label": "Jean Bureau's guns",
+   "men": 300,
+   "led": "Jean Bureau",
+   "about": "From big cannon to guns held by one man.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "bombard",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:32",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:17",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:15",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:15",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:00",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:45",
+     -35.0,
+     -409.0,
+     0.0,
+     1300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men behind the wall",
+   "men": 4200,
+   "led": "Jean Bureau",
+   "about": "Archers, crossbowmen and gunners.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crossbow",
+     1.0
+    ],
+    [
+     "arquebusier",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:32",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:17",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:42",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:15",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     0.9963,
+     0.25
+    ],
+    [
+     "09:15",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "10:00",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "10:09",
+     18.0,
+     -530.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ],
+    [
+     "10:45",
+     109.0,
+     303.0,
+     0.0,
+     1200.0,
+     110.0,
+     0,
+     0,
+     0.9926,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "f_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men-at-arms",
+   "men": 1700,
+   "led": "Jean Bureau",
+   "about": "Under Jacques de Chabannes and Jean de Bueil.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:17",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:42",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     -48.0,
+     -848.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     -48.0,
+     -848.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -48.0,
+     -848.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     -48.0,
+     -848.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     276.0,
+     -395.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     276.0,
+     -395.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:15",
+     276.0,
+     -395.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.989,
+     0.25
+    ],
+    [
+     "10:00",
+     276.0,
+     -395.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "10:04",
+     276.0,
+     -395.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "10:45",
+     379.0,
+     605.0,
+     0.0,
+     700.0,
+     90.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "f_a",
+   "side": "a",
+   "kind": "foot",
+   "label": "Archers in the priory",
+   "men": 800,
+   "led": "Jean Bureau",
+   "about": "The first to be attacked.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:27",
+     "06:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     1936.0,
+     790.0,
+     60.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:48",
+     1936.0,
+     790.0,
+     60.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     1073.0,
+     73.0,
+     30.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.85
+    ],
+    [
+     "06:33",
+     1073.0,
+     73.0,
+     30.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.85
+    ],
+    [
+     "07:18",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ],
+    [
+     "07:30",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ],
+    [
+     "08:15",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ],
+    [
+     "09:15",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ],
+    [
+     "10:00",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ],
+    [
+     "10:45",
+     469.0,
+     -441.0,
+     0.0,
+     240.0,
+     80.0,
+     0,
+     0,
+     0.9632,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Breton cavalry",
+   "men": 1000,
+   "led": "Jean Bureau",
+   "about": "They waited in the hills to the north.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:44",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:34",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     1271.0,
+     -2504.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     1271.0,
+     -2504.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1271.0,
+     -2504.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:15",
+     1271.0,
+     -2504.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     1271.0,
+     -2504.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:03",
+     2030.0,
+     -1294.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     2030.0,
+     -1294.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:46",
+     1505.0,
+     602.0,
+     300.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.9956,
+     0.25
+    ],
+    [
+     "10:00",
+     1505.0,
+     602.0,
+     300.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "10:02",
+     1505.0,
+     602.0,
+     300.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "10:36",
+     488.0,
+     908.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "10:45",
+     488.0,
+     908.0,
+     0.0,
+     360.0,
+     100.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "e_t",
+   "side": "b",
+   "kind": "horse",
+   "label": "John Talbot",
+   "men": 1300,
+   "led": "John Talbot",
+   "about": "Earl of Shrewsbury, nearly 70. He fought without armour, because he had promised the French king never to wear it against him.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-rider",
+     1.0
+    ],
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:04",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:17",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     3654.0,
+     1201.0,
+     300.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     2172.0,
+     910.0,
+     290.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.9919,
+     0.25
+    ],
+    [
+     "06:30",
+     2172.0,
+     910.0,
+     290.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "06:33",
+     2172.0,
+     910.0,
+     290.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "07:18",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "07:30",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "07:32",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "08:06",
+     291.0,
+     158.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.9136,
+     0.25
+    ],
+    [
+     "08:15",
+     291.0,
+     158.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.775,
+     0.25
+    ],
+    [
+     "09:15",
+     291.0,
+     158.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.595,
+     0.25
+    ],
+    [
+     "10:00",
+     291.0,
+     158.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.2799,
+     0.25
+    ],
+    [
+     "10:02",
+     291.0,
+     158.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.2799,
+     0.25
+    ],
+    [
+     "10:16",
+     291.0,
+     158.0,
+     0.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.2799,
+     0.85
+    ],
+    [
+     "10:36",
+     221.0,
+     1060.0,
+     0.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.2691,
+     0.85
+    ],
+    [
+     "10:45",
+     221.0,
+     1060.0,
+     0.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     0.2079,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_l",
+   "side": "b",
+   "kind": "foot",
+   "label": "Viscount Lisle and the English foot",
+   "men": 3000,
+   "led": "John Talbot",
+   "about": "Talbot's son had landed with them in spring.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "longbow",
+     1.0
+    ],
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:00",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     5139.0,
+     1833.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:33",
+     5139.0,
+     1833.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:18",
+     4280.0,
+     1684.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     4280.0,
+     1684.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     4280.0,
+     1684.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     2153.0,
+     1281.0,
+     250.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     2153.0,
+     1281.0,
+     250.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     2153.0,
+     1281.0,
+     250.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     627.0,
+     710.0,
+     200.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     627.0,
+     710.0,
+     200.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     627.0,
+     710.0,
+     200.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:03",
+     87.0,
+     219.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.919,
+     0.25
+    ],
+    [
+     "09:15",
+     87.0,
+     219.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.73,
+     0.25
+    ],
+    [
+     "10:00",
+     87.0,
+     219.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.505,
+     0.25
+    ],
+    [
+     "10:02",
+     87.0,
+     219.0,
+     180.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.505,
+     0.25
+    ],
+    [
+     "10:19",
+     87.0,
+     219.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.505,
+     0.85
+    ],
+    [
+     "10:36",
+     -155.0,
+     909.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.4915,
+     0.85
+    ],
+    [
+     "10:45",
+     -155.0,
+     909.0,
+     0.0,
+     560.0,
+     100.0,
+     0,
+     0,
+     0.4149,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Gascons",
+   "men": 2700,
+   "led": "John Talbot",
+   "about": "People of the south-west who preferred the king of England.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "swordsman",
+     1.0
+    ],
+    [
+     "crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:00",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     5075.0,
+     1924.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     5075.0,
+     1924.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     5075.0,
+     1924.0,
+     290.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     3281.0,
+     1505.0,
+     260.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     3281.0,
+     1505.0,
+     260.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     3281.0,
+     1505.0,
+     260.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     1617.0,
+     1359.0,
+     220.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     1617.0,
+     1359.0,
+     220.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     1617.0,
+     1359.0,
+     220.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:03",
+     842.0,
+     861.0,
+     190.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.9595,
+     0.25
+    ],
+    [
+     "09:15",
+     842.0,
+     861.0,
+     190.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.865,
+     0.25
+    ],
+    [
+     "10:00",
+     842.0,
+     861.0,
+     190.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.658,
+     0.25
+    ],
+    [
+     "10:02",
+     842.0,
+     861.0,
+     190.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.658,
+     0.25
+    ],
+    [
+     "10:15",
+     842.0,
+     861.0,
+     0.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.658,
+     0.85
+    ],
+    [
+     "10:36",
+     1406.0,
+     1890.0,
+     0.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.6418,
+     0.85
+    ],
+    [
+     "10:45",
+     1406.0,
+     1890.0,
+     0.0,
+     460.0,
+     110.0,
+     0,
+     0,
+     0.55,
+     0.85
+    ]
+   ],
+   "from": "06:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Castillon",
+   "kind": "town",
+   "r": 2053.0,
+   "f": 2342.0,
+   "note": "Held by a small English garrison."
+  },
+  {
+   "name": "French camp",
+   "kind": "camp",
+   "r": -57.0,
+   "f": -606.0,
+   "note": "A wall of earth and tree trunks with a ditch, about 600 m long."
+  },
+  {
+   "name": "The priory",
+   "kind": "hill",
+   "r": 2043.0,
+   "f": 752.0,
+   "note": "French archers slept here."
+  },
+  {
+   "name": "Camp wall",
+   "kind": "wall",
+   "height": 5,
+   "line": [
+    [
+     1072.0,
+     -41.0
+    ],
+    [
+     537.0,
+     150.0
+    ],
+    [
+     159.0,
+     -228.0
+    ],
+    [
+     -376.0,
+     -150.0
+    ],
+    [
+     -701.0,
+     -604.0
+    ],
+    [
+     -972.0,
+     -1133.0
+    ]
+   ],
+   "r": 1072.0,
+   "f": -41.0,
+   "note": "Built in a zigzag, so that the guns could shoot along it."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Castillon, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Castillon"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Dordogne",
+  "note": "Drawn along today's course. Its old course is approximate.",
+  "width": 170,
+  "line": [
+   [
+    2850,
+    5403
+   ],
+   [
+    2736,
+    5145
+   ],
+   [
+    2655,
+    4875
+   ],
+   [
+    2601,
+    4596
+   ],
+   [
+    2552,
+    4314
+   ],
+   [
+    2483,
+    4040
+   ],
+   [
+    2382,
+    3777
+   ],
+   [
+    2284,
+    3525
+   ],
+   [
+    2164,
+    3247
+   ],
+   [
+    2055,
+    2965
+   ],
+   [
+    1932,
+    2689
+   ],
+   [
+    1781,
+    2426
+   ],
+   [
+    1660,
+    2215
+   ],
+   [
+    1391,
+    2048
+   ],
+   [
+    1141,
+    1856
+   ],
+   [
+    897,
+    1655
+   ],
+   [
+    642,
+    1468
+   ],
+   [
+    394,
+    1314
+   ],
+   [
+    115,
+    1225
+   ],
+   [
+    -153,
+    1111
+   ],
+   [
+    -413,
+    976
+   ],
+   [
+    -674,
+    845
+   ],
+   [
+    -948,
+    744
+   ],
+   [
+    -1217,
+    667
+   ],
+   [
+    -1512,
+    608
+   ],
+   [
+    -1799,
+    522
+   ],
+   [
+    -2081,
+    420
+   ],
+   [
+    -2366,
+    326
+   ],
+   [
+    -2660,
+    262
+   ],
+   [
+    -3000,
+    188
+   ],
+   [
+    -3238,
+    74
+   ],
+   [
+    -3459,
+    -73
+   ],
+   [
+    -3670,
+    -234
+   ],
+   [
+    -3928,
+    -425
+   ],
+   [
+    -4128,
+    -687
+   ],
+   [
+    -4333,
+    -944
+   ],
+   [
+    -4536,
+    -1203
+   ],
+   [
+    -4727,
+    -1472
+   ],
+   [
+    -4920,
+    -1739
+   ],
+   [
+    -5112,
+    -1969
+   ],
+   [
+    -5322,
+    -2185
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "05:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear July weather is assumed. The dust behind the camp is recorded."
+  }
+ ],
+ "month": 7
+}

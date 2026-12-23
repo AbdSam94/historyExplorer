@@ -4,7 +4,7 @@ scale 0.6
 exag 1
 lake 6
 cover fields
-dead 658 1400
+dead 658 1030
 level outline
 where The Plains of Abraham, Québec, Canada :: A grassy plateau outside the city walls. On its southern side cliffs drop 50 m to the St Lawrence river. :: The plateau is a park today. The lines follow modern maps and are approximate.
 city Montréal 45.509 -73.554 The next French stronghold, taken a year later

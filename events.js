@@ -1,8 +1,12 @@
 // Historical events: the layers beside the battles. Content comes from data/events.json, made by tools/build_events.py.
 // An event with a "route" draws it on the map while the event is open; a route point is [lat, lon, name?], and lon may run past 180.
+// "refs" lists what to read and watch, in the same form as a campaign stop: { kind: book, text or video, title, by, url }.
+// "wiki" holds the Wikipedia page by language: { en: address, ar?, tr? }.
 {
 const LAYERS = [['explore', 'Exploration'], ['invent', 'Inventions'], ['science', 'Science'], ['build', 'Landmarks'], ['art', 'Arts'], ['turn', 'Turning points'], ['harm', 'Disasters']];
 const INK = { explore: '#0b6f62', invent: '#9a5200', science: '#6a3fa0', build: '#56651a', art: '#2d5fa8', turn: '#a3246c', harm: '#4a4f55' };
+const KINDS = [['book', 'Books'], ['text', 'Articles'], ['video', 'Videos']];
+const TONGUES = [['en', 'English'], ['ar', 'العربية'], ['tr', 'Türkçe']];
 const merc = (lat, lon) => [(lon + 180) / 360, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2];
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -34,28 +38,34 @@ window.makeEvents = ({ events, map, open, el, btn, yr }) => {
       }
       g.strokeStyle = '#fffffff2'; g.lineWidth = 7; g.stroke(); g.strokeStyle = INK[trip.layer]; g.lineWidth = 3.5; g.stroke(); g.restore();
     }
-    g.font = '500 14px "Alegreya Sans", system-ui, sans-serif'; g.textBaseline = 'middle';
+    g.font = `500 14px ${window.lang?.rtl ? '"IBM Plex Sans Arabic", ' : ''}"Alegreya Sans", system-ui, sans-serif`; g.textBaseline = 'middle';
     for (const s of names) {
       if (s.share > upTo) continue; const [x, y] = v.at(s.p), home = v.at(merc(trip.lat, trip.lon)); if (Math.hypot(x - home[0], y - home[1]) < 12) continue; // the pin already names it
       if (x < v.f.x || x > v.f.x + v.f.w || y < v.f.y || y > v.f.y + v.f.h) continue;
       g.beginPath(); g.arc(x, y, 4.5, 0, 7); g.fillStyle = '#fff'; g.fill(); g.lineWidth = 2.5; g.strokeStyle = INK[trip.layer]; g.stroke();
-      const w = g.measureText(s.name).width, l = [x + 9, x - 9 - w].find(l => l > v.f.x && l + w < v.f.x + v.f.w && !v.hits(l - 2, y - 9, w + 4, 18)); if (l == null) continue;
-      v.taken.push([l - 2, y - 9, w + 4, 18]); g.lineWidth = 4; g.strokeStyle = '#ffffffe6'; g.strokeText(s.name, l, y); g.fillStyle = '#14272e'; g.fillText(s.name, l, y);
+      const name = window.lang?.tr(s.name) ?? s.name, w = g.measureText(name).width, l = [x + 9, x - 9 - w].find(l => l > v.f.x && l + w < v.f.x + v.f.w && !v.hits(l - 2, y - 9, w + 4, 18)); if (l == null) continue;
+      v.taken.push([l - 2, y - 9, w + 4, 18]); g.lineWidth = 4; g.strokeStyle = '#ffffffe6'; g.strokeText(name, l, y); g.fillStyle = '#14272e'; g.fillText(name, l, y);
     }
     g.restore(); if (upTo < 1) map.ask();
   } });
 
+  function references(e) {
+    const wiki = TONGUES.filter(([l]) => e.wiki?.[l]).map(([l, name]) => ({ kind: 'wiki', title: decodeURIComponent(e.wiki[l].split('/wiki/')[1]).replaceAll('_', ' '), by: name, url: e.wiki[l], lang: l }));
+    const all = [...e.refs || [], ...wiki]; if (!all.length) return null;
+    const line = r => { const a = el('a', '', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; if (r.lang) { a.lang = r.lang; a.dir = 'auto'; } return el('li', '', a, el('small', '', r.by)); };
+    return el('div', 'refs', el('h4', '', 'Read and watch'), ...[...KINDS, ['wiki', 'Wikipedia']].map(([kind, name]) => [name, all.filter(r => r.kind === kind)]).filter(([, some]) => some.length)
+      .map(([name, some]) => el('div', '', el('h5', '', name), el('ul', '', ...some.map(line)))));
+  }
   const frame = e => e.route ? map.fit(e.route.map(([lat, lon]) => ({ lat, lon: ((lon + 180) % 360 + 360) % 360 - 180 })), 9) : map.go(e, 6);
   function leave() { if (trip) { trip = null; map.ask(); } }
   // the panel for one event; around: what else to pin
   function show(id, around, view) {
     const e = of[id], kin = events.filter(o => o.layer === e.layer), i = kin.indexOf(e);
-    const src = el('a', '', 'Wikipedia'); src.href = e.source; src.target = '_blank'; src.rel = 'noopener';
     const step = d => { const o = kin[i + d]; return o ? btn('', () => open({ event: o.id }), `${d < 0 ? '‹ ' : ''}${o.name}, ${yr(o.year)}${d > 0 ? ' ›' : ''}`) : null; };
     view.replaceChildren(btn('back', () => open({}), '‹ Back to the list'), el('div', 'sheet',
       el('div', '', el('p', 'kind', el('i', 'n ' + e.kind), LAYERS.find(l => l[0] === e.layer)[1]), el('h2', '', e.name), el('p', 'when', `${e.date}. ${e.place}`)),
-      el('p', 'res', e.who), el('p', '', e.what), el('p', '', e.why), e.note ? el('p', 'fine', e.note) : null,
-      el('p', 'fine', e.checked ? '' : 'The date here is not yet checked against a source. ', 'Read more: ', src, '.'),
+      el('p', 'res', e.who), el('p', '', e.what), el('p', '', e.why), e.note ? el('p', 'fine', e.note) : null, references(e),
+      e.checked ? null : el('p', 'fine', 'The date here is not yet checked against a source.'),
       el('div', 'step', ...[step(-1), step(1)].filter(Boolean))));
     map.setPins([...new Set([e, ...around])]); map.mark(e.key);
     if (trip !== e) { trip = e.route ? e : null; if (trip) { e.curve ||= curve(e.route); since = performance.now(); } } frame(e);

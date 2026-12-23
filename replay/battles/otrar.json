@@ -1,0 +1,2218 @@
+{
+ "id": "otrar",
+ "title": "Siege of Otrar, 1220",
+ "summary": "The sons of Genghis Khan besieged the city whose governor had killed his merchants.",
+ "date": "December 1219 to February 1220",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Otrar, near the Syr Darya in southern Kazakhstan",
+  "text": "A flat plain with a mound about 20 m high, all that is left of the city.",
+  "note": "The mound is certain. The wall around the outer town is drawn roughly.",
+  "at": [
+   42.8525,
+   68.303
+  ],
+  "label": "Siege of Otrar",
+  "views": [
+   [
+    "Region",
+    42.8525,
+    68.303,
+    2.4
+   ],
+   [
+    "Battlefield",
+    42.8525,
+    68.303,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/otrar-region.jpg",
+    "x": 0.67999267578125,
+    "y": 0.358306884765625,
+    "w": 0.019439697265625,
+    "h": 0.018951416015625
+   },
+   {
+    "file": "maps/otrar-field.jpg",
+    "x": 0.689450740814209,
+    "y": 0.3678011894226074,
+    "w": 0.0005593299865722656,
+    "h": 0.0004143714904785156
+   }
+  ],
+  "places": [
+   [
+    "Samarkand",
+    39.655,
+    66.96,
+    "city",
+    1,
+    "The shah's great city, his army waited there"
+   ],
+   [
+    "Bukhara",
+    39.775,
+    64.415,
+    "city",
+    1,
+    "The next goal of Genghis Khan"
+   ],
+   [
+    "Karakorum",
+    47.197,
+    102.824,
+    "city",
+    1,
+    "Later capital of the Mongols, 2,700 km away"
+   ]
+  ]
+ },
+ "terrain": "battles/otrar-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 27,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Chagatai",
+     "",
+     ""
+    ],
+    [
+     "Ogedei",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Khwarazm",
+   "short": "Khwarazm",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Inalchuq",
+     "",
+     ""
+    ],
+    [
+     "Qaracha",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "50,000 to 75,000 at first",
+    "5,000 to 15,000; older books say up to 50,000"
+   ],
+   [
+    "Losses",
+    "Few",
+    "Almost the whole garrison"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 59,020 and 11,500."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 2674,
+   "hills": 11
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 35,
+   "title": "December 1219: the price of a caravan",
+   "text": "Governor Inalchuq had 450 merchants from Mongolia killed as spies and kept their goods. The shah refused to punish him and killed an envoy. Now Genghis Khan stands at the gates of Otrar.",
+   "sure": [
+    [
+     "attested",
+     "The murdered merchants and the insulted envoys."
+    ],
+    [
+     "disputed",
+     "Whether the shah gave the order."
+    ]
+   ],
+   "camera": {
+    "r": -897,
+    "f": 1664,
+    "dist": 2652,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 55,
+   "title": "The army divides",
+   "text": "Genghis Khan does not stay. He sends one army down the river, one into the mountains, and rides with a third towards the desert. His sons Chagatai and Ogedei keep Otrar.",
+   "sure": [
+    [
+     "attested",
+     "The division of the army and the sons' command."
+    ]
+   ],
+   "camera": {
+    "r": -2918,
+    "f": -778,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 16,
+   "title": "A winter at the walls",
+   "text": "The city is well armed, and the shah has sent more men. Week after week the Mongols attack the walls, and week after week they are thrown back.",
+   "sure": [
+    [
+     "attested",
+     "The long resistance."
+    ],
+    [
+     "approximate",
+     "The course of the fighting."
+    ]
+   ],
+   "camera": {
+    "r": 112,
+    "f": 981,
+    "dist": 862,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:30",
+   "play": 35,
+   "title": "February 1220: a gate opens",
+   "text": "General Qaracha loses hope. He leaves through a gate with his men and gives himself up. The brothers despise a man who betrays his master and have him killed. Their riders pour in through the same gate.",
+   "sure": [
+    [
+     "attested",
+     "The desertion of Qaracha."
+    ],
+    [
+     "approximate",
+     "His death and the gate, from the Persian writer Juvayni."
+    ]
+   ],
+   "camera": {
+    "r": 212,
+    "f": 295,
+    "dist": 996,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:30",
+   "play": 20,
+   "title": "The last tower",
+   "text": "Inalchuq holds the citadel with his last men. Juvayni writes that he fought on from a roof when his arrows were gone, throwing bricks that women handed him.",
+   "sure": [
+    [
+     "attested",
+     "The defence of the citadel after the town was lost."
+    ],
+    [
+     "approximate",
+     "The bricks, from Juvayni."
+    ]
+   ],
+   "camera": {
+    "r": 76,
+    "f": 165,
+    "dist": 903,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "15:30",
+   "play": 19,
+   "title": "The end of the governor",
+   "text": "Inalchuq is taken alive and executed. A famous story says that molten silver was poured into his eyes and ears. Otrar is destroyed, and the war that began here goes on to the Caspian Sea.",
+   "sure": [
+    [
+     "attested",
+     "The capture and execution."
+    ],
+    [
+     "disputed",
+     "The molten silver, probably a legend."
+    ]
+   ],
+   "camera": {
+    "r": 132,
+    "f": 728,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "horse",
+   "label": "Genghis Khan and the main army",
+   "men": 30000,
+   "led": "Chagatai, Ogedei",
+   "about": "He soon leaves for Bukhara.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -2693.0,
+     2836.0,
+     140.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -2693.0,
+     2836.0,
+     140.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -1632.0,
+     1724.0,
+     140.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -1632.0,
+     1724.0,
+     140.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -1632.0,
+     1724.0,
+     140.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     -3346.0,
+     -1612.0,
+     220.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "m_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Chagatai",
+   "men": 12000,
+   "led": "Chagatai, Ogedei",
+   "about": "The second son, strict and feared.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-lancer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:25",
+     "12:29",
+     "front"
+    ],
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     163.0,
+     3280.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     163.0,
+     3280.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     163.0,
+     1724.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     163.0,
+     1724.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     163.0,
+     1724.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     163.0,
+     1390.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     163.0,
+     1390.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:06",
+     163.0,
+     1390.0,
+     180.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     163.0,
+     1112.0,
+     180.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9814,
+     0.25
+    ],
+    [
+     "11:00",
+     163.0,
+     1112.0,
+     180.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9379,
+     0.25
+    ],
+    [
+     "11:27",
+     163.0,
+     1112.0,
+     180.0,
+     1000.0,
+     140.0,
+     0,
+     0,
+     0.9379,
+     0.25
+    ],
+    [
+     "12:30",
+     204.0,
+     612.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.929,
+     0.25
+    ],
+    [
+     "12:36",
+     204.0,
+     612.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.929,
+     0.25
+    ],
+    [
+     "14:06",
+     41.0,
+     411.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9237,
+     0.25
+    ],
+    [
+     "14:30",
+     41.0,
+     411.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9112,
+     0.25
+    ],
+    [
+     "14:33",
+     41.0,
+     411.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9112,
+     0.25
+    ],
+    [
+     "15:18",
+     163.0,
+     834.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9112,
+     0.05
+    ],
+    [
+     "15:30",
+     163.0,
+     834.0,
+     180.0,
+     500.0,
+     90.0,
+     0,
+     0,
+     0.9112,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_o",
+   "side": "a",
+   "kind": "horse",
+   "label": "Ogedei",
+   "men": 12000,
+   "led": "Chagatai, Ogedei",
+   "about": "The third son. Nine years later he became Great Khan.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:25",
+     "12:29",
+     "front"
+    ],
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2367.0,
+     834.0,
+     260.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     2367.0,
+     834.0,
+     260.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     1632.0,
+     389.0,
+     265.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1632.0,
+     389.0,
+     265.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     1632.0,
+     389.0,
+     265.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     1306.0,
+     167.0,
+     270.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1306.0,
+     167.0,
+     270.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:06",
+     1306.0,
+     167.0,
+     270.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     1061.0,
+     0.0,
+     270.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.984,
+     0.25
+    ],
+    [
+     "11:00",
+     1061.0,
+     0.0,
+     270.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.9467,
+     0.25
+    ],
+    [
+     "11:27",
+     1061.0,
+     0.0,
+     270.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.9467,
+     0.25
+    ],
+    [
+     "12:30",
+     612.0,
+     0.0,
+     270.0,
+     450.0,
+     140.0,
+     0,
+     0,
+     0.9379,
+     0.25
+    ],
+    [
+     "12:36",
+     612.0,
+     0.0,
+     270.0,
+     450.0,
+     140.0,
+     0,
+     0,
+     0.9379,
+     0.25
+    ],
+    [
+     "14:06",
+     449.0,
+     0.0,
+     270.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9326,
+     0.25
+    ],
+    [
+     "14:30",
+     449.0,
+     0.0,
+     270.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9201,
+     0.25
+    ],
+    [
+     "14:33",
+     449.0,
+     0.0,
+     270.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9201,
+     0.25
+    ],
+    [
+     "15:18",
+     1143.0,
+     56.0,
+     270.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9201,
+     0.05
+    ],
+    [
+     "15:30",
+     1143.0,
+     56.0,
+     270.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9201,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_f",
+   "side": "a",
+   "kind": "foot",
+   "label": "Foot soldiers and engineers",
+   "men": 5000,
+   "led": "Chagatai, Ogedei",
+   "about": "Chinese experts with ladders and machines.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:25",
+     "12:29",
+     "front"
+    ],
+    [
+     "14:01",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -898.0,
+     2613.0,
+     160.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -898.0,
+     2613.0,
+     160.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -775.0,
+     1446.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -775.0,
+     1446.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -775.0,
+     1446.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -775.0,
+     1112.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -775.0,
+     1112.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:06",
+     -775.0,
+     1112.0,
+     150.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     -775.0,
+     723.0,
+     140.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9601,
+     0.25
+    ],
+    [
+     "11:00",
+     -775.0,
+     723.0,
+     140.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.8669,
+     0.25
+    ],
+    [
+     "11:36",
+     -775.0,
+     723.0,
+     140.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.8669,
+     0.25
+    ],
+    [
+     "12:30",
+     -326.0,
+     500.0,
+     140.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8491,
+     0.25
+    ],
+    [
+     "12:36",
+     -326.0,
+     500.0,
+     140.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8491,
+     0.25
+    ],
+    [
+     "14:06",
+     -367.0,
+     222.0,
+     110.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.8358,
+     0.25
+    ],
+    [
+     "14:30",
+     -367.0,
+     222.0,
+     110.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.8047,
+     0.25
+    ],
+    [
+     "15:30",
+     -367.0,
+     222.0,
+     110.0,
+     350.0,
+     90.0,
+     0,
+     0,
+     0.8047,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Stone throwers",
+   "men": 20,
+   "led": "Chagatai, Ogedei",
+   "about": "The number is a guess.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -408.0,
+     2836.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -408.0,
+     2836.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -326.0,
+     1279.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -326.0,
+     1279.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -326.0,
+     1279.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -326.0,
+     1279.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "12:30",
+     -326.0,
+     1279.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:18",
+     -163.0,
+     834.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:30",
+     -163.0,
+     834.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:30",
+     -163.0,
+     834.0,
+     180.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern wall",
+   "men": 2500,
+   "led": "Inalchuq, Qaracha",
+   "about": "Archers from the town.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:35",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     41.0,
+     667.0,
+     0.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     41.0,
+     667.0,
+     0.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     41.0,
+     667.0,
+     0.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     41.0,
+     667.0,
+     0.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8558,
+     0.25
+    ],
+    [
+     "11:04",
+     41.0,
+     667.0,
+     0.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8558,
+     0.25
+    ],
+    [
+     "11:38",
+     41.0,
+     667.0,
+     180.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.8558,
+     0.85
+    ],
+    [
+     "12:12",
+     82.0,
+     222.0,
+     180.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.7405,
+     0.85
+    ],
+    [
+     "12:30",
+     82.0,
+     222.0,
+     180.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.4713,
+     0.85
+    ],
+    [
+     "14:30",
+     82.0,
+     222.0,
+     180.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.2309,
+     0.25
+    ],
+    [
+     "15:30",
+     82.0,
+     222.0,
+     180.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.0675,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_e",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eastern wall",
+   "men": 2000,
+   "led": "Inalchuq, Qaracha",
+   "about": "Soldiers in mail with spears.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:35",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     669.0,
+     111.0,
+     90.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     669.0,
+     111.0,
+     90.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     669.0,
+     111.0,
+     90.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     669.0,
+     111.0,
+     90.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8558,
+     0.25
+    ],
+    [
+     "11:04",
+     669.0,
+     111.0,
+     90.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8558,
+     0.25
+    ],
+    [
+     "11:38",
+     669.0,
+     111.0,
+     270.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.8558,
+     0.85
+    ],
+    [
+     "12:12",
+     245.0,
+     0.0,
+     270.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.726,
+     0.85
+    ],
+    [
+     "12:30",
+     245.0,
+     0.0,
+     270.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.4232,
+     0.85
+    ],
+    [
+     "14:30",
+     245.0,
+     0.0,
+     270.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.1829,
+     0.25
+    ],
+    [
+     "15:30",
+     245.0,
+     0.0,
+     270.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     0.0579,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western wall",
+   "men": 1500,
+   "led": "Inalchuq, Qaracha",
+   "about": "Archers from the town.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:35",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -669.0,
+     56.0,
+     270.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -669.0,
+     56.0,
+     270.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -669.0,
+     56.0,
+     270.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -669.0,
+     56.0,
+     270.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8846,
+     0.25
+    ],
+    [
+     "11:04",
+     -669.0,
+     56.0,
+     270.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     0.8846,
+     0.25
+    ],
+    [
+     "11:38",
+     -669.0,
+     56.0,
+     90.0,
+     250.0,
+     90.0,
+     0,
+     0,
+     0.8846,
+     0.85
+    ],
+    [
+     "12:12",
+     -204.0,
+     56.0,
+     90.0,
+     250.0,
+     90.0,
+     0,
+     0,
+     0.837,
+     0.85
+    ],
+    [
+     "12:30",
+     -204.0,
+     56.0,
+     90.0,
+     250.0,
+     90.0,
+     0,
+     0,
+     0.5674,
+     0.85
+    ],
+    [
+     "14:30",
+     -204.0,
+     56.0,
+     90.0,
+     250.0,
+     90.0,
+     0,
+     0,
+     0.279,
+     0.25
+    ],
+    [
+     "15:30",
+     -204.0,
+     56.0,
+     90.0,
+     250.0,
+     90.0,
+     0,
+     0,
+     0.0675,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_q",
+   "side": "b",
+   "kind": "horse",
+   "label": "Qaracha",
+   "men": 3000,
+   "led": "Inalchuq, Qaracha",
+   "about": "The shah had sent him with new men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -500.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -500.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     0.0,
+     -500.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     0.0,
+     -500.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:32",
+     0.0,
+     -1334.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.9135,
+     0.85
+    ],
+    [
+     "12:30",
+     0.0,
+     -1334.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.4232,
+     0.85
+    ],
+    [
+     "14:30",
+     0.0,
+     -1334.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.4232,
+     0.05
+    ],
+    [
+     "15:30",
+     0.0,
+     -1334.0,
+     180.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     0.4232,
+     0.05
+    ]
+   ],
+   "until": "12:30"
+  },
+  {
+   "id": "k_i",
+   "side": "b",
+   "kind": "foot",
+   "label": "Inalchuq and the citadel",
+   "men": 2500,
+   "led": "Inalchuq, Qaracha",
+   "about": "A relative of the shah's mother, governor of Otrar.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mamluk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:35",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9519,
+     0.05
+    ],
+    [
+     "14:30",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.3751,
+     0.25
+    ],
+    [
+     "15:30",
+     41.0,
+     22.0,
+     0.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.0579,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Outer wall",
+   "kind": "wall",
+   "height": 9,
+   "line": [
+    [
+     -326.0,
+     778.0
+    ],
+    [
+     408.0,
+     723.0
+    ],
+    [
+     775.0,
+     222.0
+    ],
+    [
+     653.0,
+     -500.0
+    ],
+    [
+     0.0,
+     -778.0
+    ],
+    [
+     -612.0,
+     -556.0
+    ],
+    [
+     -775.0,
+     56.0
+    ],
+    [
+     -326.0,
+     778.0
+    ]
+   ],
+   "r": -326.0,
+   "f": 778.0,
+   "note": "Mud brick, with a ditch in front."
+  },
+  {
+   "name": "Citadel",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     -245.0,
+     300.0
+    ],
+    [
+     212.0,
+     300.0
+    ],
+    [
+     343.0,
+     -56.0
+    ],
+    [
+     147.0,
+     -278.0
+    ],
+    [
+     -261.0,
+     -245.0
+    ],
+    [
+     -245.0,
+     300.0
+    ]
+   ],
+   "r": -245.0,
+   "f": 300.0,
+   "note": "On the mound in the middle."
+  },
+  {
+   "name": "Citadel",
+   "kind": "town",
+   "r": 0.0,
+   "f": 22.0,
+   "note": "The seat of the governor."
+  },
+  {
+   "name": "Outer town",
+   "kind": "town",
+   "r": -82.0,
+   "f": 500.0,
+   "note": "Markets, workshops and baths on the road to China."
+  },
+  {
+   "name": "Camp of the brothers",
+   "kind": "camp",
+   "r": -1143.0,
+   "f": 1835.0,
+   "note": "Chagatai and Ogedei. The place is a guess.",
+   "open": true
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Medieval books give the garrison up to 50,000 or more. Modern estimates run from 5,000 to 15,000. About 50,000 to 75,000 Mongols stood here at the start."
+  ],
+  [
+   "approximate",
+   "How long it lasted",
+   "Juvayni writes of five months, plus one for the citadel. The siege probably ran from December 1219 to February 1220."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Mongols",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Khwarazm",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Otrar, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Otrar_Catastrophe"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "snow",
+   "sure": "assumed",
+   "note": "Winter weather is assumed."
+  },
+  {
+   "at": "11:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "13:42",
+   "light": "dusk"
+  },
+  {
+   "at": "14:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 12
+}

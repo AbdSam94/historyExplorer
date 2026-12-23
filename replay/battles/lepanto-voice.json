@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   18.58
+  ],
+  [
+   20.18,
+   11.16
+  ],
+  [
+   32.14,
+   10.77
+  ],
+  [
+   43.71,
+   9.96
+  ],
+  [
+   54.47,
+   10.56
+  ],
+  [
+   65.83,
+   12.2
+  ]
+ ],
+ "lines": [
+  "The seventh of October, fifteen seventy-one. Two fleets meet at sunrise. The Holy League brings more than two hundred ships, from Spain, Venice, Genoa, Malta, and the Pope. Ali Pasha comes out of Lepanto with about two hundred and eighty. Many of the men on board are chained to the oars.",
+  "Six heavy Venetian ships lie ahead of the line. As the Ottomans row past, their guns rip holes in the formation. And the wind, which had helped the Ottomans, turns.",
+  "Close to the shore, the Ottoman wing tries to slip round the Venetians. Barbarigo turns to meet it, and is killed by an arrow. Then the Ottomans are pushed on to the shallows.",
+  "In the centre, the two flagships crash together, and soldiers fight from deck to deck. After about two hours, Ali Pasha is killed, and his ship is taken.",
+  "In the south, Doria drifts away, so as not to be surrounded. Uluç Ali turns into the gap, and strikes the ships of Malta. The reserve hurries up, and stops him.",
+  "Uluç Ali escapes, with part of his wing. Nearly two hundred Ottoman ships are taken, or destroyed, and thousands of rowers are freed. But within a year, the Ottomans build a new fleet."
+ ]
+}

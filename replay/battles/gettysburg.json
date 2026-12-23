@@ -115,6 +115,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 85,818 and 68,560. Men who drop out include the wounded and captured, not only the dead."
  },
+ "clock": "days",
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -139,7 +140,7 @@
   {
    "start": "07:30",
    "end": "09:30",
-   "play": 25,
+   "play": 26,
    "title": "1 July, morning: the first shots",
    "text": "Confederate infantry marches on Gettysburg and meets Union cavalry on the ridges west of town. The Union First Corps hurries up to help, and its commander, General Reynolds, is killed almost at once.",
    "sure": [
@@ -159,7 +160,7 @@
   {
    "start": "09:30",
    "end": "11:10",
-   "play": 40,
+   "play": 51,
    "title": "1 July, afternoon: through the town",
    "text": "Two more Confederate divisions arrive from the north and hit the Union flank. Both Union corps are driven back through the streets to Cemetery Hill. Ewell decides not to attack the hill.",
    "sure": [
@@ -183,7 +184,7 @@
   {
    "start": "11:10",
    "end": "12:50",
-   "play": 40,
+   "play": 51,
    "title": "2 July: the Union left in danger",
    "text": "The Union army now holds the ridge. General Sickles pushes his corps out to the Peach Orchard against orders, and Longstreet's men smash into it. The fighting spreads through the Wheatfield and Devil's Den.",
    "sure": [
@@ -207,7 +208,7 @@
   {
    "start": "12:50",
    "end": "14:10",
-   "play": 32,
+   "play": 33,
    "title": "2 July, evening: holding the ends",
    "text": "Union brigades reach Little Round Top just in time and hold it, the last of them with a bayonet charge. At the other end of the line, New Yorkers in trenches hold most of Culp's Hill into the dark.",
    "sure": [
@@ -281,9 +282,9 @@
     ]
    ],
    "camera": {
-    "r": 1322,
-    "f": 300,
-    "dist": 1000,
+    "r": 1209,
+    "f": -11,
+    "dist": 1250,
     "turn": -35,
     "tilt": 24
    }
@@ -4002,5 +4003,45 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "07:30",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Hot summer weather."
+  },
+  {
+   "at": "12:50",
+   "light": "dusk",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Culp's Hill was fought over into the dark. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "14:10",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Heat and gun smoke."
+  },
+  {
+   "at": "16:40",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "17:10",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "It rained on 4 July."
+  }
+ ],
+ "month": 7
 }

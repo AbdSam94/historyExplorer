@@ -2022,5 +2022,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Haze and dry ground are assumed for the season."
+  }
+ ],
+ "month": 8
 }

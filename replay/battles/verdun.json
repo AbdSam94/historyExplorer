@@ -1,0 +1,2833 @@
+{
+ "id": "verdun",
+ "title": "Verdun, 1916",
+ "summary": "Ten months of shelling and attacks moved the front only a few kilometres.",
+ "date": "21 February to 18 December 1916",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The hills north of Verdun, France",
+  "text": "Wooded ridges on both sides of the River Meuse, with a ring of forts.",
+  "note": "Nine villages were destroyed and never built again. The ground is still full of holes. Ten months are pressed into one replay.",
+  "at": [
+   49.225,
+   5.42
+  ],
+  "label": "Verdun",
+  "views": [
+   [
+    "Region",
+    49.225,
+    5.42,
+    2.4
+   ],
+   [
+    "Battlefield",
+    49.225,
+    5.42,
+    18.3
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/verdun-region.jpg",
+    "x": 0.50531005859375,
+    "y": 0.33154296875,
+    "w": 0.019439697265625,
+    "h": 0.021270751953125
+   },
+   {
+    "file": "maps/verdun-field.jpg",
+    "x": 0.5141124725341797,
+    "y": 0.3417682647705078,
+    "w": 0.0018825531005859375,
+    "h": 0.0013942718505859375
+   }
+  ],
+  "places": [
+   [
+    "Paris",
+    48.857,
+    2.352,
+    "city",
+    1,
+    "The French capital"
+   ],
+   [
+    "Metz",
+    49.119,
+    6.176,
+    "city",
+    1,
+    "A German fortress in 1916"
+   ]
+  ]
+ },
+ "terrain": "battles/verdun-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 3.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 3 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 210.0
+ },
+ "figure": {
+  "men": 450,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "France",
+   "short": "France",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Philippe Pétain",
+     "",
+     ""
+    ],
+    [
+     "Robert Nivelle",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Germany",
+   "short": "Germany",
+   "color": "#4d5a52",
+   "leaders": [
+    [
+     "Erich von Falkenhayn",
+     "",
+     ""
+    ],
+    [
+     "Crown Prince Wilhelm",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 75 divisions",
+    "About 50 divisions"
+   ],
+   [
+    "Losses",
+    "315,000 to 542,000, with about 160,000 killed",
+    "281,000 to 434,000, with about 143,000 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 989,060 and 774,080. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 3500,
+   "hills": 102
+  },
+  "woods": [
+   [
+    [
+     700.0,
+     -1500.0
+    ],
+    [
+     1900.0,
+     -1600.0
+    ],
+    [
+     1800.0,
+     -2300.0
+    ],
+    [
+     900.0,
+     -2300.0
+    ]
+   ]
+  ]
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "04:00",
+   "end": "06:30",
+   "play": 38,
+   "title": "21 February 1916",
+   "text": "At a quarter past seven more than 800 German guns open fire. In ten hours a million shells fall on a few kilometres of wood. In the Bois des Caures Colonel Driant and his 1,200 men hold on for a day against a whole corps.",
+   "sure": [
+    [
+     "attested",
+     "The shelling, the wood and Driant's stand."
+    ]
+   ],
+   "camera": {
+    "r": 603,
+    "f": -979,
+    "dist": 1951,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:30",
+   "end": "08:30",
+   "play": 41,
+   "title": "Douaumont",
+   "text": "After four days the largest fort of Verdun falls to a handful of German soldiers, because almost nobody is inside. That night General Pétain takes command. One road keeps the army alive, with a truck every few seconds.",
+   "sure": [
+    [
+     "attested",
+     "The fall of the fort on 25 February and Pétain's command."
+    ],
+    [
+     "estimated",
+     "The truck traffic."
+    ]
+   ],
+   "camera": {
+    "r": -201,
+    "f": 376,
+    "dist": 1486,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "11:00",
+   "play": 55,
+   "title": "The Dead Man",
+   "text": "In spring the Germans attack on the other side of the river as well. For weeks they fight over two hills called Mort-Homme and Hill 304. The shells cut metres off the top.",
+   "sure": [
+    [
+     "attested",
+     "The fight on the west bank from March to May."
+    ]
+   ],
+   "camera": {
+    "r": 3664,
+    "f": 1846,
+    "dist": 963,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "13:00",
+   "play": 36,
+   "title": "Fort Vaux",
+   "text": "In June some 600 men defend the tunnels of Fort Vaux in the dark, against fire and gas. They give up after a week, because there is no water left.",
+   "sure": [
+    [
+     "attested",
+     "The siege of the fort and the surrender on 7 June."
+    ]
+   ],
+   "camera": {
+    "r": -337,
+    "f": 487,
+    "dist": 1232,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "15:00",
+   "play": 18,
+   "title": "The last ridge",
+   "text": "On 23 June the Germans come to within about five kilometres of the city, with a new poison gas. A week later the British attack on the Somme, and the guns are needed there.",
+   "sure": [
+    [
+     "attested",
+     "The advance on 23 June and the attack on the Somme."
+    ]
+   ],
+   "camera": {
+    "r": -904,
+    "f": 896,
+    "dist": 1423,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "18:00",
+   "play": 36,
+   "title": "The forts come back",
+   "text": "In October the French take Douaumont again, in one day. In December the front is almost back where it began. Some 700,000 men are dead, wounded or missing. In 1984 a French and a German leader stand here hand in hand.",
+   "sure": [
+    [
+     "attested",
+     "The attacks of 24 October and 15 December."
+    ],
+    [
+     "estimated",
+     "The losses. Counts differ widely."
+    ]
+   ],
+   "camera": {
+    "r": -700,
+    "f": -200,
+    "dist": 1282,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "f_30",
+   "side": "a",
+   "kind": "foot",
+   "label": "French thirtieth corps",
+   "men": 138000,
+   "led": "Philippe Pétain, Robert Nivelle",
+   "about": "The first to be hit.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:54",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     600.0,
+     -700.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     600.0,
+     -700.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     500.0,
+     -500.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.9146,
+     0.25
+    ],
+    [
+     "06:30",
+     500.0,
+     -500.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.7153,
+     0.25
+    ],
+    [
+     "06:36",
+     500.0,
+     -500.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.7153,
+     0.25
+    ],
+    [
+     "08:06",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.6833,
+     0.25
+    ],
+    [
+     "08:30",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.6086,
+     0.25
+    ],
+    [
+     "11:00",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ],
+    [
+     "15:00",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ],
+    [
+     "15:09",
+     0.0,
+     350.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ],
+    [
+     "17:24",
+     400.0,
+     1700.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ],
+    [
+     "18:00",
+     400.0,
+     1700.0,
+     185.0,
+     1800.0,
+     160.0,
+     0,
+     0,
+     0.5872,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_20",
+   "side": "a",
+   "kind": "foot",
+   "label": "Troops on the east bank",
+   "men": 345000,
+   "led": "Philippe Pétain, Robert Nivelle",
+   "about": "Almost every French division came here once.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:05",
+     "12:59",
+     "front"
+    ],
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -400.0,
+     3600.0,
+     180.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     -400.0,
+     3600.0,
+     180.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -300.0,
+     2300.0,
+     180.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -300.0,
+     2300.0,
+     180.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:36",
+     -300.0,
+     2300.0,
+     180.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:06",
+     -500.0,
+     650.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "08:30",
+     -500.0,
+     650.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9288,
+     0.25
+    ],
+    [
+     "11:00",
+     -500.0,
+     650.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.8434,
+     0.25
+    ],
+    [
+     "13:00",
+     -500.0,
+     650.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "13:06",
+     -500.0,
+     650.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "14:36",
+     -600.0,
+     950.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.7239,
+     0.25
+    ],
+    [
+     "15:00",
+     -600.0,
+     950.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.6441,
+     0.25
+    ],
+    [
+     "15:09",
+     -600.0,
+     950.0,
+     185.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.6441,
+     0.25
+    ],
+    [
+     "17:24",
+     -700.0,
+     -200.0,
+     185.0,
+     1900.0,
+     160.0,
+     0,
+     0,
+     0.6228,
+     0.25
+    ],
+    [
+     "18:00",
+     -700.0,
+     -200.0,
+     185.0,
+     1900.0,
+     160.0,
+     0,
+     0,
+     0.573,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "f_7",
+   "side": "a",
+   "kind": "foot",
+   "label": "Troops on the west bank",
+   "men": 299000,
+   "led": "Philippe Pétain, Robert Nivelle",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:05",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     3300.0,
+     3300.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     3300.0,
+     3300.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     3300.0,
+     2500.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     3300.0,
+     2500.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:36",
+     3300.0,
+     2500.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:06",
+     3400.0,
+     2200.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     3400.0,
+     2200.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     3400.0,
+     2200.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     3600.0,
+     2100.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.9359,
+     0.25
+    ],
+    [
+     "11:00",
+     3600.0,
+     2100.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.7865,
+     0.25
+    ],
+    [
+     "13:00",
+     3600.0,
+     2100.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.7295,
+     0.25
+    ],
+    [
+     "15:00",
+     3600.0,
+     2100.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6797,
+     0.25
+    ],
+    [
+     "15:09",
+     3600.0,
+     2100.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6797,
+     0.25
+    ],
+    [
+     "17:24",
+     3500.0,
+     1700.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.669,
+     0.25
+    ],
+    [
+     "18:00",
+     3500.0,
+     1700.0,
+     190.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6441,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "f_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Mangin's divisions",
+   "men": 207000,
+   "led": "Philippe Pétain, Robert Nivelle",
+   "about": "With soldiers from Morocco and Senegal.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "french-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:31",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -1500.0,
+     3900.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -1500.0,
+     3900.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -1500.0,
+     3900.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     -1500.0,
+     3900.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -1500.0,
+     2600.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -1500.0,
+     2600.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     -1500.0,
+     2600.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:36",
+     -1300.0,
+     1000.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.968,
+     0.25
+    ],
+    [
+     "13:00",
+     -1300.0,
+     1000.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.8932,
+     0.25
+    ],
+    [
+     "15:00",
+     -1300.0,
+     1000.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.7865,
+     0.25
+    ],
+    [
+     "15:09",
+     -1300.0,
+     1000.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.7865,
+     0.25
+    ],
+    [
+     "17:24",
+     -1500.0,
+     -100.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.7545,
+     0.25
+    ],
+    [
+     "18:00",
+     -1500.0,
+     -100.0,
+     190.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.6797,
+     0.25
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "f_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "French guns",
+   "men": 60,
+   "led": "Philippe Pétain, Robert Nivelle",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:07",
+     "06:29",
+     "front"
+    ],
+    [
+     "06:35",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:05",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "08:30",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "11:00",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "13:00",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "15:00",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "15:09",
+     100.0,
+     1500.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "17:24",
+     100.0,
+     900.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ],
+    [
+     "18:00",
+     100.0,
+     900.0,
+     180.0,
+     3800.0,
+     40.0,
+     0,
+     0,
+     0.8577,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "g_7",
+   "side": "b",
+   "kind": "foot",
+   "label": "Seventh Reserve Corps",
+   "men": 162000,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:54",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     1300.0,
+     -2700.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     1300.0,
+     -2700.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     1200.0,
+     -1300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.9737,
+     0.25
+    ],
+    [
+     "06:30",
+     1200.0,
+     -1300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.9124,
+     0.25
+    ],
+    [
+     "06:36",
+     1200.0,
+     -1300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.9124,
+     0.25
+    ],
+    [
+     "08:06",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.8861,
+     0.25
+    ],
+    [
+     "08:30",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.8247,
+     0.25
+    ],
+    [
+     "11:00",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.7721,
+     0.05
+    ],
+    [
+     "13:00",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.7721,
+     0.05
+    ],
+    [
+     "15:00",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.7721,
+     0.05
+    ],
+    [
+     "15:09",
+     1400.0,
+     -300.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.7721,
+     0.05
+    ],
+    [
+     "17:24",
+     1300.0,
+     -1200.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.7353,
+     0.25
+    ],
+    [
+     "18:00",
+     1300.0,
+     -1200.0,
+     0.0,
+     1100.0,
+     180.0,
+     0,
+     0,
+     0.6494,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "g_18",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eighteenth Corps",
+   "men": 162000,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:54",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:31",
+     "12:59",
+     "front"
+    ],
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     200.0,
+     -2800.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     200.0,
+     -2800.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     100.0,
+     -1100.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.9684,
+     0.25
+    ],
+    [
+     "06:30",
+     100.0,
+     -1100.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.8948,
+     0.25
+    ],
+    [
+     "06:36",
+     100.0,
+     -1100.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.8948,
+     0.25
+    ],
+    [
+     "08:06",
+     50.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.8633,
+     0.25
+    ],
+    [
+     "08:30",
+     50.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7897,
+     0.25
+    ],
+    [
+     "11:00",
+     50.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7195,
+     0.25
+    ],
+    [
+     "11:06",
+     50.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7195,
+     0.25
+    ],
+    [
+     "12:36",
+     -100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6985,
+     0.25
+    ],
+    [
+     "13:00",
+     -100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6494,
+     0.25
+    ],
+    [
+     "13:06",
+     -100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6494,
+     0.25
+    ],
+    [
+     "14:36",
+     -200.0,
+     600.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6231,
+     0.25
+    ],
+    [
+     "15:00",
+     -200.0,
+     600.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5618,
+     0.25
+    ],
+    [
+     "15:09",
+     -200.0,
+     600.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5618,
+     0.25
+    ],
+    [
+     "17:24",
+     100.0,
+     -900.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5513,
+     0.85
+    ],
+    [
+     "18:00",
+     100.0,
+     -900.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.4917,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "g_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Third Corps",
+   "men": 162000,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "The men of Brandenburg who entered Douaumont.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:54",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:31",
+     "12:59",
+     "front"
+    ],
+    [
+     "14:31",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -900.0,
+     -2700.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:08",
+     -900.0,
+     -2700.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -800.0,
+     -1200.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.9737,
+     0.25
+    ],
+    [
+     "06:30",
+     -800.0,
+     -1200.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.9124,
+     0.25
+    ],
+    [
+     "06:36",
+     -800.0,
+     -1200.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.9124,
+     0.25
+    ],
+    [
+     "08:06",
+     -650.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.8808,
+     0.25
+    ],
+    [
+     "08:30",
+     -650.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.8072,
+     0.25
+    ],
+    [
+     "11:00",
+     -650.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7371,
+     0.25
+    ],
+    [
+     "11:06",
+     -650.0,
+     0.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7371,
+     0.25
+    ],
+    [
+     "12:36",
+     -1100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.7108,
+     0.25
+    ],
+    [
+     "13:00",
+     -1100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6494,
+     0.25
+    ],
+    [
+     "13:06",
+     -1100.0,
+     250.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6494,
+     0.25
+    ],
+    [
+     "14:36",
+     -900.0,
+     700.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.6179,
+     0.25
+    ],
+    [
+     "15:00",
+     -900.0,
+     700.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5442,
+     0.25
+    ],
+    [
+     "15:09",
+     -900.0,
+     700.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5442,
+     0.25
+    ],
+    [
+     "17:24",
+     -900.0,
+     -900.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.5337,
+     0.85
+    ],
+    [
+     "18:00",
+     -900.0,
+     -900.0,
+     0.0,
+     1000.0,
+     180.0,
+     0,
+     0,
+     0.4741,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "g_15",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eastern group",
+   "men": 126000,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:31",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -2700.0,
+     -2300.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     -2700.0,
+     -2300.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:36",
+     -2700.0,
+     -2300.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:06",
+     -2300.0,
+     -500.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.979,
+     0.25
+    ],
+    [
+     "08:30",
+     -2300.0,
+     -500.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9299,
+     0.25
+    ],
+    [
+     "11:00",
+     -2300.0,
+     -500.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.8685,
+     0.25
+    ],
+    [
+     "11:06",
+     -2300.0,
+     -500.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.8685,
+     0.25
+    ],
+    [
+     "12:36",
+     -1700.0,
+     50.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.8344,
+     0.25
+    ],
+    [
+     "13:00",
+     -1700.0,
+     50.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7546,
+     0.25
+    ],
+    [
+     "15:00",
+     -1700.0,
+     50.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.6669,
+     0.25
+    ],
+    [
+     "15:09",
+     -1700.0,
+     50.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.6669,
+     0.25
+    ],
+    [
+     "17:24",
+     -1900.0,
+     -900.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.6538,
+     0.85
+    ],
+    [
+     "18:00",
+     -1900.0,
+     -900.0,
+     20.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.5793,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "g_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western group",
+   "men": 162000,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:05",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     3900.0,
+     -1700.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     3900.0,
+     -1700.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     3900.0,
+     -1700.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     3900.0,
+     -1700.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     3750.0,
+     1500.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     0.9343,
+     0.25
+    ],
+    [
+     "11:00",
+     3750.0,
+     1500.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     0.7809,
+     0.25
+    ],
+    [
+     "13:00",
+     3750.0,
+     1500.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     0.7195,
+     0.25
+    ],
+    [
+     "15:00",
+     3750.0,
+     1500.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     0.6669,
+     0.25
+    ],
+    [
+     "18:00",
+     3750.0,
+     1500.0,
+     0.0,
+     1200.0,
+     180.0,
+     0,
+     0,
+     0.6319,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_g",
+   "side": "b",
+   "kind": "gun",
+   "label": "German heavy guns",
+   "men": 80,
+   "led": "Erich von Falkenhayn, Crown Prince Wilhelm",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:07",
+     "06:29",
+     "front"
+    ],
+    [
+     "08:01",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:05",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:05",
+     "14:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     300.0,
+     -3500.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     300.0,
+     -3500.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "06:36",
+     300.0,
+     -3500.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:06",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:30",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:00",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     0.8247,
+     0.25
+    ],
+    [
+     "18:00",
+     300.0,
+     -2300.0,
+     0.0,
+     4200.0,
+     50.0,
+     0,
+     0,
+     0.7371,
+     0.25
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Verdun",
+   "kind": "city",
+   "r": -448.0,
+   "f": 2521.0,
+   "note": "An old fortress town."
+  },
+  {
+   "name": "Fort Douaumont",
+   "kind": "hill",
+   "r": -546.0,
+   "f": 35.0,
+   "note": "The largest fort."
+  },
+  {
+   "name": "Fort Vaux",
+   "kind": "hill",
+   "r": -1512.0,
+   "f": 196.0,
+   "note": ""
+  },
+  {
+   "name": "Bois des Caures",
+   "kind": "hill",
+   "r": 1321.0,
+   "f": -1804.0,
+   "note": "The wood where the attack began."
+  },
+  {
+   "name": "Mort-Homme",
+   "kind": "hill",
+   "r": 3660.0,
+   "f": 1899.0,
+   "note": "The hill called Dead Man."
+  },
+  {
+   "name": "Fleury",
+   "kind": "town",
+   "r": -687.0,
+   "f": 801.0,
+   "note": "A village that changed hands 16 times."
+  },
+  {
+   "name": "French line",
+   "kind": "trench",
+   "height": 2,
+   "line": [
+    [
+     -2100.0,
+     300.0
+    ],
+    [
+     -1300.0,
+     350.0
+    ],
+    [
+     -700.0,
+     250.0
+    ],
+    [
+     0.0,
+     500.0
+    ],
+    [
+     700.0,
+     700.0
+    ],
+    [
+     1500.0,
+     900.0
+    ]
+   ],
+   "r": -2100.0,
+   "f": 300.0,
+   "note": ""
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Falkenhayn's plan",
+   "After the war the German commander wrote that he had only wanted to \"bleed France white\". Many historians think he invented this plan later, to explain why Verdun was not taken."
+  ],
+  [
+   "approximate",
+   "Strength",
+   "The bars count the men who passed through the battle in ten months, estimated from about 75 French and 50 German divisions. On a single day far fewer were there."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 3 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Verdun, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Verdun"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Meuse",
+  "note": "Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    3009,
+    -4765
+   ],
+   [
+    2945,
+    -4472
+   ],
+   [
+    2829,
+    -4187
+   ],
+   [
+    2695,
+    -3905
+   ],
+   [
+    2545,
+    -3625
+   ],
+   [
+    2457,
+    -3348
+   ],
+   [
+    2410,
+    -3063
+   ],
+   [
+    2375,
+    -2776
+   ],
+   [
+    2361,
+    -2486
+   ],
+   [
+    2335,
+    -2198
+   ],
+   [
+    2397,
+    -1895
+   ],
+   [
+    2378,
+    -1605
+   ],
+   [
+    2442,
+    -1303
+   ],
+   [
+    2433,
+    -1086
+   ],
+   [
+    2493,
+    -811
+   ],
+   [
+    2478,
+    -512
+   ],
+   [
+    2489,
+    -221
+   ],
+   [
+    2555,
+    52
+   ],
+   [
+    2663,
+    270
+   ],
+   [
+    2477,
+    532
+   ],
+   [
+    2282,
+    786
+   ],
+   [
+    2082,
+    1036
+   ],
+   [
+    1889,
+    1244
+   ],
+   [
+    1556,
+    1312
+   ],
+   [
+    1223,
+    1383
+   ],
+   [
+    879,
+    1479
+   ],
+   [
+    697,
+    1697
+   ],
+   [
+    513,
+    1913
+   ],
+   [
+    331,
+    2131
+   ],
+   [
+    133,
+    2341
+   ],
+   [
+    -141,
+    2566
+   ],
+   [
+    -415,
+    2758
+   ],
+   [
+    -536,
+    3055
+   ],
+   [
+    -655,
+    3353
+   ],
+   [
+    -761,
+    3654
+   ],
+   [
+    -875,
+    3953
+   ],
+   [
+    -947,
+    4262
+   ],
+   [
+    -1016,
+    4572
+   ],
+   [
+    -1035,
+    4876
+   ],
+   [
+    -1046,
+    5182
+   ],
+   [
+    -1033,
+    5494
+   ],
+   [
+    -1058,
+    5797
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "04:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "snow",
+   "sure": "assumed",
+   "note": "Cold weather is assumed for the first day."
+  },
+  {
+   "at": "06:30",
+   "light": "dusk",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "Fort Douaumont was taken at twilight in falling snow."
+  },
+  {
+   "at": "07:42",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "A thaw turned the ground into a swamp."
+  },
+  {
+   "at": "08:30",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "assumed"
+  },
+  {
+   "at": "11:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Summer weather is assumed."
+  },
+  {
+   "at": "15:00",
+   "weather": "fog",
+   "ground": "mud",
+   "sure": "assumed",
+   "note": "Fog on 24 October is described in some accounts."
+  },
+  {
+   "at": "16:48",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The last attacks were made in very bad weather."
+  }
+ ],
+ "month": 2
+}

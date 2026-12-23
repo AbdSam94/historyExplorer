@@ -973,5 +973,7 @@
    "open": 3068,
    "hills": 45
   }
- }
+ },
+  "month": 6,
+  "sky": [{"at": "02:30", "weather": "clear", "ground": "wet", "sure": "attested", "note": "Thick mist over the lake and the low ground in the morning, which the sun later burned away. The wet ground is assumed."}]
 }

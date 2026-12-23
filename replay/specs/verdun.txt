@@ -1,0 +1,53 @@
+at 49.225 5.42
+bearing 210
+scale 3
+exag 1.5
+cover woods
+clock days
+dead 377000 337000
+lossword lost
+level outline
+where The hills north of Verdun, France :: Wooded ridges on both sides of the River Meuse, with a ring of forts. :: Nine villages were destroyed and never built again. The ground is still full of holes. Ten months are pressed into one replay.
+city Paris 48.857 2.352 The French capital
+city Metz 49.119 6.176 A German fortress in 1916
+river 45 2700,-3600 2278,-1037 2700,300 1900,1300 900,1500 100,2300 -448,2750 -900,4600 River Meuse :: 
+place city -448 2521 Verdun :: An old fortress town.
+place hill -546 35 Fort Douaumont :: The largest fort.
+place hill -1512 196 Fort Vaux :: 
+place hill 1321 -1804 Bois des Caures :: The wood where the attack began.
+place hill 3660 1899 Mort-Homme :: The hill called Dead Man.
+place town -687 801 Fleury :: A village that changed hands 16 times.
+trench 2 -2100,300 -1300,350 -700,250 0,500 700,700 1500,900 French line :: 
+wood 700,-1500 1900,-1600 1800,-2300 900,-2300
+side a #1668a8
+side b #4d5a52
+phase 150 04:00 21 February 1916 :: At a quarter past seven more than 800 German guns open fire. In ten hours a million shells fall on a few kilometres of wood. In the Bois des Caures Colonel Driant and his 1,200 men hold on for a day against a whole corps. :: attested=The shelling, the wood and Driant's stand.
+phase 120 Douaumont :: After four days the largest fort of Verdun falls to a handful of German soldiers, because almost nobody is inside. That night General Pétain takes command. One road keeps the army alive, with a truck every few seconds. :: attested=The fall of the fort on 25 February and Pétain's command. ; estimated=The truck traffic.
+phase 150 The Dead Man :: In spring the Germans attack on the other side of the river as well. For weeks they fight over two hills called Mort-Homme and Hill 304. The shells cut metres off the top. :: attested=The fight on the west bank from March to May.
+phase 120 Fort Vaux :: In June some 600 men defend the tunnels of Fort Vaux in the dark, against fire and gas. They give up after a week, because there is no water left. :: attested=The siege of the fort and the surrender on 7 June.
+phase 120 The last ridge :: On 23 June the Germans come to within about five kilometres of the city, with a new poison gas. A week later the British attack on the Somme, and the guns are needed there. :: attested=The advance on 23 June and the attack on the Somme.
+phase 180 The forts come back :: In October the French take Douaumont again, in one day. In December the front is almost back where it began. Some 700,000 men are dead, wounded or missing. In 1984 a French and a German leader stand here hand in hand. :: attested=The attacks of 24 October and 15 December. ; estimated=The losses. Counts differ widely.
+unit f_30 a foot 138000 french-1914 600,-700,185,1800,160 French thirtieth corps :: The first to be hit.
+!500,-500 *0.6 | !0,350 *0.45 | *0.42 | . | . | 400,1700
+unit f_20 a foot 345000 french-1914 -400,3600,180,900,250 Troops on the east bank :: Almost every French division came here once.
+-300,2300 | !-500,650,185,1500,160 *0.9 | !*0.78 | !*0.66 | !-600,950 *0.5 | !-700,-200,185,1900,160 *0.4
+unit f_7 a foot 299000 french-1914 3300,3300,190,1300,180 Troops on the west bank :: 
+3300,2500 | 3400,2200 | !3600,2100 *0.7 | !*0.62 | !*0.55 | !3500,1700 *0.5
+unit f_m a foot 207000 french-1914 -1500,3900,190,900,220 Mangin's divisions :: With soldiers from Morocco and Senegal.
+- | - | -1500,2600 | !-1300,1000 *0.85 | !*0.7 | !-1500,-100 *0.55
+unit f_g a gun 60 field-gun 100,1500,180,3800,40 French guns :: 
+!. *0.8 | !. | !. | !. | !. | !100,900
+unit g_7 b foot 162000 german-1914 1300,-2700,0,1100,180 Seventh Reserve Corps :: 
+!1200,-1300 *0.9 | !1400,-300 *0.8 | *0.74 | . | . | !1300,-1200 *0.6
+unit g_18 b foot 162000 german-1914 200,-2800,0,1000,180 Eighteenth Corps :: 
+!100,-1100 *0.88 | !50,0 *0.76 | !*0.68 | !-100,250 *0.6 | !-200,600 *0.5 | ~100,-900 *0.42
+unit g_3 b foot 162000 german-1914 -900,-2700,0,1000,180 Third Corps :: The men of Brandenburg who entered Douaumont.
+!-800,-1200 *0.9 | !-650,0 *0.78 | !*0.7 | !-1100,250 *0.6 | !-900,700 *0.48 | ~-900,-900 *0.4
+unit g_15 b foot 126000 german-1914 -2700,-2300,20,900,180 Eastern group :: 
+. | !-2300,-500 *0.92 | !*0.85 | !-1700,50 *0.72 | !*0.62 | ~-1900,-900 *0.52
+unit g_w b foot 162000 german-1914 3900,-1700,0,1200,180 Western group :: 
+. | . | !3750,1500 *0.75 | !*0.68 | !*0.62 | *0.58
+unit g_g b gun 80 siege-gun 300,-3500,0,4200,50 German heavy guns :: 
+!. | !300,-2300 | !. | !. | !. *0.8 | !*0.7
+doubt disputed Falkenhayn's plan :: After the war the German commander wrote that he had only wanted to "bleed France white". Many historians think he invented this plan later, to explain why Verdun was not taken.
+doubt approximate Strength :: The bars count the men who passed through the battle in ten months, estimated from about 75 French and 50 German divisions. On a single day far fewer were there.

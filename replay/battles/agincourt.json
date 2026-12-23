@@ -338,7 +338,7 @@
   {
    "start": "13:55",
    "end": "14:55",
-   "play": 29,
+   "play": 30,
    "title": "The field is Henry's",
    "text": "The last French line rides away. About 6,000 French are dead, among them the Constable and three dukes. English losses run from 112 known names to several hundred.",
    "sure": [
@@ -353,8 +353,8 @@
    ],
    "camera": {
     "r": 0,
-    "f": 2321,
-    "dist": 1000,
+    "f": 2021,
+    "dist": 1250,
     "turn": -35,
     "tilt": 24
    }
@@ -2340,7 +2340,7 @@
      0.25
     ],
     [
-     "14:03",
+     "14:04",
      250.0,
      -1480.0,
      61.1,
@@ -2435,5 +2435,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "07:00",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Heavy rain in the night had turned the ploughed field into deep mud."
+  }
+ ],
+ "month": 10
 }

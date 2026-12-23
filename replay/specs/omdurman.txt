@@ -1,0 +1,64 @@
+at 15.7550 32.5250
+bearing 270
+scale 1.5
+exag 1.5
+cover desert
+level detailed
+lossword lost
+dead 430 30000
+river 700 -5883,636 -3500,-250 -1500,-1000 0,-1330 971,-1420 3000,-1350 6483,-1300 Nile :: 
+where Kerreri, north of Omdurman, Sudan :: An open plain beside the Nile with a few low, bare hills. :: The hills and the river are where they were. The town of Omdurman has since grown over part of the plain.
+city Khartoum 15.588 32.534 Taken by the Mahdi in 1885
+city Cairo 30.044 31.236 From here Kitchener had come up the Nile
+place town;count=1 0 -820 Egeiga :: A village on the bank, inside the British line.
+place hill -950 1250 Surkab :: The British wrote Surgham. The Khalifa stood behind it.
+place hill 1900 1100 Kerreri hills ::
+wall 3 -950,-900 -900,-450 -500,-150 0,-60 500,-150 850,-450 950,-900 Zariba :: A fence of thorn bushes, and in the northern half a shallow trench.
+side a #c2952f
+side b #2f7d4f
+view 1 0,-400,1900,-150,28
+view 2 -50,300,1500,-40,22
+view 3 2700,700,1500,-40,24
+view 4 -2300,650,700,-40,20
+view 5 300,1150,1000,-35,22
+view 6 -3400,1300,2800,-150,28
+phase 60 05:00 The river behind them :: On 2 September 1898 Herbert Kitchener stands on the Nile with 25,000 British, Egyptian and Sudanese soldiers. He has machine guns and gunboats. He wants to win back Sudan, which the Mahdi's movement has ruled since 1885. :: attested=The half circle by the river, the gunboats and the size of the army.
+phase 120 A wall of bullets :: At about six the army of the Khalifa Abdullah comes over the plain, with flags and in white cotton. Shells hit it from almost three kilometres away. Nobody gets closer than fifty metres to the British line. In two hours about 4,000 men fall. :: attested=The hour, the distances and the losses of the first attack.
+phase 45 Riders in the hills :: North of the camp Broadwood's horsemen draw thousands of the attackers away with them. The slow camel riders are nearly caught. Two gunboats steam up and save them. :: attested=The retreat to the north and the help of the gunboats.
+phase 40 The charge of the 21st Lancers :: Kitchener wants to reach the town first. Four hundred lancers charge what looks like a small group. Behind it 2,500 men wait in a hollow. Winston Churchill, 23 years old, rides through them. :: attested=The hidden men and Churchill, who wrote about it later.
+phase 75 MacDonald's brigade :: The Khalifa has kept his best men back, and now they hit the end of the marching column. Hector MacDonald's 3,000 Sudanese and Egyptian soldiers stand alone against 15,000. They beat one attack from the west, turn round, and beat a second one from the north. :: attested=The two attacks and the turn of the brigade.
+phase 90 Omdurman :: By half past eleven it is over. Some 12,000 Sudanese are dead, and 47 men on the other side. Many wounded are killed on the field, and Churchill is one of those who criticise it. The Khalifa escapes and dies in battle a year later. :: attested=The numbers of dead, the killing of wounded men and the Khalifa's escape. ; disputed=How many wounded were killed and on whose orders.
+unit k_b1 a foot 4000 british-khaki -650,-350,-45,600,60 Lyttelton's brigade :: British foot soldiers with magazine rifles.
+. | !. *0.985 | . | -1300,-350,-90 | -2300,300,-90 | -4700,900,-90
+unit k_b2 a foot 4000 british-khaki -200,-180,-10,550,60 Wauchope's brigade :: British, among them the Lincolns, who later ran to help MacDonald.
+. | !. *0.985 | . | -900,-250,-90 | !-300,750,20 *0.98 | -3600,900,-90
+unit k_e1 a foot 3500 sudanese-khaki 230,-170,10,450,60 Maxwell's brigade :: Sudanese and Egyptian soldiers under British officers.
+. | !. *0.995 | . | -500,100,-60 | !-950,1100,-20 *0.98 | -4300,1300,-90
+unit k_e2 a foot 3000 sudanese-khaki 560,-260,35,400,60 MacDonald's brigade :: Hector MacDonald had begun as a common soldier.
+. | !. *0.995 | . | 300,500,-40 | !350,1050,0 *0.95 | -2700,1300,-90
+unit k_e3 a foot 3500 egyptian-khaki 820,-600,65,450,60 Lewis's brigade :: Egyptian foot soldiers.
+. | !. *0.995 | . | -200,350,-60 | -500,1000,-20 | -3500,1500,-90
+unit k_r a foot 3500 egyptian-khaki 200,-650,0,600,60 Collinson's brigade :: The reserve, with the supplies.
+. | . | . | 200,-250,-60 | -900,0,-60 | -2700,300,-90
+unit k_c a horse 1500 egyptian-lancer 1300,300,0,400,80 Broadwood's cavalry :: Egyptian horsemen. The camel riders were with them.
+1500,900 | !1750,1300,0 *0.99 | !3400,300,-150 *0.985 | 2300,-200,-90 | 1200,300,-60 | -2500,2100,-90
+unit k_k a horse 1100 camel-corps 1500,100,0,350,80 Camel Corps ::
+1700,700 | !2000,1000 *0.99 | !1500,-600,-170 *0.94 | 900,-500,-90 | !800,800,30 | -600,900,-90
+unit k_l a horse 400 lancer-khaki -1150,-500,-60,250,50 21st Lancers :: It was their first charge in battle. Three of them received the Victoria Cross.
+-1500,100,-60 | -1100,-500 | . | !-2300,750,-60 *0.84 | -2600,500 | -4700,300,-90
+unit k_g a gun 44 field-gun,machine-gun 0,-100,0,1500,20 Guns and Maxims :: Kitchener had 52 field guns, with the machine guns on top.
+. | !. | . | -400,100,-40 | !0,850,0 | -3300,900,-90
+unit k_n a ship 10 steam 0,-1330,-90,60,1500 Gunboats :: Ten of them, with guns and searchlights.
+. | !. | !1300,-1400,90,60,1300 | 200,-1330,-90 | -1200,-1200,-95 | -3300,-330,-110
+unit s_a b foot 16000 mahdist,mahdist-rifle:.4 -300,3300,180,1900,200 Osman Azrak :: He led the first attack straight at the guns, and was killed.
+-300,2300 | !-150,750,180 *0.72 @0-0.55 | ~-300,2300,0 *0.7 | . | ~-1500,3500 *0.62 | ~-3500,3600,-90 *0.5
+unit s_k b foot 15000 mahdist,mahdist-rifle:.3 -1700,4300,180,1200,250 The Khalifa's own men :: Under his brother Yakub and the black flag. Yakub died beside the flag.
+-1500,3000 | -1300,2100 | . | -1200,1950 | !-100,1500,170,1100,220 *0.45 | ~-2600,3000,-80 *0.4 @0-0.95
+unit s_g b foot 17000 mahdist,mahdist-rifle:.4 1500,4300,180,1300,250 Osman Sheikh ed-Din and Ali wad Hilu :: The Khalifa's son and a chief who had been with the Mahdi from the start. The green flag was theirs.
+1700,3000 | !1900,1900,180 *0.96 | !3000,900,120 *0.94 | 2200,1700,180 | !750,1600,200,1000,220 *0.6 @0.4-0.85 | ~1200,3900,0 *0.5 @0-0.95
+unit s_h b foot 2500 mahdist -2600,2500,180,300,100 Hidden men :: Many had been sent to a dry stream bed on the evening before. The lancers saw only a few hundred.
+-2550,1400 | -2500,950 | . | !*0.96 | ~-3200,1700,-80 *0.93 | ~-4800,2600,-80 *0.8
+unit s_r b horse 2500 mahdist-rider -700,4500,180,700,120 Baggara horsemen :: Cattle herders from the west. At the end some 500 of them charged to certain death.
+-600,3300 | -500,2300 | . | -400,2000 | !250,1300,180,500,100 *0.4 | ~-1200,4100,-40 *0.35
+doubt disputed What happened to the wounded :: Wounded men were shot or stabbed after the battle. Some soldiers said that wounded men had gone on fighting. The matter was argued about in London already in 1899.
+doubt approximate Losses of the Khalifa :: About 12,000 dead were counted on the field. Another 13,000 are thought to have been wounded, and 5,000 were captured. The count here holds all of them together.

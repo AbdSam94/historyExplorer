@@ -1,0 +1,63 @@
+at 21.388 103.018
+bearing 250
+scale 1.6
+exag 1
+cover tropical
+clock days
+dead 23000 12200
+lossword lost
+level outline
+where Điện Biên Phủ, north-west Vietnam :: A green valley with an airstrip, with jungle hills all round. :: The hills with French women's names can still be visited. Eight weeks are pressed into one replay.
+city Hanoi 21.028 105.854 The French base, 300 km away
+city Luang Prabang 19.890 102.135 The Laotian town that the French wanted to protect
+river 22 2600,400 1300,60 547,150 0,120 -700,420 -2000,1000 -3392,1500 -4800,2300 Nam Yum :: 
+place hill -392 39 Éliane 2 :: The hill the Vietnamese call A1.
+place hill 1102 -1642 Béatrice :: 
+place hill 2486 129 Gabrielle :: 
+place hill 1705 827 Anne-Marie :: 
+place hill 107 -315 Dominique :: 
+place hill 832 662 Huguette :: 
+place hill -3392 1648 Isabelle :: 
+place town 547 330 Airstrip :: The only way in for food and shells.
+trench 2 900,-300 400,-650 -200,-550 -700,-300 -900,200 -700,900 0,1100 800,1150 1400,900 1500,300 900,-300 Viet Minh trenches :: They grew closer every night.
+wood -2500,-3500 2500,-3500 1900,-2300 -1800,-2100
+wood 3300,-2000 4800,-1500 4800,2500 3500,2300
+side a #b8322c
+side b #1668a8
+phase 120 04:00 March 1954: a base in the jungle :: France wants to keep Vietnam. It puts more than 10,000 men into a far valley, sure that no enemy can bring heavy guns there. But tens of thousands of people pull guns over the mountains by hand and carry rice on bicycles. :: attested=The guns pulled by hand and the bicycles. ; estimated=The number of porters, about 260,000.
+phase 120 Béatrice and Gabrielle :: On 13 March General Giáp's guns open fire from deep holes in the hills. Two strong points fall in two nights. The French chief of artillery, who had promised to silence every gun, kills himself with a grenade. :: attested=The fall of the two hills and the death of Colonel Piroth.
+phase 120 No way out :: The airstrip lies under fire, and from the end of March no aircraft can land. Everything now has to fall from the sky. Wounded men lie in tunnels full of mud. :: attested=The closed airstrip and the parachutes.
+phase 130 The five hills :: On 30 March Giáp attacks the eastern hills. They change hands again and again, and thousands fall. So he tries something slower. His men dig, night after night, until 400 km of trenches lie round the camp. :: attested=The attack of 30 March and the change to trenches. ; estimated=The length of the trenches.
+phase 120 The mine :: In the evening of 6 May a ton of explosives goes off under the hill called Éliane 2. The last French paratroopers fight there until morning. :: attested=The mine and the last night.
+phase 100 7 May :: In the afternoon a red flag flies over the French command post. About 10,000 men go into captivity, and most of them do not come back. The next day talks about Vietnam begin in Geneva. The country is cut in two. :: attested=The fall of the camp and the talks of 8 May. ; estimated=The number of prisoners.
+unit v_312 a foot 11000 viet-minh 1300,-3300,5,900,200 312th Division :: 
+1200,-2500 | !1100,-1750 *0.85 | 700,-1200 | !150,-450 *0.65 | !150,-250 *0.6 | !250,100 *0.57
+unit v_316 a foot 11000 viet-minh -900,-3500,0,900,200 316th Division :: 
+-700,-2600 | -600,-1700 | -500,-1200 | !-300,-250 *0.72 | !-350,-60 *0.55 | !-150,250 *0.52
+unit v_308 a foot 11000 viet-minh 3600,1600,-110,900,200 308th Division :: 
+3300,1000 | !2650,300 *0.86 @0-1 | 1900,1400,-150 | !1250,950,-150 *0.72 | !950,850,-160 *0.62 | !500,700,180 *0.6
+unit v_304 a foot 8000 viet-minh -3900,-900,-10,800,180 304th Division :: 
+. | -3700,300 | !-3500,1300 *0.95 | !*0.88 | !*0.82 | !-3450,1500 *0.78
+unit v_l a foot 8000 viet-minh -200,-4400,0,1500,250 Porters and reserves :: 
+. | . | -200,-3000 | -200,-1800 | . | .
+unit v_g a gun 48 howitzer 300,-2700,0,3000,60 Guns in the hills :: Each stood in its own tunnel.
+. | !. | !. | !. | !. | !.
+unit v_f a gun 36 machine-gun 700,-2200,0,2600,60 Anti-aircraft guns :: 
+. | . | !500,-1500 | !. | !300,-1000 | .
+unit f_b b foot 750 french-1954 1102,-1580,180,250,100 Foreign Legion on Béatrice :: 
+. | !*0.2 | - | - | - | -
+unit f_g b foot 800 french-1954 2486,150,60,250,100 Algerians on Gabrielle :: 
+. | !*0.35 | - | - | - | -
+unit f_e b foot 5500 french-1954 -150,0,180,900,120 Paratroopers on the eastern hills :: French and Vietnamese under Langlais and Bigeard.
+. | . | *0.95 | !-200,60 *0.7 | !-250,120 *0.35 | *0.03
+unit f_h b foot 4200 french-1954 700,600,0,900,150 Huguette and Claudine :: Many of the Legionnaires were Germans.
+. | . | *0.96 | !400,550 *0.75 | !200,450 *0.5 | *0.03
+unit f_i b foot 1800 french-1954 -3392,1700,160,300,200 Isabelle :: 
+. | . | !*0.95 | !*0.85 | !*0.75 | *0.05
+unit f_gu b gun 28 howitzer 100,350,180,700,150 French guns :: 
+. | !. | !*0.9 | !*0.6 | !*0.3 | *0
+unit f_t b tank 10 tank 200,250,180,200,100 Tanks :: Flown in as parts and put together in the valley.
+. | !700,-300 | . | !-100,150 *0.7 | !*0.3 | *0
+unit f_p b plane 60 plane-blue,bomber:.4 -1000,4800,170,700,400 Aircraft :: 
+500,1500 | !1500,-300 | !300,600 | !300,300 | !0,-300 | 0,3500,0
+doubt approximate Viet Minh losses :: The Vietnamese give about 4,000 dead and 9,000 wounded, the French estimate twice as many. The replay uses a number in between, with the wounded.

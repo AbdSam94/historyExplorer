@@ -18,7 +18,7 @@ view 2 0,0,1300,-140,26
 view 3 0,0,1000,-150,24
 view 4 0,0,900,140,22
 view 5 0,200,1600,-30,32
-side a #a8322c
+side a #2a5c9a
 side b #a07a1a
 phase 60 15:30 A trap in the square :: Francisco Pizarro has 168 men deep inside the Inca Empire. He has invited its ruler, Atahualpa, to the empty town square. Horsemen, foot soldiers and four small cannon hide in the halls around it. :: attested=The hidden men, the horses and the small cannon. ; approximate=Who hid in which building.
 phase 60 Atahualpa enters :: Late in the day Atahualpa is carried in on a litter with several thousand attendants. Tens of thousands of his soldiers stay camped outside. His people have come almost without weapons. :: attested=The escort without weapons of war and the large army outside. ; disputed=The size of the escort, from 3,000 to 8,000.

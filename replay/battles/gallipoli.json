@@ -1,0 +1,2064 @@
+{
+ "id": "gallipoli",
+ "title": "Gallipoli, 1915",
+ "summary": "Allied landings were pinned to the beaches for months, then evacuated.",
+ "date": "February 1915 to January 1916",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Gallipoli peninsula, Turkey",
+  "text": "Steep dry ridges between the Aegean Sea and the Dardanelles strait.",
+  "note": "The coast is modern and has changed little. Eleven months are pressed into one replay.",
+  "at": [
+   40.18,
+   26.27
+  ],
+  "label": "Gallipoli",
+  "views": [
+   [
+    "Region",
+    40.18,
+    26.27,
+    2.4
+   ],
+   [
+    "Battlefield",
+    40.18,
+    26.27,
+    12.2
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/gallipoli-region.jpg",
+    "x": 0.563232421875,
+    "y": 0.36865234375,
+    "w": 0.019439697265625,
+    "h": 0.0181884765625
+   },
+   {
+    "file": "maps/gallipoli-field.jpg",
+    "x": 0.5717639923095703,
+    "y": 0.3770275115966797,
+    "w": 0.002414703369140625,
+    "h": 0.001789093017578125
+   }
+  ],
+  "places": [
+   [
+    "Istanbul",
+    41.009,
+    28.978,
+    "city",
+    1,
+    "The goal of the attack, then called Constantinople"
+   ],
+   [
+    "Çanakkale",
+    40.147,
+    26.406,
+    "city",
+    1,
+    "On the Asian side of the strait"
+   ]
+  ]
+ },
+ "terrain": "battles/gallipoli-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 4.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 4.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 222,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Ottoman Empire",
+   "short": "Ottoman Empire",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Mustafa Kemal",
+     "",
+     ""
+    ],
+    [
+     "Liman von Sanders",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Allies",
+   "short": "Allies",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Ian Hamilton",
+     "",
+     ""
+    ],
+    [
+     "John de Robeck",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "250,000 to 315,000",
+    "489,000 to 550,000"
+   ],
+   [
+    "Losses",
+    "About 250,000, with 56,000 or more killed",
+    "About 250,000 to 300,000, with 46,000 or more killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 315,040 and 489,056. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 3500,
+   "hills": 86
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "04:00",
+   "end": "06:00",
+   "play": 55,
+   "title": "18 March 1915: the ships fail",
+   "text": "Britain and France want to open the way to Russia and force the Ottoman Empire out of the war. Their battleships steam into the strait. Mines sink three of them, and the rest turn back.",
+   "sure": [
+    [
+     "attested",
+     "The attack of 18 March and the loss of Bouvet, Irresistible and Ocean."
+    ]
+   ],
+   "camera": {
+    "r": 3000,
+    "f": 600,
+    "dist": 900,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:00",
+   "end": "08:30",
+   "play": 55,
+   "title": "25 April: the landings",
+   "text": "Now soldiers have to do it. The British land at the tip, some under terrible fire. Australians and New Zealanders land further north, below steep cliffs. Mustafa Kemal throws his division at them: \"I do not order you to attack. I order you to die.\"",
+   "sure": [
+    [
+     "attested",
+     "The landings and Kemal's quick attack."
+    ],
+    [
+     "tradition",
+     "The exact words of his order."
+    ]
+   ],
+   "camera": {
+    "r": -1350,
+    "f": -3000,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "11:00",
+   "play": 55,
+   "title": "Stuck on the beach",
+   "text": "Three times the British attack the village of Krithia, and three times they fail. On 19 May thousands of Ottoman soldiers die in an attack at Anzac. Five days later both sides stop shooting to bury their dead.",
+   "sure": [
+    [
+     "attested",
+     "The three battles, the attack of 19 May and the truce of 24 May."
+    ]
+   ],
+   "camera": {
+    "r": -991,
+    "f": -2632,
+    "dist": 687,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "14:00",
+   "play": 55,
+   "title": "August: Chunuk Bair",
+   "text": "Fresh troops land at Suvla Bay, but they hardly move. New Zealanders climb to the top of Chunuk Bair. On 10 August Kemal leads a charge and throws the enemy off the hill.",
+   "sure": [
+    [
+     "attested",
+     "The landing at Suvla, the hill and the counterattack of 10 August."
+    ]
+   ],
+   "camera": {
+    "r": -991,
+    "f": -2632,
+    "dist": 687,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "play": 17,
+   "title": "Flies and frost",
+   "text": "In the heat, flies carry disease from the dead to the living. In November a storm floods the trenches, and men freeze. More are ill than wounded.",
+   "sure": [
+    [
+     "attested",
+     "The dysentery and the storm of late November."
+    ]
+   ],
+   "camera": {
+    "r": 355,
+    "f": 1600,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:30",
+   "play": 55,
+   "title": "A quiet exit",
+   "text": "In December and January the allies slip away by night, almost without a loss. Each side has lost about 250,000 men. In 1923 Mustafa Kemal becomes the first president of Turkey. Australia and New Zealand still remember 25 April.",
+   "sure": [
+    [
+     "attested",
+     "The evacuation, the losses and Kemal's presidency."
+    ]
+   ],
+   "camera": {
+    "r": -2850,
+    "f": 1200,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "t_19",
+   "side": "a",
+   "kind": "foot",
+   "label": "Mustafa Kemal's men",
+   "men": 50000,
+   "led": "Mustafa Kemal, Liman von Sanders",
+   "about": "First one division, later a whole group of them.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "turkish-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:16",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     1500.0,
+     2300.0,
+     -100.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     1500.0,
+     2300.0,
+     -100.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:08",
+     1500.0,
+     2300.0,
+     -100.0,
+     700.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     560.0,
+     1650.0,
+     -110.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.9125,
+     0.25
+    ],
+    [
+     "08:30",
+     560.0,
+     1650.0,
+     -110.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.7084,
+     0.25
+    ],
+    [
+     "11:00",
+     560.0,
+     1650.0,
+     -110.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.446,
+     0.25
+    ],
+    [
+     "11:09",
+     560.0,
+     1650.0,
+     -110.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.446,
+     0.25
+    ],
+    [
+     "13:24",
+     850.0,
+     1950.0,
+     -120.0,
+     800.0,
+     120.0,
+     0,
+     0,
+     0.3498,
+     0.25
+    ],
+    [
+     "14:00",
+     850.0,
+     1950.0,
+     -120.0,
+     800.0,
+     120.0,
+     0,
+     0,
+     0.1253,
+     0.25
+    ],
+    [
+     "16:00",
+     850.0,
+     1950.0,
+     -120.0,
+     800.0,
+     120.0,
+     0,
+     0,
+     0.0232,
+     0.05
+    ],
+    [
+     "18:30",
+     850.0,
+     1950.0,
+     -120.0,
+     800.0,
+     120.0,
+     0,
+     0,
+     0.0232,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Southern group",
+   "men": 88000,
+   "led": "Mustafa Kemal, Liman von Sanders",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "turkish-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:54",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:08",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     200.0,
+     -1500.0,
+     185.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     200.0,
+     -1500.0,
+     185.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:08",
+     200.0,
+     -1500.0,
+     185.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.9388,
+     0.25
+    ],
+    [
+     "08:30",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.7959,
+     0.25
+    ],
+    [
+     "11:00",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.446,
+     0.25
+    ],
+    [
+     "14:00",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.2419,
+     0.25
+    ],
+    [
+     "16:00",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.1253,
+     0.05
+    ],
+    [
+     "18:30",
+     -900.0,
+     -2450.0,
+     190.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.1253,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_n",
+   "side": "a",
+   "kind": "foot",
+   "label": "Troops from the north",
+   "men": 76000,
+   "led": "Mustafa Kemal, Liman von Sanders",
+   "about": "They came from Bulair, where a landing had been expected.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "turkish-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:16",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     3300.0,
+     4300.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     3300.0,
+     4300.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:08",
+     3300.0,
+     4300.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     2400.0,
+     3600.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     2400.0,
+     3600.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     2400.0,
+     3600.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:09",
+     2400.0,
+     3600.0,
+     210.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:24",
+     700.0,
+     3000.0,
+     -95.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.8907,
+     0.25
+    ],
+    [
+     "14:00",
+     700.0,
+     3000.0,
+     -95.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.6355,
+     0.25
+    ],
+    [
+     "16:00",
+     700.0,
+     3000.0,
+     -95.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.4897,
+     0.05
+    ],
+    [
+     "18:30",
+     700.0,
+     3000.0,
+     -95.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.4897,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Fifth Army reserves",
+   "men": 101000,
+   "led": "Mustafa Kemal, Liman von Sanders",
+   "about": "Under the German general Liman von Sanders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "turkish-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:16",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     3000.0,
+     600.0,
+     250.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     3000.0,
+     600.0,
+     250.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     3000.0,
+     600.0,
+     250.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     3000.0,
+     600.0,
+     250.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     1000.0,
+     800.0,
+     -100.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9344,
+     0.25
+    ],
+    [
+     "11:00",
+     1000.0,
+     800.0,
+     -100.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7813,
+     0.25
+    ],
+    [
+     "11:09",
+     1000.0,
+     800.0,
+     -100.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7813,
+     0.25
+    ],
+    [
+     "13:24",
+     900.0,
+     1200.0,
+     -90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.6501,
+     0.25
+    ],
+    [
+     "14:00",
+     900.0,
+     1200.0,
+     -90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.3439,
+     0.25
+    ],
+    [
+     "16:00",
+     900.0,
+     1200.0,
+     -90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.1544,
+     0.05
+    ],
+    [
+     "18:30",
+     900.0,
+     1200.0,
+     -90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.1544,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "Forts and guns at the strait",
+   "men": 40,
+   "led": "Mustafa Kemal, Liman von Sanders",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:05",
+     "05:59",
+     "front"
+    ],
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:08",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     2100.0,
+     -900.0,
+     180.0,
+     900.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     2100.0,
+     -900.0,
+     180.0,
+     900.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:30",
+     2100.0,
+     -900.0,
+     180.0,
+     900.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     2100.0,
+     -900.0,
+     180.0,
+     900.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     1000.0,
+     -1300.0,
+     200.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     1000.0,
+     -1300.0,
+     200.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:00",
+     1000.0,
+     -1300.0,
+     200.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     1000.0,
+     -1300.0,
+     200.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:30",
+     1000.0,
+     -1300.0,
+     200.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_f",
+   "side": "b",
+   "kind": "ship",
+   "label": "Battleships",
+   "men": 16,
+   "led": "Ian Hamilton, John de Robeck",
+   "about": "The Queen Elizabeth was the newest of them.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "battleship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:19",
+     "05:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -500.0,
+     -3900.0,
+     40.0,
+     600.0,
+     700.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:24",
+     1650.0,
+     -2500.0,
+     35.0,
+     350.0,
+     1000.0,
+     0,
+     0,
+     0.9313,
+     0.25
+    ],
+    [
+     "06:00",
+     1650.0,
+     -2500.0,
+     35.0,
+     350.0,
+     1000.0,
+     0,
+     0,
+     0.7711,
+     0.25
+    ],
+    [
+     "06:08",
+     1650.0,
+     -2500.0,
+     35.0,
+     350.0,
+     1000.0,
+     0,
+     0,
+     0.7711,
+     0.25
+    ],
+    [
+     "08:00",
+     -2300.0,
+     -3400.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "08:30",
+     -2300.0,
+     -3400.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "08:38",
+     -2300.0,
+     -3400.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "10:30",
+     -2300.0,
+     -1500.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "11:00",
+     -2300.0,
+     -1500.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "11:09",
+     -2300.0,
+     -1500.0,
+     30.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "13:24",
+     -1900.0,
+     900.0,
+     60.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "14:00",
+     -1900.0,
+     900.0,
+     60.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "16:00",
+     -1900.0,
+     900.0,
+     60.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ],
+    [
+     "18:30",
+     -1900.0,
+     900.0,
+     60.0,
+     900.0,
+     500.0,
+     0,
+     0,
+     0.7711,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_t",
+   "side": "b",
+   "kind": "ship",
+   "label": "Transports and small ships",
+   "men": 40,
+   "led": "Ian Hamilton, John de Robeck",
+   "about": "They brought the army from the island of Lemnos.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:00",
+     -3600.0,
+     -2500.0,
+     60.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -3600.0,
+     -2500.0,
+     60.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:08",
+     -3600.0,
+     -2500.0,
+     60.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -2100.0,
+     -2600.0,
+     80.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -2100.0,
+     -2600.0,
+     80.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:38",
+     -2100.0,
+     -2600.0,
+     80.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -2500.0,
+     -200.0,
+     60.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -2500.0,
+     -200.0,
+     60.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -1800.0,
+     2700.0,
+     90.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     -1800.0,
+     2700.0,
+     90.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:01",
+     -1800.0,
+     2700.0,
+     250.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:30",
+     -3200.0,
+     700.0,
+     250.0,
+     1200.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_29",
+   "side": "b",
+   "kind": "foot",
+   "label": "British and French at Helles",
+   "men": 212000,
+   "led": "Ian Hamilton, John de Robeck",
+   "about": "The French also landed for a time on the Asian side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:25",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:24",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:08",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -2300.0,
+     -3700.0,
+     40.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -2300.0,
+     -3700.0,
+     40.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -1350.0,
+     -3000.0,
+     20.0,
+     650.0,
+     150.0,
+     0,
+     0,
+     0.9657,
+     0.25
+    ],
+    [
+     "08:30",
+     -1350.0,
+     -3000.0,
+     20.0,
+     650.0,
+     150.0,
+     0,
+     0,
+     0.8856,
+     0.25
+    ],
+    [
+     "08:38",
+     -1350.0,
+     -3000.0,
+     20.0,
+     650.0,
+     150.0,
+     0,
+     0,
+     0.8856,
+     0.25
+    ],
+    [
+     "10:30",
+     -1050.0,
+     -2750.0,
+     15.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.8237,
+     0.25
+    ],
+    [
+     "11:00",
+     -1050.0,
+     -2750.0,
+     15.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.6795,
+     0.25
+    ],
+    [
+     "14:00",
+     -1050.0,
+     -2750.0,
+     15.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.5422,
+     0.25
+    ],
+    [
+     "16:00",
+     -1050.0,
+     -2750.0,
+     15.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.4278,
+     0.05
+    ],
+    [
+     "18:30",
+     -1050.0,
+     -2750.0,
+     15.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.4278,
+     0.05
+    ]
+   ],
+   "from": "06:00"
+  },
+  {
+   "id": "b_an",
+   "side": "b",
+   "kind": "foot",
+   "label": "Australians and New Zealanders",
+   "men": 147000,
+   "led": "Ian Hamilton, John de Robeck",
+   "about": "The Anzacs.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "anzac",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:11",
+     "08:29",
+     "front"
+    ],
+    [
+     "08:37",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:16",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -900.0,
+     1350.0,
+     80.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -900.0,
+     1350.0,
+     80.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:15",
+     230.0,
+     1500.0,
+     70.0,
+     450.0,
+     110.0,
+     0,
+     0,
+     0.9588,
+     0.25
+    ],
+    [
+     "08:30",
+     230.0,
+     1500.0,
+     70.0,
+     450.0,
+     110.0,
+     0,
+     0,
+     0.8627,
+     0.25
+    ],
+    [
+     "11:00",
+     230.0,
+     1500.0,
+     70.0,
+     450.0,
+     110.0,
+     0,
+     0,
+     0.7253,
+     0.25
+    ],
+    [
+     "11:09",
+     230.0,
+     1500.0,
+     70.0,
+     450.0,
+     110.0,
+     0,
+     0,
+     0.7253,
+     0.25
+    ],
+    [
+     "13:24",
+     520.0,
+     1750.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.6532,
+     0.25
+    ],
+    [
+     "14:00",
+     520.0,
+     1750.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.485,
+     0.25
+    ],
+    [
+     "14:06",
+     520.0,
+     1750.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.485,
+     0.25
+    ],
+    [
+     "15:36",
+     300.0,
+     1550.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.4712,
+     0.05
+    ],
+    [
+     "16:00",
+     300.0,
+     1550.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.3934,
+     0.05
+    ],
+    [
+     "18:30",
+     300.0,
+     1550.0,
+     50.0,
+     600.0,
+     110.0,
+     0,
+     0,
+     0.3934,
+     0.05
+    ]
+   ],
+   "from": "06:00"
+  },
+  {
+   "id": "b_9",
+   "side": "b",
+   "kind": "foot",
+   "label": "British Ninth Corps",
+   "men": 130000,
+   "led": "Ian Hamilton, John de Robeck",
+   "about": "Under General Stopford, who slept on his ship on the day of the landing.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1914",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:25",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -1500.0,
+     2900.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -1500.0,
+     2900.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -1500.0,
+     2900.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -1500.0,
+     2900.0,
+     90.0,
+     700.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -50.0,
+     2850.0,
+     80.0,
+     900.0,
+     130.0,
+     0,
+     0,
+     0.897,
+     0.25
+    ],
+    [
+     "14:00",
+     -50.0,
+     2850.0,
+     80.0,
+     900.0,
+     130.0,
+     0,
+     0,
+     0.6567,
+     0.25
+    ],
+    [
+     "16:00",
+     -50.0,
+     2850.0,
+     80.0,
+     900.0,
+     130.0,
+     0,
+     0,
+     0.5422,
+     0.05
+    ],
+    [
+     "18:30",
+     -50.0,
+     2850.0,
+     80.0,
+     900.0,
+     130.0,
+     0,
+     0,
+     0.5422,
+     0.05
+    ]
+   ],
+   "from": "11:00"
+  }
+ ],
+ "places": [
+  {
+   "name": "Krithia",
+   "kind": "town",
+   "r": -756.0,
+   "f": -2346.0,
+   "note": "Today Alçıtepe. The attackers never reached it."
+  },
+  {
+   "name": "Achi Baba",
+   "kind": "hill",
+   "r": -284.0,
+   "f": -1852.0,
+   "note": "The hill they wanted on the first day."
+  },
+  {
+   "name": "Chunuk Bair",
+   "kind": "hill",
+   "r": 718.0,
+   "f": 1778.0,
+   "note": "Conkbayırı, the key to the ridge."
+  },
+  {
+   "name": "Anzac Cove",
+   "kind": "pass",
+   "r": 132.0,
+   "f": 1482.0,
+   "note": "Arıburnu."
+  },
+  {
+   "name": "Suvla Bay",
+   "kind": "water",
+   "r": -756.0,
+   "f": 3087.0,
+   "note": ""
+  },
+  {
+   "name": "Kilitbahir",
+   "kind": "hill",
+   "r": 2079.0,
+   "f": -790.0,
+   "note": "Forts at the narrowest place of the strait."
+  },
+  {
+   "name": "Çanakkale",
+   "kind": "town",
+   "r": 2552.0,
+   "f": -815.0,
+   "note": ""
+  },
+  {
+   "name": "Front line at Helles",
+   "kind": "trench",
+   "height": 2,
+   "line": [
+    [
+     -1450.0,
+     -2650.0
+    ],
+    [
+     -1000.0,
+     -2600.0
+    ],
+    [
+     -600.0,
+     -2750.0
+    ]
+   ],
+   "r": -1450.0,
+   "f": -2650.0,
+   "note": ""
+  },
+  {
+   "name": "Front line at Anzac",
+   "kind": "trench",
+   "height": 2,
+   "line": [
+    [
+     180.0,
+     1300.0
+    ],
+    [
+     330.0,
+     1500.0
+    ],
+    [
+     420.0,
+     1720.0
+    ]
+   ],
+   "r": 180.0,
+   "f": 1300.0,
+   "note": ""
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Could it have worked?",
+   "Winston Churchill, who had pushed for the attack, lost his post over it. Some still say that bolder leaders could have won. Others think that the plan was hopeless from the first day."
+  ],
+  [
+   "approximate",
+   "Strength",
+   "The bars count everybody who was sent there during the whole campaign, not the men present on one day. The losses include the sick, and many of them came back."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 4.5 to 1 so the whole area fits, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Gallipoli, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Gallipoli_campaign"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "04:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "06:00",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The landings began at dawn. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "11:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Summer heat."
+  },
+  {
+   "at": "15:00",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "A storm in late November flooded the trenches."
+  },
+  {
+   "at": "16:00",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The army left at night. The hour is recorded, the weather is assumed."
+  }
+ ],
+ "month": 2
+}

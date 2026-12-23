@@ -1,0 +1,57 @@
+# dead 8000 50000
+at 16.1550 76.1600
+bearing 180
+scale 1.3
+exag 2
+cover fields
+river 420 6012,-4157 3783,-3156 1744,-2660 -732,-2361 -2032,-2147 -4211,-1565 -7707,-505 Krishna :: The border river between the sultans and Vijayanagara.
+where Near Talikota, on the river Krishna, India :: Dry, open farmland south of a broad river. :: The battle has three names, from three places along the river. The exact field is unknown.
+city Vijayanagara 15.335 76.462 One of the largest cities in the world, today Hampi
+city Bijapur 16.830 75.710 City of Ali Adil Shah
+city Ahmadnagar 19.095 74.750 City of Hussain Nizam Shah
+city Golconda 17.383 78.401 Fort of Ibrahim Qutb Shah
+city Talikota 16.473 76.310 A town north of the river
+place opencamp -200 -3500 Camp of the sultans :: North of the river.
+place opencamp 0 3000 Camp of Rama Raya :: The place is a guess.
+phase 45 07:00 January 1565: one river, six armies :: Five sultans of the Deccan have ended their quarrels. Together they march against the rich empire of Vijayanagara. Rama Raya, its old regent, guards the crossings of the river Krishna with a far larger army. :: attested=The alliance and the guarded river.
+phase 45 The trick at the ford :: For three days the sultans walk along the river, as if they were looking for a crossing. Rama Raya follows on the other side. In the third night they hurry back to the best ford and cross in the dark. :: approximate=The trick, from Portuguese reports.
+phase 50 26 January: the cannons begin :: Now both armies stand south of the river. Cannons open the battle. At first it goes well for Vijayanagara, and the wings of the sultans are pushed back. :: attested=The three parts of each army and the good start. ; disputed=The date and the length of the battle.
+phase 50 Behind the archers :: In the centre stand 2,000 archers. When the enemy rushes at them, they step aside. Behind them wait the guns, row after row. :: approximate=The hidden guns, from later accounts.
+phase 50 A throne on the field :: Rama Raya leaves his litter and sits on a rich throne in the open, to give his men courage. They charge the guns once more. This time the guns are loaded with bags of copper coins. :: approximate=The throne and the coins, from later accounts.
+phase 40 The regent is taken :: Riders cut their way to the throne, and the men who carry it run away. Rama Raya is caught and beheaded. His huge army falls apart, and his capital is plundered and never rebuilt. :: attested=The capture and death of Rama Raya and the end of the capital. ; disputed=Whether two of his generals changed sides.
+unit s_n a foot 18000 deccan-foot -1500,-3150,0,1500,260 Hussain Nizam Shah, centre :: Sultan of Ahmadnagar.
+1300,-3150 @0-1 | 0,-1250 @0-1 | . *0.9784 | !. *0.9461 | !. *0.8922 | !0,-300 *0.8706
+unit s_g a gun 60 bombard -1500,-2950,0,900,120 The hidden guns :: Large ones in front, small ones behind. The number is a guess.
+1300,-2980 @0-1 | 0,-900 @0-1 | . | !. | !. | .
+unit s_a a light 2000 deccan-bow -1500,-2800,0,1200,60 Archers :: They stood in front of the guns and hid them.
+1300,-2850 @0-1 | 0,-700 @0-1 | !. | 1000,-1150 @0-0.3 | . | .
+unit s_r a horse 13000 deccan-rider -200,-3200,0,900,260 Ali Adil Shah, right :: Sultan of Bijapur. He had once been a friend of Rama Raya.
+2600,-3300 @0-1 | 1900,-1100 @0-1 | !1900,-1000 *0.9245 | !1900,-1350 *0.8706 | . *0.8598 | !1700,300 *0.8383
+unit s_s a foot 9000 deccan-foot -200,-3500,0,1000,180 Foot soldiers of Bijapur :: Behind their riders.
+2600,-3600 @0-1 | 1900,-1500 @0-1 | . | !1900,-1650 *0.9461 | . | 1700,-200
+unit s_l a horse 13000 deccan-rider -2800,-3200,0,900,260 Ibrahim Qutb Shah, left :: Sultan of Golconda, with Ali Barid Shah of Bidar.
+100,-3300 @0-1 | -1900,-1100 @0-1 | !-1900,-1000 *0.9137 | !-1900,-1350 *0.8491 | . *0.8383 | !-1700,300 *0.8167
+unit s_m a foot 9000 deccan-foot -2800,-3500,0,1000,180 Foot soldiers of Golconda :: Behind their riders.
+100,-3600 @0-1 | -1900,-1500 @0-1 | . | !-1900,-1650 *0.9461 | . | -1700,-200
+unit s_c a horse 1000 saracen-rider -1000,-3500,0,350,100 The riders who took Rama Raya :: A small troop from the centre.
+1000,-3500 @0-1 | 500,-1600 @0-1 | . | . | 450,-1000 | !250,900 @0-0.5 *0.7844
+unit v_r b foot 38000 vijaya-foot 0,-1500,180,1900,320 Centre :: The mass of the army under Rama Raya.
+1000,-1500 | 0,700 @0-1 | 0,300 | !0,-420 *0.8492 | !0,-430 *0.6783 | ~0,2000 *0.4974
+unit v_k b horse 4000 vijaya-rider 0,-1000,180,700,180 Rama Raya :: The real ruler of the empire, and already old.
+800,-1000 | 0,1500 @0-1 | . | 0,1100 | . | !~-200,1900 *0.3969
+unit v_e b elephant 100 war-elephant 0,-1250,180,1200,120 War elephants :: The number is a guess.
+800,-1250 | 0,1000 @0-1 | . | !0,250 *0.6984 | . *0.5979 | ~100,2300
+unit v_g b gun 40 cannon 0,-1700,180,1600,50 Cannons :: The number is a guess.
+900,-1700 | 0,250 @0-1 | !. | . | . | .
+unit v_t b foot 24000 vijaya-foot 2200,-1500,180,1200,300 Tirumala, left :: Brother of Rama Raya. He fled with what was left of the army.
+2800,-1500 | 1900,500 @0-1 | !1900,-150 *0.9497 | !1900,-650 *0.8995 | . *0.8593 | ~1900,2100 *0.6984
+unit v_h b horse 10000 vijaya-rider 3200,-1200,180,700,240 Riders of Tirumala :: They fought well until the regent was taken.
+3400,-1200 | 2900,500 @0-1 | !2900,-400 *0.9497 | !2700,-1000 *0.8995 | . *0.8693 | ~2800,2300 *0.7487
+unit v_v b foot 24000 vijaya-foot -2200,-1500,180,1200,300 Venkatadri, right :: Another brother. He probably died here.
+-1200,-1500 | -1900,500 @0-1 | !-1900,-150 *0.9497 | !-1900,-650 *0.8995 | . *0.8593 | ~-1900,2100 *0.5979
+unit v_i b horse 10000 vijaya-rider -3200,-1200,180,700,240 Riders of Venkatadri :: They pushed the men of Golconda back.
+-2400,-1200 | -2900,500 @0-1 | !-2900,-400 *0.9497 | !-2700,-1000 *0.8995 | . *0.8693 | ~-2800,2300 *0.6984
+unit v_a b light 20000 vijaya-bow 0,-1650,180,2600,120 Archers :: They walked in front of the foot soldiers.
+900,-1650 | 0,400 @0-1 | !0,150 *0.9497 | 0,500 *0.8995 | . *0.8492 | ~0,1900 *0.6984
+doubt disputed What really happened :: The accounts of this battle do not agree on the place, the day, the length or the moves. This replay follows the version of the historian Robert Sewell.
+doubt disputed How many fought and died :: Vijayanagara is put at about 130,000 men and more than 100,000 dead, which nobody can check. The size of the other army is a guess. The replay shows 50,000 dead.

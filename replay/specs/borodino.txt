@@ -1,0 +1,89 @@
+at 55.5120 35.8350
+bearing 90
+scale 1.1
+exag 2
+cover fields
+level detailed
+lossword lost
+dead 35000 45000
+river 40 1384,-5094 1243,-4653 919,-4378 515,-4177 343,-3805 172,-3415 -71,-3392 10,-3020 -222,-2521 -546,-2097 -677,-1771 -1061,-1536 -1020,-986 -1293,-928 -1616,-481 -2132,-143 -2455,298 -2485,688 -2940,888 -3425,1238 -3213,1645 -4839,1513 -5466,1897 Kolocha :: A small river with steep banks. It covers the Russian right wing.
+where Borodino, west of Moscow, Russia :: Fields, low hills and thick woods beside the new road from Smolensk to Moscow. :: The villages, the river and the earthworks are in their real places. The woods are drawn roughly.
+city Moscow 55.752 37.617 The French entered it a week later
+city Smolensk 54.783 32.045 Burned in August
+city Mozhaysk 55.503 36.030 The Russians retreated through it
+place town;size=350;landmark=church -1687 -780 Borodino ::
+place town;size=260;landmark=null 51 260 Semyonovskaya :: Russian guns stood here above the stream.
+place town;size=220;landmark=null 2122 -100 Utitsa :: On the old road to Smolensk.
+place town;size=220;landmark=null -1869 850 Gorki :: Kutuzov's place for much of the day.
+trench 9 -1220,-420 -1030,-520 -840,-420 Raevsky redoubt :: A great earthwork with 19 heavy guns, open at the back.
+trench 7 330,0 420,-90 510,0 First flèche :: Three small earthworks in the shape of arrowheads.
+trench 7 560,70 650,-30 740,70 Second flèche ::
+trench 7 440,190 530,100 620,190 Third flèche ::
+trench 7 480,-2130 560,-2230 640,-2130 Shevardino redoubt :: Taken by the French two days before. Napoleon sat near it.
+wood 1000,-1500 1900,-1500 1900,-350 1350,150 950,-300
+wood 1250,300 1900,150 1900,1500 1250,1500
+wood 2450,-1300 3400,-1300 3400,800 2450,800
+side a #2f5fa8
+side b #3f7a45
+view 1 -100,-900,3300,-35,30
+view 2 500,-200,1500,-50,22
+view 3 300,100,1400,-60,20
+view 4 -1900,-900,2300,50,24
+view 5 -950,-350,1500,-50,20
+view 6 -300,300,3200,-150,28
+phase 60 05:15 The road to Moscow :: Since June Napoleon has marched into Russia, and the Russians have only retreated. On 7 September 1812 old Mikhail Kutuzov makes a stand at the village of Borodino. About 250,000 men and more than a thousand guns stand on a few kilometres of ground. :: attested=The size of the armies and the place.
+phase 190 Bagration's arrowheads :: At six a hundred French guns open fire. Davout attacks three small earthworks on the Russian left, the flèches. They change hands again and again. Davout's horse is killed under him, and General Rapp is wounded for the 22nd time in his life. :: attested=The hour, the guns, the attacks and the wounds of Davout's officers.
+phase 150 Prince Bagration falls :: Ney, Murat and Davout attack seven times in all. Prince Bagration leads the counterattacks himself until a splinter of a cannonball hits his leg. His men lose heart and give up the earthworks. In the middle one French brigade takes the great redoubt and is thrown out with the bayonet. :: attested=The seven attacks, Bagration's wound and the first fight for the redoubt. ; approximate=The order of events in the smoke.
+phase 150 Cossacks in the rear :: Far in the north Platov's Cossacks and Uvarov's riders cross the river and appear behind the French. They win no fight. But Eugène stops his next attack for two hours, and the Russians can fill the holes in their line. :: attested=The raid of about 8,000 riders and the delay of two hours.
+phase 90 The great redoubt :: At two o'clock Eugène's foot soldiers attack from the front, and heavy horsemen ride in from the back. General Caulaincourt is killed at the entrance. Saxon and Polish riders force their horses in through the gaps for the guns. The redoubt falls. :: attested=The hour, Caulaincourt's death and the ride through the gaps. ; approximate=The end came at about half past three.
+phase 150 Napoleon keeps his Guard :: His marshals beg for the last reserve. Napoleon, who is ill with a cold, says no. The Russians go back in the night. At least 68,000 men are dead or wounded in one day. A week later Napoleon is in Moscow, and nobody offers him peace. :: attested=The refusal, the retreat and the enormous losses. ; disputed=The exact number of dead and wounded.
+unit f_e a foot 14000 french-line,italian-1812:.3 -1500,-2400,0,1100,220 Eugène's divisions :: Eugène de Beauharnais, Napoleon's stepson, with Frenchmen and Italians.
+. | !-1550,-1250 *0.96 | !-1250,-900,20 *0.88 | -1300,-1150,-40 | !-950,-560,0 *0.72 | -850,-100
+unit f_m a foot 11000 french-line 0,-1900,0,600,200 Morand and Gérard :: Their brigade under Bonnamy took the redoubt in the morning and was thrown out again.
+. | -500,-1200 | !-850,-600,-25 *0.8 | !-600,-850 *0.76 | !-700,-450,-20 *0.66 | -550,50
+unit f_d a foot 20000 french-line 950,-2000,0,1100,260 Davout :: Louis-Nicolas Davout with the divisions of Compans, Dessaix and Friant.
+700,-1500 | !560,-230 *0.82 | !420,130,-10 *0.68 | !300,250 *0.64 | . *0.62 | 300,500
+unit f_n a foot 10000 french-line,westphalian:.2 200,-2000,0,800,200 Ney :: Michel Ney, called the bravest of the brave. Men from Württemberg fought under him.
+100,-1500 | !250,-330 *0.86 | !-30,60 *0.72 | !-100,180 *0.68 | . *0.66 | -150,450
+unit f_j a foot 9000 westphalian 500,-2700,0,700,200 Junot's Westphalians :: Germans from the kingdom of Napoleon's brother Jérôme.
+. | 900,-1500 | !1100,-700,20 *0.88 | !1500,-100,20 *0.78 | !*0.75 | .
+unit f_p a foot 10000 polish-1812 2300,-3000,0,700,220 Poniatowski's Poles :: Prince Józef Poniatowski. He was to go round the Russian left through the woods.
+2300,-2000 | !2150,-330 *0.92 | !2150,-450 *0.88 | !2150,-100 *0.83 | !2150,300 *0.79 | 2150,600
+unit f_c a horse 11000 cuirassier,hussar:.4 200,-3000,0,1300,200 Murat's horsemen :: Joachim Murat, King of Naples, led the cavalry of the whole army.
+. | 200,-1000 | !-250,-150 *0.86 | !-500,-350 *0.76 | !-350,150,-15 *0.68 | -300,250
+unit f_k a horse 9000 cuirassier,saxon-cuirassier:.4 -500,-3000,0,1000,190 Caulaincourt, Saxons and Poles :: General Auguste de Caulaincourt took over when Montbrun was killed.
+. | -700,-1700 | -600,-1300 | !-600,-900 *0.86 | !-880,-150,-45 *0.6 | -900,300,-10
+unit f_g a foot 18500 imperial-guard 300,-3600,0,1200,260 Imperial Guard :: The last reserve. It never fought that day.
+. | 300,-2700 | . | . | . | 200,-1900
+unit f_a a gun 580 field-gun -100,-1700,0,2700,60 French guns :: Napoleon had 587 of them.
+. | !100,-900,0,2500,60 | !*0.97 | !-200,-600,-5 | !-300,-450,0,2300,60 *0.95 | !-200,-100 *0.94
+unit f_h a foot 10000 westphalian:.5,french-line -1500,-4000,0,900,220 Other troops :: They guarded the roads and the camp.
+. | . | . | -2000,-2600,-60 | . | .
+unit r_v b foot 14000 russian-1812 550,400,180,1000,220 Borozdin and Vorontsov :: Vorontsov's grenadiers stood in the flèches.
+. | !560,60 *0.7 | !500,550 *0.42 | 450,800 *0.4 | . | 400,2300,200 *0.39
+unit r_n b foot 9000 russian-1812 200,900,180,700,200 Grenadiers sent as help :: Three regiments of the Guard and eight battalions of grenadiers.
+. | !250,350 *0.88 | !200,480 *0.68 | !150,600 *0.62 | !*0.56 | 100,2300
+unit r_r b foot 11000 russian-1812 -900,50,180,900,200 Raevsky :: Nikolay Raevsky's corps held the great redoubt in the morning.
+. | !-950,-250 *0.95 | !-850,-50 *0.62 | -700,900 *0.58 | . | -500,2500
+unit r_y b foot 9000 russian-1812 -1500,500,180,800,200 Dokhturov :: Dmitry Dokhturov.
+. | . | -300,450 | !-150,520 *0.85 | !*0.72 | -200,2200
+unit r_o b foot 10000 russian-1812 -2600,1000,195,900,200 Osterman-Tolstoy :: His men stood on the quiet right wing and were moved to the middle.
+. | . | -1600,900 @0.3-1 | -850,150,180 @0-0.6 | !-850,150 *0.55 | -800,2100
+unit r_b b foot 10000 russian-1812 -3300,1900,195,900,200 Baggovut :: Sent from the far right to the far left.
+. | -1700,1700 @0.4-1 | 900,1500,180 @0-1 | !1900,750 *0.88 @0-0.5 | !1900,900 *0.8 | 1800,2400
+unit r_t b foot 9000 russian-1812,russian-jaeger:.2 2150,500,180,700,220 Tuchkov :: Nikolay Tuchkov was mortally wounded at the hill of Utitsa.
+. | !2150,150 *0.86 | !2150,250 *0.78 | !2150,700 *0.7 | !2150,850 *0.66 | 2000,2500
+unit r_m b foot 10000 opolchenie 2400,1700,180,900,200 Militia :: Men with pikes and axes. They were not ready to fight.
+. | . | . | . | . | 2100,3200
+unit r_g b foot 16000 russian-1812 -200,1700,180,1100,240 Guard and reserve :: The last Russian reserve.
+. | . | 0,1300 | !-150,1100 *0.95 | !-450,850 *0.84 | -350,2700
+unit r_k b horse 8000 russian-cuirassier -700,1300,180,1000,180 Cuirassiers and Guard cavalry :: They stopped the French behind the fallen redoubt.
+. | 200,900 | !300,250 *0.8 | -400,900 | !-650,350 *0.62 | -600,2300
+unit r_u b horse 8000 cossack,hussar:.4 -3700,1700,190,900,170 Platov and Uvarov :: Matvei Platov's Cossacks and light cavalry.
+. | -3900,1000 | -3700,-300,190 @0.2-1 | !-2300,-1600,130 *0.95 @0-0.5 | -3300,300,30 | -2800,1700,180
+unit r_e b horse 9000 hussar,cossack:.2 -1300,1200,180,1000,170 Light cavalry :: Riders of three cavalry corps.
+. | . | -900,800 | !-1000,300 *0.85 | !*0.72 | -1000,2300
+unit r_a b gun 630 field-gun -400,350,185,3000,60 Russian guns :: Many of them stood unused in the reserve after their commander Kutaisov was killed.
+. | !. *0.99 | !-450,500 *0.97 | !. *0.96 | !-450,650 *0.93 | -400,2200
+doubt disputed Losses :: The French losses are given between 30,000 and 42,000 and the Russian ones between 40,000 and 53,000. The replay shows 35,000 and 45,000.
+doubt approximate The Russian numbers :: The replay shows about 124,000 men. Among them are 10,000 militiamen, who did not fight.

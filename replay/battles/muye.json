@@ -102,7 +102,7 @@
    [
     "Strength",
     "About 48,000",
-    "170,000 by tradition"
+    "50,000 to 70,000 in one estimate; 170,000 by tradition"
    ],
    [
     "Losses",
@@ -2386,6 +2386,16 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Zhou",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Shang",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2399,5 +2409,14 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "A cold, grey morning is assumed."
+  }
  ]
 }

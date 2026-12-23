@@ -1,0 +1,58 @@
+at 50.020 2.750
+bearing 60
+scale 3
+exag 2
+cover fields
+clock days
+dead 620000 500000
+lossword lost
+level outline
+where The Somme, near Albert, northern France :: Chalk hills with small woods and villages, north of the river. :: The villages were rebuilt after the war. Nearly five months are pressed into one replay.
+city Amiens 49.894 2.296 The main base behind the front
+city Paris 48.857 2.352 The French capital
+river 45 5000,2600 4300,1400 2571,700 2600,-200 1900,-1300 900,-3100 -300,-5000 River Somme :: Wide and marshy.
+place town -550 -2435 Albert :: 
+place hill -1818 -630 Thiepval :: Today the largest British war memorial.
+place town -3194 -716 Beaumont-Hamel :: 
+place town -936 -65 Pozières :: 
+place town 559 1412 Delville Wood :: 
+place town -72 2024 Flers :: 
+place town -1503 3621 Bapaume :: A goal for the first days, never reached.
+trench 3 -5100,-300 -3525,-250 -3000,-800 -1900,-800 -850,-1150 100,-1250 750,100 1700,-50 2300,300 3300,300 4400,600 German first line :: Deep shelters in the chalk.
+trench 2 -2800,500 -1500,300 -600,600 300,900 1500,1300 2700,1600 German second line :: 
+wood 380,1250 780,1250 800,1650 400,1650
+wood -250,300 150,350 100,750 -300,700
+side a #1668a8
+side b #4d5a52
+phase 150 04:00 1 July 1916 :: For a week guns have fired at the German trenches. At half past seven the whistles blow. The shelters are deep, and the machine guns are still there. On this one day the British lose 57,000 men, more than 19,000 of them killed. :: attested=The attack and the British losses.
+phase 120 The south gets through :: The French, by the river, and the British next to them take nearly all their goals. On 14 July a surprise attack before dawn breaks into the second line. But the cavalry comes too late. :: attested=The success in the south and the night attack on Bazentin ridge.
+phase 150 Woods and windmills :: Summer turns into a fight for single woods and hills. South Africans hold Delville Wood for six days. Australians take the ruins of Pozières. :: attested=The fights for Delville Wood and Pozières.
+phase 120 15 September: the tank :: Near Flers something new crawls out of the mist. It is the first attack with tanks in history. Of 49 machines, many break down, but the front moves two kilometres. :: attested=The first tanks. ; estimated=Their number, usually given as 49.
+phase 150 Mud :: Thiepval falls at last, three months late. Rain turns the field into a swamp. The last attack, by the Ancre stream, ends in snow on 18 November. :: attested=The fall of Thiepval, the battle of the Ancre and the end on 18 November.
+phase 90 Ten kilometres :: The allies have gone forward about ten kilometres. More than a million men are dead, wounded or missing. In spring the Germans go back to a stronger line by themselves. :: attested=The later retreat to the Hindenburg Line. ; estimated=The losses and the depth of the advance.
+unit b_3 a foot 114000 british-1914 -4400,-1200,-5,1200,170 Third Army at Gommecourt :: An attack meant to draw off the enemy.
+!-4300,-600 *0.8 | ~-4400,-1100 *0.79 | . | . | . | .
+unit b_n a foot 323000 british-1914 -2500,-1700,0,1700,180 Northern corps :: On 1 July the Newfoundland Regiment was nearly wiped out here in half an hour.
+!-2500,-1050 *0.72 | *0.7 | . | !-2300,-800 *0.65 | !-2700,-200 *0.48 | .
+unit b_c a foot 323000 british-1914,anzac:.3 -650,-2100,0,1200,180 British centre and Australians :: 
+!-650,-1450 *0.78 | !-600,-900 *0.72 | !-900,100 *0.58 | !-900,900 *0.52 | !-1100,1400 *0.46 | .
+unit b_s a foot 323000 british-1914 700,-900,0,1100,180 British right :: 
+!700,150 *0.88 | !200,700 *0.8 | !500,1350 *0.68 | !250,2100 *0.56 | !100,2600 *0.47 | .
+unit f_6 a foot 361000 french-1914 3000,-900,15,1900,180 French Sixth Army, Fayolle :: Led by General Foch.
+!3000,700 *0.94 | !3100,1300 *0.88 | !3000,1700 *0.8 | !2700,2200 *0.72 | !2600,2700 *0.62 | .
+unit b_t a tank 49 tank-ww1 100,-1500,0,900,100 First tanks :: They moved at the speed of a walking man.
+- | - | 100,500 | !50,1950 *0.4 @0.05-0.9 | *0.3 | .
+unit b_g a gun 80 siege-gun 200,-2400,0,5000,50 Allied guns :: They fired 1.5 million shells in the first week.
+!. | !300,-1500 | !300,-900 | !300,-300 | !300,300 | .
+unit g_1 b foot 171000 german-1914 -2600,-450,180,2200,130 Northern divisions :: 
+!. *0.92 | *0.88 | !*0.8 | !*0.7 | !-2300,500 *0.45 | .
+unit g_2 b foot 171000 german-1914 0,-600,180,1900,130 Middle divisions :: 
+!-100,-200 *0.8 | !-100,1000 *0.66 | !-300,1300 *0.55 | !-300,2500 *0.45 | !-300,3000 *0.36 | .
+unit g_3 b foot 152000 german-1914 3000,700,190,1900,130 Southern divisions :: 
+!~3000,1500 *0.7 | !3100,2000 *0.6 | !*0.5 | !2700,2900 *0.42 | !2600,3300 *0.36 | .
+unit g_r b foot 494000 german-1914 0,4800,180,2600,250 Fresh divisions :: They came from other parts of the front, many from Verdun.
+. | 200,3200 | !400,2100 *0.85 | !300,3100 *0.7 | !100,3600,180,3600,180 *0.52 | .
+unit g_g b gun 60 field-gun 200,1500,180,4800,50 German guns :: 
+!. | !200,2300 | !. | !200,3500 | !200,4100 | .
+doubt disputed Lions led by donkeys? :: Many blamed General Haig for the losses. Others point out that the attack took pressure off Verdun, that the army learned from it, and that nobody on any side had yet found an answer to trenches.
+doubt approximate Strength :: The bars are a rough count of the men who passed through the battle in nearly five months. On a single day far fewer were there.

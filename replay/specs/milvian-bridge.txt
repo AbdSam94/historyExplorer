@@ -8,7 +8,7 @@ river 75 -2967,-4911 -2415,-3058 -2553,-1853 -1587,-834 -1725,0 -828,417 -138,60
 where North of Rome, where the Via Flaminia crosses the Tiber :: The road comes down between low hills to the river plain. The old Milvian Bridge still stands. :: The bridge is certain. Where the lines stood on the northern bank is an estimate.
 city Rome 41.893 12.483 Held by Maxentius
 city Malborghetto 42.044 12.486 Where Constantine is thought to have camped
-place town -124 593 Milvian Bridge :: Partly cut by Maxentius, with a bridge of boats beside it.
+place bridge -124 593 Milvian Bridge :: Partly cut by Maxentius, with a bridge of boats beside it.
 place camp -483 -2224 Via Flaminia :: Constantine's road to Rome.
 phase 60 08:00 The night before :: Two rulers fight for Rome. Constantine later says that he saw a sign in the sky and was told that he would win under it. His men come down the Via Flaminia. :: attested=The march down the Via Flaminia. ; disputed=The vision. The writers tell it in different ways.
 phase 60 Backs to the river :: Maxentius could have waited behind Rome's walls. Instead he brings his army over the Tiber on a bridge of boats and draws it up with the river close behind. :: attested=The army stood with the river at its back, and the stone bridge had been cut.

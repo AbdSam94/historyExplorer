@@ -64,6 +64,6 @@ window.makeMap = (loc, frame, alternatives, open3d) => {
   for (const t of ['pointerup', 'pointercancel']) box.addEventListener(t, e => { held.delete(e.pointerId); apart = 0; if (!held.size) box.classList.remove('drag'); });
   box.addEventListener('dblclick', e => { if (e.target !== pin) zoom(2, e.clientX, e.clientY); });
   new ResizeObserver(() => { if (!box.hidden) draw(); }).observe(box);
-  return { go, zoom, draw, get state() { return { s, x, y }; }, pinShare: [at[0] / size[0], at[1] / size[1]] };
+  return { go, zoom, draw, relabel() { dots.forEach(d => d.w = 0); if (!box.hidden) draw(); }, get state() { return { s, x, y }; }, pinShare: [at[0] / size[0], at[1] / size[1]] };
 };
 }

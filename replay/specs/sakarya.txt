@@ -1,0 +1,60 @@
+at 39.4000 32.1500
+bearing 225
+scale 10
+exag 1.8
+cover steppe
+clock days
+level detailed
+lossword lost
+dead 30300 23354
+river 45 1907,5329 1595,4906 1383,4516 627,4397 127,4086 102,3515 -89,3270 -7,2664 -524,2273 -343,1716 -392,1634 152,1343 700,1429 1049,1131 1347,548 1868,208 2496,-42 2670,-398 3004,-830 3793,-1301 4462,-1831 5061,-1867 Sakarya :: The river makes a great loop here. Its banks are steep and there were only two bridges.
+trench 3 -1923,189 -1660,678 -1204,567 -584,711 -161,988 86,1205 Gök :: A shallow stream that runs into the Sakarya.
+where The river Sakarya west of Ankara, Turkey :: A dry plateau with bare, rocky ridges between the river and Ankara. The front was about 100 km long. :: The river, the towns and Mount Çal are in their real places, but the whole area is shrunk ten to one.
+city Ankara 39.933 32.860 Seat of the Turkish national government
+city Eskişehir 39.776 30.520 Taken by the Greeks in July
+city İzmir 38.420 27.140 The Greek base on the coast
+place town;count=26;style=ancient;landmark=mosque 1464 -1500 Polatlı :: Turkish headquarters, on the railway.
+place town;count=16;style=ancient;landmark=mosque -1861 -2400 Haymana ::
+place hill -1044 -416 Mount Çal :: The key to the whole line.
+place town;count=16;style=ancient;landmark=null 4103 3317 Sivrihisar ::
+trench 4 1900,-500 1400,-250 700,50 0,50 -700,250 -1500,-50 -2300,-400 Turkish trenches ::
+side a #b8322c
+side b #2f62ad
+view 1 1100,1500,3300,-60,30
+view 2 -200,1500,2500,-40,26
+view 3 -700,200,2300,-40,26
+view 4 -900,-500,2100,-40,24
+view 5 0,-300,2600,-50,26
+view 6 300,1600,3300,-140,30
+phase 90 06:00 The last river before Ankara :: In August 1921 the Greek army under King Constantine marches on Ankara, the seat of Mustafa Kemal's government. The Turks have gone back behind the river Sakarya. In the hills on the far side they dig in. :: attested=The march on Ankara and the position behind the river.
+phase 90 Nine days through the dry land :: The Greeks march for nine days, some of them along the edge of the salt desert. There is hardly any water. On 23 August they meet the first Turkish posts south of the little river Gök. :: attested=The nine days, the thirst and the date.
+phase 120 Hill after hill :: On 26 August the Greeks attack along the whole line. They wade through the Gök and climb. Every ridge has to be stormed against machine guns. The Turks lose so many officers that they later call it the Officers' Battle. :: attested=The attack of 26 August and the name of the battle.
+phase 120 Mount Çal :: On 2 September Mount Çal is lost. In ten days the Greeks have moved 16 km forward and are only 50 km from Ankara. But their way round the Turkish left has failed, and every man is already in the line. :: attested=The fall of Mount Çal, the 16 km and the 50 km.
+phase 120 No bread, no shells :: Turkish riders attack the long Greek supply roads. For days neither food nor ammunition reaches the front. On 8 September Mustafa Kemal himself leads a small counterattack near Mount Çal. The Greek line holds, but the king is afraid for his flank. :: attested=The raids, the hunger and the counterattack of 8 September.
+phase 100 Back over the river :: After 21 days the Greeks go back across the Sakarya. They blow up bridges and railways and burn villages behind them. Kemal gets the title Gazi and the rank of marshal. A year later the Turks attack, and the war ends at the sea. :: attested=The 21 days, the retreat, the destruction and the title.
+unit t_r a foot 20000 turk-1921 1750,-650,0,1000,120 Turkish right wing :: In the hills by the river west of Polatlı.
+. | . | !*0.93 | !*0.87 | !1700,-450,0 *0.8 | !1900,300,0 *0.77
+unit t_c a foot 24000 turk-1921 500,-200,0,1300,130 Turkish centre :: İsmet Pasha commanded the western front.
+. | . | !450,-450 *0.86 | !350,-1050 *0.74 | !400,-950 *0.68 | !500,700 *0.66
+unit t_l a foot 24000 turk-1921 -1050,-50,0,1300,130 Turkish left wing :: It had to stretch farther and farther east.
+. | . | !-1150,-500 *0.82 | !-1250,-1350 *0.66 | !-1150,-900 *0.6 | !-700,500 *0.58
+unit t_x a foot 18000 turk-1921 200,-2000,0,900,160 New recruits and reserves :: Fresh men kept coming from Ankara during the battle.
+. | . | 100,-1500 | !-2400,-1250,10 *0.88 | !-2200,-900 *0.8 | -1300,300
+unit t_h a horse 9000 turk-1921-rider -3300,-700,20,600,110 Turkish cavalry :: It rode behind the Greek army and attacked its columns.
+. | -3400,300 | !-3200,1100,40 *0.96 | -2900,2200,70 | !-1300,3500,100 *0.9 @0-0.6 | !300,3700,30 *0.88
+unit t_g a gun 196 field-gun 200,-900,0,2600,30 Turkish guns :: 196 against 386.
+. | . | !200,-1100 | !100,-1700 *0.95 | !. | 200,-600
+unit g_1 b foot 32000 greek-1921 3000,3900,215,1000,180 Greek left ::
+. | 1500,1900,190 | !1250,450,185 *0.92 | !1000,-250,180 *0.86 | !*0.82 | 2300,3000,30 *0.8 @0-1
+unit g_2 b foot 34000 greek-1921 2100,4500,210,1000,180 Greek centre :: The main attack in the middle.
+. | 0,2050,190 | !50,300,180 *0.88 | !-50,-650,180 *0.8 | !*0.76 | 1400,3300,30 *0.75 @0-1
+unit g_3 b foot 34000 greek-1921 1200,5000,200,1000,180 Greek right :: It was to go round the Turkish left wing.
+. | -1500,1900,185 @0-1 | !-1300,350,180 *0.88 | !-1500,-450,175 *0.78 | !*0.74 | 300,3700,30 *0.73 @0-1
+unit g_h b horse 2500 greek-1921-rider 700,5200,195,500,110 Greek cavalry ::
+. | -2700,2200,190 @0-1 | !-2800,600 *0.92 | !-2700,-300 *0.85 | -2400,700 | -200,3900,30 @0-1
+unit g_g b gun 386 field-gun,howitzer:.3 2400,4300,210,1500,30 Greek guns ::
+. | 200,2300,190,2600,30 | !0,1100,180 | !-100,400 | !*0.97 | 1500,3000,30 @0-1
+unit g_s b foot 12000 greek-1921 3200,4700,210,500,300 Supply columns :: The army had 840 lorries.
+. | 1300,3800 | 700,2900 | . | !*0.9 | 2700,4900
+doubt approximate Losses :: The Turkish count here holds 3,700 dead, 18,480 wounded and about 8,000 missing. Turkish lists of missing men and deserters also cover the weeks before the battle.
+doubt disputed Numbers :: The Turkish army is given as about 96,000 and the Greek one as about 120,000 men. The replay follows these figures.

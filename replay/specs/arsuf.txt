@@ -1,0 +1,60 @@
+at 32.2080 34.8300
+bearing 90
+scale 1
+exag 1.5
+sea
+cover mediterranean
+level detailed
+dead 700 7000
+where The coast north of Arsuf, Israel :: A narrow plain between the sea and a wood of oaks. The ruined town of Arsuf stands on a cliff above the water. :: The town and the coast are certain. The wood is gone today, and its edge here is an estimate.
+city Acre 32.927 35.083 Taken by the Crusaders in July 1191
+city Jaffa 32.053 34.753 The next goal of the march
+city Jerusalem 31.778 35.235 The real aim of the crusade
+place town;count=25;style=desert;landmark=null 1500 -2050 Arsuf :: A small walled town by the sea.
+place opencamp;size=420 -3700 -950 Last camp ::
+wood -5200,900 -3000,700 -1000,850 800,750 2300,1000 2600,2600 700,3000 -2500,2900 -5200,2700
+side a #b03a2e
+side b #2f6f4f
+view 1 -700,-900,3200,-60,28
+view 2 -900,-900,1500,-60,22
+view 3 -800,-1000,1000,-50,20
+view 4 -1300,-600,1300,-60,20
+view 5 -500,-100,2200,-50,24
+view 6 200,600,2800,-40,28
+phase 90 06:30 The long march south :: On 7 September 1191 Richard the Lionheart is on his way from Acre to Jaffa. He has been marching since August. The sea covers his right side. The knights ride near the water, and foot soldiers with crossbows walk on the land side to protect their horses. In the wood on the left waits Saladin's army. :: attested=The march along the sea and the army in the wood. ; disputed=The Crusaders had between 11,000 and 20,000 men.
+phase 120 Drums and arrows :: Saladin's army bursts out of the wood with drums, trumpets and cymbals. Sudanese and Bedouin foot soldiers shoot first and then let the horse archers through. Richard's order is to keep the ranks and walk on. :: attested=The noise, the attacks in turns and the order to stay together. ; approximate=The hours.
+phase 150 The rearguard walks backwards :: Saladin turns his weight on the last group, the Knights Hospitaller. Some of their foot soldiers walk backwards to keep their faces to the enemy. It is hot, and horses fall. Their master Garnier asks again and again for leave to attack. Richard says no. :: attested=The pressure on the Hospitallers, the men who walked backwards and the refused requests.
+phase 30 Saint George! :: Two knights cannot wait any longer. They ride out with the cry "Saint George!" and all the Hospitallers follow. Then the French charge too. Richard sees that he must support them and sends in everybody. :: attested=The two knights, the cry and the general charge. ; disputed=Perhaps Richard had given them leave to choose the moment.
+phase 45 The sultan almost alone :: Saladin's right wing stands too close to escape. Some of his riders have even got down from their horses to shoot better. The whole line breaks. An eyewitness finds only 17 guards and one drummer beside the sultan. :: attested=The report of Baha al-Din, who was there.
+phase 75 Three charges :: Richard stops his knights twice so that nobody rides into a trap. James of Avesnes went too far and is dead. Taqi al-Din strikes back with 700 of the sultan's guards. After a third charge the Ayyubids vanish in the hills. The Crusaders now hold the coast. :: attested=The three charges, the 700 guards and the death of James of Avesnes. ; disputed=The chronicles count 7,000 dead on Saladin's side. That is probably too many.
+unit c_t a horse 250 templar,turk-bow-rider:.2 300,-1500,90,380,60 Knights Templar :: The vanguard, under Robert de Sablé.
+900,-1650 | 1150,-1650 | 1350,-1600 | 1350,-1400,20 | !1300,-250,10 *0.97 | !1450,1300,20 *0.95
+unit c_r a horse 350 knight -250,-1450,90,480,60 Richard's own knights :: Angevins, Poitevins, English and Normans, with the great banner on its wagon.
+350,-1550 | 650,-1550 | 850,-1500 | 850,-1250,10 | !750,-150,0 *0.97 | !700,1400,10 *0.94
+unit c_f a horse 350 knight,norman-knight:.3 -900,-1400,90,480,60 French and Flemings :: Hugh of Burgundy and James of Avesnes rode here.
+-300,-1450 | 0,-1450 | !200,-1450 *0.98 | !150,-500,0 *0.95 | !0,350,0 *0.88 | !-200,1500,0 *0.83
+unit c_h a horse 250 hospitaller -1650,-1350,90,360,60 Knights Hospitaller :: The rearguard, under Garnier de Nablus.
+-1050,-1350 | !-750,-1350 *0.98 | !-600,-1350 *0.93 | !-600,-350,-5 *0.88 | !-700,450,0 *0.84 | !-900,1400,0 *0.8
+unit c_1 a foot 2500 crusader-foot,crusader-crossbow 350,-1250,70,650,60 Foot of the vanguard :: Spearmen and crossbowmen on the land side.
+950,-1350 | !1200,-1350,40 *0.995 | !1350,-1300,30 *0.99 | . | 1350,-1100 | 1350,-1450,60
+unit c_2 a foot 3000 crusader-foot,crusader-crossbow -350,-1200,75,700,60 Foot of the middle ::
+250,-1250 | !500,-1250,30 *0.99 | !650,-1200,15 *0.98 | . | 650,-1000 | 850,-1350,60
+unit c_3 a foot 2500 crusader-foot,crusader-crossbow -1100,-1150,75,650,60 Foot of the French ::
+-500,-1150 | !-250,-1150,20 *0.985 | !-80,-1150,5 *0.965 | . | 0,-950 | 300,-1250,60
+unit c_4 a foot 2000 crusader-foot,crusader-crossbow -1800,-1150,75,450,70 Foot of the Hospitallers :: They had to face the enemy while they walked.
+-1250,-1150 | !-950,-1150,-20,600,60 *0.97 | !-800,-1150,-30 *0.92 | . | -700,-900,0 | -300,-1150,60
+unit c_b a foot 800 levy,crusader-foot:.3 -700,-1750,90,900,60 Baggage by the sea :: Carts and pack animals, kept on the safe side.
+0,-1900 | 400,-1900 | 700,-1900 | . | . | 1050,-1850
+unit s_f b light 5000 sudanese-bow,saracen:.3 -600,1100,180,1900,130 Sudanese and Bedouins :: Foot soldiers with bows and javelins.
+-600,700 | !-450,-650,180,1700,110 *0.96 | !-450,-600 *0.92 | !-350,0,180 *0.8 | ~-200,1900 *0.72 | ~200,4300 *0.7
+unit s_l b horse 6000 turk-bow-rider 700,1500,180,1500,150 Left wing :: Turkish riders with bows.
+600,1000 | !750,-450,180,1300,130 *0.985 | !650,-300 *0.975 | !750,150 *0.96 | ~900,2100 *0.9 | ~1400,4900 *0.85
+unit s_c b horse 6000 turk-bow-rider,saracen-rider:.4 -700,1700,180,1500,150 Centre :: Saladin directed the battle from here, with his drummers.
+-600,1200 | !-500,-250,180,1300,130 *0.985 | !-450,-250 *0.97 | !-350,250 *0.9 | ~-300,2300 *0.8 | ~100,4900 *0.76
+unit s_r b horse 7300 turk-bow-rider,saracen-rider:.5 -2300,1500,180,1500,150 Right wing :: It pressed the Hospitallers hardest.
+-2100,900 | !-1750,-400,165,1200,140 *0.98 | !-1250,-750,150,1100,140 *0.95 | !-1100,-250,170 *0.7 | ~-1500,1900 *0.55 | ~-1700,4700 *0.52
+unit s_g b horse 700 mamluk -300,2400,180,350,60 Guard of the sultan :: Taqi al-Din, Saladin's nephew, led it back into the fight.
+-300,1900 | -300,900 | -300,700 | -350,900 | -500,2000 | !-650,1900,180 *0.6
+doubt disputed Did the Hospitallers disobey? :: The usual story says that they charged against orders. It rests on two related sources. Richard's own letters do not say so.
+doubt disputed Losses of Ayyubid Sultanate :: Christian chroniclers count 7,000 dead and 32 emirs. The true number may be lower. The count in the replay is a guess.
+doubt disputed The numbers :: One modern estimate gives Richard 20,000 men, another 11,200. Saladin is usually given about 25,000, almost all on horseback. The replay shows the smaller Crusader army with its baggage.

@@ -1,0 +1,1974 @@
+{
+ "id": "orleans",
+ "title": "Siege of Orléans, 1429",
+ "summary": "The siege ended nine days after Joan of Arc arrived.",
+ "date": "October 1428 to May 1429",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Orléans, on the River Loire, France",
+  "text": "A walled city on the northern bank, with a long bridge to the south.",
+  "note": "The bridge and the city are certain. The English forts are placed from old descriptions.",
+  "at": [
+   47.899,
+   1.91
+  ],
+  "label": "Siege of Orléans",
+  "views": [
+   [
+    "Region",
+    47.899,
+    1.91,
+    2.4
+   ],
+   [
+    "Battlefield",
+    47.899,
+    1.91,
+    61.1
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/orleans-region.jpg",
+    "x": 0.495574951171875,
+    "y": 0.33740234375,
+    "w": 0.019439697265625,
+    "h": 0.020721435546875
+   },
+   {
+    "file": "maps/orleans-field.jpg",
+    "x": 0.5050301551818848,
+    "y": 0.34782886505126953,
+    "w": 0.0005502700805664062,
+    "h": 0.0004076957702636719
+   }
+  ],
+  "places": [
+   [
+    "Paris",
+    48.857,
+    2.352,
+    "city",
+    1,
+    "In English hands"
+   ],
+   [
+    "Chinon",
+    47.167,
+    0.243,
+    "city",
+    1,
+    "Where Joan met the Dauphin"
+   ],
+   [
+    "Reims",
+    49.258,
+    4.032,
+    "city",
+    1,
+    "Where the king was crowned in July"
+   ]
+  ]
+ },
+ "terrain": "battles/orleans-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 0.9,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.9 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 3,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "France",
+   "short": "France",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Joan of Arc",
+     "",
+     ""
+    ],
+    [
+     "Jean de Dunois",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "England and Burgundy",
+   "short": "England and Burgundy",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Earl of Salisbury",
+     "",
+     ""
+    ],
+    [
+     "Earl of Suffolk",
+     "",
+     ""
+    ],
+    [
+     "John Talbot",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 6,400 soldiers and 3,000 armed citizens",
+    "About 5,000"
+   ],
+   [
+    "Losses",
+    "About 2,000",
+    "At least 1,100 killed and 600 captured; one older account says over 4,000 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 7,100 and 5,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3249,
+   "hills": 37
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:00",
+   "play": 52,
+   "title": "October 1428: the bridge is lost",
+   "text": "The English want the city that opens the way to southern France. On 24 October they storm the fort at the end of the bridge. Their leader Salisbury is killed soon after by a cannon shot.",
+   "sure": [
+    [
+     "attested",
+     "The capture of the Tourelles on 24 October and Salisbury's death."
+    ]
+   ],
+   "camera": {
+    "r": 198,
+    "f": 78,
+    "dist": 1023,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:30",
+   "play": 18,
+   "title": "Winter: a ring with gaps",
+   "text": "There are too few English to close the whole circle. They build forts and wait for hunger. In February a French attack on a supply train fails. The city loses hope.",
+   "sure": [
+    [
+     "attested",
+     "The forts and the lost Battle of the Herrings, 12 February 1429."
+    ]
+   ],
+   "camera": {
+    "r": 363,
+    "f": -186,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:00",
+   "play": 51,
+   "title": "29 April 1429: Joan",
+   "text": "Joan of Arc is about 17, a farmer's daughter who says that God has sent her. She rides into the city with food and soldiers. People crowd round to touch her.",
+   "sure": [
+    [
+     "attested",
+     "Her arrival on 29 April."
+    ],
+    [
+     "approximate",
+     "The crowds."
+    ]
+   ],
+   "camera": {
+    "r": -984,
+    "f": -633,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:00",
+   "play": 55,
+   "title": "4 May: the first fort",
+   "text": "The French storm Saint-Loup, the lonely fort in the east. It is their first success for months.",
+   "sure": [
+    [
+     "attested",
+     "The fall of Saint-Loup, with about 140 English killed and 40 captured."
+    ]
+   ],
+   "camera": {
+    "r": -1161,
+    "f": -618,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "play": 55,
+   "title": "6 and 7 May: the bridge",
+   "text": "They cross the river and take the Augustins. The next day they attack the Tourelles. An arrow hits Joan, but she comes back in the evening, and the fort falls. The drawbridge breaks, and the captain Glasdale drowns.",
+   "sure": [
+    [
+     "attested",
+     "The two attacks, Joan's wound and Glasdale's death."
+    ],
+    [
+     "disputed",
+     "The hour when she was hit."
+    ]
+   ],
+   "camera": {
+    "r": 421,
+    "f": 526,
+    "dist": 626,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "17:00",
+   "play": 50,
+   "title": "8 May: the English leave",
+   "text": "The English line up for battle, wait and then march away. In July the Dauphin is crowned king. Two years later Joan is burned, 19 years old.",
+   "sure": [
+    [
+     "attested",
+     "The withdrawal on 8 May."
+    ]
+   ],
+   "camera": {
+    "r": 554,
+    "f": -591,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "f_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Garrison, Dunois",
+   "men": 2400,
+   "led": "Joan of Arc, Jean de Dunois",
+   "about": "Dunois was a cousin of the Dauphin.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crossbow",
+     1.0
+    ],
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:45",
+     "08:59",
+     "front"
+    ],
+    [
+     "13:57",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     332.0,
+     -371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:48",
+     456.0,
+     371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9753,
+     0.25
+    ],
+    [
+     "09:00",
+     456.0,
+     371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9176,
+     0.25
+    ],
+    [
+     "09:08",
+     456.0,
+     371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9176,
+     0.25
+    ],
+    [
+     "11:00",
+     332.0,
+     -371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9052,
+     0.05
+    ],
+    [
+     "11:30",
+     332.0,
+     -371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.8351,
+     0.05
+    ],
+    [
+     "13:00",
+     332.0,
+     -371.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.8351,
+     0.05
+    ],
+    [
+     "14:00",
+     -1161.0,
+     -618.0,
+     270.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.8186,
+     0.25
+    ],
+    [
+     "15:12",
+     290.0,
+     803.0,
+     270.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.7939,
+     0.25
+    ],
+    [
+     "16:00",
+     290.0,
+     803.0,
+     270.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.7362,
+     0.25
+    ],
+    [
+     "16:03",
+     290.0,
+     803.0,
+     270.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.7362,
+     0.25
+    ],
+    [
+     "16:12",
+     290.0,
+     803.0,
+     150.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.7362,
+     0.05
+    ],
+    [
+     "16:48",
+     663.0,
+     -927.0,
+     150.0,
+     440.0,
+     110.0,
+     0,
+     0,
+     0.735,
+     0.05
+    ],
+    [
+     "17:00",
+     663.0,
+     -927.0,
+     150.0,
+     440.0,
+     110.0,
+     0,
+     0,
+     0.728,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Citizens",
+   "men": 3000,
+   "led": "Joan of Arc, Jean de Dunois",
+   "about": "Every tower had its own street to defend it.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:42",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9835,
+     0.05
+    ],
+    [
+     "11:30",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9423,
+     0.05
+    ],
+    [
+     "13:00",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9423,
+     0.05
+    ],
+    [
+     "14:00",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9423,
+     0.05
+    ],
+    [
+     "14:36",
+     -166.0,
+     -494.0,
+     0.0,
+     440.0,
+     160.0,
+     0,
+     0,
+     0.9423,
+     0.05
+    ],
+    [
+     "15:48",
+     431.0,
+     62.0,
+     0.0,
+     200.0,
+     240.0,
+     0,
+     0,
+     0.9299,
+     0.25
+    ],
+    [
+     "16:00",
+     431.0,
+     62.0,
+     0.0,
+     200.0,
+     240.0,
+     0,
+     0,
+     0.9011,
+     0.25
+    ],
+    [
+     "16:03",
+     431.0,
+     62.0,
+     0.0,
+     200.0,
+     240.0,
+     0,
+     0,
+     0.9011,
+     0.25
+    ],
+    [
+     "16:21",
+     431.0,
+     62.0,
+     180.0,
+     200.0,
+     240.0,
+     0,
+     0,
+     0.9011,
+     0.05
+    ],
+    [
+     "16:48",
+     249.0,
+     -964.0,
+     180.0,
+     440.0,
+     110.0,
+     0,
+     0,
+     0.9011,
+     0.05
+    ],
+    [
+     "17:00",
+     249.0,
+     -964.0,
+     180.0,
+     440.0,
+     110.0,
+     0,
+     0,
+     0.9011,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_j",
+   "side": "a",
+   "kind": "foot",
+   "label": "Joan of Arc, La Hire and the relief army",
+   "men": 1700,
+   "led": "Joan of Arc, Jean de Dunois",
+   "about": "They crossed the river east of the city.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ],
+    [
+     "crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:25",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2819.0,
+     -865.0,
+     265.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -2819.0,
+     -865.0,
+     265.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -2819.0,
+     -865.0,
+     265.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:51",
+     -373.0,
+     -556.0,
+     0.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -373.0,
+     -556.0,
+     0.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:36",
+     -2198.0,
+     -741.0,
+     270.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.9876,
+     0.25
+    ],
+    [
+     "14:00",
+     -2198.0,
+     -741.0,
+     270.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.9588,
+     0.25
+    ],
+    [
+     "15:30",
+     539.0,
+     766.0,
+     270.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.9093,
+     0.25
+    ],
+    [
+     "16:00",
+     539.0,
+     766.0,
+     270.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.7939,
+     0.25
+    ],
+    [
+     "16:03",
+     539.0,
+     766.0,
+     270.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.7939,
+     0.25
+    ],
+    [
+     "16:11",
+     539.0,
+     766.0,
+     120.0,
+     320.0,
+     130.0,
+     0,
+     0,
+     0.7939,
+     0.05
+    ],
+    [
+     "16:48",
+     995.0,
+     -988.0,
+     120.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.7939,
+     0.05
+    ],
+    [
+     "17:00",
+     995.0,
+     -988.0,
+     120.0,
+     320.0,
+     110.0,
+     0,
+     0,
+     0.7939,
+     0.05
+    ]
+   ],
+   "from": "11:30"
+  },
+  {
+   "id": "e_l",
+   "side": "b",
+   "kind": "foot",
+   "label": "Saint-Laurent, the main fort",
+   "men": 1300,
+   "led": "Earl of Salisbury, Earl of Suffolk, John Talbot",
+   "about": "Under Suffolk, west of the city.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ],
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     3649.0,
+     124.0,
+     90.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     3649.0,
+     124.0,
+     90.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:28",
+     3649.0,
+     124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "13:00",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "14:00",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:00",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:03",
+     1907.0,
+     -124.0,
+     270.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:48",
+     1990.0,
+     -1483.0,
+     300.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.7112,
+     0.05
+    ],
+    [
+     "17:00",
+     1990.0,
+     -1483.0,
+     300.0,
+     360.0,
+     140.0,
+     0,
+     0,
+     0.652,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_p",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern forts, Talbot",
+   "men": 1200,
+   "led": "Earl of Salisbury, Earl of Suffolk, John Talbot",
+   "about": "The forts were named London, Rouen and Paris.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "longbow",
+     1.0
+    ],
+    [
+     "plate-man",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     1161.0,
+     -2595.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     1161.0,
+     -2595.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     580.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     580.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     580.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "13:00",
+     580.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "13:03",
+     580.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "13:48",
+     415.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "14:00",
+     415.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:00",
+     415.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:03",
+     415.0,
+     -1730.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7216,
+     0.05
+    ],
+    [
+     "16:48",
+     1244.0,
+     -1915.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.7112,
+     0.05
+    ],
+    [
+     "17:00",
+     1244.0,
+     -1915.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.652,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Saint-Loup",
+   "men": 200,
+   "led": "Earl of Salisbury, Earl of Suffolk, John Talbot",
+   "about": "Two kilometres from any help.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:02",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -3732.0,
+     -1359.0,
+     270.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     -3732.0,
+     -1359.0,
+     270.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:16",
+     -3732.0,
+     -1359.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "16:00",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "17:00",
+     -2471.0,
+     -680.0,
+     90.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_t",
+   "side": "b",
+   "kind": "foot",
+   "label": "Tourelles and Augustins, Glasdale",
+   "men": 800,
+   "led": "Earl of Salisbury, Earl of Suffolk, John Talbot",
+   "about": "He had sworn to kill everybody in the city.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ],
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:59",
+     "front"
+    ],
+    [
+     "14:57",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     498.0,
+     2100.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     456.0,
+     680.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.8956,
+     0.25
+    ],
+    [
+     "09:00",
+     456.0,
+     680.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.652,
+     0.25
+    ],
+    [
+     "11:30",
+     456.0,
+     680.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.4432,
+     0.05
+    ],
+    [
+     "13:00",
+     456.0,
+     680.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.4432,
+     0.05
+    ],
+    [
+     "14:00",
+     456.0,
+     680.0,
+     180.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.4432,
+     0.05
+    ],
+    [
+     "14:30",
+     456.0,
+     680.0,
+     0.0,
+     120.0,
+     120.0,
+     0,
+     0,
+     0.4432,
+     0.25
+    ],
+    [
+     "15:00",
+     456.0,
+     593.0,
+     0.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     0.3162,
+     0.25
+    ],
+    [
+     "16:00",
+     456.0,
+     593.0,
+     0.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "17:00",
+     456.0,
+     593.0,
+     0.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_b",
+   "side": "b",
+   "kind": "foot",
+   "label": "Burgundians",
+   "men": 1500,
+   "led": "Earl of Salisbury, Earl of Suffolk, John Talbot",
+   "about": "Their duke called them home in April.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "swordsman",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -995.0,
+     -2348.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -995.0,
+     -2348.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     -995.0,
+     -2348.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -829.0,
+     -1606.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -829.0,
+     -1606.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     -829.0,
+     -1606.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:49",
+     -829.0,
+     -1606.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "12:42",
+     -1576.0,
+     -3212.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "13:00",
+     -1576.0,
+     -3212.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:00",
+     -1576.0,
+     -3212.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -1576.0,
+     -3212.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:00",
+     -1576.0,
+     -3212.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "from": "09:00",
+   "until": "13:00"
+  }
+ ],
+ "places": [
+  {
+   "name": "City walls",
+   "kind": "wall",
+   "height": 12,
+   "line": [
+    [
+     663.0,
+     -62.0
+    ],
+    [
+     663.0,
+     -741.0
+    ],
+    [
+     -539.0,
+     -803.0
+    ],
+    [
+     -539.0,
+     -161.0
+    ]
+   ],
+   "r": 663.0,
+   "f": -62.0,
+   "note": "Closed on the river side too."
+  },
+  {
+   "name": "Orléans",
+   "kind": "town",
+   "r": 41.0,
+   "f": -432.0,
+   "note": "The last big city loyal to the Dauphin on this river."
+  },
+  {
+   "name": "Les Tourelles",
+   "kind": "hill",
+   "r": 456.0,
+   "f": 556.0,
+   "note": "The fort at the end of the bridge."
+  },
+  {
+   "name": "The Augustins",
+   "kind": "camp",
+   "r": 456.0,
+   "f": 927.0,
+   "note": "A ruined monastery, turned into a fort."
+  },
+  {
+   "name": "Saint-Loup",
+   "kind": "camp",
+   "r": -2488.0,
+   "f": -680.0,
+   "note": "The English fort in the east."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Orléans, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Orléans"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Loire",
+  "note": "Drawn along today's course. Its old course is approximate.",
+  "width": 340,
+  "line": [
+   [
+    5468,
+    1200
+   ],
+   [
+    5184,
+    1128
+   ],
+   [
+    4912,
+    1023
+   ],
+   [
+    4652,
+    882
+   ],
+   [
+    4395,
+    730
+   ],
+   [
+    4139,
+    604
+   ],
+   [
+    3845,
+    543
+   ],
+   [
+    3551,
+    488
+   ],
+   [
+    3258,
+    423
+   ],
+   [
+    2965,
+    353
+   ],
+   [
+    2670,
+    301
+   ],
+   [
+    2371,
+    278
+   ],
+   [
+    2072,
+    268
+   ],
+   [
+    1776,
+    276
+   ],
+   [
+    1480,
+    254
+   ],
+   [
+    1185,
+    220
+   ],
+   [
+    889,
+    202
+   ],
+   [
+    592,
+    207
+   ],
+   [
+    295,
+    219
+   ],
+   [
+    -5,
+    213
+   ],
+   [
+    -280,
+    153
+   ],
+   [
+    -554,
+    87
+   ],
+   [
+    -831,
+    41
+   ],
+   [
+    -1112,
+    13
+   ],
+   [
+    -1392,
+    -22
+   ],
+   [
+    -1669,
+    -77
+   ],
+   [
+    -1960,
+    -163
+   ],
+   [
+    -2252,
+    -246
+   ],
+   [
+    -2547,
+    -313
+   ],
+   [
+    -2847,
+    -356
+   ],
+   [
+    -3145,
+    -405
+   ],
+   [
+    -3438,
+    -483
+   ],
+   [
+    -3733,
+    -574
+   ],
+   [
+    -4029,
+    -577
+   ],
+   [
+    -4324,
+    -543
+   ],
+   [
+    -4620,
+    -499
+   ],
+   [
+    -4915,
+    -464
+   ],
+   [
+    -5211,
+    -454
+   ],
+   [
+    -5507,
+    -438
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "09:00",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed."
+  },
+  {
+   "at": "11:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Spring weather is assumed."
+  },
+  {
+   "at": "15:24",
+   "light": "dusk",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The Tourelles fell in the evening. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "16:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 10
+}

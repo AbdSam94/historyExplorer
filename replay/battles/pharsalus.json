@@ -3174,5 +3174,15 @@
     5200
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 8
 }

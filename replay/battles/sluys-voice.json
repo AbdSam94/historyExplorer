@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.21
+  ],
+  [
+   17.81,
+   12.29
+  ],
+  [
+   30.9,
+   11.2
+  ],
+  [
+   42.9,
+   7.98
+  ],
+  [
+   51.68,
+   10.52
+  ],
+  [
+   63.0,
+   9.81
+  ]
+ ],
+ "lines": [
+  "June, thirteen forty. King Philip of France has gathered more than two hundred ships, to invade England. They lie across the inlet in three lines, chained together, like a row of castles. A Genoese captain wants to sail out. The admirals say no.",
+  "Edward the Third comes, with a hundred and twenty to a hundred and fifty ships. He waits, until the tide is high, and the wind and the sun are behind him. The French ships drift into each other.",
+  "The English attack in groups of three: two ships full of archers, and between them, one with armoured men. Longbows shoot far faster than crossbows. The French decks empty.",
+  "Men with swords climb over. The chained ships cannot move, or help each other. The first line is taken, and then the second.",
+  "In the evening, Flemish boats come out of the harbour, and attack the last line from behind. The Genoese captain never tied up his galleys. He fights his way out.",
+  "The French have lost a hundred and ninety ships. Thousands of men have drowned, and both admirals are dead. The long war that follows will be fought in France."
+ ]
+}

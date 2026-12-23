@@ -2791,5 +2791,7 @@
    "Elevation. Includes data from the UK Environment Agency (LIDAR composite, Open Government Licence), Copernicus EU-DEM, and SRTM courtesy of the U.S. Geological Survey",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+  "month": 10,
+  "sky": [{"at": "07:30", "weather": "clear", "ground": "dry", "sure": "assumed", "note": "The accounts do not describe the weather."}]
 }

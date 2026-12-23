@@ -10,7 +10,7 @@ level outline
 where Yorktown, Virginia :: A small port on a bluff above the wide York river. Gloucester Point lies on the other side. :: Many earthworks can still be seen or have been rebuilt. Their lines here are approximate.
 city Chesapeake Bay 37.000 -76.000 Where the French fleet beat the British one in September
 city New York 40.713 -74.006 Main British base
-place town 0 900 Yorktown :: Shot to pieces during the siege.
+place town 100 520 Yorktown :: Shot to pieces during the siege.
 wall 7 -1000,900 -750,520 -300,350 250,300 650,450 900,750 British works :: Earth walls close round the town.
 wall 7 560,30 690,30 690,140 560,140 560,30 Redoubt 9 :: Taken by the French.
 wall 7 900,150 1030,150 1030,260 900,260 900,150 Redoubt 10 :: Taken by the Americans, on the edge of the bluff.

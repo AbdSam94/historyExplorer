@@ -1,0 +1,2242 @@
+{
+ "id": "mactan",
+ "title": "Mactan, 1521",
+ "summary": "Magellan and 48 men waded ashore against the warriors of Lapulapu, and he was killed in the shallow water.",
+ "date": "27 April 1521",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The north-east shore of Mactan island, near Cebu",
+  "text": "A flat shore behind a wide, shallow reef. Large boats could not come close.",
+  "note": "The monuments stand near this bay. The exact beach is not known.",
+  "at": [
+   10.314,
+   124.015
+  ],
+  "label": "Mactan",
+  "views": [
+   [
+    "Region",
+    10.314,
+    124.015,
+    2.4
+   ],
+   [
+    "Battlefield",
+    10.314,
+    124.015,
+    160
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/mactan-region.jpg",
+    "x": 0.834747314453125,
+    "y": 0.464080810546875,
+    "w": 0.019439697265625,
+    "h": 0.01409912109375
+   },
+   {
+    "file": "maps/mactan-field.jpg",
+    "x": 0.8444235324859619,
+    "y": 0.4711475372314453,
+    "w": 0.00012493133544921875,
+    "h": 9.250640869140625e-05
+   }
+  ],
+  "places": [
+   [
+    "Cebu",
+    10.293,
+    123.902,
+    "city",
+    1,
+    "Home of Humabon, Magellan's new ally"
+   ],
+   [
+    "Limasawa",
+    9.92,
+    125.07,
+    "city",
+    1,
+    "An earlier stop of the expedition"
+   ],
+   [
+    "Tidore",
+    0.68,
+    127.4,
+    "city",
+    1,
+    "One of the Spice Islands, reached in November"
+   ]
+  ]
+ },
+ "terrain": "battles/mactan-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 0.3,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.3 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mactan",
+   "short": "Mactan",
+   "color": "#c2701e",
+   "leaders": [
+    [
+     "Lapulapu",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Spanish expedition and Cebu",
+   "short": "Spanish expedition and Cebu",
+   "color": "#2b4a8c",
+   "leaders": [
+    [
+     "Ferdinand Magellan",
+     "",
+     ""
+    ],
+    [
+     "Humabon",
+     "",
+     ""
+    ],
+    [
+     "Zula",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "men and boats"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "1,500 to 3,000",
+    "60 Europeans, 49 of them on land; allies who only watched"
+   ],
+   [
+    "Losses",
+    "About 15 killed",
+    "About 12 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 1,500 and 75. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8d7b50",
+  "scrub": "#4f6f3d",
+  "rock": "#a39a80",
+  "damp": "#6f9148",
+  "grass": "#6f9148",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 1,
+   "groves": 160,
+   "open": 2100,
+   "hills": 16
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "05:00",
+   "end": "06:00",
+   "play": 21,
+   "title": "Boats in the dark",
+   "text": "Lapulapu, a chief of Mactan, will not obey the king of Cebu or the king of Spain. Magellan comes with 60 men in three boats to force him. The men of Cebu follow, but Magellan tells them to stay in their boats and watch.",
+   "sure": [
+    [
+     "attested",
+     "The refusal, the 60 men and the order to only watch, as told by Pigafetta, who was there."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": -1900,
+    "dist": 1000,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:00",
+   "end": "06:45",
+   "play": 28,
+   "title": "A long way through the water",
+   "text": "At daylight 49 men jump out and wade to the shore in water up to their thighs. Eleven stay with the boats. Rocks and a reef keep the boats and the ships far away.",
+   "sure": [
+    [
+     "attested",
+     "The 49 men, the water and the reef."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -450,
+    "dist": 800,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "06:45",
+   "end": "07:25",
+   "play": 18,
+   "title": "Three groups of warriors",
+   "text": "About 1,500 warriors wait in three groups and attack from the front and from both sides. The guns and crossbows shoot for half an hour from too far away and do little harm.",
+   "sure": [
+    [
+     "attested",
+     "The three groups and the useless shooting."
+    ],
+    [
+     "approximate",
+     "The number of warriors is Pigafetta's."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 40,
+    "dist": 620,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "07:25",
+   "end": "07:55",
+   "play": 18,
+   "title": "Burning houses",
+   "text": "Magellan sends some men to burn the houses and frighten the people. It makes them furious. Stones, spears and arrows rain on the legs of the Spaniards, where they have no armour.",
+   "sure": [
+    [
+     "attested",
+     "The fire and the aim at the legs."
+    ]
+   ],
+   "camera": {
+    "r": -220,
+    "f": 200,
+    "dist": 620,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "07:55",
+   "end": "08:40",
+   "play": 32,
+   "title": "Magellan falls",
+   "text": "A poisoned arrow hits Magellan in the leg. He orders a slow retreat, but most of his men run. A few stay with him in the shallow water for about an hour. Then he is struck down with swords and spears.",
+   "sure": [
+    [
+     "attested",
+     "The wound, the fight in the water and his death."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -300,
+    "dist": 560,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "08:40",
+   "end": "09:40",
+   "play": 55,
+   "title": "The voyage goes on",
+   "text": "The others reach the boats and leave their dead behind. Of the five ships that left Spain, one comes home in September 1522, the first to sail round the world. The Philippines honour Lapulapu as a national hero.",
+   "sure": [
+    [
+     "attested",
+     "The return in 1522."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -1500,
+    "dist": 1000,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "l_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Lapulapu",
+   "men": 420,
+   "led": "Lapulapu",
+   "about": "Chief of Mactan. Nothing is known about where he stood.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mactan-spear",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     0.0,
+     900.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     900.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:02",
+     0.0,
+     900.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:36",
+     0.0,
+     620.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     0.0,
+     620.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:47",
+     0.0,
+     620.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:17",
+     0.0,
+     190.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     0.9994,
+     0.25
+    ],
+    [
+     "07:25",
+     0.0,
+     190.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "07:55",
+     0.0,
+     190.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "07:57",
+     0.0,
+     190.0,
+     180.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "08:31",
+     -30.0,
+     -130.0,
+     180.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.9942,
+     0.25
+    ],
+    [
+     "08:40",
+     -30.0,
+     -130.0,
+     180.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "08:43",
+     -30.0,
+     -130.0,
+     180.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "09:28",
+     0.0,
+     350.0,
+     180.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ],
+    [
+     "09:40",
+     0.0,
+     350.0,
+     180.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_e",
+   "side": "a",
+   "kind": "foot",
+   "label": "Eastern group",
+   "men": 440,
+   "led": "Lapulapu",
+   "about": "They came round the side of the landing party.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mactan-spear",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     -900.0,
+     800.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     -900.0,
+     800.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:02",
+     -900.0,
+     800.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:36",
+     -760.0,
+     560.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     -760.0,
+     560.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:47",
+     -760.0,
+     560.0,
+     160.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:17",
+     -330.0,
+     120.0,
+     120.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.9994,
+     0.25
+    ],
+    [
+     "07:25",
+     -330.0,
+     120.0,
+     120.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "07:55",
+     -330.0,
+     120.0,
+     120.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "07:57",
+     -330.0,
+     120.0,
+     120.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "08:31",
+     -330.0,
+     -190.0,
+     110.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.9942,
+     0.25
+    ],
+    [
+     "08:40",
+     -330.0,
+     -190.0,
+     110.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "08:43",
+     -330.0,
+     -190.0,
+     110.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "09:28",
+     -650.0,
+     450.0,
+     160.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ],
+    [
+     "09:40",
+     -650.0,
+     450.0,
+     160.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Western group",
+   "men": 440,
+   "led": "Lapulapu",
+   "about": "They held long wooden shields.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mactan-spear",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     900.0,
+     800.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     900.0,
+     800.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:02",
+     900.0,
+     800.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:36",
+     760.0,
+     560.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     760.0,
+     560.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:47",
+     760.0,
+     560.0,
+     200.0,
+     380.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:17",
+     340.0,
+     120.0,
+     240.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.9994,
+     0.25
+    ],
+    [
+     "07:25",
+     340.0,
+     120.0,
+     240.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "07:55",
+     340.0,
+     120.0,
+     240.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "07:57",
+     340.0,
+     120.0,
+     240.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "08:31",
+     300.0,
+     -190.0,
+     250.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.9942,
+     0.25
+    ],
+    [
+     "08:40",
+     300.0,
+     -190.0,
+     250.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "08:43",
+     300.0,
+     -190.0,
+     250.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "09:28",
+     650.0,
+     450.0,
+     200.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ],
+    [
+     "09:40",
+     650.0,
+     450.0,
+     200.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.99,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "l_b",
+   "side": "a",
+   "kind": "light",
+   "label": "Archers",
+   "men": 200,
+   "led": "Lapulapu",
+   "about": "Bows, bamboo spears and stones.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mactan-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:15",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     0.0,
+     1050.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:00",
+     0.0,
+     1050.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:02",
+     0.0,
+     1050.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:36",
+     0.0,
+     760.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "06:45",
+     0.0,
+     760.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:47",
+     0.0,
+     760.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:17",
+     0.0,
+     320.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.9994,
+     0.25
+    ],
+    [
+     "07:25",
+     0.0,
+     320.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "07:55",
+     0.0,
+     320.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "07:57",
+     0.0,
+     320.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "08:31",
+     0.0,
+     40.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.9971,
+     0.25
+    ],
+    [
+     "08:40",
+     0.0,
+     40.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.995,
+     0.25
+    ],
+    [
+     "08:43",
+     0.0,
+     40.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.995,
+     0.25
+    ],
+    [
+     "09:28",
+     0.0,
+     520.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.995,
+     0.4
+    ],
+    [
+     "09:40",
+     0.0,
+     520.0,
+     180.0,
+     420.0,
+     50.0,
+     0,
+     0,
+     0.995,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "s_m",
+   "side": "b",
+   "kind": "foot",
+   "label": "Ferdinand Magellan",
+   "men": 17,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "Portuguese captain in the service of Spain.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:00",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:24",
+     "08:39",
+     "front"
+    ],
+    [
+     "09:25",
+     "09:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     0.0,
+     -1750.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -1750.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:40",
+     0.0,
+     -250.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     0.0,
+     -250.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:01",
+     0.0,
+     20.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:25",
+     0.0,
+     20.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:55",
+     0.0,
+     20.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "08:00",
+     0.0,
+     20.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "08:26",
+     0.0,
+     -330.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.83,
+     0.25
+    ],
+    [
+     "08:40",
+     0.0,
+     -330.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "08:43",
+     0.0,
+     -330.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.55,
+     0.25
+    ],
+    [
+     "08:46",
+     0.0,
+     -330.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.55,
+     0.85
+    ],
+    [
+     "09:28",
+     20.0,
+     -1300.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.535,
+     0.85
+    ],
+    [
+     "09:40",
+     20.0,
+     -1300.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.5,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "s_a",
+   "side": "b",
+   "kind": "foot",
+   "label": "Swords and shields",
+   "men": 18,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "Volunteers from the three ships, most of them sailors.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "conquistador",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:00",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     70.0,
+     -1750.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     70.0,
+     -1750.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:40",
+     70.0,
+     -250.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     70.0,
+     -250.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:01",
+     70.0,
+     10.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:25",
+     70.0,
+     10.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:55",
+     70.0,
+     10.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "07:57",
+     70.0,
+     10.0,
+     0.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "08:00",
+     70.0,
+     10.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ],
+    [
+     "08:31",
+     70.0,
+     -900.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.941,
+     0.85
+    ],
+    [
+     "08:40",
+     70.0,
+     -900.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.92,
+     0.85
+    ],
+    [
+     "08:43",
+     70.0,
+     -900.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.92,
+     0.85
+    ],
+    [
+     "09:28",
+     60.0,
+     -1680.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ],
+    [
+     "09:40",
+     60.0,
+     -1680.0,
+     180.0,
+     50.0,
+     16.0,
+     0,
+     0,
+     0.92,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_h",
+   "side": "b",
+   "kind": "foot",
+   "label": "Guns and crossbows",
+   "men": 14,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "They fired until nothing was left.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "musketeer-1600",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:00",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:47",
+     "07:54",
+     "front"
+    ],
+    [
+     "08:29",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     -80.0,
+     -1750.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     -80.0,
+     -1750.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:40",
+     -80.0,
+     -300.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:45",
+     -80.0,
+     -300.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:01",
+     -80.0,
+     -60.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:25",
+     -80.0,
+     -60.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:26",
+     -80.0,
+     -60.0,
+     0.0,
+     50.0,
+     12.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:49",
+     -420.0,
+     330.0,
+     340.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "07:55",
+     -420.0,
+     330.0,
+     340.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "08:00",
+     -420.0,
+     330.0,
+     340.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "08:01",
+     -420.0,
+     330.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.85
+    ],
+    [
+     "08:31",
+     -90.0,
+     -900.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.929,
+     0.85
+    ],
+    [
+     "08:40",
+     -90.0,
+     -900.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.88,
+     0.85
+    ],
+    [
+     "08:43",
+     -90.0,
+     -900.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.88,
+     0.85
+    ],
+    [
+     "09:28",
+     -80.0,
+     -1680.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "09:40",
+     -80.0,
+     -1680.0,
+     180.0,
+     40.0,
+     16.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_b",
+   "side": "b",
+   "kind": "ship",
+   "label": "Three boats",
+   "men": 3,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "Eleven men stayed here with the small guns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "canoe",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:46",
+     "07:24",
+     "front"
+    ],
+    [
+     "07:26",
+     "07:54",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:00",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:45",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:25",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:55",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "08:40",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:01",
+     0.0,
+     -1800.0,
+     0.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     0.0,
+     -1800.0,
+     180.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:40",
+     0.0,
+     -3600.0,
+     180.0,
+     240.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_c",
+   "side": "b",
+   "kind": "ship",
+   "label": "Boats of Cebu",
+   "men": 20,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "Humabon and Zula watched from here.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "canoe",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "05:00",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:45",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:25",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:55",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:40",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:01",
+     900.0,
+     -2300.0,
+     0.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:16",
+     900.0,
+     -2300.0,
+     180.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:40",
+     500.0,
+     -4200.0,
+     180.0,
+     760.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_s",
+   "side": "b",
+   "kind": "ship",
+   "label": "The ships",
+   "men": 3,
+   "led": "Ferdinand Magellan, Humabon, Zula",
+   "about": "Trinidad, Concepción and Victoria, too far away for their guns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "carrack",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "05:00",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:45",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:25",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:55",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:40",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:40",
+     -700.0,
+     -4300.0,
+     90.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Bulaia",
+   "kind": "town",
+   "r": -520.0,
+   "f": 520.0,
+   "note": "The village by the shore. Its houses were burned.",
+   "size": 260,
+   "style": "thatch",
+   "landmark": null
+  },
+  {
+   "name": "Village of Lapulapu",
+   "kind": "town",
+   "r": 620.0,
+   "f": 640.0,
+   "note": "Position approximate.",
+   "size": 240,
+   "style": "thatch",
+   "landmark": null
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Who killed Magellan",
+   "Stories say that it was Lapulapu himself. Pigafetta names nobody."
+  ],
+  [
+   "approximate",
+   "Boats in the numbers",
+   "The strength of the Spanish side counts 49 men on the beach and each boat or ship as one."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ]
+ ],
+ "sources": [
+  [
+   "Mactan, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Mactan"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "05:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed. The start before daylight is recorded."
+  }
+ ],
+ "month": 4
+}

@@ -1,0 +1,44 @@
+# dead 3000 46000
+at 33.3400 44.3850
+bearing 270
+scale 1.5
+exag 1.5
+cover desert
+clock days
+river 170 5931,2480 3855,3100 3484,2480 3855,1798 3262,1488 2372,2046 1631,2170 1483,1302 741,1116 148,496 -741,-434 -1631,-1240 -2372,-1240 -2817,-620 -3336,310 -4819,1054 River Tigris :: Drawn along today's course.
+where Baghdad, on both banks of the Tigris :: A flat plain cut by the river and by canals. :: The wall of the eastern city is drawn roughly, from the gates that are known.
+city Hamadan 34.799 48.515 Hulegu's army set out from here
+city Mosul 36.340 43.130 Its ruler helped the Mongols
+city Karakorum 47.197 102.824 Capital of the Mongol Empire
+wall 13 1186,930 1260,-186 593,-1054 -222,-1612 -1186,-1302 Eastern wall :: Brick, with a ditch and many towers.
+place city 0 -434 Palace of the caliphs :: Home of the Abbasids for five centuries.
+place city 0 1550 Karkh :: The western quarter. The old round city stood close by.
+place hill -222 -1612 Ajami Tower :: The first to fall.
+phase 120 06:00 January 1258: the broken dykes :: Hulegu, grandson of Genghis Khan, orders Caliph al-Musta'sim to submit. He refuses. His army rides out on the west bank. In the night the Mongols break the canal dykes behind it, and thousands drown. :: attested=The sortie and the flooding of the caliph's army. ; approximate=The place.
+phase 120 The ring :: By 22 January the city is closed in. In a day and a night the Mongols dig a ditch and build a wall of wood all the way round. Bridges of boats close the river above and below. :: attested=The ditch, the palisade and the bridges of boats.
+phase 120 Stones against bricks :: From 30 January machines worked by Chinese engineers break the eastern wall. There are few stones here, so stones are brought from far away and palm trunks are cut up. The Ajami Tower falls. :: attested=The bombardment and the breach at the Ajami Tower. ; approximate=The palm trunks, from a Persian writer.
+phase 90 No way out :: By 4 February the Mongols stand on the eastern wall. The commander of the caliph's army tries to escape down the river, but the bridge of boats stops him. :: attested=The capture of the wall and the failed escape.
+phase 60 10 February: the caliph comes out :: Al-Musta'sim surrenders with his sons and his officials. His soldiers lay down their weapons, are divided up and killed. :: attested=The surrender and the killing of the soldiers.
+phase 120 The sack :: For a week from 13 February the city is robbed and burned. On 20 February the caliph is killed. The caliphate of Baghdad ends after 508 years. :: attested=The sack and the caliph's death. ; disputed=The number of dead: from 90,000 to 2,000,000 in different sources.
+unit m_h a horse 45000 mongol 741,-4340,0,1800,260 Hulegu :: The main army, from the east.
+371,-3410 | 148,-2790,0,1700,200 | !148,-2356 *0.9865 | !148,-1612,0,1500,160 *0.9798 | . | 222,-682,0,1300,260
+unit m_g a foot 15000 chinese-ancient 0,-4030,0,900,200 Engineers and foot :: A thousand teams of Chinese experts, led by Guo Kan and others.
+-148,-3100 | -222,-2418,0,800,140 | !*0.973 | !-297,-1674 *0.9596 | . | -371,-930
+unit m_t a gun 40 trebuchet -74,-3410,0,900,50 Stone throwers :: The number is a guess.
+-148,-2852 | -222,-2201 | !. | . | . | .
+unit m_k a horse 28000 mongol-lancer -4077,-2790,60,1200,240 Kitbuqa :: A Christian general, with riders from Lorestan, from the south.
+-3114,-2294 | -2002,-1984,50,900,200 | !*0.9865 | !-1557,-1736 | . | -1038,-1054
+unit m_b a horse 32000 mongol 1779,4898,200,1300,240 Baiju :: He crossed the Tigris at Tikrit and came down the west bank.
+!1334,4030,190 *0.973 | 297,2542,180,1300,200 | . | . | . | 0,1550
+unit m_n a horse 18000 horse-archer 4077,-930,300,1000,200 Riders of the Golden Horde :: Sent by Hulegu's cousins, north of the city.
+2965,-620 | 2076,0,290,900,180 | !*0.9865 | !1631,186 | . | 1038,186
+unit a_f b foot 14000 saracen 964,2294,100,900,200 The caliph's field army :: Neglected and badly paid for years.
+!1483,3410,90 *0.4671 @0-0.7 | ~297,1798,270,500,160 *0.3218 | . | . | *0.1281 | *0.0796
+unit a_r b horse 6000 saracen-rider 519,1984,100,700,160 The commander's horsemen :: Few came back.
+!667,2666,100 *0.5156 @0-0.7 | ~-148,-682,180,400,120 *0.4187 | . | !~-1260,-868,220 *0.3218 | *0.1281 | *0.0602
+unit a_w b foot 18000 saracen 148,-1178,180,1700,60 Men on the eastern wall :: Soldiers and townsmen.
+. | . | !*0.8837 | !~0,-558,180,1100,160 *0.7094 | *0.1474 | *0.0699
+unit a_n b foot 7000 archer 1075,372,90,800,60 Men on the northern wall :: Archers and men with fire pots.
+. | . | !*0.9225 | ~593,0,100,600,120 *0.8062 | *0.1765 | *0.0893
+unit a_g b foot 5000 mamluk 0,-496,180,500,160 Palace guard :: Turkish and Kurdish slave soldiers.
+. | . | . | . | *0.3218 | *0.1281

@@ -125,6 +125,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 48,200 and 23,400."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2154,7 +2155,8 @@
    "kind": "town",
    "r": -189.0,
    "f": 159.0,
-   "note": "Rebuilt by Herod and still new."
+   "note": "Rebuilt by Herod and still new.",
+   "landmark": "temple"
   },
   {
    "name": "Antonia fortress",
@@ -2207,5 +2209,32 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Dry summer weather is assumed."
+  },
+  {
+   "at": "13:30",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The Antonia was taken at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "15:30",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Smoke from the burning Temple."
+  }
+ ],
+ "month": 4
 }

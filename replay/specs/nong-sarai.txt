@@ -1,0 +1,53 @@
+# dead 1500 6000
+at 14.6330 100.0200
+bearing 270
+scale 1
+exag 1.2
+cover fields
+side a #1c5f9c
+side b #b8322c
+where The plain near Don Chedi, west of Ayutthaya :: Flat, dry fields with groups of trees. :: A monument stands here. Other historians look for the place farther west, in Kanchanaburi.
+city Ayutthaya 14.353 100.569 Capital of Siam
+city Kanchanaburi 14.004 99.548 The other region where the battle may have been fought
+city Pegu 17.336 96.479 Capital of Burma, the start of the invasion
+city Lampang 18.290 99.490 The invasion of 1591 had failed near here
+view 3 20,150,560
+view 4 45,275,420
+view 5 0,700,1200
+phase 60 07:00 The fifth invasion :: Siam has broken away from Burma. For seven weeks Mingyi Swa, the heir of the Burmese throne, has marched with 24,000 men. King Naresuan and his brother Ekathotsarot come out to meet him before he can reach the capital. :: attested=The army of 24,000 and the seven weeks, in the Burmese chronicles. ; guess=The size of the Siamese army.
+phase 60 The fronts meet :: The front of the Siamese army runs into the Burmese on open ground. Dust rises, and nobody can see far. :: guess=How the fighting began is not described in the sources used here.
+phase 45 Two elephants run ahead :: The king's elephant is wild and hard to hold. It runs straight at the enemy, and his brother follows. Suddenly they stand almost alone among the Burmese. :: approximate=The wild elephant is part of the Siamese story.
+phase 30 The duel :: In the Siamese story Naresuan calls the prince to a duel in front of all, and his blade kills Mingyi Swa. The Burmese chronicles say that both men fought on their elephants, but that a shot killed the prince. :: disputed=Duel or gunshot. Both sides agree that Mingyi Swa died on his elephant.
+phase 60 The army without a prince :: The Siamese army comes up behind its king. The Burmese have lost their leader and turn back. :: attested=The Burmese retreat after his death.
+phase 90 Siam is free :: The Siamese follow them, and many Burmese die on the way home. Burma does not invade Siam again for twelve years. 18 January is now the day of the Royal Thai Army. :: attested=The heavy losses in the retreat. ; approximate=The Burmese chronicles give 8 January.
+unit s_n a elephant 2 war-elephant 0,-1700,0,70,30 Naresuan and Ekathotsarot :: The king of Siam and his younger brother, each on a war elephant.
+0,-1300 | . | !20,150 @0.2-0.9 | !40,240 | !. | 0,1400
+unit s_v a foot 3500 siam-foot 0,-900,0,900,110 The front :: Sent ahead to meet the enemy.
+0,-500 | !0,-250 *0.95 | !. *0.93 | !. *0.92 | !0,300 *0.9 | 0,1500 *0.88
+unit s_c a foot 7000 siam-foot 0,-2100,0,1100,200 Main body :: Spears and swords, with officers on elephants.
+0,-1600 | . | 0,-1300 @0.4-1 | 0,-700 | !0,150 *0.97 | 0,1100
+unit s_g a foot 1500 siam-gun 0,-1900,0,900,50 Gunmen :: Some of them were Portuguese and other foreign soldiers.
+0,-1450 | . *0.99 | 0,-1150 @0.4-1 | !0,-500 *0.98 | !0,350 *0.97 | 0,1350
+unit s_l a foot 4000 siam-foot -1300,-2000,0,700,170 Left wing :: 
+-1300,-1500 | . | -1300,-1100 @0.4-1 | -1100,-450 | !-850,250,20 *0.97 | -900,1200,0
+unit s_r a foot 4000 siam-foot 1300,-2000,0,700,170 Right wing :: 
+1300,-1500 | . | 1300,-1100 @0.4-1 | 1100,-450 | !850,250,340 *0.97 | 900,1200,0
+unit s_e a elephant 60 war-elephant 0,-1800,0,1000,60 Elephants of the Siamese lords :: 
+0,-1400 | . | 0,-1000 @0.4-1 | 0,-450 | !0,450 *0.95 | 0,1550
+unit b_s b elephant 3 war-elephant 0,1900,180,100,30 Mingyi Swa :: Heir to the throne of Burma, with the lord Mangcacharo.
+0,1400 | 0,750 | 60,430 | !50,310 *0.34 | - | -
+unit b_v b foot 6000 burma-foot 0,1200,180,1000,170 Burmese front :: The first line of an army that had marched for seven weeks.
+0,350 | !0,-170 *0.96 | !. *0.95 | !. *0.94 | !~0,1500,0 *0.8 | ~0,3700 *0.65 @0-1
+unit b_g b foot 1500 burma-gun 0,1500,180,900,50 Gunmen :: Portuguese and local gunners served in Burmese armies as well.
+0,700 | !0,100 *0.98 | 0,250 | !. *0.97 | !~0,1600,0 *0.85 | ~0,3600 *0.7 @0-1
+unit b_c b foot 7500 burma-foot 0,2200,180,1100,220 Main body :: Men from all the lands of the Burmese king.
+0,1700 | 0,1150 | 0,900 | . | !~0,2100,0 *0.88 | ~0,3900 *0.72 @0-1
+unit b_l b foot 4000 burma-foot 1300,2000,180,700,170 Left wing :: 
+1250,1400 | 1200,800 | 1050,500 | !. *0.98 | !~1200,1900,0 *0.86 | ~1400,3800 *0.72 @0-1
+unit b_r b foot 4000 burma-foot -1300,2000,180,700,170 Right wing :: 
+-1250,1400 | -1200,800 | -1050,500 | !. *0.98 | !~-1200,1900,0 *0.86 | ~-1400,3800 *0.72 @0-1
+unit b_h b horse 1000 burma-rider 2000,1900,180,500,90 Riders :: 
+1850,1300 | 1750,600 | 1650,300 | . | !~1800,2000,0 *0.88 | ~2100,4000 *0.78 @0-1
+doubt disputed Where and when :: The battle is placed near Don Chedi in Suphan Buri or in Kanchanaburi, on 8 or on 18 January 1593.
+doubt guess The Siamese army :: The old texts give fantastic numbers. One Portuguese writer speaks of 50,000 men on foot and 10,000 riders. The replay shows about 20,000.
+source Burmese–Siamese War (1584–1593), Wikipedia :: The campaigns before it and both versions of the battle :: https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1584%E2%80%931593)

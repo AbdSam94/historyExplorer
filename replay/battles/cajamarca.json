@@ -86,7 +86,7 @@
   "a": {
    "name": "Spain",
    "short": "Spain",
-   "color": "#a8322c",
+   "color": "#2a5c9a",
    "leaders": [
     [
      "Francisco Pizarro",
@@ -122,8 +122,8 @@
    ],
    [
     "Losses",
-    "None killed; one or a few wounded",
-    "About 2,000 killed, 5,000 captured"
+    "None or one killed, one wounded",
+    "2,000 to 3,000 killed, about 7,000 captured"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 172 and 6,980. Men who drop out include the wounded and captured, not only the dead."
@@ -1685,5 +1685,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "15:30",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Clouds and wet ground are assumed for the rainy season."
+  }
+ ],
+ "month": 11
 }

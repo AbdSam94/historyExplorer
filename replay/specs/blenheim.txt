@@ -3,7 +3,7 @@ bearing 230
 scale 1.6
 exag 1.8
 cover fields
-dead 12500 34000
+dead 12500 27000
 level outline
 where Blindheim on the Danube, Bavaria :: A wide plain between the Danube and wooded hills, with a small marshy stream, the Nebel, in front of three villages. :: The villages and the stream are still there. The lines are a reconstruction from modern accounts.
 city Höchstädt 48.611 10.568 The French camp was near this town, which gives the battle its German name

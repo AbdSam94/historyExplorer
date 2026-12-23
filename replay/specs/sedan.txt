@@ -1,0 +1,62 @@
+at 49.7100 4.950
+bearing 0
+scale 2
+exag 1.5
+cover fields
+dead 9000 121000
+lossword lost
+level outline
+where Sedan, in the Ardennes, France :: A small fortress town on the Meuse, in a bowl of hills. :: The river, the villages and the hills are the modern ones.
+city Paris 48.857 2.352 Where the empire fell three days later
+city Metz 49.119 6.176 Where the other French army was locked in
+river 70 1900,-3600 1000,-2300 0,-1000 -500,-300 -1000,500 -1500,500 -1500,-300 -1900,-800 -2700,-900 -4300,-800 River Meuse :: It makes a wide loop west of the town.
+place city -252 -445 Sedan :: A town with old walls and a castle.
+place town 1080 -1834 Bazeilles :: 
+place town -828 611 Floing :: 
+place town 216 1834 Illy :: 
+place town 1332 -1167 La Moncelle :: 
+place town 1368 389 Givonne :: 
+place hill -1188 -1278 Frénois :: King Wilhelm of Prussia, Bismarck and Moltke watched from here.
+wood -60,480 400,450 480,850 0,900
+wood 1700,-300 2600,-400 2700,1000 1800,1000
+side a #27395c
+side b #c2452d
+phase 120 04:00 Bazeilles :: On 1 September 1870 the French army of Châlons and its emperor, Napoleon III, are resting at Sedan. Before sunrise Bavarian troops cross the Meuse and fight for every house of Bazeilles. Civilians shoot too. :: attested=The attack at four and the fight with French marines. ; disputed=How many civilians fought, and how many were killed for it.
+phase 120 Three commanders :: Marshal MacMahon is wounded at the start. Ducrot takes over and orders a retreat. Then Wimpffen shows a letter from Paris, takes over and cancels it. Meanwhile the Germans march round both sides. :: attested=The change of command, twice in one morning.
+phase 120 The guns :: By noon the ring is closed. More than 400 German guns stand on the hills and fire into the crowded French army. Their new steel guns reach further than any French gun. :: attested=The ring and the strength of the German guns. ; estimated=The number of guns in action.
+phase 90 The cavalry at Floing :: To open a way out, French horsemen charge down the hill at Floing three times. General Margueritte is shot through the face. "Oh, the brave men," says King Wilhelm as he watches. :: attested=The three charges and Margueritte's wound. ; tradition=The king's words.
+phase 90 The white flag :: The last woods fall at about half past two, and an attempt to break out to the south fails. Napoleon has a white flag raised over the town. :: attested=The fall of the Garenne wood, the failed breakout and the flag.
+phase 60 An emperor in captivity :: The next morning the whole army surrenders, and the emperor with it: 104,000 men. In Paris a republic is declared. Four months later a German Empire is founded at Versailles. :: attested=The surrender on 2 September and the republic of 4 September.
+unit g_ba a foot 45000 prussian-1870 900,-3400,5,1000,300 Bavarian corps :: They wore light blue coats.
+!1080,-2050 *0.94 | !1000,-1750 *0.88 | !850,-1450 *0.86 | . | !500,-1050 *0.85 | .
+unit g_sx a foot 45000 prussian-1870 3000,-2300,-45,1000,250 Saxon and Prussian corps :: Army of the Meuse, under the Crown Prince of Saxony.
+2300,-1400 | !1500,-900,-75 *0.95 | !1250,-500,-75 *0.94 | . | !800,-300,-75 *0.92 | .
+unit g_gd a foot 32000 prussian-1870 4000,-900,-40,800,250 Prussian Guard :: 
+3000,-300 | 2200,700,-70 | !1450,900,-90 *0.97 | . | !500,750,-100 *0.95 | .
+unit g_5 a foot 58000 prussian-1870 -3000,-2600,0,900,400 Fifth and eleventh corps :: The Third Army, under the Crown Prince of Prussia. They crossed at Donchery and marched round the bend.
+-2700,-1300 | -2400,500,20 | !-1250,1500,120,1300,200 *0.97 | !-950,950,140 *0.93 | !-450,600,140 *0.92 | .
+unit g_c a horse 12000 hussar,cuirassier -3400,-1900,0,600,150 German cavalry :: 
+-3000,-700 | -2800,1100,20 | -1100,2400,110 | . | . | .
+unit g_w a foot 8000 prussian-1870 -2200,-2700,20,700,150 Württembergers and reserves :: 
+-1800,-1800 | . | . | . | . | .
+unit g_g1 a gun 40 field-gun -600,-1900,20,1500,30 Guns on the south bank :: 
+!. | !. | !. | !. | !. | .
+unit g_g2 a gun 40 field-gun 2700,-1500,-60,1500,30 Guns in the east :: 
+2300,-1100 | !1900,-500,-80 | !1700,300,-90 | !. | !. | .
+unit g_g3 a gun 40 field-gun -3000,-1500,0,600,40 Guns in the west :: 
+. | -2200,900,60 | !-1500,1650,120,1300,30 | !. | !. | .
+unit f_12 b foot 38000 french-1870 800,-1450,150,900,200 Lebrun's corps :: With the marines, called the Blue Division.
+!950,-1650 *0.95 | !850,-1450 *0.9 | !650,-1150 *0.86 | . | !350,-700 *0.8 | -100,-350,190,700,350 *0.02
+unit f_1 b foot 35000 french-1870 900,-300,95,1200,200 Ducrot's corps :: 
+. | !. *0.96 | !800,0,90 *0.9 | . | ~200,-150,210 *0.78 | -200,-200,200,700,350 *0.02
+unit f_7 b foot 30000 french-1870 -500,900,-30,1200,200 Douay's corps :: 
+. | . | !-450,850,-35 *0.92 | !-420,650,-40 *0.85 | ~-200,0,190 *0.75 | *0.02
+unit f_5 b foot 15000 french-1870 0,-150,0,700,200 Wimpffen's corps :: 
+. | . | !200,400 *0.95 | . | !450,-750,150 *0.82 | -100,-400,190 *0.02
+unit f_ca b horse 2500 hussar,cuirassier 150,1000,-20,500,120 Margueritte's cavalry :: 
+. | . | . | !-750,650,-60 *0.45 @0.05-0.5 | ~-100,300,120 *0.42 | *0.02
+unit f_g b gun 45 field-gun 200,300,0,1400,30 French guns :: 
+. | !. | !. *0.8 | !*0.65 | *0.5 | *0.02
+view 3 0,0,4300,-20,30
+view 6 -200,-300,2600,10,28
+doubt approximate Losses :: The French number includes 104,000 prisoners. About 17,000 were killed or wounded.

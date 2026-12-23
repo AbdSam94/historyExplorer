@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.09
+  ],
+  [
+   17.69,
+   8.13
+  ],
+  [
+   26.61,
+   7.36
+  ],
+  [
+   34.77,
+   12.59
+  ],
+  [
+   48.16,
+   14.34
+  ],
+  [
+   63.3,
+   9.17
+  ]
+ ],
+ "lines": [
+  "July, twelve twelve. Three kings march south together, the kings of Castile, Aragon and Navarre. The Almohads block the pass. But a shepherd, the story goes, knows another path over the mountains. Now the two armies stand face to face.",
+  "The knights of Castile ride through the light troops in front, and on, up the slope. There, the main Almohad line stops them.",
+  "Riders with bows come round the sides. The first line of the Christians, and then the second, are close to breaking.",
+  "Alfonso of Castile takes the last reserve forward himself. Peter of Aragon, and Sancho of Navarre, charge on both sides of him. The knights of Santiago break a gap in the line.",
+  "Sancho's knights reach the caliph's tent. His bodyguards stand and die around it. Later stories say that they were chained together. That was probably a mistake in translation. The caliph himself escapes, on horseback.",
+  "The pursuit goes on until dark. Within forty years, Córdoba and Seville will belong to Castile, and only Granada will stay Muslim."
+ ]
+}

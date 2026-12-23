@@ -12,7 +12,7 @@ wall 13 865,397 784,1239 270,1541 -203,1350 -419,508 First Wall :: The oldest li
 wall 13 865,397 1027,-79 649,-842 -68,-747 -351,-349 Third Wall :: Built in a hurry against the Romans.
 wall 11 744,397 379,-79 27,-254 Second Wall :: Its exact line is not known.
 wall 16 27,-254 -324,-318 -419,508 -135,508 27,-254 Temple Mount :: Herod's great platform.
-place town -189 159 The Temple :: Rebuilt by Herod and still new.
+place town;landmark=temple -189 159 The Temple :: Rebuilt by Herod and still new.
 place town -27 -286 Antonia fortress :: It looked down into the Temple courts.
 place hill -1487 127 Mount of Olives :: Camp of the Tenth Legion.
 place water -703 -159 Kidron valley :: Too steep for siege machines.

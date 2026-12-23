@@ -1,0 +1,57 @@
+at 29.7100 77.0500
+bearing 90
+scale 2.5
+exag 1
+cover fields
+level outline
+lossword lost
+dead 1100 10000
+river 60 -5200,-1800 -3000,-1950 -900,-2050 900,-2050 3000,-1900 5200,-1700 Ali Mardan canal :: A canal of the Mughals. Its line here is Claude's estimate.
+where East of Karnal, Haryana, India :: Flat land between a canal and the river Yamuna, a few days' march north of Delhi. :: The town and the river are real places today. The exact field between them is not marked.
+city Delhi 28.656 77.241 Capital of the Mughal emperor
+city Kabul 34.528 69.172 Taken by Nader Shah in 1738
+city Isfahan 32.655 51.668 The old capital of Persia
+place town 1000 -2550 Karnal ::
+place camp -200 -2800 Mughal camp :: Huge, with a wall of earth and hundreds of thousands of people in it.
+place town;count=1 -270 1250 Kunjpura :: A fortified village. Nader Shah had taken it on the way.
+wood -4800,-3600 -2600,-3600 -2600,-1500 -4800,-1300
+side a #7a3fa0
+side b #d18a1c
+view 3 0,250,1300,-140,22
+view 6 -300,-2300,2600,-40,28
+phase 180 07:00 A camp that cannot move :: Nader Shah rules Persia and wants the gold of India. On 24 February 1739 he rides round the great camp of Emperor Muhammad Shah and stands to the east of it, on open ground. :: attested=The walled camp and the ride round its eastern side.
+phase 180 The stolen baggage :: Saadat Khan has just brought fresh troops to the emperor. Then he hears that the Persians are robbing his baggage. Against all advice he rides out at once with a few thousand men. :: attested=The raid on the baggage and the advice he did not take. ; approximate=About 4,000 horsemen and 1,000 men on foot.
+phase 60 The curtain opens :: Shortly after one the Persian riders pretend to run. They shoot backwards from the saddle and draw him miles away from the camp. Then they move aside. Behind them are hundreds of small guns that had come on the backs of camels. :: attested=The false flight and the ambush by swivel guns.
+phase 60 Arrows cannot answer bullets :: Khan Dauran comes to help with 8,000 horsemen and rides into the same trap. For two hours the Persians fire at the generals high up on their elephants. About a thousand men tie their long coats together and fight on foot until all are dead. :: attested=The fire on the elephants and the last thousand. ; estimated=Two hours.
+phase 90 The emperor watches :: Muhammad Shah brings his main army out and lines it up behind the canal. It never moves. Saadat Khan is captured, and Khan Dauran is dying. At sunset the emperor goes back to his tents. :: attested=The army that did not help and the fate of both generals.
+phase 90 The Peacock Throne :: Nader does not attack the camp. He lets it go hungry until the emperor comes to him. In March he enters Delhi. After a riot his soldiers kill thousands there. In May he leaves with the Peacock Throne and the Koh-i-Noor diamond, and the Mughal empire never recovers. :: attested=The surrender, the killing in Delhi and the treasure.
+unit p_g a foot 6000 persian-gunner -100,2300,180,900,80 Nader's musketeers :: Jazayerchis, with long heavy muskets. They usually rode to battle and fought on foot.
+-100,1300 | -100,700 | !-150,450 *0.99 | !200,350 *0.985 | -100,300 | -100,-300
+unit p_z a gun 500 zamburak 0,2150,180,1200,30 Swivel guns :: Small guns fired from kneeling camels or from the ground.
+0,1200 | 0,560,180,1400,30 | !-50,380 *0.99 | !200,280 | . | 0,-500
+unit p_s a horse 4000 qizilbash -400,1700,180,900,120 The bait :: Riders who fled on purpose and shot backwards.
+-300,300 | !-300,-1100,180 | !-900,900,0 *0.98 @0-0.8 | -1100,600,150 | . | -900,-700
+unit p_l a horse 15000 qizilbash -1700,2300,180,1400,200 Riders on the right :: 
+-1600,1200 | -1500,800 | !-950,-100,150 *0.995 | !-700,-200,130 *0.99 | -1100,-500,180 | -1300,-1000,170
+unit p_r a horse 15000 qizilbash 1700,2300,180,1400,200 Riders on the left :: 
+1600,1200 | 1500,800 | 1300,300 | !1100,-300,210 *0.99 | 1200,-600,190 | 1300,-1000,190
+unit p_c a horse 15000 qizilbash -200,3000,180,1300,250 Main body, Prince Nasrullah :: The shah's younger son commanded the centre.
+-200,1900 | -200,1300 | . | . | -100,900 | -100,150
+unit i_s b horse 4000 mughal-rider 400,-1700,0,500,120 Saadat Khan :: Born in Persia himself. He governed the rich land of Awadh.
+. | 200,-700 | !-150,150 *0.6 @0-0.5 | !*0.25 | *0.2 | -
+unit i_f b foot 1000 mughal 400,-1850,0,300,60 Saadat Khan's men on foot ::
+. | 250,-1100 | !-50,-250 *0.7 | !*0.4 | ~200,-1850,180 *0.35 | .
+unit i_k b horse 8000 mughal-rider 600,-2500,0,700,150 Khan Dauran :: Commander of the imperial army.
+. | 600,-1700 | 500,-700 | !250,-30 *0.35 @0-0.5 | ~500,-1800,180 *0.3 | 300,-2700,0
+unit i_e b elephant 60 war-elephant 500,-2300,0,500,60 Elephants of the generals :: 
+. | 450,-1500 | !200,-450 | !150,-130 *0.4 @0-0.5 | ~450,-1900,180 *0.35 | .
+unit i_m b horse 7000 mughal-rider 200,-2650,0,900,150 Riders who followed :: They rushed out of the camp in small groups, without a plan.
+. | . | 100,-1100 | !-200,-350 *0.6 | ~-100,-2250,180 *0.45 | .
+unit i_c b foot 35000 mughal -300,-3100,0,1800,250 The emperor's centre :: Muhammad Shah and the wazir, with the heavy guns.
+. | . | . | -300,-2300,0,2200,200 | . | -300,-2900
+unit i_n b horse 20000 mughal-rider -1700,-3100,0,1300,250 Nizam-ul-Mulk :: The most experienced Mughal general. He did nothing all day, and people wondered why.
+. | . | . | -1700,-2300 | . | -1500,-2900
+unit i_g b gun 300 cannon -300,-2350,0,2600,30 Heavy guns :: Oxen needed hours to move them, so they stayed by the camp.
+. | . | . | . | . | .
+doubt disputed How many people were in the camp :: Old accounts speak of 300,000 people, 2,000 elephants and 3,000 guns. Most were not soldiers. The fighting army is estimated at about 75,000, and most of it never fought.
+doubt disputed Mughal losses :: Writers of the time name 20,000 to 30,000 dead. A modern estimate is 10,000, and the replay follows it.

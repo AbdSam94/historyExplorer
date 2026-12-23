@@ -1,0 +1,2005 @@
+{
+ "id": "xiangyang",
+ "title": "Siege of Xiangyang, 1273",
+ "summary": "The Mongols blockaded twin river cities for years and broke them with great trebuchets.",
+ "date": "1267 to 1273",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Xiangyang and Fancheng, twin cities in Hubei, China",
+  "text": "Two walled cities face each other across the Han River, with hills to the south.",
+  "note": "The city walls are drawn close to the old lines. The forts around them are approximate.",
+  "at": [
+   32.028,
+   112.142
+  ],
+  "label": "Siege of Xiangyang",
+  "views": [
+   [
+    "Region",
+    32.028,
+    112.142,
+    2.4
+   ],
+   [
+    "Battlefield",
+    32.028,
+    112.142,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/xiangyang-region.jpg",
+    "x": 0.8017578125,
+    "y": 0.397674560546875,
+    "w": 0.019439697265625,
+    "h": 0.016387939453125
+   },
+   {
+    "file": "maps/xiangyang-field.jpg",
+    "x": 0.8110208511352539,
+    "y": 0.4056425094604492,
+    "w": 0.0009670257568359375,
+    "h": 0.0007162094116210938
+   }
+  ],
+  "places": [
+   [
+    "Lin'an",
+    30.25,
+    120.17,
+    "city",
+    1,
+    "Song capital, today Hangzhou"
+   ],
+   [
+    "Dadu",
+    39.904,
+    116.407,
+    "city",
+    1,
+    "Kublai Khan's new capital, today Beijing"
+   ],
+   [
+    "Ezhou",
+    30.39,
+    114.89,
+    "city",
+    1,
+    "Downstream, where help could come from"
+   ]
+  ]
+ },
+ "terrain": "battles/xiangyang-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 45,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Yuan",
+   "short": "Yuan",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Aju",
+     "",
+     ""
+    ],
+    [
+     "Liu Zheng",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Song",
+   "short": "Song",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Lü Wenhuan",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 100,000",
+    "About 8,000, plus relief forces"
+   ],
+   [
+    "Losses",
+    "Heavy",
+    "Heavy"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 100,000 and 37,100."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 111
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:00",
+   "play": 31,
+   "title": "1268: a ring of forts",
+   "text": "Kublai Khan wants the south of China. Two cities block the river that leads there. His generals Aju and Liu Zheng do not storm them. They build forts all around and wait.",
+   "sure": [
+    [
+     "attested",
+     "The forts and the start of the siege in 1268."
+    ]
+   ],
+   "camera": {
+    "r": 94,
+    "f": -1434,
+    "dist": 1105,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:30",
+   "play": 55,
+   "title": "1269 to 1271: ships against ships",
+   "text": "Mongols are not sailors, so they build a fleet of 5,000 boats and train men for it. Every time the Song send help up the river, they lose thousands of men.",
+   "sure": [
+    [
+     "attested",
+     "The Yuan fleet and the failed relief attempts of 1270 and 1271."
+    ]
+   ],
+   "camera": {
+    "r": -2737,
+    "f": 778,
+    "dist": 608,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:30",
+   "play": 55,
+   "title": "1272: three thousand volunteers",
+   "text": "About 100 paddle boats with 3,000 men break through by night with salt and clothes. The city cheers. But none of them gets out again.",
+   "sure": [
+    [
+     "attested",
+     "The 3,000 men and 100 boats that broke in and were cut off."
+    ],
+    [
+     "approximate",
+     "The cargo."
+    ]
+   ],
+   "camera": {
+    "r": -2737,
+    "f": 778,
+    "dist": 608,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:30",
+   "play": 16,
+   "title": "Early 1273: a new machine",
+   "text": "Two engineers from Persia build a stone thrower with a heavy counterweight. It throws bigger stones than any machine in China.",
+   "sure": [
+    [
+     "attested",
+     "The counterweight machines."
+    ],
+    [
+     "disputed",
+     "Who designed them. Muslim and Chinese books give different names."
+    ]
+   ],
+   "camera": {
+    "r": 102,
+    "f": -1554,
+    "dist": 889,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "17:00",
+   "play": 18,
+   "title": "Fancheng falls",
+   "text": "The walls of Fancheng break within days, and the Yuan army storms in. The bridge is gone, and Xiangyang can only watch.",
+   "sure": [
+    [
+     "attested",
+     "The fall of Fancheng within days."
+    ],
+    [
+     "approximate",
+     "The end of the bridge."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": -978,
+    "dist": 669,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "17:00",
+   "end": "18:30",
+   "play": 18,
+   "title": "14 March 1273: the gate opens",
+   "text": "One stone brings down a tower in Xiangyang. Governor Lü Wenhuan, alone for years, surrenders and enters Kublai's service. Six years later the Song dynasty is gone.",
+   "sure": [
+    [
+     "attested",
+     "The surrender on 14 March and Lü's new post."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -1112,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "y_n",
+   "side": "a",
+   "kind": "foot",
+   "label": "Liu Zheng's northern Chinese",
+   "men": 30000,
+   "led": "Aju, Liu Zheng",
+   "about": "Liu had once served the Song himself.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:01",
+     "15:29",
+     "front"
+    ],
+    [
+     "16:12",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     94.0,
+     -2446.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     94.0,
+     -2446.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     94.0,
+     -1724.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     94.0,
+     -1724.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     94.0,
+     -1724.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     94.0,
+     -1724.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     0.9622,
+     0.05
+    ],
+    [
+     "13:36",
+     94.0,
+     -1724.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     0.9622,
+     0.05
+    ],
+    [
+     "15:06",
+     94.0,
+     -1557.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     0.9508,
+     0.25
+    ],
+    [
+     "15:30",
+     94.0,
+     -1557.0,
+     0.0,
+     1300.0,
+     220.0,
+     0,
+     0,
+     0.9243,
+     0.25
+    ],
+    [
+     "16:15",
+     94.0,
+     -1029.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.8941,
+     0.25
+    ],
+    [
+     "17:00",
+     94.0,
+     -1029.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.8235,
+     0.25
+    ],
+    [
+     "18:30",
+     94.0,
+     -1029.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.8235,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_w",
+   "side": "a",
+   "kind": "horse",
+   "label": "Aju's horsemen, west",
+   "men": 20000,
+   "led": "Aju, Liu Zheng",
+   "about": "Aju was the grandson of the famous general Subutai.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     3398.0,
+     167.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     3398.0,
+     167.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:30",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:00",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9874,
+     0.05
+    ],
+    [
+     "17:04",
+     1604.0,
+     612.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9874,
+     0.05
+    ],
+    [
+     "18:12",
+     1133.0,
+     723.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9874,
+     0.05
+    ],
+    [
+     "18:30",
+     1133.0,
+     723.0,
+     270.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9874,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_s",
+   "side": "a",
+   "kind": "horse",
+   "label": "Forts in the south",
+   "men": 18000,
+   "led": "Aju, Liu Zheng",
+   "about": "On the roads through the hills.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:07",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -378.0,
+     4337.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     -378.0,
+     4337.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9622,
+     0.25
+    ],
+    [
+     "13:30",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "15:30",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "17:00",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "17:04",
+     -378.0,
+     2391.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "18:12",
+     -378.0,
+     1835.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "18:30",
+     -378.0,
+     1835.0,
+     180.0,
+     1000.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_e",
+   "side": "a",
+   "kind": "foot",
+   "label": "Forts in the east",
+   "men": 26960,
+   "led": "Aju, Liu Zheng",
+   "about": "Built on both sides of the river.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "korean",
+     1.0
+    ],
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:07",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -4153.0,
+     723.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     -4153.0,
+     723.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9496,
+     0.25
+    ],
+    [
+     "13:30",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9243,
+     0.25
+    ],
+    [
+     "15:30",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9243,
+     0.05
+    ],
+    [
+     "17:00",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9243,
+     0.05
+    ],
+    [
+     "18:30",
+     -2737.0,
+     778.0,
+     90.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9243,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_f",
+   "side": "a",
+   "kind": "ship",
+   "label": "The river fleet",
+   "men": 5000,
+   "led": "Aju, Liu Zheng",
+   "about": "Built in a few years, with chains across the stream.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:07",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     0.937,
+     0.25
+    ],
+    [
+     "13:30",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     0.8991,
+     0.25
+    ],
+    [
+     "15:30",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     0.8991,
+     0.05
+    ],
+    [
+     "17:00",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     0.8991,
+     0.05
+    ],
+    [
+     "18:30",
+     -1840.0,
+     1557.0,
+     150.0,
+     300.0,
+     900.0,
+     0,
+     0,
+     0.8991,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Counterweight machines",
+   "men": 40,
+   "led": "Aju, Liu Zheng",
+   "about": "Later called Muslim trebuchets in Chinese.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trebuchet",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:15",
+     "15:29",
+     "front"
+    ],
+    [
+     "15:34",
+     "16:59",
+     "front"
+    ],
+    [
+     "17:42",
+     "18:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     566.0,
+     -1779.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     566.0,
+     -1779.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     566.0,
+     -1779.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     566.0,
+     -1779.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:18",
+     330.0,
+     -1473.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:30",
+     330.0,
+     -1473.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:00",
+     330.0,
+     -1473.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:45",
+     0.0,
+     -1112.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:30",
+     0.0,
+     -1112.0,
+     0.0,
+     500.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ]
+   ],
+   "from": "13:30"
+  },
+  {
+   "id": "s_x",
+   "side": "b",
+   "kind": "foot",
+   "label": "Garrison of Xiangyang",
+   "men": 18000,
+   "led": "Lü Wenhuan",
+   "about": "With food for years, but no salt or cloth.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ],
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     0.9202,
+     0.05
+    ],
+    [
+     "13:30",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     0.8632,
+     0.05
+    ],
+    [
+     "15:30",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     0.8175,
+     0.05
+    ],
+    [
+     "17:00",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     0.7947,
+     0.05
+    ],
+    [
+     "18:30",
+     -330.0,
+     723.0,
+     0.0,
+     800.0,
+     500.0,
+     0,
+     0,
+     0.7719,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Garrison of Fancheng",
+   "men": 7000,
+   "led": "Lü Wenhuan",
+   "about": "The smaller city on the northern bank.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ],
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:35",
+     "15:29",
+     "front"
+    ],
+    [
+     "15:34",
+     "16:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     0.9316,
+     0.05
+    ],
+    [
+     "13:30",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     0.886,
+     0.05
+    ],
+    [
+     "15:30",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     0.7149,
+     0.25
+    ],
+    [
+     "17:00",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "18:30",
+     94.0,
+     -834.0,
+     180.0,
+     800.0,
+     240.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Relief army",
+   "men": 12000,
+   "led": "Lü Wenhuan",
+   "about": "Several armies in different years.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:25",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -4153.0,
+     4337.0,
+     320.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -4153.0,
+     4337.0,
+     320.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -3020.0,
+     2335.0,
+     320.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.8118,
+     0.25
+    ],
+    [
+     "11:30",
+     -3020.0,
+     2335.0,
+     320.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3728,
+     0.25
+    ],
+    [
+     "11:36",
+     -3020.0,
+     2335.0,
+     320.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3728,
+     0.25
+    ],
+    [
+     "12:05",
+     -3020.0,
+     2335.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3728,
+     0.85
+    ],
+    [
+     "13:06",
+     -4153.0,
+     4337.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3677,
+     0.85
+    ],
+    [
+     "13:30",
+     -4153.0,
+     4337.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3386,
+     0.85
+    ],
+    [
+     "15:30",
+     -4153.0,
+     4337.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3386,
+     0.05
+    ],
+    [
+     "17:00",
+     -4153.0,
+     4337.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3386,
+     0.05
+    ],
+    [
+     "18:30",
+     -4153.0,
+     4337.0,
+     140.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.3386,
+     0.05
+    ]
+   ],
+   "from": "09:00",
+   "until": "13:30"
+  },
+  {
+   "id": "s_v",
+   "side": "b",
+   "kind": "ship",
+   "label": "The volunteers' boats",
+   "men": 100,
+   "led": "Lü Wenhuan",
+   "about": "Boats with paddle wheels, tied three together.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2548.0,
+     4003.0,
+     0.0,
+     140.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -2548.0,
+     4003.0,
+     0.0,
+     140.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -2548.0,
+     4003.0,
+     0.0,
+     140.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     -1321.0,
+     -56.0,
+     320.0,
+     140.0,
+     300.0,
+     0,
+     0,
+     0.8289,
+     0.25
+    ],
+    [
+     "13:30",
+     -1321.0,
+     -56.0,
+     320.0,
+     140.0,
+     300.0,
+     0,
+     0,
+     0.4298,
+     0.25
+    ],
+    [
+     "15:30",
+     -1321.0,
+     -56.0,
+     320.0,
+     140.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "17:00",
+     -1321.0,
+     -56.0,
+     320.0,
+     140.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:30",
+     -1321.0,
+     -56.0,
+     320.0,
+     140.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "from": "09:00"
+  }
+ ],
+ "places": [
+  {
+   "name": "Walls of Xiangyang",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     94.0,
+     250.0
+    ],
+    [
+     -755.0,
+     334.0
+    ],
+    [
+     -849.0,
+     1056.0
+    ],
+    [
+     -283.0,
+     1279.0
+    ],
+    [
+     142.0,
+     890.0
+    ],
+    [
+     94.0,
+     250.0
+    ]
+   ],
+   "r": 94.0,
+   "f": 250.0,
+   "note": "With a moat 150 m wide."
+  },
+  {
+   "name": "Xiangyang",
+   "kind": "town",
+   "r": -378.0,
+   "f": 723.0,
+   "note": "Key to the road into southern China."
+  },
+  {
+   "name": "Fancheng",
+   "kind": "town",
+   "r": 94.0,
+   "f": -945.0,
+   "note": "Tied to Xiangyang by a floating bridge."
+  },
+  {
+   "name": "Southern hills",
+   "kind": "hill",
+   "r": 566.0,
+   "f": 2391.0,
+   "note": "The Yuan built forts here too."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Yuan",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Song",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Xiangyang, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Xiangyang"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Han River",
+  "note": "Drawn along today's course. Its old course is approximate.",
+  "width": 340,
+  "line": [
+   [
+    5564,
+    -808
+   ],
+   [
+    5273,
+    -733
+   ],
+   [
+    4975,
+    -693
+   ],
+   [
+    4672,
+    -676
+   ],
+   [
+    4371,
+    -654
+   ],
+   [
+    4056,
+    -591
+   ],
+   [
+    3792,
+    -465
+   ],
+   [
+    3521,
+    -358
+   ],
+   [
+    3239,
+    -286
+   ],
+   [
+    2953,
+    -228
+   ],
+   [
+    2681,
+    -124
+   ],
+   [
+    2450,
+    43
+   ],
+   [
+    2171,
+    128
+   ],
+   [
+    1889,
+    176
+   ],
+   [
+    1597,
+    186
+   ],
+   [
+    1345,
+    67
+   ],
+   [
+    1082,
+    -20
+   ],
+   [
+    805,
+    -70
+   ],
+   [
+    519,
+    -80
+   ],
+   [
+    224,
+    -136
+   ],
+   [
+    -50,
+    -255
+   ],
+   [
+    -259,
+    -429
+   ],
+   [
+    -582,
+    -447
+   ],
+   [
+    -891,
+    -427
+   ],
+   [
+    -1175,
+    -332
+   ],
+   [
+    -1497,
+    -153
+   ],
+   [
+    -1572,
+    126
+   ],
+   [
+    -1676,
+    389
+   ],
+   [
+    -1780,
+    653
+   ],
+   [
+    -1883,
+    886
+   ],
+   [
+    -1851,
+    1191
+   ],
+   [
+    -1849,
+    1499
+   ],
+   [
+    -1860,
+    1807
+   ],
+   [
+    -1852,
+    2108
+   ],
+   [
+    -1947,
+    2392
+   ],
+   [
+    -2032,
+    2680
+   ],
+   [
+    -2136,
+    2961
+   ],
+   [
+    -2278,
+    3226
+   ],
+   [
+    -2435,
+    3485
+   ],
+   [
+    -2560,
+    3758
+   ],
+   [
+    -2658,
+    4042
+   ],
+   [
+    -2740,
+    4332
+   ],
+   [
+    -2838,
+    4616
+   ],
+   [
+    -2952,
+    4893
+   ],
+   [
+    -3075,
+    5167
+   ],
+   [
+    -3183,
+    5447
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "11:30",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The volunteers broke through at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "13:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ]
+}

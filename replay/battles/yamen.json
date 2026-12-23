@@ -1,0 +1,1691 @@
+{
+ "id": "yamen",
+ "title": "Yamen, 1279",
+ "summary": "The Yuan fleet blockaded and broke the last Song fleet. The child emperor drowned.",
+ "date": "19 March 1279",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Yamen, on the coast of Guangdong, China",
+  "text": "A bay behind a narrow gap between two cliffs, where a river meets the sea.",
+  "note": "Much of the old bay is farmland now. This replay draws it as water again, roughly.",
+  "at": [
+   22.198,
+   113.09
+  ],
+  "label": "Yamen",
+  "views": [
+   [
+    "Region",
+    22.198,
+    113.09,
+    2.4
+   ],
+   [
+    "Battlefield",
+    22.198,
+    113.09,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/yamen-region.jpg",
+    "x": 0.804412841796875,
+    "y": 0.42913818359375,
+    "w": 0.019439697265625,
+    "h": 0.014984130859375
+   },
+   {
+    "file": "maps/yamen-field.jpg",
+    "x": 0.8138065338134766,
+    "y": 0.4364895820617676,
+    "w": 0.0006642341613769531,
+    "h": 0.000492095947265625
+   }
+  ],
+  "places": [
+   [
+    "Hangzhou",
+    30.25,
+    120.17,
+    "city",
+    1,
+    "The Song capital, lost in 1276"
+   ],
+   [
+    "Guangzhou",
+    23.129,
+    113.264,
+    "city",
+    1,
+    "In Yuan hands"
+   ],
+   [
+    "Dadu",
+    39.904,
+    116.407,
+    "city",
+    1,
+    "Kublai Khan's capital"
+   ]
+  ]
+ },
+ "terrain": "battles/yamen-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Yuan",
+   "short": "Yuan",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Zhang Hongfan",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Song",
+   "short": "Song",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Zhang Shijie",
+     "",
+     ""
+    ],
+    [
+     "Lu Xiufu",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 20,000 soldiers",
+    "About 200,000 people, mostly not soldiers"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "About 100,000 dead as recorded"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 300 and 1,000."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8d7b50",
+  "scrub": "#4f6f3d",
+  "rock": "#a39a80",
+  "damp": "#6f9148",
+  "grass": "#6f9148",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 1,
+   "groves": 160,
+   "open": 3108,
+   "hills": 161
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 22,
+   "title": "The last Song court",
+   "text": "The Song have ruled China for 300 years. Now their court lives on ships: about 200,000 people with a boy of seven as emperor. Zhang Shijie chains 1,000 ships together so that nobody can run.",
+   "sure": [
+    [
+     "attested",
+     "The chained line of ships and the child emperor."
+    ],
+    [
+     "approximate",
+     "The Yuan ships. The page used gives soldiers, about 20,000, and not ships."
+    ]
+   ],
+   "camera": {
+    "r": -2,
+    "f": -148,
+    "dist": 2430,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:00",
+   "play": 18,
+   "title": "No water to drink",
+   "text": "Fire ships do not work, because the Song have covered their hulls with mud. So the Yuan general, Zhang Hongfan, closes the bay and cuts them off from fresh water and wood.",
+   "sure": [
+    [
+     "attested",
+     "The mud, the failed fire ships and the blockade."
+    ]
+   ],
+   "camera": {
+    "r": -137,
+    "f": -2001,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "11:30",
+   "play": 55,
+   "title": "19 March 1279: from the north",
+   "text": "Hongfan splits his fleet into four. The northern group attacks first and is thrown back.",
+   "sure": [
+    [
+     "attested",
+     "The four groups and the failed first attack."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -148,
+    "dist": 608,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "play": 17,
+   "title": "Music at noon",
+   "text": "Then music starts on the Yuan ships. The Song think the enemy is having a feast, and rest. The ships come close with soldiers hidden under cloth.",
+   "sure": [
+    [
+     "attested",
+     "The music and the hidden soldiers."
+    ]
+   ],
+   "camera": {
+    "r": -86,
+    "f": -1427,
+    "dist": 1250,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 52,
+   "title": "The chain becomes a trap",
+   "text": "A horn sounds and arrows fly. Ship after ship is taken, and the chained fleet cannot move. Zhang Shijie cuts loose with about a dozen ships.",
+   "sure": [
+    [
+     "attested",
+     "The horn, the attack and the breakout of about a dozen ships."
+    ],
+    [
+     "disputed",
+     "What happened to Zhang Shijie later."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -327,
+    "dist": 608,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 51,
+   "title": "Into the sea",
+   "text": "Minister Lu Xiufu takes the emperor on his back and jumps. Both drown, and thousands follow. For the first time all of China has a foreign ruler.",
+   "sure": [
+    [
+     "attested",
+     "The death of Lu Xiufu and the emperor."
+    ],
+    [
+     "disputed",
+     "The toll of 100,000 dead."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -148,
+    "dist": 608,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "y_m",
+   "side": "a",
+   "kind": "ship",
+   "label": "Zhang Hongfan",
+   "men": 110,
+   "led": "Zhang Hongfan",
+   "about": "A Chinese general in Kublai's service.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -137.0,
+     -2817.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -137.0,
+     -2817.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -137.0,
+     -2224.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -137.0,
+     -2224.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -137.0,
+     -2224.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -137.0,
+     -1927.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -137.0,
+     -1927.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -137.0,
+     -1927.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     -137.0,
+     -1927.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     -69.0,
+     -1260.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -69.0,
+     -1260.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     -69.0,
+     -1260.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:42",
+     0.0,
+     -667.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9761,
+     0.25
+    ],
+    [
+     "14:00",
+     0.0,
+     -667.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9203,
+     0.25
+    ],
+    [
+     "15:00",
+     0.0,
+     -667.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9203,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_s",
+   "side": "a",
+   "kind": "ship",
+   "label": "Southern group",
+   "men": 70,
+   "led": "Zhang Hongfan",
+   "about": "Sailors who had served the Song before.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1237.0,
+     -2965.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -1237.0,
+     -2965.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -1237.0,
+     -2372.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -1237.0,
+     -2372.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -1237.0,
+     -2372.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -1168.0,
+     -2002.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -1168.0,
+     -2002.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -1168.0,
+     -2002.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     -1168.0,
+     -2002.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     -1099.0,
+     -1334.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -1099.0,
+     -1334.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     -1099.0,
+     -1334.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:42",
+     -893.0,
+     -741.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     0.9791,
+     0.25
+    ],
+    [
+     "14:00",
+     -893.0,
+     -741.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     0.9303,
+     0.25
+    ],
+    [
+     "15:00",
+     -893.0,
+     -741.0,
+     10.0,
+     460.0,
+     200.0,
+     0,
+     0,
+     0.9303,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_e",
+   "side": "a",
+   "kind": "ship",
+   "label": "Eastern group",
+   "men": 60,
+   "led": "Zhang Hongfan",
+   "about": "It closed the way along the coast.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1237.0,
+     -2521.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1237.0,
+     -2521.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     1237.0,
+     -1927.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     1237.0,
+     -1927.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     1237.0,
+     -1927.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     1168.0,
+     -1557.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     1168.0,
+     -1557.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     1168.0,
+     -1557.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     1168.0,
+     -1557.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:18",
+     1031.0,
+     -1112.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     1031.0,
+     -1112.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:34",
+     1031.0,
+     -1112.0,
+     330.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:42",
+     893.0,
+     -667.0,
+     320.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     0.9791,
+     0.25
+    ],
+    [
+     "14:00",
+     893.0,
+     -667.0,
+     320.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     0.9303,
+     0.25
+    ],
+    [
+     "15:00",
+     893.0,
+     -667.0,
+     320.0,
+     440.0,
+     200.0,
+     0,
+     0,
+     0.9303,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_n",
+   "side": "a",
+   "kind": "ship",
+   "label": "Northern group, Li Heng",
+   "men": 60,
+   "led": "Zhang Hongfan",
+   "about": "It came down through the gap with the falling tide.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:08",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -790.0,
+     4300.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -790.0,
+     4300.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -632.0,
+     3336.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -632.0,
+     3336.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -632.0,
+     3336.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -632.0,
+     3336.0,
+     180.0,
+     200.0,
+     400.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -344.0,
+     741.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9701,
+     0.25
+    ],
+    [
+     "11:30",
+     -344.0,
+     741.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9004,
+     0.25
+    ],
+    [
+     "11:33",
+     -344.0,
+     741.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9004,
+     0.25
+    ],
+    [
+     "12:18",
+     -481.0,
+     1186.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9004,
+     0.05
+    ],
+    [
+     "12:30",
+     -481.0,
+     1186.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9004,
+     0.05
+    ],
+    [
+     "12:34",
+     -481.0,
+     1186.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.9004,
+     0.05
+    ],
+    [
+     "13:42",
+     -275.0,
+     667.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.8944,
+     0.25
+    ],
+    [
+     "14:00",
+     -275.0,
+     667.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.8805,
+     0.25
+    ],
+    [
+     "15:00",
+     -275.0,
+     667.0,
+     180.0,
+     500.0,
+     180.0,
+     0,
+     0,
+     0.8805,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_c",
+   "side": "b",
+   "kind": "ship",
+   "label": "Centre, with the emperor's ship",
+   "men": 400,
+   "led": "Zhang Shijie, Lu Xiufu",
+   "about": "Palace, ministries and army on the water.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "11:30",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9799,
+     0.25
+    ],
+    [
+     "12:30",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9799,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.4461,
+     0.25
+    ],
+    [
+     "15:00",
+     0.0,
+     -148.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.0432,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_w",
+   "side": "b",
+   "kind": "ship",
+   "label": "Western end",
+   "men": 300,
+   "led": "Zhang Shijie, Lu Xiufu",
+   "about": "Families lived on the ships.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "11:30",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "12:30",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "14:00",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     0.3957,
+     0.25
+    ],
+    [
+     "15:00",
+     -1031.0,
+     -185.0,
+     180.0,
+     800.0,
+     260.0,
+     0,
+     0,
+     0.0533,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_e",
+   "side": "b",
+   "kind": "ship",
+   "label": "Eastern end",
+   "men": 288,
+   "led": "Zhang Shijie, Lu Xiufu",
+   "about": "The men drank sea water and fell ill.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:02",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "11:30",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "12:30",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     0.9899,
+     0.05
+    ],
+    [
+     "14:00",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     0.3957,
+     0.25
+    ],
+    [
+     "15:00",
+     962.0,
+     -185.0,
+     180.0,
+     700.0,
+     260.0,
+     0,
+     0,
+     0.0533,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_z",
+   "side": "b",
+   "kind": "ship",
+   "label": "Zhang Shijie",
+   "men": 12,
+   "led": "Zhang Shijie, Lu Xiufu",
+   "about": "He wanted to save the emperor, but the minister trusted nobody.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     412.0,
+     222.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     550.0,
+     -1631.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     0.9496,
+     0.25
+    ],
+    [
+     "14:03",
+     550.0,
+     -1631.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     0.9496,
+     0.25
+    ],
+    [
+     "14:48",
+     756.0,
+     -3929.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ],
+    [
+     "15:00",
+     756.0,
+     -3929.0,
+     180.0,
+     160.0,
+     90.0,
+     0,
+     0,
+     0.9496,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "The gap",
+   "kind": "hill",
+   "r": -481.0,
+   "f": 2595.0,
+   "note": "Yamen means cliff gate."
+  },
+  {
+   "name": "Island camp",
+   "kind": "camp",
+   "r": 825.0,
+   "f": 1038.0,
+   "note": "Huts for the court and the army, burned before the battle."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ],
+  [
+   "guess",
+   "Losses of Yuan",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Yamen, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Yamen"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Grey spring weather is assumed."
+  },
+  {
+   "at": "14:00",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Some accounts tell of rain and mist in the evening. How heavy it was is assumed."
+  }
+ ],
+ "month": 3
+}

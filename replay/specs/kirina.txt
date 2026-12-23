@@ -1,0 +1,42 @@
+# dead 1200 5000
+at 12.3080 -8.1650
+bearing 0
+scale 1
+exag 2
+cover mediterranean
+river 420 1316,-7506 2665,-4581 3774,-1601 4611,990 5927,3547 5514,6705 Niger :: The great river of West Africa. Drawn along today's course.
+where Kirina, on the Niger in Mali :: Dry grassland with scattered trees on the west bank of the Niger. :: The pin is the old town of Kirina. Where exactly the armies met is unknown.
+city Koulikoro 12.863 -7.560 In the legend, Sumanguru disappears in its hills
+city Bamako 12.639 -8.003 The capital of Mali today
+city Koumbi-Saleh 15.766 -7.968 Old capital of Ghana, taken by the Sosso
+place town 1631 33 Kirina :: A small town by the river.
+place opencamp -761 -3225 Mandinka camp :: The place is a guess.
+place opencamp 109 3225 Sosso camp :: The place is a guess.
+phase 40 07:00 An exile comes home :: The old empire of Ghana has fallen, and Sumanguru, king of the Sosso, rules the land. Sundiata, a prince of the Mandinka, has lived far away in exile. Now he comes back with an army from many small kingdoms. :: attested=The exile of Sundiata and his alliance. ; guess=Every position in this replay.
+phase 40 About 1235: two armies at Kirina :: They meet near the town of Kirina, by the river Niger. No one wrote down how many men were there. :: attested=The meeting at Kirina. ; approximate=The year.
+phase 60 The king no iron can hurt :: The story is told in the Epic of Sundiata, sung to this day. In it Sumanguru is a sorcerer. Spears and arrows do him no harm, and the first attacks fail. :: disputed=The magic belongs to the epic, not to history.
+phase 45 The cock's spur :: But Sundiata has learned his secret: the sacred animal of the king is the rooster. He shoots an arrow tipped with the spur of a cock. It wounds Sumanguru, and his power is gone. :: disputed=The arrow, told in the epic.
+phase 45 The Sosso run :: The king turns his horse and flees, and his army breaks behind him. In the legend he vanishes in the mountains of Koulikoro and is never seen again. :: attested=The defeat of the Sosso. ; disputed=How Sumanguru disappeared.
+phase 40 The birth of Mali :: Sundiata marches on and destroys the city of Sosso. The empire he founds, Mali, rules most of West Africa for the next 200 years. :: attested=The destruction of Sosso and the rise of Mali.
+unit m_s a horse 1200 mande-rider -109,-2891,0,600,140 Sundiata Keita :: Riders around the prince.
+-109,-2002 | -109,-1501 | . | !-54,-222 *0.9766 | 109,2113,5 *0.961 | 326,3002
+unit m_c a foot 4000 mande-spear 0,-2558,0,1100,180 Mandinka spearmen :: Farmers and hunters of the upper Niger.
+0,-1446 | 0,-945 | !0,-167 *0.9221 | !. *0.8831 | !109,1779 *0.8442 | 109,2335
+unit m_b a light 2300 mande-bow -109,-2113,0,1300,100 Archers :: Hunters with bows.
+-109,-1056 | -109,-612 | !-109,-445 *0.9532 | !. *0.9377 | 0,1001 *0.9221 | .
+unit m_l a foot 1500 mande-spear -1523,-2558,0,600,180 Allied kingdoms, left :: Men of the small kingdoms that joined Sundiata.
+-1523,-1446 | -1523,-1001 | !-1360,-222 *0.9221 | !. *0.8909 | !-1196,1557,15 *0.8597 | -979,2002
+unit m_r a foot 1000 mande-spear 1142,-2558,0,450,180 Allied kingdoms, right :: They had been taxed hard by the Sosso.
+1088,-1501 | 1088,-1056 | !1033,-334 *0.9221 | !. *0.8909 | !1196,1557,350 *0.8597 | 979,2002
+unit s_k b horse 1500 sosso-rider 109,3447,180,650,150 Sumanguru Kanté :: King of the Sosso. In the epic, a sorcerer.
+0,2558 | 0,2113 | !0,890,180 @0.3-0.8 *0.9676 | !. *0.8786 | ~761,3781 *0.7573 @0-1 | -
+unit s_c b foot 5500 sosso-spear 0,3114,180,1300,220 Sosso spearmen :: They had conquered the Mandinka years before.
+0,2113 | 0,1112 | !0,222 *0.9434 | !0,278 *0.8382 | !~326,2113 *0.5955 @0-1 | ~761,4003 *0.555 @0-1 
+unit s_b b light 2500 sosso-bow 0,2780,180,1300,100 Sosso archers :: They stand in front and shoot first.
+0,1724 | 0,778 | !109,945 *0.9676 | !. *0.9191 | ~544,2891 *0.7168 @0-1 | ~1196,4670 *0.6764 @0-1 
+unit s_l b foot 1600 sosso-spear 1631,3114,180,600,180 Eastern wing :: Between the town and the camp.
+1414,2002 | 1196,1001 | !1033,111 *0.9434 | !1033,167 *0.8544 | !~1631,2446 *0.5955 @0-1 | ~2284,4448 *0.555 @0-1 
+unit s_r b foot 1500 sosso-spear -1631,3114,180,600,180 Western wing :: The numbers are guesses.
+-1523,2002 | -1468,1001 | !-1360,222 *0.9434 | !-1360,278 *0.8544 | !~-979,2446 *0.5955 @0-1 | ~-326,4559 *0.555 @0-1 
+doubt guess How many fought :: No source counts the armies. The replay shows 10,000 and 12,600 men, only so that the battle can be seen.
+doubt disputed History and legend :: Almost everything we know comes from the Epic of Sundiata, passed on by singers for centuries before it was written down.

@@ -2315,7 +2315,7 @@
  "places": [
   {
    "name": "Milvian Bridge",
-   "kind": "town",
+   "kind": "bridge",
    "r": -124.0,
    "f": 593.0,
    "note": "Partly cut by Maxentius, with a bridge of boats beside it."
@@ -2541,5 +2541,20 @@
     5388
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "08:00",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Clouds and dry ground are assumed for the season."
+  },
+  {
+   "at": "09:00",
+   "light": "clock"
+  }
+ ],
+ "month": 10
 }

@@ -120,6 +120,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 63,500 and 140,000."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2602,5 +2603,31 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear autumn weather is assumed."
+  },
+  {
+   "at": "12:30",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "This attack came in the dark. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "14:30",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 9
 }

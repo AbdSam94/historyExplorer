@@ -1,0 +1,47 @@
+# dead 21000 45000
+at 40.1250 32.9900
+bearing 45
+scale 3
+exag 1
+cover steppe
+where The Çubuk plain, north-east of Ankara, Turkey :: A dry plain between hills, with one small river. :: The plain is certain. The lines are a reconstruction.
+city Samarkand 39.654 66.960 Timur's capital
+city Bursa 40.183 29.061 The Ottoman capital
+city Constantinople 41.009 28.980 Its siege was broken off
+place hill 300 2300 Çatal Hill :: Bayezid's last stand.
+place water 1700 -700 Dam on the Çubuk :: Timur turned the stream away from the Ottomans.
+place camp 0 -1900 Timur's camp :: Where the Ottomans had wanted to camp.
+phase 90 08:00 28 July 1402: no water :: Timur, the conqueror from Samarkand, has slipped round Sultan Bayezid and taken his camping ground. He has also turned the stream away. The Ottomans arrive tired and thirsty after a march in the summer heat. :: attested=The stolen camping ground, the stream and the heat. ; disputed=Army sizes, and the date: 20 or 28 July.
+phase 90 Arrows and elephants :: Bayezid attacks at once. Timur's mounted archers stop the charge. He has brought 32 elephants from India. :: attested=The Ottoman attack, the horse archers and the elephants.
+phase 90 The Serbs ride through :: On one wing the Serbian knights of Stefan Lazarević cut through Timur's ranks again and again. Timur's men are amazed by them. :: attested=Three charges of the Serbs through the enemy ranks.
+phase 60 Men who change sides :: The Tatars in the Ottoman army leave Bayezid. Then many horsemen from Anatolia go too, because their old princes ride with Timur. :: attested=The desertion of the Tatars and the Anatolian horsemen.
+phase 90 Çatal Hill :: Bayezid's sons and the Serbs save what they can and ride away. The sultan stays on a hill with his Janissaries until dark. :: attested=The last fight on the hill. Stefan asked Bayezid to come with him.
+phase 60 A sultan in captivity :: Bayezid tries to break out and is caught. He dies a prisoner months later. His sons fight each other for eleven years, and Constantinople gets another fifty. :: attested=Bayezid's capture and death, and the civil war until 1413.
+unit t_c a horse 36000 mongol-lancer 0,-900,0,1300,240 Timur's centre :: Timur was 66 and lame in one leg.
+0,-500 | !0,100 *0.9563 | !0,250 *0.9125 | !0,700 *0.8775 | !200,1750 *0.825 | 200,2300
+unit t_r a horse 30000 horse-archer 1500,-800,0,1300,220 Right wing, Miran Shah :: One of Timur's sons.
+1500,-400 | !1450,150 *0.9563 | !1450,350 *0.93 | !1300,800,340 *0.9038 | !1000,2100,300 *0.86 | .
+unit t_l a horse 30000 horse-archer -1500,-800,0,1300,220 Left wing, Shah Rukh :: The son who later ruled the empire.
+-1500,-400 | !-1450,150 *0.9563 | !-1450,-250 *0.895 | !-1300,500,20 *0.86 | !-700,2000,60 *0.825 | .
+unit t_v a horse 24000 mongol 0,-350,0,2400,140 Vanguard, his grandsons :: Muhammad Sultan led the best of them.
+0,150 | !0,480 *0.9125 | !0,620 *0.8688 | !-300,1000 *0.825 | !-200,2700,180 *0.7813 | .
+unit t_e a elephant 32 war-elephant 0,-50,0,900,60 Elephants :: Taken in Delhi four years before.
+0,350 | !0,620 *0.9563 | !0,760 | 0,900 | . | .
+unit t_f a foot 20000 swordsman 0,-1700,0,1500,180 Foot soldiers and reserve :: They guarded camp and water.
+. | 0,-1300 | . | 0,-700 | 0,300 | 0,1200
+unit o_j b foot 10000 janissary-bow 0,1900,180,700,140 Janissaries :: The sultan's own foot soldiers.
+0,1600 | !0,1250 *0.9515 | !0,1300 *0.8546 | !100,1500 *0.697 | !280,2260,180,360,200 *0.2123 | *0.02
+unit o_b b horse 3000 sipahi 0,2200,180,400,120 Bayezid's guard :: He would not listen to advice to wait.
+0,1950 | 0,1700 | 0,1750 *0.9394 | 100,1900 *0.8182 | !300,2480,180,240,120 *0.3335 | *0.02
+unit o_s b horse 14000 sipahi -1500,1900,180,1200,180 Left wing, Prince Süleyman :: Troops from the European provinces.
+-1500,1500 | !-1400,800 *0.8788 | !-1400,950 *0.7334 | !-1400,1600 *0.588 | ~-2300,3300,0 *0.4547 | -
+unit o_v b horse 5000 plate-rider 1600,1800,180,600,140 Stefan Lazarević's Serbs :: In black armour, says one writer.
+1500,1400 | !1450,700 *0.9394 | !1450,-250 *0.8182 | !1200,1300,180 *0.697 | ~1900,3400,30 *0.6122 | -
+unit o_a b horse 17000 sipahi 1300,2200,180,1200,180 Horsemen from Anatolia :: Their lands had been Ottoman for only a few years.
+1300,1900 | !900,1300 *0.9031 | !900,1350 *0.7819 | ~2100,2200,60 *0.7334 | ~3300,2600,60 | -
+unit o_t b horse 21000 mongol -1300,2300,180,1200,180 Tatars :: Timur had written to them in secret.
+-1300,2000 | -800,1500 *0.9636 | !-700,1500 *0.9031 | ~-2200,1700,270 | ~-3400,1200,240 | -
+unit o_f b foot 15000 azap 0,2500,180,1400,140 Foot soldiers :: Called up for this campaign.
+0,2250 | 0,2000 *0.9515 | . *0.8546 | ~0,2900,0 *0.5153 | ~-200,3700,0 *0.2123 | *0.1517
+unit o_m b horse 10000 sipahi 0,2900,180,900,150 Rear guard, Prince Mehmed :: He won the war between the brothers.
+0,2700 | . | . | !-200,2900 *0.8182 | ~-500,4100,350 *0.6607 | -

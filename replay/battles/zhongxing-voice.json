@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.58
+  ],
+  [
+   18.18,
+   9.37
+  ],
+  [
+   28.34,
+   6.06
+  ],
+  [
+   35.2,
+   13.53
+  ],
+  [
+   49.53,
+   9.86
+  ],
+  [
+   60.18,
+   11.16
+  ]
+ ],
+ "lines": [
+  "May, twelve oh nine. Genghis Khan has crossed the Gobi desert, to attack the kingdom of the Western Xia. For two months, a mountain fort stopped him. Then he pretended to leave. The garrison came out, and he crushed it. Now, the last riders flee to the capital.",
+  "The Mongols surround the city. But they are riders, from the steppe. They have never taken a great walled city, and they have hardly any siege machines.",
+  "The emperor keeps his men on the walls. He asks his neighbours in the east for help. None comes.",
+  "In autumn, the Mongols try something new. If they cannot climb the walls, perhaps water can break them. They build a dike, and turn the water of the canals against the city. Slowly, the walls begin to soften.",
+  "January, twelve ten. The walls are close to falling, when the dike breaks. The water pours into the Mongol camp, and the besiegers run for higher ground.",
+  "Both sides have had enough. The emperor accepts Genghis Khan as his lord, and gives him his daughter, with camels, falcons, and cloth. The road into China is open."
+ ]
+}

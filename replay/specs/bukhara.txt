@@ -1,0 +1,40 @@
+# dead 1500 8700
+at 39.7765 64.4160
+bearing 140
+scale 1
+exag 1.5
+cover fields
+clock days
+where Bukhara, an oasis in Uzbekistan :: Flat, watered land with gardens, on the edge of the Kyzylkum desert. :: The citadel and the minaret still stand. The wall around the town is drawn roughly.
+city Samarkand 39.655 66.960 The shah's army waited here, 220 km to the east
+city Otrar 42.852 68.303 Two of his sons still besieged it
+city Merv 37.660 62.190 The next great city across the Oxus
+wall 9 -381,-987 -1031,-297 -825,547 12,1079 840,602 1043,-222 504,-931 -381,-987 Town wall :: Mud brick, with several gates.
+wall 18 275,-564 65,-388 222,-201 432,-377 275,-564 The Ark :: The citadel, on a mound as high as a house of six floors.
+place town 248 -383 The Ark :: Citadel and palace. It has been rebuilt many times.
+place town 116 5 Kalyan Minaret :: Built in 1127, 46 m high. It survived the fire.
+place city 51 393 Bukhara :: A city of scholars and one of the richest in Asia.
+phase 90 06:00 7 February 1220: out of the desert :: The shah expects the enemy in the east. But Genghis Khan has crossed the Kyzylkum, a desert that no army was thought to cross in this way. Suddenly he stands before Bukhara, far behind the shah's lines. :: attested=The march through the desert and the date. ; approximate=The route, about 480 km.
+phase 90 The garrison rides out :: After two or three days most of the garrison breaks out of the city and rides for the river Oxus. The Mongols let them pass, follow them and destroy them on the bank. :: attested=The sortie and its end at the Oxus. ; disputed=Whether it was an attack or a flight.
+phase 90 10 February: the gates open :: The elders of the city surrender. Genghis Khan rides to the great mosque. He tells the rich that he is the punishment of God for their sins, and asks where their gold is. :: attested=The surrender and the visit to the mosque. ; disputed=The famous speech, told by Juvayni.
+phase 120 The Ark holds out :: A few hundred men have shut themselves in the citadel and fight day and night. The Mongols drive townspeople in front of them and throw stones and pots of fire. :: attested=The siege of the citadel, the prisoners and the fire weapons.
+phase 60 The city burns :: The houses are of wood, and the fire spreads. In a few days most of Bukhara is ash. The brick minaret and the palace stand. :: attested=The great fire. ; disputed=Whether the Mongols lit it on purpose.
+phase 90 The twelfth day :: The wall of the Ark breaks after ten days, and on the twelfth day it falls. Every defender is killed. The people are led out of the ruins, and the young men must march to the next siege: Samarkand. :: attested=The fall of the Ark and the forced march.
+unit m_g a horse 16000 mongol 78,-3767,0,1300,240 Genghis Khan :: With his youngest son Tolui.
+84,-2030,0 | . | 203,-823,0,500,200 @0.2-1 | -36,-841,0,700,120 | 30,-1695,0 | -83,-1164,0,700,160
+unit m_l a horse 12000 mongol-lancer -1715,-2843,30,1100,220 Left wing :: Riders with two or three horses each.
+-1549,-515,60 | -1477,-430 | . | . | -1829,-715 | .
+unit m_r a horse 12000 horse-archer 1668,-3069,340,1100,220 Right wing :: They hunted the garrison to the Oxus.
+1513,-326,300 | !2383,976,50 @0.35-1 *0.9531 | 1394,64,310 | . | 1930,-95 | 1448,-271
+unit m_p a foot 4000 citizen 95,-153,320,400,120 People of the city :: Forced to fill the ditch and walk in front.
+- | - | 110,-136,240,300,100 | !127,-208,250,300,50 *0.8242 | . | !111,-267 *0.7656
+unit m_t a gun 25 catapult 191,-1104,0,300,40 Machines :: Stones and fire pots. The number is a guess.
+- | - | 107,-671,0 | !. | !. | !110,-601
+unit k_s b horse 8000 saracen-rider 191,493,50,800,180 The garrison :: Turkish horsemen of the shah.
+. | !~1870,1697,50 *0.0433 | - | - | - | -
+unit k_w b foot 3000 archer -71,-884,320,900,60 Men on the walls :: Townsmen who laid down their bows after three days.
+!*0.9898 | . | -12,518,320,400,120 *0.9796 | . | ~202,774,120 *0.8982 | *0.8473
+unit k_a b foot 600 mamluk 248,-383,320,220,100 Defenders of the Ark :: Led by Gur-Khan, a Mongol who had fled from Genghis Khan.
+. | . | . | !*0.5929 | !*0.2875 | !*0.02
+doubt disputed How many fought :: Reports of the garrison run from 2,000 to 20,000 men. Genghis Khan had perhaps 30,000 to 50,000.
+doubt disputed Who was Gur-Khan? :: Juvayni names him as a Mongol who had deserted to the shah. Some historians doubt it.

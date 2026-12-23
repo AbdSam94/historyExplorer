@@ -110,7 +110,7 @@
    [
     "Losses",
     "2 dead from cold, 5 wounded",
-    "22 killed, 83 wounded, about 900 captured"
+    "22 killed, 83 wounded, 800 to 900 captured"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 2,418 and 1,506. Men who drop out include the wounded and captured, not only the dead."
@@ -2549,5 +2549,21 @@
     3907
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:30",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "Snow, sleet and ice are recorded."
+  },
+  {
+   "at": "09:20",
+   "weather": "cloud",
+   "ground": "snow",
+   "sure": "assumed"
+  }
+ ],
+ "month": 12
 }

@@ -110,11 +110,12 @@
    [
     "Losses",
     "About 400 killed",
-    "About 8,000 killed, 30,000 enslaved"
+    "About 8,000 killed, 13,000 to 30,000 enslaved"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 18,253 and 14,081."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2811,5 +2812,16 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed for most of the seven months."
+  }
+ ],
+ "month": 1
 }

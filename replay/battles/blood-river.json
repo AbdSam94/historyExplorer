@@ -1,0 +1,2521 @@
+{
+ "id": "blood-river",
+ "title": "Blood River (Ncome), 1838",
+ "summary": "A few hundred Boers in a ring of 64 wagons beat off wave after wave of Zulu warriors.",
+ "date": "16 December 1838",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Ncome river, KwaZulu-Natal, South Africa",
+  "text": "A grass plain with a small river, a deep pool and a dry gully.",
+  "note": "The place is certain. Today a ring of bronze wagons stands on one side of the river and a Zulu museum on the other.",
+  "at": [
+   -28.1053,
+   30.54
+  ],
+  "label": "Blood River (Ncome)",
+  "views": [
+   [
+    "Region",
+    -28.1053,
+    30.54,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -28.1053,
+    30.54,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/blood-river-region.jpg",
+    "x": 0.575103759765625,
+    "y": 0.5736083984375,
+    "w": 0.019439697265625,
+    "h": 0.0157470703125
+   },
+   {
+    "file": "maps/blood-river-field.jpg",
+    "x": 0.5846004486083984,
+    "y": 0.5812311172485352,
+    "w": 0.0004649162292480469,
+    "h": 0.00034427642822265625
+   }
+  ],
+  "places": [
+   [
+    "Durban",
+    -29.858,
+    31.022,
+    "city",
+    1,
+    "The port of Natal"
+   ],
+   [
+    "Ulundi",
+    -28.335,
+    31.417,
+    "city",
+    1,
+    "King Dingane's capital was not far from here"
+   ]
+  ]
+ },
+ "terrain": "battles/blood-river-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270.0
+ },
+ "figure": {
+  "men": 11,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Voortrekkers",
+   "short": "Voortrekkers",
+   "color": "#c98a1a",
+   "leaders": [
+    [
+     "Andries Pretorius",
+     "",
+     ""
+    ],
+    [
+     "Sarel Cilliers",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Zulu Kingdom",
+   "short": "Zulu Kingdom",
+   "color": "#7a2f2f",
+   "leaders": [
+    [
+     "Ndlela kaSompisi",
+     "",
+     ""
+    ],
+    [
+     "Dambuza",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "464 with about 200 servants and 2 cannon",
+    "20,000 to 30,000"
+   ],
+   [
+    "Losses",
+    "3 wounded",
+    "About 3,000 killed by the Boer count; Zulu tradition says far fewer"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 812 and 25,000. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 2265,
+   "hills": 158
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "03:30",
+   "end": "06:00",
+   "play": 55,
+   "title": "Mist over the river",
+   "text": "In February 1838 King Dingane had the Boer leader Piet Retief and his men killed. Now Andries Pretorius leads 464 Boers into Zulu country. On the night to 16 December they sit in a ring of wagons between a river and a gully. The fog is thick. They hang lamps on whips.",
+   "sure": [
+    [
+     "attested",
+     "The deaths of Retief's party, the place of the ring, the fog and the lamps."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -200,
+    "dist": 800,
+    "turn": -150,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "06:00",
+   "end": "07:00",
+   "play": 25,
+   "title": "Clear light",
+   "text": "In the dark thousands of Zulu soldiers have crossed the river. When the sun comes up the sky is clear, and they are sitting close to the wagons, row behind row. Others are still on the far bank.",
+   "sure": [
+    [
+     "attested",
+     "The crossing at night, the clear dawn and the part that stayed behind."
+    ],
+    [
+     "disputed",
+     "How many there were."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -50,
+    "dist": 900,
+    "turn": -40,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "07:00",
+   "end": "08:30",
+   "play": 20,
+   "title": "Four attacks in two hours",
+   "text": "The Zulu have to come over the one open side. Boers, their servants and two small cannon fire into the crowd as fast as they can load. Again and again the men with spears get up to the wagons and fall back.",
+   "sure": [
+    [
+     "attested",
+     "The four waves and the two hours."
+    ],
+    [
+     "estimated",
+     "The guns each man had ready."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -120,
+    "dist": 560,
+    "turn": -60,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "09:15",
+   "play": 34,
+   "title": "The gates open",
+   "text": "Pretorius sends out riders to break the crowd apart. Ndlela now brings his best regiments, the Black and the White Shields, to the river, but the men who flee run into them.",
+   "sure": [
+    [
+     "attested",
+     "The attack on horseback and the late arrival of the veterans."
+    ]
+   ],
+   "camera": {
+    "r": 60,
+    "f": 0,
+    "dist": 750,
+    "turn": 40,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:15",
+   "end": "10:45",
+   "play": 55,
+   "title": "Red water",
+   "text": "Many try to hide in the river and in the gully, and are shot there. The water turns red. Boers on horseback hunt the rest for three hours.",
+   "sure": [
+    [
+     "attested",
+     "The deaths in the water and the pursuit."
+    ]
+   ],
+   "camera": {
+    "r": 500,
+    "f": 500,
+    "dist": 1500,
+    "turn": -30,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "10:45",
+   "end": "11:45",
+   "play": 48,
+   "title": "Two memories",
+   "text": "The Boers count more than 3,000 dead Zulu. Of themselves three are wounded, Pretorius among them. For Boers 16 December became a holy day, for others a day of conquest. Since 1995 South Africa has kept it as the Day of Reconciliation.",
+   "sure": [
+    [
+     "attested",
+     "The three wounded and the Boer count."
+    ],
+    [
+     "disputed",
+     "The Zulu dead, which Zulu tradition puts far lower."
+    ],
+    [
+     "disputed",
+     "The vow to God before the battle: whether it was made, when, and in which words."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -200,
+    "dist": 500,
+    "turn": -35,
+    "tilt": 24
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "v_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Boers, open side",
+   "men": 260,
+   "led": "Andries Pretorius, Sarel Cilliers",
+   "about": "Every man had more than one gun, and others loaded for him.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "voortrekker",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:04",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:15",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:45",
+     -5.0,
+     -165.0,
+     0.0,
+     120.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_e",
+   "side": "a",
+   "kind": "foot",
+   "label": "Boers, river side",
+   "men": 150,
+   "led": "Andries Pretorius, Sarel Cilliers",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "voortrekker",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:04",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:15",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:45",
+     52.0,
+     -215.0,
+     90.0,
+     90.0,
+     14.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Servants",
+   "men": 150,
+   "led": "Andries Pretorius, Sarel Cilliers",
+   "about": "Black and mixed-race helpers and drivers. Their names are mostly lost.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "voortrekker-servant",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:04",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:15",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:45",
+     -30.0,
+     -225.0,
+     0.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "Two small cannon",
+   "men": 2,
+   "led": "Andries Pretorius, Sarel Cilliers",
+   "about": "One was called Grietjie.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:04",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:15",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:45",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:45",
+     0.0,
+     -155.0,
+     0.0,
+     60.0,
+     8.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Riders with Pretorius",
+   "men": 250,
+   "led": "Andries Pretorius, Sarel Cilliers",
+   "about": "Before this they had fought at the wagons.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "boer-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:55",
+     "09:14",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     0.0,
+     -225.0,
+     0.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -225.0,
+     0.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     -225.0,
+     0.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     -225.0,
+     0.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:34",
+     0.0,
+     -225.0,
+     0.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:57",
+     150.0,
+     250.0,
+     20.0,
+     250.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:15",
+     150.0,
+     250.0,
+     20.0,
+     250.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:36",
+     900.0,
+     1100.0,
+     30.0,
+     400.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:45",
+     900.0,
+     1100.0,
+     30.0,
+     400.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:48",
+     900.0,
+     1100.0,
+     30.0,
+     400.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:00",
+     900.0,
+     1100.0,
+     180.0,
+     120.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:33",
+     100.0,
+     -20.0,
+     180.0,
+     120.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     100.0,
+     -20.0,
+     180.0,
+     120.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "z_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "First regiments",
+   "men": 6000,
+   "led": "Ndlela kaSompisi, Dambuza",
+   "about": "Young men with short stabbing spears.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:29",
+     "front"
+    ],
+    [
+     "09:04",
+     "09:14",
+     "front"
+    ],
+    [
+     "10:23",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     900.0,
+     -2300.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:38",
+     900.0,
+     -2300.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     350.0,
+     650.0,
+     -120.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     350.0,
+     650.0,
+     -120.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     350.0,
+     650.0,
+     -120.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     150.0,
+     320.0,
+     190.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     150.0,
+     320.0,
+     190.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     150.0,
+     320.0,
+     190.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     60.0,
+     -20.0,
+     185.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "08:30",
+     60.0,
+     -20.0,
+     185.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8957,
+     0.25
+    ],
+    [
+     "08:32",
+     60.0,
+     -20.0,
+     185.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8957,
+     0.25
+    ],
+    [
+     "08:45",
+     60.0,
+     -20.0,
+     20.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8957,
+     0.85
+    ],
+    [
+     "09:06",
+     500.0,
+     700.0,
+     20.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8869,
+     0.85
+    ],
+    [
+     "09:15",
+     500.0,
+     700.0,
+     20.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8665,
+     0.85
+    ],
+    [
+     "09:20",
+     500.0,
+     700.0,
+     20.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8665,
+     0.85
+    ],
+    [
+     "10:27",
+     1100.0,
+     1700.0,
+     30.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8502,
+     0.85
+    ],
+    [
+     "10:45",
+     1100.0,
+     1700.0,
+     30.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8122,
+     0.85
+    ],
+    [
+     "11:45",
+     1100.0,
+     1700.0,
+     30.0,
+     350.0,
+     130.0,
+     0,
+     0,
+     0.8122,
+     0.05
+    ]
+   ],
+   "until": "10:45"
+  },
+  {
+   "id": "z_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Second line",
+   "men": 6000,
+   "led": "Ndlela kaSompisi, Dambuza",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:29",
+     "front"
+    ],
+    [
+     "09:04",
+     "09:14",
+     "front"
+    ],
+    [
+     "10:23",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     1600.0,
+     -2300.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:38",
+     1600.0,
+     -2300.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     -200.0,
+     900.0,
+     -150.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -200.0,
+     900.0,
+     -150.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     -200.0,
+     900.0,
+     -150.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     -100.0,
+     560.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -100.0,
+     560.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     -100.0,
+     560.0,
+     180.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     -40.0,
+     100.0,
+     180.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.985,
+     0.25
+    ],
+    [
+     "08:30",
+     -40.0,
+     100.0,
+     180.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9499,
+     0.25
+    ],
+    [
+     "08:32",
+     -40.0,
+     100.0,
+     180.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9499,
+     0.25
+    ],
+    [
+     "08:48",
+     -40.0,
+     100.0,
+     0.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9499,
+     0.85
+    ],
+    [
+     "09:06",
+     -250.0,
+     900.0,
+     0.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9449,
+     0.85
+    ],
+    [
+     "09:15",
+     -250.0,
+     900.0,
+     0.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9332,
+     0.85
+    ],
+    [
+     "09:20",
+     -250.0,
+     900.0,
+     0.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9332,
+     0.85
+    ],
+    [
+     "10:27",
+     -700.0,
+     2300.0,
+     -10.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.9232,
+     0.85
+    ],
+    [
+     "10:45",
+     -700.0,
+     2300.0,
+     -10.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.8999,
+     0.85
+    ],
+    [
+     "11:45",
+     -700.0,
+     2300.0,
+     -10.0,
+     450.0,
+     130.0,
+     0,
+     0,
+     0.8999,
+     0.05
+    ]
+   ],
+   "until": "10:45"
+  },
+  {
+   "id": "z_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Third line",
+   "men": 5000,
+   "led": "Ndlela kaSompisi, Dambuza",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:29",
+     "front"
+    ],
+    [
+     "09:04",
+     "09:14",
+     "front"
+    ],
+    [
+     "10:23",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     1700.0,
+     -2800.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:38",
+     1700.0,
+     -2800.0,
+     -90.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     700.0,
+     1100.0,
+     -130.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     700.0,
+     1100.0,
+     -130.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     700.0,
+     1100.0,
+     -130.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     500.0,
+     750.0,
+     200.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     500.0,
+     750.0,
+     200.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     500.0,
+     750.0,
+     200.0,
+     600.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     250.0,
+     180.0,
+     215.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9875,
+     0.25
+    ],
+    [
+     "08:30",
+     250.0,
+     180.0,
+     215.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9583,
+     0.25
+    ],
+    [
+     "08:32",
+     250.0,
+     180.0,
+     215.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9583,
+     0.25
+    ],
+    [
+     "08:45",
+     250.0,
+     180.0,
+     40.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9583,
+     0.85
+    ],
+    [
+     "09:06",
+     800.0,
+     900.0,
+     40.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9533,
+     0.85
+    ],
+    [
+     "09:15",
+     800.0,
+     900.0,
+     40.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9416,
+     0.85
+    ],
+    [
+     "09:20",
+     800.0,
+     900.0,
+     40.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9416,
+     0.85
+    ],
+    [
+     "10:27",
+     1700.0,
+     1500.0,
+     45.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9316,
+     0.85
+    ],
+    [
+     "10:45",
+     1700.0,
+     1500.0,
+     45.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9082,
+     0.85
+    ],
+    [
+     "11:45",
+     1700.0,
+     1500.0,
+     45.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     0.9082,
+     0.05
+    ]
+   ],
+   "until": "10:45"
+  },
+  {
+   "id": "z_4",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men in the gully",
+   "men": 3000,
+   "led": "Ndlela kaSompisi, Dambuza",
+   "about": "They tried to come up out of it at the southern side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:45",
+     "06:59",
+     "front"
+    ],
+    [
+     "08:08",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:23",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     500.0,
+     -1900.0,
+     -60.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:38",
+     500.0,
+     -1900.0,
+     -60.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "03:58",
+     500.0,
+     -1900.0,
+     170.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     -300.0,
+     450.0,
+     170.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -300.0,
+     450.0,
+     170.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     -300.0,
+     450.0,
+     170.0,
+     500.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     -190.0,
+     40.0,
+     170.0,
+     140.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:00",
+     -190.0,
+     40.0,
+     170.0,
+     140.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:04",
+     -190.0,
+     40.0,
+     170.0,
+     140.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:12",
+     -170.0,
+     -120.0,
+     120.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "08:30",
+     -170.0,
+     -120.0,
+     120.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.8957,
+     0.25
+    ],
+    [
+     "09:15",
+     -170.0,
+     -120.0,
+     120.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.8331,
+     0.05
+    ],
+    [
+     "09:20",
+     -170.0,
+     -120.0,
+     120.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.8331,
+     0.05
+    ],
+    [
+     "09:33",
+     -170.0,
+     -120.0,
+     -20.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.8331,
+     0.85
+    ],
+    [
+     "10:27",
+     -500.0,
+     900.0,
+     -20.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.8143,
+     0.85
+    ],
+    [
+     "10:45",
+     -500.0,
+     900.0,
+     -20.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.7705,
+     0.85
+    ],
+    [
+     "11:45",
+     -500.0,
+     900.0,
+     -20.0,
+     60.0,
+     220.0,
+     0,
+     0,
+     0.7705,
+     0.05
+    ]
+   ],
+   "until": "10:45"
+  },
+  {
+   "id": "z_v",
+   "side": "b",
+   "kind": "foot",
+   "label": "Black and White Shields",
+   "men": 5000,
+   "led": "Ndlela kaSompisi, Dambuza",
+   "about": "The older, best regiments, with Ndlela himself.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu-veteran",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:04",
+     "09:14",
+     "front"
+    ],
+    [
+     "10:23",
+     "10:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:30",
+     300.0,
+     -2600.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     300.0,
+     -2600.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     300.0,
+     -2600.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     200.0,
+     -1500.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     200.0,
+     -1500.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     200.0,
+     -1500.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     150.0,
+     -1000.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     150.0,
+     -1000.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:32",
+     150.0,
+     -1000.0,
+     0.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     350.0,
+     -560.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9975,
+     0.25
+    ],
+    [
+     "09:15",
+     350.0,
+     -560.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9917,
+     0.25
+    ],
+    [
+     "09:20",
+     350.0,
+     -560.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9917,
+     0.25
+    ],
+    [
+     "09:40",
+     350.0,
+     -560.0,
+     150.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9917,
+     0.85
+    ],
+    [
+     "10:27",
+     900.0,
+     -2300.0,
+     150.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9866,
+     0.85
+    ],
+    [
+     "10:45",
+     900.0,
+     -2300.0,
+     150.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.975,
+     0.85
+    ],
+    [
+     "10:48",
+     900.0,
+     -2300.0,
+     150.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.975,
+     0.85
+    ],
+    [
+     "11:33",
+     1500.0,
+     -4300.0,
+     163.3,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.975,
+     0.85
+    ],
+    [
+     "11:45",
+     1500.0,
+     -4300.0,
+     163.3,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.975,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Vechtkop",
+   "kind": "hill",
+   "r": -1500.0,
+   "f": 2150.0,
+   "note": ""
+  },
+  {
+   "name": "Hippo pool",
+   "kind": "water",
+   "r": -130.0,
+   "f": -330.0,
+   "note": "A deep part of the river below a bank eight metres high."
+  },
+  {
+   "name": "Ring of 64 wagons",
+   "kind": "wall",
+   "height": 9,
+   "line": [
+    [
+     20.0,
+     -290.0
+    ],
+    [
+     55.0,
+     -260.0
+    ],
+    [
+     65.0,
+     -215.0
+    ],
+    [
+     45.0,
+     -170.0
+    ],
+    [
+     5.0,
+     -150.0
+    ],
+    [
+     -40.0,
+     -155.0
+    ],
+    [
+     -75.0,
+     -185.0
+    ],
+    [
+     -80.0,
+     -230.0
+    ],
+    [
+     -60.0,
+     -270.0
+    ],
+    [
+     -20.0,
+     -292.0
+    ],
+    [
+     20.0,
+     -290.0
+    ]
+   ],
+   "r": 20.0,
+   "f": -290.0,
+   "note": "Tied together, with wooden gates in the gaps."
+  },
+  {
+   "name": "Gully",
+   "kind": "trench",
+   "height": 6,
+   "line": [
+    [
+     -120.0,
+     -360.0
+    ],
+    [
+     -130.0,
+     -270.0
+    ],
+    [
+     -125.0,
+     -190.0
+    ],
+    [
+     -120.0,
+     -80.0
+    ],
+    [
+     -160.0,
+     60.0
+    ]
+   ],
+   "r": -120.0,
+   "f": -360.0,
+   "note": "Steep, and too deep to jump over."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many Zulu",
+   "The Boers wrote of 25,000 or more. Some historians think there were far fewer. The replay shows 25,000."
+  ],
+  [
+   "disputed",
+   "Who tells the story",
+   "Most detailed accounts of the fight come from the side of the Boers."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Blood River (Ncome), Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Blood_River"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Ncome",
+  "note": "Since that day it has also been called Blood River. Its old course is approximate.",
+  "width": 70,
+  "line": [
+   [
+    -5352,
+    859
+   ],
+   [
+    -5067,
+    760
+   ],
+   [
+    -4776,
+    689
+   ],
+   [
+    -4479,
+    640
+   ],
+   [
+    -4183,
+    586
+   ],
+   [
+    -3894,
+    504
+   ],
+   [
+    -3610,
+    405
+   ],
+   [
+    -3332,
+    283
+   ],
+   [
+    -3055,
+    154
+   ],
+   [
+    -2788,
+    -12
+   ],
+   [
+    -2505,
+    -115
+   ],
+   [
+    -2218,
+    -206
+   ],
+   [
+    -1924,
+    -268
+   ],
+   [
+    -1656,
+    -331
+   ],
+   [
+    -1378,
+    -378
+   ],
+   [
+    -1100,
+    -353
+   ],
+   [
+    -818,
+    -344
+   ],
+   [
+    -544,
+    -466
+   ],
+   [
+    -299,
+    -429
+   ],
+   [
+    -28,
+    -408
+   ],
+   [
+    242,
+    -365
+   ],
+   [
+    560,
+    -319
+   ],
+   [
+    802,
+    -245
+   ],
+   [
+    1059,
+    -182
+   ],
+   [
+    1177,
+    73
+   ],
+   [
+    1228,
+    305
+   ],
+   [
+    1467,
+    372
+   ],
+   [
+    1690,
+    180
+   ],
+   [
+    1955,
+    110
+   ],
+   [
+    2206,
+    34
+   ],
+   [
+    2408,
+    -200
+   ],
+   [
+    2616,
+    -399
+   ],
+   [
+    3101,
+    -251
+   ],
+   [
+    3329,
+    -496
+   ],
+   [
+    3522,
+    -769
+   ],
+   [
+    3708,
+    -1048
+   ],
+   [
+    3883,
+    -1291
+   ],
+   [
+    4073,
+    -1524
+   ],
+   [
+    4250,
+    -1767
+   ],
+   [
+    4396,
+    -2034
+   ],
+   [
+    4516,
+    -2321
+   ],
+   [
+    4661,
+    -2589
+   ],
+   [
+    4856,
+    -2817
+   ],
+   [
+    5114,
+    -2996
+   ],
+   [
+    5350,
+    -3191
+   ],
+   [
+    5560,
+    -3408
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "03:30",
+   "light": "night",
+   "weather": "fog",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Thick mist lay over the river in the night."
+  },
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The day came up clear."
+  }
+ ],
+ "month": 12
+}

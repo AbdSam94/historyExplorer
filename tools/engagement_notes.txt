@@ -1,0 +1,13 @@
+# war|name|kind|text   kind: differ = sources disagree, unchecked = no source found that confirms the date
+warring-states|Siege of Yan (Yancheng)|differ|279 or 277 BC
+warring-states|Yanyu|differ|271, 270 or 269 BC
+chu-han|Chenggao|differ|204 or 203 BC
+jewish-roman-1|Siege of Machaerus|differ|71 or 72
+conquest-persia|Siege of Shushtar|differ|641 to 642
+ghurid|Siege of Nadiya|differ|1202 to 1205
+inca|Siege of Lima|differ|August or September 1536
+ming-qing|Nanjing (Koxinga)|differ|July to September 1659
+reconquista|Calatañazor|differ|Most historians doubt that this battle happened
+hungarian-ottoman|Hermannstadt|differ|Modern historians place it at the Iron Gate Pass
+inca|Mount Chimborazo|unchecked|Date not checked against a source
+haitian|Saint-Marc|unchecked|Date not checked against a source

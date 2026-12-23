@@ -1,0 +1,57 @@
+at 32.345 -90.860
+bearing 270
+scale 1.7
+exag 1.6
+cover woods
+dead 4800 32700
+lossword lost
+level outline
+clock days
+where Vicksburg, Mississippi, United States :: A town on high bluffs above a bend of the Mississippi, with steep ravines all round. :: The river has moved since. Its line of 1863 is redrawn by hand. 47 days are pressed into one replay.
+city Jackson 32.299 -90.185 Capital of Mississippi, taken by Grant on 14 May
+city New Orleans 29.951 -90.072 In Union hands since 1862
+river 420 4800,3600 3000,2400 2200,1750 1300,1500 458,1600 -800,1950 -2300,2600 -4800,3600 Mississippi River :: Whoever held Vicksburg closed it to the other side.
+place city 458 1106 Vicksburg :: Its people lived in caves during the siege.
+trench 3 1667,900 1667,664 1700,200 1634,-111 1200,-450 719,-719 200,-800 -392,-885 -900,-750 -1242,-553 -1700,200 -1765,1000 -1765,1604 Confederate lines :: Nine forts joined by ditches, about 13 km long.
+place hill 1634 -111 Stockade Redan :: 
+place hill 719 -719 Third Louisiana Redan :: Blown up by mines on 25 June and 1 July.
+place hill -392 -885 Railroad Redoubt :: 
+place hill 1667 664 Fort Hill :: 
+wood 2300,-600 3300,-800 3400,900 2400,900
+wood -3400,-900 -2400,-900 -2300,500 -3300,600
+side a #2b4f9a
+side b #8a7a4a
+phase 120 06:00 18 May 1863: the ring :: Ulysses S. Grant has crossed the Mississippi, won five battles in three weeks and driven General Pemberton back into Vicksburg. It is the last great fortress on the river. :: attested=The campaign and the arrival on 18 May.
+phase 90 22 May: the assault :: Two attacks fail. On 22 May Grant's whole army storms a front of five kilometres. Men with ladders reach the ditches and are shot down. A few flags stand on the walls, but nobody gets in. :: attested=The assaults of 19 and 22 May, and their failure.
+phase 150 The siege :: Now the soldiers dig. Trenches creep closer every night. Gunboats and heavy guns fire day and night, and the townspeople move into caves. :: attested=The siege from 25 May, the caves and the bombardment.
+phase 90 25 June: the mine :: Miners dig a tunnel under a fort and light a ton of gunpowder. The hill flies into the air. Men fight in the crater for a day and get no further. :: attested=The mine under the Third Louisiana Redan, and the fight in the crater.
+phase 120 Mule meat :: In the town there is almost nothing left to eat. Half the soldiers are sick or in hospital. No army comes to help. :: attested=The hunger and the sickness.
+phase 90 4 July: surrender :: On 3 July, the day Lee loses at Gettysburg, Pemberton asks for terms. On Independence Day 29,500 men lay down their arms. The Confederacy is cut in two. :: attested=The date and the number who surrendered.
+unit u_sh a foot 20000 union 2900,-1900,290,1100,200 Sherman's corps :: On the northern side.
+2300,-300,270 | !1750,-260,290 *0.93 | 1850,-300 | . | . | 1650,300
+unit u_mp a foot 18000 union 1000,-3400,270,1000,200 McPherson's corps :: 
+850,-1500 | !800,-860,275 *0.94 | 800,-960 | !760,-800 *0.92 | . | 600,300
+unit u_mc a foot 18000 union -500,-3700,270,1000,200 McClernand's corps :: McClernand boasted in the newspapers and was sent home in June. Edward Ord took his place.
+-450,-1700 | !-420,-960,275 *0.93 | -450,-1050 | . | . | -300,200
+unit u_he a foot 16000 union -3600,-1800,300,900,200 Later arrivals :: Troops under Herron and others closed the southern side in June.
+- | - | -1900,-650,300 | . | . | -1500,800
+unit u_g a gun 60 siege-gun 600,-2000,270,3400,30 Siege guns :: 
+600,-1500 | !500,-1300 | !500,-1200 | !. | !. | .
+unit u_n a ship 9 ironclad -1700,3100,20,900,300 Porter's gunboats :: David Porter's fleet had run past the guns of the town by night in April.
+!. | !-1300,2350,20 | !. *0.99 | !. | !. | .
+unit c_sm b foot 6000 confederate 1550,150,80,900,70 Smith's division :: 
+. | !. *0.96 | !. *0.93 | . *0.92 | *0.88 | *0
+unit c_fo b foot 7000 confederate 900,-450,100,1000,70 Forney's division :: 
+. | !. *0.95 | !. *0.91 | !*0.88 | *0.84 | *0
+unit c_st b foot 10000 confederate -900,-550,90,1400,70 Stevenson's division :: 
+. | !. *0.96 | !. *0.93 | . | *0.88 | *0
+unit c_bo b foot 5000 confederate 500,100,90,700,100 Bowen's reserve :: 
+. | !200,-500 *0.95 | 400,-100 | !650,-500 *0.88 | *0.84 | *0
+unit c_ri b foot 5000 confederate 300,900,270,1200,100 River batteries and garrison :: 
+. | !. | !. *0.97 | . | *0.93 | *0
+unit c_g b gun 40 field-gun 100,-550,90,2800,30 Confederate guns :: 172 guns fell into Union hands.
+. | !. | !. *0.9 | !. | *0.8 | *0
+view 1 300,-800,4200,-20,28
+view 3 300,-500,3600,20,28
+view 6 300,200,3400,-10,30
+doubt approximate Those who surrendered :: The bar counts men who were killed, wounded or taken prisoner. Nearly all of the prisoners were sent home after they had promised not to fight.

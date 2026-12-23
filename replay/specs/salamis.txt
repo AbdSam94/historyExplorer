@@ -8,7 +8,7 @@ cover mediterranean
 where The straits of Salamis, near Athens :: A narrow channel between the island of Salamis and the mainland west of Athens. Too many ships in it get in each other's way. :: The channel is certain. How the two lines lay in it is argued about. This replay has the Greeks on the west side and the Persians on the east.
 city Athens 37.975 23.734 Taken and burned by the Persians days earlier
 city Phalerum 37.930 23.695 Harbour where the Persian fleet lay
-place town 700 -1700 Salamis town :: Where the Athenian families had fled.
+place town 900 -1550 Salamis town :: Where the Athenian families had fled.
 place hill -1500 500 Xerxes' throne :: The king watched from the slope of Mount Aigaleo. Position approximate.
 place water 1430 850 Psyttaleia :: The small island where Persian soldiers were landed.
 phase 120 00:30 The trick :: The Greek captains want to leave. Themistocles sends his servant Sicinnus to tell Xerxes that they are about to run. Xerxes orders his fleet to close the straits, and his crews row all night. :: attested=The message carried by Sicinnus (Herodotus). ; disputed=Whether the Persians rowed in by night or at dawn.

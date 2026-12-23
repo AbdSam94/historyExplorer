@@ -1,0 +1,37 @@
+# dead 4 190
+at 51.3550 3.3800
+bearing 150
+scale 2
+exag 1.2
+sea
+cover fields
+lossword lost
+where The old mouth of the Zwin, on the border of Belgium and the Netherlands :: A wide inlet with sandy, low land on both sides. It led to Sluys and Bruges. :: The inlet has filled with sand since then. Its shape here is a rough reconstruction.
+city Bruges 51.209 3.225 The richest port of the north
+city London 51.507 -0.128
+city Ghent 51.054 3.720 Allied with England
+flood 879,-4039 799,-1745 1102,-315 1341,1280 1015,2175 130,2172 -926,1177 -2017,330 -3937,-1258
+island 3886,-2308 1287,-551 1487,1324 1158,2284 3355,6088 7388,3760
+island -3381,-295 -2084,561 -1049,1312 65,2338 1128,2302 3355,6088 -1341,8800 -5928,855
+place town 1096 2385 Sluys :: The harbour town.
+place town -2469 591 Cadzand :: Then on an island.
+phase 90 10:00 24 June 1340: a wall of ships :: Philip VI of France has gathered more than 200 ships to invade England. They lie across the inlet in three lines, chained together like a row of castles. The Genoese captain Barbavera wants to sail out. The admirals say no. :: attested=The three chained lines and Barbavera's advice.
+phase 90 Sun, wind and tide :: Edward III comes with 120 to 150 ships. He waits until the tide is high and the wind and the sun are behind him. The French ships drift into each other. :: attested=The attack at high tide with wind and sun behind the English. ; disputed=The time of day.
+phase 90 Arrows first :: The English attack in groups of three: two ships full of archers, and between them one with armoured men. Longbows shoot far faster than crossbows. The French decks empty. :: attested=The groups of three ships and the work of the archers.
+phase 90 From deck to deck :: Men with swords climb over. The chained ships cannot move or help each other. The first line is taken, then the second. :: attested=The boarding. ; approximate=The pace of the fight.
+phase 90 The Flemings join in :: In the evening Flemish boats come out of the harbour and attack the last line from behind. Barbavera, who never tied up his galleys, fights his way out. :: attested=The Flemish attack from behind and the untied galleys. ; disputed=Whether all the galleys escaped.
+phase 60 The sea is English :: 190 of the French ships are lost and thousands of men drown. Both French admirals are dead. The long war that follows will be fought in France. :: attested=The loss of 190 ships. ; disputed=The dead, 16,000 to 20,000 in the chronicles.
+unit e_k a ship 50 round-ship -487,-2929,0,520,200 Edward III on the Thomas :: He was wounded in the leg.
+-413,-2522 | -237,-1661 | !-169,-1058 | !-97,-586 *0.9724 | !79,276 *0.9448 | .
+unit e_l a ship 45 round-ship -1323,-2639,0,480,200 Northampton :: Merchant ships with wooden towers added.
+-1274,-2346 | -1063,-1633 | !-936,-1065 | !-806,-562 *0.9862 | !-570,265 | .
+unit e_r a ship 45 round-ship 488,-2978,0,480,200 Huntingdon :: Ships from the southern ports.
+502,-2537 | 620,-1706 | !655,-1020 | !699,-596 *0.9862 | !845,282 | .
+unit f_1 b ship 60 round-ship -151,-748,180,1750,90 First line :: The biggest ships, some taken from the English.
+. | -169,-641 | !*0.6932 | !*0.0795 | *0.0385 | .
+unit f_2 b ship 74 round-ship -109,-258,180,1600,90 Second line :: Normans and Picards, mostly fishermen and sailors.
+. | . | . | !*0.4374 | !*0.0999 | .
+unit f_3 b ship 73 round-ship,sail 65,669,180,1400,90 Third line :: The smallest ships with the least trained men.
+. | . | . | . | !*0.3352 | *0.0999
+unit f_g b ship 6 galley 440,67,180,200,80 Barbavera's galleys :: From Genoa, fast and never chained.
+565,-134 | . | . | !880,-701,180 | !1032,-2522,150 @0-0.9 | 1458,-3731,140

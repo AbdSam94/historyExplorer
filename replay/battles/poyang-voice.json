@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   18.09
+  ],
+  [
+   19.69,
+   11.46
+  ],
+  [
+   31.95,
+   10.45
+  ],
+  [
+   43.2,
+   11.01
+  ],
+  [
+   55.01,
+   10.39
+  ],
+  [
+   66.2,
+   12.97
+  ]
+ ],
+ "lines": [
+  "August, thirteen sixty-three. China's old rulers are losing control, and rebel leaders fight for the land. One of them, Chen Youliang, has built huge ships, like floating towers, and besieges a city. His rival, Zhu Yuanzhang, comes to help it. They meet on Lake Poyang.",
+  "Zhu's ships are smaller, and he has only a third of the men. Get close, he orders. First the fire weapons, then the bows, then the swords. More than twenty enemy ships burn.",
+  "Then Zhu's own ship catches fire, and runs on to a sandbank. Chen's great ships push the smaller fleet back, into shallow water, where they cannot follow.",
+  "The next day, the wind changes, and blows towards Chen. Zhu sends burning boats into the enemy fleet. The ships stand close together, and a great part of them burns.",
+  "Two days later, they fight again. The small ships surround the big ones, and destroy them, one by one. Chen pulls back, and for a month, Zhu closes the lake.",
+  "In October, Chen tries to break out. Once more, fire ships drift into his fleet. An arrow hits him in the head, and he dies. Five years later, Zhu is emperor, the first of the Ming dynasty."
+ ]
+}

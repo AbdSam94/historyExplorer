@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.09
+  ],
+  [
+   17.69,
+   11.56
+  ],
+  [
+   30.05,
+   13.35
+  ],
+  [
+   44.2,
+   9.3
+  ],
+  [
+   54.3,
+   8.64
+  ],
+  [
+   63.74,
+   17.09
+  ]
+ ],
+ "lines": [
+  "The second of December, eighteen oh five. It is one year since Napoleon was crowned. He waits, in the mist, behind a stream. He has left the best heights empty, and made his right wing look weak. He wants the emperors of Russia and Austria to attack it.",
+  "They fall for it. Four long columns go down from the heights, and storm the villages in the south. Marshal Davout's men have marched all the way from Vienna. They arrive just in time.",
+  "At about a quarter to nine, the sun breaks through. Marshal Soult sends sixteen thousand men up the hill, into the gap. The last allied column is taken by surprise. It fights hard, and loses the heights.",
+  "The Russian Guard comes uphill, and breaks a French battalion. Napoleon sends in the cavalry of his own Guard, and the Russians are driven back.",
+  "In the north, the fight goes on all morning. In the end, the Russians there retreat, in good order. The allied army is now cut in two.",
+  "Soult turns south, and falls on the back of the allied columns. Many men flee across frozen ponds, and French guns break the ice. How many drowned is still disputed. Eight months later, the Holy Roman Empire comes to an end, after some eight hundred years."
+ ]
+}

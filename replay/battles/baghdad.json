@@ -1,0 +1,2542 @@
+{
+ "id": "baghdad",
+ "title": "Siege of Baghdad, 1258",
+ "summary": "The city fell in under two weeks and was sacked with huge loss of life.",
+ "date": "January to February 1258",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Baghdad, on both banks of the Tigris",
+  "text": "A flat plain cut by the river and by canals.",
+  "note": "The wall of the eastern city is drawn roughly, from the gates that are known.",
+  "at": [
+   33.34,
+   44.385
+  ],
+  "label": "Siege of Baghdad",
+  "views": [
+   [
+    "Region",
+    33.34,
+    44.385,
+    2.4
+   ],
+   [
+    "Battlefield",
+    33.34,
+    44.385,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/baghdad-region.jpg",
+    "x": 0.613555908203125,
+    "y": 0.393218994140625,
+    "w": 0.019439697265625,
+    "h": 0.016632080078125
+   },
+   {
+    "file": "maps/baghdad-field.jpg",
+    "x": 0.6229233741760254,
+    "y": 0.4013981819152832,
+    "w": 0.000736236572265625,
+    "h": 0.000545501708984375
+   }
+  ],
+  "places": [
+   [
+    "Hamadan",
+    34.799,
+    48.515,
+    "city",
+    1,
+    "Hulegu's army set out from here"
+   ],
+   [
+    "Mosul",
+    36.34,
+    43.13,
+    "city",
+    1,
+    "Its ruler helped the Mongols"
+   ],
+   [
+    "Karakorum",
+    47.197,
+    102.824,
+    "city",
+    1,
+    "Capital of the Mongol Empire"
+   ]
+  ]
+ },
+ "terrain": "battles/baghdad-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270.0
+ },
+ "figure": {
+  "men": 63,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Hulegu Khan",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Abbasids",
+   "short": "Abbasids",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Caliph al-Musta'sim",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "138,000 or more",
+    "About 50,000"
+   ],
+   [
+    "Losses",
+    "Unknown, thought light",
+    "The garrison; residents killed from 200,000 (Hulegu) to 2,000,000 (later writers)"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 138,040 and 50,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 3500,
+   "hills": 16
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 31,
+   "title": "January 1258: the broken dykes",
+   "text": "Hulegu, grandson of Genghis Khan, orders Caliph al-Musta'sim to submit. He refuses. His army rides out on the west bank. In the night the Mongols break the canal dykes behind it, and thousands drown.",
+   "sure": [
+    [
+     "attested",
+     "The sortie and the flooding of the caliph's army."
+    ],
+    [
+     "approximate",
+     "The place."
+    ]
+   ],
+   "camera": {
+    "r": 175,
+    "f": -3288,
+    "dist": 1863,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:00",
+   "play": 55,
+   "title": "The ring",
+   "text": "By 22 January the city is closed in. In a day and a night the Mongols dig a ditch and build a wall of wood all the way round. Bridges of boats close the river above and below.",
+   "sure": [
+    [
+     "attested",
+     "The ditch, the palisade and the bridges of boats."
+    ]
+   ],
+   "camera": {
+    "r": 50,
+    "f": -2806,
+    "dist": 1355,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "12:00",
+   "play": 19,
+   "title": "Stones against bricks",
+   "text": "From 30 January machines worked by Chinese engineers break the eastern wall. There are few stones here, so stones are brought from far away and palm trunks are cut up. The Ajami Tower falls.",
+   "sure": [
+    [
+     "attested",
+     "The bombardment and the breach at the Ajami Tower."
+    ],
+    [
+     "approximate",
+     "The palm trunks, from a Persian writer."
+    ]
+   ],
+   "camera": {
+    "r": 8,
+    "f": -2375,
+    "dist": 1336,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 18,
+   "title": "No way out",
+   "text": "By 4 February the Mongols stand on the eastern wall. The commander of the caliph's army tries to escape down the river, but the bridge of boats stops him.",
+   "sure": [
+    [
+     "attested",
+     "The capture of the wall and the failed escape."
+    ]
+   ],
+   "camera": {
+    "r": -15,
+    "f": -1635,
+    "dist": 1232,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "14:30",
+   "play": 15,
+   "title": "10 February: the caliph comes out",
+   "text": "Al-Musta'sim surrenders with his sons and his officials. His soldiers lay down their weapons, are divided up and killed.",
+   "sure": [
+    [
+     "attested",
+     "The surrender and the killing of the soldiers."
+    ]
+   ],
+   "camera": {
+    "r": 175,
+    "f": -3288,
+    "dist": 1480,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:30",
+   "play": 17,
+   "title": "The sack",
+   "text": "For a week from 13 February the city is robbed and burned. On 20 February the caliph is killed. The caliphate of Baghdad ends after 508 years.",
+   "sure": [
+    [
+     "attested",
+     "The sack and the caliph's death."
+    ],
+    [
+     "disputed",
+     "The number of dead: from 90,000 to 2,000,000 in different sources."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -988,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Hulegu",
+   "men": 45000,
+   "led": "Hulegu Khan",
+   "about": "The main army, from the east.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:31",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     741.0,
+     -4340.0,
+     0.0,
+     1800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     741.0,
+     -4340.0,
+     0.0,
+     1800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     371.0,
+     -3410.0,
+     0.0,
+     1800.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     371.0,
+     -3410.0,
+     0.0,
+     1800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     371.0,
+     -3410.0,
+     0.0,
+     1800.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     148.0,
+     -2790.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     148.0,
+     -2790.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:06",
+     148.0,
+     -2790.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:36",
+     148.0,
+     -2356.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "12:00",
+     148.0,
+     -2356.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "12:04",
+     148.0,
+     -2356.0,
+     0.0,
+     1700.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "13:12",
+     148.0,
+     -1612.0,
+     0.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9845,
+     0.25
+    ],
+    [
+     "13:30",
+     148.0,
+     -1612.0,
+     0.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9798,
+     0.25
+    ],
+    [
+     "14:30",
+     148.0,
+     -1612.0,
+     0.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9798,
+     0.05
+    ],
+    [
+     "14:36",
+     148.0,
+     -1612.0,
+     0.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9798,
+     0.05
+    ],
+    [
+     "16:06",
+     222.0,
+     -682.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     0.9798,
+     0.05
+    ],
+    [
+     "16:30",
+     222.0,
+     -682.0,
+     0.0,
+     1300.0,
+     260.0,
+     0,
+     0,
+     0.9798,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Engineers and foot",
+   "men": 15000,
+   "led": "Hulegu Khan",
+   "about": "A thousand teams of Chinese experts, led by Guo Kan and others.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -4030.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     0.0,
+     -4030.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -148.0,
+     -3100.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -148.0,
+     -3100.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -148.0,
+     -3100.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -222.0,
+     -2418.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -222.0,
+     -2418.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -222.0,
+     -2418.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "12:04",
+     -222.0,
+     -2418.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "13:12",
+     -297.0,
+     -1674.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.969,
+     0.25
+    ],
+    [
+     "13:30",
+     -297.0,
+     -1674.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.9596,
+     0.25
+    ],
+    [
+     "14:30",
+     -297.0,
+     -1674.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.9596,
+     0.05
+    ],
+    [
+     "14:36",
+     -297.0,
+     -1674.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.9596,
+     0.05
+    ],
+    [
+     "16:06",
+     -371.0,
+     -930.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.9596,
+     0.05
+    ],
+    [
+     "16:30",
+     -371.0,
+     -930.0,
+     0.0,
+     800.0,
+     140.0,
+     0,
+     0,
+     0.9596,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Stone throwers",
+   "men": 40,
+   "led": "Hulegu Khan",
+   "about": "The number is a guess.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "trebuchet",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -74.0,
+     -3410.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -74.0,
+     -3410.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -148.0,
+     -2852.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -148.0,
+     -2852.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -148.0,
+     -2852.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:30",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:30",
+     -222.0,
+     -2201.0,
+     0.0,
+     900.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_k",
+   "side": "a",
+   "kind": "horse",
+   "label": "Kitbuqa",
+   "men": 28000,
+   "led": "Hulegu Khan",
+   "about": "A Christian general, with riders from Lorestan, from the south.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-lancer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -4077.0,
+     -2790.0,
+     60.0,
+     1200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     -4077.0,
+     -2790.0,
+     60.0,
+     1200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     -3114.0,
+     -2294.0,
+     60.0,
+     1200.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -3114.0,
+     -2294.0,
+     60.0,
+     1200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -3114.0,
+     -2294.0,
+     60.0,
+     1200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     -2002.0,
+     -1984.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -2002.0,
+     -1984.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -2002.0,
+     -1984.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "12:04",
+     -2002.0,
+     -1984.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "13:12",
+     -1557.0,
+     -1736.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "13:30",
+     -1557.0,
+     -1736.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "14:30",
+     -1557.0,
+     -1736.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "14:36",
+     -1557.0,
+     -1736.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "16:06",
+     -1038.0,
+     -1054.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "16:30",
+     -1038.0,
+     -1054.0,
+     50.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_b",
+   "side": "a",
+   "kind": "horse",
+   "label": "Baiju",
+   "men": 32000,
+   "led": "Hulegu Khan",
+   "about": "He crossed the Tigris at Tikrit and came down the west bank.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:31",
+     "07:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1779.0,
+     4898.0,
+     200.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     1779.0,
+     4898.0,
+     200.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     1334.0,
+     4030.0,
+     190.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.9919,
+     0.25
+    ],
+    [
+     "08:00",
+     1334.0,
+     4030.0,
+     190.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "08:06",
+     1334.0,
+     4030.0,
+     190.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "09:36",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "10:00",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "12:00",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "13:30",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "14:30",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "14:36",
+     297.0,
+     2542.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "16:06",
+     0.0,
+     1550.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     1550.0,
+     180.0,
+     1300.0,
+     200.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_n",
+   "side": "a",
+   "kind": "horse",
+   "label": "Riders of the Golden Horde",
+   "men": 18000,
+   "led": "Hulegu Khan",
+   "about": "Sent by Hulegu's cousins, north of the city.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     4077.0,
+     -930.0,
+     300.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     4077.0,
+     -930.0,
+     300.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:36",
+     2965.0,
+     -620.0,
+     300.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     2965.0,
+     -620.0,
+     300.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     2965.0,
+     -620.0,
+     300.0,
+     1000.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:36",
+     2076.0,
+     0.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     2076.0,
+     0.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     2076.0,
+     0.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "12:04",
+     2076.0,
+     0.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "13:12",
+     1631.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "13:30",
+     1631.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "14:30",
+     1631.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "14:36",
+     1631.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "16:06",
+     1038.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "16:30",
+     1038.0,
+     186.0,
+     290.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "The caliph's field army",
+   "men": 14000,
+   "led": "Caliph al-Musta'sim",
+   "about": "Neglected and badly paid for years.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:19",
+     "07:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     964.0,
+     2294.0,
+     100.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:24",
+     1483.0,
+     3410.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.8401,
+     0.25
+    ],
+    [
+     "08:00",
+     1483.0,
+     3410.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.4671,
+     0.25
+    ],
+    [
+     "08:06",
+     1483.0,
+     3410.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.4671,
+     0.25
+    ],
+    [
+     "08:43",
+     1483.0,
+     3410.0,
+     270.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     0.4671,
+     0.85
+    ],
+    [
+     "09:36",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.4453,
+     0.85
+    ],
+    [
+     "10:00",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.3218,
+     0.85
+    ],
+    [
+     "12:00",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.3218,
+     0.05
+    ],
+    [
+     "13:30",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.3218,
+     0.05
+    ],
+    [
+     "14:30",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.1281,
+     0.05
+    ],
+    [
+     "16:30",
+     297.0,
+     1798.0,
+     270.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.0796,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "The commander's horsemen",
+   "men": 6000,
+   "led": "Caliph al-Musta'sim",
+   "about": "Few came back.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:19",
+     "07:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     519.0,
+     1984.0,
+     100.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:24",
+     667.0,
+     2666.0,
+     100.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     0.8547,
+     0.25
+    ],
+    [
+     "08:00",
+     667.0,
+     2666.0,
+     100.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     0.5156,
+     0.25
+    ],
+    [
+     "08:06",
+     667.0,
+     2666.0,
+     100.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     0.5156,
+     0.25
+    ],
+    [
+     "09:36",
+     -148.0,
+     -682.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.5011,
+     0.85
+    ],
+    [
+     "10:00",
+     -148.0,
+     -682.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.4187,
+     0.85
+    ],
+    [
+     "12:00",
+     -148.0,
+     -682.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.4187,
+     0.05
+    ],
+    [
+     "12:04",
+     -148.0,
+     -682.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.4187,
+     0.05
+    ],
+    [
+     "13:12",
+     -1260.0,
+     -868.0,
+     220.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.3896,
+     0.85
+    ],
+    [
+     "13:30",
+     -1260.0,
+     -868.0,
+     220.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.3218,
+     0.85
+    ],
+    [
+     "14:30",
+     -1260.0,
+     -868.0,
+     220.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.1281,
+     0.05
+    ],
+    [
+     "16:30",
+     -1260.0,
+     -868.0,
+     220.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.0602,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the eastern wall",
+   "men": 18000,
+   "led": "Caliph al-Musta'sim",
+   "about": "Soldiers and townsmen.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     148.0,
+     -1178.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     148.0,
+     -1178.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     148.0,
+     -1178.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     148.0,
+     -1178.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.8837,
+     0.25
+    ],
+    [
+     "12:04",
+     148.0,
+     -1178.0,
+     180.0,
+     1700.0,
+     60.0,
+     0,
+     0,
+     0.8837,
+     0.25
+    ],
+    [
+     "13:12",
+     0.0,
+     -558.0,
+     180.0,
+     1100.0,
+     160.0,
+     0,
+     0,
+     0.8314,
+     0.85
+    ],
+    [
+     "13:30",
+     0.0,
+     -558.0,
+     180.0,
+     1100.0,
+     160.0,
+     0,
+     0,
+     0.7094,
+     0.85
+    ],
+    [
+     "14:30",
+     0.0,
+     -558.0,
+     180.0,
+     1100.0,
+     160.0,
+     0,
+     0,
+     0.1474,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     -558.0,
+     180.0,
+     1100.0,
+     160.0,
+     0,
+     0,
+     0.0699,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the northern wall",
+   "men": 7000,
+   "led": "Caliph al-Musta'sim",
+   "about": "Archers and men with fire pots.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1075.0,
+     372.0,
+     90.0,
+     800.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     1075.0,
+     372.0,
+     90.0,
+     800.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     1075.0,
+     372.0,
+     90.0,
+     800.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     1075.0,
+     372.0,
+     90.0,
+     800.0,
+     60.0,
+     0,
+     0,
+     0.9225,
+     0.25
+    ],
+    [
+     "12:04",
+     1075.0,
+     372.0,
+     90.0,
+     800.0,
+     60.0,
+     0,
+     0,
+     0.9225,
+     0.25
+    ],
+    [
+     "13:12",
+     593.0,
+     0.0,
+     100.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9051,
+     0.85
+    ],
+    [
+     "13:30",
+     593.0,
+     0.0,
+     100.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.8062,
+     0.85
+    ],
+    [
+     "14:30",
+     593.0,
+     0.0,
+     100.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.1765,
+     0.05
+    ],
+    [
+     "16:30",
+     593.0,
+     0.0,
+     100.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.0893,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Palace guard",
+   "men": 5000,
+   "led": "Caliph al-Musta'sim",
+   "about": "Turkish and Kurdish slave soldiers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mamluk",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:00",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.3218,
+     0.05
+    ],
+    [
+     "16:30",
+     0.0,
+     -496.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.1281,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Eastern wall",
+   "kind": "wall",
+   "height": 13,
+   "line": [
+    [
+     1186.0,
+     930.0
+    ],
+    [
+     1260.0,
+     -186.0
+    ],
+    [
+     593.0,
+     -1054.0
+    ],
+    [
+     -222.0,
+     -1612.0
+    ],
+    [
+     -1186.0,
+     -1302.0
+    ]
+   ],
+   "r": 1186.0,
+   "f": 930.0,
+   "note": "Brick, with a ditch and many towers."
+  },
+  {
+   "name": "Palace of the caliphs",
+   "kind": "city",
+   "r": 0.0,
+   "f": -434.0,
+   "note": "Home of the Abbasids for five centuries."
+  },
+  {
+   "name": "Karkh",
+   "kind": "city",
+   "r": 0.0,
+   "f": 1550.0,
+   "note": "The western quarter. The old round city stood close by."
+  },
+  {
+   "name": "Ajami Tower",
+   "kind": "hill",
+   "r": -222.0,
+   "f": -1612.0,
+   "note": "The first to fall."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Baghdad, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Baghdad"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Tigris",
+  "note": "Drawn along today's course. Its old course is approximate.",
+  "width": 170,
+  "line": [
+   [
+    5356,
+    2720
+   ],
+   [
+    5069,
+    2839
+   ],
+   [
+    4776,
+    2939
+   ],
+   [
+    4480,
+    3029
+   ],
+   [
+    4180,
+    3106
+   ],
+   [
+    3792,
+    3138
+   ],
+   [
+    3640,
+    2807
+   ],
+   [
+    3536,
+    2508
+   ],
+   [
+    3692,
+    2298
+   ],
+   [
+    3814,
+    2071
+   ],
+   [
+    3883,
+    1745
+   ],
+   [
+    3569,
+    1622
+   ],
+   [
+    3265,
+    1493
+   ],
+   [
+    3041,
+    1630
+   ],
+   [
+    2809,
+    1754
+   ],
+   [
+    2577,
+    1879
+   ],
+   [
+    2370,
+    2032
+   ],
+   [
+    2129,
+    2111
+   ],
+   [
+    1888,
+    2190
+   ],
+   [
+    1571,
+    2180
+   ],
+   [
+    1552,
+    1886
+   ],
+   [
+    1552,
+    1588
+   ],
+   [
+    1490,
+    1273
+   ],
+   [
+    1239,
+    1227
+   ],
+   [
+    987,
+    1182
+   ],
+   [
+    744,
+    1113
+   ],
+   [
+    559,
+    894
+   ],
+   [
+    366,
+    683
+   ],
+   [
+    191,
+    455
+   ],
+   [
+    -7,
+    200
+   ],
+   [
+    -203,
+    -59
+   ],
+   [
+    -391,
+    -323
+   ],
+   [
+    -594,
+    -596
+   ],
+   [
+    -804,
+    -812
+   ],
+   [
+    -1045,
+    -992
+   ],
+   [
+    -1310,
+    -1148
+   ],
+   [
+    -1631,
+    -1306
+   ],
+   [
+    -2002,
+    -1272
+   ],
+   [
+    -2413,
+    -1269
+   ],
+   [
+    -2588,
+    -1082
+   ],
+   [
+    -2748,
+    -883
+   ],
+   [
+    -2893,
+    -663
+   ],
+   [
+    -3032,
+    -435
+   ],
+   [
+    -3196,
+    -222
+   ],
+   [
+    -3351,
+    -3
+   ],
+   [
+    -3410,
+    162
+   ],
+   [
+    -3637,
+    327
+   ],
+   [
+    -3868,
+    483
+   ],
+   [
+    -4106,
+    625
+   ],
+   [
+    -4348,
+    759
+   ],
+   [
+    -4595,
+    885
+   ],
+   [
+    -4833,
+    1026
+   ],
+   [
+    -5095,
+    1173
+   ],
+   [
+    -5353,
+    1327
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed."
+  },
+  {
+   "at": "07:24",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "The dykes were broken at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "08:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  }
+ ],
+ "month": 1
+}

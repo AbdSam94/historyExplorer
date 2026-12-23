@@ -1,0 +1,32 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.17
+  ],
+  [
+   17.77,
+   6.34
+  ],
+  [
+   24.91,
+   8.51
+  ],
+  [
+   34.22,
+   6.29
+  ],
+  [
+   41.31,
+   13.74
+  ]
+ ],
+ "lines": [
+  "Fifteen twenty. Moctezuma is dead, and the Spanish are trapped in the city of the Mexica. On a dark and rainy night, Cortés tries to slip away, along the western causeway. His men carry a wooden bridge for the gaps, and as much gold as they can.",
+  "They are seen. Drums sound from the temples, and hundreds of canoes close in, on both sides.",
+  "At the first gap, the bridge gets stuck. The people behind have to cross the next gaps over fallen horses, baggage, and bodies.",
+  "Warriors attack from the city, and climb up from the canoes. Whole groups, at the back, never get out.",
+  "At dawn, the front reaches the shore. Cortés rides back, and finds his captain Alvarado, on foot, and wounded. The Spanish will call it the sad night. A year later, they come back, with many more allies."
+ ]
+}

@@ -1,0 +1,52 @@
+at 40.18 26.27
+bearing 0
+scale 4.5
+exag 1.3
+sea
+cover mediterranean
+clock days
+dead 250000 270000
+lossword lost
+level outline
+where The Gallipoli peninsula, Turkey :: Steep dry ridges between the Aegean Sea and the Dardanelles strait. :: The coast is modern and has changed little. Eleven months are pressed into one replay.
+city Istanbul 41.009 28.978 The goal of the attack, then called Constantinople
+city Çanakkale 40.147 26.406 On the Asian side of the strait
+place town -756 -2346 Krithia :: Today Alçıtepe. The attackers never reached it.
+place hill -284 -1852 Achi Baba :: The hill they wanted on the first day.
+place hill 718 1778 Chunuk Bair :: Conkbayırı, the key to the ridge.
+place pass 132 1482 Anzac Cove :: Arıburnu.
+place water -756 3087 Suvla Bay :: 
+place hill 2079 -790 Kilitbahir :: Forts at the narrowest place of the strait.
+place town 2552 -815 Çanakkale :: 
+trench 2 -1450,-2650 -1000,-2600 -600,-2750 Front line at Helles :: 
+trench 2 180,1300 330,1500 420,1720 Front line at Anzac :: 
+side a #b8322c
+side b #1668a8
+phase 120 04:00 18 March 1915: the ships fail :: Britain and France want to open the way to Russia and force the Ottoman Empire out of the war. Their battleships steam into the strait. Mines sink three of them, and the rest turn back. :: attested=The attack of 18 March and the loss of Bouvet, Irresistible and Ocean.
+phase 150 25 April: the landings :: Now soldiers have to do it. The British land at the tip, some under terrible fire. Australians and New Zealanders land further north, below steep cliffs. Mustafa Kemal throws his division at them: "I do not order you to attack. I order you to die." :: attested=The landings and Kemal's quick attack. ; tradition=The exact words of his order.
+phase 150 Stuck on the beach :: Three times the British attack the village of Krithia, and three times they fail. On 19 May thousands of Ottoman soldiers die in an attack at Anzac. Five days later both sides stop shooting to bury their dead. :: attested=The three battles, the attack of 19 May and the truce of 24 May.
+phase 180 August: Chunuk Bair :: Fresh troops land at Suvla Bay, but they hardly move. New Zealanders climb to the top of Chunuk Bair. On 10 August Kemal leads a charge and throws the enemy off the hill. :: attested=The landing at Suvla, the hill and the counterattack of 10 August.
+phase 120 Flies and frost :: In the heat, flies carry disease from the dead to the living. In November a storm floods the trenches, and men freeze. More are ill than wounded. :: attested=The dysentery and the storm of late November.
+phase 150 A quiet exit :: In December and January the allies slip away by night, almost without a loss. Each side has lost about 250,000 men. In 1923 Mustafa Kemal becomes the first president of Turkey. Australia and New Zealand still remember 25 April. :: attested=The evacuation, the losses and Kemal's presidency.
+unit t_19 a foot 50000 turkish-1914 1500,2300,-100,700,150 Mustafa Kemal's men :: First one division, later a whole group of them.
+. | !560,1650,-110,600,110 *0.8 | !*0.62 | !850,1950,-120,800,120 *0.4 | *0.33 | .
+unit t_s a foot 88000 turkish-1914 200,-1500,185,800,150 Southern group :: 
+. | !-900,-2450,190,800,130 *0.86 | !*0.62 | !*0.48 | *0.4 | .
+unit t_n a foot 76000 turkish-1914 3300,4300,210,900,160 Troops from the north :: They came from Bulair, where a landing had been expected.
+. | 2400,3600 | . | !700,3000,-95,900,140 *0.75 | *0.65 | .
+unit t_r a foot 101000 turkish-1914 3000,600,250,900,200 Fifth Army reserves :: Under the German general Liman von Sanders.
+. | . | !1000,800,-100 *0.85 | !900,1200,-90 *0.55 | *0.42 | .
+unit t_g a gun 40 field-gun 2100,-900,180,900,100 Forts and guns at the strait :: 
+!. | . | !1000,-1300,200,1800,40 | !. | . | .
+unit b_f b ship 16 battleship -500,-3900,40,600,700 Battleships :: The Queen Elizabeth was the newest of them.
+!1650,-2500,35,350,1000 *0.8 @0-0.7 | -2300,-3400,30,900,500 | -2300,-1500 | -1900,900,60 | . | .
+unit b_t b ship 40 steam -3600,-2500,60,1200,900 Transports and small ships :: They brought the army from the island of Lemnos.
+. | -2100,-2600,80 | -2500,-200,60 | -1800,2700,90 @0-1 | . | -3200,700,250 @0-1
+unit b_29 b foot 212000 british-1914 -2300,-3700,40,700,200 British and French at Helles :: The French also landed for a time on the Asian side.
+- | !-1350,-3000,20,650,150 *0.9 @0-0.6 | !-1050,-2750,15,900,150 *0.72 | !*0.6 | *0.5 | .
+unit b_an b foot 147000 anzac -900,1350,80,400,200 Australians and New Zealanders :: The Anzacs.
+- | !230,1500,70,450,110 *0.88 @0-0.5 | !*0.76 | !520,1750,50,600,110 *0.55 | 300,1550 *0.47 | .
+unit b_9 b foot 130000 british-1914 -1500,2900,90,700,250 British Ninth Corps :: Under General Stopford, who slept on his ship on the day of the landing.
+- | - | - | !-50,2850,80,900,130 *0.7 @0-0.5 | *0.6 | .
+doubt disputed Could it have worked? :: Winston Churchill, who had pushed for the attack, lost his post over it. Some still say that bolder leaders could have won. Others think that the plan was hopeless from the first day.
+doubt approximate Strength :: The bars count everybody who was sent there during the whole campaign, not the men present on one day. The losses include the sick, and many of them came back.

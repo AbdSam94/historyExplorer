@@ -1,0 +1,57 @@
+at 52.25 21.40
+bearing 0
+scale 18
+exag 2.5
+cover fields
+clock days
+dead 40000 110000
+lossword lost
+level outline
+where East of Warsaw, Poland :: Flat land with wide rivers. The Vistula runs past the city, the Wieprz comes in from the south-east. :: Each block stands for an army or a group of divisions.
+city Lwów 49.840 24.030 Where Budyonny's cavalry went instead, today Lviv
+city Minsk 53.900 27.560 Taken by the Red Army in July
+river 45 1900,-5400 1704,-4198 500,-2600 -1477,-123 -2726,1111 -4500,1500 -6437,1852 River Vistula :: 
+place city -1477 -123 Warsaw :: Capital of Poland, independent again for less than two years.
+place town -833 1025 Radzymin :: 
+place town -2560 1420 Modlin :: A fortress on the river.
+place town 1920 -4040 Dęblin :: 
+place town 3370 -494 Siedlce :: 
+place town -2953 3890 Ciechanów :: 
+trench 2 -1100,-900 -500,-400 -500,500 -750,950 -1500,1300 Warsaw bridgehead :: 
+side a #1668a8
+side b #b8322c
+phase 120 04:00 August 1920: to the west :: Russia wants to carry its revolution to Germany, over Poland. Marshal Tukhachevsky's armies have marched 600 km in six weeks. Warsaw is in front of them. Foreign diplomats pack their bags. :: attested=The advance since 4 July. ; estimated=The strengths. Both sides had 100,000 to 140,000 men here.
+phase 120 Radzymin :: On 13 August the Red Army takes Radzymin, a small town 25 km from Warsaw. Workers and students go out to help the soldiers. After two days of fighting the town is Polish again. :: attested=The fall and the recapture of the town, 13 to 15 August.
+phase 120 Sikorski on the Wkra :: North of the city General Sikorski attacks, though he is outnumbered. Polish riders burn the radio station of a Soviet army. The Poles have also broken the Soviet codes. :: attested=The attack of 14 August, the raid on Ciechanów and the broken codes.
+phase 150 The blow from the south :: Marshal Piłsudski has secretly gathered his best divisions behind the River Wieprz. On 16 August they march north. There is almost nobody in front of them. :: attested=The counterattack of 16 August into a weakly held gap.
+phase 120 Cut off :: In four days they come up behind the whole Soviet front. Tukhachevsky's order to retreat comes too late. Budyonny's cavalry, which could have helped, is far away near Lwów. :: attested=The late order on 18 August, and Budyonny at Lwów. ; disputed=Whether Stalin was to blame for that.
+phase 120 The miracle on the Vistula :: Some 65,000 men are taken prisoner, and more cross into Germany, where they are locked up. Poland keeps its freedom for nineteen years. :: attested=The result. ; estimated=The number of prisoners.
+unit p_1 a foot 42000 polish-1920 -650,300,80,1700,130 First Army, Latinik :: It held the bridgehead before Warsaw.
+. | !-850,500 *0.85 | !-750,600 *0.78 | -650,600 | 300,900 *0.76 | 900,1300
+unit p_5 a foot 32000 polish-1920 -2700,1700,20,1100,130 Fifth Army, Sikorski :: 
+. | !-2600,1800 *0.95 | !-2300,2300 *0.83 | !-2100,2700 *0.77 | !-1900,3500 *0.72 | -1700,4300
+unit p_2 a foot 11000 polish-1920 500,-2400,70,1100,110 Second Army, Roja :: 
+. | . | . | 900,-1800 | 1400,-800 | .
+unit p_s a foot 32000 polish-1920 2400,-4600,15,1700,150 Assault group, Piłsudski :: Józef Piłsudski led it himself.
+. | . | . | !2800,-1900 *0.95 @0-1 | !3200,1300 *0.88 @0-1 | 3700,3300
+unit p_3 a foot 18000 polish-1920 5000,-4500,20,1200,120 Third Army :: 
+. | . | . | 5000,-3200 | 5200,-1000 | .
+unit p_c a horse 3000 hussar -3100,2500,20,300,100 Uhlans :: Polish cavalry.
+. | . | !-2900,3600 *0.93 | . | !-2100,4200,60 *0.88 | -1200,4700
+unit p_g a gun 25 field-gun -900,300,80,2000,40 Polish guns :: 
+. | !. | !. | . | 0,700 | .
+unit r_16 b foot 30000 russian-1914 1900,300,265,1700,140 Sixteenth Army :: 
+800,200 | !-150,350 *0.9 | !*0.83 | 700,550 *0.8 | ~!2200,950,80 *0.35 @0-1 | *0.28
+unit r_3 b foot 25000 russian-1914 1500,2100,250,1100,140 Third Army :: 
+300,1500 | !-550,1100 *0.88 | !-500,1200 *0.78 | 0,1500 *0.75 | ~!1900,2300,70 *0.4 @0-1 | *0.3
+unit r_15 b foot 28000 russian-1914 300,3700,230,1100,140 Fifteenth Army :: 
+-1200,2700 | !-1700,2300 *0.93 | !-1600,2500 *0.78 | !-1200,3000 *0.65 | ~!700,3600,70 *0.42 | *0.32
+unit r_4 b foot 25000 russian-1914 -1300,4800,250,1100,140 Fourth Army :: 
+-3000,4000 | -4200,3000 | -4500,2900 *0.95 | -4600,3000 | ~!-2700,4300,70 *0.45 @0-1 | ~-1300,5300 *0.1
+unit r_k b horse 7000 cossack -2600,5000,250,600,140 Gai's cavalry corps :: 
+-4300,4300 | -5000,3000 | . | . | !-3500,4600,70 *0.7 | ~-2400,5400 *0.1
+unit r_m b foot 7000 russian-1914 3600,-1500,220,1600,90 Mozyr group :: Only a few thousand men covered the wide gap in the south.
+3000,-2400 | . | . | !~3700,-1400,40 *0.45 | *0.2 | .
+unit r_g b gun 25 field-gun 1200,1100,255,1900,40 Soviet guns :: 
+500,700 | !. | !. *0.9 | *0.8 | *0.3 | *0.15
+doubt disputed Whose plan was it? :: Piłsudski, his chief of staff Rozwadowski and the French general Weygand have all been called the author of the plan. Most historians give the credit to the two Poles.

@@ -1,5 +1,6 @@
 # Builds data/battles.json and data/wars.json from battles.txt and wars.txt, and checks that every link holds.
 import json,os,re,collections
+from urllib.parse import quote,unquote
 here=os.path.dirname(os.path.abspath(__file__));out=os.path.join(here,'..','data')
 rows=lambda f:[l.rstrip('\n').split('|') for l in open(os.path.join(here,f),encoding='utf-8') if l.strip()]
 wars=[]
@@ -31,6 +32,16 @@ for b in B:
 assert len({b['id'] for b in B})==len(B)
 B.sort(key=lambda b:b['year'])
 unused=set(W)-{b['war'] for b in B};assert not unused,unused
+# wiki.txt: the English Wikipedia pages of the wars as "id|en|page name"; a battle's English page is its source.
+# wiki_pages.json has the Arabic and Turkish pages by English page name.
+wiki=collections.defaultdict(dict)
+for b in B:wiki[b['id']]['en']=b['source']
+for i,l,page in rows('wiki.txt'):
+    assert (i in W or i in wiki) and l in('en','ar','tr'),(i,l);wiki[i][l]=f'https://{l}.wikipedia.org/wiki/'+quote(page.replace(' ','_'),safe="/:(),'!–")
+pages=json.load(open(os.path.join(here,'wiki_pages.json'),encoding='utf-8'))
+for w in wiki.values():w.update({l:a for l,a in pages.get(unquote(w['en'].split('/wiki/')[1]).replace('_',' '),{}).items() if l!='en'})
+for x in B+wars:
+    if x['id'] in wiki:x['wiki']=dict(sorted(wiki[x['id']].items(),key=lambda p:('en','ar','tr').index(p[0])))
 for n,d in(('battles',B),('wars',wars)):
     open(os.path.join(out,n+'.json'),'w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in d)+'\n]\n')
 print(len(B),'battles',len(wars),'wars',sorted(collections.Counter(b['century'] for b in B).items()))
@@ -49,6 +60,11 @@ for l in open(os.path.join(here,'engagements.txt'),encoding='utf-8'):
     y=int(m[2])*(-1 if m[3] else 1);assert k in 'bsn' and -60<float(la)<75
     if not cur['start']<=y<=cur['end']:print('outside war years:',cur['name'],cur['start'],cur['end'],n,y)
     E.append(dict(war=cur['id'],name=n,year=y,month=MON.index(m[1])+1 if m[1] else None,date=(FULL[m[1]]+' ' if m[1] else '')+m[2]+(m[3] or ''),lat=float(la),lon=float(lo),kind={'b':'battle','s':'siege','n':'naval battle'}[k]))
+# engagement_notes.txt: what the page says under a smaller battle when sources disagree about it or nothing confirms its date
+N={(r[0],r[1]):('Sources give '+r[3] if r[2]=='differ' and re.match(r'\d|(%s)'%'|'.join(FULL.values()),r[3]) else r[3]) for r in rows('engagement_notes.txt') if r[0][0]!='#'}
+for e in E:
+    if (e['war'],e['name']) in N:e['note']=N.pop((e['war'],e['name']))
+assert not N,N
 open(os.path.join(out,'engagements.json'),'w',encoding='utf-8').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in E)+'\n]\n')
 print(len(E),'more battles and sieges;','wars with only their top-100 battles:',[w for w in W if w not in {e['war'] for e in E}])
 assert not alias,alias

@@ -6,13 +6,15 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  level detailed|outline
  where SHORT :: TEXT :: NOTE
  city NAME LAT LON note
- place KIND R F NAME :: NOTE            (kinds: town, camp, hill, pass, water; add nothing else)
+ place KIND R F NAME :: NOTE            (kinds: town, city, camp, opencamp (tents without a bank), fort, bridge, hill, pass, water)
+   options follow the kind without spaces, see README: town;landmark=church;count=1   fort;size=200   bridge;length=80;turn=30
  wall HEIGHT R,F R,F ... NAME :: NOTE   (a line of wall or trench)
  trench DEPTH R,F R,F ... NAME :: NOTE (the same, drawn as a ditch with its bank)
  side a|b COLOR
  river WIDTH R,F R,F ... NAME :: NOTE    (WIDTH in viewer metres; two or more points where it matters; it is carried on to the edges and settles into the lowest ground within 200 m)
  flood R,F R,F R,F ...                   (outline that was water then and is land today)
  island R,F R,F R,F ...                  (outline that was land then and is water today; applied after flood)
+ calm R,F,RADIUS                         (levels a false spike in the elevation data)
  view PHASE_NUMBER R,F,DIST,TURN,TILT   (optional; the camera otherwise finds the fighting itself; later values may be left out)
  count a|b WORD                        (what the strength bar counts, when it is not men)
  wood R,F R,F R,F ...                   (optional; outline of a wood)
@@ -30,15 +32,17 @@ lossword WORD                          (optional; killed or lost, when the usual
 """
 import sys,re,json,math,os
 from mk import *
+import sky
 D=json.load(open('../data/battles.json'));D=D if isinstance(D,list) else D['battles'];D={x['id']:x for x in D}
+if os.path.exists('extra.json'):D={**json.load(open('extra.json')),**D} # facts of battles that are not in the directory yet, for trials only
 # tree cover: olive, oak, poplar, bush, stone are shares 0 to 1, groves is a count; open (radius) and hills (height) are metres and come from the battle itself
 COVER={'steppe':{'olive':.08,'oak':0,'bush':.35,'stone':.3,'groves':0},'mediterranean':{'olive':.6,'oak':.3,'bush':.7,'groves':40},'woods':{'olive':1,'oak':1,'bush':.6,'groves':90},'fields':{'olive':.7,'oak':.9,'bush':.4,'groves':50},'desert':{'olive':0,'oak':0,'poplar':.2,'bush':.12,'stone':.7,'groves':0},'snow':{'olive':.5,'oak':1,'bush':.2,'stone':.3,'groves':30},'tropical':{'olive':1,'oak':1,'bush':1,'groves':160},'sea':{'olive':.4,'oak':.5,'bush':.5,'groves':10}}
 SOIL={'steppe':('#b9a56b','#90915a','#a7a562'),'mediterranean':('#bfa266','#83854f','#a3a05c'),'woods':('#8f8a5c','#65744a','#7d9152'),'fields':('#a5985f','#6f7d4c','#8fa05a'),'desert':('#d3b680','#ab9866','#c2ab72'),'snow':('#e4e6e6','#a9aca4','#dfe3e2'),'tropical':('#8d7b50','#4f6f3d','#6f9148'),'sea':('#a5985f','#6f7d4c','#8fa05a')}
-MACHINES='siege-tower catapult trebuchet field-gun siege-gun bombard machine-gun cannon howitzer chariot scythed-chariot galley canoe brigantine trireme round-ship carrack junk sail frigate steam ironclad battleship carrier tank tank-grey tank-sand tank-ww1 plane plane-blue plane-pale biplane bomber jet elephant'.split()
+MACHINES='cattle cattleBlack cattleWhite siege-tower catapult trebuchet field-gun siege-gun bombard machine-gun cannon howitzer chariot scythed-chariot galley canoe brigantine trireme round-ship carrack junk sail frigate steam ironclad battleship carrier tank tank-grey tank-sand tank-ww1 plane plane-blue plane-pale biplane bomber jet elephant'.split()
 KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
 def parse(id):
-    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
+    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],calm=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
     L=[l.rstrip() for l in open(f'specs/{id}.txt') if l.strip() and not l.startswith('#')];i=0
     while i<len(L):
         k,_,v=L[i].strip().partition(' ');c=[x.strip() for x in v.split('::')]
@@ -50,10 +54,12 @@ def parse(id):
         elif k=='city':
             m=re.match(r'(.+?) (-?[\d.]+) (-?[\d.]+) ?(.*)',v);S['cities'].append([m[1],float(m[2]),float(m[3]),'city',1,m[4]])
         elif k=='place':
-            a=c[0].split(None,3);S['places'].append(dict(name=a[3],kind=a[0],r=float(a[1]),f=float(a[2]),note=c[1]))
+            a=c[0].split(None,3);kind,*more=a[0].split(';');more=[x.split('=') for x in more]
+            S['places'].append(dict(name=a[3],kind=kind.replace('opencamp','camp'),r=float(a[1]),f=float(a[2]),note=c[1],**({'open':True} if kind=='opencamp' else {}),**{k:json.loads(x) if re.fullmatch(r'-?[\d.]+|null',x) else x for k,x in more}))
         elif k in('wall','trench'):
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['places'].append(dict(name=m[3],kind=k,height=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()],r=float(m[2].split()[0].split(',')[0]),f=float(m[2].split()[0].split(',')[1]),note=c[1]))
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
+        elif k=='calm':S['calm'].append([float(x) for x in v.split(',')])
         elif k in('flood','island'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='river':
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['river']=dict(name=m[3],note=c[1] if len(c)>1 else '',width=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()])
@@ -97,7 +103,7 @@ def build(id,ground=True):
             nl=.85 if rout else .25 if hit else base
             T=t[k+1]-t[k];ta,tb=t[k]+a*T,t[k]+b*T
             if dist>1 or nh!=h or nw!=w or nd!=d:
-                lim=230 if u['kind']=='plane' else 95 if u['kind'] in('horse','chariot','elephant','tank','plane') else 60
+                lim=230 if u['kind']=='plane' else 95 if u['kind'] in('horse','cattle','chariot','elephant','tank','plane') else 60
                 turn=abs((nh-h+540)%360-180)*math.pi/180*max(nw,nd,w,d)/2
                 need[k]=max(need[k],min(55,(dist+turn)/(b-a)/lim))
                 mid=al+(end-al)*(.3 if hit else .15)
@@ -149,19 +155,19 @@ def build(id,ground=True):
         if k in S['views']:v=S['views'][k];cam=v+cam[len(v):]
         phases.append(dict(start=hm(t[k]),end=hm(t[k+1]),play=round(max(need[k],10)),title=p['title'],text=p['text'],sure=p['sure'],camera=dict(zip(('r','f','dist','turn','tilt'),map(round,cam)))))
     im=json.load(open(f'meta/{id}.json'));w=S['where'];s=SOIL[S['cover']]
-    lv=S['level'];tot={x:sum(u['men'] for u in units if u['side']==x) for x in 'ab'}
+    lv=S['level'];tot={x:sum(u['men'] for u in units if u['side']==x and u['kind']!='cattle') for x in 'ab'}
     fig=max(1,round(max(tot.values())/2200));land=dict(soil=s[0],scrub=s[1],rock='#a39a80',damp=s[2],grass=s[2],base=0,fields=.3 if S['cover']=='fields' else 0,cover=dict(COVER[S['cover']],**clearing(id,units)))
     if S['woods']:land['woods']=S['woods']
     if S.get('lake') is not None or S['flood']:land.update(water=0,waterColor='#3f7f92')
     d0=[["approximate" if lv=='detailed' else "guess","How exact this replay is",("The main moves follow the written accounts. Unit sizes, distances and times are estimates." if lv=='detailed' else "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.")],["approximate","The ground","Hills are modern elevation data"+(f", shrunk {K:g} to 1 so the whole area fits" if K>1.5 else "")+f", drawn {S['exag']:g} times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."+(" The old shoreline is redrawn by hand here and is approximate." if S['flood'] or S['island'] else '')]]
     for x in 'ab':
-        if not re.search(r'\d',F[x]['losses']) and not re.search('light|none',F[x]['losses'],re.I):d0.append(['guess','Losses of '+F[x]['name'],'The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown.'])
+        if 'Losses of '+F[x]['name'] not in [q[1] for q in S['doubts']] and not re.search(r'\d',F[x]['losses']) and not re.search('light|none',F[x]['losses'],re.I):d0.append(['guess','Losses of '+F[x]['name'],'The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown.'])
     B=dict(id=id,title=f"{F['name']}, {abs(F['year'])}{' BC' if F['year']<0 else ''}",summary=F['what'],date=F['date'],level=lv,
      locator=dict(title='Where it happened',short=w[0],text=w[1],note=w[2] if len(w)>2 else (F['placeNote'] or ''),at=S['at'],label=F['name'],views=[['Region',la,lo,max(1,round(6/span,1))],['Battlefield',la,lo,round(max(1.5,min(160,55/K)),1)]],images=im,places=S['cities']),
      terrain=f'battles/{id}-terrain.json',exaggeration=S['exag'],scale=K,frame=dict(about='Positions are metres from the middle of the field'+(f', each standing for {K:g} real metres' if K!=1 else '')+'. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.',bearing=S.get('bearing',0)),
      figure=dict(men=fig,height=10),sides={x:dict(name=F[x]['name'],short=F[x]['name'],color=S['color'][x],leaders=[[y.strip(),'',''] for y in F[x]['led'].split(',')]) for x in 'ab'},
      numbers=dict(table=[['Strength',F['a']['force'],F['b']['force']],['Losses',F['a']['losses'],F['b']['losses']]],note='Figures are the ones in the battle directory. Units in the replay add up to about '+f"{tot['a']:,} and {tot['b']:,}."+(' Men who drop out include the wounded and captured, not only the dead.' if F['year']>1500 else '')),
-     lossWord=S['lossword'] if S.get('lossword') else 'lost' if F['year']>1500 or all(u['kind'] in('ship','plane') for u in units) else 'killed',dress='Clothing is a simplified reconstruction for the period.',land=land,clockNote='Clock times are estimates.' if S.get('clock')!='days' else 'The clock is compressed: the real events took far longer than shown.',phases=phases,trackColumns=["time","r","f","h","width","depth","bendFront","bendRear","alive","loose"],units=units,places=S['places'],alternatives=[],doubts=S['doubts']+d0,
+     **({'clock':'days'} if S.get('clock')=='days' else {}),lossWord=S['lossword'] if S.get('lossword') else 'lost' if F['year']>1500 or all(u['kind'] in('ship','plane') for u in units) else 'killed',dress='Clothing is a simplified reconstruction for the period.',land=land,clockNote='Clock times are estimates.' if S.get('clock')!='days' else 'The clock is compressed: the real events took far longer than shown.',phases=phases,trackColumns=["time","r","f","h","width","depth","bendFront","bendRear","alive","loose"],units=units,places=S['places'],alternatives=[],doubts=S['doubts']+d0,
      sources=[[F['name']+', Wikipedia','Numbers, commanders and course',F['source']]]+S['sources']+[['Terrain Tiles on AWS','Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data','https://registry.opendata.aws/terrain-tiles']])
     for x in 'ab':
         if x in S.get('count',{}):B['sides'][x]['countWord']=S['count'][x];continue
@@ -169,6 +175,8 @@ def build(id,ground=True):
         if kinds=={'ship'}:B['sides'][x]['countWord']='ships'
         elif kinds=={'plane'}:B['sides'][x]['countWord']='aircraft'
     if S['river']:B['river']=dict(S['river'],width=max(60,S['river']['width']),line=course(id,S['river'],math.radians(S.get('bearing',0))),note=(S['river']['note']+' Its old course is approximate'+(', and it is drawn wider than life.' if S['river']['width']<60 else '.')).strip())
+    if id in sky.table():sky.add(B,F['date'])
+    else:print(id,'has no line in sky.txt')
     json.dump(B,open(f'battles/{id}.json','w'),ensure_ascii=False,indent=1);print(id,lv,tot,'seconds',sum(p['play'] for p in phases),'figures',sum(round(u['men']/fig) for u in units))
 _G={}
 def clear_view(id,S,cam):
@@ -248,6 +256,8 @@ def ter(out,lat,lon,N,S,K,z,lake,spec):
     if lake is not None:H=H-lake;w=H<=.3;H=np.where(w,0,np.maximum(H/K**.5,.8));base=lake
     else:base=float(np.percentile(H,2))-1;H=np.maximum((H-base)/K**.5,.5)
     if lake is not None:ponds(H)
+    for r,f_,R in spec['calm']: # a false spike in the elevation data takes the height of the ground round it
+        b_=math.radians(spec.get('bearing',0));E,O=np.meshgrid(g*S,-g*S);d=np.hypot(E-(r*math.cos(b_)+f_*math.sin(b_)),O-(-r*math.sin(b_)+f_*math.cos(b_)));H=np.where(d<R,np.median(H[(d>=R)&(d<R+90)]),H)
     if spec['flood'] or spec['island']:
         E,O=np.meshgrid(g*S,-g*S);b_=math.radians(spec.get('bearing',0))
         for p in spec['flood']:H=np.where(inside(E,O,p,b_),0,np.maximum(H,.0))

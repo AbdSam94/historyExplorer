@@ -1,0 +1,2542 @@
+{
+ "id": "trench",
+ "title": "The Trench, 627",
+ "summary": "The Muslims of Medina dug a long trench, and an army with hundreds of riders could not cross it.",
+ "date": "31 March to 14 April 627",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The north side of Medina, below Mount Sal'",
+  "text": "Lava fields and palm gardens protect the town on three sides. The open ground is in the north, and there the trench was dug.",
+  "note": "Mount Sal' and Mount Uhud are certain. The trench has disappeared, and its line here is an estimate.",
+  "at": [
+   24.482,
+   39.597
+  ],
+  "label": "The Trench",
+  "views": [
+   [
+    "Region",
+    24.482,
+    39.597,
+    2.4
+   ],
+   [
+    "Battlefield",
+    24.482,
+    39.597,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/trench-region.jpg",
+    "x": 0.600250244140625,
+    "y": 0.422088623046875,
+    "w": 0.019439697265625,
+    "h": 0.0152587890625
+   },
+   {
+    "file": "maps/trench-field.jpg",
+    "x": 0.6097662448883057,
+    "y": 0.4296581745147705,
+    "w": 0.0004506111145019531,
+    "h": 0.0003337860107421875
+   }
+  ],
+  "places": [
+   [
+    "Mecca",
+    21.423,
+    39.826,
+    "city",
+    1,
+    "Home of the Quraysh, ten days' march to the south"
+   ],
+   [
+    "Khaybar",
+    25.699,
+    39.293,
+    "city",
+    1,
+    "The exiled Banu Nadir helped to plan the war from here"
+   ]
+  ]
+ },
+ "terrain": "battles/trench-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 4,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Muslims of Medina",
+   "short": "Muslims of Medina",
+   "color": "#1f7a4d",
+   "leaders": [
+    [
+     "Muhammad",
+     "",
+     ""
+    ],
+    [
+     "Ali ibn Abi Talib",
+     "",
+     ""
+    ],
+    [
+     "Salman the Persian",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Quraysh and their allies",
+   "short": "Quraysh and their allies",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Abu Sufyan",
+     "",
+     ""
+    ],
+    [
+     "Amr ibn Abd al-Wudd",
+     "",
+     ""
+    ],
+    [
+     "Uyayna ibn Hisn",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 3,000",
+    "7,500 to 10,000"
+   ],
+   [
+    "Losses",
+    "5 or 6 killed",
+    "3 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 3,000 and 8,424."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 3500,
+   "hills": 43
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 21,
+   "title": "Six days of digging",
+   "text": "The Quraysh of Mecca have brought many tribes together against Medina. Salman the Persian advises Muhammad to dig a trench. All who can work dig on the open side of the town for six days. The harvest is brought in early.",
+   "sure": [
+    [
+     "attested",
+     "The trench, the six days and Salman's advice, in the early Muslim accounts."
+    ]
+   ],
+   "camera": {
+    "r": 59,
+    "f": 96,
+    "dist": 2191,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "08:30",
+   "play": 55,
+   "title": "An army that cannot cross",
+   "text": "Up to 10,000 men and 600 riders arrive and stop at the edge. The attackers do not know this way of defending a town. About 3,000 men stand on the other side.",
+   "sure": [
+    [
+     "attested",
+     "The trench as a surprise."
+    ],
+    [
+     "approximate",
+     "The numbers: 7,500 to 10,000 against about 3,000."
+    ]
+   ],
+   "camera": {
+    "r": -825,
+    "f": 1650,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 15,
+   "title": "Arrows and insults",
+   "text": "Day after day the two sides shoot and shout at each other. Riders look for a weak place. Attempts to cross at night fail too.",
+   "sure": [
+    [
+     "attested",
+     "The arrows and the failed attempts."
+    ]
+   ],
+   "camera": {
+    "r": 383,
+    "f": 445,
+    "dist": 1104,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "11:15",
+   "play": 18,
+   "title": "A few riders jump across",
+   "text": "At a narrow place near Mount Sal' the famous fighter Amr ibn Abd al-Wudd gets over with a few riders. Ali meets him alone on foot and kills him. The others flee back across.",
+   "sure": [
+    [
+     "attested",
+     "The crossing and the duel of Ali and Amr."
+    ]
+   ],
+   "camera": {
+    "r": 60,
+    "f": 300,
+    "dist": 650,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "11:15",
+   "end": "13:00",
+   "play": 29,
+   "title": "Doubt in both camps",
+   "text": "The Banu Qurayza, a Jewish tribe in the south of the town, talk with the attackers. Men are sent back to guard the houses. A secret Muslim named Nuaym goes from camp to camp and makes the allies suspect each other.",
+   "sure": [
+    [
+     "attested",
+     "The guard in the town and the trick of Nuaym, in the early Muslim accounts."
+    ],
+    [
+     "disputed",
+     "What the Banu Qurayza had agreed to."
+    ]
+   ],
+   "camera": {
+    "r": -256,
+    "f": 1257,
+    "dist": 1362,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:30",
+   "play": 55,
+   "title": "Wind in the night",
+   "text": "It is cold and wet, food runs out, and a strong wind blows over tents and fires. In the night the attackers go home. The Banu Qurayza are then besieged. By the early Muslim accounts they give up, their men are killed, and the women and children are made slaves.",
+   "sure": [
+    [
+     "attested",
+     "The retreat in bad weather."
+    ],
+    [
+     "disputed",
+     "The number of the Qurayza who were killed. Some modern writers doubt the whole account."
+    ]
+   ],
+   "camera": {
+    "r": -1013,
+    "f": 2981,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Centre",
+   "men": 900,
+   "led": "Muhammad, Ali ibn Abi Talib, Salman the Persian",
+   "about": "Men of Medina and emigrants from Mecca, among them Ali.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:35",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:04",
+     "11:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -80.0,
+     250.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -80.0,
+     250.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     -80.0,
+     250.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     0.0,
+     240.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     240.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     240.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "10:32",
+     0.0,
+     240.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     0.998,
+     0.25
+    ],
+    [
+     "11:06",
+     30.0,
+     190.0,
+     0.0,
+     560.0,
+     70.0,
+     0,
+     0,
+     0.9974,
+     0.25
+    ],
+    [
+     "11:15",
+     30.0,
+     190.0,
+     0.0,
+     560.0,
+     70.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "11:20",
+     30.0,
+     190.0,
+     0.0,
+     560.0,
+     70.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "12:39",
+     0.0,
+     220.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     0.996,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     220.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     0.996,
+     0.05
+    ],
+    [
+     "14:30",
+     0.0,
+     220.0,
+     0.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     0.996,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_e",
+   "side": "a",
+   "kind": "foot",
+   "label": "East side",
+   "men": 850,
+   "led": "Muhammad, Ali ibn Abi Talib, Salman the Persian",
+   "about": "Every ten men had dug a piece of the trench.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:35",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     850.0,
+     300.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     850.0,
+     300.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     850.0,
+     300.0,
+     0.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:15",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     880.0,
+     330.0,
+     10.0,
+     640.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "West side",
+   "men": 750,
+   "led": "Muhammad, Ali ibn Abi Talib, Salman the Persian",
+   "about": "They watched the ground near the lava fields.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:35",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -950.0,
+     -70.0,
+     335.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -950.0,
+     -70.0,
+     335.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     -950.0,
+     -70.0,
+     335.0,
+     560.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:15",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -960.0,
+     -60.0,
+     335.0,
+     620.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_a",
+   "side": "a",
+   "kind": "light",
+   "label": "Archers",
+   "men": 200,
+   "led": "Muhammad, Ali ibn Abi Talib, Salman the Persian",
+   "about": "Both sides mostly fought with bows.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:35",
+     "10:29",
+     "front"
+    ],
+    [
+     "10:32",
+     "11:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     380.0,
+     300.0,
+     0.0,
+     320.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:30",
+     380.0,
+     300.0,
+     0.0,
+     320.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:33",
+     380.0,
+     300.0,
+     0.0,
+     320.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:18",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:30",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:30",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "11:15",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "13:00",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.99,
+     0.4
+    ],
+    [
+     "14:30",
+     400.0,
+     330.0,
+     0.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.99,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Guard of the town",
+   "men": 300,
+   "led": "Muhammad, Ali ibn Abi Talib, Salman the Persian",
+   "about": "First 100 men, later 300.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     300.0,
+     -420.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:45",
+     300.0,
+     -420.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     260.0,
+     -1330.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     260.0,
+     -1330.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     260.0,
+     -1330.0,
+     180.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "q_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Quraysh and their allies",
+   "men": 3700,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "Under Abu Sufyan, the leader of Mecca.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -900.0,
+     3600.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -900.0,
+     3600.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     -900.0,
+     3600.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     -800.0,
+     1000.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -800.0,
+     1000.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -800.0,
+     1000.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     -800.0,
+     1000.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     -800.0,
+     1000.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     -820.0,
+     1300.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -820.0,
+     1300.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:09",
+     -820.0,
+     1300.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:38",
+     -820.0,
+     1300.0,
+     340.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     -1300.0,
+     3500.0,
+     340.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "q_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Riders of the Quraysh",
+   "men": 300,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "Among them Khalid ibn al-Walid and Ikrimah.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -100.0,
+     3500.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -100.0,
+     3500.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     -100.0,
+     3500.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     -150.0,
+     850.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -150.0,
+     850.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:42",
+     300.0,
+     760.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:30",
+     300.0,
+     760.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:32",
+     300.0,
+     760.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:06",
+     -200.0,
+     900.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     -200.0,
+     900.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     -200.0,
+     900.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     -250.0,
+     1250.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -250.0,
+     1250.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:09",
+     -250.0,
+     1250.0,
+     180.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:24",
+     -250.0,
+     1250.0,
+     340.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     -700.0,
+     3700.0,
+     340.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "q_a",
+   "side": "b",
+   "kind": "horse",
+   "label": "Amr ibn Abd al-Wudd",
+   "men": 24,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "An old and famous fighter. He called for a duel.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:51",
+     "11:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     3300.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     100.0,
+     3300.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     100.0,
+     3300.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     80.0,
+     800.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     80.0,
+     800.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     80.0,
+     800.0,
+     180.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:52",
+     80.0,
+     290.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "11:15",
+     80.0,
+     290.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "11:20",
+     80.0,
+     290.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.25
+    ],
+    [
+     "12:39",
+     0.0,
+     1150.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "13:00",
+     0.0,
+     1150.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "13:09",
+     0.0,
+     1150.0,
+     180.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.05
+    ],
+    [
+     "13:12",
+     0.0,
+     1150.0,
+     340.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.85
+    ],
+    [
+     "14:30",
+     -600.0,
+     3600.0,
+     340.0,
+     70.0,
+     30.0,
+     0,
+     0,
+     0.88,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "g_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Ghatafan",
+   "men": 1700,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "Under Uyayna ibn Hisn. They had been promised half the harvest of Khaybar.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     1000.0,
+     3800.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1000.0,
+     3800.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     1000.0,
+     3800.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     1000.0,
+     1250.0,
+     190.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1000.0,
+     1250.0,
+     190.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     1000.0,
+     1250.0,
+     190.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     1000.0,
+     1250.0,
+     190.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     1000.0,
+     1250.0,
+     190.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     1020.0,
+     1500.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     1020.0,
+     1500.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:09",
+     1020.0,
+     1500.0,
+     180.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:29",
+     1020.0,
+     1500.0,
+     30.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     1900.0,
+     3800.0,
+     30.0,
+     620.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "g_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Riders of the Ghatafan",
+   "men": 300,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "300 horsemen.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1500.0,
+     3700.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1500.0,
+     3700.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     1500.0,
+     3700.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     1420.0,
+     1200.0,
+     200.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1420.0,
+     1200.0,
+     200.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:42",
+     1250.0,
+     1050.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:30",
+     1250.0,
+     1050.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:15",
+     1250.0,
+     1050.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     1250.0,
+     1050.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     1400.0,
+     1450.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     1400.0,
+     1450.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:09",
+     1400.0,
+     1450.0,
+     190.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:23",
+     1400.0,
+     1450.0,
+     30.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     2300.0,
+     3900.0,
+     30.0,
+     380.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "s_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Sulaym, Asad and other tribes",
+   "men": 1900,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "Bedouin from the lands round Medina.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     250.0,
+     4000.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     250.0,
+     4000.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     250.0,
+     4000.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     200.0,
+     1300.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     200.0,
+     1300.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     200.0,
+     1300.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:15",
+     200.0,
+     1300.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:20",
+     200.0,
+     1300.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     200.0,
+     1550.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     200.0,
+     1550.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:09",
+     200.0,
+     1550.0,
+     180.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:35",
+     200.0,
+     1550.0,
+     10.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     400.0,
+     3800.0,
+     10.0,
+     700.0,
+     170.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "s_a",
+   "side": "b",
+   "kind": "light",
+   "label": "Archers of the allies",
+   "men": 500,
+   "led": "Abu Sufyan, Amr ibn Abd al-Wudd, Uyayna ibn Hisn",
+   "about": "They shot across the trench.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:01",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     3900.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:30",
+     0.0,
+     3900.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:33",
+     0.0,
+     3900.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:18",
+     300.0,
+     850.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:30",
+     300.0,
+     850.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:36",
+     300.0,
+     850.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:06",
+     300.0,
+     700.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:30",
+     300.0,
+     700.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:15",
+     300.0,
+     700.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:20",
+     300.0,
+     700.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "12:39",
+     300.0,
+     1150.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "13:00",
+     300.0,
+     1150.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:09",
+     300.0,
+     1150.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:30",
+     300.0,
+     1150.0,
+     10.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     300.0,
+     3400.0,
+     10.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.85
+    ]
+   ],
+   "from": "07:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "The trench",
+   "kind": "trench",
+   "height": 5,
+   "line": [
+    [
+     -1700.0,
+     -450.0
+    ],
+    [
+     -1150.0,
+     20.0
+    ],
+    [
+     -500.0,
+     330.0
+    ],
+    [
+     250.0,
+     400.0
+    ],
+    [
+     1050.0,
+     520.0
+    ],
+    [
+     1850.0,
+     900.0
+    ]
+   ],
+   "r": -1700.0,
+   "f": -450.0,
+   "note": "Dug in six days, too wide for a horse to jump."
+  },
+  {
+   "name": "Mount Sal'",
+   "kind": "hill",
+   "r": 150.0,
+   "f": -650.0,
+   "note": "It covered the backs of the defenders."
+  },
+  {
+   "name": "Mount Uhud",
+   "kind": "hill",
+   "r": 2400.0,
+   "f": 3000.0,
+   "note": "The battle of 625 was fought below it."
+  },
+  {
+   "name": "Muslim camp",
+   "kind": "camp",
+   "r": -250.0,
+   "f": -120.0,
+   "note": "Muhammad led the defence from here. He is not shown as a figure in this replay.",
+   "open": true
+  },
+  {
+   "name": "Camp of the Quraysh",
+   "kind": "camp",
+   "r": -900.0,
+   "f": 2150.0,
+   "note": "Position approximate.",
+   "open": true,
+   "size": 420
+  },
+  {
+   "name": "Camp of the Ghatafan",
+   "kind": "camp",
+   "r": 1050.0,
+   "f": 2350.0,
+   "note": "Position approximate.",
+   "open": true,
+   "size": 420
+  },
+  {
+   "name": "Medina",
+   "kind": "town",
+   "r": 200.0,
+   "f": -1750.0,
+   "note": "The town was a group of villages between palm gardens.",
+   "size": 500,
+   "style": "desert",
+   "landmark": null
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "When it was",
+   "Some accounts put the siege in January and February 627, others from 31 March to 14 April. It lasted about two to three weeks."
+  ],
+  [
+   "approximate",
+   "How long the trench was",
+   "Its course is not known today. The replay joins the lava field in the west with the one in the east."
+  ],
+  [
+   "approximate",
+   "Losses",
+   "Early accounts name five or six dead Muslims and three dead attackers. In the replay these are too few to see."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "The Trench, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_the_Trench"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "11:15",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "It was cold and wet for days."
+  },
+  {
+   "at": "13:00",
+   "light": "night",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "The attackers left in a cold, windy night."
+  }
+ ],
+ "month": 3
+}

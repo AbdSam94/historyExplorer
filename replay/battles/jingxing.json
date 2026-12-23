@@ -1,0 +1,2375 @@
+{
+ "id": "jingxing",
+ "title": "Jingxing, 205 BC",
+ "summary": "Han Xin put his recruits with their backs to a river, so that they had to fight, while 2,000 riders took the enemy camp behind.",
+ "date": "October 205 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Jingxing, in Hebei, China",
+  "text": "A narrow valley with a river, where the road leaves the Taihang Mountains for the great plain.",
+  "note": "Chinese writers have looked for the field in several places near Jingxing. This one is a guess.",
+  "at": [
+   38.07,
+   114.168
+  ],
+  "label": "Jingxing",
+  "views": [
+   [
+    "Region",
+    38.07,
+    114.168,
+    2.4
+   ],
+   [
+    "Battlefield",
+    38.07,
+    114.168,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/jingxing-region.jpg",
+    "x": 0.807403564453125,
+    "y": 0.376495361328125,
+    "w": 0.019439697265625,
+    "h": 0.01763916015625
+   },
+   {
+    "file": "maps/jingxing-field.jpg",
+    "x": 0.8168725967407227,
+    "y": 0.38528871536254883,
+    "w": 0.0005207061767578125,
+    "h": 0.0003857612609863281
+   }
+  ],
+  "places": [
+   [
+    "Handan",
+    36.625,
+    114.539,
+    "city",
+    1,
+    "Capital of Zhao"
+   ],
+   [
+    "Xingtai",
+    37.07,
+    114.504,
+    "city",
+    1,
+    "Old Xiangguo, where the king of Zhao was killed"
+   ],
+   [
+    "Xingyang",
+    34.787,
+    113.383,
+    "city",
+    1,
+    "Where Liu Bang held out against Xiang Yu"
+   ]
+  ]
+ },
+ "terrain": "battles/jingxing-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 115.0
+ },
+ "figure": {
+  "men": 36,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Han",
+   "short": "Han",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Han Xin",
+     "",
+     ""
+    ],
+    [
+     "Zhang Er",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Zhao",
+   "short": "Zhao",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Chen Yu",
+     "",
+     ""
+    ],
+    [
+     "King Zhao Xie",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 30,000",
+    "200,000 claimed"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "The army was destroyed; Chen Yu was killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 80,000."
+ },
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 209
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "03:00",
+   "end": "04:40",
+   "play": 29,
+   "title": "Night: 2,000 red flags",
+   "text": "Han Xin comes through the mountains with 30,000 men, many of them new. In front of him waits the army of Zhao, said to be 200,000 strong. In the night he sends 2,000 riders along a goat path into the hills behind the enemy camp.",
+   "sure": [
+    [
+     "attested",
+     "The night ride of the 2,000."
+    ],
+    [
+     "disputed",
+     "The size of the Zhao army."
+    ]
+   ],
+   "camera": {
+    "r": -14,
+    "f": 2689,
+    "dist": 2458,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "04:40",
+   "end": "05:30",
+   "play": 55,
+   "title": "Their backs to the river",
+   "text": "Before dawn he sends 10,000 men ahead. He makes them stand with their backs to the river, where nobody can run away. The soldiers of Zhao see it and laugh.",
+   "sure": [
+    [
+     "attested",
+     "The position by the river and the laughter."
+    ]
+   ],
+   "camera": {
+    "r": 3676,
+    "f": -1429,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "05:30",
+   "end": "06:20",
+   "play": 55,
+   "title": "Dawn: the general comes out",
+   "text": "Now Han Xin himself comes out of the pass, with drums and the flags of the general. Chen Yu, who leads the men of Zhao, sends his army out to catch him.",
+   "sure": [
+    [
+     "attested",
+     "The attack at dawn."
+    ]
+   ],
+   "camera": {
+    "r": 201,
+    "f": 61,
+    "dist": 940,
+    "turn": -115,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "06:20",
+   "end": "07:20",
+   "play": 33,
+   "title": "Drums in the dust",
+   "text": "After a while the Han soldiers seem to give up. They drop flags and drums and run back to the river. The line there opens, lets them in and closes again. Zhao follows with every man, but nobody by the river gives way.",
+   "sure": [
+    [
+     "attested",
+     "The false flight and the stand by the river."
+    ]
+   ],
+   "camera": {
+    "r": 32,
+    "f": -1219,
+    "dist": 770,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "07:20",
+   "end": "08:05",
+   "play": 41,
+   "title": "Red flags over the camp",
+   "text": "The camp of Zhao is almost empty. The 2,000 riders gallop in, pull down the flags of Zhao and put up the red flags of Han.",
+   "sure": [
+    [
+     "attested",
+     "The capture of the camp."
+    ]
+   ],
+   "camera": {
+    "r": 32,
+    "f": -1219,
+    "dist": 770,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "08:05",
+   "end": "09:05",
+   "play": 52,
+   "title": "Between two armies",
+   "text": "Tired, the men of Zhao turn back and see red flags on their own walls. They panic. Han Xin attacks from the front, and the great army is gone. Chen Yu is killed. In China people still speak of fighting with your back to the river.",
+   "sure": [
+    [
+     "attested",
+     "The panic, the attack and the death of Chen Yu."
+    ]
+   ],
+   "camera": {
+    "r": -43,
+    "f": 907,
+    "dist": 624,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "h_k",
+   "side": "a",
+   "kind": "horse",
+   "label": "Han Xin",
+   "men": 1000,
+   "led": "Han Xin, Zhang Er",
+   "about": "He won the north of China for the first Han emperor.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:08",
+     "06:19",
+     "front"
+    ],
+    [
+     "08:50",
+     "09:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     4118.0,
+     -1464.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     4118.0,
+     -1464.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:42",
+     4118.0,
+     -1464.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:20",
+     2907.0,
+     -1497.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     2907.0,
+     -1497.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     2907.0,
+     -1497.0,
+     20.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     296.0,
+     -635.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.993,
+     0.25
+    ],
+    [
+     "06:20",
+     296.0,
+     -635.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "06:56",
+     38.0,
+     -1529.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "07:20",
+     38.0,
+     -1529.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "08:05",
+     38.0,
+     -1529.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "08:08",
+     38.0,
+     -1529.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "08:53",
+     -92.0,
+     1118.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9674,
+     0.25
+    ],
+    [
+     "09:05",
+     -92.0,
+     1118.0,
+     0.0,
+     350.0,
+     140.0,
+     0,
+     0,
+     0.9457,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "h_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Main army",
+   "men": 17000,
+   "led": "Han Xin, Zhang Er",
+   "about": "With the older, better soldiers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:08",
+     "06:19",
+     "front"
+    ],
+    [
+     "06:48",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ],
+    [
+     "08:50",
+     "09:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     5036.0,
+     -1326.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     5036.0,
+     -1326.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:42",
+     5036.0,
+     -1326.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:20",
+     3373.0,
+     -1444.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     3373.0,
+     -1444.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     3373.0,
+     -1444.0,
+     20.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     434.0,
+     -668.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9884,
+     0.25
+    ],
+    [
+     "06:20",
+     434.0,
+     -668.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9612,
+     0.25
+    ],
+    [
+     "06:50",
+     95.0,
+     -1387.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9542,
+     0.25
+    ],
+    [
+     "07:20",
+     95.0,
+     -1387.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.938,
+     0.25
+    ],
+    [
+     "08:05",
+     95.0,
+     -1387.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9225,
+     0.25
+    ],
+    [
+     "08:08",
+     95.0,
+     -1387.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9225,
+     0.25
+    ],
+    [
+     "08:53",
+     -31.0,
+     856.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9132,
+     0.25
+    ],
+    [
+     "09:05",
+     -31.0,
+     856.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.8915,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "h_a",
+   "side": "a",
+   "kind": "foot",
+   "label": "The men by the river, north",
+   "men": 7000,
+   "led": "Han Xin, Zhang Er",
+   "about": "Most had never fought before.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:22",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ],
+    [
+     "08:50",
+     "09:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     3134.0,
+     -1459.0,
+     20.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     3134.0,
+     -1459.0,
+     20.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:42",
+     3134.0,
+     -1459.0,
+     20.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:20",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:20",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:20",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.9457,
+     0.25
+    ],
+    [
+     "08:05",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.907,
+     0.25
+    ],
+    [
+     "08:08",
+     -89.0,
+     -1782.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.907,
+     0.25
+    ],
+    [
+     "08:53",
+     -599.0,
+     494.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.8977,
+     0.25
+    ],
+    [
+     "09:05",
+     -599.0,
+     494.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.876,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "h_b",
+   "side": "a",
+   "kind": "foot",
+   "label": "The men by the river, south",
+   "men": 3000,
+   "led": "Han Xin, Zhang Er",
+   "about": "Crossbows on the right.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:22",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     3604.0,
+     -1414.0,
+     20.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     3604.0,
+     -1414.0,
+     20.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:42",
+     3604.0,
+     -1414.0,
+     20.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:20",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:30",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:20",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:20",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9612,
+     0.25
+    ],
+    [
+     "08:05",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.938,
+     0.25
+    ],
+    [
+     "08:08",
+     1048.0,
+     -1590.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.938,
+     0.25
+    ],
+    [
+     "08:53",
+     679.0,
+     123.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.938,
+     0.05
+    ],
+    [
+     "09:05",
+     679.0,
+     123.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.938,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "h_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "The 2,000",
+   "men": 2000,
+   "led": "Han Xin, Zhang Er",
+   "about": "Fast riders, each group with red flags.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "han-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:49",
+     "08:04",
+     "front"
+    ],
+    [
+     "08:50",
+     "09:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     -1470.0,
+     -1846.0,
+     60.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     -2104.0,
+     566.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     -2104.0,
+     566.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:20",
+     -2104.0,
+     566.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:20",
+     -2104.0,
+     566.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:52",
+     -300.0,
+     2616.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.993,
+     0.25
+    ],
+    [
+     "08:05",
+     -300.0,
+     2616.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "08:08",
+     -300.0,
+     2616.0,
+     150.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "08:30",
+     -300.0,
+     2616.0,
+     290.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "08:53",
+     -125.0,
+     2504.0,
+     290.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "09:05",
+     -125.0,
+     2504.0,
+     290.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "z_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Zhao centre",
+   "men": 22000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "Some had fought against the emperor of Qin.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:08",
+     "06:19",
+     "front"
+    ],
+    [
+     "07:05",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     72.0,
+     2741.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     72.0,
+     2741.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     72.0,
+     2741.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     72.0,
+     2741.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     178.0,
+     276.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9909,
+     0.25
+    ],
+    [
+     "06:20",
+     178.0,
+     276.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9697,
+     0.25
+    ],
+    [
+     "06:23",
+     178.0,
+     276.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9697,
+     0.25
+    ],
+    [
+     "07:08",
+     44.0,
+     -753.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9561,
+     0.25
+    ],
+    [
+     "07:20",
+     44.0,
+     -753.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9242,
+     0.25
+    ],
+    [
+     "08:05",
+     44.0,
+     -753.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.8864,
+     0.25
+    ],
+    [
+     "09:05",
+     452.0,
+     1661.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.6212,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Zhao left",
+   "men": 20000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "They ran after the flags and drums.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:05",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     824.0,
+     2705.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     824.0,
+     2705.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     824.0,
+     2705.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     824.0,
+     2705.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     786.0,
+     947.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     786.0,
+     947.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:23",
+     786.0,
+     947.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:08",
+     736.0,
+     -527.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9818,
+     0.25
+    ],
+    [
+     "07:20",
+     736.0,
+     -527.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "08:05",
+     736.0,
+     -527.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.8939,
+     0.25
+    ],
+    [
+     "09:05",
+     1359.0,
+     2084.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.6212,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_h",
+   "side": "b",
+   "kind": "foot",
+   "label": "Zhao right",
+   "men": 20000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "At the foot of the northern hills.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:05",
+     "07:19",
+     "front"
+    ],
+    [
+     "07:22",
+     "08:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     -1010.0,
+     2430.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     -1010.0,
+     2430.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     -1010.0,
+     2430.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     -1010.0,
+     2430.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     -662.0,
+     368.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     -662.0,
+     368.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:23",
+     -662.0,
+     368.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:08",
+     -634.0,
+     -876.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9818,
+     0.25
+    ],
+    [
+     "07:20",
+     -634.0,
+     -876.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.9394,
+     0.25
+    ],
+    [
+     "08:05",
+     -634.0,
+     -876.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.8939,
+     0.25
+    ],
+    [
+     "09:05",
+     -364.0,
+     1571.0,
+     180.0,
+     900.0,
+     260.0,
+     0,
+     0,
+     0.6212,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_x",
+   "side": "b",
+   "kind": "light",
+   "label": "Crossbowmen",
+   "men": 8000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "In front of the army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:08",
+     "06:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     82.0,
+     2456.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "04:40",
+     82.0,
+     2456.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "05:30",
+     82.0,
+     2456.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "05:32",
+     82.0,
+     2456.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:10",
+     207.0,
+     -49.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "06:20",
+     207.0,
+     -49.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "06:23",
+     207.0,
+     -49.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:08",
+     -37.0,
+     79.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:20",
+     -37.0,
+     79.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:05",
+     -37.0,
+     79.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:05",
+     331.0,
+     2185.0,
+     180.0,
+     1200.0,
+     100.0,
+     0,
+     0,
+     0.6591,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "Chen Yu",
+   "men": 6000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "He thought that tricks were beneath him.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-rider",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "03:00",
+     125.0,
+     3153.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     125.0,
+     3153.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     125.0,
+     3153.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:32",
+     125.0,
+     3153.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:10",
+     160.0,
+     1235.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:20",
+     160.0,
+     1235.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:23",
+     160.0,
+     1235.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:08",
+     -71.0,
+     547.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:20",
+     -71.0,
+     547.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:05",
+     -71.0,
+     547.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:05",
+     915.0,
+     3037.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.6212,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men left in the camp",
+   "men": 4000,
+   "led": "Chen Yu, King Zhao Xie",
+   "about": "In the end they too went out to help.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zhao-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:02",
+     "08:04",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "03:00",
+     -172.0,
+     2869.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:40",
+     -172.0,
+     2869.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "05:30",
+     -172.0,
+     2869.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:20",
+     -172.0,
+     2869.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:23",
+     -172.0,
+     2869.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:08",
+     -120.0,
+     2362.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.9977,
+     0.05
+    ],
+    [
+     "07:20",
+     -120.0,
+     2362.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.9848,
+     0.05
+    ],
+    [
+     "08:05",
+     390.0,
+     3373.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.6212,
+     0.85
+    ],
+    [
+     "09:05",
+     390.0,
+     3373.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     0.6212,
+     0.05
+    ]
+   ],
+   "until": "08:05"
+  }
+ ],
+ "places": [
+  {
+   "name": "Zhao camp",
+   "kind": "camp",
+   "r": -204.0,
+   "f": 2806.0,
+   "note": "With earth walls and gates. The place is a guess."
+  },
+  {
+   "name": "Hiding place",
+   "kind": "hill",
+   "r": -1940.0,
+   "f": 739.0,
+   "note": "The hills above the Zhao camp."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "The historian Sima Qian gives 200,000 men for Zhao, which few believe. This replay shows 80,000, which is a guess."
+  ],
+  [
+   "disputed",
+   "The date",
+   "Texts give October 205 BC. Some books count the same autumn as 204 BC."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Han",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Zhao",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Jingxing, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Jingxing"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Mianman",
+  "note": "The river of the story, today called Ye. Drawn along its present course. Its old course is approximate.",
+  "width": 60,
+  "line": [
+   [
+    6795,
+    -1683
+   ],
+   [
+    6485,
+    -1599
+   ],
+   [
+    6173,
+    -1552
+   ],
+   [
+    5857,
+    -1559
+   ],
+   [
+    5540,
+    -1594
+   ],
+   [
+    5224,
+    -1609
+   ],
+   [
+    4907,
+    -1592
+   ],
+   [
+    4612,
+    -1611
+   ],
+   [
+    4318,
+    -1651
+   ],
+   [
+    4026,
+    -1705
+   ],
+   [
+    3734,
+    -1751
+   ],
+   [
+    3438,
+    -1773
+   ],
+   [
+    3140,
+    -1782
+   ],
+   [
+    2860,
+    -1847
+   ],
+   [
+    2589,
+    -1946
+   ],
+   [
+    2320,
+    -2049
+   ],
+   [
+    2046,
+    -2134
+   ],
+   [
+    1763,
+    -2191
+   ],
+   [
+    1494,
+    -2251
+   ],
+   [
+    1217,
+    -2126
+   ],
+   [
+    928,
+    -2028
+   ],
+   [
+    699,
+    -1940
+   ],
+   [
+    419,
+    -2032
+   ],
+   [
+    128,
+    -2092
+   ],
+   [
+    -159,
+    -2147
+   ],
+   [
+    -214,
+    -2496
+   ],
+   [
+    -253,
+    -2850
+   ],
+   [
+    -494,
+    -3058
+   ],
+   [
+    -749,
+    -3251
+   ],
+   [
+    -1009,
+    -3437
+   ],
+   [
+    -1253,
+    -3631
+   ],
+   [
+    -1514,
+    -3787
+   ],
+   [
+    -1769,
+    -3955
+   ],
+   [
+    -2034,
+    -4105
+   ],
+   [
+    -2314,
+    -4224
+   ],
+   [
+    -2602,
+    -4328
+   ],
+   [
+    -2881,
+    -4448
+   ],
+   [
+    -3145,
+    -4600
+   ],
+   [
+    -3404,
+    -4752
+   ],
+   [
+    -3673,
+    -4884
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "03:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The night and the dawn are recorded. A clear sky and dry ground are assumed."
+  }
+ ],
+ "month": 10
+}

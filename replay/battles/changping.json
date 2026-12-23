@@ -125,6 +125,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 550,000 and 450,000."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2799,5 +2800,15 @@
     166
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ]
 }

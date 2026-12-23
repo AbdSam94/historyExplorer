@@ -1,0 +1,2434 @@
+{
+ "id": "parwan",
+ "title": "Parwan, 1221",
+ "summary": "Prince Jalal al-Din made his riders fight on foot in a narrow valley and broke a Mongol army.",
+ "date": "September 1221",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "A valley north of Kabul, Afghanistan",
+  "text": "A narrow, stony valley between high, steep mountains.",
+  "note": "The exact place is unknown. The valley shown here, the Ghorband west of Charikar, is Claude's choice because it is narrow and lies on the way to Bamiyan.",
+  "at": [
+   35.03,
+   68.975
+  ],
+  "label": "Parwan",
+  "views": [
+   [
+    "Region",
+    35.03,
+    68.975,
+    2.4
+   ],
+   [
+    "Battlefield",
+    35.03,
+    68.975,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/parwan-region.jpg",
+    "x": 0.681854248046875,
+    "y": 0.387359619140625,
+    "w": 0.019439697265625,
+    "h": 0.0169677734375
+   },
+   {
+    "file": "maps/parwan-field.jpg",
+    "x": 0.6912212371826172,
+    "y": 0.3957176208496094,
+    "w": 0.0007510185241699219,
+    "h": 0.0005564689636230469
+   }
+  ],
+  "places": [
+   [
+    "Ghazni",
+    33.553,
+    68.423,
+    "city",
+    1,
+    "The prince's base"
+   ],
+   [
+    "Bamiyan",
+    34.821,
+    67.822,
+    "city",
+    1,
+    "Genghis Khan besieged it that year"
+   ],
+   [
+    "Kabul",
+    34.528,
+    69.172,
+    "city",
+    1,
+    "The road south"
+   ]
+  ]
+ },
+ "terrain": "battles/parwan-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 250.0
+ },
+ "figure": {
+  "men": 16,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Khwarazm",
+   "short": "Khwarazm",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Jalal al-Din Mangburni",
+     "",
+     ""
+    ],
+    [
+     "Saif al-Din Ighraq",
+     "",
+     ""
+    ],
+    [
+     "Amin Malik",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Shigi Qutuqu",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "15,000 to 120,000; sources differ",
+    "10,000 to 70,000; sources differ"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "15,000 or more"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 36,000 and 34,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 3500,
+   "hills": 742
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:00",
+   "play": 40,
+   "title": "September 1221: a prince without a country",
+   "text": "The Mongols have taken every great city of Khwarazm. Prince Jalal al-Din collects Turks and Afghans at Ghazni and beats a small Mongol force. Genghis Khan sends Shigi Qutuqu, whom his family had brought up as a boy, with a real army.",
+   "sure": [
+    [
+     "attested",
+     "The first small victory and the army sent after it."
+    ],
+    [
+     "disputed",
+     "The numbers on both sides."
+    ]
+   ],
+   "camera": {
+    "r": -457,
+    "f": -1478,
+    "dist": 1253,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 51,
+   "title": "Day one: get off your horses",
+   "text": "The valley is too narrow for the Mongols to ride round anybody. The prince tells his men to dismount, tie the reins to their belts and shoot on foot. Amin Malik on the right pushes the Mongols back to their camp.",
+   "sure": [
+    [
+     "attested",
+     "The fight on foot and the push on the right wing."
+    ],
+    [
+     "approximate",
+     "The reins tied to the belts."
+    ]
+   ],
+   "camera": {
+    "r": -207,
+    "f": -226,
+    "dist": 734,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:30",
+   "play": 55,
+   "title": "Day two: men of straw",
+   "text": "Overnight the Mongols put straw men on their spare horses, so that they look like a new army. Some of the prince's officers want to run. He is not fooled.",
+   "sure": [
+    [
+     "attested",
+     "The straw riders."
+    ]
+   ],
+   "camera": {
+    "r": -225,
+    "f": 619,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:10",
+   "play": 55,
+   "title": "Day three: the old trick",
+   "text": "The Mongols charge the left wing. Ighraq's Afghans stand and shoot. The Mongols turn and flee, the Afghans run after them, and the riders swing round. About 500 men die in a moment.",
+   "sure": [
+    [
+     "attested",
+     "The charge, the false flight and about 500 dead."
+    ]
+   ],
+   "camera": {
+    "r": -322,
+    "f": 423,
+    "dist": 1024,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:10",
+   "end": "15:40",
+   "play": 51,
+   "title": "Now mount",
+   "text": "The prince has the drums beaten. The whole army gets on its horses and charges down the valley. The Mongols, tired after three days, break.",
+   "sure": [
+    [
+     "attested",
+     "The great charge led by the prince."
+    ]
+   ],
+   "camera": {
+    "r": -441,
+    "f": 1059,
+    "dist": 906,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "15:40",
+   "end": "17:10",
+   "play": 55,
+   "title": "A quarrel about a horse",
+   "text": "More than half of the Mongol army is gone. That evening two commanders fight over a white horse, and one hits the other with a whip. Ighraq leaves in the night with his Afghans. Two months later the prince is caught at the Indus.",
+   "sure": [
+    [
+     "attested",
+     "The quarrel over the horse and the loss of half the army."
+    ]
+   ],
+   "camera": {
+    "r": -339,
+    "f": 4729,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "k_s",
+   "side": "a",
+   "kind": "horse",
+   "label": "Jalal al-Din and the centre",
+   "men": 12000,
+   "led": "Jalal al-Din Mangburni, Saif al-Din Ighraq, Amin Malik",
+   "about": "The eldest son of the last shah.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -450.0,
+     -3300.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -450.0,
+     -3300.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:14",
+     -450.0,
+     -1700.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:22",
+     -450.0,
+     900.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "15:40",
+     -450.0,
+     900.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "15:44",
+     -450.0,
+     900.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "16:52",
+     -450.0,
+     2300.0,
+     0.0,
+     600.0,
+     260.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "17:10",
+     -450.0,
+     2300.0,
+     0.0,
+     600.0,
+     260.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_sf",
+   "side": "a",
+   "kind": "foot",
+   "label": "Archers on foot, centre",
+   "men": 5000,
+   "led": "Jalal al-Din Mangburni, Saif al-Din Ighraq, Amin Malik",
+   "about": "Riders who left their horses behind the line.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ],
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:34",
+     "14:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -450.0,
+     -2900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -450.0,
+     -2900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -450.0,
+     -1350.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -450.0,
+     -1350.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     -450.0,
+     -1350.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     -450.0,
+     -1050.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "11:00",
+     -450.0,
+     -1050.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "12:30",
+     -450.0,
+     -1050.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "14:10",
+     -450.0,
+     -1050.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "14:14",
+     -450.0,
+     -1050.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "15:22",
+     -450.0,
+     -900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "15:40",
+     -450.0,
+     -900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "15:44",
+     -450.0,
+     -900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "16:52",
+     -450.0,
+     300.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "17:10",
+     -450.0,
+     300.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Right wing, Amin Malik",
+   "men": 10000,
+   "led": "Jalal al-Din Mangburni, Saif al-Din Ighraq, Amin Malik",
+   "about": "Turks of the shah's army, fighting on foot.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ],
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1000.0,
+     -3200.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -1000.0,
+     -3200.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -950.0,
+     -1400.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -950.0,
+     -1400.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     -950.0,
+     -1400.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     -850.0,
+     900.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.9727,
+     0.25
+    ],
+    [
+     "11:00",
+     -850.0,
+     900.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "11:04",
+     -850.0,
+     900.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "12:12",
+     -900.0,
+     -1000.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "12:30",
+     -900.0,
+     -1000.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "14:10",
+     -900.0,
+     -1000.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8864,
+     0.05
+    ],
+    [
+     "14:14",
+     -900.0,
+     -1000.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8864,
+     0.05
+    ],
+    [
+     "15:22",
+     -850.0,
+     1100.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8795,
+     0.25
+    ],
+    [
+     "15:40",
+     -850.0,
+     1100.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8636,
+     0.25
+    ],
+    [
+     "15:44",
+     -850.0,
+     1100.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8636,
+     0.25
+    ],
+    [
+     "16:52",
+     -800.0,
+     2100.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8636,
+     0.05
+    ],
+    [
+     "17:10",
+     -800.0,
+     2100.0,
+     0.0,
+     480.0,
+     240.0,
+     0,
+     0,
+     0.8636,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Left wing, Ighraq",
+   "men": 9000,
+   "led": "Jalal al-Din Mangburni, Saif al-Din Ighraq, Amin Malik",
+   "about": "Afghans and Khalaj from the hills.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "afghan-foot",
+     1.0
+    ],
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:36",
+     "14:09",
+     "front"
+    ],
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     -3200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     0.0,
+     -3200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     50.0,
+     -1400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     50.0,
+     -1400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     50.0,
+     -1400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     50.0,
+     -1000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "11:00",
+     50.0,
+     -1000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "12:30",
+     50.0,
+     -1000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "13:10",
+     50.0,
+     -1000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "13:40",
+     0.0,
+     400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9205,
+     0.25
+    ],
+    [
+     "14:10",
+     0.0,
+     400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8409,
+     0.25
+    ],
+    [
+     "14:14",
+     0.0,
+     400.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8409,
+     0.25
+    ],
+    [
+     "15:22",
+     0.0,
+     1200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8341,
+     0.25
+    ],
+    [
+     "15:40",
+     0.0,
+     1200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8182,
+     0.25
+    ],
+    [
+     "15:49",
+     0.0,
+     1200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8182,
+     0.25
+    ],
+    [
+     "16:05",
+     0.0,
+     1200.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8182,
+     0.85
+    ],
+    [
+     "17:10",
+     150.0,
+     -1700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8182,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "Shigi Qutuqu and the centre",
+   "men": 10000,
+   "led": "Shigi Qutuqu",
+   "about": "Later the chief judge of the Mongol Empire.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:46",
+     "14:09",
+     "front"
+    ],
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -450.0,
+     3400.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -450.0,
+     3400.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -450.0,
+     600.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -450.0,
+     600.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     -450.0,
+     600.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     -450.0,
+     -250.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "11:00",
+     -450.0,
+     -250.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.25
+    ],
+    [
+     "11:04",
+     -450.0,
+     -250.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.25
+    ],
+    [
+     "12:12",
+     -450.0,
+     900.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "12:30",
+     -450.0,
+     900.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "12:35",
+     -450.0,
+     900.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "13:50",
+     -450.0,
+     300.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9364,
+     0.25
+    ],
+    [
+     "14:10",
+     -450.0,
+     300.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9022,
+     0.25
+    ],
+    [
+     "14:14",
+     -450.0,
+     300.0,
+     180.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9022,
+     0.25
+    ],
+    [
+     "14:32",
+     -450.0,
+     300.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.9022,
+     0.85
+    ],
+    [
+     "15:22",
+     -450.0,
+     3000.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.7848,
+     0.85
+    ],
+    [
+     "15:40",
+     -450.0,
+     3000.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.5109,
+     0.85
+    ],
+    [
+     "15:44",
+     -450.0,
+     3000.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.5109,
+     0.85
+    ],
+    [
+     "16:52",
+     -100.0,
+     5200.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.4991,
+     0.85
+    ],
+    [
+     "17:10",
+     -100.0,
+     5200.0,
+     0.0,
+     600.0,
+     240.0,
+     0,
+     0,
+     0.4326,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_l",
+   "side": "b",
+   "kind": "horse",
+   "label": "Left wing",
+   "men": 9000,
+   "led": "Shigi Qutuqu",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:42",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:46",
+     "14:09",
+     "front"
+    ],
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -950.0,
+     3300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -950.0,
+     3300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     -900.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -900.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:36",
+     -900.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:48",
+     -850.0,
+     1700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.956,
+     0.25
+    ],
+    [
+     "11:00",
+     -850.0,
+     1700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8533,
+     0.25
+    ],
+    [
+     "11:04",
+     -850.0,
+     1700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8533,
+     0.25
+    ],
+    [
+     "12:12",
+     -850.0,
+     1100.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8533,
+     0.05
+    ],
+    [
+     "12:30",
+     -850.0,
+     1100.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8533,
+     0.05
+    ],
+    [
+     "12:35",
+     -850.0,
+     1100.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8533,
+     0.05
+    ],
+    [
+     "13:50",
+     -850.0,
+     300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8386,
+     0.25
+    ],
+    [
+     "14:10",
+     -850.0,
+     300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8043,
+     0.25
+    ],
+    [
+     "14:14",
+     -850.0,
+     300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8043,
+     0.25
+    ],
+    [
+     "14:28",
+     -850.0,
+     300.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8043,
+     0.85
+    ],
+    [
+     "15:22",
+     -800.0,
+     3100.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.7016,
+     0.85
+    ],
+    [
+     "15:40",
+     -800.0,
+     3100.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.462,
+     0.85
+    ],
+    [
+     "15:44",
+     -800.0,
+     3100.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.462,
+     0.85
+    ],
+    [
+     "16:52",
+     -600.0,
+     5000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.4517,
+     0.85
+    ],
+    [
+     "17:10",
+     -600.0,
+     5000.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.3935,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "Right wing",
+   "men": 9000,
+   "led": "Shigi Qutuqu",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "13:46",
+     "14:09",
+     "front"
+    ],
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     50.0,
+     3300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     50.0,
+     3300.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:36",
+     50.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     50.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     50.0,
+     500.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     50.0,
+     -200.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9853,
+     0.25
+    ],
+    [
+     "11:00",
+     50.0,
+     -200.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.25
+    ],
+    [
+     "11:04",
+     50.0,
+     -200.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.25
+    ],
+    [
+     "12:12",
+     0.0,
+     900.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     900.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "12:35",
+     0.0,
+     900.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9511,
+     0.05
+    ],
+    [
+     "13:50",
+     20.0,
+     700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.9305,
+     0.25
+    ],
+    [
+     "14:10",
+     20.0,
+     700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8826,
+     0.25
+    ],
+    [
+     "14:14",
+     20.0,
+     700.0,
+     180.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8826,
+     0.25
+    ],
+    [
+     "14:30",
+     20.0,
+     700.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.8826,
+     0.85
+    ],
+    [
+     "15:22",
+     -100.0,
+     3200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.7711,
+     0.85
+    ],
+    [
+     "15:40",
+     -100.0,
+     3200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.5109,
+     0.85
+    ],
+    [
+     "15:44",
+     -100.0,
+     3200.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.5109,
+     0.85
+    ],
+    [
+     "16:52",
+     -300.0,
+     5300.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.4991,
+     0.85
+    ],
+    [
+     "17:10",
+     -300.0,
+     5300.0,
+     0.0,
+     460.0,
+     240.0,
+     0,
+     0,
+     0.4326,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_d",
+   "side": "b",
+   "kind": "horse",
+   "label": "Spare horses with straw riders",
+   "men": 6000,
+   "led": "Shigi Qutuqu",
+   "about": "Counted here as light riders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:18",
+     "15:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -450.0,
+     4300.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -450.0,
+     4300.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -450.0,
+     4300.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -450.0,
+     1700.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -450.0,
+     1700.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     -450.0,
+     1700.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:14",
+     -450.0,
+     1700.0,
+     180.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:41",
+     -450.0,
+     1700.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "15:22",
+     -450.0,
+     3900.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9413,
+     0.85
+    ],
+    [
+     "15:40",
+     -450.0,
+     3900.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8043,
+     0.85
+    ],
+    [
+     "15:44",
+     -450.0,
+     3900.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8043,
+     0.85
+    ],
+    [
+     "16:52",
+     -200.0,
+     5400.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.7897,
+     0.85
+    ],
+    [
+     "17:10",
+     -200.0,
+     5400.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.7065,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Camp of the Khwarazmians",
+   "kind": "camp",
+   "r": -350.0,
+   "f": -3300.0,
+   "note": ""
+  },
+  {
+   "name": "Camp of the Mongols",
+   "kind": "camp",
+   "r": -500.0,
+   "f": 3600.0,
+   "note": ""
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Estimates run from 10,000 Mongols against 15,000 men to 50,000 against 70,000. The replay shows about 34,000 against 36,000."
+  ],
+  [
+   "disputed",
+   "Two days or three",
+   "The accounts do not agree on how long the battle lasted. The version with three days is shown."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Khwarazm",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Parwan, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Parwan"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Ghorband",
+  "note": "The river of the valley shown here. Its old course is approximate.",
+  "width": 60,
+  "line": [
+   [
+    -93,
+    5649
+   ],
+   [
+    -133,
+    5350
+   ],
+   [
+    -144,
+    5050
+   ],
+   [
+    -130,
+    4749
+   ],
+   [
+    -117,
+    4448
+   ],
+   [
+    -129,
+    4149
+   ],
+   [
+    -157,
+    3850
+   ],
+   [
+    -170,
+    3550
+   ],
+   [
+    -123,
+    3247
+   ],
+   [
+    -57,
+    2944
+   ],
+   [
+    26,
+    2639
+   ],
+   [
+    -2,
+    2340
+   ],
+   [
+    -41,
+    2046
+   ],
+   [
+    -92,
+    1752
+   ],
+   [
+    -106,
+    1457
+   ],
+   [
+    -100,
+    1160
+   ],
+   [
+    -118,
+    865
+   ],
+   [
+    -101,
+    572
+   ],
+   [
+    -43,
+    265
+   ],
+   [
+    44,
+    -37
+   ],
+   [
+    144,
+    -339
+   ],
+   [
+    227,
+    -642
+   ],
+   [
+    243,
+    -953
+   ],
+   [
+    206,
+    -1271
+   ],
+   [
+    154,
+    -1594
+   ],
+   [
+    112,
+    -1876
+   ],
+   [
+    107,
+    -2160
+   ],
+   [
+    109,
+    -2444
+   ],
+   [
+    87,
+    -2728
+   ],
+   [
+    53,
+    -3011
+   ],
+   [
+    36,
+    -3294
+   ],
+   [
+    48,
+    -3578
+   ],
+   [
+    58,
+    -3889
+   ],
+   [
+    51,
+    -4198
+   ],
+   [
+    15,
+    -4506
+   ],
+   [
+    -33,
+    -4812
+   ],
+   [
+    -120,
+    -5081
+   ],
+   [
+    -185,
+    -5356
+   ],
+   [
+    -248,
+    -5632
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for September."
+  },
+  {
+   "at": "16:16",
+   "light": "dusk",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The quarrel came in the evening."
+  },
+  {
+   "at": "16:52",
+   "light": "night"
+  }
+ ],
+ "month": 9
+}

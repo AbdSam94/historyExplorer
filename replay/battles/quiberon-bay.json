@@ -1654,5 +1654,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "09:00",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "A gale from the west blew all day."
+  }
+ ],
+ "month": 11
 }

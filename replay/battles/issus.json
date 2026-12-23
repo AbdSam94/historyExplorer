@@ -114,8 +114,8 @@
    ],
    [
     "Losses",
-    "About 450 killed, 4,000 wounded",
-    "About 20,000; ancient figures are higher"
+    "About 450 killed or missing, 4,500 wounded",
+    "20,000 to 40,000; ancient figures are higher"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 33,900 and 80,000."
@@ -3252,5 +3252,15 @@
     223
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "11:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Clouds and dry ground are assumed for the season."
+  }
+ ],
+ "month": 11
 }

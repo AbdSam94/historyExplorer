@@ -1,0 +1,36 @@
+# dead 5000 6500
+at 53.9900 -0.9130
+bearing 130
+scale 0.8
+exag 1.5
+cover fields
+river 28 -3655,30 -2699,405 -1694,181 -1166,-124 -373,-420 421,-501 1534,-315 2754,-39 River Derwent :: Drawn along today's course.
+where Stamford Bridge, east of York, England :: A river crossing with meadows on the west side and slightly higher ground on the east. :: The exact field is not known. The bridge stood a little upstream of today's.
+city York 53.959 -1.081 Taken by the Norwegians days before
+city Riccall 53.833 -1.060 Where the Norwegian ships lay
+city London 51.507 -0.128 Harold started his march here
+place pass -278 -426 The bridge :: Narrow and made of wood.
+place hill -49 707 The higher ground :: Later called Battle Flats.
+phase 60 09:00 A cloud of dust :: Harald Hardrada, king of Norway, and Tostig, the English king's own brother, wait here for hostages from York. Instead King Harold of England arrives with an army, after a fast march from London. :: attested=The surprise and the hostages. ; disputed=Army sizes. Modern estimates run from 10,500 to 15,000 English and 9,000 to 11,000 Norwegians.
+phase 45 The west bank :: The Norwegians on the near side of the river are cut off. Some are killed, and the rest run for the bridge. :: attested=The fight on the west bank.
+phase 45 One man on the bridge :: A giant Norwegian with an axe holds the narrow bridge alone. In the end someone floats under it and stabs him from below. :: disputed=The story is a later addition to the Anglo-Saxon Chronicle.
+phase 150 The shield wall :: The English pour across. On the higher ground the Norwegians lock their shields, but many have left their mail shirts on the ships. The two lines hack at each other for hours. :: attested=The long fight after the crossing. ; disputed=The missing armour comes from later sagas.
+phase 60 Two leaders fall :: An arrow hits Hardrada in the throat. Tostig fights on and is killed too. The wall breaks open. :: attested=The deaths of Hardrada and Tostig. ; disputed=The arrow, told in the sagas.
+phase 60 Too late from the ships :: Eystein Orre runs 26 km from the ships with fresh men. His attack stops the English for a moment, then he falls as well. :: attested=The late counterattack from the ships.
+phase 60 Twenty-four ships :: About 300 ships came to England. Twenty-four are enough to take the survivors home. Three days later William of Normandy lands in the south. :: attested=The 24 ships and William's landing on 28 September.
+unit e_h a foot 3000 housecarl 251,-2246,0,420,120 King Harold and his housecarls :: The best soldiers in England, with long axes.
+-60,-1225 | !-222,-774 *0.9793 | . | !-77,416 @0-0.4 *0.71 | !-60,612 *0.6479 | !-80,787 *0.6065 | .
+unit e_1 a foot 5200 fyrd -173,-2388,0,520,130 Men of the south and Midlands :: Local men who joined on the march.
+-590,-1135 | !-666,-612 *0.9793 | . | !-659,461 @0-0.5 *0.7514 | !-578,689 *0.6893 | !-603,935 *0.6479 | .
+unit e_2 a foot 4800 fyrd 728,-2166,0,520,130 Men of the north :: Some had lost to Hardrada at Fulford five days earlier.
+522,-1271 | !340,-729 *0.9793 | . | !505,371 @0.1-0.6 *0.7307 | !491,540 *0.6479 | !460,706 *0.5857 | .
+unit n_w b foot 999 viking -244,-899,180,360,60 Men on the west bank :: Resting in the sun with the cattle.
+. | !~-293,-299 *0.4091 | -209,465,180,200,60 | !-76,523 *0.3636 | *0.3273 | !~9,1503 *0.2727 | *0.2
+unit n_x b foot 1 viking -240,-255,180,8,8 The man with the axe :: No source gives his name.
+-278,-404 | . | !*0.0909 @0.7-1 | . | . | . | .
+unit n_h b foot 3000 viking -158,188,180,480,90 Harald Hardrada :: The most famous warrior of his time, once a guard of the Byzantine emperor.
+. | -60,505 | . | !-49,621 *0.5909 | !-22,783 *0.3818 | ~856,1359 @0-1 *0.2727 | ~2235,1662 *0.2182
+unit n_t b foot 2000 fyrd -634,215,180,380,90 Tostig's men :: Exiles, Flemings and Scots.
+. | -579,582 | . | !-589,702 *0.6364 | !-577,904 *0.4091 | ~118,2022 *0.2909 | ~1128,2548 *0.2364
+unit n_o b foot 3000 viking 3350,2063,220,420,100 Eystein Orre :: He was to marry Hardrada's daughter.
+- | - | - | . | 1066,1108,230 | !296,836,260 @0-0.5 *0.5455 | ~2285,1170 *0.3909

@@ -2,7 +2,7 @@
  "id": "talas",
  "title": "Talas, 751",
  "summary": "Tang China's Karluk allies changed sides, and the Tang army collapsed.",
- "date": "July 751",
+ "date": "Summer of 751",
  "level": "outline",
  "locator": {
   "title": "Where it happened",
@@ -118,7 +118,7 @@
    [
     "Losses",
     "Unknown",
-    "Most of the army; figures conflict"
+    "20,000 to 30,000 killed (Chinese sources), up to 50,000 (Arab sources)"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 24,000."
@@ -2353,11 +2353,6 @@
    "guess",
    "Losses of Abbasids and allies",
    "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
-  ],
-  [
-   "guess",
-   "Losses of Tang China",
-   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2538,5 +2533,19 @@
     -991
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  },
+  {
+   "at": "16:15",
+   "light": "dusk"
+  }
+ ],
+ "month": 7
 }

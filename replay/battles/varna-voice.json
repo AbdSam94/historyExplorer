@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.15
+  ],
+  [
+   16.75,
+   6.19
+  ],
+  [
+   23.73,
+   9.96
+  ],
+  [
+   34.5,
+   9.45
+  ],
+  [
+   44.75,
+   11.26
+  ],
+  [
+   56.81,
+   9.81
+  ]
+ ],
+ "lines": [
+  "November, fourteen forty-four. A crusade wants to push the Ottomans out of Europe. It is led by King Władysław, who is twenty. But Sultan Murad has brought a much larger army behind them. At their backs, there is only the sea.",
+  "Light Ottoman riders come down from the plateau, and strike the Christian right. Guns stop them.",
+  "On the right, the bishops chase them too far. Horsemen from Anatolia hit them from the side. The wing flees, towards the marshes, and most of it is lost.",
+  "On the left, the Hungarians beat back every attack. Their general, John Hunyadi, rides to wherever help is needed. He tells the king to wait.",
+  "The king does not wait. With about five hundred Polish knights, he rides straight at the sultan, and almost reaches his tent. Then his horse goes down, among the Janissaries.",
+  "Without him, the army falls apart. Hunyadi escapes, in the dark. The body of the king is never found. Nine years later, Constantinople falls."
+ ]
+}

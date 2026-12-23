@@ -110,7 +110,7 @@
    [
     "Losses",
     "About 1,070 killed, 2,560 wounded",
-    "About 13,000 killed, wounded or captured"
+    "13,000 to 15,000 killed, wounded or captured"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 60,610 and 58,562. Men who drop out include the wounded and captured, not only the dead."
@@ -3613,8 +3613,8 @@
   {
    "name": "Ramillies",
    "kind": "town",
-   "r": 0.0,
-   "f": 60.0,
+   "r": 60.0,
+   "f": 240.0,
    "note": "The village in the middle."
   },
   {
@@ -3837,5 +3837,15 @@
     2121
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "11:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 5
 }

@@ -1,0 +1,2261 @@
+{
+ "id": "isandlwana",
+ "title": "Isandlwana, 1879",
+ "summary": "A Zulu army encircled and overran a British camp.",
+ "date": "22 January 1879",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Isandlwana, KwaZulu-Natal, South Africa",
+  "text": "A lonely rock like a crouching animal, above a wide grass plain.",
+  "note": "The hill, the ridge and the stream bed are where they were. White stones on the field mark the graves.",
+  "at": [
+   -28.356,
+   30.658
+  ],
+  "label": "Isandlwana",
+  "views": [
+   [
+    "Region",
+    -28.356,
+    30.658,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -28.356,
+    30.658,
+    45.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/isandlwana-region.jpg",
+    "x": 0.575408935546875,
+    "y": 0.574371337890625,
+    "w": 0.019439697265625,
+    "h": 0.015777587890625
+   },
+   {
+    "file": "maps/isandlwana-field.jpg",
+    "x": 0.5848813056945801,
+    "y": 0.5819869041442871,
+    "w": 0.0005588531494140625,
+    "h": 0.0004138946533203125
+   }
+  ],
+  "places": [
+   [
+    "Durban",
+    -29.858,
+    31.022,
+    "city",
+    1,
+    "The British port"
+   ],
+   [
+    "Ulundi",
+    -28.335,
+    31.417,
+    "city",
+    1,
+    "King Cetshwayo's capital"
+   ]
+  ]
+ },
+ "terrain": "battles/isandlwana-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 1.2,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 9,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Zulu Kingdom",
+   "short": "Zulu Kingdom",
+   "color": "#1f7a6a",
+   "leaders": [
+    [
+     "Ntshingwayo Khoza",
+     "",
+     ""
+    ],
+    [
+     "Mavumengwana",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Britain and colonial troops",
+   "short": "Britain and colonial troops",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Henry Pulleine",
+     "",
+     ""
+    ],
+    [
+     "Anthony Durnford",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 20,000",
+    "About 1,800"
+   ],
+   [
+    "Losses",
+    "1,000 to 3,000 killed",
+    "About 1,300 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,500 and 1,802. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 3160,
+   "hills": 347
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "08:00",
+   "end": "10:30",
+   "play": 20,
+   "title": "A camp without walls",
+   "text": "On 22 January 1879 a British army has invaded the Zulu kingdom. Lord Chelmsford has gone off with half his men to look for the enemy. About 1,800 men stay in an open camp under the rock.",
+   "sure": [
+    [
+     "attested",
+     "The divided army and the camp without defences."
+    ]
+   ],
+   "camera": {
+    "r": -222,
+    "f": -4327,
+    "dist": 2428,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "11:45",
+   "play": 43,
+   "title": "The valley",
+   "text": "At about eleven, scouts look over the edge of a valley. In it sit some 20,000 Zulu soldiers, silent. The army gets up as one and comes over the ridge.",
+   "sure": [
+    [
+     "attested",
+     "The discovery of the army."
+    ],
+    [
+     "tradition",
+     "That it had planned to fight only the next day."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": -2500,
+    "dist": 2600,
+    "turn": 150,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "11:45",
+   "end": "13:15",
+   "play": 55,
+   "title": "The horns of the buffalo",
+   "text": "They attack in an old formation. The chest goes straight at the camp, and two horns run round the sides. The British stand in a thin line far from the tents and fire fast.",
+   "sure": [
+    [
+     "attested",
+     "The formation and the long firing line."
+    ]
+   ],
+   "camera": {
+    "r": -144,
+    "f": -918,
+    "dist": 1139,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:15",
+   "end": "14:00",
+   "play": 35,
+   "title": "The line breaks",
+   "text": "Durnford's riders hold a stream bed against the left horn until their bullets run low. When they go back, the line is open. The chest rises and charges.",
+   "sure": [
+    [
+     "attested",
+     "Durnford's stand and retreat."
+    ],
+    [
+     "disputed",
+     "Whether the other companies ran out of ammunition."
+    ]
+   ],
+   "camera": {
+    "r": 21,
+    "f": -313,
+    "dist": 974,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "14:45",
+   "play": 34,
+   "title": "In the camp",
+   "text": "The right horn has already come round behind the rock. Men fight back to back among the tents. At this hour the sun goes dark in an eclipse.",
+   "sure": [
+    [
+     "attested",
+     "The way back cut off, the last stands and the eclipse at about half past two."
+    ]
+   ],
+   "camera": {
+    "r": 300,
+    "f": 261,
+    "dist": 1013,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:45",
+   "end": "15:45",
+   "play": 46,
+   "title": "News for London",
+   "text": "Some 1,300 of the soldiers and their African allies are dead. It is the worst defeat of the empire by an African army. The British come back with more men, and by July they burn Ulundi.",
+   "sure": [
+    [
+     "attested",
+     "The losses and the end of the war in July."
+    ]
+   ],
+   "camera": {
+    "r": 3300,
+    "f": 2300,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "z_ch",
+   "side": "a",
+   "kind": "foot",
+   "label": "The chest",
+   "men": 8000,
+   "led": "Ntshingwayo Khoza, Mavumengwana",
+   "about": "Several regiments, led by Ntshingwayo kaMahole.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ],
+    [
+     "13:49",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:34",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -300.0,
+     -4200.0,
+     0.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -300.0,
+     -4200.0,
+     0.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     -300.0,
+     -4200.0,
+     0.0,
+     1200.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -300.0,
+     -2300.0,
+     0.0,
+     1700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -300.0,
+     -2300.0,
+     0.0,
+     1700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     -300.0,
+     -2300.0,
+     0.0,
+     1700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     -150.0,
+     -1150.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.9764,
+     0.25
+    ],
+    [
+     "13:15",
+     -150.0,
+     -1150.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.9212,
+     0.25
+    ],
+    [
+     "13:17",
+     -150.0,
+     -1150.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.9212,
+     0.25
+    ],
+    [
+     "13:51",
+     0.0,
+     -330.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.9009,
+     0.25
+    ],
+    [
+     "14:00",
+     0.0,
+     -330.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.8536,
+     0.25
+    ],
+    [
+     "14:02",
+     0.0,
+     -330.0,
+     0.0,
+     1400.0,
+     150.0,
+     0,
+     0,
+     0.8536,
+     0.25
+    ],
+    [
+     "14:36",
+     200.0,
+     0.0,
+     0.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.8435,
+     0.25
+    ],
+    [
+     "14:45",
+     200.0,
+     0.0,
+     0.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.8198,
+     0.25
+    ],
+    [
+     "15:45",
+     200.0,
+     0.0,
+     0.0,
+     900.0,
+     250.0,
+     0,
+     0,
+     0.8198,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "z_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "The left horn",
+   "men": 5000,
+   "led": "Ntshingwayo Khoza, Mavumengwana",
+   "about": "Young men of the iNgobamakhosi and others.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ],
+    [
+     "13:49",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:34",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -1300.0,
+     -4200.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -1300.0,
+     -4200.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     -1300.0,
+     -4200.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -1700.0,
+     -2300.0,
+     0.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -1700.0,
+     -2300.0,
+     0.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     -1700.0,
+     -2300.0,
+     0.0,
+     800.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     -1950.0,
+     300.0,
+     60.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.9831,
+     0.25
+    ],
+    [
+     "13:15",
+     -1950.0,
+     300.0,
+     60.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.9437,
+     0.25
+    ],
+    [
+     "13:17",
+     -1950.0,
+     300.0,
+     60.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.9437,
+     0.25
+    ],
+    [
+     "13:51",
+     -1100.0,
+     650.0,
+     70.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.9268,
+     0.25
+    ],
+    [
+     "14:00",
+     -1100.0,
+     650.0,
+     70.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.8874,
+     0.25
+    ],
+    [
+     "14:02",
+     -1100.0,
+     650.0,
+     70.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.8874,
+     0.25
+    ],
+    [
+     "14:36",
+     0.0,
+     450.0,
+     80.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.8739,
+     0.25
+    ],
+    [
+     "14:45",
+     0.0,
+     450.0,
+     80.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.8423,
+     0.25
+    ],
+    [
+     "15:45",
+     0.0,
+     450.0,
+     80.0,
+     800.0,
+     130.0,
+     0,
+     0,
+     0.8423,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "z_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "The right horn",
+   "men": 4000,
+   "led": "Ntshingwayo Khoza, Mavumengwana",
+   "about": "They ran round behind the hill.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:34",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     700.0,
+     -4300.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     700.0,
+     -4300.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     700.0,
+     -4300.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     900.0,
+     -2700.0,
+     10.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     900.0,
+     -2700.0,
+     10.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     900.0,
+     -2700.0,
+     10.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     1500.0,
+     -900.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:15",
+     1500.0,
+     -900.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:17",
+     1500.0,
+     -900.0,
+     0.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:51",
+     1350.0,
+     500.0,
+     -30.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     1350.0,
+     500.0,
+     -30.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:02",
+     1350.0,
+     500.0,
+     -30.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:36",
+     750.0,
+     500.0,
+     -90.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     0.9797,
+     0.25
+    ],
+    [
+     "14:45",
+     750.0,
+     500.0,
+     -90.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     0.9324,
+     0.25
+    ],
+    [
+     "15:45",
+     750.0,
+     500.0,
+     -90.0,
+     600.0,
+     180.0,
+     0,
+     0,
+     0.9324,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "z_re",
+   "side": "a",
+   "kind": "foot",
+   "label": "The reserve",
+   "men": 3500,
+   "led": "Ntshingwayo Khoza, Mavumengwana",
+   "about": "The older men. They went on to attack Rorke's Drift.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "08:00",
+     200.0,
+     -4700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     200.0,
+     -4700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     200.0,
+     -4700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     700.0,
+     -3300.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     700.0,
+     -3300.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     700.0,
+     -3300.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     1700.0,
+     -1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:15",
+     1700.0,
+     -1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:17",
+     1700.0,
+     -1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:51",
+     2100.0,
+     -200.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     2100.0,
+     -200.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:02",
+     2100.0,
+     -200.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:36",
+     2400.0,
+     1100.0,
+     30.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     2400.0,
+     1100.0,
+     30.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:48",
+     2400.0,
+     1100.0,
+     30.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:33",
+     3600.0,
+     2700.0,
+     40.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:45",
+     3600.0,
+     2700.0,
+     40.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_24",
+   "side": "b",
+   "kind": "foot",
+   "label": "24th Regiment",
+   "men": 580,
+   "led": "Henry Pulleine, Anthony Durnford",
+   "about": "Five companies and one more, under Henry Pulleine.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ],
+    [
+     "13:49",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:34",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     250.0,
+     -60.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     250.0,
+     -60.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     250.0,
+     -60.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     100.0,
+     -250.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     100.0,
+     -250.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     100.0,
+     -250.0,
+     180.0,
+     350.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     100.0,
+     -560.0,
+     175.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.9866,
+     0.25
+    ],
+    [
+     "13:15",
+     100.0,
+     -560.0,
+     175.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.9554,
+     0.25
+    ],
+    [
+     "13:17",
+     100.0,
+     -560.0,
+     175.0,
+     1200.0,
+     20.0,
+     0,
+     0,
+     0.9554,
+     0.25
+    ],
+    [
+     "13:51",
+     100.0,
+     -250.0,
+     175.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.8617,
+     0.25
+    ],
+    [
+     "14:00",
+     100.0,
+     -250.0,
+     175.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.6431,
+     0.25
+    ],
+    [
+     "14:02",
+     100.0,
+     -250.0,
+     175.0,
+     900.0,
+     30.0,
+     0,
+     0,
+     0.6431,
+     0.25
+    ],
+    [
+     "14:36",
+     400.0,
+     120.0,
+     175.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.4959,
+     0.25
+    ],
+    [
+     "14:45",
+     400.0,
+     120.0,
+     175.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.1524,
+     0.25
+    ],
+    [
+     "15:45",
+     400.0,
+     120.0,
+     175.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.1078,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Natal Native Contingent",
+   "men": 700,
+   "led": "Henry Pulleine, Anthony Durnford",
+   "about": "African soldiers on the British side. Only one man in ten had a gun.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     100.0,
+     100.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     100.0,
+     100.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     100.0,
+     100.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -200.0,
+     -300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -200.0,
+     -300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     -200.0,
+     -300.0,
+     180.0,
+     400.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     -350.0,
+     -480.0,
+     170.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.9732,
+     0.25
+    ],
+    [
+     "13:15",
+     -350.0,
+     -480.0,
+     170.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.9108,
+     0.25
+    ],
+    [
+     "13:17",
+     -350.0,
+     -480.0,
+     170.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.9108,
+     0.25
+    ],
+    [
+     "13:27",
+     -350.0,
+     -480.0,
+     40.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.9108,
+     0.85
+    ],
+    [
+     "13:51",
+     250.0,
+     100.0,
+     40.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.8706,
+     0.85
+    ],
+    [
+     "14:00",
+     250.0,
+     100.0,
+     40.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.6431,
+     0.85
+    ],
+    [
+     "14:02",
+     250.0,
+     100.0,
+     40.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.6431,
+     0.85
+    ],
+    [
+     "14:36",
+     800.0,
+     700.0,
+     45.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.6096,
+     0.85
+    ],
+    [
+     "14:45",
+     800.0,
+     700.0,
+     45.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.42,
+     0.85
+    ],
+    [
+     "15:45",
+     800.0,
+     700.0,
+     45.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     0.3754,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_d",
+   "side": "b",
+   "kind": "horse",
+   "label": "Durnford's riders",
+   "men": 450,
+   "led": "Henry Pulleine, Anthony Durnford",
+   "about": "Mostly African horsemen from Natal, who fought very well.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "boer",
+     0.4
+    ],
+    [
+     "cossack",
+     0.6
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ],
+    [
+     "14:34",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     900.0,
+     1000.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:15",
+     900.0,
+     1000.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:22",
+     400.0,
+     300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     400.0,
+     300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     400.0,
+     300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -1500.0,
+     -300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -1500.0,
+     -300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     -1500.0,
+     -300.0,
+     -60.0,
+     120.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     -1300.0,
+     600.0,
+     -90.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "13:15",
+     -1300.0,
+     600.0,
+     -90.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.9286,
+     0.25
+    ],
+    [
+     "13:17",
+     -1300.0,
+     600.0,
+     -90.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.9286,
+     0.25
+    ],
+    [
+     "13:28",
+     -1300.0,
+     600.0,
+     80.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.9286,
+     0.85
+    ],
+    [
+     "13:51",
+     0.0,
+     350.0,
+     80.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.8992,
+     0.85
+    ],
+    [
+     "14:00",
+     0.0,
+     350.0,
+     80.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.7323,
+     0.85
+    ],
+    [
+     "14:02",
+     0.0,
+     350.0,
+     80.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.7323,
+     0.85
+    ],
+    [
+     "14:36",
+     900.0,
+     900.0,
+     50.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.6654,
+     0.85
+    ],
+    [
+     "14:45",
+     900.0,
+     900.0,
+     50.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.5093,
+     0.85
+    ],
+    [
+     "15:45",
+     900.0,
+     900.0,
+     50.0,
+     400.0,
+     40.0,
+     0,
+     0,
+     0.3754,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_m",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men of the camp",
+   "men": 70,
+   "led": "Henry Pulleine, Anthony Durnford",
+   "about": "Cooks, clerks, drivers and medical staff.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:02",
+     "14:44",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:15",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:45",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.197,
+     0.25
+    ],
+    [
+     "15:45",
+     200.0,
+     60.0,
+     180.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1078,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_g",
+   "side": "b",
+   "kind": "gun",
+   "label": "Two guns",
+   "men": 2,
+   "led": "Henry Pulleine, Anthony Durnford",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:53",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     150.0,
+     -80.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     150.0,
+     -80.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     150.0,
+     -80.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -100.0,
+     -350.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:45",
+     -100.0,
+     -350.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:50",
+     -100.0,
+     -350.0,
+     180.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:57",
+     -50.0,
+     -560.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:15",
+     -50.0,
+     -560.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:17",
+     -50.0,
+     -560.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:51",
+     200.0,
+     100.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     200.0,
+     100.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:02",
+     200.0,
+     100.0,
+     175.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:04",
+     200.0,
+     100.0,
+     40.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "14:36",
+     900.0,
+     900.0,
+     40.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     0.8795,
+     0.85
+    ],
+    [
+     "14:45",
+     900.0,
+     900.0,
+     40.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     0.197,
+     0.85
+    ],
+    [
+     "15:45",
+     900.0,
+     900.0,
+     40.0,
+     40.0,
+     10.0,
+     0,
+     0,
+     0.1078,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Isandlwana",
+   "kind": "hill",
+   "r": 571.0,
+   "f": 0.0,
+   "note": ""
+  },
+  {
+   "name": "Conical Hill",
+   "kind": "hill",
+   "r": -1633.0,
+   "f": 0.0,
+   "note": ""
+  },
+  {
+   "name": "Nyoni ridge",
+   "kind": "hill",
+   "r": -327.0,
+   "f": -2223.0,
+   "note": "The heights that hid the Zulu army."
+  },
+  {
+   "name": "British camp",
+   "kind": "camp",
+   "r": 260.0,
+   "f": 30.0,
+   "note": "Rows of tents, without a wall or a ditch.",
+   "open": true
+  },
+  {
+   "name": "The saddle",
+   "kind": "pass",
+   "r": 653.0,
+   "f": 556.0,
+   "note": "The road back to Natal."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "The bullets",
+   "An old story says the quartermasters would not open the boxes. Finds on the field show that the main line had cartridges. Durnford's men, far from the camp, did run short."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Isandlwana, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Isandlwana"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "14:00",
+   "light": "dusk",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "A partial eclipse of the sun at about half past two."
+  },
+  {
+   "at": "14:40",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 1
+}

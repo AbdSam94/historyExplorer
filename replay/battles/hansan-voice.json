@@ -1,0 +1,32 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   14.66
+  ],
+  [
+   16.26,
+   7.55
+  ],
+  [
+   24.61,
+   10.97
+  ],
+  [
+   36.37,
+   7.59
+  ],
+  [
+   44.77,
+   9.62
+  ]
+ ],
+ "lines": [
+  "Summer, fifteen ninety-two. Seventy-three Japanese ships lie in a narrow strait. The Korean admiral, Yi Sun-sin, knows that the water there is too tight for his heavy ships. So he sends a few of them forward, to be chased.",
+  "The Korean ships turn, and row away. The Japanese come after them, out of the strait, and into the open bay.",
+  "Then Yi's fleet turns round, and spreads out in a half circle, like a crane that opens its wings. Heavy ships, and turtle ships with covered decks, stand in the middle.",
+  "The Japanese want to come close, and climb aboard. The Korean cannon keep them away, and break them up, one by one.",
+  "Fourteen Japanese ships, which had stayed back, escape. Their commander, Wakizaka, gets away too. Two days later, Yi smashes another fleet."
+ ]
+}

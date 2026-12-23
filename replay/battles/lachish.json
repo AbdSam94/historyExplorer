@@ -1,0 +1,2408 @@
+{
+ "id": "lachish",
+ "title": "Siege of Lachish, 701 BC",
+ "summary": "The Assyrians built a ramp up to the city wall and pushed battering rams to the top.",
+ "date": "701 BC",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Tel Lachish, in the hills south-west of Jerusalem",
+  "text": "A steep hill with a walled city on top. Only on the south-west side does a low saddle join it to the next hill.",
+  "note": "The hill, the walls, the gate and the remains of the ramp are known. The lines are an estimate.",
+  "at": [
+   31.565,
+   34.849
+  ],
+  "label": "Siege of Lachish",
+  "views": [
+   [
+    "Region",
+    31.565,
+    34.849,
+    2.4
+   ],
+   [
+    "Battlefield",
+    31.565,
+    34.849,
+    110.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/lachish-region.jpg",
+    "x": 0.587066650390625,
+    "y": 0.39923095703125,
+    "w": 0.019439697265625,
+    "h": 0.01629638671875
+   },
+   {
+    "file": "maps/lachish-field.jpg",
+    "x": 0.5966823101043701,
+    "y": 0.4074256420135498,
+    "w": 0.00024056434631347656,
+    "h": 0.0001780986785888672
+   }
+  ],
+  "places": [
+   [
+    "Jerusalem",
+    31.778,
+    35.235,
+    "city",
+    1,
+    "Capital of Judah and the king's real goal"
+   ],
+   [
+    "Ekron",
+    31.779,
+    34.85,
+    "city",
+    1,
+    "A rebel city that had just been taken"
+   ],
+   [
+    "Ashkelon",
+    31.669,
+    34.571,
+    "city",
+    1,
+    "City on the coast that had joined the revolt"
+   ]
+  ]
+ },
+ "terrain": "battles/lachish-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 0.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 3,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Assyria",
+   "short": "Assyria",
+   "color": "#7d3f9a",
+   "leaders": [
+    [
+     "Sennacherib",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Judah",
+   "short": "Judah",
+   "color": "#d08a1e",
+   "leaders": [
+    [
+     "Not recorded",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Unknown",
+    "Unknown"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Heavy; the people were led away"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 6,904 and 3,700."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 1268,
+   "hills": 118
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 20,
+   "title": "701 BC: the army reaches Lachish",
+   "text": "King Hezekiah of Judah and his neighbours have stopped paying tribute to Assyria. King Sennacherib comes with his army to punish them. On his way to Jerusalem he stops at Lachish, the second city of the land.",
+   "sure": [
+    [
+     "attested",
+     "The unpaid tribute and the campaign against Judah."
+    ],
+    [
+     "approximate",
+     "The place of the camp."
+    ]
+   ],
+   "camera": {
+    "r": -71,
+    "f": -520,
+    "dist": 1685,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "10:00",
+   "play": 21,
+   "title": "Three million stones",
+   "text": "The hill is too steep on the north side. On the south-west, long lines of workers pass stones from hand to hand and pile up a ramp against the hill. Researchers count about three million stones and think that 25 days were enough.",
+   "sure": [
+    [
+     "attested",
+     "The ramp, which can still be seen."
+    ],
+    [
+     "approximate",
+     "The working time, a modern calculation."
+    ],
+    [
+     "guess",
+     "The workers were probably prisoners."
+    ]
+   ],
+   "camera": {
+    "r": -140,
+    "f": -540,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "11:30",
+   "play": 16,
+   "title": "Arrows and torches",
+   "text": "Archers and slingers shoot at the top of the wall from behind large wicker shields. The defenders throw stones and burning torches down on them.",
+   "sure": [
+    [
+     "attested",
+     "The arrows, slings, stones and torches, shown on the king's own stone pictures."
+    ]
+   ],
+   "camera": {
+    "r": -6,
+    "f": -422,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:30",
+   "play": 15,
+   "title": "The rams go up",
+   "text": "Heavy rams on wheels are pushed up the ramp. The defenders throw torches at them, but blow by blow the wall gives way.",
+   "sure": [
+    [
+     "attested",
+     "The rams on the ramp."
+    ],
+    [
+     "approximate",
+     "How many there were, and how the ram was hung."
+    ]
+   ],
+   "camera": {
+    "r": -48,
+    "f": -425,
+    "dist": 646,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "14:30",
+   "play": 17,
+   "title": "Into the city",
+   "text": "The Assyrians climb through the breach and the city burns. Some people try to escape on the other side of the hill.",
+   "sure": [
+    [
+     "attested",
+     "The fall of the city and the attempt to flee."
+    ]
+   ],
+   "camera": {
+    "r": -43,
+    "f": -64,
+    "dist": 600,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:00",
+   "play": 38,
+   "title": "The road into exile",
+   "text": "Families are led past the king with their animals and what they can carry. Leaders of the city are killed. Jerusalem is never taken, and Sennacherib covers a palace room in Nineveh with pictures of Lachish instead.",
+   "sure": [
+    [
+     "attested",
+     "The pictures of the prisoners, now in the British Museum, and that Jerusalem was not taken."
+    ]
+   ],
+   "camera": {
+    "r": -331,
+    "f": -401,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "a_k",
+   "side": "a",
+   "kind": "foot",
+   "label": "Sennacherib",
+   "men": 700,
+   "led": "Sennacherib",
+   "about": "King of Assyria. The stone pictures show him on a high throne, watching.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "assyrian",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -620.0,
+     -1080.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -620.0,
+     -1080.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -600.0,
+     -760.0,
+     30.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Storm troops",
+   "men": 2200,
+   "led": "Sennacherib",
+   "about": "Spearmen with tall shields and pointed helmets.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "assyrian",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -380.0,
+     -1500.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -380.0,
+     -1500.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -420.0,
+     -820.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -420.0,
+     -820.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -420.0,
+     -820.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -420.0,
+     -820.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -330.0,
+     -700.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -330.0,
+     -700.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:36",
+     -330.0,
+     -700.0,
+     20.0,
+     500.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     -150.0,
+     -470.0,
+     20.0,
+     260.0,
+     120.0,
+     0,
+     0,
+     0.979,
+     0.25
+    ],
+    [
+     "13:30",
+     -150.0,
+     -470.0,
+     20.0,
+     260.0,
+     120.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "13:33",
+     -150.0,
+     -470.0,
+     20.0,
+     260.0,
+     120.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "14:18",
+     -60.0,
+     -150.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.921,
+     0.25
+    ],
+    [
+     "14:30",
+     -60.0,
+     -150.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "14:34",
+     -60.0,
+     -150.0,
+     20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "15:08",
+     -60.0,
+     -150.0,
+     200.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "15:42",
+     -300.0,
+     -680.0,
+     200.0,
+     400.0,
+     100.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ],
+    [
+     "16:00",
+     -300.0,
+     -680.0,
+     200.0,
+     400.0,
+     100.0,
+     0,
+     0,
+     0.9,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_b",
+   "side": "a",
+   "kind": "light",
+   "label": "Archers",
+   "men": 1600,
+   "led": "Sennacherib",
+   "about": "They worked in pairs, one man with the bow and one with a shield.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "assyrian-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:08",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     60.0,
+     -1600.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:04",
+     60.0,
+     -1600.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:12",
+     20.0,
+     -850.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:30",
+     20.0,
+     -850.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:00",
+     20.0,
+     -850.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:04",
+     20.0,
+     -850.0,
+     0.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:12",
+     -60.0,
+     -600.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "11:30",
+     -60.0,
+     -600.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "11:36",
+     -60.0,
+     -600.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "13:06",
+     -70.0,
+     -560.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.977,
+     0.25
+    ],
+    [
+     "13:30",
+     -70.0,
+     -560.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "14:30",
+     -70.0,
+     -560.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.97,
+     0.4
+    ],
+    [
+     "16:00",
+     -70.0,
+     -560.0,
+     10.0,
+     520.0,
+     70.0,
+     0,
+     0,
+     0.97,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "a_l",
+   "side": "a",
+   "kind": "light",
+   "label": "Slingers",
+   "men": 700,
+   "led": "Sennacherib",
+   "about": "They stood behind the archers and threw stones over their heads.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "assyrian-sling",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:08",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     420.0,
+     -1500.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "06:04",
+     420.0,
+     -1500.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:12",
+     330.0,
+     -880.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:30",
+     330.0,
+     -880.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:00",
+     330.0,
+     -880.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:04",
+     330.0,
+     -880.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:12",
+     260.0,
+     -640.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     0.997,
+     0.25
+    ],
+    [
+     "11:30",
+     260.0,
+     -640.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     0.99,
+     0.25
+    ],
+    [
+     "13:30",
+     260.0,
+     -640.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "14:30",
+     260.0,
+     -640.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     0.98,
+     0.4
+    ],
+    [
+     "16:00",
+     260.0,
+     -640.0,
+     340.0,
+     340.0,
+     50.0,
+     0,
+     0,
+     0.98,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "a_w",
+   "side": "a",
+   "kind": "foot",
+   "label": "Ramp builders",
+   "men": 1200,
+   "led": "Sennacherib",
+   "about": "Four chains of men, perhaps prisoners from other towns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:24",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -420.0,
+     -1250.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -420.0,
+     -1250.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -260.0,
+     -820.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -260.0,
+     -820.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:38",
+     -260.0,
+     -820.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -140.0,
+     -540.0,
+     20.0,
+     120.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:00",
+     -140.0,
+     -540.0,
+     20.0,
+     120.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:04",
+     -140.0,
+     -540.0,
+     20.0,
+     120.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "11:12",
+     -560.0,
+     -1020.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -560.0,
+     -1020.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     -560.0,
+     -1020.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -560.0,
+     -1020.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -560.0,
+     -1020.0,
+     20.0,
+     300.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_r",
+   "side": "a",
+   "kind": "gun",
+   "label": "Rams",
+   "men": 4,
+   "led": "Sennacherib",
+   "about": "Wooden towers on wheels, covered with hides. Each had a long beam with an iron point.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-tower",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:38",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -300.0,
+     -1500.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -300.0,
+     -1500.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -300.0,
+     -900.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -300.0,
+     -900.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -300.0,
+     -900.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -300.0,
+     -900.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -200.0,
+     -640.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -200.0,
+     -640.0,
+     20.0,
+     200.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     -130.0,
+     -370.0,
+     20.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:30",
+     -130.0,
+     -370.0,
+     20.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:30",
+     -130.0,
+     -370.0,
+     20.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -130.0,
+     -370.0,
+     20.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Riders",
+   "men": 500,
+   "led": "Sennacherib",
+   "about": "They watched the other sides of the hill.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "assyrian-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     700.0,
+     -1400.0,
+     340.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     700.0,
+     -1400.0,
+     340.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     760.0,
+     -320.0,
+     300.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     760.0,
+     -320.0,
+     300.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:38",
+     760.0,
+     -320.0,
+     300.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     640.0,
+     480.0,
+     230.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     640.0,
+     480.0,
+     230.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     640.0,
+     480.0,
+     230.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     640.0,
+     480.0,
+     230.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:33",
+     640.0,
+     480.0,
+     230.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:18",
+     420.0,
+     640.0,
+     200.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:30",
+     420.0,
+     640.0,
+     200.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:34",
+     420.0,
+     640.0,
+     200.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:42",
+     500.0,
+     300.0,
+     250.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     500.0,
+     300.0,
+     250.0,
+     320.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the wall",
+   "men": 500,
+   "led": "Not recorded",
+   "about": "Local men with spears and stones. The name of their commander is not known.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "judean",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.93,
+     0.25
+    ],
+    [
+     "13:30",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "13:33",
+     -120.0,
+     -250.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.7,
+     0.25
+    ],
+    [
+     "14:18",
+     -40.0,
+     -60.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.61,
+     0.25
+    ],
+    [
+     "14:30",
+     -40.0,
+     -60.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.4,
+     0.25
+    ],
+    [
+     "14:34",
+     -40.0,
+     -60.0,
+     200.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.4,
+     0.25
+    ],
+    [
+     "15:42",
+     -420.0,
+     -470.0,
+     230.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.397,
+     0.05
+    ],
+    [
+     "16:00",
+     -420.0,
+     -470.0,
+     230.0,
+     280.0,
+     40.0,
+     0,
+     0,
+     0.38,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_a",
+   "side": "b",
+   "kind": "light",
+   "label": "Archers of Judah",
+   "men": 400,
+   "led": "Not recorded",
+   "about": "They shot from the towers and from the top of the wall.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "judean-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:30",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:00",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:30",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.92,
+     0.25
+    ],
+    [
+     "13:30",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "13:33",
+     80.0,
+     -230.0,
+     170.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.75,
+     0.25
+    ],
+    [
+     "14:18",
+     60.0,
+     60.0,
+     200.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.66,
+     0.25
+    ],
+    [
+     "14:30",
+     60.0,
+     60.0,
+     200.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "14:34",
+     60.0,
+     60.0,
+     200.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.45,
+     0.25
+    ],
+    [
+     "15:42",
+     -330.0,
+     -560.0,
+     230.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.4455,
+     0.4
+    ],
+    [
+     "16:00",
+     -330.0,
+     -560.0,
+     230.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     0.42,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "b_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Gate guard",
+   "men": 300,
+   "led": "Not recorded",
+   "about": "The gate stood next to the ramp.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "judean",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:04",
+     "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:00",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "13:30",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "13:33",
+     -240.0,
+     -120.0,
+     240.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.85,
+     0.25
+    ],
+    [
+     "14:18",
+     -120.0,
+     20.0,
+     220.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.745,
+     0.25
+    ],
+    [
+     "14:30",
+     -120.0,
+     20.0,
+     220.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "14:34",
+     -120.0,
+     20.0,
+     220.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.5,
+     0.25
+    ],
+    [
+     "15:42",
+     -500.0,
+     -400.0,
+     230.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.497,
+     0.05
+    ],
+    [
+     "16:00",
+     -500.0,
+     -400.0,
+     230.0,
+     150.0,
+     40.0,
+     0,
+     0,
+     0.48,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_p",
+   "side": "b",
+   "kind": "light",
+   "label": "People of Lachish",
+   "men": 2500,
+   "led": "Not recorded",
+   "about": "Families of the city and of the villages around it.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:30",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "10:00",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "11:30",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:30",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "13:42",
+     40.0,
+     100.0,
+     200.0,
+     320.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "14:06",
+     40.0,
+     100.0,
+     20.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:30",
+     130.0,
+     420.0,
+     20.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.9,
+     0.85
+    ],
+    [
+     "14:34",
+     130.0,
+     420.0,
+     20.0,
+     260.0,
+     200.0,
+     0,
+     0,
+     0.9,
+     0.85
+    ],
+    [
+     "14:53",
+     130.0,
+     420.0,
+     250.0,
+     120.0,
+     420.0,
+     0,
+     0,
+     0.9,
+     0.4
+    ],
+    [
+     "15:42",
+     -620.0,
+     -560.0,
+     250.0,
+     120.0,
+     420.0,
+     0,
+     0,
+     0.897,
+     0.4
+    ],
+    [
+     "16:00",
+     -620.0,
+     -560.0,
+     250.0,
+     120.0,
+     420.0,
+     0,
+     0,
+     0.88,
+     0.4
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "City walls of Lachish",
+   "kind": "wall",
+   "height": 6,
+   "line": [
+    [
+     -330.0,
+     40.0
+    ],
+    [
+     -300.0,
+     230.0
+    ],
+    [
+     -190.0,
+     330.0
+    ],
+    [
+     0.0,
+     340.0
+    ],
+    [
+     160.0,
+     270.0
+    ],
+    [
+     230.0,
+     100.0
+    ],
+    [
+     230.0,
+     -120.0
+    ],
+    [
+     110.0,
+     -300.0
+    ],
+    [
+     -80.0,
+     -340.0
+    ],
+    [
+     -240.0,
+     -230.0
+    ],
+    [
+     -330.0,
+     40.0
+    ]
+   ],
+   "r": -330.0,
+   "f": 40.0,
+   "note": "Two rings of wall ran round the hill. The replay shows the upper one."
+  },
+  {
+   "name": "Lachish",
+   "kind": "town",
+   "r": 0.0,
+   "f": 30.0,
+   "note": "The second city of Judah, with a large palace in the middle.",
+   "size": 420,
+   "style": "ancient",
+   "landmark": "hall"
+  },
+  {
+   "name": "The ramp",
+   "kind": "hill",
+   "r": -130.0,
+   "f": -400.0,
+   "note": "Stones piled up at the south-west corner. Its remains are still there."
+  },
+  {
+   "name": "Assyrian camp",
+   "kind": "camp",
+   "r": -620.0,
+   "f": -880.0,
+   "note": "On the hill facing the gate. The king sat here on his throne."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How many fought",
+   "No text gives an army size. The replay shows about 7,000 Assyrians and 3,700 people of Lachish, so that the siege can be seen."
+  ],
+  [
+   "disputed",
+   "What happened afterwards at Jerusalem",
+   "The Bible says that an angel struck the Assyrian camp. The king's own text says that he shut Hezekiah in \"like a bird in a cage\" and took a great tribute."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Assyria",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Judah",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Lachish, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Lachish"
+  ],
+  [
+   "Siege ramps and breached walls, Hebrew University of Jerusalem",
+   "The ramp, the number of stones, the working time and the rams",
+   "https://en.huji.ac.il/news/siege-ramps-and-breached-walls-ancient-warfare-and-assyrian-conquest-lachish"
+  ],
+  [
+   "Sennacherib's siege of Lachish, Biblical Archaeology Society",
+   "The camp, the attack and the stone pictures",
+   "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-places/sennacheribs-siege-of-lachish/"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear, dry weather is assumed."
+  },
+  {
+   "at": "13:30",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Smoke over the burning city."
+  },
+  {
+   "at": "14:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ]
+}

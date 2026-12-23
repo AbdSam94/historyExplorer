@@ -2386,5 +2386,27 @@
     5396
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "07:30",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  },
+  {
+   "at": "12:00",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "A heavy monsoon storm fell at midday."
+  },
+  {
+   "at": "13:30",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "assumed"
+  }
+ ],
+ "month": 6
 }

@@ -2376,5 +2376,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "12:30",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey November weather is assumed."
+  }
+ ],
+ "month": 11
 }

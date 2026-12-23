@@ -1,0 +1,2331 @@
+{
+ "id": "gate-pa",
+ "title": "Gate Pā (Pukehinahina), 1864",
+ "summary": "About 230 defenders sat out a day of heavy shelling in covered trenches and then threw back the storming party.",
+ "date": "29 April 1864",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Pukehinahina, a low ridge south of Tauranga",
+  "text": "A narrow ridge with swamps on both sides. The settlers called it the Gate, because a fence with a gate crossed it.",
+  "note": "A church stands on the place today. The swamps are gone.",
+  "at": [
+   -37.7185,
+   176.1375
+  ],
+  "label": "Gate Pā (Pukehinahina)",
+  "views": [
+   [
+    "Region",
+    -37.7185,
+    176.1375,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -37.7185,
+    176.1375,
+    137.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/gate-pa-region.jpg",
+    "x": 0.979522705078125,
+    "y": 0.6046142578125,
+    "w": 0.019439697265625,
+    "h": 0.017547607421875
+   },
+   {
+    "file": "maps/gate-pa-field.jpg",
+    "x": 0.9891669750213623,
+    "y": 0.6132040023803711,
+    "w": 0.0002071857452392578,
+    "h": 0.00015354156494140625
+   }
+  ],
+  "places": [
+   [
+    "Tauranga",
+    -37.687,
+    176.167,
+    "city",
+    1,
+    "The British camp was near the mission here"
+   ],
+   [
+    "Auckland",
+    -36.848,
+    174.763,
+    "city",
+    1,
+    "The British troops came from here by ship"
+   ]
+  ]
+ },
+ "terrain": "battles/gate-pa-terrain.json",
+ "exaggeration": 2.0,
+ "scale": 0.4,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.4 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Ngāi Te Rangi and allies",
+   "short": "Ngāi Te Rangi and allies",
+   "color": "#1f7a4d",
+   "leaders": [
+    [
+     "Rāwiri Puhirake",
+     "",
+     ""
+    ],
+    [
+     "Pene Taka Tuaia",
+     "",
+     ""
+    ],
+    [
+     "Hēni Te Kiri Karamū",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Britain",
+   "short": "Britain",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Duncan Cameron",
+     "",
+     ""
+    ],
+    [
+     "H. G. Booth",
+     "",
+     ""
+    ],
+    [
+     "H. H. Greer",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 230",
+    "About 1,700"
+   ],
+   [
+    "Losses",
+    "At least 25 to 30 killed",
+    "31 to 35 killed, 75 to 80 wounded"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 230 and 1,735. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 1801,
+   "hills": 56
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "04:00",
+   "end": "07:00",
+   "play": 54,
+   "title": "Round the back in the dark",
+   "text": "The warriors of Ngāi Te Rangi have built a small fortress on the ridge and dared the British to come. In a dark and rainy night 700 men of the 68th Regiment wade through the swamp and close the way out behind it.",
+   "sure": [
+    [
+     "attested",
+     "The night march of the 68th and the rain."
+    ]
+   ],
+   "camera": {
+    "r": 14,
+    "f": -770,
+    "dist": 2397,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:00",
+   "end": "12:00",
+   "play": 18,
+   "title": "The heaviest guns of the war",
+   "text": "From early morning cannon, howitzers and mortars fire at the ridge. One of them is a giant 110-pounder. The defenders sit in bunkers under the earth and keep quiet.",
+   "sure": [
+    [
+     "attested",
+     "The guns and the shelters."
+    ]
+   ],
+   "camera": {
+    "r": 40,
+    "f": -1200,
+    "dist": 1000,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "16:00",
+   "play": 55,
+   "title": "A gap in the bank",
+   "text": "At noon a gun is dragged to high ground in the west and fires into the small redoubt. By the afternoon part of the front bank is broken down. It rains all day.",
+   "sure": [
+    [
+     "attested",
+     "The gun that was moved, the gap and the rain."
+    ]
+   ],
+   "camera": {
+    "r": 200,
+    "f": -150,
+    "dist": 800,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "16:15",
+   "play": 15,
+   "title": "Four men side by side",
+   "text": "At four o'clock 300 men storm forward, sailors and soldiers of the 43rd Regiment. They get in with little trouble.",
+   "sure": [
+    [
+     "attested",
+     "The attack at four with 300 men, and the easy way in."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -120,
+    "dist": 560,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "16:15",
+   "end": "16:35",
+   "play": 20,
+   "title": "The trap",
+   "text": "Suddenly shots come from under their feet. The defenders fire from hidden trenches a few steps away. Many officers fall. The storming party runs back and carries the reserve with it.",
+   "sure": [
+    [
+     "attested",
+     "The fire from the hidden trenches and the panic."
+    ],
+    [
+     "disputed",
+     "Why the British ran. Some say it was a planned trap, others that they took their own 68th Regiment behind the fort for new Māori fighters."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": -200,
+    "dist": 600,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:35",
+   "end": "19:40",
+   "play": 51,
+   "title": "Water for the wounded",
+   "text": "In the night the defenders slip away between the British posts. Before that, wounded British soldiers inside the redoubt are given water. Hēni Te Kiri Karamū is remembered for it. In June the British win at Te Ranga.",
+   "sure": [
+    [
+     "attested",
+     "The escape and the water for the wounded."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": 600,
+    "dist": 900,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Rāwiri Puhirake",
+   "men": 130,
+   "led": "Rāwiri Puhirake, Pene Taka Tuaia, Hēni Te Kiri Karamū",
+   "about": "War leader of Ngāi Te Rangi. Two months later he was killed at Te Ranga.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "maori",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:00",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     0.0,
+     20.0,
+     180.0,
+     180.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     20.0,
+     180.0,
+     180.0,
+     24.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     20.0,
+     180.0,
+     180.0,
+     24.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     20.0,
+     180.0,
+     180.0,
+     24.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ],
+    [
+     "16:01",
+     0.0,
+     20.0,
+     180.0,
+     180.0,
+     24.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ],
+    [
+     "16:12",
+     0.0,
+     34.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.957,
+     0.25
+    ],
+    [
+     "16:15",
+     0.0,
+     34.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "16:16",
+     0.0,
+     34.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "16:31",
+     0.0,
+     14.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.917,
+     0.25
+    ],
+    [
+     "16:35",
+     0.0,
+     14.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.84,
+     0.25
+    ],
+    [
+     "17:58",
+     0.0,
+     14.0,
+     180.0,
+     170.0,
+     16.0,
+     0,
+     0,
+     0.84,
+     0.25
+    ],
+    [
+     "18:13",
+     0.0,
+     14.0,
+     20.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     0.84,
+     0.85
+    ],
+    [
+     "19:22",
+     -260.0,
+     1100.0,
+     20.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     0.84,
+     0.85
+    ],
+    [
+     "19:40",
+     -260.0,
+     1100.0,
+     20.0,
+     160.0,
+     60.0,
+     0,
+     0,
+     0.84,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_t",
+   "side": "a",
+   "kind": "foot",
+   "label": "Pene Taka Tuaia",
+   "men": 70,
+   "led": "Rāwiri Puhirake, Pene Taka Tuaia, Hēni Te Kiri Karamū",
+   "about": "He is said to have planned the trenches and the shelters.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "maori-taiaha",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:00",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "16:00",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ],
+    [
+     "16:15",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "16:16",
+     20.0,
+     34.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.95,
+     0.25
+    ],
+    [
+     "16:31",
+     20.0,
+     8.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.905,
+     0.25
+    ],
+    [
+     "16:35",
+     20.0,
+     8.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "17:58",
+     20.0,
+     8.0,
+     180.0,
+     160.0,
+     16.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "18:12",
+     20.0,
+     8.0,
+     340.0,
+     140.0,
+     50.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ],
+    [
+     "19:22",
+     200.0,
+     1150.0,
+     340.0,
+     140.0,
+     50.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ],
+    [
+     "19:40",
+     200.0,
+     1150.0,
+     340.0,
+     140.0,
+     50.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "m_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Hēni Te Kiri Karamū",
+   "men": 30,
+   "led": "Rāwiri Puhirake, Pene Taka Tuaia, Hēni Te Kiri Karamū",
+   "about": "She fought in the small redoubt with the Koheriki.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "maori",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:00",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     0.93,
+     0.05
+    ],
+    [
+     "16:15",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:35",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "17:58",
+     185.0,
+     26.0,
+     180.0,
+     50.0,
+     18.0,
+     0,
+     0,
+     0.8,
+     0.25
+    ],
+    [
+     "18:04",
+     185.0,
+     26.0,
+     340.0,
+     50.0,
+     30.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ],
+    [
+     "19:22",
+     520.0,
+     1100.0,
+     340.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ],
+    [
+     "19:40",
+     520.0,
+     1100.0,
+     340.0,
+     60.0,
+     30.0,
+     0,
+     0,
+     0.8,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "b_a",
+   "side": "b",
+   "kind": "gun",
+   "label": "Armstrong guns",
+   "men": 3,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "One 110-pounder and two 40-pounders.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:14",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:11",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:15",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:35",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:40",
+     60.0,
+     -1900.0,
+     0.0,
+     200.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_h",
+   "side": "b",
+   "kind": "gun",
+   "label": "Howitzers and mortars",
+   "men": 10,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "Two howitzers and eight mortars. They threw shells high into the air.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "howitzer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:14",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:11",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:15",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:35",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:40",
+     -180.0,
+     -1100.0,
+     0.0,
+     260.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_f",
+   "side": "b",
+   "kind": "gun",
+   "label": "Six-pounders",
+   "men": 2,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "One of them was moved to the western height at noon.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:14",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "15:59",
+     "front"
+    ],
+    [
+     "16:00",
+     "16:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     250.0,
+     -1000.0,
+     0.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     250.0,
+     -1000.0,
+     0.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     250.0,
+     -1000.0,
+     0.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:12",
+     560.0,
+     -420.0,
+     325.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     560.0,
+     -420.0,
+     325.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:15",
+     560.0,
+     -420.0,
+     325.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:35",
+     560.0,
+     -420.0,
+     325.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:40",
+     560.0,
+     -420.0,
+     325.0,
+     90.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_1",
+   "side": "b",
+   "kind": "foot",
+   "label": "43rd Regiment",
+   "men": 150,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "Under Lieutenant Colonel Booth, who was mortally wounded.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1864",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:11",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:30",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     -60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:48",
+     -60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -40.0,
+     -420.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:01",
+     -40.0,
+     -420.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:12",
+     -30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "16:15",
+     -30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:16",
+     -30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:20",
+     -30.0,
+     -20.0,
+     180.0,
+     60.0,
+     90.0,
+     0,
+     0,
+     0.9,
+     0.85
+    ],
+    [
+     "16:31",
+     -60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.825,
+     0.85
+    ],
+    [
+     "16:35",
+     -60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "16:44",
+     -60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "17:11",
+     -60.0,
+     -620.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "19:03",
+     -100.0,
+     -1400.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "19:40",
+     -100.0,
+     -1400.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Naval Brigade",
+   "men": 150,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "Sailors and marines under Commander Hay, who was killed.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "naval-brigade",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:11",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:30",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:48",
+     60.0,
+     -1500.0,
+     0.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     30.0,
+     -420.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:01",
+     30.0,
+     -420.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:12",
+     30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.97,
+     0.25
+    ],
+    [
+     "16:15",
+     30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:16",
+     30.0,
+     -20.0,
+     0.0,
+     60.0,
+     60.0,
+     0,
+     0,
+     0.9,
+     0.25
+    ],
+    [
+     "16:20",
+     30.0,
+     -20.0,
+     180.0,
+     60.0,
+     90.0,
+     0,
+     0,
+     0.9,
+     0.85
+    ],
+    [
+     "16:31",
+     60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.825,
+     0.85
+    ],
+    [
+     "16:35",
+     60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "16:44",
+     60.0,
+     -620.0,
+     180.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.85
+    ],
+    [
+     "17:11",
+     60.0,
+     -620.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "19:03",
+     80.0,
+     -1400.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ],
+    [
+     "19:40",
+     80.0,
+     -1400.0,
+     0.0,
+     120.0,
+     90.0,
+     0,
+     0,
+     0.65,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Reserve",
+   "men": 300,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "They were pulled along when the others ran.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1864",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:30",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     0.0,
+     -1700.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     -1700.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     0.0,
+     -1700.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:48",
+     0.0,
+     -1700.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     -620.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:01",
+     0.0,
+     -620.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:12",
+     0.0,
+     -300.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:15",
+     0.0,
+     -300.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:16",
+     0.0,
+     -300.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:21",
+     0.0,
+     -300.0,
+     180.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "16:31",
+     0.0,
+     -900.0,
+     180.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.994,
+     0.85
+    ],
+    [
+     "16:35",
+     0.0,
+     -900.0,
+     180.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "16:44",
+     0.0,
+     -900.0,
+     180.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.85
+    ],
+    [
+     "17:27",
+     0.0,
+     -900.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "19:03",
+     0.0,
+     -1600.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "19:40",
+     0.0,
+     -1600.0,
+     0.0,
+     200.0,
+     60.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_4",
+   "side": "b",
+   "kind": "foot",
+   "label": "Other companies",
+   "men": 420,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "Men of several regiments and the rest of the sailors.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1864",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:00",
+     350.0,
+     -1750.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     350.0,
+     -1750.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     350.0,
+     -1750.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:12",
+     350.0,
+     -1750.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:12",
+     380.0,
+     -1000.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     380.0,
+     -1000.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:15",
+     380.0,
+     -1000.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:35",
+     380.0,
+     -1000.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "19:40",
+     380.0,
+     -1000.0,
+     0.0,
+     260.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_8",
+   "side": "b",
+   "kind": "foot",
+   "label": "68th Regiment",
+   "men": 700,
+   "led": "Duncan Cameron, H. G. Booth, H. H. Greer",
+   "about": "Under Colonel Greer. They went round the ridge in the night.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-1864",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:14",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:11",
+     "15:59",
+     "front"
+    ],
+    [
+     "16:11",
+     "16:14",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:34",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -1450.0,
+     -1300.0,
+     40.0,
+     200.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "04:35",
+     -1450.0,
+     -1300.0,
+     180.0,
+     200.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:42",
+     -250.0,
+     640.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -250.0,
+     640.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -250.0,
+     640.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:00",
+     -250.0,
+     640.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:01",
+     -250.0,
+     640.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:12",
+     -200.0,
+     430.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:15",
+     -200.0,
+     430.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "16:35",
+     -200.0,
+     430.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     0.995,
+     0.25
+    ],
+    [
+     "16:44",
+     -200.0,
+     430.0,
+     180.0,
+     520.0,
+     60.0,
+     0,
+     0,
+     0.995,
+     0.25
+    ],
+    [
+     "19:03",
+     -200.0,
+     560.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     0.995,
+     0.05
+    ],
+    [
+     "19:40",
+     -200.0,
+     560.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     0.995,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Main redoubt",
+   "kind": "trench",
+   "height": 4,
+   "line": [
+    [
+     -100.0,
+     0.0
+    ],
+    [
+     -40.0,
+     -12.0
+    ],
+    [
+     30.0,
+     0.0
+    ],
+    [
+     100.0,
+     -8.0
+    ],
+    [
+     100.0,
+     42.0
+    ],
+    [
+     20.0,
+     50.0
+    ],
+    [
+     -50.0,
+     40.0
+    ],
+    [
+     -100.0,
+     46.0
+    ],
+    [
+     -100.0,
+     0.0
+    ]
+   ],
+   "r": -100.0,
+   "f": 0.0,
+   "note": "About 80 by 18 m, with covered trenches and shelters under the ground."
+  },
+  {
+   "name": "Small redoubt",
+   "kind": "trench",
+   "height": 4,
+   "line": [
+    [
+     150.0,
+     10.0
+    ],
+    [
+     215.0,
+     4.0
+    ],
+    [
+     220.0,
+     44.0
+    ],
+    [
+     155.0,
+     48.0
+    ],
+    [
+     150.0,
+     10.0
+    ]
+   ],
+   "r": 150.0,
+   "f": 10.0,
+   "note": "About 30 men and one woman held it."
+  },
+  {
+   "name": "Eastern swamp",
+   "kind": "water",
+   "r": -900.0,
+   "f": -100.0,
+   "note": "The 68th Regiment waded round here in the night."
+  },
+  {
+   "name": "Western swamp",
+   "kind": "water",
+   "r": 900.0,
+   "f": -100.0,
+   "note": ""
+  },
+  {
+   "name": "British lines",
+   "kind": "camp",
+   "r": 100.0,
+   "f": -2300.0,
+   "note": "The guns stood 350 to 800 m from the earthworks."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Who gave the water",
+   "Hēni Te Kiri Karamū told the story herself. Other accounts name other people."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Gate Pā (Pukehinahina), Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Tauranga_campaign"
+  ],
+  [
+   "The battle of Gate Pā, NZHistory",
+   "The guns, the attack at four o'clock and the losses",
+   "https://nzhistory.govt.nz/war/war-in-tauranga/gate-pa"
+  ],
+  [
+   "The battle of Gate Pā, Tauranga City Libraries",
+   "The earthworks, the garrison and the 68th Regiment",
+   "https://paekoroki.tauranga.govt.nz/nodes/view/20399"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "04:00",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The night was dark and rainy."
+  },
+  {
+   "at": "12:00",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "It rained steadily through the day."
+  }
+ ],
+ "month": 4
+}

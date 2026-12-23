@@ -1,0 +1,118 @@
+persian-1|en|First Persian invasion of Greece
+persian-2|en|Second Persian invasion of Greece
+theban-spartan|en|Theban–Spartan War
+philip|en|Philip II of Macedon
+alexander|en|Wars of Alexander the Great
+warring-states|en|Warring States period
+punic-2|en|Second Punic War
+punic-3|en|Third Punic War
+chu-han|en|Chu–Han Contention
+roman-parthian|en|Roman–Parthian Wars
+gallic|en|Gallic Wars
+caesar-civil|en|Caesar's civil war
+actium-war|en|War of Actium
+germania|en|Roman campaigns in Germania (12 BC – AD 16)
+jewish-roman-1|en|First Jewish–Roman War
+end-of-han|en|End of the Han dynasty
+tetrarchy|en|Civil wars of the Tetrarchy
+gothic-376|en|Gothic War (376–382)
+muslim-quraysh|en|Muslim–Quraysh War
+conquest-syria|en|Muslim conquest of Syria
+conquest-persia|en|Muslim conquest of Persia
+second-fitna|en|Second Fitna
+conquest-iberia|en|Muslim conquest of the Iberian Peninsula
+arab-byzantine|en|Arab–Byzantine wars
+umayyad-gaul|en|Umayyad invasion of Gaul
+transoxiana|en|Muslim conquest of Transoxiana
+viking-england|en|Viking activity in the British Isles
+hungarian-raids|en|Hungarian invasions of Europe
+norman-conquest|en|Norman Conquest
+byzantine-seljuk|en|Byzantine–Seljuk wars
+crusade-1|en|First Crusade
+genpei|en|Genpei War
+ghurid|en|Ghurid campaigns in India
+reconquista|en|Reconquista
+mongol-west|en|Mongol invasions of Syria
+song-yuan|en|Mongol conquest of the Song dynasty
+mongol-japan|en|Mongol invasions of Japan
+hundred-years|en|Hundred Years' War
+serbian-ottoman|en|List of Serbian–Ottoman conflicts
+timurid|en|Timurid conquests and invasions
+teutonic-1409|en|Polish–Lithuanian–Teutonic War
+byzantine-ottoman|en|Byzantine–Ottoman wars
+ottoman-persian|en|Ottoman–Persian Wars
+aztec|en|Spanish conquest of the Aztec Empire
+inca|en|Spanish conquest of the Inca Empire
+mughal|en|Mughal Empire
+hungarian-ottoman|en|Hungarian–Ottoman Wars
+venetian-4|en|Ottoman–Venetian War (1570–1573)
+anglo-spanish|en|Anglo-Spanish War (1585–1604)
+imjin|en|Imjin War
+sekigahara-campaign|en|Sekigahara Campaign
+thirty-years|en|Thirty Years' War
+ming-qing|en|Transition from Ming to Qing
+english-civil-1|en|First English Civil War
+great-turkish|en|Great Turkish War
+spanish-succession|en|War of the Spanish Succession
+great-northern|en|Great Northern War
+seven-years|en|Seven Years' War
+afghan-maratha|en|Afghan–Maratha War
+american-revolution|en|American Revolutionary War
+coalition-1|en|War of the First Coalition
+haitian|en|Haitian Revolution
+coalition-3|en|War of the Third Coalition
+coalition-6|en|War of the Sixth Coalition
+hundred-days|en|Hundred Days
+peru-independence|en|Peruvian War of Independence
+us-civil|en|American Civil War
+franco-prussian|en|Franco-Prussian War
+italo-ethiopian-1|en|First Italo-Ethiopian War
+russo-japanese|en|Russo-Japanese War
+ww1|en|World War I
+polish-soviet|en|Polish–Soviet War
+ww2|en|World War II
+chinese-civil|en|Chinese Civil War
+korean|en|Korean War
+indochina-1|en|First Indochina War
+vietnam|en|Vietnam War
+scottish-1|en|First War of Scottish Independence
+colombia-independence|en|Colombian War of Independence
+austro-prussian|en|Austro-Prussian War
+anglo-zulu|en|Anglo-Zulu War
+yom-kippur|en|Yom Kippur War
+mongol-xia|en|Mongol conquest of Western Xia
+mongol-jin|en|Mongol conquest of the Jin dynasty
+mongol-khwarazm|en|Mongol invasion of the Khwarazmian Empire
+mongol-rus|en|Mongol invasion of Kievan Rus'
+mali-rise|en|Mali Empire
+ethiopian-adal|en|Ethiopian–Adal War
+moroccan-portuguese|en|Moroccan–Portuguese conflicts
+moroccan-songhai|en|Moroccan invasion of the Songhai Empire
+zulu-boer|en|Great Trek
+mahdist|en|Mahdist War
+mauryan|en|Maurya Empire
+deccan-vijayanagara|en|Vijayanagara Empire
+nader-india|en|Nader Shah's invasion of India
+anglo-maratha-2|en|Second Anglo-Maratha War
+sui-tang|en|Transition from Sui to Tang
+ming-founding|en|Red Turban Rebellions
+ming-oirat|en|Tumu Crisis
+sino-japanese-2|en|Second Sino-Japanese War
+jenkins-ear|en|War of Jenkins' Ear
+mexico-french|en|Second French intervention in Mexico
+paraguayan|en|Paraguayan War
+great-sioux|en|Great Sioux War of 1876
+sennacherib|en|Sennacherib's campaign in the Levant
+dacian|en|Trajan's Dacian Wars
+iberian|en|Iberian War
+crusade-3|en|Third Crusade
+magellan|en|Magellan expedition
+spanish-ottoman|en|Spanish–Ottoman Wars
+sengoku|en|Sengoku period
+siam|en|Burmese–Siamese War (1584–1593)
+egypt-1798|en|French invasion of Egypt and Syria
+russia-1812|en|French invasion of Russia
+chile-independence|en|Chilean War of Independence
+crimean|en|Crimean War
+new-zealand|en|New Zealand Wars
+turkish-independence|en|Turkish War of Independence

@@ -1,0 +1,58 @@
+at 37.1720 40.9545
+bearing 180
+scale 0.5
+exag 1
+cover steppe
+clock days
+level detailed
+dead 3000 8000
+where Dara, now Oğuz near Mardin, Turkey :: A fortress town at the foot of the hills. In front of it the plain of Mesopotamia begins. :: The ruins of the town are well known. The ditches have not been found, so their line is a reconstruction.
+city Nisibis 37.067 41.215 Persian fortress, 25 km away
+city Constantinople 41.01 28.98 Capital of the Eastern Roman Empire
+city Ctesiphon 33.094 44.581 Capital of Persia
+place city;size=900;landmark=church 0 -1500 Dara :: A Roman fortress town only a few kilometres from the Persian border.
+wall 14 -750,-800 -300,-700 300,-700 750,-800 City wall :: Soldiers could shoot from here over the heads of their own line.
+trench 5 -2500,900 -700,900 -700,350 700,350 700,900 2500,900 The ditch :: With gaps, so that the Romans could ride out. Its middle part lay farther back.
+place hill -3300 250 Hill of the Heruli :: Pharas hid his riders behind it.
+side a #8a2f6b
+side b #2b7a78
+view 1 0,100,3300,150,26
+view 2 -200,1500,1300,-50,20
+view 3 0,1300,2600,-35,26
+view 4 -2200,800,1800,-30,24
+view 5 1700,800,1800,40,24
+view 6 1500,2200,2900,-20,28
+phase 60 06:00 A ditch before the walls :: In June 530 a Persian army of 40,000 marches on Dara. Belisarius has 25,000 men, and he does not trust his foot soldiers. He digs a ditch in front of the town. The middle lies back, close to the walls, and the wings are pushed forward. :: attested=The ditch, its shape and the size of both armies.
+phase 90 The bath attendant :: On the first day the armies only watch each other. A Persian rider calls for a duel. Andreas, who works in the baths, rides out and kills him. Later he kills a second one. In the evening the Persians go back to their camp. :: attested=The duels, told by Procopius, who was on the staff of Belisarius. ; disputed=Some historians think that he improved the story.
+phase 90 Ten thousand more :: Belisarius writes a letter and offers talks, without success. On the second day 10,000 fresh Persians arrive. Around noon both sides shoot clouds of arrows. The wind blows from the Roman side and weakens the Persian arrows. :: attested=The letter, the 10,000 men and the wind. ; approximate=The hour.
+phase 60 Hidden behind a hill :: The Persian right crosses the ditch and pushes the Roman left back. Then Sunicas and his Huns hit it from one side. Pharas and his Heruli come out from behind a hill and hit it from the other side. The Persians run. :: attested=The attack and the two blows from the side.
+phase 75 The Immortals :: Now Perozes sends his best riders, the Immortals, against the other wing. The Romans fall back to the town. Belisarius throws in the Huns and his own guard and cuts the attackers in two. Baresmanas is killed, and 5,000 Persians die with him. :: attested=The attack of the Immortals, the split and the death of Baresmanas.
+phase 60 A short chase :: The Romans who had fallen back turn and beat their pursuers. Belisarius allows a chase of only a few miles and lets most of the Persians escape. A year later the Persians beat him at Callinicum, but Dara stays Roman. :: attested=The short pursuit and the defeat at Callinicum.
+unit r_i a foot 10000 late-roman 0,-150,0,1250,110 Roman foot soldiers :: They stood behind the middle ditch, within reach of the archers on the walls.
+. | . | !. *0.985 | . | . | 0,900
+unit r_l a horse 5500 byzantine-rider -1600,500,0,1300,130 Left wing :: Roman cavalry.
+. | . | !. *0.98 | !-1600,-250 *0.88 | . | -1500,1600,0
+unit r_h a horse 300 hun -800,600,0,180,60 Huns of Sunicas and Aigan :: Placed where the ditch turns, so that they could strike from the side.
+. | . | . | !-1000,650,-75 *0.95 @0.4-0.8 | !900,250,75 *0.9 @0.1-0.6 | 1200,2600,10
+unit r_p a horse 300 german-rider -3500,-150,60,170,70 Heruli of Pharas :: A Germanic people in Roman service.
+. | . | . | !-2350,650,70 *0.95 @0.4-0.8 | . | -2300,1800,10
+unit r_r a horse 5500 byzantine-rider 1600,500,0,1300,130 Right wing :: Roman cavalry.
+. | . | !. *0.98 | . | !1750,-450,0 *0.82 @0-0.5 | !2000,2100,0 *0.8
+unit r_s a horse 300 hun 800,600,0,180,60 Huns of Simmas and Ascan :: On the inner side of the right wing.
+. | . | . | . | !1150,350,75 *0.9 @0.3-0.7 | 1000,2500,0
+unit r_b a horse 1500 cataphract 0,-420,0,600,90 Guard of Belisarius :: His own household riders, led by John the Armenian.
+. | . | . | . | !1100,-50,75 *0.95 @0.3-0.75 | !1500,1900,0
+unit p_r b horse 9000 persian-rider -1700,4300,180,1300,190 Persian right wing :: Under Pityaxes.
+-1700,2400 | -1700,2700 | !-1600,1650 *0.98 | !~-1600,250 *0.7 @0-0.5 | ~-1700,3200,0 *0.69 @0-1 | ~-1900,5000 @0-1
+unit p_c b foot 14000 persian-foot 0,4500,180,1500,170 Persian foot soldiers :: The middle of the army.
+0,2600 | 0,2900 | !0,1500 *0.985 | . | . *0.98 | ~-200,5300 *0.93
+unit p_a b light 6000 persian-archer 0,4200,180,2300,90 Persian archers :: Fresh men always took the place of tired ones, so their arrows flew more thickly.
+0,2300 | 0,2600 | !0,1250 *0.97 | 0,1900 | . | ~-100,4900 *0.93
+unit p_l b horse 8000 persian-cataphract 1700,4300,180,1300,180 Persian left wing :: Under Baresmanas.
+1700,2400 | 1700,2700 | !1600,1650 *0.98 | . | !~1900,250 *0.6 @0-0.5 | ~2000,4000,0 *0.5 @0-1
+unit p_i b horse 3000 persian-cataphract 0,5200,180,700,110 Immortals :: Riders in armour, the best troops of Persia.
+0,3300 | 0,3600 | 0,2600 | 1300,2300 | !1500,400 *0.45 @0-0.5 | ~1650,4100,0 *0.35 @0-1
+unit p_n b horse 10000 persian-rider,persian-foot -600,5400,180,1500,190 Men from Nisibis :: They arrived on the second day.
+- | - | -300,3300 | . | . | ~-600,5000,0 *0.98 @0-1
+doubt approximate Losses :: The Roman losses are given only as fewer than 5,000. The replay shows 3,000. For the Persians one source counts 5,000 in the last fight and 8,000 or more in all.
+doubt disputed The two days :: Procopius tells the battle with duels and letters. Another source, perhaps based on official papers, puts the duels at another moment and does not mention Andreas.

@@ -1,0 +1,48 @@
+# dead 44 5000
+at 16.6540 -0.2020
+bearing 180
+scale 1
+exag 2
+cover desert
+river 500 7082,-6828 7039,-5716 4757,-2936 3797,-667 4799,1946 3957,3014 2421,5338 Niger :: The great river of West Africa, with wet grass on its banks.
+where Tondibi, on the Niger in Mali :: A flat, dry plain on the east bank of the river, 50 km north of Gao. :: The old writers call the field Tankondibogho, near Tondibi. The exact place is unknown.
+city Gao 16.272 -0.045 Capital of the Songhai Empire
+city Timbuktu 16.773 -3.007 The famous city of scholars, taken after the battle
+city Marrakesh 31.630 -7.989 Capital of Morocco, four months away
+city Taghaza 23.604 -4.998 The salt mines in the middle of the desert
+place town 2346 -256 Tondibi :: A village by the river.
+place opencamp 427 -2669 Moroccan camp :: Tents, camels and gunpowder. The place is a guess.
+phase 30 07:00 Out of the desert :: Judar Pasha has led a Moroccan army across the Sahara. The march took four months. His sultan wants the gold of the Songhai Empire, and he has something they lack: guns. :: attested=The march of four months and the firearms.
+phase 30 13 March 1591: the empire waits :: Askia Ishaq II, the ruler of the Songhai, waits north of his capital Gao. He has perhaps seven to ten men for every Moroccan, and many thousand riders. :: attested=The meeting at Tondibi. ; disputed=The day: one text says 3 March. ; approximate=The size of the Songhai army.
+phase 25 A thousand cattle :: The Songhai have a plan. They drive 1,000 cattle at the Moroccan line, with the foot soldiers behind them. But the guns and cannons roar, and the frightened herd turns round and runs into its own army. :: attested=The cattle and their flight.
+phase 30 The guns fire :: The foot soldiers come on anyway. The arquebuses throw them back. Then the cavalry charges, thousands of riders on an open plain. :: attested=The attack on foot and then on horseback.
+phase 30 The line that did not break :: The riders fight the Moroccan horsemen first. Judar moves his gunmen into place, and they fire together with the cannons. The charge falls apart. :: attested=The fight of the riders and the volley.
+phase 20 Sitting on their shields :: Some Songhai soldiers will not run. They sit down on their shields and wait for the enemy, who kills them there. In about two hours the largest empire of West Africa is lost. :: attested=The men on their shields and the two hours, from a chronicle of Timbuktu.
+unit m_j a foot 1000 moroccan-gun 0,-2280,0,500,60 Judar Pasha :: Born in Spain and captured as a boy, he led the army.
+0,-1668 | 0,-1223 | !. | !*0.9969 | !0,-890 *0.9937 | 0,445
+unit m_l a foot 750 moroccan-gun -747,-2280,0,420,60 Gunmen from Granada :: Muslims driven out of Spain.
+-747,-1668 | -693,-1223 | !. | !*0.9969 | !-640,-945 *0.9937 | -587,445
+unit m_r a foot 750 moroccan-gun 747,-2280,0,420,60 Converts :: Soldiers born as Christians, like their commander.
+747,-1668 | 693,-1223 | !. | !*0.9969 | !640,-945 *0.9937 | 587,445
+unit m_g a gun 8 cannon 0,-2224,0,700,30 Cannons :: Carried across the desert on camels. Texts give six to eight.
+0,-1557 | 0,-1112 | !. | !. | !. | .
+unit m_h a horse 750 saracen-rider 1600,-2335,0,450,110 Right-hand riders :: Between the gunmen and the river.
+1493,-1668 | 1386,-1223 | . | !1280,-667,0 *0.9874 | 1493,-1279 | !960,1779 *0.9811
+unit m_k a horse 750 saracen-rider -1600,-2335,0,450,110 Left-hand riders :: Light horsemen with lances.
+-1493,-1668 | -1386,-1223 | . | !-1333,-667,0 *0.9874 | -1600,-1279 | !-960,1779 *0.9811
+unit s_a b horse 1500 songhai-rider 0,2335,180,700,160 Askia Ishaq II :: Ruler of the Songhai. He watched from behind his army.
+0,2002 | . | . | . | 0,2446 | ~-747,4559 *0.974 @0-1 
+unit s_o b cattle 1000 cattle:2,cattleBlack:1,cattleWhite:1 0,1001,180,900,200 The herd :: 1,000 cattle, meant to break the Moroccan line.
+0,778 | 0,667 | !0,-556 @0-0.45 | ~-1280,1446 @0-1 | - | -
+unit s_f b foot 6000 songhai-spear 0,1557,180,1400,200 Foot soldiers :: Spears, swords and shields of hide.
+0,1334 | 0,1112 | 0,778 | !0,-222 @0-0.5 *0.8439 | ~0,1334 *0.7919 @0-1 | !. *0.7138
+unit s_b b light 3000 songhai-bow 0,1334,180,1500,90 Archers :: Bows were no match for the guns.
+0,1112 | 0,945 | -107,667 | !-107,111 *0.922 | ~-213,1890 *0.8699 @0-1 | ~-640,4114 @0-1 
+unit s_g b foot 700 songhai-spear 960,1724,180,350,90 The rearguard :: The men who sat down on their shields.
+960,1501 | 960,1334 | . | . | !. *0.948 | !*0.5057
+unit s_w b horse 8000 songhai-rider 1600,1890,180,1000,300 Western riders :: The pride of the empire.
+1493,1557 | . | . | !1173,0,180 @0.45-1 *0.9636 | !853,-667 @0-0.5 *0.8959 | ~1067,2113 *0.8543 @0-1 
+unit s_e b horse 8500 songhai-rider -1813,1890,180,1000,300 Eastern riders :: They charged the guns across open ground.
+-1706,1557 | . | . | !-1280,0,180 @0.45-1 *0.9636 | !-960,-667 @0-0.5 *0.8959 | ~-2240,2224 *0.8543 @0-1 
+doubt disputed How many fought :: One old chronicle gives the Songhai 18,000 riders and 9,700 men on foot, another 12,500 riders and 30,000 on foot. This replay follows the first.
+doubt approximate The Songhai dead :: Estimates run from 3,670 to 8,000. The replay shows 5,000.

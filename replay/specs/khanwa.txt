@@ -1,0 +1,60 @@
+# dead 7000 30000
+at 27.0350 77.5430
+bearing 245
+scale 1.2
+exag 2
+cover fields
+where Khanwa, in Rajasthan, India :: A dry plain with fields and a few low ridges, 50 km west of Agra. :: The village is certain. The lines are approximate.
+city Agra 27.176 78.008 Babur's new capital
+city Chittorgarh 24.888 74.645 The great fort of Mewar, home of Rana Sanga
+city Panipat 29.391 76.970 Babur's victory of the year before
+wall 2 -1900,-700 -950,-660 0,-650 950,-660 1900,-700 Carts and chains :: Carts tied together with iron chains, with gaps for the riders.
+trench 2 -3300,-900 -2700,-760 -2050,-700 Ditch, left :: Dug to protect the wing.
+trench 2 2050,-700 2700,-760 3300,-900 Ditch, right :: Dug to protect the wing.
+place town -300 200 Khanwa :: A village between the armies.
+place opencamp 0 -2500 Mughal camp :: Behind the carts.
+place opencamp 0 2900 Rajput camp :: The place is a guess.
+phase 45 09:00 Carts and iron chains :: Babur has taken Delhi and Agra. Now Rana Sanga, the strongest king in northern India, comes with almost all the Rajput princes. Babur knows he cannot beat them in the open. He ties carts together with iron chains and digs ditches. :: attested=The Rajput alliance and the line of carts.
+phase 60 16 March 1527: into the guns :: The Rajputs charge the centre. Guns and muskets fire from behind the carts. The noise drives horses and elephants mad, and they trample their own men. :: attested=The failed charge and the panic of the animals.
+phase 75 Three hours on the wings :: Sanga turns against both wings. For three hours his riders come back again and again. Babur sends one group after another to hold the line. :: attested=The long fight on both wings.
+phase 45 The king falls :: Rana Sanga is hit and falls down without his senses. His friends carry him away. A chief named Ajja takes his place, so that the army will not lose heart. :: attested=The wound and the stand-in. ; disputed=Whether the chief Silhadi changed sides in the battle.
+phase 60 The thin centre :: Babur sees that the middle of the Rajput army has grown thin. He orders everyone forward, guns and all. The Rajput leaders rush to the front, and many die there. :: attested=The attack on the centre and the death of the leaders.
+phase 45 A tower of skulls :: The last charge of the Rajputs fails too. The Mughals are too tired to follow. Babur has a tower built from the skulls of the dead. His family will rule in India for more than 300 years. :: attested=The last charge and the tower.
+unit m_b a horse 4000 mughal-rider 0,-1550,0,800,200 Babur :: He commands from the centre, behind the guns.
+. | . | . | . | !0,350 @0.2-1 *0.9161 | 0,650
+unit m_g a gun 20 bombard 0,-720,0,1500,40 Guns of Ustad Ali Quli :: The number is a guess.
+. | !. | !. | !. | !0,-350 | .
+unit m_m a foot 4000 mughal-gun 0,-780,0,2200,60 Men with muskets :: They shoot from behind the carts.
+. | !. *0.994 | !. *0.976 | !. | !0,-200 *0.9401 | 0,100
+unit m_f a foot 8000 mughal 0,-1050,0,1800,160 Foot soldiers :: Among them Indian allies.
+. | . | . | . | !0,50 @0.1-0.9 *0.8202 | 0,350
+unit m_r a horse 5000 mughal-rider 2100,-1000,0,900,200 Right wing, Humayun :: Son of Babur and the next emperor.
+. | . | !2100,-620 *0.7603 | !. *0.7003 | !1900,350 *0.6164 | 1900,700
+unit m_l a horse 5000 mughal-rider -2100,-1000,0,900,200 Left wing :: It took the heaviest blows.
+. | . | !-2100,-620 *0.7363 | !. *0.6644 | !-1900,350 *0.5805 | -1900,700
+unit m_t a horse 1500 horse-archer 3300,-1250,0,500,140 Flanking riders, right :: They tried to ride round the enemy, an old steppe trick.
+. | . | !3300,100,330 *0.8801 | 3300,-700,0 *0.8562 | !2900,700,310 *0.7962 | .
+unit m_u a horse 1500 horse-archer -3300,-1250,0,500,140 Flanking riders, left :: Twice they pushed forward, twice they were thrown back.
+. | . | !-3300,100,30 *0.8801 | -3300,-700,0 *0.8562 | !-2900,700,50 *0.7962 | .
+unit m_s a horse 3000 mughal-rider 0,-2000,0,900,150 Reserve :: Sent to the wings in small groups.
+. | . | 1100,-1300 | . | !900,250 *0.8801 | 900,600
+unit r_k b horse 9000 rajput-rider 0,1900,180,1000,240 Rana Sanga :: King of Mewar. The most powerful Rajput king of his time.
+0,1500 | 0,1100 | . | ~0,2300 @0.3-1 *0.9658 | 0,2700 | ~0,4000
+unit r_e b elephant 100 war-elephant 0,1500,180,1300,120 Elephants :: The number is a guess.
+0,1000 | !0,150 *0.7947 | ~500,1500 *0.7263 | . | . | -
+unit r_c b foot 25000 rajput-foot 0,1650,180,1700,280 Rajput centre :: Without guns, they could only try to come close.
+0,1200 | !0,-250 *0.8974 | 0,300 *0.8631 | !0,50 *0.8084 | !0,650 *0.6578 | ~0,2300 *0.6236
+unit r_l b horse 16000 rajput-rider 2000,1600,180,1300,300 Left wing :: Riders of Marwar, Amber and other kingdoms.
+2000,1100 | 2000,500 | !2100,-380 *0.8631 | !. *0.8289 | !1900,800 *0.6921 | ~1700,2500 *0.6578
+unit r_r b horse 16000 rajput-rider -2000,1600,180,1300,300 Right wing :: They charged the Mughal left for hours.
+-2000,1100 | -2000,500 | !-2100,-380 *0.8631 | !. *0.8289 | !-1900,800 *0.6921 | ~-1700,2500 *0.6578
+unit r_f b foot 15000 rajput-foot 2000,2100,180,1400,240 Foot soldiers, left :: They followed the riders.
+2000,1600 | 2000,1100 | !2050,150 *0.9521 | !. *0.9316 | !1900,1300 *0.8289 | ~1700,3000 *0.7947
+unit r_g b foot 15000 rajput-foot -2000,2100,180,1400,240 Foot soldiers, right :: They followed the riders.
+-2000,1600 | -2000,1100 | !-2050,150 *0.9521 | !. *0.9316 | !-1900,1300 *0.8289 | ~-1700,3000 *0.7947
+unit r_h b horse 4000 rajput-rider 900,2100,180,600,180 Hasan Khan Mewati :: Muslim lord of Mewat, allied with the Rajputs. He died here.
+900,1600 | 900,1200 | !1000,350 *0.8974 | !900,100 *0.8289 | !900,600 *0.5894 | ~900,2200 *0.5552
+unit r_m b foot 10000 afghan-foot -3400,1900,180,900,240 Mahmud Lodi :: Afghans who wanted the throne of Delhi back.
+-3300,1400 | -3300,1000 | !-3200,650 *0.9521 | . | !-3000,1100 *0.8974 | ~-3000,2800 *0.8631
+doubt disputed How many fought :: Babur's riders are put at 20,000. Some texts say 80,000 men in all. For the Rajputs a modern historian counts more than 110,000.
+doubt disputed The betrayal of Silhadi :: Some writers say that he went over to Babur during the battle. Others think the story was made up later. It is not shown.

@@ -114,7 +114,7 @@
    ],
    [
     "Losses",
-    "Light, mostly Gauls",
+    "Several thousand, mostly Gauls",
     "20,000 or more"
    ]
   ],
@@ -3638,6 +3638,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Carthage",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -3806,5 +3811,22 @@
     1616
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:30",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "A cold and snowy December day is recorded."
+  },
+  {
+   "at": "11:25",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "assumed",
+   "note": "The snow is assumed to have lasted."
+  }
+ ],
+ "month": 12
 }

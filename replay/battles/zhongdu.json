@@ -1,0 +1,2761 @@
+{
+ "id": "zhongdu",
+ "title": "Siege of Zhongdu, 1215",
+ "summary": "The Mongols shut in the Jin capital twice. After the court had fled south, hunger opened the gates.",
+ "date": "1214 to June 1215",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Zhongdu, the south-west of modern Beijing",
+  "text": "A flat plain, with hills far to the west and a great wall around the city.",
+  "note": "The walls are drawn from the known lines of the Jin capital. The four fort villages are placed by guess, one on each side.",
+  "at": [
+   39.883,
+   116.343
+  ],
+  "label": "Siege of Zhongdu",
+  "views": [
+   [
+    "Region",
+    39.883,
+    116.343,
+    2.4
+   ],
+   [
+    "Battlefield",
+    39.883,
+    116.343,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/zhongdu-region.jpg",
+    "x": 0.813446044921875,
+    "y": 0.3697509765625,
+    "w": 0.019439697265625,
+    "h": 0.018096923828125
+   },
+   {
+    "file": "maps/zhongdu-field.jpg",
+    "x": 0.8226404190063477,
+    "y": 0.37860679626464844,
+    "w": 0.001068115234375,
+    "h": 0.0007915496826171875
+   }
+  ],
+  "places": [
+   [
+    "Beijing",
+    39.904,
+    116.407,
+    "city",
+    1,
+    "The later city, north-east of Zhongdu"
+   ],
+   [
+    "Kaifeng",
+    34.797,
+    114.307,
+    "city",
+    1,
+    "The Jin court fled here in 1214"
+   ],
+   [
+    "Shanghai",
+    31.23,
+    121.473,
+    "city",
+    1,
+    "For comparison on the map"
+   ]
+  ]
+ },
+ "terrain": "battles/zhongdu-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 27,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Genghis Khan",
+     "",
+     ""
+    ],
+    [
+     "Samuqa",
+     "",
+     ""
+    ],
+    [
+     "Shimo Ming'an",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Jin",
+   "short": "Jin",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Wanyan Chenghui",
+     "",
+     ""
+    ],
+    [
+     "Moran Jinzhong",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Not recorded",
+    "Not recorded; four forts with 4,000 men each stood outside the walls"
+   ],
+   [
+    "Losses",
+    "Many, mostly from disease",
+    "Heavy; thousands killed in the sack"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 60,030 and 52,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 23
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 21,
+   "title": "Early 1214: at the walls of the emperor",
+   "text": "In three years the Mongols have beaten every Jin army in the field. Now Genghis Khan camps outside the capital. His men attack the walls and fail. Shots from the towers and the four forts catch them from both sides.",
+   "sure": [
+    [
+     "attested",
+     "The walls, the four forts and the failed attacks."
+    ]
+   ],
+   "camera": {
+    "r": -269,
+    "f": 1911,
+    "dist": 2327,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 43,
+   "title": "Spring 1214: peace for a princess",
+   "text": "Sickness spreads in the Mongol camp, and there is little to eat. The new emperor offers gold, silk, horses and a princess. Genghis Khan takes them and rides away.",
+   "sure": [
+    [
+     "attested",
+     "The epidemic, the tribute and the princess."
+    ]
+   ],
+   "camera": {
+    "r": -555,
+    "f": 2947,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "10:30",
+   "play": 55,
+   "title": "Summer 1214: the emperor leaves",
+   "text": "The emperor no longer feels safe here. He moves his court to Kaifeng, far in the south. Genghis Khan calls it a broken promise and sends his men back.",
+   "sure": [
+    [
+     "attested",
+     "The move to Kaifeng and the return of the Mongols."
+    ]
+   ],
+   "camera": {
+    "r": -2766,
+    "f": 667,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:30",
+   "play": 15,
+   "title": "The long winter",
+   "text": "Samuqa and Shimo Ming'an, a general who has changed sides, close every road. They do not storm the walls. They wait for hunger.",
+   "sure": [
+    [
+     "attested",
+     "The blockade under Samuqa and Shimo Ming'an."
+    ]
+   ],
+   "camera": {
+    "r": -269,
+    "f": 1911,
+    "dist": 1500,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 48,
+   "title": "Spring 1215: no bread gets through",
+   "text": "Two armies come from the south with grain. The Mongols catch them on the road. Inside the walls people starve, and some eat the dead.",
+   "sure": [
+    [
+     "attested",
+     "The beaten relief and the famine."
+    ],
+    [
+     "approximate",
+     "The road and the place of the fight."
+    ]
+   ],
+   "camera": {
+    "r": -1196,
+    "f": -2280,
+    "dist": 742,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "play": 55,
+   "title": "June 1215: the gates open",
+   "text": "The governor of the city takes poison. The general flees by night. The gates open, and the city is robbed and burned for weeks. A traveller later wrote of a white hill made of bones.",
+   "sure": [
+    [
+     "attested",
+     "The suicide, the flight and the sack."
+    ],
+    [
+     "disputed",
+     "The hill of bones, told by an envoy to the Persian writer Juzjani."
+    ]
+   ],
+   "camera": {
+    "r": -1420,
+    "f": -1112,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "horse",
+   "label": "Genghis Khan",
+   "men": 20000,
+   "led": "Genghis Khan, Samuqa, Shimo Ming'an",
+   "about": "He left before the second siege and waited in the cool north.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -555.0,
+     3169.0,
+     180.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -555.0,
+     3169.0,
+     180.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -555.0,
+     2446.0,
+     180.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9839,
+     0.25
+    ],
+    [
+     "07:30",
+     -555.0,
+     2446.0,
+     180.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.25
+    ],
+    [
+     "07:34",
+     -555.0,
+     2446.0,
+     180.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.25
+    ],
+    [
+     "08:08",
+     -555.0,
+     2446.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "08:42",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "09:00",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "10:30",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "12:30",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "14:00",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ],
+    [
+     "16:00",
+     -555.0,
+     3114.0,
+     0.0,
+     1400.0,
+     260.0,
+     0,
+     0,
+     0.9463,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "m_s",
+   "side": "a",
+   "kind": "horse",
+   "label": "Samuqa's riders",
+   "men": 15000,
+   "led": "Genghis Khan, Samuqa, Shimo Ming'an",
+   "about": "A Mongol general of the Salji'ut clan.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-lancer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -3331.0,
+     667.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -3331.0,
+     667.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -2563.0,
+     389.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9839,
+     0.25
+    ],
+    [
+     "07:30",
+     -2563.0,
+     389.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9463,
+     0.25
+    ],
+    [
+     "07:34",
+     -2563.0,
+     389.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9463,
+     0.25
+    ],
+    [
+     "08:42",
+     -2862.0,
+     2335.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9409,
+     0.05
+    ],
+    [
+     "09:00",
+     -2862.0,
+     2335.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ],
+    [
+     "09:36",
+     -2862.0,
+     2335.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ],
+    [
+     "10:30",
+     -2734.0,
+     111.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ],
+    [
+     "12:30",
+     -2734.0,
+     111.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "12:34",
+     -2734.0,
+     111.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "13:42",
+     -1196.0,
+     -2280.0,
+     150.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8818,
+     0.25
+    ],
+    [
+     "14:00",
+     -1196.0,
+     -2280.0,
+     150.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8567,
+     0.25
+    ],
+    [
+     "14:06",
+     -1196.0,
+     -2280.0,
+     150.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8567,
+     0.25
+    ],
+    [
+     "15:36",
+     -1495.0,
+     -723.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8567,
+     0.05
+    ],
+    [
+     "16:00",
+     -1495.0,
+     -723.0,
+     90.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8567,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_j",
+   "side": "a",
+   "kind": "foot",
+   "label": "Shimo Ming'an's northern Chinese",
+   "men": 15000,
+   "led": "Genghis Khan, Samuqa, Shimo Ming'an",
+   "about": "Khitan and Chinese soldiers who had left the Jin.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2221.0,
+     2613.0,
+     220.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     2221.0,
+     2613.0,
+     220.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     1708.0,
+     1946.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9785,
+     0.25
+    ],
+    [
+     "07:30",
+     1708.0,
+     1946.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9284,
+     0.25
+    ],
+    [
+     "07:34",
+     1708.0,
+     1946.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9284,
+     0.25
+    ],
+    [
+     "08:08",
+     1708.0,
+     1946.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.9284,
+     0.05
+    ],
+    [
+     "08:42",
+     2093.0,
+     2446.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.923,
+     0.05
+    ],
+    [
+     "09:00",
+     2093.0,
+     2446.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "09:18",
+     2093.0,
+     2446.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "09:54",
+     2093.0,
+     2446.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "10:30",
+     2007.0,
+     1390.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8925,
+     0.05
+    ],
+    [
+     "12:30",
+     2007.0,
+     1390.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8746,
+     0.05
+    ],
+    [
+     "14:00",
+     2007.0,
+     1390.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8746,
+     0.05
+    ],
+    [
+     "14:06",
+     2007.0,
+     1390.0,
+     225.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8746,
+     0.05
+    ],
+    [
+     "15:36",
+     1495.0,
+     667.0,
+     250.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8746,
+     0.05
+    ],
+    [
+     "16:00",
+     1495.0,
+     667.0,
+     250.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     0.8746,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_e",
+   "side": "a",
+   "kind": "horse",
+   "label": "Riders on the southern roads",
+   "men": 10000,
+   "led": "Genghis Khan, Samuqa, Shimo Ming'an",
+   "about": "They let no wagon through.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2648.0,
+     -1835.0,
+     270.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     2648.0,
+     -1835.0,
+     270.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     2136.0,
+     -1279.0,
+     300.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9893,
+     0.25
+    ],
+    [
+     "07:30",
+     2136.0,
+     -1279.0,
+     300.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "07:34",
+     2136.0,
+     -1279.0,
+     300.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.25
+    ],
+    [
+     "08:42",
+     2862.0,
+     389.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "09:00",
+     2862.0,
+     389.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "09:36",
+     2862.0,
+     389.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "09:51",
+     2862.0,
+     389.0,
+     250.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "10:30",
+     1837.0,
+     -1724.0,
+     250.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "12:30",
+     1837.0,
+     -1724.0,
+     250.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "12:34",
+     1837.0,
+     -1724.0,
+     250.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9642,
+     0.05
+    ],
+    [
+     "13:42",
+     427.0,
+     -2446.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9481,
+     0.25
+    ],
+    [
+     "14:00",
+     427.0,
+     -2446.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9104,
+     0.25
+    ],
+    [
+     "14:06",
+     427.0,
+     -2446.0,
+     180.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9104,
+     0.25
+    ],
+    [
+     "14:51",
+     427.0,
+     -2446.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ],
+    [
+     "15:36",
+     726.0,
+     -1390.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ],
+    [
+     "16:00",
+     726.0,
+     -1390.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     0.9104,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Stone throwers",
+   "men": 30,
+   "led": "Genghis Khan, Samuqa, Shimo Ming'an",
+   "about": "Built by Chinese engineers. The number is a guess.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     214.0,
+     2780.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     214.0,
+     2780.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     214.0,
+     2224.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:30",
+     214.0,
+     2224.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "07:34",
+     214.0,
+     2224.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "08:42",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     214.0,
+     3058.0,
+     180.0,
+     700.0,
+     50.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "j_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern wall",
+   "men": 6000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "Crossbows, stone throwers and pots of burning oil.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.9689,
+     0.25
+    ],
+    [
+     "09:00",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.9689,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.9689,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.8055,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.611,
+     0.05
+    ],
+    [
+     "14:06",
+     0.0,
+     973.0,
+     0.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.611,
+     0.05
+    ],
+    [
+     "14:51",
+     0.0,
+     973.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.611,
+     0.85
+    ],
+    [
+     "15:36",
+     299.0,
+     389.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.5666,
+     0.85
+    ],
+    [
+     "16:00",
+     299.0,
+     389.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.3153,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western wall",
+   "men": 5000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "More than 900 towers stood along the four sides.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "09:00",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "10:30",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9767,
+     0.05
+    ],
+    [
+     "12:30",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.8055,
+     0.05
+    ],
+    [
+     "14:00",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.611,
+     0.05
+    ],
+    [
+     "14:06",
+     -1217.0,
+     -56.0,
+     270.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.611,
+     0.05
+    ],
+    [
+     "14:51",
+     -1217.0,
+     -56.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.611,
+     0.85
+    ],
+    [
+     "15:36",
+     -641.0,
+     -167.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.5666,
+     0.85
+    ],
+    [
+     "16:00",
+     -641.0,
+     -167.0,
+     90.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.3153,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_e",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eastern wall",
+   "men": 5000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "Soldiers and townsmen.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9844,
+     0.25
+    ],
+    [
+     "09:00",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9844,
+     0.05
+    ],
+    [
+     "10:30",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.9844,
+     0.05
+    ],
+    [
+     "12:30",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.8288,
+     0.05
+    ],
+    [
+     "14:00",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.6265,
+     0.05
+    ],
+    [
+     "14:06",
+     1175.0,
+     -56.0,
+     90.0,
+     1900.0,
+     60.0,
+     0,
+     0,
+     0.6265,
+     0.05
+    ],
+    [
+     "14:51",
+     1175.0,
+     -56.0,
+     270.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.6265,
+     0.85
+    ],
+    [
+     "15:36",
+     726.0,
+     -278.0,
+     270.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.5798,
+     0.85
+    ],
+    [
+     "16:00",
+     726.0,
+     -278.0,
+     270.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.3153,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern wall",
+   "men": 5000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "From here the last general slipped away.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.8288,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.6265,
+     0.05
+    ],
+    [
+     "14:06",
+     0.0,
+     -1056.0,
+     180.0,
+     2200.0,
+     60.0,
+     0,
+     0,
+     0.6265,
+     0.05
+    ],
+    [
+     "15:36",
+     -555.0,
+     -1390.0,
+     220.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.5833,
+     0.85
+    ],
+    [
+     "16:00",
+     -555.0,
+     -1390.0,
+     220.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.3387,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_f1",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern fort",
+   "men": 4000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "4,000 men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9222,
+     0.25
+    ],
+    [
+     "09:00",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9222,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.7666,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.5332,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     1835.0,
+     0.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.2998,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_f2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western fort",
+   "men": 4000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "4,000 men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9378,
+     0.25
+    ],
+    [
+     "09:00",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9378,
+     0.05
+    ],
+    [
+     "10:30",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9378,
+     0.05
+    ],
+    [
+     "12:30",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.7666,
+     0.05
+    ],
+    [
+     "14:00",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.5332,
+     0.05
+    ],
+    [
+     "16:00",
+     -2007.0,
+     -56.0,
+     270.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.2998,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_f3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eastern fort",
+   "men": 4000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "4,000 men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9533,
+     0.25
+    ],
+    [
+     "09:00",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9533,
+     0.05
+    ],
+    [
+     "10:30",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.9533,
+     0.05
+    ],
+    [
+     "12:30",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.7666,
+     0.05
+    ],
+    [
+     "14:00",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.5332,
+     0.05
+    ],
+    [
+     "16:00",
+     1965.0,
+     -56.0,
+     90.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.2998,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_f4",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern fort",
+   "men": 4000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "4,000 men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.8055,
+     0.05
+    ],
+    [
+     "14:00",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.611,
+     0.05
+    ],
+    [
+     "16:00",
+     0.0,
+     -1890.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     0.2998,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "The imperial guard",
+   "men": 3000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "They go south with the court.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "cataphract",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -128.0,
+     -222.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -128.0,
+     -222.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -128.0,
+     -222.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -128.0,
+     -222.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -128.0,
+     -2947.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -128.0,
+     -2947.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -128.0,
+     -2947.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:00",
+     -128.0,
+     -2947.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -128.0,
+     -2947.0,
+     180.0,
+     500.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "until": "10:30"
+  },
+  {
+   "id": "j_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Relief army with grain",
+   "men": 12000,
+   "led": "Wanyan Chenghui, Moran Jinzhong",
+   "about": "Men who carried sacks of food as well as weapons.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:59",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -555.0,
+     -3336.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -555.0,
+     -3336.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -555.0,
+     -3336.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -555.0,
+     -3336.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -555.0,
+     -3336.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:02",
+     -470.0,
+     -2780.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.8483,
+     0.25
+    ],
+    [
+     "14:00",
+     -470.0,
+     -2780.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.4943,
+     0.25
+    ],
+    [
+     "14:06",
+     -470.0,
+     -2780.0,
+     10.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.4943,
+     0.25
+    ],
+    [
+     "14:51",
+     -470.0,
+     -2780.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.4943,
+     0.85
+    ],
+    [
+     "15:36",
+     -769.0,
+     -3447.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.4885,
+     0.85
+    ],
+    [
+     "16:00",
+     -769.0,
+     -3447.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.4554,
+     0.85
+    ]
+   ],
+   "from": "12:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Walls of Zhongdu",
+   "kind": "wall",
+   "height": 13,
+   "line": [
+    [
+     -1281.0,
+     1029.0
+    ],
+    [
+     1239.0,
+     1029.0
+    ],
+    [
+     1239.0,
+     -1112.0
+    ],
+    [
+     -1281.0,
+     -1112.0
+    ],
+    [
+     -1281.0,
+     1029.0
+    ]
+   ],
+   "r": -1281.0,
+   "f": 1029.0,
+   "note": "12 m high and almost 15 m thick at the foot, with 13 gates and more than 900 towers."
+  },
+  {
+   "name": "Imperial palace",
+   "kind": "town",
+   "r": -256.0,
+   "f": 56.0,
+   "note": "Home of the Jin emperors, burned in 1215."
+  },
+  {
+   "name": "Zhongdu",
+   "kind": "town",
+   "r": 555.0,
+   "f": -389.0,
+   "note": "The capital of northern China, with several hundred thousand people."
+  },
+  {
+   "name": "Northern fort village",
+   "kind": "camp",
+   "r": 0.0,
+   "f": 1835.0,
+   "note": "One of four outside the walls, each with 4,000 men."
+  },
+  {
+   "name": "Southern fort village",
+   "kind": "camp",
+   "r": 0.0,
+   "f": -1890.0,
+   "note": "Joined to the city by a tunnel."
+  },
+  {
+   "name": "Eastern fort village",
+   "kind": "camp",
+   "r": 1965.0,
+   "f": -56.0,
+   "note": "With its own stores."
+  },
+  {
+   "name": "Western fort village",
+   "kind": "camp",
+   "r": -2007.0,
+   "f": -56.0,
+   "note": "On the road to the mountains."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How many fought",
+   "The accounts do not say how large either army was. Only the four forts are counted, with 4,000 men each. The other numbers are guesses, so that the siege can be shown."
+  ],
+  [
+   "disputed",
+   "How the city fell",
+   "Older books tell of a storm and of thousands of women who jumped from the walls. The Chinese records speak of hunger, a suicide and open gates."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Mongols",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Jin",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Zhongdu, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Sieges_of_Zhongdu"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed."
+  },
+  {
+   "at": "07:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "10:30",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "assumed",
+   "note": "Snow is assumed for the winter of 1214 to 1215."
+  },
+  {
+   "at": "12:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 6
+}

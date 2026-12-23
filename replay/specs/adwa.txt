@@ -1,0 +1,51 @@
+at 14.150 38.950
+bearing 90
+scale 2.5
+exag 1.1
+cover steppe
+dead 13500 10500
+lossword lost
+level outline
+where East of Adwa, Tigray, Ethiopia :: Steep mountains with narrow valleys between them. :: The mountains are real. Where exactly each brigade stood is taken from descriptions and plans.
+city Asmara 15.323 38.925 Capital of the Italian colony of Eritrea
+city Aksum 14.130 38.720 The old holy city
+place town -622 -2375 Adwa :: 
+place hill -978 777 Mount Rajo :: 
+place hill -889 432 Mount Belah :: 
+place hill 445 -648 Kidane Mehret :: Where Albertone should not have been.
+place pass -2223 -864 Mariam Shewito :: The valley where Dabormida was lost.
+side a #2f7d4f
+side b #c79a18
+phase 90 04:00 A night march :: Italy wants all of Ethiopia. On 1 March 1896 General Baratieri sends three columns through the mountains by night, to take strong places near Adwa. His maps are bad. :: attested=The night march in three columns. ; disputed=How much the bad map was to blame.
+phase 105 Albertone alone :: The left column goes several kilometres too far. At six it runs into the main Ethiopian army, alone. Emperor Menelik and Empress Taytu are at morning prayers when the shots ring out. :: attested=The gap and the fight from six o'clock. ; tradition=The prayers.
+phase 75 The left falls :: Albertone's Eritrean soldiers hold for two hours. Menelik sends in 25,000 of his guard. At about half past eight the rest of the column runs back towards Mount Belah. :: attested=The collapse at about 8:30. ; estimated=The size of the last attack.
+phase 120 Mount Belah :: The Ethiopians come up with the fleeing men, so the Italian centre cannot shoot. Quick-firing guns pound it from the heights. By noon it breaks as well. :: attested=The fall of the centre before noon.
+phase 150 The valley of Mariam Shewito :: The right column has gone into another valley and knows nothing. Dabormida's men fight until the afternoon. Then they are surrounded, and the general is killed. :: attested=The lonely fight of the right column and Dabormida's death.
+phase 60 Free :: More than half of the Italian army is lost. Italy has to sign a treaty that recognises Ethiopia as an independent country. For people all over Africa the name Adwa becomes a sign of hope. :: attested=The Treaty of Addis Ababa of October 1896.
+unit e_m a foot 25000 ethiopian -100,-3200,10,1200,300 Menelik's army :: The emperor's own men from Shewa.
+. | 100,-2300 | !350,-1000,10 *0.93 | !-600,150,-10,900,250 *0.88 | !-1700,-300,-60 *0.85 | -1200,900
+unit e_t a foot 5000 ethiopian 300,-3400,10,500,200 Empress Taytu's men :: She led her own troops and held them when they wavered.
+. | 300,-2700 | !500,-1500 *0.96 | 0,-500 | . | .
+unit e_k a foot 15000 ethiopian 1300,-2500,0,900,250 Tekle Haymanot of Gojjam :: 
+. | !900,-1400,-20 *0.93 | !700,-800,-20 *0.88 | !-200,300,-20 *0.86 | -300,700 | .
+unit e_w a foot 10000 ethiopian 700,-2900,0,800,220 Mikael of Wollo :: Some of the best horsemen of Ethiopia were his.
+. | !500,-1500 *0.94 | !250,-850 *0.9 | -900,-300,-50 | !-1950,-800,-50 *0.86 | .
+unit e_mk a foot 12000 ethiopian -900,-2700,5,900,220 Makonnen of Harar :: 
+. | . | -900,-1500 | !-1100,-250,0 *0.95 | !-2100,-1150,-10 *0.88 | .
+unit e_a a foot 11000 ethiopian -1900,-3000,0,900,220 Mengesha and Alula of Tigray :: They knew this land best.
+. | -2100,-2300 | -2300,-2000 | !-2400,-1600 *0.97 | !-2500,-1150,30 *0.9 | -2000,200
+unit e_h a horse 6000 cossack 1800,-3000,0,700,150 Oromo cavalry :: 
+. | 1500,-1500 | !1000,-500,-30 *0.96 | 300,900,-30 | !-1300,300,-60 *0.94 | -300,2200
+unit e_g a gun 20 field-gun 0,-2400,5,900,30 Ethiopian guns :: Bought in Europe. Some fired faster than the Italian guns.
+. | !200,-1700 | !200,-1500 | !-500,-500 | !-1700,-900,-30 | .
+unit i_al b foot 4339 colonial-askari,italian-1896:.1 700,1900,190,500,150 Albertone's brigade :: Mostly Eritrean soldiers, called askari.
+600,300 | !450,-450,190 *0.82 | !400,-250 *0.5 | ~-600,1200,-20 *0.32 | ~-200,3600 | .
+unit i_ar b foot 3324 italian-1896 -700,2200,185,450,140 Arimondi's brigade :: Giuseppe Arimondi was killed.
+-850,1100 | -880,750 | !-880,600 *0.96 | !-880,700 *0.45 | ~-400,3300 *0.4 | .
+unit i_da b foot 4833 italian-1896 -1700,2000,195,500,150 Dabormida's brigade :: 
+-1700,700 | -2000,-200,200 | !-2150,-600 *0.95 | !-2200,-750 *0.82 | !-2100,-300,180 *0.33 | ~-1500,3000 *0.3
+unit i_el b foot 3032 italian-1896 -700,3100,185,450,140 Ellena's reserve :: 
+-700,2100 | -800,1500 | . | !-900,1000 *0.65 | ~-300,3600 *0.55 | .
+unit i_g b gun 28 field-gun -900,1700,185,1200,20 Italian guns :: All 56 were lost.
+-900,900 | !-850,650 | !. *0.8 | !*0.3 | *0.02 | .
+doubt disputed Who was to blame? :: Baratieri blamed Albertone, and others blamed the sketch map or the pressure from Rome. A court cleared Baratieri but called him unfit.

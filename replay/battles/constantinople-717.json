@@ -128,6 +128,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27,000 and 81,000."
  },
+ "clock": "days",
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -1921,5 +1922,51 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "08:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The wind dropped before the Greek fire was used."
+  },
+  {
+   "at": "10:30",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "Snow lay for weeks in this hard winter."
+  },
+  {
+   "at": "13:00",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "The sailors rowed over at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "15:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "17:00",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Storms wrecked the fleet on its way home."
+  }
  ]
 }

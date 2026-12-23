@@ -120,6 +120,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 11,922 and 7,040. Men who drop out include the wounded and captured, not only the dead."
  },
+ "clock": "days",
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2963,7 +2964,8 @@
    "kind": "town",
    "r": -140.0,
    "f": 900.0,
-   "note": "A clearing of about 15 acres, with one house."
+   "note": "A clearing of about 15 acres, with one house.",
+   "count": 1
   },
   {
    "name": "Bemis Heights",
@@ -3227,5 +3229,38 @@
     5383
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "08:00",
+   "light": "day",
+   "weather": "fog",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The morning fog of 19 September lifted at about ten."
+  },
+  {
+   "at": "09:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "17:00",
+   "light": "dusk",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The dark that ended the second fight is recorded, the clear sky is assumed."
+  },
+  {
+   "at": "18:30",
+   "light": "day",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "assumed",
+   "note": "Rain on the retreat is described in some accounts."
+  }
+ ],
+ "month": 9
 }

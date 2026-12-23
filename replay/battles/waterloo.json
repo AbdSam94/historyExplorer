@@ -171,9 +171,9 @@
     ]
    ],
    "camera": {
-    "r": -409,
-    "f": 478,
-    "dist": 3000,
+    "r": 201,
+    "f": 168,
+    "dist": 2050,
     "turn": -35,
     "tilt": 24
    }
@@ -225,7 +225,7 @@
   {
    "start": "14:40",
    "end": "16:30",
-   "play": 39,
+   "play": 43,
    "title": "Ney's cavalry against the squares",
    "text": "Marshal Ney sends thousands of horsemen up the slope between the two farms. Wellington's infantry forms squares, and wave after wave rides round them without breaking in. Far to the east the first Prussians come out of the woods.",
    "sure": [
@@ -245,7 +245,7 @@
   {
    "start": "16:30",
    "end": "18:00",
-   "play": 40,
+   "play": 46,
    "title": "The Prussians reach Plancenoit",
    "text": "Bülow's corps fights its way into Plancenoit, behind Napoleon's right. He sends Lobau and then the Young Guard to hold it. In the centre, La Haye Sainte falls and Wellington's line is close to breaking.",
    "sure": [
@@ -269,7 +269,7 @@
   {
    "start": "18:00",
    "end": "18:50",
-   "play": 26,
+   "play": 27,
    "title": "The Guard goes forward",
    "text": "Napoleon sends battalions of his Imperial Guard up the slope at about 19:30. British guards rise from the reverse slope and fire at close range. For once the Guard falls back, and the cry goes along the French line.",
    "sure": [
@@ -289,7 +289,7 @@
   {
    "start": "18:50",
    "end": "19:50",
-   "play": 40,
+   "play": 42,
    "title": "The whole line advances",
    "text": "Wellington waves his army forward while the Prussians storm Plancenoit. The French army comes apart in the dusk. Napoleon gives up his throne four days later.",
    "sure": [
@@ -299,9 +299,9 @@
     ]
    ],
    "camera": {
-    "r": -126,
-    "f": 1949,
-    "dist": 1013,
+    "r": -188,
+    "f": 1682,
+    "dist": 1250,
     "turn": -35,
     "tilt": 24
    }
@@ -1040,7 +1040,7 @@
      0.25
     ],
     [
-     "16:43",
+     "16:48",
      20.0,
      265.0,
      176.2,
@@ -3533,5 +3533,27 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "11:20",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Heavy rain in the night had soaked the ground."
+  },
+  {
+   "at": "14:40",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "assumed"
+  },
+  {
+   "at": "18:50",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  }
+ ],
+ "month": 6
 }

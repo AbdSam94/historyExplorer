@@ -1,0 +1,67 @@
+at 51.325 12.42
+bearing 340
+scale 3
+exag 1.6
+cover fields
+dead 65000 70000
+lossword lost
+level outline
+clock days
+where Leipzig, Saxony, Germany :: An open plain of villages round a walled city, with marshy rivers on the west side. :: Most of these villages are parts of the city today. Four days are pressed into one replay, about 15 hours.
+city Dresden 51.050 13.738 Napoleon's last victory in Germany, in August
+city Berlin 52.520 13.405 The Prussian capital
+place city -790 879 Leipzig :: About 35,000 people lived here.
+place town -1200 2329 Möckern :: 
+place town -444 -1967 Wachau :: 
+place town 448 -1819 Liebertwolkwitz :: 
+place town -1614 -1384 Markkleeberg :: 
+place town -132 -701 Probstheida :: The village that held on the third day.
+place town 1132 534 Paunsdorf :: 
+place town -1931 1136 Lindenau :: On the only road to the west.
+place town 360 1328 Schönefeld :: 
+river 60 -1300,-5500 -1500,-2500 -1650,-1300 -1350,200 -1150,900 -1700,2200 -2700,3000 White Elster and Pleisse :: Two rivers and many ditches. One bridge led out.
+side a #8a5a1f
+side b #1668a8
+phase 150 05:00 16 October 1813: Wachau :: After the disaster in Russia, half of Europe has joined against Napoleon. The armies of Russia, Austria and Prussia attack from the south. The villages change hands again and again. :: attested=The attack on Wachau, Liebertwolkwitz and Markkleeberg.
+phase 120 Murat's charge :: In the afternoon thousands of French horsemen ride at the middle of the enemy line and nearly reach the watching monarchs. Fresh Russian and Prussian troops stop them. :: attested=The great cavalry charge and its failure.
+phase 120 Möckern :: On the same day, north of the city, Blücher's Prussians storm the village of Möckern, house by house. The French lose it by night. :: attested=The fight between Marmont and Blücher at Möckern.
+phase 90 17 October: waiting :: Hardly a shot is fired. Napoleon offers peace and gets no answer. More than 100,000 fresh men reach his enemies. :: attested=The quiet day, the offer, and the arrival of Bennigsen and Bernadotte. ; estimated=The size of the reinforcements.
+phase 180 18 October: the ring :: Now the allies attack from three sides at once. Probstheida holds. In the east several thousand Saxons leave Napoleon's army and go over to the other side. :: attested=The attack from all sides, the defence of Probstheida and the Saxon change of sides.
+phase 180 19 October: the bridge :: Napoleon retreats through the city to the west. The only bridge is blown up too early, while thousands are still on the wrong side. Marshal Poniatowski drowns. In spring Napoleon gives up his throne. :: attested=The bridge blown at about one o'clock, and Poniatowski's death.
+unit c_w a foot 60000 russian,prussian -200,-3300,0,2200,220 Wittgenstein's columns :: Russians and Prussians of the southern army.
+!-200,-2250 *0.86 | !-150,-2450 *0.82 | . | . | !-300,-1100,0,1700,250 *0.76 | -700,300,0,900,400 *0.74
+unit c_a a foot 55000 austrian -2000,-3800,5,1100,300 Austrian corps :: Schwarzenberg commanded the southern army.
+!-1900,-2100 *0.92 | . | . | . | !-1250,-900 *0.84 | -1000,0 *0.83
+unit c_g a foot 25000 russian,prussian -200,-4400,0,900,220 Guards and reserves :: 
+-100,-3500 | !-150,-2750 *0.96 | . | . | -200,-2200 | -300,-600
+unit c_k a foot 25000 austrian 1900,-3300,-15,900,200 Klenau's corps :: 
+!900,-2100 *0.93 | . | . | . | !700,-900 *0.86 | -100,500 *0.85
+unit c_gy a foot 19000 austrian -3600,900,85,800,200 Gyulay's corps :: Sent to cut the western road. They did not manage it.
+!-2350,1050 *0.95 | . | . | . | -2600,700 | .
+unit c_bl a foot 54000 prussian,russian -1600,4200,170,1300,250 Blücher's army :: 
+-1500,3600 | . | !-1200,2650 *0.84 | . | !-700,1800,165 *0.8 | !-750,1250 *0.77
+unit c_be a foot 58000 swede-1700,russian,prussian 3600,3200,230,1700,200 Bernadotte's army :: Swedes, Russians and Prussians. Their leader had once been one of Napoleon's marshals.
+- | - | - | 2600,2100 | !1000,1250,240 *0.93 | !-300,1000,250 *0.91
+unit c_bn a foot 50000 russian,austrian 4300,-1200,280,1500,200 Bennigsen's army :: 
+- | - | - | 2800,-700 | !1350,200,275 *0.92 | !-200,700,280 *0.9
+unit c_gun a gun 60 field-gun 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.
+!0,-2500 | !. | . | . | !100,-1450 | 0,-600
+unit f_v b foot 40000 french-line -500,-1750,175,1800,200 Victor's, Poniatowski's and Lauriston's corps :: The Poles of Poniatowski held the river bank.
+!. *0.88 | !-500,-1850 *0.82 | . | . | !-450,-750 *0.66 | ~-1300,900,300,700,300 *0.45
+unit f_m b foot 25000 french-line 500,-1500,175,1000,200 Macdonald's corps :: 
+!700,-1750 *0.93 | !. *0.9 | . | . | !850,-150,120 *0.76 | ~-1200,1000,280,700,250 *0.5
+unit f_c b horse 10000 cuirassier,hussar -100,-900,180,1000,150 Murat's cavalry :: 
+. | !-150,-2300 *0.8 | -200,-1000 | . | . *0.75 | -2900,1200,275
+unit f_ma b foot 20000 french-line -1150,2150,-10,900,180 Marmont's corps :: 
+. | . | !-1100,2250 *0.7 | -500,1500,0 | !0,1350,40 *0.58 | ~-1300,1000,250 *0.45
+unit f_n b foot 30000 french-line 300,1800,0,1100,200 Ney's men :: 
+. | . | !-100,1900 *0.96 | 500,900,50 | !550,900,60 *0.8 | ~-1250,1000,260,700,250 *0.55
+unit f_s b foot 5000 austrian 1000,500,80,500,120 Saxons :: They wore white coats and went over to the allies on the third day.
+. | . | . | . | 1900,900,80 @0.4-0.9 | .
+unit f_g b foot 32000 imperial-guard,french-line -150,-300,180,900,250 Old and Young Guard :: 
+. | !-150,-1300 *0.95 | -200,-500 | . | !-150,-450 *0.86 | -2700,1300,275,500,500
+unit f_b b foot 15000 french-line -1700,1100,270,500,200 Bertrand's corps :: They kept the road to France open.
+!. *0.95 | . | . | . | -2600,1300,280 | -4100,1500,280
+unit f_gun b gun 45 field-gun -100,-1500,180,2200,40 French guns :: 
+!. | !-100,-1700 | . | -100,-550 | !. | *0.4
+doubt disputed The Saxons :: Between 3,000 and 5,000 Saxons and some Württembergers changed sides. French writers blamed them for the defeat, but the battle was already lost by weight of numbers.

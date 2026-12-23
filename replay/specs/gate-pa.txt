@@ -1,0 +1,52 @@
+# dead 55 111
+at -37.7185 176.1375
+bearing 180
+scale 0.4
+exag 2
+cover steppe
+side a #1f7a4d
+side b #b8322c
+where Pukehinahina, a low ridge south of Tauranga :: A narrow ridge with swamps on both sides. The settlers called it the Gate, because a fence with a gate crossed it. :: A church stands on the place today. The swamps are gone.
+city Tauranga -37.687 176.167 The British camp was near the mission here
+city Auckland -36.848 174.763 The British troops came from here by ship
+trench 4 -100,0 -40,-12 30,0 100,-8 100,42 20,50 -50,40 -100,46 -100,0 Main redoubt :: About 80 by 18 m, with covered trenches and shelters under the ground.
+trench 4 150,10 215,4 220,44 155,48 150,10 Small redoubt :: About 30 men and one woman held it.
+place water -900 -100 Eastern swamp :: The 68th Regiment waded round here in the night.
+place water 900 -100 Western swamp :: 
+place camp 100 -2300 British lines :: The guns stood 350 to 800 m from the earthworks.
+view 2 40,-1200,1000
+view 3 200,-150,800
+view 4 0,-120,560
+view 5 0,-200,600
+view 6 100,600,900
+phase 180 04:00 Round the back in the dark :: The warriors of Ngāi Te Rangi have built a small fortress on the ridge and dared the British to come. In a dark and rainy night 700 men of the 68th Regiment wade through the swamp and close the way out behind it. :: attested=The night march of the 68th and the rain.
+phase 300 The heaviest guns of the war :: From early morning cannon, howitzers and mortars fire at the ridge. One of them is a giant 110-pounder. The defenders sit in bunkers under the earth and keep quiet. :: attested=The guns and the shelters.
+phase 240 A gap in the bank :: At noon a gun is dragged to high ground in the west and fires into the small redoubt. By the afternoon part of the front bank is broken down. It rains all day. :: attested=The gun that was moved, the gap and the rain.
+phase 15 Four men side by side :: At four o'clock 300 men storm forward, sailors and soldiers of the 43rd Regiment. They get in with little trouble. :: attested=The attack at four with 300 men, and the easy way in.
+phase 20 The trap :: Suddenly shots come from under their feet. The defenders fire from hidden trenches a few steps away. Many officers fall. The storming party runs back and carries the reserve with it. :: attested=The fire from the hidden trenches and the panic. ; disputed=Why the British ran. Some say it was a planned trap, others that they took their own 68th Regiment behind the fort for new Māori fighters.
+phase 185 Water for the wounded :: In the night the defenders slip away between the British posts. Before that, wounded British soldiers inside the redoubt are given water. Hēni Te Kiri Karamū is remembered for it. In June the British win at Te Ranga. :: attested=The escape and the water for the wounded.
+unit m_m a foot 130 maori 0,20,180,180,24 Rāwiri Puhirake :: War leader of Ngāi Te Rangi. Two months later he was killed at Te Ranga.
+. | . *0.98 | . *0.96 | !0,34,180,170,16 *0.95 | !0,14 *0.84 | ~-260,1100,20,160,60 @0.45-0.9
+unit m_t a foot 70 maori-taiaha 20,34,180,160,16 Pene Taka Tuaia :: He is said to have planned the trenches and the shelters.
+. | . *0.98 | . *0.96 | !. *0.95 | !20,8 *0.8 | ~200,1150,340,140,50 @0.45-0.9
+unit m_s a foot 30 maori 185,26,180,50,18 Hēni Te Kiri Karamū :: She fought in the small redoubt with the Koheriki.
+. | . | . *0.93 | !. *0.9 | !. *0.8 | ~520,1100,340,60,30 @0.45-0.9
+unit b_a b gun 3 siege-gun 60,-1900,0,200,30 Armstrong guns :: One 110-pounder and two 40-pounders.
+. | !. | !. | . | . | .
+unit b_h b gun 10 howitzer -180,-1100,0,260,30 Howitzers and mortars :: Two howitzers and eight mortars. They threw shells high into the air.
+. | !. | !. | . | . | .
+unit b_f b gun 2 field-gun 250,-1000,0,90,20 Six-pounders :: One of them was moved to the western height at noon.
+. | !. | !560,-420,325 @0-0.3 | !. | . | .
+unit b_1 b foot 150 british-1864 -60,-1500,0,90,60 43rd Regiment :: Under Lieutenant Colonel Booth, who was mortally wounded.
+. | . | -40,-420,0,60,60 @0.7-1 | !-30,-20,0,60,60 *0.9 | !~-60,-620,180,120,90 *0.65 | -100,-1400,0
+unit b_2 b foot 150 naval-brigade 60,-1500,0,90,60 Naval Brigade :: Sailors and marines under Commander Hay, who was killed.
+. | . | 30,-420,0,60,60 @0.7-1 | !30,-20,0,60,60 *0.9 | !~60,-620,180,120,90 *0.65 | 80,-1400,0
+unit b_3 b foot 300 british-1864 0,-1700,0,200,60 Reserve :: They were pulled along when the others ran.
+. | . | 0,-620 @0.7-1 | 0,-300 | !~0,-900,180 *0.98 | 0,-1600,0
+unit b_4 b foot 420 british-1864 350,-1750,0,260,60 Other companies :: Men of several regiments and the rest of the sailors.
+. | . | 380,-1000 | . | . | .
+unit b_8 b foot 700 british-1864 -1450,-1300,40,200,120 68th Regiment :: Under Colonel Greer. They went round the ridge in the night.
+-250,640,180,520,60 @0-0.9 | !. | !. | !-200,430,180 | !. *0.995 | -200,560,180,700,40
+doubt disputed Who gave the water :: Hēni Te Kiri Karamū told the story herself. Other accounts name other people.
+source The battle of Gate Pā, NZHistory :: The guns, the attack at four o'clock and the losses :: https://nzhistory.govt.nz/war/war-in-tauranga/gate-pa
+source The battle of Gate Pā, Tauranga City Libraries :: The earthworks, the garrison and the 68th Regiment :: https://paekoroki.tauranga.govt.nz/nodes/view/20399

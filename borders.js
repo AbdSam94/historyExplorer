@@ -45,9 +45,9 @@ window.makeBorders = (map, bar, maps) => {
     g.save(); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.globalAlpha = strength; 
     for (const n of b.names) {
       const size = Math.sqrt(n.s) / 360 * v.k * n.grow; if (n.folk ? size < 90 || v.s < 2 : size < 26) continue; const q = v.at(n.p); if (q[0] < v.f.x || q[0] > v.f.x + v.f.w || q[1] < v.f.y || q[1] > v.f.y + v.f.h) continue;
-      const px = n.folk ? 13 : Math.round(Math.min(21, Math.max(13, 11 + size / 40))), font = `${n.folk ? 'italic ' : ''}${px}px Marcellus, Georgia, serif`; g.font = font; const key = px + n.n; let w = b.wide.get(key); if (w == null) b.wide.set(key, w = g.measureText(n.n).width);
+      const px = n.folk ? 13 : Math.round(Math.min(21, Math.max(13, 11 + size / 40))), font = `${n.folk ? 'italic ' : ''}${px}px ${window.lang?.rtl ? 'Amiri, ' : ''}Marcellus, Georgia, serif`, name = window.lang?.tr(n.n) ?? n.n; g.font = font; const key = px + name; let w = b.wide.get(key); if (w == null) b.wide.set(key, w = g.measureText(name).width);
       if (w > size * (n.folk ? 1.1 : 1.9)) continue; const l = q[0] - w / 2 - 3, t = q[1] - px / 2 - 2; if (l < v.f.x || l + w + 6 > v.f.x + v.f.w || v.hits(l, t, w + 6, px + 4)) continue; v.taken.push([l, t, w + 6, px + 4]);
-      g.strokeStyle = '#ffffffd9'; g.lineWidth = 3.5; g.strokeText(n.n, q[0], q[1]); g.fillStyle = n.folk ? '#46585e' : '#14272e'; g.fillText(n.n, q[0], q[1]);
+      g.strokeStyle = '#ffffffd9'; g.lineWidth = 3.5; g.strokeText(name, q[0], q[1]); g.fillStyle = n.folk ? '#46585e' : '#14272e'; g.fillText(name, q[0], q[1]);
     }
     g.restore();
   }

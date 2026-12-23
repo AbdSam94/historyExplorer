@@ -12,11 +12,11 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
   const mid = () => { const f = free(); return [f.x + f.w / 2, f.y + f.h / 2]; };
   const wrap = d => d - Math.round(d);
   function tile(z, i, j) {
-    const n = 2 ** z / 4; i = ((i % n) + n) % n; const key = `${z}-${i}-${j}`; if (!has[z].has(`${i},${j}`)) return null;
+    const n = 2 ** z / 8; i = ((i % n) + n) % n; const key = `${z}-${i}-${j}`; if (!has[z].has(`${i},${j}`)) return null;
     let t = cache.get(key); if (!t) { t = new Image(); t.src = `map/${key}.jpg`; t.onload = () => { t.ok = true; ask(); }; cache.set(key, t); } return t.ok ? t : null;
   }
   function paint(z, k, mx, my) {
-    const n = 2 ** z / 4, size = k / n, W = box.clientWidth, H = box.clientHeight, x0 = x - mx / k, y0 = y - my / k;
+    const n = 2 ** z / 8, size = k / n, W = box.clientWidth, H = box.clientHeight, x0 = x - mx / k, y0 = y - my / k;
     for (let j = Math.max(0, Math.floor(y0 * n)); j < n && (j / n - y0) * k < H; j++) for (let i = Math.floor(x0 * n); (i / n - x0) * k < W; i++) {
       const t = tile(z, i, j); if (!t) continue;
       const a = Math.floor((i / n - x0) * k), b = Math.floor((j / n - y0) * k); g.drawImage(t, a, b, Math.ceil(size) + 1, Math.ceil(size) + 1);
@@ -95,7 +95,8 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
   box.addEventListener('wheel', e => { e.preventDefault(); const d = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY; zoom(Math.exp(-clamp(d, -160, 160) * (e.ctrlKey ? 0.012 : 0.0035)), ...spot(e)); }, { passive: false });
   box.addEventListener('dblclick', e => { if (!e.target.closest('.pin')) zoom(2, ...spot(e)); });
   const watch = new ResizeObserver(() => ask()); watch.observe(box);
-  document.fonts?.ready.then(() => { pins.forEach(p => p.w = 0); lands.forEach(p => p.w = 0); ask(); });
-  return Object.defineProperties(Object.assign(world, { setPins, mark, fit, go, zoom, draw, ask }), { state: { get: () => ({ s, x, y, pins: pins.length, labels: pins.filter(p => p.e.classList.contains('lab')).length }) } });
+  const relabel = () => { pins.forEach(p => p.w = 0); lands.forEach(p => p.w = 0); ask(); }; // after a change of font or language
+  document.fonts?.ready.then(relabel); document.fonts?.addEventListener('loadingdone', relabel);
+  return Object.defineProperties(Object.assign(world, { setPins, mark, fit, go, zoom, draw, ask, relabel }), { state: { get: () => ({ s, x, y, pins: pins.length, labels: pins.filter(p => p.e.classList.contains('lab')).length }) } });
 };
 }

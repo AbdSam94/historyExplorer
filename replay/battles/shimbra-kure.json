@@ -1,0 +1,2711 @@
+{
+ "id": "shimbra-kure",
+ "title": "Shimbra Kure, 1529",
+ "summary": "Imam Ahmad of Adal told his men to stand still until the much larger Ethiopian army had struck. His left broke, his right and centre held.",
+ "date": "9 March 1529",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Shimbra Kure, in the highlands of Ethiopia",
+  "text": "High, open grassland between hills, about 1,800 m above the sea.",
+  "note": "The field has never been found for certain. This place near Mojo is a rough guess.",
+  "at": [
+   8.625,
+   39.085
+  ],
+  "label": "Shimbra Kure",
+  "views": [
+   [
+    "Region",
+    8.625,
+    39.085,
+    2.4
+   ],
+   [
+    "Battlefield",
+    8.625,
+    39.085,
+    45.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/shimbra-kure-region.jpg",
+    "x": 0.598846435546875,
+    "y": 0.4688720703125,
+    "w": 0.019439697265625,
+    "h": 0.0140380859375
+   },
+   {
+    "file": "maps/shimbra-kure-field.jpg",
+    "x": 0.6083202362060547,
+    "y": 0.4757661819458008,
+    "w": 0.0004973411560058594,
+    "h": 0.0003685951232910156
+   }
+  ],
+  "places": [
+   [
+    "Harar",
+    9.312,
+    42.124,
+    "city",
+    1,
+    "The heart of the imam's power"
+   ],
+   [
+    "Zeila",
+    11.354,
+    43.474,
+    "city",
+    1,
+    "Port of Adal on the Red Sea coast"
+   ],
+   [
+    "Aksum",
+    14.13,
+    38.72,
+    "city",
+    1,
+    "The holy city of the Ethiopian kings"
+   ]
+  ]
+ },
+ "terrain": "battles/shimbra-kure-terrain.json",
+ "exaggeration": 1.6,
+ "scale": 1.2,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 270.0
+ },
+ "figure": {
+  "men": 23,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Adal",
+   "short": "Adal",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Ahmad ibn Ibrahim",
+     "",
+     ""
+    ],
+    [
+     "Matan ibn Uthman",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Ethiopia",
+   "short": "Ethiopia",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Emperor Dawit II",
+     "",
+     ""
+    ],
+    [
+     "Za-Wangel",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 12,560, by a chronicler of their own side",
+    "216,000 claimed by the same chronicler, far too many"
+   ],
+   [
+    "Losses",
+    "About 5,000 killed",
+    "10,000 or more killed, as claimed by the winners"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 12,560 and 50,000. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 2524,
+   "hills": 111
+  }
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "07:40",
+   "play": 19,
+   "title": "9 March 1529: a white mark on a black bull",
+   "text": "Imam Ahmad ibn Ibrahim of Adal has marched into the highlands. Emperor Dawit II comes with a far larger army. A chronicler says the Muslims looked like the white mark on the hide of a black bull.",
+   "sure": [
+    [
+     "attested",
+     "The two leaders, the date and the chronicler's words."
+    ]
+   ],
+   "camera": {
+    "r": 28,
+    "f": 1986,
+    "dist": 1918,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:40",
+   "end": "08:20",
+   "play": 19,
+   "title": "Do not move your feet",
+   "text": "Ahmad forms three groups: Harla on the right, Somalis on the left, his best men in the centre. They want to attack. He holds them back: do not fight until they have begun to fight you.",
+   "sure": [
+    [
+     "attested",
+     "The three groups and the order to wait."
+    ]
+   ],
+   "camera": {
+    "r": 1112,
+    "f": 1101,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:20",
+   "end": "09:20",
+   "play": 30,
+   "title": "The emperor strikes the right",
+   "text": "The Ethiopians charge the right wing in three lines, one behind the other. The Harla hold. The fight turns round and round like a millstone.",
+   "sure": [
+    [
+     "attested",
+     "The charge on the right and the stand of the Harla."
+    ]
+   ],
+   "camera": {
+    "r": 1222,
+    "f": -378,
+    "dist": 1161,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "09:20",
+   "end": "10:20",
+   "play": 25,
+   "title": "The left breaks",
+   "text": "On the left the Somalis are far outnumbered. Many run, and 3,000 are killed. Their leader Matan stays and fights on with those who are left.",
+   "sure": [
+    [
+     "attested",
+     "The broken left, the 3,000 dead and the stand of Matan."
+    ]
+   ],
+   "camera": {
+    "r": 1222,
+    "f": -378,
+    "dist": 1161,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "10:20",
+   "end": "11:20",
+   "play": 23,
+   "title": "Dust",
+   "text": "The dust is so thick that nobody can see. Some Ethiopians kill each other by mistake. Then the imam's riders come out of the centre, and the great army begins to go back.",
+   "sure": [
+    [
+     "attested",
+     "The dust and the fight among friends."
+    ],
+    [
+     "approximate",
+     "The attack from the centre."
+    ]
+   ],
+   "camera": {
+    "r": 23,
+    "f": 887,
+    "dist": 1500,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "11:20",
+   "end": "12:05",
+   "play": 41,
+   "title": "The first battle of a long war",
+   "text": "The Ethiopians are pushed back into the men behind them, and thousands die. Ahmad has won, but his own people want to go home. He comes back two years later, and the war lasts until 1543.",
+   "sure": [
+    [
+     "attested",
+     "The victory, and the return to Adal."
+    ]
+   ],
+   "camera": {
+    "r": 33,
+    "f": 2678,
+    "dist": 1500,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "a_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Ahmad ibn Ibrahim",
+   "men": 560,
+   "led": "Ahmad ibn Ibrahim, Matan ibn Uthman",
+   "about": "The imam with his riders, many from Harar.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "adal-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     -1284.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     0.0,
+     -1284.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:20",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:20",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:23",
+     0.0,
+     -1009.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:08",
+     -46.0,
+     550.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     0.9697,
+     0.25
+    ],
+    [
+     "11:20",
+     -46.0,
+     550.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     0.8991,
+     0.25
+    ],
+    [
+     "11:22",
+     -46.0,
+     550.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     0.8991,
+     0.25
+    ],
+    [
+     "11:56",
+     -46.0,
+     1559.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     0.8961,
+     0.05
+    ],
+    [
+     "12:05",
+     -46.0,
+     1559.0,
+     0.0,
+     420.0,
+     110.0,
+     0,
+     0,
+     0.879,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "The Malassay",
+   "men": 4000,
+   "led": "Ahmad ibn Ibrahim, Matan ibn Uthman",
+   "about": "The best soldiers of Adal.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "adal-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:22",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     -1009.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     0.0,
+     -1009.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:20",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9697,
+     0.25
+    ],
+    [
+     "10:20",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "10:23",
+     0.0,
+     -688.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9294,
+     0.25
+    ],
+    [
+     "11:08",
+     0.0,
+     367.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.9052,
+     0.25
+    ],
+    [
+     "11:20",
+     0.0,
+     367.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8487,
+     0.25
+    ],
+    [
+     "11:22",
+     0.0,
+     367.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8487,
+     0.25
+    ],
+    [
+     "11:56",
+     0.0,
+     1192.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8442,
+     0.05
+    ],
+    [
+     "12:05",
+     0.0,
+     1192.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     0.8184,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Harla, the right",
+   "men": 4000,
+   "led": "Ahmad ibn Ibrahim, Matan ibn Uthman",
+   "about": "They took the first blow and stood.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "adal-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:22",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1112.0,
+     -1009.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     1112.0,
+     -1009.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:20",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.879,
+     0.25
+    ],
+    [
+     "10:20",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7983,
+     0.25
+    ],
+    [
+     "10:23",
+     1112.0,
+     -688.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7983,
+     0.25
+    ],
+    [
+     "11:08",
+     1019.0,
+     275.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7832,
+     0.25
+    ],
+    [
+     "11:20",
+     1019.0,
+     275.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7478,
+     0.25
+    ],
+    [
+     "11:22",
+     1019.0,
+     275.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7478,
+     0.25
+    ],
+    [
+     "11:56",
+     1019.0,
+     1009.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7448,
+     0.05
+    ],
+    [
+     "12:05",
+     1019.0,
+     1009.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.7277,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "Somalis, the left",
+   "men": 3000,
+   "led": "Ahmad ibn Ibrahim, Matan ibn Uthman",
+   "about": "Far outnumbered. About 3,000 of the wing died.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "adal-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:22",
+     "09:19",
+     "front"
+    ],
+    [
+     "10:17",
+     "10:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1112.0,
+     -1009.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     -1112.0,
+     -1009.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     -1112.0,
+     -688.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     -1112.0,
+     -688.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     -1112.0,
+     -688.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:20",
+     -1112.0,
+     -688.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.9496,
+     0.25
+    ],
+    [
+     "10:20",
+     -1205.0,
+     -1467.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.1931,
+     0.85
+    ],
+    [
+     "11:20",
+     -1112.0,
+     -1926.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.1124,
+     0.85
+    ],
+    [
+     "11:22",
+     -1112.0,
+     -1926.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.1124,
+     0.85
+    ],
+    [
+     "11:56",
+     -741.0,
+     -1376.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.1124,
+     0.05
+    ],
+    [
+     "12:05",
+     -741.0,
+     -1376.0,
+     0.0,
+     750.0,
+     180.0,
+     0,
+     0,
+     0.1124,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_x",
+   "side": "a",
+   "kind": "foot",
+   "label": "Matan ibn Uthman",
+   "men": 1000,
+   "led": "Ahmad ibn Ibrahim, Matan ibn Uthman",
+   "about": "Brother-in-law of the imam. He did not run.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "adal-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:22",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -788.0,
+     -1101.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     -788.0,
+     -1101.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:20",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.9496,
+     0.25
+    ],
+    [
+     "10:20",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.6974,
+     0.25
+    ],
+    [
+     "10:23",
+     -788.0,
+     -734.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.6974,
+     0.25
+    ],
+    [
+     "11:08",
+     -741.0,
+     -367.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.652,
+     0.25
+    ],
+    [
+     "11:20",
+     -741.0,
+     -367.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.5461,
+     0.25
+    ],
+    [
+     "11:22",
+     -741.0,
+     -367.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.5461,
+     0.25
+    ],
+    [
+     "11:56",
+     -649.0,
+     367.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.5461,
+     0.05
+    ],
+    [
+     "12:05",
+     -649.0,
+     367.0,
+     0.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.5461,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_k",
+   "side": "b",
+   "kind": "horse",
+   "label": "Emperor Dawit II",
+   "men": 6000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "The king's own horsemen, under the royal standard.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     93.0,
+     2476.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     93.0,
+     2476.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     93.0,
+     2018.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     93.0,
+     2018.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     93.0,
+     2018.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:23",
+     93.0,
+     2018.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     463.0,
+     1376.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:20",
+     463.0,
+     1376.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:23",
+     463.0,
+     1376.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:08",
+     0.0,
+     1009.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     0.0,
+     1009.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:23",
+     0.0,
+     1009.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:08",
+     0.0,
+     871.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "11:20",
+     0.0,
+     871.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.8801,
+     0.25
+    ],
+    [
+     "12:05",
+     93.0,
+     3394.0,
+     180.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.8082,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_a",
+   "side": "b",
+   "kind": "foot",
+   "label": "First and second line",
+   "men": 14000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "Spearmen from every part of the empire.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1112.0,
+     2110.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     1112.0,
+     2110.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:20",
+     1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:23",
+     1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     1112.0,
+     -321.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.9827,
+     0.25
+    ],
+    [
+     "09:20",
+     1112.0,
+     -321.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.9424,
+     0.25
+    ],
+    [
+     "10:20",
+     1112.0,
+     -321.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.8945,
+     0.25
+    ],
+    [
+     "10:23",
+     1112.0,
+     -321.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.8945,
+     0.25
+    ],
+    [
+     "11:08",
+     1066.0,
+     459.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.8686,
+     0.25
+    ],
+    [
+     "11:20",
+     1066.0,
+     459.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.8082,
+     0.25
+    ],
+    [
+     "12:05",
+     1112.0,
+     2660.0,
+     180.0,
+     1500.0,
+     300.0,
+     0,
+     0,
+     0.7602,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_b",
+   "side": "b",
+   "kind": "light",
+   "label": "Archers",
+   "men": 7000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "The chronicler counts 10,000 dead among the archers alone.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     1926.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:02",
+     0.0,
+     1926.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:32",
+     0.0,
+     1192.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:40",
+     0.0,
+     1192.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "07:42",
+     0.0,
+     1192.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:12",
+     0.0,
+     734.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:20",
+     0.0,
+     734.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "08:23",
+     0.0,
+     734.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.4
+    ],
+    [
+     "09:08",
+     0.0,
+     0.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9928,
+     0.25
+    ],
+    [
+     "09:20",
+     0.0,
+     0.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.976,
+     0.25
+    ],
+    [
+     "10:20",
+     0.0,
+     0.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9424,
+     0.25
+    ],
+    [
+     "10:23",
+     0.0,
+     0.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9424,
+     0.25
+    ],
+    [
+     "11:08",
+     0.0,
+     734.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.9021,
+     0.25
+    ],
+    [
+     "11:20",
+     0.0,
+     734.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.8082,
+     0.25
+    ],
+    [
+     "12:05",
+     -93.0,
+     2660.0,
+     180.0,
+     1500.0,
+     160.0,
+     0,
+     0,
+     0.7602,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern wing",
+   "men": 12000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "It broke the Somalis and chased them.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:05",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1112.0,
+     2110.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     -1112.0,
+     2110.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     -1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     -1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:42",
+     -1112.0,
+     1376.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:12",
+     -1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:20",
+     -1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:23",
+     -1112.0,
+     1009.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     -1112.0,
+     183.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:20",
+     -1112.0,
+     183.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:23",
+     -1112.0,
+     183.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:08",
+     -1205.0,
+     -917.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.9928,
+     0.25
+    ],
+    [
+     "10:20",
+     -1205.0,
+     -917.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.976,
+     0.25
+    ],
+    [
+     "10:23",
+     -1205.0,
+     -917.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.976,
+     0.25
+    ],
+    [
+     "11:08",
+     -1158.0,
+     -459.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.9472,
+     0.25
+    ],
+    [
+     "11:20",
+     -1158.0,
+     -459.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.8801,
+     0.25
+    ],
+    [
+     "12:05",
+     -1297.0,
+     2018.0,
+     180.0,
+     1500.0,
+     280.0,
+     0,
+     0,
+     0.8082,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "The lines behind",
+   "men": 9000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "So many men that they could not all fight.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     0.0,
+     3394.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     0.0,
+     3394.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     0.0,
+     2660.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     0.0,
+     2660.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     0.0,
+     2660.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:23",
+     0.0,
+     2660.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     556.0,
+     1926.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:20",
+     556.0,
+     1926.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:20",
+     556.0,
+     1926.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:23",
+     556.0,
+     1926.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:08",
+     93.0,
+     1467.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     0.9784,
+     0.25
+    ],
+    [
+     "11:20",
+     93.0,
+     1467.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     0.9281,
+     0.25
+    ],
+    [
+     "12:05",
+     93.0,
+     3577.0,
+     180.0,
+     2200.0,
+     240.0,
+     0,
+     0,
+     0.8801,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "e_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Riders of the north",
+   "men": 2000,
+   "led": "Emperor Dawit II, Za-Wangel",
+   "about": "Under the governors of Tigray.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "habesha-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:22",
+     "10:19",
+     "front"
+    ],
+    [
+     "11:05",
+     "11:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1946.0,
+     2110.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:02",
+     1946.0,
+     2110.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     1946.0,
+     1376.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:40",
+     1946.0,
+     1376.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:20",
+     1946.0,
+     1376.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:23",
+     1946.0,
+     1376.0,
+     180.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:08",
+     1668.0,
+     -92.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9856,
+     0.25
+    ],
+    [
+     "09:20",
+     1668.0,
+     -92.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.952,
+     0.25
+    ],
+    [
+     "10:20",
+     1668.0,
+     -92.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9041,
+     0.25
+    ],
+    [
+     "10:23",
+     1668.0,
+     -92.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.9041,
+     0.25
+    ],
+    [
+     "11:08",
+     1761.0,
+     550.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.8825,
+     0.25
+    ],
+    [
+     "11:20",
+     1761.0,
+     550.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.8321,
+     0.25
+    ],
+    [
+     "12:05",
+     2039.0,
+     2660.0,
+     170.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     0.7842,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Camp of the imam",
+   "kind": "camp",
+   "r": 0.0,
+   "f": -2110.0,
+   "note": "The place is a guess.",
+   "open": true
+  },
+  {
+   "name": "Camp of the emperor",
+   "kind": "camp",
+   "r": 93.0,
+   "f": 3027.0,
+   "note": "The place is a guess.",
+   "open": true
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "The chronicler of the imam counts 16,000 riders and 200,000 men on foot for the emperor. That is far too many. This replay shows 50,000, which is a guess."
+  ],
+  [
+   "disputed",
+   "The first guns in Ethiopia?",
+   "Some historians think that a few of the imam's men had matchlock guns. The chronicle does not make it clear, so none are shown."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Shimbra Kure, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Shimbra_Kure"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Modjo",
+  "note": "A small river in a narrow valley. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    5364,
+    -792
+   ],
+   [
+    5095,
+    -925
+   ],
+   [
+    4841,
+    -1087
+   ],
+   [
+    4605,
+    -1280
+   ],
+   [
+    4365,
+    -1468
+   ],
+   [
+    4104,
+    -1616
+   ],
+   [
+    3832,
+    -1744
+   ],
+   [
+    3567,
+    -1884
+   ],
+   [
+    3330,
+    -2044
+   ],
+   [
+    3101,
+    -2216
+   ],
+   [
+    2845,
+    -2340
+   ],
+   [
+    2570,
+    -2428
+   ],
+   [
+    2280,
+    -2474
+   ],
+   [
+    1983,
+    -2478
+   ],
+   [
+    1695,
+    -2514
+   ],
+   [
+    1425,
+    -2606
+   ],
+   [
+    1160,
+    -2716
+   ],
+   [
+    903,
+    -2853
+   ],
+   [
+    652,
+    -2982
+   ],
+   [
+    351,
+    -2994
+   ],
+   [
+    53,
+    -2990
+   ],
+   [
+    -241,
+    -2967
+   ],
+   [
+    -529,
+    -2907
+   ],
+   [
+    -810,
+    -2813
+   ],
+   [
+    -1090,
+    -2706
+   ],
+   [
+    -1363,
+    -2627
+   ],
+   [
+    -1642,
+    -2577
+   ],
+   [
+    -1923,
+    -2530
+   ],
+   [
+    -2196,
+    -2456
+   ],
+   [
+    -2465,
+    -2357
+   ],
+   [
+    -2737,
+    -2240
+   ],
+   [
+    -3013,
+    -2191
+   ],
+   [
+    -3288,
+    -2131
+   ],
+   [
+    -3564,
+    -2090
+   ],
+   [
+    -3842,
+    -2057
+   ],
+   [
+    -4121,
+    -2047
+   ],
+   [
+    -4390,
+    -2082
+   ],
+   [
+    -4674,
+    -2040
+   ],
+   [
+    -4950,
+    -1976
+   ],
+   [
+    -5212,
+    -1875
+   ],
+   [
+    -5465,
+    -1749
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "10:20",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The chronicle says the dust was so thick that nobody could see."
+  },
+  {
+   "at": "11:20",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 3
+}

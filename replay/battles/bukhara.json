@@ -1,0 +1,1885 @@
+{
+ "id": "bukhara",
+ "title": "Siege of Bukhara, 1220",
+ "summary": "Genghis Khan crossed the Kyzylkum desert and appeared behind the shah's lines. The town opened its gates, and the citadel held out for twelve days.",
+ "date": "February 1220",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Bukhara, an oasis in Uzbekistan",
+  "text": "Flat, watered land with gardens, on the edge of the Kyzylkum desert.",
+  "note": "The citadel and the minaret still stand. The wall around the town is drawn roughly.",
+  "at": [
+   39.7765,
+   64.416
+  ],
+  "label": "Siege of Bukhara",
+  "views": [
+   [
+    "Region",
+    39.7765,
+    64.416,
+    2.4
+   ],
+   [
+    "Battlefield",
+    39.7765,
+    64.416,
+    55.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/bukhara-region.jpg",
+    "x": 0.669189453125,
+    "y": 0.37017822265625,
+    "w": 0.019439697265625,
+    "h": 0.01806640625
+   },
+   {
+    "file": "maps/bukhara-field.jpg",
+    "x": 0.6786661148071289,
+    "y": 0.37919044494628906,
+    "w": 0.0005335807800292969,
+    "h": 0.0003952980041503906
+   }
+  ],
+  "places": [
+   [
+    "Samarkand",
+    39.655,
+    66.96,
+    "city",
+    1,
+    "The shah's army waited here, 220 km to the east"
+   ],
+   [
+    "Otrar",
+    42.852,
+    68.303,
+    "city",
+    1,
+    "Two of his sons still besieged it"
+   ],
+   [
+    "Merv",
+    37.66,
+    62.19,
+    "city",
+    1,
+    "The next great city across the Oxus"
+   ]
+  ]
+ },
+ "terrain": "battles/bukhara-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 1.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 140.0
+ },
+ "figure": {
+  "men": 20,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Genghis Khan",
+     "",
+     ""
+    ],
+    [
+     "Tolui",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Khwarazm",
+   "short": "Khwarazm",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Gur-Khan",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "30,000 to 50,000",
+    "2,000 to 20,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Almost the whole garrison"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,025 and 11,600."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 2332,
+   "hills": 21
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 44,
+   "title": "7 February 1220: out of the desert",
+   "text": "The shah expects the enemy in the east. But Genghis Khan has crossed the Kyzylkum, a desert that no army was thought to cross in this way. Suddenly he stands before Bukhara, far behind the shah's lines.",
+   "sure": [
+    [
+     "attested",
+     "The march through the desert and the date."
+    ],
+    [
+     "approximate",
+     "The route, about 480 km."
+    ]
+   ],
+   "camera": {
+    "r": 114,
+    "f": -81,
+    "dist": 1365,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 42,
+   "title": "The garrison rides out",
+   "text": "After two or three days most of the garrison breaks out of the city and rides for the river Oxus. The Mongols let them pass, follow them and destroy them on the bank.",
+   "sure": [
+    [
+     "attested",
+     "The sortie and its end at the Oxus."
+    ],
+    [
+     "disputed",
+     "Whether it was an attack or a flight."
+    ]
+   ],
+   "camera": {
+    "r": 2383,
+    "f": 976,
+    "dist": 742,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "10:30",
+   "play": 32,
+   "title": "10 February: the gates open",
+   "text": "The elders of the city surrender. Genghis Khan rides to the great mosque. He tells the rich that he is the punishment of God for their sins, and asks where their gold is.",
+   "sure": [
+    [
+     "attested",
+     "The surrender and the visit to the mosque."
+    ],
+    [
+     "disputed",
+     "The famous speech, told by Juvayni."
+    ]
+   ],
+   "camera": {
+    "r": 172,
+    "f": -1112,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:30",
+   "play": 17,
+   "title": "The Ark holds out",
+   "text": "A few hundred men have shut themselves in the citadel and fight day and night. The Mongols drive townspeople in front of them and throw stones and pots of fire.",
+   "sure": [
+    [
+     "attested",
+     "The siege of the citadel, the prisoners and the fire weapons."
+    ]
+   ],
+   "camera": {
+    "r": 158,
+    "f": -279,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "play": 20,
+   "title": "The city burns",
+   "text": "The houses are of wood, and the fire spreads. In a few days most of Bukhara is ash. The brick minaret and the palace stand.",
+   "sure": [
+    [
+     "attested",
+     "The great fire."
+    ],
+    [
+     "disputed",
+     "Whether the Mongols lit it on purpose."
+    ]
+   ],
+   "camera": {
+    "r": 224,
+    "f": -432,
+    "dist": 600,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:00",
+   "play": 20,
+   "title": "The twelfth day",
+   "text": "The wall of the Ark breaks after ten days, and on the twelfth day it falls. Every defender is killed. The people are led out of the ruins, and the young men must march to the next siege: Samarkand.",
+   "sure": [
+    [
+     "attested",
+     "The fall of the Ark and the forced march."
+    ]
+   ],
+   "camera": {
+    "r": 147,
+    "f": -316,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "horse",
+   "label": "Genghis Khan",
+   "men": 16000,
+   "led": "Genghis Khan, Tolui",
+   "about": "With his youngest son Tolui.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     78.0,
+     -3767.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     78.0,
+     -3767.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     84.0,
+     -2030.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     84.0,
+     -2030.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     84.0,
+     -2030.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:18",
+     84.0,
+     -2030.0,
+     0.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     203.0,
+     -823.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     203.0,
+     -823.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     -36.0,
+     -841.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -36.0,
+     -841.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:33",
+     -36.0,
+     -841.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     30.0,
+     -1695.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     30.0,
+     -1695.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:34",
+     30.0,
+     -1695.0,
+     0.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:42",
+     -83.0,
+     -1164.0,
+     0.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -83.0,
+     -1164.0,
+     0.0,
+     700.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_l",
+   "side": "a",
+   "kind": "horse",
+   "label": "Left wing",
+   "men": 12000,
+   "led": "Genghis Khan, Tolui",
+   "about": "Riders with two or three horses each.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-lancer",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -1715.0,
+     -2843.0,
+     30.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -1715.0,
+     -2843.0,
+     30.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -1549.0,
+     -515.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -1549.0,
+     -515.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     -1549.0,
+     -515.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -1477.0,
+     -430.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1477.0,
+     -430.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -1477.0,
+     -430.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     -1477.0,
+     -430.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:33",
+     -1477.0,
+     -430.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:18",
+     -1829.0,
+     -715.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -1829.0,
+     -715.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:00",
+     -1829.0,
+     -715.0,
+     60.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Right wing",
+   "men": 12000,
+   "led": "Genghis Khan, Tolui",
+   "about": "They hunted the garrison to the Oxus.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:55",
+     "08:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1668.0,
+     -3069.0,
+     340.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     1668.0,
+     -3069.0,
+     340.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     1513.0,
+     -326.0,
+     300.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1513.0,
+     -326.0,
+     300.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:02",
+     1513.0,
+     -326.0,
+     300.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:25",
+     1513.0,
+     -326.0,
+     50.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:00",
+     2383.0,
+     976.0,
+     50.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "09:04",
+     2383.0,
+     976.0,
+     50.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.25
+    ],
+    [
+     "10:12",
+     1394.0,
+     64.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "10:30",
+     1394.0,
+     64.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "12:30",
+     1394.0,
+     64.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "12:33",
+     1394.0,
+     64.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "13:18",
+     1930.0,
+     -95.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "13:30",
+     1930.0,
+     -95.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "13:34",
+     1930.0,
+     -95.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "14:42",
+     1448.0,
+     -271.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ],
+    [
+     "15:00",
+     1448.0,
+     -271.0,
+     310.0,
+     1100.0,
+     220.0,
+     0,
+     0,
+     0.9531,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_p",
+   "side": "a",
+   "kind": "foot",
+   "label": "People of the city",
+   "men": 4000,
+   "led": "Genghis Khan, Tolui",
+   "about": "Forced to fill the ditch and walk in front.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:01",
+     "12:29",
+     "front"
+    ],
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     95.0,
+     -153.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     95.0,
+     -153.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     95.0,
+     -153.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     95.0,
+     -153.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     110.0,
+     -136.0,
+     240.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     110.0,
+     -136.0,
+     240.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:36",
+     110.0,
+     -136.0,
+     240.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:06",
+     127.0,
+     -208.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.9473,
+     0.25
+    ],
+    [
+     "12:30",
+     127.0,
+     -208.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.8242,
+     0.25
+    ],
+    [
+     "13:30",
+     127.0,
+     -208.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.8242,
+     0.05
+    ],
+    [
+     "13:34",
+     127.0,
+     -208.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.8242,
+     0.05
+    ],
+    [
+     "14:42",
+     111.0,
+     -267.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.8066,
+     0.25
+    ],
+    [
+     "15:00",
+     111.0,
+     -267.0,
+     250.0,
+     300.0,
+     50.0,
+     0,
+     0,
+     0.7656,
+     0.25
+    ]
+   ],
+   "from": "09:00"
+  },
+  {
+   "id": "m_t",
+   "side": "a",
+   "kind": "gun",
+   "label": "Machines",
+   "men": 25,
+   "led": "Genghis Khan, Tolui",
+   "about": "Stones and fire pots. The number is a guess.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:35",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:32",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     191.0,
+     -1104.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     191.0,
+     -1104.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     191.0,
+     -1104.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     191.0,
+     -1104.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     107.0,
+     -671.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     107.0,
+     -671.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     107.0,
+     -671.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:30",
+     107.0,
+     -671.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:34",
+     107.0,
+     -671.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:42",
+     110.0,
+     -601.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     110.0,
+     -601.0,
+     0.0,
+     300.0,
+     40.0,
+     0,
+     0,
+     1,
+     0.25
+    ]
+   ],
+   "from": "09:00"
+  },
+  {
+   "id": "k_s",
+   "side": "b",
+   "kind": "horse",
+   "label": "The garrison",
+   "men": 8000,
+   "led": "Gur-Khan",
+   "about": "Turkish horsemen of the shah.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     191.0,
+     493.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     191.0,
+     493.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     191.0,
+     493.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.713,
+     0.85
+    ],
+    [
+     "09:00",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.0433,
+     0.85
+    ],
+    [
+     "10:30",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.0433,
+     0.05
+    ],
+    [
+     "12:30",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.0433,
+     0.05
+    ],
+    [
+     "13:30",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.0433,
+     0.05
+    ],
+    [
+     "15:00",
+     1870.0,
+     1697.0,
+     50.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.0433,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "k_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the walls",
+   "men": 3000,
+   "led": "Gur-Khan",
+   "about": "Townsmen who laid down their bows after three days.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -71.0,
+     -884.0,
+     320.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -71.0,
+     -884.0,
+     320.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9898,
+     0.25
+    ],
+    [
+     "09:00",
+     -71.0,
+     -884.0,
+     320.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9898,
+     0.05
+    ],
+    [
+     "09:04",
+     -71.0,
+     -884.0,
+     320.0,
+     900.0,
+     60.0,
+     0,
+     0,
+     0.9898,
+     0.05
+    ],
+    [
+     "10:12",
+     -12.0,
+     518.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9883,
+     0.05
+    ],
+    [
+     "10:30",
+     -12.0,
+     518.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9796,
+     0.05
+    ],
+    [
+     "12:30",
+     -12.0,
+     518.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9796,
+     0.05
+    ],
+    [
+     "12:33",
+     -12.0,
+     518.0,
+     320.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9796,
+     0.05
+    ],
+    [
+     "12:56",
+     -12.0,
+     518.0,
+     120.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9796,
+     0.85
+    ],
+    [
+     "13:18",
+     202.0,
+     774.0,
+     120.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.9674,
+     0.85
+    ],
+    [
+     "13:30",
+     202.0,
+     774.0,
+     120.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8982,
+     0.85
+    ],
+    [
+     "15:00",
+     202.0,
+     774.0,
+     120.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8473,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "k_a",
+   "side": "b",
+   "kind": "foot",
+   "label": "Defenders of the Ark",
+   "men": 600,
+   "led": "Gur-Khan",
+   "about": "Led by Gur-Khan, a Mongol who had fled from Genghis Khan.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mamluk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:35",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:32",
+     "13:29",
+     "front"
+    ],
+    [
+     "13:34",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     0.5929,
+     0.25
+    ],
+    [
+     "13:30",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     0.2875,
+     0.25
+    ],
+    [
+     "15:00",
+     248.0,
+     -383.0,
+     320.0,
+     220.0,
+     100.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Town wall",
+   "kind": "wall",
+   "height": 9,
+   "line": [
+    [
+     -381.0,
+     -987.0
+    ],
+    [
+     -1031.0,
+     -297.0
+    ],
+    [
+     -825.0,
+     547.0
+    ],
+    [
+     12.0,
+     1079.0
+    ],
+    [
+     840.0,
+     602.0
+    ],
+    [
+     1043.0,
+     -222.0
+    ],
+    [
+     504.0,
+     -931.0
+    ],
+    [
+     -381.0,
+     -987.0
+    ]
+   ],
+   "r": -381.0,
+   "f": -987.0,
+   "note": "Mud brick, with several gates."
+  },
+  {
+   "name": "The Ark",
+   "kind": "wall",
+   "height": 18,
+   "line": [
+    [
+     275.0,
+     -564.0
+    ],
+    [
+     65.0,
+     -388.0
+    ],
+    [
+     222.0,
+     -201.0
+    ],
+    [
+     432.0,
+     -377.0
+    ],
+    [
+     275.0,
+     -564.0
+    ]
+   ],
+   "r": 275.0,
+   "f": -564.0,
+   "note": "The citadel, on a mound as high as a house of six floors."
+  },
+  {
+   "name": "The Ark",
+   "kind": "town",
+   "r": 248.0,
+   "f": -383.0,
+   "note": "Citadel and palace. It has been rebuilt many times."
+  },
+  {
+   "name": "Kalyan Minaret",
+   "kind": "town",
+   "r": 116.0,
+   "f": 5.0,
+   "note": "Built in 1127, 46 m high. It survived the fire."
+  },
+  {
+   "name": "Bukhara",
+   "kind": "city",
+   "r": 51.0,
+   "f": 393.0,
+   "note": "A city of scholars and one of the richest in Asia."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Reports of the garrison run from 2,000 to 20,000 men. Genghis Khan had perhaps 30,000 to 50,000."
+  ],
+  [
+   "disputed",
+   "Who was Gur-Khan?",
+   "Juvayni names him as a Mongol who had deserted to the shah. Some historians doubt it."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Mongols",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Khwarazm",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Bukhara, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Bukhara"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Dust is assumed after the ride through the desert."
+  },
+  {
+   "at": "07:30",
+   "light": "night",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The hour and the weather are assumed."
+  },
+  {
+   "at": "09:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "12:30",
+   "light": "dusk",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The smoke of the burning city."
+  },
+  {
+   "at": "13:30",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 2
+}

@@ -11,7 +11,7 @@ city Messina 38.194 15.556 Where the League fleet gathered
 city Corfu 39.624 19.922 A Venetian stronghold on the way
 side a #1668a8
 side b #2f7d4f
-phase 90 09:00 Two fleets at sunrise :: The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 270. Together they carry well over 100,000 men, many of them chained to the oars. :: attested=The four divisions of the League in a line from north to south, and the names of the commanders.
+phase 90 09:00 Two fleets at sunrise :: The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 280. Together they carry well over 100,000 men, many of them chained to the oars. :: attested=The four divisions of the League in a line from north to south, and the names of the commanders.
 phase 60 The floating batteries :: Six heavy Venetian ships, the galleasses, lie ahead of the line. Their guns tear holes in the Ottoman formation as it rows past. The wind, which had helped the Ottomans, turns. :: attested=The fire of the galleasses and the change of wind around noon.
 phase 60 The northern wing :: Close to the shore Mehmed Siroco tries to slip round the Venetians. Barbarigo turns to meet him and is killed by an arrow. Then the Ottoman wing is pushed on to the shallows, and Siroco dies too. :: attested=The death of both commanders. ; approximate=How the ships turned towards the shore.
 phase 75 Deck to deck :: In the centre the two flagships crash together. Soldiers fight from deck to deck. After about two hours Ali Pasha is killed and his ship is taken. :: attested=The ramming of the Real, the boarding and the death of Ali Pasha.

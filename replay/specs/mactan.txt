@@ -1,0 +1,51 @@
+# dead 15 12
+at 10.3140 124.0150
+bearing 180
+scale 0.3
+exag 1.2
+cover tropical
+sea
+side a #c2701e
+side b #2b4a8c
+count b men and boats
+where The north-east shore of Mactan island, near Cebu :: A flat shore behind a wide, shallow reef. Large boats could not come close. :: The monuments stand near this bay. The exact beach is not known.
+city Cebu 10.293 123.902 Home of Humabon, Magellan's new ally
+city Limasawa 9.920 125.070 An earlier stop of the expedition
+city Tidore 0.680 127.400 One of the Spice Islands, reached in November
+flood -5600,-5600 5600,-5600 5600,-250 1500,-180 700,-120 0,-60 -700,-120 -1500,-200 -5600,-250
+place town;size=260;style=thatch;landmark=null -520 520 Bulaia :: The village by the shore. Its houses were burned.
+place town;size=240;style=thatch;landmark=null 620 640 Village of Lapulapu :: Position approximate.
+view 1 100,-1900,1000
+view 2 0,-450,800
+view 3 0,40,620
+view 4 -220,200,620
+view 5 0,-300,560
+view 6 0,-1500,1000
+phase 60 05:00 Boats in the dark :: Lapulapu, a chief of Mactan, will not obey the king of Cebu or the king of Spain. Magellan comes with 60 men in three boats to force him. The men of Cebu follow, but Magellan tells them to stay in their boats and watch. :: attested=The refusal, the 60 men and the order to only watch, as told by Pigafetta, who was there.
+phase 45 A long way through the water :: At daylight 49 men jump out and wade to the shore in water up to their thighs. Eleven stay with the boats. Rocks and a reef keep the boats and the ships far away. :: attested=The 49 men, the water and the reef.
+phase 40 Three groups of warriors :: About 1,500 warriors wait in three groups and attack from the front and from both sides. The guns and crossbows shoot for half an hour from too far away and do little harm. :: attested=The three groups and the useless shooting. ; approximate=The number of warriors is Pigafetta's.
+phase 30 Burning houses :: Magellan sends some men to burn the houses and frighten the people. It makes them furious. Stones, spears and arrows rain on the legs of the Spaniards, where they have no armour. :: attested=The fire and the aim at the legs.
+phase 45 Magellan falls :: A poisoned arrow hits Magellan in the leg. He orders a slow retreat, but most of his men run. A few stay with him in the shallow water for about an hour. Then he is struck down with swords and spears. :: attested=The wound, the fight in the water and his death.
+phase 60 The voyage goes on :: The others reach the boats and leave their dead behind. Of the five ships that left Spain, one comes home in September 1522, the first to sail round the world. The Philippines honour Lapulapu as a national hero. :: attested=The return in 1522.
+unit l_c a foot 420 mactan-spear 0,900,180,380,90 Lapulapu :: Chief of Mactan. Nothing is known about where he stood.
+. | 0,620 | !0,190 *0.998 | !. *0.996 | !-30,-130,180,300,80 *0.99 | 0,350
+unit l_e a foot 440 mactan-spear -900,800,160,380,90 Eastern group :: They came round the side of the landing party.
+. | -760,560 | !-330,120,120,320,80 *0.998 | !. *0.996 | !-330,-190,110,300,80 *0.99 | -650,450,160
+unit l_w a foot 440 mactan-spear 900,800,200,380,90 Western group :: They held long wooden shields.
+. | 760,560 | !340,120,240,320,80 *0.998 | !. *0.996 | !300,-190,250,300,80 *0.99 | 650,450,200
+unit l_b a light 200 mactan-bow 0,1050,180,420,50 Archers :: Bows, bamboo spears and stones.
+. | 0,760 | !0,320 *0.998 | !. | !0,40 *0.995 | 0,520
+unit s_m b foot 17 conquistador 0,-1750,0,50,16 Ferdinand Magellan :: Portuguese captain in the service of Spain.
+. | 0,-250 @0-0.9 | !0,20 @0-0.4 | !. *0.95 | !0,-330,0 @0.1-0.7 *0.55 | !~20,-1300,180 *0.5
+unit s_a b foot 18 conquistador 70,-1750,0,50,16 Swords and shields :: Volunteers from the three ships, most of them sailors.
+. | 70,-250 @0-0.9 | !70,10 @0-0.4 | !. *0.95 | !~70,-900,180 *0.92 | 60,-1680,180
+unit s_h b foot 14 musketeer-1600 -80,-1750,0,50,12 Guns and crossbows :: They fired until nothing was left.
+. | -80,-300 @0-0.9 | !-80,-60 @0-0.4 | !-420,330,340,40,16 *0.95 | !~-90,-900,180 @0.1-0.8 *0.88 | -80,-1680,180
+unit s_b b ship 3 canoe 0,-1800,0,240,30 Three boats :: Eleven men stayed here with the small guns.
+. | . | !. | !. | . | 0,-3600,180 @0.35-1
+unit s_c b ship 20 canoe 900,-2300,0,760,160 Boats of Cebu :: Humabon and Zula watched from here.
+. | . | . | . | . | 500,-4200,180 @0.35-1
+unit s_s b ship 3 carrack -700,-4300,90,900,60 The ships :: Trinidad, Concepción and Victoria, too far away for their guns.
+. | . | . | . | . | .
+doubt disputed Who killed Magellan :: Stories say that it was Lapulapu himself. Pigafetta names nobody.
+doubt approximate Boats in the numbers :: The strength of the Spanish side counts 49 men on the beach and each boat or ship as one.

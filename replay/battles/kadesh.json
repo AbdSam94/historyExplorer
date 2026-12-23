@@ -2614,6 +2614,16 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 1.6 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Egypt",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Hittites",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2787,5 +2797,15 @@
     5500
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "09:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 5
 }

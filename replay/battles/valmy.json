@@ -95,7 +95,7 @@
   "b": {
    "name": "Prussia and allies",
    "short": "Prussia and allies",
-   "color": "#26406e",
+   "color": "#c79a18",
    "leaders": [
     [
      "Duke of Brunswick",
@@ -1911,5 +1911,28 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "07:00",
+   "weather": "fog",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Heavy rain on the march, and fog and rain in the morning."
+  },
+  {
+   "at": "09:00",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The fog lifted."
+  },
+  {
+   "at": "15:00",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "assumed"
+  }
+ ],
+ "month": 9
 }

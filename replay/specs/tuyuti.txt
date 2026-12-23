@@ -1,0 +1,65 @@
+at -27.1900 -58.5500
+bearing 0
+scale 1.5
+exag 1
+cover tropical
+level outline
+lossword lost
+dead 4228 13000
+river 170 -5400,1500 -3000,1550 -1500,1350 0,1450 1500,1300 3000,1500 5400,1400 Northern swamp :: The Estero Rojas and the marshes beside it. The line is a sketch.
+where Tuyutí, Ñeembucú, Paraguay :: Flat, wet grassland with palm woods, between two long swamps. :: The region is certain. Swamps change every year, so their shape here is only a sketch.
+city Asunción -25.282 -57.635 Capital of Paraguay
+city Corrientes -27.480 -58.834 In Argentina, across the river
+city Humaitá -27.067 -58.500 The fortress that closed the river
+wood -4600,-1700 -2300,-1500 -1900,-200 -2200,700 -4500,900
+wood 2600,-200 4600,-600 4800,900 2900,800
+place opencamp -500 -1700 Brazilian camp ::
+place opencamp 1300 -1700 Argentine camp ::
+place opencamp 300 2600 Paraguayan camp ::
+trench 6 -520,-330 -200,-290 200,-290 520,-330 Mallet's ditch :: Hidden in the grass in front of the guns.
+side a #3f9a4f
+side b #b8322c
+view 3 0,-250,1100,-35,22
+view 6 0,300,2600,-30,28
+phase 120 09:55 The camp in the swamp :: Paraguay is at war with Brazil, Argentina and Uruguay at once. On 24 May 1866 their 35,000 men camp between two swamps, with Bartolomé Mitre, the president of Argentina, in command. Francisco Solano López wants to destroy them in one morning. :: attested=The three allies, the swamps and the plan.
+phase 40 A rocket :: At five to twelve a rocket goes up. The Paraguayans come out of the woods and the swamp in long red lines, barefoot. The men from Uruguay stand in front and are thrown back. :: attested=The rocket at 11:55 and the retreat of the Uruguayans.
+phase 60 Mallet's ditch :: Emílio Mallet has dug a hidden ditch in front of his guns. Horsemen charge it again and again. "Let them come," he says. "They won't pass through here." His guns fire so fast that people call them a revolver. :: attested=The ditch and the nickname of the guns. ; attested=Mallet's words, as they are handed down.
+phase 60 Osório's horse :: On the left Barrios breaks out of the woods. Sampaio's division holds, and he is wounded to death. General Osório rides wherever the line is thin and brings up men from behind. :: attested=Sampaio's wounds and the reserves that Osório brought.
+phase 50 The riders on the right :: Resquín's 7,000 horsemen scatter the Argentine cavalry. Then they run into foot soldiers in squares and into guns, and are shot to pieces. :: attested=The defeat of the Argentine horsemen and the failure in front of the guns.
+phase 60 Four hours :: By four it is over. About 6,000 Paraguayans are dead and 7,000 wounded. It is the bloodiest battle in the history of South America. The war goes on for four more years and kills a great part of Paraguay's people. :: attested=The hour and the rank among the battles of the continent. ; disputed=How many people Paraguay lost in the war.
+unit a_u a foot 1200 uruguayan 0,350,0,350,70 Uruguayans under Flores :: The president of Uruguay led them himself.
+. | !0,100 *0.8 | ~250,-750,180 *0.65 | . | . | .
+unit a_v a foot 2200 brazilian -400,150,0,450,70 Vanguard ::
+. | !-350,-50 *0.92 | ~-500,-750,180 *0.88 | !-700,-500,-20 *0.82 | . | .
+unit a_m a gun 28 field-gun 0,-420,0,850,20 Mallet's guns :: Emílio Mallet was born in France. Today he is the patron of the Brazilian artillery.
+. | !. | !. *0.97 | !. | !. | .
+unit a_s a foot 5000 brazilian -950,-750,-10,700,120 Sampaio's division :: Antônio de Sampaio had joined as a common soldier. He died of his wounds.
+. | -950,-550 | !-1050,-350,-20 *0.93 | !-1150,-300,-40 *0.8 | !*0.78 | -1100,-100
+unit a_l a foot 5000 brazilian -1600,-1200,-40,700,120 Left wing ::
+. | . | !-1650,-900,-60 *0.96 | !-1600,-800,-65 *0.86 | !*0.84 | -1750,-600
+unit a_o a foot 6000 brazilian -400,-1500,0,900,150 Reserve under Osório :: Manuel Luís Osório was loved by his soldiers. After this day he was a hero.
+. | . | -300,-900 *0.98 | !-900,-800,-30 *0.92 | !-200,-650,0 *0.9 | -100,0
+unit a_b a horse 2700 brazilian-rider -1300,-2100,-20,600,120 Mena Barreto's cavalry :: Many of them fought on foot, because their horses were dead.
+. | . | . | !-1950,-1250,-60 *0.92 | !-2100,-900,-50 *0.9 | -1900,-300
+unit a_a1 a foot 4600 argentine 950,-650,10,700,120 Argentine First Corps :: Under Wenceslao Paunero.
+. | 950,-550 | !950,-450 *0.96 | !. *0.94 | !1000,-400,30 *0.91 | 900,0
+unit a_a2 a foot 4600 argentine 1700,-900,30,700,120 Argentine Second Corps ::
+. | . | !. *0.99 | !. *0.97 | !1750,-800,50 *0.92 | 1700,-300
+unit a_c a horse 2300 argentine-rider 2250,-250,40,600,120 Horsemen of Cáceres and Hornos ::
+. | . | 2300,-100 | !*0.9 | ~1750,-1700,190 *0.7 | 1900,-1300,20
+unit p_d b foot 6000 paraguayan 100,2100,180,900,130 José Díaz :: The best loved general of Paraguay.
+. | !50,650 *0.96 | !0,-50 *0.75 | !50,0 *0.55 | !~100,900,0 *0.48 | ~200,2300
+unit p_dh b horse 1000 paraguayan-rider -500,2100,180,400,100 Horsemen of the centre ::
+. | -300,750 | !-100,-170 *0.5 @0-0.5 | !*0.3 | ~-100,1100,0 *0.28 | ~0,2400
+unit p_b b foot 8000 paraguayan -2300,1900,170,700,180 Vicente Barrios :: A brother-in-law of López. His men had come along a hidden path between the woods and the swamp.
+. | -2500,400,150 | !-2050,-250,125 *0.92 | !-1850,-350,120 *0.65 | !~-2400,200,-20 *0.52 | ~-2300,1900,0
+unit p_bh b horse 1000 paraguayan-rider -2900,2000,170,400,100 Horsemen of Barrios ::
+. | -2900,300 | !-2500,-900,100 *0.85 | !-2350,-1150,80 *0.5 | ~-2800,100,-10 *0.4 | ~-2700,2000,0
+unit p_r b horse 7000 paraguayan-rider 2400,2000,190,1000,200 Francisco Resquín :: Almost all of Paraguay's cavalry.
+. | 2500,1000 | !2450,200,200 *0.97 | !2300,0,210 *0.88 | !1950,-350,215 *0.42 @0-0.4 | ~2300,2200,0 *0.36
+unit p_rf b foot 3000 paraguayan 1900,2300,185,600,130 Resquín's foot ::
+. | 1700,1000 | !1300,150,190 *0.85 | !1250,0 *0.65 | !~1500,900,0 *0.5 | ~1500,2300
+unit p_m b foot 6000 paraguayan 600,3500,180,900,150 Reserve under Marcó :: They stayed at the camp with the heavy guns.
+. | . | . | . | . | .
+doubt disputed How many attacked :: López sent between 20,000 and 26,000 men forward. The replay also shows a reserve of 6,000 that did not fight.
+doubt disputed Losses of the allies :: They reported 996 dead and 3,232 wounded. Some Paraguayan writers think it was far more.

@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.49
+  ],
+  [
+   17.09,
+   9.98
+  ],
+  [
+   27.87,
+   11.52
+  ],
+  [
+   40.19,
+   8.36
+  ],
+  [
+   49.35,
+   8.98
+  ],
+  [
+   59.14,
+   9.39
+  ]
+ ],
+ "lines": [
+  "November, seventeen fifty-nine. France plans to land an army in Britain. Its fleet of twenty-one ships has slipped out of Brest, to fetch the soldiers. In a rising storm, Admiral Hawke finds it, and signals a general chase.",
+  "The French admiral runs for the bay. Without pilots, he is sure, nobody will follow him among the rocks. Hawke has no pilots. So he follows the French.",
+  "The bay is a chaos of wind, waves, and guns. Two French ships open their lower gun ports, take in water, and sink, with almost everybody on board. A third gives up.",
+  "At five, in the dark, Hawke signals to anchor. All night, ships in trouble fire their guns, and nobody can tell whose they are.",
+  "In the morning, the French flagship wakes up among the British. It runs ashore, where it is burnt. Two British ships are wrecked on the same rocks.",
+  "Some French ships throw their guns overboard, to escape up a small river. The invasion is off. For the rest of the war, Britain rules the sea."
+ ]
+}

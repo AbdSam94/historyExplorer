@@ -1,0 +1,42 @@
+# dead 3500 10000
+at 39.1000 42.5850
+bearing 315
+scale 1.5
+exag 1.5
+cover steppe
+lossword lost
+where South of Malazgirt, eastern Turkey :: Dry, open steppe north of Lake Van, rising gently to the south. :: The town is certain. The place of the battle on the plain is an estimate.
+city Ahlat 38.753 42.495 Half of the Byzantine army had been sent here
+city Constantinople 41.009 28.980 Months of marching away
+city Aleppo 36.202 37.134 Alp Arslan turned back from here
+place town 730 3988 Manzikert :: Retaken by the Byzantines three days before.
+place camp 590 2870 Byzantine camp :: Near the town.
+place camp 46 -1828 Seljuk camp :: Found empty in the afternoon.
+phase 90 11:00 A divided army :: Emperor Romanos wants to drive the Turks out of Armenia. He has sent about half of his army off to Ahlat, and it never returns. Turkish riders in his pay have changed sides. He attacks all the same. :: attested=The missing half of the army and the riders who went over. ; disputed=Army sizes.
+phase 120 The crescent gives way :: The Byzantines advance in one long line. Alp Arslan's horsemen form a half moon about 4 km away. The middle slowly falls back, while the tips shoot arrows into both ends of the line. :: attested=The crescent, the slow retreat in the centre and the arrows on the wings.
+phase 90 An empty camp :: Late in the afternoon the emperor reaches the Seljuk camp, but there is nobody to fight. The wings have suffered badly. :: attested=The capture of the camp.
+phase 60 A signal misread :: As it gets dark Romanos orders the army to turn back. The right wing does not understand the signal. Andronikos Doukas, who leads the rear and hates the emperor, simply marches away. :: attested=The confusion and the withdrawal of Doukas. ; disputed=Whether he spread the rumour that the emperor was dead.
+phase 90 The ring closes :: The Seljuks charge. The right wing breaks first, then the left. The middle, with the emperor and his Varangian guards, is surrounded. :: attested=The order in which the wings broke, and the encirclement.
+phase 60 The emperor is taken :: Romanos, wounded, becomes a prisoner. Alp Arslan treats him well and lets him go for a ransom. But civil war breaks out in the empire, and within twenty years most of Anatolia is Turkish. :: attested=The capture and release. ; approximate=The pace of Turkish settlement.
+unit s_l a horse 9000 horse-archer -1700,-150,20,1100,160 Left tip of the crescent :: Riders who shoot and turn away.
+. | !-1750,-750,45 *0.9665 | !-1500,-1500,60 *0.933 | !-1450,-1200,60 | !-650,-450,85 *0.9061 | .
+unit s_r a horse 9000 horse-archer 1700,-150,340,1100,160 Right tip of the crescent :: Turkish riders from many clans.
+. | !1750,-750,315 *0.9665 | !1500,-1500,300 *0.933 | !1450,-1200,300 | !650,-450,275 *0.9061 | .
+unit s_c a horse 10000 horse-archer 0,-500,0,1500,180 Centre :: Led by the general Taranges.
+. | !0,-1800 *0.9665 | 0,-2600 @0-0.7 *0.9531 | 0,-2300 | !0,-1450 *0.8659 | .
+unit s_g a horse 5000 mamluk 0,-900,0,700,160 Alp Arslan and his guard :: He dressed in white, ready to die.
+. | 0,-2100 | 0,-2950 @0-0.7 | 0,-2650 | !-100,-1750,0 *0.9061 | .
+unit s_f a foot 7000 saracen 0,-1500,0,1100,140 Foot soldiers :: They guarded camp and horses.
+0,-1700 | 0,-2600 | 0,-3400 @0-0.7 | . | 0,-2900 | 0,-2400
+unit r_c b foot 9500 byzantine 0,1500,180,1200,150 The emperor's centre :: Troops from Anatolia and the guard regiments.
+0,1200 | !0,-900 *0.9836 | 0,-1750 @0-0.8 | 0,-1250,0 | !0,-1050,0,700,220 *0.6721 | !*0.5246
+unit r_v b foot 1500 housecarl 0,1300,180,400,80 Varangian Guard :: Northmen and Rus with big axes, sworn to the emperor.
+0,1000 | !0,-1080 *0.9836 | 0,-1930 @0-0.8 | 0,-1430,0 | !0,-1230,0,260,120 *0.5902 | !*0.3443
+unit r_l b horse 7000 byzantine-rider 1150,1500,180,900,130 Left wing, Bryennios :: Troops from the European provinces.
+1150,1200 | !1100,-800 *0.9508 | !1050,-1500 *0.918 | 1050,-1000,0 | !~1200,900,0 @0.2-1 *0.7705 | ~1300,2600,0 *0.7377
+unit r_r b horse 7000 byzantine-rider -1150,1500,180,900,130 Right wing, Alyates :: Cappadocians and Armenians.
+-1150,1200 | !-1100,-800 *0.9508 | !-1050,-1500 *0.918 | -1000,-1300,60 | !~-1300,1000,0 *0.6721 | ~-1400,2600,0 *0.6311
+unit r_d b foot 10000 byzantine,levy 0,2100,180,1700,130 Rear, Andronikos Doukas :: Nobles' private troops. His family wanted the throne.
+0,1800 | 0,-100 | 0,-900 | ~0,900,0 *0.9918 | ~0,2900,0 | ~0,3900,0
+unit r_t b horse 2000 horse-archer -2100,1700,180,400,120 Turkish riders in Byzantine pay :: They spoke the same language as the enemy.
+~-2300,300,180 | - | - | - | - | -

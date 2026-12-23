@@ -2752,5 +2752,37 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "11:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Heat and haze are assumed for June on the open plain."
+  },
+  {
+   "at": "13:30",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The dust of so many riders is assumed."
+  },
+  {
+   "at": "16:15",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "17:09",
+   "light": "dusk"
+  },
+  {
+   "at": "17:45",
+   "light": "night",
+   "note": "The Romans marched away in the dark."
+  }
+ ],
+ "month": 6
 }

@@ -1,0 +1,42 @@
+# dead 2000 20000
+at 38.3370 -3.5560
+bearing 180
+scale 1.2
+exag 1.2
+cover mediterranean
+where Near Santa Elena, on the southern side of the Sierra Morena, Spain :: Rough, hilly ground with bushes and olive trees, at the foot of the mountain passes. :: Arrowheads found by archaeologists point to this place. The lines are approximate.
+city Toledo 39.857 -4.024 Where the crusade gathered
+city Baeza 37.993 -3.471 Taken days later
+city Seville 37.389 -5.984 The caliph fled in this direction
+place camp 0 -2000 Christian camp :: On a flat hilltop, today called the king's table.
+place camp 0 1500 The caliph's red tent :: On a hill, inside a ring of guards.
+phase 90 07:00 A shepherd shows the way :: Three kings, of Castile, Aragon and Navarre, march south together. The Almohads block the pass, but a local shepherd knows another path over the mountains. On 16 July 1212 the two armies stand face to face. :: attested=The hidden path and the three kings. ; approximate=The numbers. Old writers give several hundred thousand.
+phase 60 The first charge :: The knights of Castile ride through the light troops in front and up the slope. There the main Almohad line stops them. :: attested=The attack and the hard fight at close quarters.
+phase 90 The line bends :: Riders with bows come round the sides. The first and second lines of the Christians are close to breaking. :: attested=The crisis before the last charge. ; guess=How far each line moved.
+phase 60 Three kings charge :: Alfonso of Castile takes the last reserve forward himself. Peter of Aragon and Sancho of Navarre charge on both sides. The knights of Santiago break a gap in the line. :: attested=The charge of the kings and the gap made by the Order of Santiago.
+phase 60 The ring of guards :: Sancho's knights reach the caliph's tent. His bodyguards stand and die around it. The caliph, Muhammad al-Nasir, escapes on horseback. :: attested=The fight at the tent and the caliph's escape. ; disputed=The guards were not chained together. That was probably a wrong translation.
+phase 90 The road to the south :: The pursuit goes on until dark. Within forty years Córdoba and Seville belong to Castile, and only Granada stays Muslim. :: attested=The heavy Almohad losses and the taking of Baeza and Úbeda. ; approximate=The figures for the dead.
+unit c_v a horse 1500 knight 0,-1300,0,420,100 Van, López de Haro :: The lord of Biscay led the first charge.
+0,-900 | !0,350 *0.9439 | !0,250 *0.8397 | !50,520 *0.8077 | !100,1150 *0.7756 | 150,2400
+unit c_o a horse 1200 crusader 0,-1550,0,420,100 Knights of the orders :: Santiago, Calatrava, Templars and Hospitallers.
+0,-1150 | 0,-150 | !0,120 *0.8878 | !-60,600 *0.8397 | !-80,1200 *0.8077 | -50,2400
+unit c_f a foot 4300 levy,crossbow 0,-1800,0,900,140 Town militias of Castile :: Citizens of Toledo, Madrid, Ávila and other towns.
+0,-1400 | 0,-500 | !0,-80 *0.9439 | !0,350 *0.8958 | !0,900 *0.8718 | 0,1500
+unit c_k a horse 1000 knight 0,-2100,0,360,100 King Alfonso VIII and the reserve :: Beaten by the Almohads at Alarcos 17 years before.
+. | 0,-1200 | 0,-700 | !0,480 *0.9599 | !40,1050 *0.9199 | 0,1500
+unit c_a a horse 2500 crusader,knight -900,-1450,0,560,120 Left, Peter II of Aragon :: He fell in battle a year later.
+-900,-1000 | !-900,200 *0.9599 | !-900,120 *0.9038 | !-850,520 *0.8718 | !-650,1150 *0.8478 | -500,2300
+unit c_n a horse 2500 crusader,knight 900,-1450,0,560,120 Right, Sancho VII of Navarre :: He came with only 200 knights. Town militias fought beside them.
+900,-1000 | !900,200 *0.9599 | !900,120 *0.9038 | !850,560 *0.8718 | !250,1400,320 *0.8317 | 100,2300
+unit a_l b light 5000 archer,slinger 0,200,180,2400,120 Volunteers and skirmishers :: Men who had come for a holy war.
+!*0.9672 | !~0,600,0 *0.6719 | !0,480,180 *0.5844 | !~0,1000,0 *0.3438 | ~0,1900,0 *0.1798 | ~0,3400,0 *0.1033
+unit a_c b foot 11000 saracen 0,800,180,1900,180 Main line :: Berbers from the Atlas Mountains, with long spears.
+. | !0,650 *0.9234 | !0,520 *0.8469 | !0,850 *0.6719 | !~0,1700,0 *0.2892 | ~0,3300,0 *0.1689
+unit a_w b horse 2500 horse-archer 1350,700,180,560,120 Riders on the western side :: Arabs and Turks who shot from the saddle.
+. | 1300,350 | !1250,-150,240 *0.9234 | !1200,500,180 *0.7266 | ~1100,1900,0 *0.4532 | ~900,3900,0 *0.3657
+unit a_e b horse 2500 horse-archer -1350,700,180,560,120 Riders on the eastern side :: Some had not been paid for months.
+. | -1300,350 | !-1250,-150,120 *0.9234 | !-1200,500,180 *0.7266 | ~-1100,1900,0 *0.4532 | ~-900,3900,0 *0.3657
+unit a_g b foot 3000 mahdist 0,1450,180,520,200 The caliph's guard :: Black African soldiers with spears set in the ground.
+. | . | . | . | !*0.2892 | *0.02
+unit a_r b foot 2000 saracen 0,1900,180,900,120 Andalusian troops :: They left early, angry with the caliph.
+. | . | . | ~0,2900,0 *0.9672 | ~200,4000,0 *0.8906 | *0.8688

@@ -1,0 +1,62 @@
+at 13.00 107.90
+bearing 0
+scale 95
+exag 2.5
+sea
+cover tropical
+clock days
+dead 44300 45000
+lossword lost
+level outline
+where South Vietnam :: A long narrow country with mountains in the west and rice fields in the south. :: One step on this field is 95 steps in life. The attacks hit more than 100 towns, and only the largest are shown.
+city Hanoi 21.028 105.854 Capital of North Vietnam
+city Phnom Penh 11.556 104.928 Capital of Cambodia
+place city -1370 -2597 Saigon :: 
+place city -365 4059 Hue :: The old imperial city.
+place town 343 3568 Da Nang :: 
+place hill -1336 4270 Khe Sanh :: A base of the Marines, under siege.
+place town 114 1579 Kontum :: 
+place town 114 1146 Pleiku :: 
+place town 160 -374 Ban Me Thuot :: Today Buôn Ma Thuột.
+place town 1473 -877 Nha Trang :: 
+place town -2421 -3474 Can Tho :: 
+place town -1735 -3229 Ben Tre :: 
+side a #1668a8
+side b #b8322c
+phase 120 04:00 January 1968: eyes on Khe Sanh :: Half a million Americans are fighting in Vietnam, and their general says that the end comes into view. On 21 January a siege begins at Khe Sanh, far in the north. That is where everybody looks. :: attested=The optimism of General Westmoreland and the siege. ; disputed=Whether Khe Sanh was only a trick.
+phase 120 New Year :: Tet is the greatest festival of the year, and both sides have promised a truce. Many South Vietnamese soldiers have gone home. In the night of 31 January some 80,000 fighters attack almost every large town at once. :: attested=The truce, the date and the attack on more than 100 towns.
+phase 120 Saigon :: Nineteen men blow a hole in the wall of the American embassy and fight in its garden for six hours. Millions see it on television. The general rising that the attackers hoped for does not come. :: attested=The attack on the embassy and the missing rising.
+phase 150 Hue :: Hue is held for almost four weeks. Marines take it back house by house, and most of the old city is destroyed. In the weeks of occupation the attackers shoot thousands of people and bury them in pits. :: attested=The battle until late February, the destruction and the mass graves. ; disputed=The number of victims, most often given as about 2,800.
+phase 110 Beaten, and yet :: Almost everywhere the attackers are thrown back within days, with terrible losses. The Viet Cong never quite recover. :: attested=The military defeat. ; estimated=The losses.
+phase 110 At home :: But Americans no longer believe what they are told. In March President Johnson stops part of the bombing and says that he will not stand again. The last American soldiers leave five years later. :: attested=Johnson's speech of 31 March and the withdrawal in 1973. ; disputed=How much Tet itself changed opinion.
+unit s_n a foot 170000 american-1968 -300,3300,0,900,250 American Marines and soldiers in the north :: 
+-300,3600 | !*0.99 | . | !-330,3850 *0.975 | *0.97 | .
+unit s_k a foot 6000 american-1968 -1336,4250,-20,150,100 Garrison of Khe Sanh :: 
+!. *0.98 | !*0.96 | !*0.94 | !*0.92 | !*0.9 | .
+unit s_c a foot 160000 american-1968 700,900,-60,1700,250 Americans and South Koreans in the middle :: 
+. | !*0.99 | !400,1000 *0.985 | *0.98 | . | .
+unit s_s a foot 180000 american-1968 -1100,-2100,-70,1100,250 Americans round Saigon :: 
+. | . | !-1250,-2400,200 *0.98 | *0.975 | *0.97 | .
+unit s_v1 a foot 300000 viet-minh -1200,-2850,-40,1300,300 South Vietnamese army round Saigon :: Thieu's soldiers fought better than many had expected.
+. | !*0.99 | !*0.98 | *0.97 | . | .
+unit s_v2 a foot 200000 viet-minh -2100,-3500,-30,1100,250 South Vietnamese in the delta :: 
+. | !*0.99 | !*0.98 | . | . | .
+unit s_v3 a foot 280000 viet-minh 150,2300,-70,2500,250 South Vietnamese in the north and the hills :: 
+. | !*0.985 | !*0.975 | !*0.97 | . | .
+unit s_t a tank 300 tank -900,-1900,200,500,150 Tanks :: 
+. | . | !-1200,-2450 *0.97 | . | . | .
+unit s_p a plane 400 jet,plane 600,3000,0,900,400 Aircraft and helicopters :: 
+!-1200,4100 | !-300,3900 | !-1300,-2400,200 | !-400,3900,0 | !-1000,4100 | 600,3000
+unit n_k b foot 20000 viet-minh -1600,4550,160,500,200 North Vietnamese at Khe Sanh :: 
+!-1450,4400 *0.95 | !*0.85 | !*0.75 | !*0.65 | !*0.55 | ~-1700,4600 *0.5
+unit n_h b foot 10000 viet-minh -900,4200,100,400,150 Attackers of Hue :: 
+-700,4150 | !-400,4060,120 *0.9 | !*0.75 | !*0.45 | ~-900,4000,-100 *0.4 | .
+unit n_c b foot 16000 viet-minh -700,1500,90,2000,150 Attackers in the highlands :: 
+-400,1500 | !0,1450 *0.75 | !*0.55 | ~-600,1500 *0.5 | . | .
+unit n_co b foot 9000 viet-minh 800,300,70,1500,130 Attackers on the coast :: 
+. | !1300,200 *0.7 | !*0.5 | ~700,300 *0.45 | . | .
+unit n_s b foot 17000 viet-minh -2100,-2000,130,900,180 Attackers of Saigon :: 
+-1800,-2250 | !-1450,-2500,130,500,150 *0.75 | !*0.4 | !*0.3 | ~-2100,-2000 *0.27 | .
+unit n_d b foot 12000 viet-minh -2700,-2900,140,1100,150 Attackers in the delta :: 
+-2600,-3100 | !-2350,-3350 *0.75 | !*0.5 | ~-2800,-3000 *0.45 | . | .
+doubt disputed The turning point :: Tet is often called the battle that was won in the field and lost on television. Newer studies show that Americans had begun to doubt the war before it.

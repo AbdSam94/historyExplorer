@@ -10,7 +10,8 @@ count b ships and aircraft
 where Pacific Ocean, north-west of Hawaii :: The open ocean around Midway Atoll, two tiny islands with an American airfield, about 2,100 km north-west of Oahu. :: The fleets never saw each other. Their positions are approximate, and the ships are drawn far larger than the map.
 city Midway 28.208 -177.375 The atoll and its airfield
 city Honolulu 21.307 -157.858 Base of the American fleet
-place town 1140 -4420 Midway Atoll :: Two small islands with an airfield.
+island 980,-4540 1120,-4580 1290,-4500 1310,-4380 1180,-4290 1000,-4340
+place town;count=6 1140 -4420 Midway Atoll :: Two small islands with an airfield.
 place water 3200 2500 Point Luck :: The code name for the place where the American carriers waited.
 view 1 1140,-4350,900,-30,20
 view 2 -2250,1500,1000,30,20

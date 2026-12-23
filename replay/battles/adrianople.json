@@ -2551,5 +2551,22 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "11:30",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The heat of the day is recorded."
+  },
+  {
+   "at": "14:30",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The Goths lit grass fires, and smoke and dust hung over the field."
+  }
+ ],
+ "month": 8
 }

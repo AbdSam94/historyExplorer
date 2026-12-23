@@ -1,0 +1,53 @@
+# dead 6 3
+at 24.4820 39.5970
+bearing 0
+scale 1
+exag 1.6
+cover desert
+clock days
+side a #1f7a4d
+side b #b8322c
+where The north side of Medina, below Mount Sal' :: Lava fields and palm gardens protect the town on three sides. The open ground is in the north, and there the trench was dug. :: Mount Sal' and Mount Uhud are certain. The trench has disappeared, and its line here is an estimate.
+city Mecca 21.423 39.826 Home of the Quraysh, ten days' march to the south
+city Khaybar 25.699 39.293 The exiled Banu Nadir helped to plan the war from here
+trench 5 -1700,-450 -1150,20 -500,330 250,400 1050,520 1850,900 The trench :: Dug in six days, too wide for a horse to jump.
+place hill 150 -650 Mount Sal' :: It covered the backs of the defenders.
+place hill 2400 3000 Mount Uhud :: The battle of 625 was fought below it.
+place opencamp -250 -120 Muslim camp :: Muhammad led the defence from here. He is not shown as a figure in this replay.
+place opencamp;size=420 -900 2150 Camp of the Quraysh :: Position approximate.
+place opencamp;size=420 1050 2350 Camp of the Ghatafan :: Position approximate.
+place town;size=500;style=desert;landmark=null 200 -1750 Medina :: The town was a group of villages between palm gardens.
+view 4 60,300,650
+phase 90 06:00 Six days of digging :: The Quraysh of Mecca have brought many tribes together against Medina. Salman the Persian advises Muhammad to dig a trench. All who can work dig on the open side of the town for six days. The harvest is brought in early. :: attested=The trench, the six days and Salman's advice, in the early Muslim accounts.
+phase 60 An army that cannot cross :: Up to 10,000 men and 600 riders arrive and stop at the edge. The attackers do not know this way of defending a town. About 3,000 men stand on the other side. :: attested=The trench as a surprise. ; approximate=The numbers: 7,500 to 10,000 against about 3,000.
+phase 120 Arrows and insults :: Day after day the two sides shoot and shout at each other. Riders look for a weak place. Attempts to cross at night fail too. :: attested=The arrows and the failed attempts.
+phase 45 A few riders jump across :: At a narrow place near Mount Sal' the famous fighter Amr ibn Abd al-Wudd gets over with a few riders. Ali meets him alone on foot and kills him. The others flee back across. :: attested=The crossing and the duel of Ali and Amr.
+phase 105 Doubt in both camps :: The Banu Qurayza, a Jewish tribe in the south of the town, talk with the attackers. Men are sent back to guard the houses. A secret Muslim named Nuaym goes from camp to camp and makes the allies suspect each other. :: attested=The guard in the town and the trick of Nuaym, in the early Muslim accounts. ; disputed=What the Banu Qurayza had agreed to.
+phase 90 Wind in the night :: It is cold and wet, food runs out, and a strong wind blows over tents and fires. In the night the attackers go home. The Banu Qurayza are then besieged. By the early Muslim accounts they give up, their men are killed, and the women and children are made slaves. :: attested=The retreat in bad weather. ; disputed=The number of the Qurayza who were killed. Some modern writers doubt the whole account.
+unit m_c a foot 900 saracen -80,250,0,560,120 Centre :: Men of Medina and emigrants from Mecca, among them Ali.
+. | 0,240,0,620,60 | !. *0.998 | !30,190,0,560,70 *0.996 | 0,220,0,620,60 | .
+unit m_e a foot 850 saracen 850,300,0,560,120 East side :: Every ten men had dug a piece of the trench.
+. | 880,330,10,640,60 | !. | . | . | .
+unit m_w a foot 750 saracen -950,-70,335,560,120 West side :: They watched the ground near the lava fields.
+. | -960,-60,335,620,60 | !. | . | . | .
+unit m_a a light 200 archer 380,300,0,320,50 Archers :: Both sides mostly fought with bows.
+. | 400,330,0,400,40 | !. *0.99 | !. | . | .
+unit m_g a foot 300 saracen 300,-420,0,260,60 Guard of the town :: First 100 men, later 300.
+. | . | . | . | 260,-1330,180 | .
+unit q_f b foot 3700 levy -900,3600,180,900,220 Quraysh and their allies :: Under Abu Sufyan, the leader of Mecca.
+- | -800,1000,180 | . | . | -820,1300,180 | ~-1300,3500,340 @0.1-1
+unit q_h b horse 300 saracen-rider -100,3500,180,420,80 Riders of the Quraysh :: Among them Khalid ibn al-Walid and Ikrimah.
+- | -150,850,180 | !300,760,180 @0-0.6 | -200,900,180 | -250,1250,180 | ~-700,3700,340 @0.1-1
+unit q_a b horse 24 saracen-rider 100,3300,180,90,40 Amr ibn Abd al-Wudd :: An old and famous fighter. He called for a duel.
+- | 80,800,180 | . | !80,290,180,70,30 @0-0.5 *0.88 | 0,1150,180 | ~-600,3600,340 @0.1-1
+unit g_f b foot 1700 levy 1000,3800,180,620,170 Ghatafan :: Under Uyayna ibn Hisn. They had been promised half the harvest of Khaybar.
+- | 1000,1250,190 | . | . | 1020,1500,180 | ~1900,3800,30 @0.1-1
+unit g_h b horse 300 saracen-rider 1500,3700,190,380,80 Riders of the Ghatafan :: 300 horsemen.
+- | 1420,1200,200 | !1250,1050,190 @0-0.6 | . | 1400,1450,190 | ~2300,3900,30 @0.1-1
+unit s_f b foot 1900 levy 250,4000,180,700,170 Sulaym, Asad and other tribes :: Bedouin from the lands round Medina.
+- | 200,1300,180 | . | . | 200,1550,180 | ~400,3800,10 @0.1-1
+unit s_a b light 500 archer 0,3900,180,520,60 Archers of the allies :: They shot across the trench.
+- | 300,850,180 | !300,700,180 | . | 300,1150,180 | ~300,3400,10 @0.1-1
+doubt disputed When it was :: Some accounts put the siege in January and February 627, others from 31 March to 14 April. It lasted about two to three weeks.
+doubt approximate How long the trench was :: Its course is not known today. The replay joins the lava field in the west with the one in the east.
+doubt approximate Losses :: Early accounts name five or six dead Muslims and three dead attackers. In the replay these are too few to see.

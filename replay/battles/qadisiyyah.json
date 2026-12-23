@@ -115,6 +115,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 60,033."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -3348,7 +3349,8 @@
    "kind": "town",
    "r": -100.0,
    "f": -1150.0,
-   "note": "Sa'd was ill and led the battle from its roof."
+   "note": "Sa'd was ill and led the battle from its roof.",
+   "count": 1
   },
   {
    "name": "Causeway",
@@ -3579,5 +3581,38 @@
     1160
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "09:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "16:06",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The fighting went on through the night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "17:30",
+   "light": "day",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "A dust storm blew against the Persians."
+  },
+  {
+   "at": "19:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 11
 }

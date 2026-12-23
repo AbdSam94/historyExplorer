@@ -2,10 +2,11 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `plan.js` (the 2D plan), `sound.js`: the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `plan.js` (the 2D plan), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`: the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
-- `specs/`, `meta/`: what `tools/gen.py` builds battles from, and the positions of their map images.
+- `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
+- `specs/`, `meta/`, `sky.txt`: what `tools/gen.py` builds battles from, and the positions of their map images.
 - `tools/speeds.py` lists moves that are too fast for the soldiers' stride.
 - `lib/`: three.js 0.147.0 (MIT).
 
@@ -13,7 +14,7 @@
 One card at the top left (title, both armies), the story inside the play bar, one View menu and a Hide button (H key). Folding is kept in localStorage under `panels` (`replayCard`, `replayStory`, `replayMap`, `replayOverview`), shared with the world map. Inside a frame the card shows a back button that posts `{type: 'back-to-map'}` to the parent.
 
 ## 2D and 3D
-The 2D plan draws each unit from its `track`: `width`, `depth`, bend and heading give the shape, `alive` gives the pale part. No extra data is needed. In 3D, figures that would look smaller than 15 pixels are drawn larger, and fewer of them. The last choice is kept in localStorage under `replayMode` (`2d` or `3d`); keys 2 and 3 switch.
+The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots, smoke and bombs for units that are in a `fight`, by the weapon of their `look` (`Figures.shoots` in `figures.js`). It draws each unit as equal blocks, each a round number of men (guns, ships and other machines have their own number). `men` gives the number of blocks, `track` the front, bend and heading, and `alive` the pale blocks. No extra data is needed. The strength bars use the same blocks. In 3D, figures that would look smaller than 15 pixels are drawn larger, and fewer of them. The last choice is kept in localStorage under `replayMode` (`2d` or `3d`); keys 2 and 3 switch.
 
 ## Battle file
 - `frame.bearing`: compass direction of `f` (forward). Positions are metres from `locator.at`, `r` right and `f` forward.
@@ -21,11 +22,16 @@ The 2D plan draws each unit from its `track`: `width`, `depth`, bend and heading
 - `sides.<id>`: `name`, `short`, `color`, `leaders: [[name, role, fate]]`. Side ids are your choice (letters only); `color` must be dark enough for white text.
 - `numbers`: `{table: rows of cells, first row is the heading, note}`. `dress`: a sentence on where the clothing comes from.
 - `sides.<id>.countWord` (optional): what the number counts, such as "ships". Sides that start below 3,000 are shown exactly, larger ones to the nearest hundred.
+- `clock: "days"` (optional): for sieges and long battles squeezed into one replay. Shows "Time shortened" instead of a clock time.
+- `month` (1 to 12, optional): with the latitude it gives the real path of the sun. Without `sky` the light just follows the clock.
+- `sky` (optional): `[{at, light, weather, ground, sure, note}]`, one entry per change. `light`: night, dawn, day, dusk, or `clock` to follow the clock again. `weather`: clear, cloud, haze, fog, rain, storm, snow, dust. `ground`: dry, wet, mud, snow, ice. `sure`: attested or assumed, about the weather. `note` appears under "How sure is this?". What an entry leaves out stays as it was. The 2D plan shows none of this.
+- `leaders.json`: `{name: {en, ar, tr}}` with Wikipedia addresses for all battles; leaders found there become links.
 - `lossWord` (optional): the word after each side's losses, "killed" unless you say otherwise, such as "lost".
 - `phases`: `start`, `end`, `play` (seconds), `title`, `text`, `sure: [[attested|approximate|disputed|guess, text]]`, `camera {r, f, dist, turn, tilt}`.
-- `units`: `id, side, kind (foot|light|horse|elephant|chariot|gun|ship|tank|plane), label, men, led, about, sure, source, track` (columns in `trackColumns`), plus
+- `units`: `id, side, kind (foot|light|horse|elephant|cattle|chariot|gun|ship|tank|plane), label, men, led, about, sure, source, track` (columns in `trackColumns`), plus
   - `look: [[outfit, share]]`, outfits listed in `figures.js`; `companies: n` dresses whole blocks of n files alike
   - outfits come from `figures.js`, `outfits.json` or the battle file, see Outfits below. An unknown name becomes a plain spearman, an unknown kind moves as foot
+  - `cattle` is a herd: `men` is the number of animals, looks `cattle`, `cattleBlack`, `cattleWhite` (mix them in `look`). It moves like horse, stands loosely, and is not counted among the men of its side
   - `fight: [[from, to, front|edges|rear|all]]`
   - `from`, `until`: clock times. Outside them the unit is not drawn and has no label, but it still counts in the strength bar
   - `labelFrom: time`; `lanes: {count, until, share}` for blocks with straight gaps between them
@@ -53,7 +59,11 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 - plane: plane, plane-blue, plane-pale, biplane, bomber, jet. `altitude` in viewer metres, default 260.
 
 ## Places
-`kind`: town, city (150 houses), camp, hill, pass, water, wall, trench. `size` in metres for town, city and camp. A wall or trench needs `line: [[r, f], ...]` and may have `height` and `color`; a wall gets towers and battlements.
+`kind`: town, city (150 houses), camp, fort, bridge, hill, pass, water, wall, trench. `size` in metres for town, city and camp. A camp with `open: true` has tents but no bank. A wall or trench needs `line: [[r, f], ...]` and may have `height` and `color`; a wall gets towers and battlements.
+  - Houses follow the year in `title` and `locator.at`. Override with `style` on a place or the whole battle: europe, thatch, roman, south, desert, ancient, asia, africa, aztec, modern.
+  - `landmark` picks the main building: church, temple, mosque, ziggurat, pagoda, pyramid, hall, kraal, works, or `null` for none. `count` sets the number of houses, such as 1 for a single farm.
+  - `kind: "fort"` with `size` draws a small walled square. `kind: "bridge"` crosses the river at the nearest point (`style: "wood"`, `length` and `turn` are optional).
+  - Nothing is built in water. A village moves up to 200 m to dry ground, or up to 500 m when all of it was in water.
 
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.

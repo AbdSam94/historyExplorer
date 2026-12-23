@@ -1,0 +1,2492 @@
+{
+ "id": "yehuling",
+ "title": "Yehuling, 1211",
+ "summary": "The Mongols broke the main army of the Jin dynasty in a mountain pass and caught the rest at a fort.",
+ "date": "August to October 1211",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The edge of the Mongolian plateau, north-west of Beijing, China",
+  "text": "The high grassland ends here in a steep step. Narrow passes lead down to the plain.",
+  "note": "Badger Mouth and the fort of Huihe can only be placed roughly.",
+  "at": [
+   40.87,
+   114.65
+  ],
+  "label": "Yehuling",
+  "views": [
+   [
+    "Region",
+    40.87,
+    114.65,
+    2.4
+   ],
+   [
+    "Battlefield",
+    40.87,
+    114.65,
+    9.2
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/yehuling-region.jpg",
+    "x": 0.808746337890625,
+    "y": 0.36602783203125,
+    "w": 0.019439697265625,
+    "h": 0.01837158203125
+   },
+   {
+    "file": "maps/yehuling-field.jpg",
+    "x": 0.8168449401855469,
+    "y": 0.3741950988769531,
+    "w": 0.003253936767578125,
+    "h": 0.0024089813232421875
+   }
+  ],
+  "places": [
+   [
+    "Zhongdu",
+    39.889,
+    116.345,
+    "city",
+    1,
+    "The Jin capital, today Beijing"
+   ],
+   [
+    "Datong",
+    40.077,
+    113.3,
+    "city",
+    1,
+    "The western capital of the Jin"
+   ],
+   [
+    "Fuzhou",
+    41.158,
+    114.7,
+    "city",
+    1,
+    "A border town that the Jin gave up, today Zhangbei"
+   ]
+  ]
+ },
+ "terrain": "battles/yehuling-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 6.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 6 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 28,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Genghis Khan",
+     "",
+     ""
+    ],
+    [
+     "Muqali",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Jin",
+   "short": "Jin",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Wanyan Chengyu",
+     "",
+     ""
+    ],
+    [
+     "Wanyan Jiujin",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "65,000 to 100,000; sources differ",
+    "30,000 to 50,000; older books say hundreds of thousands"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "Most of the army"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 62,000 and 45,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 3500,
+   "hills": 401
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 22,
+   "title": "Summer 1211: over the wall",
+   "text": "The Mongols once paid the emperors of the Jin. Now Genghis Khan brings 65,000 men and 10,000 allies. The tribes that should guard the border open it for him. The first forts fall.",
+   "sure": [
+    [
+     "attested",
+     "The size of the army in modern estimates and the help of the border tribes."
+    ]
+   ],
+   "camera": {
+    "r": -262,
+    "f": -4212,
+    "dist": 1084,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 19,
+   "title": "A mountain full of soldiers",
+   "text": "General Wanyan Chengyu gives up three towns and spreads his army over the passes, where horses are of little use. But the valleys also part his men from each other. Messages do not get through.",
+   "sure": [
+    [
+     "attested",
+     "The lost towns and the scattered army."
+    ]
+   ],
+   "camera": {
+    "r": -202,
+    "f": -3659,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "10:40",
+   "play": 29,
+   "title": "August: Badger Mouth",
+   "text": "The path is steep, so the Mongols get off their horses. Muqali leads the first men with spears straight at the centre. Genghis Khan follows with his guard.",
+   "sure": [
+    [
+     "attested",
+     "Muqali's attack on foot in the pass."
+    ]
+   ],
+   "camera": {
+    "r": 60,
+    "f": -2422,
+    "dist": 931,
+    "turn": -85,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:40",
+   "end": "12:10",
+   "play": 55,
+   "title": "A hundred miles of dead",
+   "text": "The centre breaks and Wanyan Jiujin is killed. The wings never come to help. The chronicles say that the dead lay along the road for over 100 miles.",
+   "sure": [
+    [
+     "attested",
+     "The breakthrough and the death of Wanyan Jiujin."
+    ],
+    [
+     "approximate",
+     "The length of the pursuit."
+    ]
+   ],
+   "camera": {
+    "r": 81,
+    "f": -112,
+    "dist": 633,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:10",
+   "end": "14:00",
+   "play": 55,
+   "title": "October: Huihe fort",
+   "text": "Chengyu gathers what is left at a small fort. The Mongols surround it. On the third day Genghis Khan himself charges with 3,000 riders.",
+   "sure": [
+    [
+     "attested",
+     "The three days and the charge of 3,000."
+    ],
+    [
+     "approximate",
+     "The place and the month."
+    ]
+   ],
+   "camera": {
+    "r": 757,
+    "f": 3907,
+    "dist": 1071,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:30",
+   "play": 40,
+   "title": "The road to Beijing",
+   "text": "Chengyu gets away with a few men. The best army of the Jin is gone, and general Shimo Ming'an changes sides. The capital holds for four more years.",
+   "sure": [
+    [
+     "attested",
+     "The general's escape and the change of sides."
+    ]
+   ],
+   "camera": {
+    "r": 44,
+    "f": 4405,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_g",
+   "side": "a",
+   "kind": "horse",
+   "label": "Genghis Khan and his guard",
+   "men": 25000,
+   "led": "Genghis Khan, Muqali",
+   "about": "He had united the Mongols only five years earlier.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "11:48",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -300.0,
+     -5300.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     -300.0,
+     -5300.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     -300.0,
+     -4400.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -300.0,
+     -4400.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     -300.0,
+     -4400.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -200.0,
+     -3700.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -200.0,
+     -3700.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:05",
+     -200.0,
+     -3700.0,
+     0.0,
+     1200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     -150.0,
+     -2500.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "10:40",
+     -150.0,
+     -2500.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "10:44",
+     -150.0,
+     -2500.0,
+     0.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "11:52",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9477,
+     0.25
+    ],
+    [
+     "12:10",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9318,
+     0.25
+    ],
+    [
+     "12:16",
+     100.0,
+     -300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9318,
+     0.25
+    ],
+    [
+     "13:38",
+     350.0,
+     3200.0,
+     20.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "14:00",
+     350.0,
+     3200.0,
+     20.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "14:04",
+     350.0,
+     3200.0,
+     20.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "15:12",
+     200.0,
+     4600.0,
+     20.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "15:30",
+     200.0,
+     4600.0,
+     20.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Muqali's men, on foot",
+   "men": 9000,
+   "led": "Genghis Khan, Muqali",
+   "about": "Muqali later ruled northern China for the khan.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "11:48",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -200.0,
+     -4900.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     -200.0,
+     -4900.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     -200.0,
+     -3900.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -200.0,
+     -3900.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     -200.0,
+     -3900.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -150.0,
+     -3100.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -150.0,
+     -3100.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:10",
+     -150.0,
+     -3100.0,
+     0.0,
+     600.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     -140.0,
+     -1900.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.9591,
+     0.25
+    ],
+    [
+     "10:40",
+     -140.0,
+     -1900.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8636,
+     0.25
+    ],
+    [
+     "10:44",
+     -140.0,
+     -1900.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8636,
+     0.25
+    ],
+    [
+     "11:52",
+     50.0,
+     200.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8568,
+     0.25
+    ],
+    [
+     "12:10",
+     50.0,
+     200.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8409,
+     0.25
+    ],
+    [
+     "12:16",
+     50.0,
+     200.0,
+     0.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8409,
+     0.25
+    ],
+    [
+     "13:38",
+     900.0,
+     3300.0,
+     340.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8341,
+     0.25
+    ],
+    [
+     "14:00",
+     900.0,
+     3300.0,
+     340.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8182,
+     0.25
+    ],
+    [
+     "14:04",
+     900.0,
+     3300.0,
+     340.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8182,
+     0.25
+    ],
+    [
+     "15:12",
+     900.0,
+     4400.0,
+     340.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8182,
+     0.05
+    ],
+    [
+     "15:30",
+     900.0,
+     4400.0,
+     340.0,
+     450.0,
+     220.0,
+     0,
+     0,
+     0.8182,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_j",
+   "side": "a",
+   "kind": "horse",
+   "label": "Jebe's vanguard",
+   "men": 18000,
+   "led": "Genghis Khan, Muqali",
+   "about": "The scouts of the army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "11:48",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1200.0,
+     -5200.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     1200.0,
+     -5200.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     1000.0,
+     -4300.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1000.0,
+     -4300.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     1000.0,
+     -4300.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     900.0,
+     -3800.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     900.0,
+     -3800.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:05",
+     900.0,
+     -3800.0,
+     0.0,
+     1100.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     450.0,
+     -2700.0,
+     0.0,
+     600.0,
+     260.0,
+     0,
+     0,
+     0.9864,
+     0.25
+    ],
+    [
+     "10:40",
+     450.0,
+     -2700.0,
+     0.0,
+     600.0,
+     260.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "10:44",
+     450.0,
+     -2700.0,
+     0.0,
+     600.0,
+     260.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "11:52",
+     700.0,
+     300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9477,
+     0.25
+    ],
+    [
+     "12:10",
+     700.0,
+     300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9318,
+     0.25
+    ],
+    [
+     "12:16",
+     700.0,
+     300.0,
+     0.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9318,
+     0.25
+    ],
+    [
+     "13:38",
+     1100.0,
+     4200.0,
+     280.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "14:00",
+     1100.0,
+     4200.0,
+     280.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "14:04",
+     1100.0,
+     4200.0,
+     280.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.25
+    ],
+    [
+     "15:12",
+     1100.0,
+     5100.0,
+     280.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ],
+    [
+     "15:30",
+     1100.0,
+     5100.0,
+     280.0,
+     900.0,
+     240.0,
+     0,
+     0,
+     0.9091,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_a",
+   "side": "a",
+   "kind": "horse",
+   "label": "Öngüt allies",
+   "men": 10000,
+   "led": "Genghis Khan, Muqali",
+   "about": "They had guarded the border for the Jin.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:54",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1900.0,
+     -5100.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     -1900.0,
+     -5100.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     -1500.0,
+     -4400.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -1500.0,
+     -4400.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     -1500.0,
+     -4400.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -1200.0,
+     -3900.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -1200.0,
+     -3900.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:05",
+     -1200.0,
+     -3900.0,
+     0.0,
+     900.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     -700.0,
+     -2900.0,
+     0.0,
+     600.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:40",
+     -700.0,
+     -2900.0,
+     0.0,
+     600.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:44",
+     -700.0,
+     -2900.0,
+     0.0,
+     600.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:52",
+     -500.0,
+     -300.0,
+     0.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:10",
+     -500.0,
+     -300.0,
+     0.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:16",
+     -500.0,
+     -300.0,
+     0.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -150.0,
+     3300.0,
+     60.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "14:04",
+     -150.0,
+     3300.0,
+     60.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     0.9545,
+     0.25
+    ],
+    [
+     "15:12",
+     -300.0,
+     5100.0,
+     60.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ],
+    [
+     "15:30",
+     -300.0,
+     5100.0,
+     60.0,
+     700.0,
+     220.0,
+     0,
+     0,
+     0.9545,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Wanyan Jiujin, in the pass",
+   "men": 14000,
+   "led": "Wanyan Chengyu, Wanyan Jiujin",
+   "about": "The best soldiers of the Jin.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ],
+    [
+     "han-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "11:48",
+     "12:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -140.0,
+     -1500.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -140.0,
+     -1500.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     -140.0,
+     -1500.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -140.0,
+     -1700.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -140.0,
+     -1700.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:05",
+     -140.0,
+     -1700.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     -140.0,
+     -1400.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.9133,
+     0.25
+    ],
+    [
+     "10:40",
+     -140.0,
+     -1400.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7109,
+     0.25
+    ],
+    [
+     "10:44",
+     -140.0,
+     -1400.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7109,
+     0.25
+    ],
+    [
+     "11:07",
+     -140.0,
+     -1400.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7109,
+     0.85
+    ],
+    [
+     "11:52",
+     200.0,
+     1500.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.5808,
+     0.85
+    ],
+    [
+     "12:10",
+     200.0,
+     1500.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.2772,
+     0.85
+    ],
+    [
+     "12:16",
+     200.0,
+     1500.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.2772,
+     0.85
+    ],
+    [
+     "13:38",
+     500.0,
+     3800.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.27,
+     0.85
+    ],
+    [
+     "14:00",
+     500.0,
+     3800.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.229,
+     0.85
+    ],
+    [
+     "15:30",
+     500.0,
+     3800.0,
+     0.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.1326,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Jurchen horsemen",
+   "men": 8000,
+   "led": "Wanyan Chengyu, Wanyan Jiujin",
+   "about": "Riders in heavy armour. Their ancestors had taken northern China with it.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-cataphract",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:16",
+     "10:39",
+     "front"
+    ],
+    [
+     "11:48",
+     "12:09",
+     "front"
+    ],
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     100.0,
+     -900.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     100.0,
+     -900.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     100.0,
+     -900.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:05",
+     100.0,
+     -900.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:20",
+     -50.0,
+     -1050.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9566,
+     0.25
+    ],
+    [
+     "10:40",
+     -50.0,
+     -1050.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.8554,
+     0.25
+    ],
+    [
+     "10:44",
+     -50.0,
+     -1050.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.8554,
+     0.25
+    ],
+    [
+     "11:05",
+     -50.0,
+     -1050.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.8554,
+     0.85
+    ],
+    [
+     "11:52",
+     400.0,
+     1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7398,
+     0.85
+    ],
+    [
+     "12:10",
+     400.0,
+     1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.4699,
+     0.85
+    ],
+    [
+     "12:16",
+     400.0,
+     1700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.4699,
+     0.85
+    ],
+    [
+     "12:45",
+     400.0,
+     1700.0,
+     180.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.4699,
+     0.25
+    ],
+    [
+     "13:38",
+     600.0,
+     3900.0,
+     180.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.3977,
+     0.25
+    ],
+    [
+     "14:00",
+     600.0,
+     3900.0,
+     180.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.229,
+     0.25
+    ],
+    [
+     "14:04",
+     600.0,
+     3900.0,
+     180.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.229,
+     0.25
+    ],
+    [
+     "15:12",
+     1500.0,
+     5300.0,
+     150.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.2218,
+     0.85
+    ],
+    [
+     "15:30",
+     1500.0,
+     5300.0,
+     150.0,
+     350.0,
+     250.0,
+     0,
+     0,
+     0.1808,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "j_l",
+   "side": "b",
+   "kind": "foot",
+   "label": "Eastern passes",
+   "men": 8000,
+   "led": "Wanyan Chengyu, Wanyan Jiujin",
+   "about": "They heard of the battle too late.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2200.0,
+     -1700.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -2200.0,
+     -1700.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     -2200.0,
+     -1700.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -2100.0,
+     -1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -2100.0,
+     -1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:40",
+     -2100.0,
+     -1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:44",
+     -2100.0,
+     -1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:08",
+     -2100.0,
+     -1500.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "11:52",
+     -1300.0,
+     700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9422,
+     0.85
+    ],
+    [
+     "12:10",
+     -1300.0,
+     700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.6145,
+     0.85
+    ],
+    [
+     "12:16",
+     -1300.0,
+     700.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.6145,
+     0.85
+    ],
+    [
+     "13:38",
+     300.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.5133,
+     0.25
+    ],
+    [
+     "14:00",
+     300.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.2772,
+     0.25
+    ],
+    [
+     "15:30",
+     300.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.1519,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western passes",
+   "men": 8000,
+   "led": "Wanyan Chengyu, Wanyan Jiujin",
+   "about": "Two valleys away from the fight.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1900.0,
+     -1800.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1900.0,
+     -1800.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:34",
+     1900.0,
+     -1800.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     1800.0,
+     -1600.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1800.0,
+     -1600.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:40",
+     1800.0,
+     -1600.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:44",
+     1800.0,
+     -1600.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:09",
+     1800.0,
+     -1600.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "11:52",
+     1400.0,
+     600.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9422,
+     0.85
+    ],
+    [
+     "12:10",
+     1400.0,
+     600.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.6145,
+     0.85
+    ],
+    [
+     "12:16",
+     1400.0,
+     600.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.6145,
+     0.85
+    ],
+    [
+     "13:38",
+     850.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.5133,
+     0.25
+    ],
+    [
+     "14:00",
+     850.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.2772,
+     0.25
+    ],
+    [
+     "15:30",
+     850.0,
+     3900.0,
+     0.0,
+     300.0,
+     250.0,
+     0,
+     0,
+     0.1519,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Wanyan Chengyu's reserve",
+   "men": 7000,
+   "led": "Wanyan Chengyu, Wanyan Jiujin",
+   "about": "The chancellor who commanded the whole army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:33",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     300.0,
+     1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     300.0,
+     1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     300.0,
+     1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:40",
+     300.0,
+     1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:44",
+     300.0,
+     1500.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:15",
+     300.0,
+     1500.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "11:52",
+     500.0,
+     3000.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9711,
+     0.85
+    ],
+    [
+     "12:10",
+     500.0,
+     3000.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.8073,
+     0.85
+    ],
+    [
+     "12:16",
+     500.0,
+     3000.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.8073,
+     0.85
+    ],
+    [
+     "12:57",
+     500.0,
+     3000.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.8073,
+     0.25
+    ],
+    [
+     "13:38",
+     600.0,
+     4150.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.6771,
+     0.25
+    ],
+    [
+     "14:00",
+     600.0,
+     4150.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.3736,
+     0.25
+    ],
+    [
+     "14:04",
+     600.0,
+     4150.0,
+     180.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.3736,
+     0.25
+    ],
+    [
+     "15:12",
+     1800.0,
+     5400.0,
+     150.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.3447,
+     0.85
+    ],
+    [
+     "15:30",
+     1800.0,
+     5400.0,
+     150.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     0.1808,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Badger Mouth",
+   "kind": "pass",
+   "r": -140.0,
+   "f": -2408.0,
+   "note": "Huan'erzui in Chinese. The pass is so narrow that the riders had to dismount."
+  },
+  {
+   "name": "Fuzhou",
+   "kind": "town",
+   "r": -701.0,
+   "f": -5334.0,
+   "note": "Today Zhangbei."
+  },
+  {
+   "name": "Wanquan",
+   "kind": "town",
+   "r": -1263.0,
+   "f": 1908.0,
+   "note": "The hills near this town are the usual place given for the battle.",
+   "count": 30
+  },
+  {
+   "name": "Huihe fort",
+   "kind": "fort",
+   "r": 600.0,
+   "f": 3900.0,
+   "note": "The place is approximate.",
+   "size": 300
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "How many fought",
+   "Older books give the Jin half a million men. Modern estimates speak of 30,000 to 50,000. The replay shows about 45,000."
+  ],
+  [
+   "disputed",
+   "What happened in which order",
+   "The Chinese and Mongol sources mix up two or more battles from this campaign, and historians have rebuilt it in different ways."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 6 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Mongols",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Jin",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Yehuling, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Yehuling"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Clear summer weather is assumed."
+  },
+  {
+   "at": "12:10",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clouds are assumed for October."
+  }
+ ],
+ "month": 8
+}

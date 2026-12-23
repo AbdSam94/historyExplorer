@@ -1,0 +1,52 @@
+at 53.55 20.55
+bearing 0
+scale 13
+exag 2.5
+cover woods
+clock days
+dead 13000 120000
+lossword lost
+level outline
+where East Prussia, today northern Poland :: Lakes, woods and sandy roads, in the country round Olsztyn. :: Each block stands for an army corps.
+city Königsberg 54.710 20.452 Today Kaliningrad
+city Warsaw 52.230 21.011 In 1914 a Russian city
+place town -1374 256 Hohenstein :: Today Olsztynek.
+place town -356 1966 Allenstein :: Today Olsztyn.
+place town -2798 -1966 Usdau :: Today Uzdowo.
+place town -661 -1624 Neidenburg :: Today Nidzica.
+place town 865 -1282 Willenberg :: Today Wielbark.
+place town 2035 2736 Bischofsburg :: Today Biskupiec.
+place town -1628 -900 Tannenberg :: Today Stębark. The battle got its name afterwards, to answer the defeat of 1410 at the same place.
+wood -200,-1100 1400,-1000 1500,200 300,500 -300,-200
+wood 1900,-900 3200,-800 3300,600 2100,500
+side a #4d5a52
+side b #b8862a
+phase 150 04:00 Two armies, one railway :: In August 1914 two Russian armies march into East Prussia, with lakes between them. The Germans have only one army there. Hindenburg and Ludendorff leave the first Russian army alone and send nearly everybody against the second, by train. :: attested=The plan, and the new commanders since 23 August.
+phase 120 Samsonov walks on :: General Samsonov pushes forward in the middle. His men have hardly any bread. His radio messages are sent without a code, and the Germans read them. :: attested=The open radio messages and the lack of food.
+phase 150 The wings give way :: On 26 and 27 August the Germans hit both ends of his line. In the north-east a corps runs back over the border. In the west General François breaks through at Usdau after a storm of shells. :: attested=The defeats near Bischofsburg and at Usdau.
+phase 150 The road to Willenberg :: François is ordered to turn, but he goes straight on. By the evening of 29 August his thin line of soldiers stands on the road from Neidenburg to Willenberg, behind the Russians. :: attested=François ignored the order, and his corps closed the road.
+phase 120 In the forest :: Lost in the woods, without orders, whole divisions give up. In the night Samsonov walks away from his staff and shoots himself. :: attested=The mass surrender and Samsonov's death.
+phase 120 A legend :: Hindenburg reports 92,000 prisoners. He becomes a national hero, and later president. In 1933 he makes Hitler chancellor. :: attested=The report and his later offices. ; disputed=The number of prisoners. Russian historians give fewer.
+unit g_1 a foot 40000 german-1914 -4300,-1700,80,700,160 First Corps, François :: It came by train from the far north-east.
+. | -3700,-1800 | !-2950,-1850 *0.93 | !-900,-1750,90,900,110 *0.9 @0-0.9 | !300,-1500,20,1700,60 *0.89 | .
+unit g_20 a foot 45000 german-1914 -1900,-300,140,1300,150 Twentieth Corps, Scholtz :: Local men, who held the middle until the others came.
+. | !-1950,-150 *0.95 | !*0.91 | !-1500,-250 *0.89 | !-900,-300 *0.87 | .
+unit g_17 a foot 32000 german-1914 2500,4600,190,700,150 Seventeenth Corps, Mackensen :: 
+2400,3700 | . | !2100,2300,195 *0.95 | 1500,300,210 | !1100,-600,250 *0.94 | .
+unit g_r a foot 32000 german-1914 1400,4600,190,700,150 First Reserve Corps, Below :: 
+1500,3700 | . | !1500,2400,170 *0.96 | 300,1500,200 | !200,600,190 *0.95 | .
+unit g_g a gun 40 field-gun -2500,-600,120,1800,40 German guns :: 
+. | !. | !-2500,-1200 | !-1800,-900 | !-1100,-900,60 | .
+unit r_1 b foot 32600 russian-1914 -2700,-3100,0,700,160 First Corps :: 
+-2650,-2400 | . | !*0.8 | ~-2000,-4300 *0.75 | . | .
+unit r_23 b foot 23200 russian-1914 -1500,-2700,0,600,150 Twenty-third Corps :: 
+-1500,-1600 | !-1550,-1050 *0.95 | !*0.85 | !-900,-900 *0.7 | ~-300,-900,60 *0.2 | .
+unit r_15 b foot 41800 russian-1914 -700,-2600,-10,700,160 Fifteenth Corps, Martos :: 
+-900,-1000 | !-1150,-200 *0.93 | !*0.87 | !-800,-150 *0.76 | ~0,-600,100 *0.12 | .
+unit r_13 b foot 41800 russian-1914 200,-2700,-5,700,160 Thirteenth Corps, Klyuev :: 
+200,-600 | -100,900 | -350,1700 | !-500,600,200 *0.85 | ~300,-300,150 *0.1 | .
+unit r_6 b foot 37200 russian-1914 2100,-1700,0,700,160 Sixth Corps, Blagoveschensky :: 
+2100,800 | 2050,1900 | !2050,1750 *0.72 | ~2300,-1700,175 *0.65 | . | .
+unit r_g b gun 40 field-gun -600,-1700,-10,2200,40 Russian guns :: 
+-700,-1100 | !-900,-550 | !*0.9 | !-700,-500 *0.7 | *0.05 | .
+doubt disputed Two generals who hated each other? :: It is often told that Samsonov and Rennenkampf had once fought each other at a railway station, and that this is why no help came. Most historians today do not believe it.

@@ -3,6 +3,7 @@
 // "via" holds the points passed on the way from the stop before; "sea" and "guess" change how that stretch is drawn.
 // "sea" is true for the whole stretch, or [from, to] when only part of it is by ship: 0 is the stop before, 1 the first via point.
 // "refs" lists what to read and watch: { kind: book, text or video, title, by, url }, plus "from" (start time) and "lang" for a video.
+// "wiki" holds the Wikipedia page by language: { en: address, ar?, tr? }. A battle stop uses the page of its battle.
 {
 const mercator = ([lat, lon]) => [(lon + 180) / 360, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2];
 const RED = '#b8232f', SEA = '#0f4f86', REST = 3600, STEPS = 14; // REST: ms at each stop while playing; STEPS: line pieces between two points
@@ -26,7 +27,7 @@ window.makeCampaigns = ({ routes, map, battleOf, open, toBattle, view, el, btn, 
     c.stops = c.stops.map((s, i) => {
       const b = battleOf[s.battle]; if (s.battle && !b) throw new Error(`campaign ${c.id}: no battle called ${s.battle}`);
       const date = b ? b.date : s.date;
-      return { ...s, name: b ? b.name : s.name, date, short: date, lat: b ? b.lat : s.lat, lon: b ? b.lon : s.lon, kind: b ? b.kind : s.kind || 'halt', what: b ? b.what : s.what, place: b ? b.placeNote : s.place, top: !!b, replay: !!b?.replay, num: i + 1, key: `stop-${c.id}-${i + 1}`, rank: b ? 6 : 4 };
+      return { ...s, name: b ? b.name : s.name, date, short: date, lat: b ? b.lat : s.lat, lon: b ? b.lon : s.lon, kind: b ? b.kind : s.kind || 'halt', what: b ? b.what : s.what, place: b ? b.placeNote : s.place, wiki: b ? b.wiki : s.wiki, top: !!b, replay: !!b?.replay, num: i + 1, key: `stop-${c.id}-${i + 1}`, rank: b ? 6 : 4 };
     });
     c.legs = c.stops.slice(1).map((s, i) => { const a = c.stops[i], points = [[a.lat, a.lon], ...s.via || [], [s.lat, s.lon]]; return { ...curve(points), points, sea: s.sea, guess: s.guess }; });
   }
@@ -82,11 +83,13 @@ window.makeCampaigns = ({ routes, map, battleOf, open, toBattle, view, el, btn, 
     const n = el('span', `n ${s.kind} ${s.top ? 'top' : ''}`, s.num), r = btn('row' + (s.top ? ' top' : '') + (s.num === stop ? ' on' : ''), () => press(s), n, el('span', '', el('b', '', s.name), s.replay ? el('span', 'tag', '3D') : null), el('small', '', s.short));
     r.dataset.key = s.key; if (s.num === stop) r.setAttribute('aria-current', 'step'); return r;
   }
-  const KINDS = [['book', 'Books'], ['text', 'Original sources'], ['video', 'Videos']];
+  const KINDS = [['book', 'Books'], ['text', 'Original sources'], ['video', 'Videos'], ['wiki', 'Wikipedia']], TONGUES = [['en', 'English'], ['ar', 'Arabic'], ['tr', 'Turkish']];
   function references(s) {
-    if (!s.refs?.length) return null;
-    return el('div', 'refs', el('h4', '', 'Read and watch'), ...KINDS.flatMap(([kind, name]) => { const some = s.refs.filter(r => r.kind === kind); if (!some.length) return [];
-      return [el('div', '', el('h5', '', name), el('ul', '', ...some.map(r => { const a = el('a', '', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; return el('li', '', a, el('small', '', [r.by, r.from && `from ${r.from}`, r.lang].filter(Boolean).join(', '))); })))]; }));
+    const pages = TONGUES.filter(([l]) => s.wiki?.[l]).map(([l, by]) => ({ kind: 'wiki', title: decodeURIComponent(s.wiki[l].split('/wiki/')[1]).replaceAll('_', ' '), by, url: s.wiki[l], tongue: l }));
+    const all = [...s.refs || [], ...pages]; if (!all.length) return null;
+    const line = r => { const a = el('a', '', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; if (r.tongue) { a.lang = r.tongue; a.dir = 'auto'; } return el('li', '', a, el('small', '', [r.by, r.from && `from ${r.from}`, r.lang].filter(Boolean).join(', '))); };
+    return el('div', 'refs', el('h4', '', 'Read and watch'), ...KINDS.map(([kind, name]) => [name, all.filter(r => r.kind === kind)]).filter(([, some]) => some.length)
+      .map(([name, some]) => el('div', '', el('h5', '', name), el('ul', '', ...some.map(line)))));
   }
   function card(s) {
     const here = { campaign: trip.id, stop: s.num }, b = battleOf[s.battle], far = battleOf[s.also];

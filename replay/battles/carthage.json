@@ -109,12 +109,13 @@
    ],
    [
     "Losses",
-    "About 17,000",
+    "Unknown",
     "Most of the city killed; about 50,000 enslaved"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,060 and 80,050."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2045,6 +2046,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Rome",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2058,5 +2064,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
  ]
 }

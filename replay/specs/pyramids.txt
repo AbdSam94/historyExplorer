@@ -1,0 +1,81 @@
+at 30.1050 31.1800
+bearing 165
+scale 1.2
+exag 1
+cover desert
+level detailed
+lossword lost
+dead 289 9000
+river 520 -2503,5110 -2608,3911 -3000,3160 -3507,2570 -3750,2137 -4000,1400 -3900,300 -3700,-500 -3138,-1500 -2552,-1950 -1846,-2238 -1159,-2403 -654,-2749 -154,-3209 324,-3845 624,-4587 788,-5216 1030,-5770 1307,-6534 Nile :: The river has moved its bed since 1798. Its islands are left out here.
+where Embabeh, across the Nile from Cairo, Egypt :: Flat fields between the river and the desert. The great pyramids stand on the horizon, about 15 km away. :: The village is part of Greater Cairo today. The river bank has moved, so the lines are approximate.
+city Cairo 30.045 31.262 Entered by the French on 24 July 1798
+city Alexandria 31.200 29.919 Taken on 2 July 1798
+city Abukir 31.32 30.06 Nelson destroyed the French fleet here ten days later
+place town;size=600;style=desert;landmark=mosque -2650 2500 Embabeh :: A village with earth banks and old guns.
+place town;size=350;style=desert;landmark=null 1900 900 Biktil ::
+place city;style=desert;landmark=mosque -4800 4900 Bulaq and Cairo :: The city was on the other bank.
+trench 5 -3150,1500 -2500,1350 -1950,1700 -1850,2300 Earth banks of Embabeh :: Guns stood behind them.
+side a #2f5fa8
+side b #b8652a
+view 1 900,-1700,3300,-25,26
+view 2 700,0,2500,-30,26
+view 3 1100,-300,1500,-50,20
+view 4 1300,-250,1000,-60,18
+view 5 -2200,1500,1500,40,22
+view 6 -1500,2500,3200,-30,28
+phase 90 12:00 Forty centuries :: On 21 July 1798 Napoleon Bonaparte's army has marched all night to the Nile near Cairo. He points to the pyramids and says: "Forty centuries are contemplating you." Murad Bey waits for him with 6,000 Mamluk horsemen and many foot soldiers. :: attested=The night march and the size of the Mamluk cavalry. ; tradition=The famous sentence.
+phase 100 Walking fortresses :: Each French division forms a great hollow rectangle. Cannons stand at the corners, and horses and baggage wait in the middle. Desaix leads on the right. Bon marches on the left, beside the river. Across the Nile Ibrahim Bey can only watch. :: attested=The rectangles, the order of the divisions and Ibrahim's army on the other bank.
+phase 40 The charge :: At about half past three Ayyub Bey leads the great attack. The Mamluks are among the best riders in the world. Each one has a horse, a sabre and several guns, and they ride straight at Desaix and Reynier. :: attested=The hour and Ayyub Bey's attack on the squares.
+phase 45 No way in :: The French wait and then fire. The horses will not run into the bayonets. The riders stream around the squares and are shot at from two sides. Dust and smoke darken the sky. After about three quarters of an hour it is over. :: attested=The failed charges, the dust and the three quarters of an hour.
+phase 45 Embabeh :: Near the river Bon's men form columns and storm the village. The garrison breaks. Many jump into the Nile, and hundreds drown. :: attested=The storming and the drowned men.
+phase 90 Cairo :: Murad is cut on the cheek and rides away to Upper Egypt with a few thousand horsemen. The French report 29 dead and 260 wounded. Three days later Bonaparte is in Cairo. Ten days later Nelson destroys his fleet. :: attested=The French figures, Murad's escape and the dates. ; disputed=The Mamluk losses: from a few thousand to 10,000.
+unit d0 a foot 1470 french-line 3300,-3395,0,330,28 Desaix :: Louis Desaix led the right wing. It took the main charge.
+. | 1900,-145 @0-0.95 | !. *0.997 | !*0.99 | . | 1600,1155 @0-0.95
+unit d1 a foot 1470 french-line 3300,-3605,180,330,28 Desaix, rear :: Louis Desaix led the right wing. It took the main charge.
+. | 1900,-355 @0-0.95 | !. *0.997 | !*0.99 | . | 1600,945 @0-0.95
+unit d2 a foot 830 french-line 3135,-3500,-90,200,26 Desaix, left side :: Louis Desaix led the right wing. It took the main charge.
+. | 1735,-250 @0-0.95 | !. *0.997 | !*0.99 | . | 1435,1050 @0-0.95
+unit d3 a foot 830 french-line 3465,-3500,90,200,26 Desaix, right side :: Louis Desaix led the right wing. It took the main charge.
+. | 2065,-250 @0-0.95 | !. *0.997 | !*0.99 | . | 1765,1050 @0-0.95
+unit r0 a foot 1340 french-line 2700,-3795,0,330,28 Reynier :: Jean Reynier.
+. | 1150,-345 @0-0.95 | !. *0.997 | !*0.99 | . | 850,955 @0-0.95
+unit r1 a foot 1340 french-line 2700,-4005,180,330,28 Reynier, rear :: Jean Reynier.
+. | 1150,-555 @0-0.95 | !. *0.997 | !*0.99 | . | 850,745 @0-0.95
+unit r2 a foot 760 french-line 2535,-3900,-90,200,26 Reynier, left side :: Jean Reynier.
+. | 985,-450 @0-0.95 | !. *0.997 | !*0.99 | . | 685,850 @0-0.95
+unit r3 a foot 760 french-line 2865,-3900,90,200,26 Reynier, right side :: Jean Reynier.
+. | 1315,-450 @0-0.95 | !. *0.997 | !*0.99 | . | 1015,850 @0-0.95
+unit u0 a foot 1380 french-line 2100,-4295,0,330,28 Dugua :: Charles Dugua. Bonaparte stayed in this square.
+. | 350,-545 @0-0.95 | !. *0.997 | !*0.99 | . | 50,755 @0-0.95
+unit u1 a foot 1380 french-line 2100,-4505,180,330,28 Dugua, rear :: Charles Dugua. Bonaparte stayed in this square.
+. | 350,-755 @0-0.95 | !. *0.997 | !*0.99 | . | 50,545 @0-0.95
+unit u2 a foot 770 french-line 1935,-4400,-90,200,26 Dugua, left side :: Charles Dugua. Bonaparte stayed in this square.
+. | 185,-650 @0-0.95 | !. *0.997 | !*0.99 | . | -115,650 @0-0.95
+unit u3 a foot 770 french-line 2265,-4400,90,200,26 Dugua, right side :: Charles Dugua. Bonaparte stayed in this square.
+. | 515,-650 @0-0.95 | !. *0.997 | !*0.99 | . | 215,650 @0-0.95
+unit f_c a horse 2600 hussar,cuirassier:.1 2100,-4400,0,200,90 French horsemen :: They had almost no horses fit to fight, so they waited inside the squares.
+. | 350,-650 @0-0.95 | . | . | . | 50,650 @0-0.95
+unit f_v a foot 3800 french-line 1500,-4600,0,330,130 Vial :: Honoré Vial's division.
+. | -550,-800 @0-0.95 | !. *0.997 | . | !-1350,900,-30 *0.985 | -1500,2300,-20
+unit f_b a foot 4500 french-line 1000,-4950,0,330,130 Bon :: Louis André Bon's division, next to the river.
+. | -1500,-900 @0-0.95 | . | !. *0.99 | !-2250,1450,0,420,130 *0.965 @0.05-0.6 | -2350,2700
+unit f_t a foot 500 french-line 2500,-3700,20,150,50 Men sent to Biktil :: A small group from Desaix's division.
+. | 2050,750 @0-0.95 | !. *0.98 | !*0.97 | . | .
+unit f_g a gun 40 field-gun 2200,-3950,0,2000,40 French guns :: At the corners of the squares.
+. | 700,-480,8,2700,40 @0-0.95 | !. | !. | . | 0,900
+unit m_m b horse 2700 mamluk-1798,mamluk-1798-green:.4 300,2900,180,1500,130 Murad Bey :: The most powerful man in Egypt.
+. | 300,1700 | !300,150 *0.95 | !~-200,500 *0.72 | ~600,3300 *0.66 | ~2900,5300 *0.63
+unit m_a b horse 2000 mamluk-1798-green,mamluk-1798:.4 1700,2600,180,1000,130 Ayyub Bey :: He led the great charge and was killed.
+. | 1700,1800 | !1650,150 *0.93 | !1500,-60,180,900,220 *0.42 | ~2400,3000 *0.38 | ~3600,5200 *0.36
+unit m_b b horse 1300 mamluk-1798,mamluk-1798-green:.3 2700,2300,190,600,110 Mamluks of the left wing :: They tried to catch the men in Biktil.
+. | 2700,1700 | !2450,250,-150 *0.92 | !2700,-250,-100 *0.6 | ~3500,2500 *0.55 | ~4300,5100 *0.53
+unit m_f b foot 6000 fellah,ottoman-1798:.3 -2500,2150,180,900,140 Garrison of Embabeh :: Ottoman soldiers and farmers with few weapons.
+. | . | . | !*0.97 | !~-3000,2300,-150 *0.35 @0.5-1 | ~-2700,4200 *0.28
+unit m_h b light 5000 fellah 600,3100,180,1900,130 Foot soldiers behind the horsemen :: Mostly farmers from the villages.
+. | 600,2500 | . | . | ~900,3700 *0.93 | ~1900,5400 *0.9
+unit m_g b gun 40 cannon -2500,1750,180,1000,20 Guns of Embabeh :: Old guns on fixed stands.
+. | . | . | !. | *0.05 | .
+unit i_b b light 4000 mamluk-1798:.3,fellah,ottoman-1798:.3 -4750,3200,-90,1000,130 Ibrahim Bey's army :: On the Cairo side of the river. It could not cross.
+. | . | . | . | . | ~-5000,4400
+doubt disputed How many Egyptians there were :: Chandler counts 6,000 Mamluks and 15,000 foot soldiers. Others give up to 54,000 irregulars. The replay shows 21,000 with the army that stood across the river.
+doubt disputed Losses :: The replay shows 9,000 men dead, wounded, drowned or scattered on the Mamluk side. Estimates go from a few thousand to 10,000.

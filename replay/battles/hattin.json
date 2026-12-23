@@ -1,0 +1,2378 @@
+{
+ "id": "hattin",
+ "title": "Hattin, 1187",
+ "summary": "Saladin cut the crusader army off from water and surrounded it.",
+ "date": "3 to 4 July 1187",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Horns of Hattin, west of Tiberias",
+  "text": "A dry plateau 500 m above the Sea of Galilee, with a double hill, the Horns.",
+  "note": "The Horns, the springs and the road are known. Camps and lines are approximate.",
+  "at": [
+   32.796,
+   35.43
+  ],
+  "label": "Hattin",
+  "views": [
+   [
+    "Region",
+    32.796,
+    35.43,
+    2.4
+   ],
+   [
+    "Battlefield",
+    32.796,
+    35.43,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/hattin-region.jpg",
+    "x": 0.58868408203125,
+    "y": 0.39508056640625,
+    "w": 0.019439697265625,
+    "h": 0.016510009765625
+   },
+   {
+    "file": "maps/hattin-field.jpg",
+    "x": 0.5979280471801758,
+    "y": 0.40311241149902344,
+    "w": 0.0009756088256835938,
+    "h": 0.0007219314575195312
+   }
+  ],
+  "places": [
+   [
+    "Tiberias",
+    32.794,
+    35.533,
+    "city",
+    1,
+    "Saladin was besieging its castle"
+   ],
+   [
+    "Saffuriya",
+    32.746,
+    35.279,
+    "city",
+    1,
+    "Where the crusaders had water"
+   ],
+   [
+    "Jerusalem",
+    31.778,
+    35.235,
+    "city",
+    1,
+    "It surrendered three months later"
+   ]
+  ]
+ },
+ "terrain": "battles/hattin-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 250.0
+ },
+ "figure": {
+  "men": 14,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Ayyubids",
+   "short": "Ayyubids",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Saladin",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Crusaders",
+   "short": "Crusaders",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Guy of Lusignan",
+     "",
+     ""
+    ],
+    [
+     "Raymond III of Tripoli",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "20,000 to 40,000",
+    "About 18,000 to 20,000"
+   ],
+   [
+    "Losses",
+    "Light",
+    "Nearly the whole army killed or captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 18,500."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 2874,
+   "hills": 425
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "08:00",
+   "play": 51,
+   "title": "3 July 1187: leaving the water",
+   "text": "Saladin attacks Tiberias to draw the crusaders out, and it works. King Guy marches with almost every soldier of his kingdom, about 1,200 knights and 15,000 foot, into the July heat.",
+   "sure": [
+    [
+     "attested",
+     "The siege as bait, and the march from Saffuriya."
+    ],
+    [
+     "approximate",
+     "The numbers."
+    ]
+   ],
+   "camera": {
+    "r": 130,
+    "f": 2245,
+    "dist": 939,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "10:30",
+   "play": 34,
+   "title": "Arrows all day",
+   "text": "The army passes the spring at Turan and goes on. Saladin's men close in behind it. Mounted archers shoot at the rear until it cannot move.",
+   "sure": [
+    [
+     "attested",
+     "The attacks on the rearguard and the loss of the road back to the spring."
+    ]
+   ],
+   "camera": {
+    "r": -76,
+    "f": 852,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:30",
+   "play": 17,
+   "title": "A night without water",
+   "text": "Guy camps at Meskenah. Men and horses have nothing to drink. All night they hear drums and prayers from the other side, where water has come up by camel.",
+   "sure": [
+    [
+     "attested",
+     "The waterless camp."
+    ],
+    [
+     "approximate",
+     "The details of the night."
+    ]
+   ],
+   "camera": {
+    "r": 780,
+    "f": 438,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 22,
+   "title": "4 July: smoke",
+   "text": "Saladin's men set fire to the dry grass. Smoke blows into the eyes of thirsty men. Raymond of Tripoli charges, the enemy line opens and lets him out, and he rides away.",
+   "sure": [
+    [
+     "attested",
+     "The grass fires and Raymond's escape."
+    ]
+   ],
+   "camera": {
+    "r": -247,
+    "f": 323,
+    "dist": 753,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:30",
+   "play": 45,
+   "title": "The Horns",
+   "text": "The foot soldiers give up the line and climb the hill. They will not come down again. Guy and his knights fight on around his red tent and charge twice at Saladin.",
+   "sure": [
+    [
+     "attested",
+     "The flight of the infantry to the Horns and the last charges."
+    ]
+   ],
+   "camera": {
+    "r": -129,
+    "f": -1213,
+    "dist": 1128,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "15:30",
+   "end": "16:30",
+   "play": 18,
+   "title": "The red tent falls",
+   "text": "The king is taken. Saladin gives him water, but kills Raynald of Châtillon himself. About 200 knights of the orders are executed. In October Jerusalem opens its gates.",
+   "sure": [
+    [
+     "attested",
+     "The capture, the death of Raynald and the executions."
+    ]
+   ],
+   "camera": {
+    "r": -370,
+    "f": -1260,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "s_t",
+   "side": "a",
+   "kind": "horse",
+   "label": "Right wing, Taqi al-Din",
+   "men": 8000,
+   "led": "Saladin",
+   "about": "Saladin's nephew.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1251.0,
+     -953.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     1251.0,
+     -953.0,
+     0.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     1229.0,
+     -199.0,
+     350.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     1229.0,
+     -199.0,
+     350.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     1229.0,
+     -199.0,
+     350.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     979.0,
+     739.0,
+     310.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "10:30",
+     979.0,
+     739.0,
+     310.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "10:36",
+     979.0,
+     739.0,
+     310.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "12:06",
+     714.0,
+     337.0,
+     290.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "12:30",
+     714.0,
+     337.0,
+     290.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "12:57",
+     714.0,
+     337.0,
+     290.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "14:00",
+     490.0,
+     -278.0,
+     270.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "14:04",
+     490.0,
+     -278.0,
+     270.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "15:12",
+     307.0,
+     -1108.0,
+     250.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9676,
+     0.25
+    ],
+    [
+     "15:30",
+     307.0,
+     -1108.0,
+     250.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.25
+    ],
+    [
+     "15:33",
+     307.0,
+     -1108.0,
+     250.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.25
+    ],
+    [
+     "16:18",
+     50.0,
+     -1163.0,
+     220.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.05
+    ],
+    [
+     "16:30",
+     50.0,
+     -1163.0,
+     220.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Centre, Saladin",
+   "men": 9000,
+   "led": "Saladin",
+   "about": "With his own guard.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mamluk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:34",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -932.0,
+     -2399.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     -932.0,
+     -2399.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -617.0,
+     -1369.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -617.0,
+     -1369.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     -617.0,
+     -1369.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -349.0,
+     -471.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9973,
+     0.25
+    ],
+    [
+     "10:30",
+     -349.0,
+     -471.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.991,
+     0.25
+    ],
+    [
+     "12:30",
+     -349.0,
+     -471.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.991,
+     0.05
+    ],
+    [
+     "12:34",
+     -349.0,
+     -471.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.991,
+     0.05
+    ],
+    [
+     "13:42",
+     -324.0,
+     -728.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.987,
+     0.25
+    ],
+    [
+     "14:00",
+     -324.0,
+     -728.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9775,
+     0.25
+    ],
+    [
+     "14:36",
+     -777.0,
+     -1809.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.9734,
+     0.25
+    ],
+    [
+     "15:30",
+     -777.0,
+     -1809.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "15:33",
+     -777.0,
+     -1809.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "16:18",
+     -482.0,
+     -1567.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.964,
+     0.05
+    ],
+    [
+     "16:30",
+     -482.0,
+     -1567.0,
+     0.0,
+     900.0,
+     180.0,
+     0,
+     0,
+     0.964,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_f",
+   "side": "a",
+   "kind": "foot",
+   "label": "Foot soldiers and volunteers",
+   "men": 6000,
+   "led": "Saladin",
+   "about": "They brought water, arrows and dry wood.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -952.0,
+     -2940.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     -952.0,
+     -2940.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -684.0,
+     -2041.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -684.0,
+     -2041.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     -684.0,
+     -2041.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -416.0,
+     -1143.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -416.0,
+     -1143.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -416.0,
+     -1143.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:34",
+     -416.0,
+     -1143.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:42",
+     -480.0,
+     -1319.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -480.0,
+     -1319.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:36",
+     -900.0,
+     -2311.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:30",
+     -900.0,
+     -2311.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     -900.0,
+     -2311.0,
+     0.0,
+     900.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_g",
+   "side": "a",
+   "kind": "horse",
+   "label": "Left wing, Gökböri",
+   "men": 7000,
+   "led": "Saladin",
+   "about": "Turkish riders from northern Iraq.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1690.0,
+     -580.0,
+     0.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     -1690.0,
+     -580.0,
+     0.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -1138.0,
+     613.0,
+     10.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -1138.0,
+     613.0,
+     10.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     -1138.0,
+     613.0,
+     10.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:42",
+     -1138.0,
+     613.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:00",
+     -280.0,
+     1994.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.996,
+     0.25
+    ],
+    [
+     "10:30",
+     -280.0,
+     1994.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "10:36",
+     -280.0,
+     1994.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.25
+    ],
+    [
+     "12:06",
+     -272.0,
+     1692.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "12:30",
+     -272.0,
+     1692.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "12:34",
+     -272.0,
+     1692.0,
+     130.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9865,
+     0.05
+    ],
+    [
+     "13:42",
+     -455.0,
+     863.0,
+     150.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9824,
+     0.25
+    ],
+    [
+     "14:00",
+     -455.0,
+     863.0,
+     150.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "14:04",
+     -455.0,
+     863.0,
+     150.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.973,
+     0.25
+    ],
+    [
+     "15:12",
+     -626.0,
+     -419.0,
+     160.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.9676,
+     0.25
+    ],
+    [
+     "15:30",
+     -626.0,
+     -419.0,
+     160.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.25
+    ],
+    [
+     "15:33",
+     -626.0,
+     -419.0,
+     160.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.25
+    ],
+    [
+     "16:18",
+     -561.0,
+     -891.0,
+     170.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.05
+    ],
+    [
+     "16:30",
+     -561.0,
+     -891.0,
+     170.0,
+     700.0,
+     180.0,
+     0,
+     0,
+     0.955,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_v",
+   "side": "b",
+   "kind": "horse",
+   "label": "Van, Raymond of Tripoli",
+   "men": 500,
+   "led": "Guy of Lusignan, Raymond III of Tripoli",
+   "about": "Tiberias was his town and his wife was inside. He had advised against the march.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:55",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     424.0,
+     3929.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     424.0,
+     3929.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     38.0,
+     1729.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     38.0,
+     1729.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     38.0,
+     1729.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -113.0,
+     340.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.9913,
+     0.05
+    ],
+    [
+     "10:30",
+     -113.0,
+     340.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.9419,
+     0.05
+    ],
+    [
+     "12:30",
+     -113.0,
+     340.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.9419,
+     0.05
+    ],
+    [
+     "12:48",
+     -113.0,
+     340.0,
+     180.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.9419,
+     0.05
+    ],
+    [
+     "14:00",
+     1101.0,
+     -550.0,
+     130.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "14:04",
+     1101.0,
+     -550.0,
+     130.0,
+     300.0,
+     110.0,
+     0,
+     0,
+     0.758,
+     0.25
+    ],
+    [
+     "15:12",
+     2248.0,
+     -1465.0,
+     130.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.7507,
+     0.05
+    ],
+    [
+     "15:30",
+     2248.0,
+     -1465.0,
+     130.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.7096,
+     0.05
+    ],
+    [
+     "16:30",
+     2248.0,
+     -1465.0,
+     130.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.7096,
+     0.05
+    ]
+   ],
+   "until": "15:30"
+  },
+  {
+   "id": "f_f",
+   "side": "b",
+   "kind": "foot",
+   "label": "Foot soldiers",
+   "men": 12000,
+   "led": "Guy of Lusignan, Raymond III of Tripoli",
+   "about": "Crossbowmen and spearmen around the knights.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:51",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     484.0,
+     4255.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     484.0,
+     4255.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     97.0,
+     2056.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     97.0,
+     2056.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     97.0,
+     2056.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -95.0,
+     632.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.9855,
+     0.25
+    ],
+    [
+     "10:30",
+     -95.0,
+     632.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.9516,
+     0.25
+    ],
+    [
+     "12:30",
+     -95.0,
+     632.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.9419,
+     0.05
+    ],
+    [
+     "12:34",
+     -95.0,
+     632.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.9419,
+     0.05
+    ],
+    [
+     "13:42",
+     -179.0,
+     -84.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.9012,
+     0.25
+    ],
+    [
+     "14:00",
+     -179.0,
+     -84.0,
+     180.0,
+     420.0,
+     500.0,
+     0,
+     0,
+     0.8064,
+     0.25
+    ],
+    [
+     "14:54",
+     -281.0,
+     -1342.0,
+     180.0,
+     360.0,
+     260.0,
+     0,
+     0,
+     0.6902,
+     0.85
+    ],
+    [
+     "15:30",
+     -281.0,
+     -1342.0,
+     180.0,
+     360.0,
+     260.0,
+     0,
+     0,
+     0.4192,
+     0.85
+    ],
+    [
+     "16:30",
+     -281.0,
+     -1342.0,
+     180.0,
+     360.0,
+     260.0,
+     0,
+     0,
+     0.0901,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_k",
+   "side": "b",
+   "kind": "horse",
+   "label": "King Guy and his knights",
+   "men": 500,
+   "led": "Guy of Lusignan, Raymond III of Tripoli",
+   "about": "With the relic of the True Cross.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ],
+    [
+     "15:32",
+     "16:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     416.0,
+     4230.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     416.0,
+     4230.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     71.0,
+     2065.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     71.0,
+     2065.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     71.0,
+     2065.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -105.0,
+     686.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9942,
+     0.05
+    ],
+    [
+     "10:30",
+     -105.0,
+     686.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9613,
+     0.05
+    ],
+    [
+     "12:30",
+     -105.0,
+     686.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9613,
+     0.05
+    ],
+    [
+     "12:34",
+     -105.0,
+     686.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9613,
+     0.05
+    ],
+    [
+     "13:42",
+     -173.0,
+     13.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.9148,
+     0.25
+    ],
+    [
+     "14:00",
+     -173.0,
+     13.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8064,
+     0.25
+    ],
+    [
+     "14:04",
+     -173.0,
+     13.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8064,
+     0.25
+    ],
+    [
+     "15:12",
+     -370.0,
+     -1260.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.6902,
+     0.25
+    ],
+    [
+     "15:30",
+     -370.0,
+     -1260.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.4192,
+     0.25
+    ],
+    [
+     "16:30",
+     -370.0,
+     -1260.0,
+     180.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.1094,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "f_m",
+   "side": "b",
+   "kind": "foot",
+   "label": "Rear foot",
+   "men": 4500,
+   "led": "Guy of Lusignan, Raymond III of Tripoli",
+   "about": "Pilgrims and townsmen, many armed only for this war.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "levy",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "14:59",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     581.0,
+     4767.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     581.0,
+     4767.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     179.0,
+     2524.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     179.0,
+     2524.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     179.0,
+     2524.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -72.0,
+     1022.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.9768,
+     0.25
+    ],
+    [
+     "10:30",
+     -72.0,
+     1022.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.9226,
+     0.25
+    ],
+    [
+     "12:30",
+     -72.0,
+     1022.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.9032,
+     0.05
+    ],
+    [
+     "12:34",
+     -72.0,
+     1022.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.9032,
+     0.05
+    ],
+    [
+     "13:42",
+     -181.0,
+     315.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.8451,
+     0.25
+    ],
+    [
+     "14:00",
+     -181.0,
+     315.0,
+     180.0,
+     400.0,
+     300.0,
+     0,
+     0,
+     0.7096,
+     0.25
+    ],
+    [
+     "15:03",
+     -285.0,
+     -1191.0,
+     180.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.5934,
+     0.85
+    ],
+    [
+     "15:30",
+     -285.0,
+     -1191.0,
+     180.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.3224,
+     0.85
+    ],
+    [
+     "16:30",
+     -285.0,
+     -1191.0,
+     180.0,
+     300.0,
+     160.0,
+     0,
+     0,
+     0.0804,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "Rearguard: Balian, Templars, Hospitallers",
+   "men": 1000,
+   "led": "Guy of Lusignan, Raymond III of Tripoli",
+   "about": "They took the worst of the arrows.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:54",
+     "10:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     667.0,
+     5085.0,
+     180.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     667.0,
+     5085.0,
+     180.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     249.0,
+     2797.0,
+     180.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     249.0,
+     2797.0,
+     180.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     249.0,
+     2797.0,
+     180.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:35",
+     249.0,
+     2797.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:00",
+     -18.0,
+     1251.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.9419,
+     0.25
+    ],
+    [
+     "10:30",
+     -18.0,
+     1251.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.8064,
+     0.25
+    ],
+    [
+     "12:30",
+     -18.0,
+     1251.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.8064,
+     0.05
+    ],
+    [
+     "12:34",
+     -18.0,
+     1251.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.8064,
+     0.05
+    ],
+    [
+     "13:42",
+     -127.0,
+     544.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.7483,
+     0.25
+    ],
+    [
+     "14:00",
+     -127.0,
+     544.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.6128,
+     0.25
+    ],
+    [
+     "14:04",
+     -127.0,
+     544.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.6128,
+     0.25
+    ],
+    [
+     "15:12",
+     -332.0,
+     -1074.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.5402,
+     0.25
+    ],
+    [
+     "15:30",
+     -332.0,
+     -1074.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.3708,
+     0.25
+    ],
+    [
+     "16:30",
+     -332.0,
+     -1074.0,
+     0.0,
+     320.0,
+     120.0,
+     0,
+     0,
+     0.1481,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Horns of Hattin",
+   "kind": "hill",
+   "r": -281.0,
+   "f": -1342.0,
+   "note": "What is left of an old volcano."
+  },
+  {
+   "name": "Spring of Hattin",
+   "kind": "water",
+   "r": 207.0,
+   "f": -1220.0,
+   "note": "Held by Saladin's men."
+  },
+  {
+   "name": "Turan spring",
+   "kind": "water",
+   "r": 169.0,
+   "f": 2577.0,
+   "note": "The last water on the road."
+  },
+  {
+   "name": "Meskenah",
+   "kind": "camp",
+   "r": -121.0,
+   "f": 642.0,
+   "note": "The night camp without water."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Crusaders",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Hattin, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The thirst is recorded. The haze of a hot July day is assumed."
+  },
+  {
+   "at": "10:30",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The night without water is recorded, the clear sky is assumed."
+  },
+  {
+   "at": "12:30",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "Saladin's men lit the dry grass, and the smoke blinded the crusaders."
+  }
+ ],
+ "month": 7
+}

@@ -3203,5 +3203,28 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "09:30",
+   "weather": "fog",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The morning was foggy."
+  },
+  {
+   "at": "12:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "16:30",
+   "weather": "snow",
+   "ground": "snow",
+   "sure": "attested",
+   "note": "Snow began to fall after the battle."
+  }
+ ],
+ "month": 12
 }

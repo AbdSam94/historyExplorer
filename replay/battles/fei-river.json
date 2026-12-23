@@ -2355,5 +2355,24 @@
     -124
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. Clouds and dry ground are assumed for the season."
+  },
+  {
+   "at": "10:00",
+   "light": "night",
+   "note": "The raid was made at night."
+  },
+  {
+   "at": "11:30",
+   "light": "clock"
+  }
+ ],
+ "month": 11
 }

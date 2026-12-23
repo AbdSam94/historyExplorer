@@ -13,7 +13,7 @@ place town 0 -900 Valmy ::
 place hill -353 3000 La Lune :: The Prussian guns stood near this inn.
 view 1 0,900,4200,-35,32
 side a #1668a8
-side b #26406e
+side b #c79a18
 phase 120 07:00 An army in the way :: Prussian and Austrian troops, with French nobles, are marching on Paris to save King Louis XVI. They have gone past the French army, so both sides now fight the wrong way round, with the French facing west. :: attested=The invasion and the turned front.
 phase 180 The fog lifts :: Goethe is there and watches it. When the fog lifts the Prussians see long blue and white lines round a windmill. They had expected a mob. :: attested=Kellermann's position round the mill. ; approximate=About half of his men were trained soldiers of the old army.
 phase 120 The cannonade :: About a hundred guns fire at each other all day. The wet ground swallows most of the balls. Then a shell blows up three French powder wagons, and the lines shake. :: attested=The gun duel and the three exploding wagons.

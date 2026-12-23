@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.3
+  ],
+  [
+   17.9,
+   7.89
+  ],
+  [
+   26.59,
+   10.69
+  ],
+  [
+   38.08,
+   7.62
+  ],
+  [
+   46.5,
+   6.7
+  ],
+  [
+   53.99,
+   11.18
+  ]
+ ],
+ "lines": [
+  "November, eighteen oh three. Twelve years ago, the enslaved people of Saint-Domingue rose up. Napoleon sent an army, to put them back in chains. War, and yellow fever, have destroyed most of it. What is left holds the forts around one town.",
+  "In the night, General Dessalines has brought up his guns. At dawn, they open fire, and the French come out to meet him.",
+  "François Capois leads his men up a ravine, under the guns of Vertières. Whole ranks fall. His horse is shot. His hat is shot away. He goes on, with his sword.",
+  "Fresh men take the height beside the fort. The French general, Rochambeau, attacks with his guard, and is thrown back.",
+  "A sudden downpour ends the fighting. In the night, Rochambeau leaves the forts, and asks for terms.",
+  "Ten days later, the French sail away. On the first of January, eighteen oh four, Haiti becomes the first country created by people who had freed themselves from slavery."
+ ]
+}

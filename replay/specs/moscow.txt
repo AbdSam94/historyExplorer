@@ -1,0 +1,56 @@
+at 55.75 37.00
+bearing 90
+scale 45
+exag 3
+cover snow
+clock days
+dead 960000 290000
+lossword lost
+level outline
+where The country round Moscow, Russia :: Woods, fields and rivers, first deep in mud and then in snow. :: Each block stands for one or more armies. Six months are pressed into one replay.
+city Leningrad 59.940 30.310 Under siege since September, today St Petersburg
+city Kuibyshev 53.200 50.150 Where the government was sent, today Samara
+place city -12 863 Moscow :: 
+place town 1334 -3759 Vyazma :: 
+place town 3853 863 Tula :: 
+place town -1432 -376 Klin :: 
+place town -2741 -1531 Kalinin :: Today Tver.
+place town 617 -1350 Mozhaisk :: 
+place town 2272 1629 Kashira :: 
+trench 3 -1100,-1400 -300,-1350 617,-1300 1700,-1250 2700,-900 Mozhaisk line :: Dug largely by women from Moscow.
+side a #b8322c
+side b #4d5a52
+phase 120 04:00 October 1941: Typhoon :: Hitler wants Moscow before winter. Three tank groups close two huge rings at Vyazma and Bryansk. Four Soviet armies and more are lost, over half a million men. The road to the capital is almost empty. :: attested=The two rings and their closing on 7 to 10 October. ; estimated=The number of prisoners. German reports said 673,000.
+phase 110 Mud :: Then rain turns the roads into deep mud, and trucks and tanks stick fast. Georgy Zhukov takes command and puts what he has on the Mozhaisk line. In Moscow factories are mined and people flee. Stalin stays. :: attested=The mud, Zhukov's command from 10 October and the panic in mid-October.
+phase 90 7 November: the parade :: On the day of the revolution soldiers march over Red Square in the snow and straight on to the front, which is less than 100 km away. :: attested=The parade.
+phase 130 The last push :: The ground freezes, and the tanks roll again. One arm reaches the canal north of the city, about 30 km from the Kremlin. The other is stopped at Tula and Kashira. The Germans have no winter clothes. At minus 30 degrees their engines do not start. :: attested=The nearest points in the north, and Tula. ; approximate=The lowest temperatures, which differ from report to report.
+phase 130 5 December: the answer :: Fresh divisions, some from Siberia, have been kept hidden. At dawn on 5 December they attack through deep snow. Klin and Kalinin are free again in ten days. :: attested=The counterattack of 5 December and the freed towns. ; disputed=How many of the divisions came from Siberia.
+phase 100 The first defeat :: The German army is pushed back 100 to 250 km. Hitler dismisses his generals and takes command himself. The war will not be short. :: attested=The depth of the retreat and the dismissals.
+unit s_v a foot 420000 soviet 500,-4300,185,2400,200 Western and Reserve Fronts :: 
+!700,-3700 *0.3 | ~1000,-3300 *0.05 | - | - | - | -
+unit s_b a foot 180000 soviet 4300,-4200,185,1400,200 Bryansk Front :: 
+!4500,-3500 *0.5 | ~3600,-1500,40 *0.4 | !3500,300,200 *0.36 | !3500,650 *0.3 | !3300,300,200 *0.27 | !3000,-600 *0.24
+unit s_z a foot 260000 soviet 300,-600,180,2800,180 Zhukov's Western Front :: 
+. | !400,-1150 *0.9 | !300,-900 *0.85 | !300,-300 *0.62 | !300,-450 *0.52 | !300,-1400 *0.4
+unit s_n a foot 180000 soviet -2700,-900,190,1300,180 Kalinin Front, Konev :: 
+. | !-2700,-1100 *0.88 | . | !-1900,200,190 *0.7 | !-2600,-1200 *0.6 | !-2500,-2500 *0.48
+unit s_r a foot 330000 soviet -500,3900,180,2200,250 Reserve armies :: They came by train from the east.
+- | . | -500,3000 | -800,1500 | !-1100,-100,190,2000,200 *0.85 | !-1000,-1500 *0.7
+unit s_t a tank 900 tank 200,1700,180,1500,150 Soviet tanks :: The T-34 was better than any German tank of that winter.
+. | 500,300 | . | !-500,200 *0.7 | !-900,-200 *0.6 | !-700,-1500 *0.5
+unit s_p a plane 700 plane 500,2400,180,900,400 Soviet aircraft :: They flew from good airfields near the city.
+- | - | 300,1500 | !0,-300 | !-400,-900 | !-300,-1900
+unit g_4 b foot 550000 german-1944 700,-5000,5,2600,250 German infantry armies :: 
+!800,-4300 *0.97 | !700,-1700 *0.93 | !600,-1350 *0.91 | !500,-650 *0.85 | !500,-1200 *0.79 | ~600,-2400 *0.73
+unit g_9 b foot 350000 german-1944 -1700,-5000,5,1600,220 Ninth Army :: 
+-1700,-3700 | !-2100,-1900 *0.95 | . | !-1700,-900 *0.88 | !-2200,-2000 *0.8 | ~-2000,-3100 *0.74
+unit g_2 b foot 300000 german-1944 3600,-5200,5,1700,220 Second Army :: 
+3900,-4700 | 3300,-1900 | . | !2700,-900 *0.94 | !3000,-1200 *0.88 | ~2700,-2000 *0.83
+unit g_t3 b tank 480 tank-grey -300,-5100,10,700,200 Third and Fourth Panzer Groups :: 
+!600,-3300,40 *0.85 @0-1 | -700,-1900,-10 *0.7 | . | !-1150,300,30 *0.4 | ~-1300,-1000 *0.2 | ~-900,-2300 *0.12
+unit g_t2 b tank 330 tank-grey 5200,-4700,-10,600,200 Guderian's tanks :: 
+!4600,-3000,-40 *0.85 @0-1 | !4000,-200 *0.65 | . | !3100,1250,-30 *0.35 | ~3500,-300 *0.2 | ~3300,-1300 *0.12
+unit g_p b plane 550 plane 200,-5200,0,900,400 German aircraft :: 
+!600,-3500 | !300,-1700 *0.8 | . *0.7 | !100,-1200 *0.6 | *0.5 | ~300,-3500 *0.4
+view 1 700,-3800,3400,-20,30
+doubt disputed General Winter? :: Mud and frost hurt the Germans badly. But they hit both sides, and the German army was already short of men, fuel and trucks before the first snow.

@@ -1,0 +1,1757 @@
+{
+ "id": "dan-no-ura",
+ "title": "Dan-no-ura, 1185",
+ "summary": "The tide turned against the Taira fleet, and the child emperor Antoku drowned.",
+ "date": "25 April 1185",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Kanmon Strait, between Honshu and Kyushu, Japan",
+  "text": "At its narrowest the strait is 600 m wide, and the tide runs through it like a river.",
+  "note": "The place is certain. The movements of the ships are a reconstruction.",
+  "at": [
+   33.958,
+   130.956
+  ],
+  "label": "Dan-no-ura",
+  "views": [
+   [
+    "Region",
+    33.958,
+    130.956,
+    2.4
+   ],
+   [
+    "Battlefield",
+    33.958,
+    130.956,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/dan-no-ura-region.jpg",
+    "x": 0.854034423828125,
+    "y": 0.391082763671875,
+    "w": 0.019439697265625,
+    "h": 0.016754150390625
+   },
+   {
+    "file": "maps/dan-no-ura-field.jpg",
+    "x": 0.8633956909179688,
+    "y": 0.3993339538574219,
+    "w": 0.0007414817810058594,
+    "h": 0.00054931640625
+   }
+  ],
+  "places": [
+   [
+    "Yashima",
+    34.36,
+    134.1,
+    "city",
+    1,
+    "The Taira had just lost their base here"
+   ],
+   [
+    "Kamakura",
+    35.319,
+    139.547,
+    "city",
+    1,
+    "Seat of Minamoto no Yoritomo"
+   ]
+  ]
+ },
+ "terrain": "battles/dan-no-ura-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 240.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Minamoto",
+   "short": "Minamoto",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Minamoto no Yoshitsune",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Taira",
+   "short": "Taira",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Taira no Munemori",
+     "",
+     ""
+    ],
+    [
+     "Taira no Tomomori",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "800 to 3,000 ships",
+    "500 to 1,000 ships"
+   ],
+   [
+    "Losses",
+    "Light",
+    "Nearly the whole fleet"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 800 and 500."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8f8a5c",
+  "scrub": "#65744a",
+  "rock": "#a39a80",
+  "damp": "#7d9152",
+  "grass": "#7d9152",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 0.6,
+   "groves": 90,
+   "open": 2462,
+   "hills": 172
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "08:00",
+   "end": "09:30",
+   "play": 19,
+   "title": "The last fleet",
+   "text": "The Taira have lost everything on land. On their ships are the emperor Antoku, six years old, his grandmother and the holy treasures. Yoshitsune comes from the east with more ships.",
+   "sure": [
+    [
+     "attested",
+     "The child emperor and the treasures on board."
+    ],
+    [
+     "disputed",
+     "The fleets: 800 against 500 ships in one source, 3,000 against 1,000 in another."
+    ]
+   ],
+   "camera": {
+    "r": 162,
+    "f": -2101,
+    "dist": 900,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "11:00",
+   "play": 35,
+   "title": "The tide helps the Taira",
+   "text": "In the morning the current runs east. The Taira know these waters. They drift down on the enemy in three squadrons and shoot from the front and the sides.",
+   "sure": [
+    [
+     "attested",
+     "The three squadrons and the tide in their favour at first."
+    ]
+   ],
+   "camera": {
+    "r": 118,
+    "f": -2339,
+    "dist": 703,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "play": 23,
+   "title": "The tide turns",
+   "text": "Around noon the ships are side by side, and men fight with swords from deck to deck. Then the current changes and pushes the Taira back.",
+   "sure": [
+    [
+     "attested",
+     "The change of the tide."
+    ],
+    [
+     "disputed",
+     "How much it decided. The time is an estimate."
+    ]
+   ],
+   "camera": {
+    "r": 213,
+    "f": -1435,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "play": 22,
+   "title": "A general changes sides",
+   "text": "Taguchi Shigeyoshi turns his ships against his own side, and tells the Minamoto on which ship the emperor is. Their archers shoot the steersmen, and the Taira ships drift.",
+   "sure": [
+    [
+     "attested",
+     "Taguchi's change of sides and the shooting at the steersmen."
+    ]
+   ],
+   "camera": {
+    "r": -32,
+    "f": 412,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:00",
+   "play": 16,
+   "title": "Under the waves",
+   "text": "The Taira see that it is over. Many jump into the sea. The emperor's grandmother takes the boy in her arms and jumps too.",
+   "sure": [
+    [
+     "attested",
+     "The drowning of Antoku and many of the Taira."
+    ]
+   ],
+   "camera": {
+    "r": -57,
+    "f": -44,
+    "dist": 600,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 16,
+   "title": "A sword in the sea",
+   "text": "Divers find the mirror and the jewel, but the holy sword stays lost. The winners set up Japan's first government of warriors, in Kamakura.",
+   "sure": [
+    [
+     "attested",
+     "The loss of the sword."
+    ],
+    [
+     "disputed",
+     "Some sources say that the sword was found or replaced."
+    ]
+   ],
+   "camera": {
+    "r": 162,
+    "f": -2101,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_c",
+   "side": "a",
+   "kind": "ship",
+   "label": "Yoshitsune's centre",
+   "men": 350,
+   "led": "Minamoto no Yoshitsune",
+   "about": "He had won at Ichi-no-Tani and Yashima.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:55",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     302.0,
+     -2591.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     302.0,
+     -2591.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     255.0,
+     -1782.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     255.0,
+     -1782.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:57",
+     255.0,
+     -1782.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     260.0,
+     -2069.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:03",
+     260.0,
+     -2069.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:48",
+     278.0,
+     -1298.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.964,
+     0.25
+    ],
+    [
+     "12:00",
+     278.0,
+     -1298.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.953,
+     0.25
+    ],
+    [
+     "12:03",
+     278.0,
+     -1298.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.953,
+     0.25
+    ],
+    [
+     "12:48",
+     170.0,
+     -596.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9507,
+     0.25
+    ],
+    [
+     "13:00",
+     170.0,
+     -596.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9452,
+     0.25
+    ],
+    [
+     "13:03",
+     170.0,
+     -596.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9452,
+     0.25
+    ],
+    [
+     "13:48",
+     3.0,
+     -144.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9429,
+     0.25
+    ],
+    [
+     "14:00",
+     3.0,
+     -144.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9374,
+     0.25
+    ],
+    [
+     "15:00",
+     3.0,
+     -144.0,
+     0.0,
+     330.0,
+     330.0,
+     0,
+     0,
+     0.9374,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_l",
+   "side": "a",
+   "kind": "ship",
+   "label": "Ships from the eastern shore",
+   "men": 250,
+   "led": "Minamoto no Yoshitsune",
+   "about": "Sailors who had joined the Minamoto weeks before.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:55",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -358.0,
+     -2992.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     -358.0,
+     -2992.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     -214.0,
+     -2151.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -214.0,
+     -2151.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:57",
+     -214.0,
+     -2151.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -273.0,
+     -2401.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:03",
+     -273.0,
+     -2401.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:48",
+     -70.0,
+     -1381.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9664,
+     0.25
+    ],
+    [
+     "12:00",
+     -70.0,
+     -1381.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9609,
+     0.25
+    ],
+    [
+     "12:03",
+     -70.0,
+     -1381.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9609,
+     0.25
+    ],
+    [
+     "12:48",
+     -115.0,
+     -644.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9597,
+     0.05
+    ],
+    [
+     "13:00",
+     -115.0,
+     -644.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "13:03",
+     -115.0,
+     -644.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "13:48",
+     -128.0,
+     74.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9507,
+     0.25
+    ],
+    [
+     "14:00",
+     -128.0,
+     74.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9452,
+     0.25
+    ],
+    [
+     "15:00",
+     -128.0,
+     74.0,
+     0.0,
+     260.0,
+     300.0,
+     0,
+     0,
+     0.9452,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_r",
+   "side": "a",
+   "kind": "ship",
+   "label": "Kumano ships",
+   "men": 200,
+   "led": "Minamoto no Yoshitsune",
+   "about": "Once pirates. Their leader chose sides by a cockfight, says the tale.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:55",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     502.0,
+     -3133.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     502.0,
+     -3133.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     458.0,
+     -2468.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     458.0,
+     -2468.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:57",
+     458.0,
+     -2468.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     366.0,
+     -2628.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:03",
+     366.0,
+     -2628.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9687,
+     0.25
+    ],
+    [
+     "11:48",
+     444.0,
+     -1678.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9664,
+     0.25
+    ],
+    [
+     "12:00",
+     444.0,
+     -1678.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9609,
+     0.25
+    ],
+    [
+     "12:03",
+     444.0,
+     -1678.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9609,
+     0.25
+    ],
+    [
+     "12:48",
+     337.0,
+     -1047.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.9597,
+     0.05
+    ],
+    [
+     "13:00",
+     337.0,
+     -1047.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "13:03",
+     337.0,
+     -1047.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "13:48",
+     265.0,
+     -579.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "14:00",
+     265.0,
+     -579.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ],
+    [
+     "15:00",
+     265.0,
+     -579.0,
+     0.0,
+     240.0,
+     300.0,
+     0,
+     0,
+     0.953,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_1",
+   "side": "b",
+   "kind": "ship",
+   "label": "First squadron, Yamaga",
+   "men": 280,
+   "led": "Taira no Munemori, Taira no Tomomori",
+   "about": "The best archers of Kyushu, in the lead.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:38",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:45",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -147.0,
+     1080.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     -147.0,
+     1080.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:34",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     214.0,
+     -1261.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.9356,
+     0.25
+    ],
+    [
+     "11:00",
+     214.0,
+     -1261.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.7852,
+     0.25
+    ],
+    [
+     "11:03",
+     214.0,
+     -1261.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.7852,
+     0.25
+    ],
+    [
+     "11:48",
+     201.0,
+     -542.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.6563,
+     0.25
+    ],
+    [
+     "12:00",
+     201.0,
+     -542.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.3557,
+     0.25
+    ],
+    [
+     "12:03",
+     201.0,
+     -542.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.3557,
+     0.25
+    ],
+    [
+     "12:48",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.255,
+     0.25
+    ],
+    [
+     "13:00",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "13:03",
+     -5.0,
+     287.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "13:48",
+     -144.0,
+     936.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.85
+    ],
+    [
+     "14:00",
+     -144.0,
+     936.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.85
+    ],
+    [
+     "15:00",
+     -144.0,
+     936.0,
+     180.0,
+     300.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_2",
+   "side": "b",
+   "kind": "ship",
+   "label": "Taguchi Shigeyoshi",
+   "men": 110,
+   "led": "Taira no Munemori, Taira no Tomomori",
+   "about": "From Shikoku. His son was a prisoner of the Minamoto.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -442.0,
+     1606.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     -442.0,
+     1606.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     -144.0,
+     936.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -144.0,
+     936.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:34",
+     -144.0,
+     936.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     134.0,
+     -362.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9807,
+     0.05
+    ],
+    [
+     "11:00",
+     134.0,
+     -362.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.8711,
+     0.05
+    ],
+    [
+     "11:03",
+     134.0,
+     -362.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.8711,
+     0.05
+    ],
+    [
+     "11:48",
+     126.0,
+     70.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.8518,
+     0.05
+    ],
+    [
+     "12:00",
+     126.0,
+     70.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.7423,
+     0.05
+    ],
+    [
+     "12:03",
+     126.0,
+     70.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.7423,
+     0.05
+    ],
+    [
+     "12:22",
+     126.0,
+     70.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.7423,
+     0.25
+    ],
+    [
+     "12:48",
+     -75.0,
+     612.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.7165,
+     0.25
+    ],
+    [
+     "13:00",
+     -75.0,
+     612.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.25
+    ],
+    [
+     "13:03",
+     -75.0,
+     612.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.25
+    ],
+    [
+     "13:48",
+     -211.0,
+     1117.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.05
+    ],
+    [
+     "14:00",
+     -211.0,
+     1117.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.05
+    ],
+    [
+     "15:00",
+     -211.0,
+     1117.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "t_3",
+   "side": "b",
+   "kind": "ship",
+   "label": "Taira ships with the emperor",
+   "men": 110,
+   "led": "Taira no Munemori, Taira no Tomomori",
+   "about": "A large Chinese ship was a decoy. The emperor sat in a smaller one.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:45",
+     "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:00",
+     -705.0,
+     2042.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:04",
+     -705.0,
+     2042.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:12",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:34",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:42",
+     -72.0,
+     468.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -72.0,
+     468.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:03",
+     -72.0,
+     468.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:48",
+     -111.0,
+     846.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9742,
+     0.05
+    ],
+    [
+     "12:00",
+     -111.0,
+     846.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.8282,
+     0.05
+    ],
+    [
+     "12:03",
+     -111.0,
+     846.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.8282,
+     0.05
+    ],
+    [
+     "12:48",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.5857,
+     0.25
+    ],
+    [
+     "13:00",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "13:03",
+     -376.0,
+     1425.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "13:48",
+     -540.0,
+     1733.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "14:00",
+     -540.0,
+     1733.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "15:00",
+     -540.0,
+     1733.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Dan-no-ura beach",
+   "kind": "town",
+   "r": 668.0,
+   "f": -30.0,
+   "note": "A shrine for the child emperor stands near here."
+  },
+  {
+   "name": "Hikoshima",
+   "kind": "camp",
+   "r": -628.0,
+   "f": 3064.0,
+   "note": "The last Taira base."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Taira",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Dan-no-ura, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Spring weather is assumed. The turn of the tide is recorded."
+  }
+ ],
+ "month": 4
+}

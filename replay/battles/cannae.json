@@ -306,5 +306,7 @@
 ["Battle of Cannae, Wikipedia","Used for the calendar date and for comparing casualty figures","https://en.wikipedia.org/wiki/Battle_of_Cannae"],
 ["Polybius, Histories 6.22 to 6.23, summarised","What Roman soldiers wore","https://www.military-history.us/2011/05/ancient-roman-military-equipment-according-to-polybius/"],
 ["Terrain Tiles on AWS","Elevation. Produced using Copernicus data and information funded by the European Union (EU-DEM layers); SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1 from NOAA","https://registry.opendata.aws/terrain-tiles"]
-]
+],
+  "month": 8,
+  "sky": [{"at": "05:00", "weather": "clear", "ground": "dry", "sure": "assumed", "note": "Clear summer weather is assumed."}, {"at": "09:00", "weather": "dust", "ground": "dry", "sure": "attested", "note": "The wind blew dust into the faces of the Romans."}]
 }

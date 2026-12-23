@@ -1928,8 +1928,8 @@
   {
    "name": "Salamis town",
    "kind": "town",
-   "r": 700.0,
-   "f": -1700.0,
+   "r": 900.0,
+   "f": -1550.0,
    "note": "Where the Athenian families had fled."
   },
   {
@@ -1971,5 +1971,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "00:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "A clear night is assumed. The accounts do not describe the sky."
+  }
+ ],
+ "month": 9
 }

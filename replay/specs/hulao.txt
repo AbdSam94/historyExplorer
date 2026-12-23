@@ -1,0 +1,50 @@
+# dead 500 3000
+at 34.8405 113.2230
+bearing 35
+scale 1
+exag 1.6
+cover fields
+flood -3488,-3461 -3173,-1203 -2912,336 -2622,1355 -2458,2555 -2614,4211 -3271,5787 -4713,5456 -4185,3110 -4426,905 -4806,-1261 -5942,-3142 -4475,-5237
+river 45 4149,-2660 2759,-851 2068,-548 2320,159 1428,63 717,203 -35,2 -777,-531 -1492,-529 -2789,97 Sishui :: A small stream in a wide, flat valley with steep edges.
+where The Hulao Pass, in Henan, China :: Steep hills in the west, a flat valley with a stream, then a cliff and the great plain. The Yellow River runs in the north. :: The valley is certain. The lines are approximate.
+city Luoyang 34.620 112.454 Under siege by the Tang since the summer before
+city Chang'an 34.264 108.944 Capital of the Tang, today Xi'an
+city Kaifeng 34.797 114.307 A city on the plain in the east
+place town -1699 -918 Sishui :: The small walled town by the pass.
+place opencamp -666 -1756 Tang camp :: High in the hills. The place is a guess.
+phase 90 06:00 Spring 621: the gate to Luoyang :: Prince Li Shimin of the Tang is besieging Luoyang. Now Dou Jiande of Xia comes to save the city, with more than 100,000 men. Li Shimin leaves most of his army behind, takes 3,500 men and closes the pass of Hulao. :: attested=The siege, the relief army and the march to the pass.
+phase 90 28 May: the empty meadow :: He sends 1,000 horses across the Yellow River, so that Dou thinks the riders have left. In the night they come back. In the morning Dou lines up his army along the stream and offers battle. :: attested=The trick with the horses.
+phase 210 Let them stand :: The Tang do not come down. They stay in the hills and wait, from about eight until noon. Only a few hundred riders of each side fight a duel by the water. :: attested=The long wait and the fight of 200 against 300 riders.
+phase 45 Noon: thirst :: The men of Xia are tired and thirsty. Some sit down, some walk to the stream to drink. Li Shimin sees it from above. He sends 300 riders to test them, and the line falls into confusion. :: attested=The thirst and the first attack.
+phase 50 Everyone at once :: Now Li Shimin charges with all his riders. Dou orders his army back to the cliff, but the order does not reach everyone. A young cousin of the prince rides through the enemy and back, again and again, until his armour is full of arrows. :: attested=The charge, the failed retreat and the ride of Li Daoxuan.
+phase 50 Tang flags on the cliff :: The prince breaks through and plants his flags on the cliff behind the enemy. Then the army of Xia falls apart. 3,000 are killed, and 50,000 are taken, among them Dou himself. A week later Luoyang gives up too. :: attested=The flags, the numbers and the capture of Dou Jiande.
+unit t_k a horse 1000 tang-rider -345,-1260,0,320,120 Li Shimin :: The prince with his best riders, in heavy armour.
+. | . | -398,-1025 | . | !-410,188,0 *0.9517 | !-301,1147,0 *0.9155
+unit t_c a horse 1500 tang-rider 221,-1271,0,420,130 Tang cavalry :: Some of the best horsemen in China.
+. | . | 72,-900 | . | !172,392,0 *0.9396 | !319,1377,0 *0.9034
+unit t_y a horse 300 tang-rider 728,-1119,0,200,70 Yuwen Shiji :: The 300 who made the first attack.
+. | . | 516,-657 | !651,185,0 @0.2-1 *0.9396 | !1207,506,60 *0.8792 | 1401,1185,30
+unit t_d a horse 500 tang-rider 1086,-1072,0,260,90 Li Daoxuan :: 18 years old, a cousin of the prince.
+. | . | 873,-610 | . | !606,967,0 *0.9396 | !209,418,200 *0.9034
+unit t_n a horse 1000 horse-archer -2116,-1278,330,300,120 The horses across the river :: Sent over the Yellow River and brought back at night.
+-2654,-908,330 @0.3-1 | -1178,-1504,60 @0-0.8 | -1055,-1281,0 | . | !-1120,166,20 *0.9517 | !-1048,1099,20 *0.9155
+unit t_f a foot 4200 tang-foot -57,-1194,0,1100,90 Foot soldiers on the heights :: They held the hills for a month.
+. | . | . | . | -12,-620 | !65,385 *0.9758
+unit t_g a foot 1000 chinese-crossbow -1294,-1178,0,420,60 Garrison of Sishui :: Men with crossbows by the town.
+. | . | . | . | . | -1101,-499
+unit x_k b horse 3000 xia-rider -132,2419,180,500,160 Dou Jiande :: Once a farmer, now ruler of the north-east.
+. | -50,1187,180 | . | . | ~-49,1663 *0.9623 @0-1 | !~-858,2182 *0.8924 @0-1 
+unit x_1 b foot 22000 xia-foot -1371,1958,180,1200,200 Xia right wing :: Men of many rebel leaders whom Dou had beaten.
+. | -1189,185,180 | . | *0.9995 | !~-1124,570 *0.9892 @0-1 | ~-1127,1451 *0.9785 @0-1 
+unit x_2 b foot 24000 xia-foot -304,2027,180,1200,200 Xia centre :: From eight o'clock they stood in the sun.
+. | -47,306,180 | . | !*0.9989 | !~18,691 *0.9839 @0-1 | ~101,1767 *0.9677 @0-1 
+unit x_3 b foot 22000 xia-foot 902,2057,180,1200,200 Xia left wing :: The Tang came round this end.
+. | 1127,382,180 | . | !*0.9978 | !~1229,793 *0.9785 @0-1 | ~1382,1850 *0.9623 @0-1 
+unit x_b b light 9000 xia-bow -315,1884,180,2600,80 Crossbowmen :: In front, near the water.
+. | -60,53,180 | . | *0.9989 | ~34,907 *0.9839 @0-1 | ~187,1963 *0.9731 @0-1 
+unit x_h b horse 300 xia-rider -82,1232,180,220,70 The 300 of the duel :: They crossed the stream to draw the Tang out.
+. | -352,25,180 | !-321,-497,180 @0-0.4 *0.9892 | -335,240,180 | ~-232,1127 @0-1 | .
+unit x_r b foot 22000 xia-foot -2,3189,180,2400,260 The rest of the army :: On the plain above the cliff, with the baggage.
+. | 127,1650,180 | . | . | . *0.9946 | ~189,2915 *0.9839 @0-1 
+doubt disputed How many fought :: Old Chinese books give Dou 100,000 or 120,000 men. The Tang were probably fewer than 10,000. The replay shows about 102,000 and 9,500.
+doubt approximate The prisoners :: More than 50,000 men were captured. They are drawn here as running away.

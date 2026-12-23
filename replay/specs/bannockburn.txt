@@ -1,0 +1,46 @@
+# dead 400 6500
+at 56.0970 -3.9200
+bearing 80
+scale 1
+exag 1.6
+cover fields
+clock days
+river 22 3019,-3370 2107,-2137 1206,-843 733,312 117,1303 -739,2211 -1793,3280 Bannock Burn :: Drawn along today's course. The ground beside it was much wetter then.
+where South of Stirling, Scotland :: Higher, wooded ground in the west and wet, flat land by the stream in the east. :: The field of the second day is still argued about. This replay uses the flat land east of the village.
+city Stirling 56.119 -3.937 Its English garrison was waiting for help
+city Edinburgh 55.953 -3.188
+city Berwick 55.770 -2.005 Edward II got away through here
+place hill -826 -2124 New Park :: Woods where the Scots camped.
+place town;landmark=church -797 -679 St Ninians church :: Randolph's men stood near it.
+place hill -3138 -1149 Stirling Castle :: The last big castle in English hands.
+wood -1963,-2806 -1747,-1583 -609,-1532 443,-1970 468,-3109
+phase 60 14:00 23 June 1314: an axe :: Edward II comes to save Stirling Castle with the largest English army in years. A young knight, Henry de Bohun, sees King Robert Bruce alone on a small horse and charges. Bruce splits his head with an axe. :: attested=Bruce's fight with de Bohun. ; approximate=The numbers on both sides.
+phase 60 Spears against horses :: Clifford leads horsemen round the wood towards the castle. Randolph's spearmen step out, close up in a tight group and hold them off. The horsemen give up. :: attested=The defeat of Clifford and Beaumont by Randolph's men.
+phase 60 24 June: out of the trees :: The English spend the night on wet ground beside the stream. In the morning the Scots walk out of the wood towards them, on foot, with long spears. :: attested=The advance from New Park in the morning.
+phase 60 Gloucester charges alone :: The Earl of Gloucester attacks before the others are ready and dies on the spears. The rest of the knights have no room to charge. :: attested=Gloucester's attack and death.
+phase 60 The archers scatter :: English archers get to the side of the Scots and start to shoot. Keith's 500 horsemen ride them down. :: attested=Keith's attack on the archers. ; guess=Where the archers stood.
+phase 60 Pushed into the stream :: Step by step the spears push the packed English army back into the Bannock Burn. Edward escapes to Dunbar. Scotland stays independent, though peace takes 14 more years. :: attested=The crush at the stream and Edward's escape. ; disputed=English losses among the foot soldiers.
+unit s_e a foot 1500 pikeman:.6,levy:.4 147,-1728,0,260,90 Edward Bruce :: The king's brother. He later tried to become king of Ireland.
+. | . | 45,-386 @0-0.8 | !44,-71 *0.9711 | !33,57 *0.9495 | !141,480 *0.9278
+unit s_r a foot 1500 pikeman:.6,levy:.4 -1015,-1271,0,260,90 Thomas Randolph :: Earl of Moray and the king's nephew.
+. | !-1137,-682,40,150,150 @0-0.4 *0.9856 | -459,-360,0,260,90 | !-389,37 *0.9711 | !-362,190 *0.9495 | !-231,608 *0.9278
+unit s_d a foot 1300 pikeman:.6,levy:.4 -542,-1796,0,240,90 James Douglas and Walter the Steward :: Some historians doubt that they had a division of their own.
+. | . | -864,-415 | !-843,23 *0.9783 | !-756,196 *0.9567 | !-615,676 *0.935
+unit s_k a foot 1700 levy,highlander -302,-1712,0,300,100 King Robert's division :: With Angus Og's men from the western islands.
+168,-1291 | -270,-1529 | -479,-798 | -426,-492 | !-257,-175 *0.9783 | !-89,457 *0.9567
+unit s_h a horse 500 rider -1451,-1825,0,200,60 Robert Keith's horsemen :: On light horses.
+. | . | -1443,-817 | . | !-1249,283,10 @0-0.6 *0.9495 | -1129,640
+unit e_v b horse 700 knight 1874,-898,290,240,80 Van, Gloucester and Hereford :: Two earls who quarrelled over who should lead.
+!813,-1152,240 @0-0.5 *0.9662 | 1115,560,190 | -242,547,180,240,80 | !-312,150,180 *0.6194 | *0.4926 | !*0.3234
+unit e_c b horse 1 knight 813,-1152,240,8,8 Henry de Bohun :: Hereford's nephew, in full armour.
+!392,-1299 @0-0.6 *0.1543 | . | . | . | . | .
+unit e_f b horse 300 knight 1883,-206,260,200,70 Clifford and Beaumont :: They wanted to reach the castle.
+230,23,270 | !-984,-457,230 @0-0.5 *0.7463 | -747,888,180 | . | !-746,573 *0.5772 | ~-1154,1780,340 *0.4503
+unit e_k b horse 1000 knight 2817,-1316,290,320,90 Edward II and his knights :: He fought well, and had to be pulled away.
+2246,-711 | 1311,1030,180 | -57,956,180 | . | !-46,702 *0.8309 | ~-1752,309,260,200,80 *0.6617
+unit e_a b foot 3500 longbow 2960,-1783,290,400,90 Archers :: From Wales and the north of England.
+2301,-1036 | 1377,766,180 | -551,1358,180 | -1206,843,180 | !~-946,1680,0 @0.3-1 *0.6194 | ~-1703,2507,0 *0.5095
+unit e_1 b foot 5500 levy 3617,-1899,290,460,140 Foot soldiers, first half :: Many had marched more than 30 km a day.
+2761,-991 | 1682,1217,180 | 260,1152,180 | . | !271,898 *0.8731 | !~478,1429,10 *0.5772
+unit e_2 b foot 5000 levy 4253,-2137,290,460,140 Foot soldiers, second half :: At the back, they never reached the fight.
+3287,-1210 | 2076,1526,180 | 51,1567,180 | . | . *0.9577 | ~1395,2150,50 *0.704

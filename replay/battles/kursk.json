@@ -136,7 +136,7 @@
    [
     "Strength",
     "About 1,900,000 with 5,100 tanks for the defence",
-    "About 780,000 to 900,000 with 2,900 tanks"
+    "About 780,000 for the attack, 940,000 later, with 2,900 tanks or more"
    ],
    [
     "Losses",
@@ -146,6 +146,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 1,912,289 and 776,365. Men who drop out include the wounded and captured, not only the dead."
  },
+ "clock": "days",
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -3630,5 +3631,34 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "09:30",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "assumed",
+   "note": "Thunderstorms are described in several accounts."
+  },
+  {
+   "at": "10:30",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  },
+  {
+   "at": "11:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 7
 }

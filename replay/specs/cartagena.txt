@@ -1,0 +1,62 @@
+at 10.3650 -75.5400
+bearing 0
+scale 2.5
+exag 1.5
+cover tropical
+sea
+clock days
+level outline
+lossword lost
+dead 2000 8500
+where Cartagena, Colombia :: A walled port on the Caribbean, behind a large bay with one narrow entrance. :: The city walls and several forts still stand. The coast is the modern one.
+city Bogotá 4.711 -74.072 Capital of New Granada
+city Kingston 17.971 -76.793 The British base in Jamaica
+city Portobelo 9.554 -79.655 Vernon had taken it in 1739 with six ships
+place city;landmark=church -480 2650 Cartagena :: The richest port of Spanish South America.
+place fort;size=170 48 2556 San Lázaro :: Also called San Felipe de Barajas. A steep fort on a hill.
+place fort;size=150 -1850 -1960 San Luis :: The fort that guarded the entrance, with 300 men and 49 guns.
+place fort;size=90 -1640 -2170 San José ::
+place hill 657 2423 La Popa :: The hill with a monastery.
+side a #d9a51c
+side b #b8322c
+view 1 -2500,900,1500,-120,18
+view 2 -1900,-1900,1300,-60,26
+view 3 100,1700,2300,-30,28
+view 4 120,2350,800,-50,24
+view 5 550,1750,1300,30,24
+view 6 -200,1600,3000,-20,30
+phase 110 07:00 The greatest fleet :: Britain and Spain are at war over trade. In March 1741 Admiral Vernon comes to Cartagena with 29 ships of the line, dozens of smaller ships and some 27,000 sailors and soldiers. In the city are perhaps 4,000 to 6,000 fighters. Blas de Lezo leads their ships. In earlier wars he lost a leg, an eye and the use of an arm. :: attested=The size of the fleet, the garrison and the wounds of Lezo.
+phase 130 The narrow entrance :: Only one channel leads into the bay. The British land beside Fort San Luis, drag up heavy guns and break its wall. On 5 April they storm it. Lezo sinks his own ships to block the way. :: attested=The landing, the breach and the sunken ships.
+phase 110 Victory, almost :: The fleet sails into the great bay. The Spanish give up the outer forts and gather in the city and on the hill of San Lázaro. Vernon is so sure of winning that he sends a ship home with the good news. :: attested=The empty forts and the message of victory. In London medals were sold.
+phase 100 20 April, before dawn :: The British attack San Lázaro at four in the morning, without having shot a hole in its walls. The ladders are ten feet too short. When the sun comes up, hundreds of men stand below the wall under fire. When Spanish soldiers march out of the city to cut them off from their ships, they run. :: attested=The hour, the missing breach, the short ladders and the column from the city.
+phase 130 Yellow fever :: The admiral and the general blame each other. In the wet heat yellow fever goes through the camps and ships. In a few days half of the soldiers on land cannot stand up any more. :: attested=The quarrel and the fall from 6,500 fit men to 3,200.
+phase 100 20 May: the fleet leaves :: After 67 days the British sail away. Some 18,000 of them are dead or too sick to serve. Of 3,600 men from the American colonies only 300 come home. Lezo dies less than four months later. Spain keeps its empire in America for 80 more years. :: attested=The 67 days, the losses and the death of Lezo. ; approximate=80 years.
+unit s_c a foot 1300 spanish-1700 -450,2560,170,700,120 Garrison of the city :: Under the viceroy Sebastián de Eslava.
+. | . | . | -200,2540,120,300,100 | . | .
+unit s_l a foot 900 spanish-1700 30,2480,180,200,80 San Lázaro, Colonel Desnaux :: Carlos Desnaux was an engineer. He had defended San Luis too.
+. | . | . | !90,2430,150,250,70 *0.93 | . | .
+unit s_s a foot 500 spanish-1700 -1850,-1990,200,150,60 Garrison of San Luis ::
+. | !*0.6 | ~-300,2300,0 @0-1 *0.55 | . | . | .
+unit s_i a foot 600 native-bow 250,2750,150,300,80 Archers :: Six hundred Indians from the country around.
+. | . | . | !260,2550,150 *0.95 | . | .
+unit s_n a ship 6 sail -1300,-2150,250,300,60 Lezo's ships :: Six ships against twenty-nine.
+. | !*0.3 | *0 | - | - | -
+unit s_m a foot 700 militia -350,2750,60,400,80 Citizens and sailors :: Free Black men served here too.
+. | . | . | . | . | .
+unit b_f b ship 29 frigate -2700,1900,90,2200,250 Ships of the line under Vernon :: The transports and small ships are not drawn.
+-2600,500,110,2000,250 | !-2300,-2150,60,1300,250 *0.9 | -500,600,20,900,900 @0.1-0.95 | . | . | -2900,-3300,250,1500,400 @0.1-1
+unit b_a b foot 2500 redcoat-1700 -2020,-700,190,350,200 The men who took San Luis :: British soldiers. Afterwards the ships carried them across the bay.
+- | !-2050,-1480,180,380,130 *0.93 | - | - | - | -
+unit b_r b foot 2000 redcoat-1700 550,1150,0,300,150 British regiments :: Under Thomas Wentworth, who had never commanded a battle. They came ashore at a place called Texar de Gracias.
+- | - | 600,1750,-10,450,120 | 450,1950,-20 *0.9 | *0.45 | ~480,1150,180 *0.4
+unit b_g b foot 1500 redcoat-1700 450,1100,0,250,150 Grenadiers and Grant's column :: Chosen men for the attack on San Lázaro.
+- | - | 350,1900,-20,300,120 | !170,2330,-30,250,120 *0.55 @0-0.4 | ~450,1800,150 *0.3 | ~450,1150,180 *0.28
+unit b_c b foot 3000 colonial-1741 750,1000,0,350,150 Men from the American colonies :: One of them was Lawrence Washington, a half-brother of George. He later named his house Mount Vernon.
+- | - | 800,1550,-10,400,120 | !380,2150,-25,300,100 *0.8 @0-0.5 | ~800,1600,150 *0.3 | ~700,1050,180 *0.12
+unit b_j b foot 2500 redcoat-1700:.3,militia:.7 950,900,0,350,150 Workers and gunners :: Enslaved Black men from Jamaica carried guns and dug trenches.
+- | - | 950,1300,-10,400,120 | . *0.85 | *0.4 | ~900,950,180 *0.3
+unit b_b b gun 20 cannon -1500,-1200,190,300,20 Siege guns :: Twenty heavy guns against San Luis. They never reached San Lázaro.
+- | !-2000,-1660 | . | . | - | -
+doubt approximate Who is counted :: The numbers beside the map count everyone in the fleet. The replay shows the soldiers who landed, about 11,500, and the 29 largest ships. The sailors who fell sick are not in it.
+doubt disputed British losses :: 18,000 dead or unfit is the number for the whole expedition. Most died of disease, not in battle.
+doubt disputed A famous letter :: An exchange of proud letters between Vernon and Lezo is often quoted. There is no proof that it is real.

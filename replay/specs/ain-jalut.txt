@@ -1,0 +1,35 @@
+# dead 5000 8500
+at 32.5600 35.3550
+bearing 115
+scale 1.5
+exag 1.3
+cover steppe
+where The Jezreel Valley, Israel, below Mount Gilboa :: A valley with a spring, between Mount Gilboa in the south and the Hill of Moreh in the north. :: The spring is certain. Where each unit stood is a reconstruction.
+city Cairo 30.044 31.236 The Mamluk capital
+city Acre 32.927 35.084 The crusaders there let the Mamluks pass
+city Damascus 33.513 36.292 Freed five days after the battle
+place water 581 402 Spring of Goliath :: Ain Jalut in Arabic. The Mongols camped here first.
+place hill 1162 3648 Mount Gilboa :: Its slopes cover one side of the valley.
+place hill -3093 -1787 Hill of Moreh :: A good place to watch the valley.
+phase 90 07:00 The only army left :: The Mongols have destroyed Baghdad and taken Damascus. Egypt is next. Sultan Qutuz does not wait for them. He marches north and hides most of his men in the hills around this valley. :: attested=The march from Cairo and the main force hidden in the hills. ; disputed=The numbers on both sides.
+phase 90 Baybars as bait :: Baybars rides forward with the vanguard. For hours he attacks, turns away and attacks again. :: attested=The hit-and-run fighting, which lasted many hours.
+phase 90 Into the trap :: Then he flees, and Kitbuqa follows with his whole army. From the slopes on both sides hidden Mamluks shoot and charge. :: attested=The false retreat and the ambush. ; guess=Which slopes they used.
+phase 90 The left wing bends :: The Mongols do not break. They hit the Mamluk left so hard that it starts to give way. Qutuz rides there himself, shouting, and brings his men back. :: attested=The crisis on the left and the sultan's counterattack.
+phase 60 Kitbuqa falls :: The Mongol general is killed. His men ride east along the valley. :: attested=The death of Kitbuqa and the flight towards Beisan.
+phase 60 A last stand at Beisan :: Near Beisan they turn once more and are beaten again. The Mongols never take Egypt. On the way home Qutuz is murdered, and Baybars becomes sultan. :: attested=The second stand near Beisan. ; disputed=What Baybars had to do with the murder.
+unit q_b a horse 4000 mamluk 188,-1983,0,700,160 Vanguard, Baybars :: He knew this country from earlier years.
+75,-862 | !146,-139 *0.92 | !306,-2411 @0-0.6 *0.8629 | !243,-1750 *0.7714 | !120,-82 *0.7257 | 217,2517
+unit q_c a horse 6000 mamluk 432,-3733,0,800,180 Qutuz and the centre :: Slave soldiers trained since they were boys.
+. | . | !424,-2839 @0.4-1 *0.9543 | !-308,-2145 *0.8286 | !-84,-522 *0.7714 | -13,2133
+unit q_l a horse 4500 saracen-rider -1556,-2451,40,700,150 Left wing :: Hidden on the northern slopes.
+. | . | !-630,-2157,50 @0.4-1 *0.92 | !-699,-2535,30 *0.6343 | !-593,-483 *0.5886 | -577,1939
+unit q_r a horse 3500 saracen-rider 2135,-1420,310,600,150 Right wing :: Hidden at the foot of Gilboa.
+. | . | !1115,-1689,300 @0.4-1 *0.9429 | !942,-1493,310 *0.8514 | !737,-1,340 *0.8057 | 805,2308
+unit k_c b horse 6000 mongol 261,1019,180,900,180 Kitbuqa :: Hulegu had left for the east with most of the army.
+271,471 | !196,195 *0.9493 | !337,-1775 @0.1-0.9 *0.8174 | !313,-1372 *0.5943 | !~304,1453,0 *0.3508 | !~969,4938,0 *0.2494
+unit k_r b horse 3000 horse-archer -435,1108,180,600,150 Right wing :: Turkish and Mongol archers.
+-372,448 | !-401,158 *0.9493 | !-493,-1748,190 @0.1-0.9 *0.8377 | !-589,-2069,200 *0.6551 | !~-421,1253,0 *0.4117 | !~285,4826,0 *0.3103
+unit k_l b horse 2000 saracen-rider 678,1352,180,500,130 Syrian allies :: Some writers say that they changed sides.
+741,691 | 780,433 | !649,-1216 @0.1-0.9 *0.8783 | !610,-958 *0.6957 | ~467,1805,0 *0.4421 | ~1382,4578,0 *0.3914
+unit k_g b horse 1000 byzantine-rider 251,1566,180,300,110 Georgians and Armenians :: Christian kingdoms under Mongol rule.
+302,1107 | . | !289,-970 @0.1-0.9 *0.8479 | !329,-882 *0.6146 | !~333,1742,0 *0.3407 | ~1089,4856,0 *0.29

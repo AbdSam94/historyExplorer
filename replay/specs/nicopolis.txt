@@ -1,0 +1,40 @@
+# dead 6000 11500
+at 43.6830 24.9050
+bearing 5
+scale 1.2
+exag 1.2
+cover fields
+river 700 -7243,1971 -4212,1957 -1913,2623 -283,3231 1034,3579 2391,3465 5382,3913 River Danube :: Drawn along today's course.
+where South of Nikopol, Bulgaria :: A high plain that ends in a cliff above the Danube. :: The fortress and the river are certain. The lines on the plain are a reconstruction.
+city Constantinople 41.009 28.980 Bayezid was besieging it when he heard the news
+city Buda 47.497 19.040 Where the crusade started
+city Dijon 47.322 5.041 Home of John of Nevers
+place town -579 1996 Nicopolis :: An Ottoman fortress on the cliff.
+place camp 79 1402 Crusader camp :: They had been waiting there for two weeks.
+place hill 554 -1719 The hill :: Bayezid hid his best cavalry behind it.
+phase 90 09:00 25 September 1396: who goes first? :: Knights from France, Hungary and Germany besiege Nicopolis. Sultan Bayezid arrives much sooner than they expect. King Sigismund wants light troops to go first. The French demand the place of honour. :: attested=The siege, Bayezid's fast march and the quarrel. ; disputed=Army sizes, from 16,000 to 400,000 in old books.
+phase 60 The French charge :: The French knights ride off alone. They scatter the light troops in front of the Ottoman line. :: attested=The charge and the collapse of the first line.
+phase 90 A fence of stakes :: Behind them stand rows of sharpened stakes, and behind the stakes archers. Many knights get off their horses to pull the stakes out. They still beat the foot soldiers. :: attested=The stakes and the knights who dismounted.
+phase 60 Over the hill :: Tired and mostly on foot, they climb the hill to finish the job. On the other side waits the sultan with fresh horsemen. :: attested=The uphill fight and the fresh sipahis.
+phase 90 The Serbs decide :: Sigismund's men come forward and hold for a while. Then 1,500 Serbian knights under Stefan Lazarević, now the sultan's vassal, hit them. :: attested=The attack by the Serbs that broke Sigismund's men.
+phase 60 Boats on the Danube :: Sigismund escapes by boat. The next day Bayezid has a great many prisoners killed. Rich lords are kept for ransom. No such crusade comes again for nearly fifty years. :: attested=Sigismund's escape and the killing on 26 September. ; disputed=The number killed, 300 to 3,000.
+unit o_l a light 4000 azap 0,-600,0,1500,110 Light troops :: Young men told to run when the knights came.
+. | !~-100,-950,180 *0.6158 @0.4-1 | ~-1200,-1300,180 *0.5133 | . | -1100,-700,20 | .
+unit o_j a foot 5000 janissary-bow 0,-1080,0,1300,130 Archers behind the stakes :: Janissaries and other foot soldiers.
+!. | !. | !0,-1130 *0.6158 | ~-700,-1500 *0.5133 | 0,-900,0 | .
+unit o_s a horse 6500 sipahi 0,-2500,0,1200,200 Sipahis :: Horsemen who held land in return for service.
+. | . | . | !0,-1900 *0.8975 | !0,-300 @0.3-1 *0.7951 | 0,900
+unit o_b a horse 1200 sipahi 0,-2850,0,400,120 Bayezid's guard :: The sultan was called the Thunderbolt.
+. | . | . | 0,-2250 | 0,-900 @0.3-1 | 0,300
+unit o_v a horse 1500 plate-rider 900,-2700,0,400,110 Stefan Lazarević's Serbs :: Son of Prince Lazar, who died at Kosovo.
+. | . | . | 900,-2000 | !500,50,330 @0.2-1 *0.8079 | 400,900
+unit c_f b horse 3500 plate-rider,knight 0,900,180,800,130 French knights :: Led by John of Nevers, 25 years old, and the Count of Eu.
+0,500 | !0,-520 @0.1-1 *0.9413 | !0,-1000 *0.7063 | !0,-1720 @0.1-1 *0.2365 | *0.02 | .
+unit c_a b foot 3000 crossbow,swordsman 0,1200,180,800,110 French foot and archers :: They could not keep up with the riders.
+0,900 | 0,300 | 0,-500 | !0,-1100 *0.6476 | ~100,300,0 *0.2365 | ~100,1400,0 *0.119
+unit c_h b horse 6000 rider,horse-archer 0,1700,180,1100,160 Sigismund's Hungarians :: The king later became emperor in Germany.
+0,1500 | 0,1200 | 0,900 | 0,500 | !0,-50 *0.5536 | ~50,1500,0 *0.2952
+unit c_g b foot 1500 crusader,knight -700,1500,180,500,110 Hospitallers and Germans :: The Hospitallers had come from Rhodes with ships.
+-700,1300 | -700,1000 | -700,700 | -700,300 | !-600,-150 *0.4714 | ~-400,1400,0 *0.2717
+unit c_w b horse 3000 rider 900,1700,180,700,120 Wallachians and Transylvanians :: They knew how the Ottomans fought, but nobody asked them.
+900,1500 | 900,1200 | 900,900 | ~1400,1600,60 *0.9648 | ~2600,2000,60 | ~3400,2400,60

@@ -1,0 +1,31 @@
+# dead 45 420
+at 33.9580 130.9560
+bearing 240
+scale 1.5
+exag 1.3
+sea
+cover woods
+lossword lost
+where The Kanmon Strait, between Honshu and Kyushu, Japan :: At its narrowest the strait is 600 m wide, and the tide runs through it like a river. :: The place is certain. The movements of the ships are a reconstruction.
+city Yashima 34.360 134.100 The Taira had just lost their base here
+city Kamakura 35.319 139.547 Seat of Minamoto no Yoritomo
+place town 668 -30 Dan-no-ura beach :: A shrine for the child emperor stands near here.
+place camp -628 3064 Hikoshima :: The last Taira base.
+phase 90 08:00 The last fleet :: The Taira have lost everything on land. On their ships are the emperor Antoku, six years old, his grandmother and the holy treasures. Yoshitsune comes from the east with more ships. :: attested=The child emperor and the treasures on board. ; disputed=The fleets: 800 against 500 ships in one source, 3,000 against 1,000 in another.
+phase 90 The tide helps the Taira :: In the morning the current runs east. The Taira know these waters. They drift down on the enemy in three squadrons and shoot from the front and the sides. :: attested=The three squadrons and the tide in their favour at first.
+phase 60 The tide turns :: Around noon the ships are side by side, and men fight with swords from deck to deck. Then the current changes and pushes the Taira back. :: attested=The change of the tide. ; disputed=How much it decided. The time is an estimate.
+phase 60 A general changes sides :: Taguchi Shigeyoshi turns his ships against his own side, and tells the Minamoto on which ship the emperor is. Their archers shoot the steersmen, and the Taira ships drift. :: attested=Taguchi's change of sides and the shooting at the steersmen.
+phase 60 Under the waves :: The Taira see that it is over. Many jump into the sea. The emperor's grandmother takes the boy in her arms and jumps too. :: attested=The drowning of Antoku and many of the Taira.
+phase 60 A sword in the sea :: Divers find the mirror and the jewel, but the holy sword stays lost. The winners set up Japan's first government of warriors, in Kamakura. :: attested=The loss of the sword. ; disputed=Some sources say that the sword was found or replaced.
+unit m_c a ship 350 junk 302,-2591,0,330,330 Yoshitsune's centre :: He had won at Ichi-no-Tani and Yashima.
+255,-1782 | !260,-2069 *0.9687 @0.3-1 | !278,-1298 *0.953 | !170,-596 *0.9452 | !3,-144 *0.9374 | .
+unit m_l a ship 250 junk -358,-2992,0,260,300 Ships from the eastern shore :: Sailors who had joined the Minamoto weeks before.
+-214,-2151 | !-273,-2401 *0.9687 @0.3-1 | !-70,-1381 *0.9609 | -115,-644 *0.953 | !-128,74 *0.9452 | .
+unit m_r a ship 200 junk 502,-3133,0,240,300 Kumano ships :: Once pirates. Their leader chose sides by a cockfight, says the tale.
+458,-2468 | !366,-2628 *0.9687 @0.3-1 | !444,-1678 *0.9609 | 337,-1047 *0.953 | 265,-579 | .
+unit t_1 b ship 280 junk -147,1080,180,300,300 First squadron, Yamaga :: The best archers of Kyushu, in the lead.
+-5,287 | !214,-1261 *0.7852 | !201,-542 *0.3557 | !-5,287 *0.02 | !~-144,936 *0.02 | *0.02
+unit t_2 b ship 110 junk -442,1606,180,200,260 Taguchi Shigeyoshi :: From Shikoku. His son was a prisoner of the Minamoto.
+-144,936 | 134,-362 *0.8711 | 126,70 *0.7423 | !-75,612,0 *0.6564 | -211,1117,0 | .
+unit t_3 b ship 110 junk -705,2042,180,200,260 Taira ships with the emperor :: A large Chinese ship was a decoy. The emperor sat in a smaller one.
+-376,1425 | -72,468 | -111,846 *0.8282 | !-376,1425 *0.02 | !-540,1733 *0.02 | *0.02

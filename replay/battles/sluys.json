@@ -1,0 +1,1645 @@
+{
+ "id": "sluys",
+ "title": "Sluys, 1340",
+ "summary": "English archers and men-at-arms boarded a French fleet chained together at anchor.",
+ "date": "24 June 1340",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The old mouth of the Zwin, on the border of Belgium and the Netherlands",
+  "text": "A wide inlet with sandy, low land on both sides. It led to Sluys and Bruges.",
+  "note": "The inlet has filled with sand since then. Its shape here is a rough reconstruction.",
+  "at": [
+   51.355,
+   3.38
+  ],
+  "label": "Sluys",
+  "views": [
+   [
+    "Region",
+    51.355,
+    3.38,
+    2.4
+   ],
+   [
+    "Battlefield",
+    51.355,
+    3.38,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/sluys-region.jpg",
+    "x": 0.499664306640625,
+    "y": 0.321746826171875,
+    "w": 0.019439697265625,
+    "h": 0.022247314453125
+   },
+   {
+    "file": "maps/sluys-field.jpg",
+    "x": 0.5087318420410156,
+    "y": 0.3327169418334961,
+    "w": 0.0013132095336914062,
+    "h": 0.000972747802734375
+   }
+  ],
+  "places": [
+   [
+    "Bruges",
+    51.209,
+    3.225,
+    "city",
+    1,
+    "The richest port of the north"
+   ],
+   [
+    "London",
+    51.507,
+    -0.128,
+    "city",
+    1,
+    ""
+   ],
+   [
+    "Ghent",
+    51.054,
+    3.72,
+    "city",
+    1,
+    "Allied with England"
+   ]
+  ]
+ },
+ "terrain": "battles/sluys-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 150.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "England",
+   "short": "England",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Edward III",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "France",
+   "short": "France",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Hugues Quiéret",
+     "",
+     ""
+    ],
+    [
+     "Nicolas Béhuchet",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "120 to 150 ships",
+    "About 210 ships"
+   ],
+   [
+    "Losses",
+    "400 to 600 killed",
+    "16,000 to 20,000 killed, 190 ships captured"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 140 and 213."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 2970,
+   "hills": 8
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "10:00",
+   "end": "11:30",
+   "play": 21,
+   "title": "24 June 1340: a wall of ships",
+   "text": "Philip VI of France has gathered more than 200 ships to invade England. They lie across the inlet in three lines, chained together like a row of castles. The Genoese captain Barbavera wants to sail out. The admirals say no.",
+   "sure": [
+    [
+     "attested",
+     "The three chained lines and Barbavera's advice."
+    ]
+   ],
+   "camera": {
+    "r": -6,
+    "f": -96,
+    "dist": 1734,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:00",
+   "play": 20,
+   "title": "Sun, wind and tide",
+   "text": "Edward III comes with 120 to 150 ships. He waits until the tide is high and the wind and the sun are behind him. The French ships drift into each other.",
+   "sure": [
+    [
+     "attested",
+     "The attack at high tide with wind and sun behind the English."
+    ],
+    [
+     "disputed",
+     "The time of day."
+    ]
+   ],
+   "camera": {
+    "r": -164,
+    "f": -668,
+    "dist": 1250,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:30",
+   "play": 18,
+   "title": "Arrows first",
+   "text": "The English attack in groups of three: two ships full of archers, and between them one with armoured men. Longbows shoot far faster than crossbows. The French decks empty.",
+   "sure": [
+    [
+     "attested",
+     "The groups of three ships and the work of the archers."
+    ]
+   ],
+   "camera": {
+    "r": -169,
+    "f": -840,
+    "dist": 1181,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:00",
+   "play": 15,
+   "title": "From deck to deck",
+   "text": "Men with swords climb over. The chained ships cannot move or help each other. The first line is taken, then the second.",
+   "sure": [
+    [
+     "attested",
+     "The boarding."
+    ],
+    [
+     "approximate",
+     "The pace of the fight."
+    ]
+   ],
+   "camera": {
+    "r": -277,
+    "f": -501,
+    "dist": 1327,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "17:30",
+   "play": 35,
+   "title": "The Flemings join in",
+   "text": "In the evening Flemish boats come out of the harbour and attack the last line from behind. Barbavera, who never tied up his galleys, fights his way out.",
+   "sure": [
+    [
+     "attested",
+     "The Flemish attack from behind and the untied galleys."
+    ],
+    [
+     "disputed",
+     "Whether all the galleys escaped."
+    ]
+   ],
+   "camera": {
+    "r": -118,
+    "f": 234,
+    "dist": 1192,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "17:30",
+   "end": "18:30",
+   "play": 29,
+   "title": "The sea is English",
+   "text": "190 of the French ships are lost and thousands of men drown. Both French admirals are dead. The long war that follows will be fought in France.",
+   "sure": [
+    [
+     "attested",
+     "The loss of 190 ships."
+    ],
+    [
+     "disputed",
+     "The dead, 16,000 to 20,000 in the chronicles."
+    ]
+   ],
+   "camera": {
+    "r": 1352,
+    "f": -3429,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "e_k",
+   "side": "a",
+   "kind": "ship",
+   "label": "Edward III on the Thomas",
+   "men": 50,
+   "led": "Edward III",
+   "about": "He was wounded in the leg.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:08",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     -487.0,
+     -2929.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -487.0,
+     -2929.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -413.0,
+     -2522.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -413.0,
+     -2522.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     -413.0,
+     -2522.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     -237.0,
+     -1661.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -237.0,
+     -1661.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     -237.0,
+     -1661.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     -169.0,
+     -1058.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:30",
+     -169.0,
+     -1058.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:34",
+     -169.0,
+     -1058.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:42",
+     -97.0,
+     -586.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9917,
+     0.25
+    ],
+    [
+     "16:00",
+     -97.0,
+     -586.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9724,
+     0.25
+    ],
+    [
+     "16:04",
+     -97.0,
+     -586.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9724,
+     0.25
+    ],
+    [
+     "17:12",
+     79.0,
+     276.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9641,
+     0.25
+    ],
+    [
+     "17:30",
+     79.0,
+     276.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9448,
+     0.25
+    ],
+    [
+     "18:30",
+     79.0,
+     276.0,
+     0.0,
+     520.0,
+     200.0,
+     0,
+     0,
+     0.9448,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_l",
+   "side": "a",
+   "kind": "ship",
+   "label": "Northampton",
+   "men": 45,
+   "led": "Edward III",
+   "about": "Merchant ships with wooden towers added.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:08",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     -1323.0,
+     -2639.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     -1323.0,
+     -2639.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     -1274.0,
+     -2346.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -1274.0,
+     -2346.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     -1274.0,
+     -2346.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     -1063.0,
+     -1633.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -1063.0,
+     -1633.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     -1063.0,
+     -1633.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     -936.0,
+     -1065.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:30",
+     -936.0,
+     -1065.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:34",
+     -936.0,
+     -1065.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:42",
+     -806.0,
+     -562.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9959,
+     0.25
+    ],
+    [
+     "16:00",
+     -806.0,
+     -562.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "16:04",
+     -806.0,
+     -562.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "17:12",
+     -570.0,
+     265.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "17:30",
+     -570.0,
+     265.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "18:30",
+     -570.0,
+     265.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "e_r",
+   "side": "a",
+   "kind": "ship",
+   "label": "Huntingdon",
+   "men": 45,
+   "led": "Edward III",
+   "about": "Ships from the southern ports.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:08",
+     "14:29",
+     "front"
+    ],
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ],
+    [
+     "17:08",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     488.0,
+     -2978.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     488.0,
+     -2978.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     502.0,
+     -2537.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     502.0,
+     -2537.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     502.0,
+     -2537.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     620.0,
+     -1706.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     620.0,
+     -1706.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     620.0,
+     -1706.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     655.0,
+     -1020.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:30",
+     655.0,
+     -1020.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:34",
+     655.0,
+     -1020.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "15:42",
+     699.0,
+     -596.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9959,
+     0.25
+    ],
+    [
+     "16:00",
+     699.0,
+     -596.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "16:04",
+     699.0,
+     -596.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "17:12",
+     845.0,
+     282.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "17:30",
+     845.0,
+     282.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.25
+    ],
+    [
+     "18:30",
+     845.0,
+     282.0,
+     0.0,
+     480.0,
+     200.0,
+     0,
+     0,
+     0.9862,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_1",
+   "side": "b",
+   "kind": "ship",
+   "label": "First line",
+   "men": 60,
+   "led": "Hugues Quiéret, Nicolas Béhuchet",
+   "about": "The biggest ships, some taken from the English.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:04",
+     "14:29",
+     "front"
+    ],
+    [
+     "14:34",
+     "15:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     -151.0,
+     -748.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -151.0,
+     -748.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:34",
+     -151.0,
+     -748.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:42",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     0.6932,
+     0.25
+    ],
+    [
+     "16:00",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     0.0795,
+     0.25
+    ],
+    [
+     "17:30",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     0.0385,
+     0.05
+    ],
+    [
+     "18:30",
+     -169.0,
+     -641.0,
+     180.0,
+     1750.0,
+     90.0,
+     0,
+     0,
+     0.0385,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_2",
+   "side": "b",
+   "kind": "ship",
+   "label": "Second line",
+   "men": 74,
+   "led": "Hugues Quiéret, Nicolas Béhuchet",
+   "about": "Normans and Picards, mostly fishermen and sailors.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:34",
+     "15:59",
+     "front"
+    ],
+    [
+     "16:04",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     0.4374,
+     0.25
+    ],
+    [
+     "17:30",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     0.0999,
+     0.25
+    ],
+    [
+     "18:30",
+     -109.0,
+     -258.0,
+     180.0,
+     1600.0,
+     90.0,
+     0,
+     0,
+     0.0999,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_3",
+   "side": "b",
+   "kind": "ship",
+   "label": "Third line",
+   "men": 73,
+   "led": "Hugues Quiéret, Nicolas Béhuchet",
+   "about": "The smallest ships with the least trained men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "round-ship",
+     1.0
+    ],
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "16:04",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "17:30",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     0.3352,
+     0.25
+    ],
+    [
+     "18:30",
+     65.0,
+     669.0,
+     180.0,
+     1400.0,
+     90.0,
+     0,
+     0,
+     0.0999,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_g",
+   "side": "b",
+   "kind": "ship",
+   "label": "Barbavera's galleys",
+   "men": 6,
+   "led": "Hugues Quiéret, Nicolas Béhuchet",
+   "about": "From Genoa, fast and never chained.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:38",
+     "15:59",
+     "front"
+    ],
+    [
+     "17:16",
+     "17:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "10:00",
+     440.0,
+     67.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:04",
+     440.0,
+     67.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:12",
+     565.0,
+     -134.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     565.0,
+     -134.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     565.0,
+     -134.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     565.0,
+     -134.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:34",
+     565.0,
+     -134.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:42",
+     880.0,
+     -701.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "16:00",
+     880.0,
+     -701.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:21",
+     1032.0,
+     -2522.0,
+     150.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "17:30",
+     1032.0,
+     -2522.0,
+     150.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "17:33",
+     1032.0,
+     -2522.0,
+     150.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "18:18",
+     1458.0,
+     -3731.0,
+     140.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:30",
+     1458.0,
+     -3731.0,
+     140.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Sluys",
+   "kind": "town",
+   "r": 1096.0,
+   "f": 2385.0,
+   "note": "The harbour town."
+  },
+  {
+   "name": "Cadzand",
+   "kind": "town",
+   "r": -2469.0,
+   "f": 591.0,
+   "note": "Then on an island."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ]
+ ],
+ "sources": [
+  [
+   "Sluys, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Sluys"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "10:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The English waited until the sun was behind them."
+  }
+ ],
+ "month": 6
+}

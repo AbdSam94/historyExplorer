@@ -1,0 +1,57 @@
+at 14.20 123.90
+bearing 0
+scale 130
+exag 2
+sea
+cover sea
+clock days
+dead 6 26
+count a ships and aircraft
+count b ships and aircraft
+lossword lost
+level outline
+where The seas round the Philippines :: Four sea battles in three days, spread over an area as large as France. :: One step on this field is 130 steps in life, so ships and aircraft are drawn far too large.
+city Manila 14.599 120.984 Capital of the Philippines
+city Tacloban 11.244 125.004 Where MacArthur had landed on 20 October
+place pass 249 -1453 San Bernardino Strait :: 
+place pass 1245 -3419 Surigao Strait :: 
+place town 913 -2530 Leyte :: 
+place town -2207 342 Manila :: 
+place water -1079 -1197 Sibuyan Sea :: 
+place water 1909 -2137 Samar :: 
+place water 1909 4103 Cape Engaño :: 
+side a #1668a8
+side b #b8322c
+phase 120 04:00 23 October 1944: the bait :: American troops have landed on Leyte. Japan sends its last great fleet in three parts. In the north Admiral Ozawa has four aircraft carriers with hardly any aircraft. He is meant to be found. In the west two submarines sink two of Kurita's cruisers. :: attested=The three forces, the decoy and the submarines.
+phase 130 24 October: the Musashi :: Aircraft attack Kurita's ships all day in the Sibuyan Sea. The Musashi, one of the two largest battleships ever built, sinks after about 19 torpedoes. Kurita turns round, and Halsey thinks he is beaten. :: attested=The loss of the Musashi and the turn. ; estimated=The number of hits.
+phase 120 The night in the strait :: In the south another Japanese force sails into the narrow Surigao Strait. American battleships wait at the end of it, some of them raised from the mud of Pearl Harbor. Almost nothing comes out again. It is the last fight of battleships against battleships. :: attested=The night battle of 25 October and the old battleships.
+phase 130 Halsey goes north :: Admiral Halsey takes the bait and races north with all his fast ships. The strait of San Bernardino is left open, and nobody is told clearly. Kurita has turned again and comes through in the dark. :: attested=Halsey's decision and the unguarded strait.
+phase 130 Samar :: At dawn Kurita's battleships find six small escort carriers with a few destroyers. The destroyers attack the giants. Three of them sink. After two and a half hours Kurita breaks off, though the way to Leyte is open. :: attested=The fight off Samar and Kurita's retreat. ; disputed=Why he turned back.
+phase 120 The divine wind :: In the north all four of Ozawa's carriers sink. On the same day pilots crash their aircraft into American ships on purpose: the kamikaze. The Japanese navy never fights a great battle again. :: attested=The four carriers and the first organised suicide attacks.
+unit u_3c a ship 17 carrier 3300,200,-100,500,500 Halsey's carriers :: 
+2300,100 | !2100,-300,-110 | 2200,-200 | 2400,2300,0 @0-1 | !2100,2700,-5 | 2200,2600
+unit u_3b a ship 90 steam 3000,600,-100,900,600 Third Fleet escorts and fast battleships :: 
+2000,500 | !1800,0 | 1900,100 | 2100,2700,0 @0-1 | !1900,3100 *0.99 | 1800,2400,180
+unit u_7 a ship 6 battleship 2300,-2700,180,300,80 Oldendorf's battleships :: Five of the six had been hit at Pearl Harbor.
+2100,-2900 | 1500,-3050,200 | !1350,-3080,180 | . | . | .
+unit u_7d a ship 70 steam 2400,-2900,200,600,500 Seventh Fleet cruisers and destroyers :: 
+2200,-3200 | 1650,-3250 | !1500,-3350,215 | 1700,-3000 | . | .
+unit u_t a ship 7 carrier 2500,-2100,0,300,150 Taffy 3 :: Six slow escort carriers under Clifton Sprague, with seven small escorts.
+2300,-2150 | . | . | . | !2150,-2350,170 *0.72 | *0.6
+unit u_ta a ship 7 steam 2450,-1950,0,300,150 Destroyers of Taffy 3 :: Johnston, Hoel, Samuel B. Roberts and others.
+2250,-2000 | . | . | . | !2030,-1950,-50 *0.57 | .
+unit u_p a plane 500 plane-blue 2400,200,-100,700,400 American aircraft :: 
+- | !-900,-1100,-110 @0-0.6 | ~2200,0,70 | . | !2000,3700,0 | !2000,3900
+unit u_l a ship 100 steam 1600,-2700,-90,400,500 Landing fleet off Leyte :: 
+1350,-2700 | . | . | . | . | .
+unit j_k b ship 32 battleship -3900,-3300,30,300,700 Kurita's fleet :: With the Yamato and the Musashi.
+!-2700,-2100,40 *0.93 | !-1000,-1300,60 *0.88 | -1500,-1000,-60 *0.87 | 500,-1500,95 @0-1 | !1850,-1850,160 *0.72 @0-0.8 | ~200,-1350,-70 *0.62
+unit j_n b ship 7 battleship -3900,-4300,60,120,300 Nishimura's force :: 
+-2300,-4500,80 | -500,-4400,80 | !1200,-3600,15 *0.15 | *0.14 | . | .
+unit j_s b ship 7 steam -2900,1500,190,120,300 Shima's force :: 
+-2700,-1500 | -1300,-4300,100 @0-1 | 900,-4000,40 | ~-700,-4300,-100 *0.86 | . | .
+unit j_o b ship 17 carrier 2300,5300,180,300,500 Ozawa's decoy fleet :: 
+2100,4700 | 2100,4300 | . | 2100,4100 | !2050,4200,10 *0.7 | ~2100,4800 *0.58
+unit j_p b plane 120 plane-pale -2300,700,120,400,300 Aircraft from Luzon :: Among them the first kamikaze units.
+- | !1600,400,100 *0.6 | ~-2000,500,-90 | . | !2050,-2250,150 @0.2-0.9 *0.3 | *0.1
+doubt disputed Halsey and Kurita :: Both men were criticised for the rest of their lives. Halsey said he could not leave carriers behind him. Kurita gave different reasons at different times.

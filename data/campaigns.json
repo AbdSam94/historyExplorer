@@ -49,7 +49,10 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Thebes"
+    }
    },
    {
     "name": "Across the Hellespont",
@@ -96,15 +99,15 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=325s",
       "from": "5:25"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%88%D8%A8_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_%C4%B0skender'in_seferleri"
+    }
    },
    {
-    "name": "Battle of the Granicus",
-    "date": "May 334 BC",
-    "lat": 40.32,
-    "lon": 27.28,
-    "what": "He leads the cavalry across a river straight at the Persian governors' army and is nearly killed. Asia Minor lies open.",
-    "kind": "battle",
+    "battle": "granicus",
     "refs": [
      {
       "kind": "book",
@@ -167,7 +170,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=982s",
       "from": "16:22"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Halicarnassus",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D9%87%D8%A7%D9%84%D9%8A%D9%83%D8%A7%D8%B1%D9%86%D8%A7%D8%B3%D9%88%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Halikarnas_Ku%C5%9Fatmas%C4%B1"
+    }
    },
    {
     "name": "Gordium",
@@ -217,7 +225,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=1015s",
       "from": "16:55"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Gordian_Knot",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D8%AF%D8%A9_%D8%BA%D9%88%D8%B1%D8%AF%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Gordion_D%C3%BC%C4%9F%C3%BCm%C3%BC"
+    }
    },
    {
     "battle": "issus",
@@ -328,7 +341,12 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%BA%D8%B2%D8%A9_(332_%D9%82.%D9%85)",
+     "tr": "https://tr.wikipedia.org/wiki/Gazze_Ku%C5%9Fatmas%C4%B1_(M%C3%96_332)"
+    }
    },
    {
     "name": "Alexandria",
@@ -365,7 +383,12 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Alexandria",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/%C4%B0skenderiye"
+    }
    },
    {
     "name": "The oracle at Siwa",
@@ -398,7 +421,12 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siwa_Oasis",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%88%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Siva_Vahas%C4%B1"
+    }
    },
    {
     "battle": "gaugamela",
@@ -497,7 +525,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2059s",
       "from": "34:19"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Babylon",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%A8%D9%84",
+     "tr": "https://tr.wikipedia.org/wiki/Babil_(antik_kent)"
+    }
    },
    {
     "name": "Battle of the Persian Gate",
@@ -536,7 +569,12 @@
       "by": "BazBattles",
       "url": "https://www.youtube.com/watch?v=QS-4TsurrFY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Pers_Ge%C3%A7idi_Muharebesi"
+    }
    },
    {
     "name": "Persepolis",
@@ -564,7 +602,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2099s",
       "from": "34:59"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Persepolis",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%AA_%D8%AC%D9%85%D8%B4%D9%8A%D8%AF",
+     "tr": "https://tr.wikipedia.org/wiki/Persepolis"
+    }
    },
    {
     "name": "The death of Darius",
@@ -608,7 +651,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2152s",
       "from": "35:52"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Darius_III",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%B1_%D9%8A%D9%88%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB",
+     "tr": "https://tr.wikipedia.org/wiki/III._Darius"
+    }
    },
    {
     "name": "Over the Hindu Kush",
@@ -674,7 +722,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2225s",
       "from": "37:05"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hindu_Kush",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%AF%D9%88%D9%83%D9%88%D8%B4",
+     "tr": "https://tr.wikipedia.org/wiki/Hinduku%C5%9F_Da%C4%9Flar%C4%B1"
+    }
    },
    {
     "name": "Battle of the Jaxartes",
@@ -716,7 +769,11 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=x9qgM6zxzSY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Jaxartes",
+     "tr": "https://tr.wikipedia.org/wiki/Yaksartes_Muharebesi"
+    }
    },
    {
     "name": "Maracanda",
@@ -744,7 +801,11 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2471s",
       "from": "41:11"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Cleitus_the_Black",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D9%84%D9%8A%D8%AA%D9%88%D8%B3_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF"
+    }
    },
    {
     "name": "The Sogdian Rock",
@@ -774,7 +835,11 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_the_Sogdian_Rock",
+     "tr": "https://tr.wikipedia.org/wiki/So%C4%9Fdya_Kayas%C4%B1_Ku%C5%9Fatmas%C4%B1"
+    }
    },
    {
     "name": "Aornos",
@@ -829,7 +894,11 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=AKAJOrbYVS8"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Aornos",
+     "tr": "https://tr.wikipedia.org/wiki/Aornos"
+    }
    },
    {
     "battle": "hydaspes",
@@ -901,7 +970,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2743s",
       "from": "45:43"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Beas_River",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A8%D9%8A%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Beas_Nehri"
+    }
    },
    {
     "name": "The Mallian campaign",
@@ -945,7 +1019,11 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2802s",
       "from": "46:42"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Mallian_campaign",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D9%84%D8%A9_%D9%85%D8%A7%D9%84%D8%A7%D9%8A_(%D9%85%D8%A7%D9%84%D8%A7%D9%81%D8%A7%D8%B3)"
+    }
    },
    {
     "name": "The Gedrosian desert",
@@ -1000,7 +1078,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2811s",
       "from": "46:51"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Gedrosia",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D8%AF%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Gedrosya"
+    }
    },
    {
     "name": "The weddings at Susa",
@@ -1050,7 +1133,11 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2867s",
       "from": "47:47"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Susa_weddings",
+     "tr": "https://tr.wikipedia.org/wiki/Susa_d%C3%BC%C4%9F%C3%BCnleri"
+    }
    },
    {
     "name": "Babylon again",
@@ -1096,7 +1183,12 @@
       "url": "https://www.youtube.com/watch?v=K7lb6KWBanI&t=2989s",
       "from": "49:49"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%AA_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1_%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/%C4%B0skender'in_%C3%B6l%C3%BCm%C3%BC"
+    }
    }
   ]
  },
@@ -1171,7 +1263,11 @@
       "url": "https://www.youtube.com/watch?v=sF1zOflXZKY&t=166s",
       "from": "2:46"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Saguntum",
+     "tr": "https://tr.wikipedia.org/wiki/Saguntum_Ku%C5%9Fatmas%C4%B1"
+    }
    },
    {
     "name": "New Carthage",
@@ -1205,7 +1301,12 @@
       "by": "Magistra Vitae",
       "url": "https://www.youtube.com/watch?v=X7bH92UvG6w"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Cartagena,_Spain",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B7%D8%A7%D8%AC%D9%86%D8%A9_(%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7)",
+     "tr": "https://tr.wikipedia.org/wiki/Cartagena,_%C4%B0spanya"
+    }
    },
    {
     "name": "Over the Pyrenees",
@@ -1262,7 +1363,11 @@
       "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=1781s",
       "from": "29:41"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hannibal's_crossing_of_the_Alps",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D9%88%D8%B1_%D8%AD%D9%86%D8%A8%D8%B9%D9%84_%D9%84%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%84%D8%A8"
+    }
    },
    {
     "name": "Rhône Crossing",
@@ -1309,7 +1414,12 @@
       "url": "https://www.youtube.com/watch?v=sF1zOflXZKY&t=491s",
       "from": "8:11"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Rh%C3%B4ne_Crossing",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B9%D8%A8%D9%88%D8%B1_%D8%A7%D9%84%D8%B1%D9%88%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Ron_Ge%C3%A7i%C5%9Fi_Muharebesi"
+    }
    },
    {
     "name": "Over the Alps",
@@ -1375,7 +1485,11 @@
       "by": "PBS, Secrets of the Dead",
       "url": "https://www.pbs.org/wnet/secrets/hannibal-alps-full-episode/3810/"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hannibal's_crossing_of_the_Alps",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A8%D9%88%D8%B1_%D8%AD%D9%86%D8%A8%D8%B9%D9%84_%D9%84%D8%AC%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%A3%D9%84%D8%A8"
+    }
    },
    {
     "name": "Ticinus",
@@ -1411,7 +1525,12 @@
       "url": "https://www.youtube.com/watch?v=e3JPe75W-Eg&t=1346s",
       "from": "22:26"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ticinus",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AA%D9%8A%D8%B3%D9%8A%D9%86%D9%8A%D9%88%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Ticinus_Muharebesi"
+    }
    },
    {
     "battle": "trebia",
@@ -1482,7 +1601,12 @@
       "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=4804s",
       "from": "1:20:04"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hannibal",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%86%D8%A8%D8%B9%D9%84",
+     "tr": "https://tr.wikipedia.org/wiki/Hannibal"
+    }
    },
    {
     "battle": "trasimene",
@@ -1552,7 +1676,12 @@
       "url": "https://www.youtube.com/watch?v=BWH_6ie7Pi4&t=1002s",
       "from": "16:42"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Fabian_strategy",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9_%D9%81%D8%A7%D8%A8%D9%8A%D8%A7%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Fabian_stratejisi"
+    }
    },
    {
     "name": "Ager Falernus",
@@ -1598,7 +1727,11 @@
       "by": "HistoryMarche",
       "url": "https://www.youtube.com/watch?v=XHEAdlDrWM4"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ager_Falernus",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%81%D8%A7%D9%84%D9%8A%D8%B1%D9%86%D9%88%D8%B3"
+    }
    },
    {
     "name": "Winter at Gerunium",
@@ -1635,7 +1768,11 @@
       "by": "HistoryMarche",
       "url": "https://www.youtube.com/watch?v=8Fziza6B0TU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Geronium",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AC%D9%8A%D8%B1%D9%88%D9%86%D9%8A%D9%88%D9%85"
+    }
    },
    {
     "battle": "cannae",
@@ -1716,7 +1853,12 @@
       "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=7949s",
       "from": "2:12:29"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Capua",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%82%D8%A8%D9%88%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Capua"
+    }
    },
    {
     "name": "Nola",
@@ -1746,7 +1888,10 @@
       "url": "https://www.youtube.com/watch?v=wRGlp3hBBRE&t=817s",
       "from": "13:37"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Nola_(216_BC)"
+    }
    },
    {
     "name": "Tarentum",
@@ -1785,7 +1930,11 @@
       "url": "https://www.youtube.com/watch?v=pNGtkCXQXQM&t=2127s",
       "from": "35:27"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AA%D8%A7%D8%B1%D8%A7%D9%86%D8%AA%D9%88_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89"
+    }
    },
    {
     "name": "Herdonia",
@@ -1819,7 +1968,11 @@
       "by": "WikiAudio",
       "url": "https://www.youtube.com/watch?v=tK_9gtnA32o"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Herdonia_(212_BC)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%87%D8%B1%D8%AF%D9%88%D9%86%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89"
+    }
    },
    {
     "name": "The gates of Rome",
@@ -1868,7 +2021,10 @@
       "by": "Historyden",
       "url": "https://www.youtube.com/watch?v=3XXFomg6Isw"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)"
+    }
    },
    {
     "name": "Canusium",
@@ -1923,7 +2079,11 @@
       "url": "https://www.youtube.com/watch?v=MZKcSWFYzBs&t=17097s",
       "from": "4:44:57"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Canusium",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%83%D8%A7%D9%86%D9%88%D8%B3%D9%8A%D9%88%D9%85"
+    }
    },
    {
     "name": "Crotona",
@@ -1973,7 +2133,12 @@
       "from": "10:07",
       "lang": "Italian channel"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Crotone",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%88%D8%AA%D9%88%D9%86%D9%8A",
+     "tr": "https://tr.wikipedia.org/wiki/Crotone"
+    }
    },
    {
     "name": "Landing at Leptis Minor",
@@ -2022,7 +2187,12 @@
       "url": "https://www.youtube.com/watch?v=qeAcgE3Msto&t=127s",
       "from": "2:07"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Second_Punic_War",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%A8%D9%88%D9%86%D9%8A%D9%82%D9%8A%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/%C4%B0kinci_P%C3%B6n_Sava%C5%9F%C4%B1"
+    }
    },
    {
     "battle": "zama",
@@ -2113,7 +2283,12 @@
       "by": "TrendingKnowledgeOnly",
       "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Gallic_Wars",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D8%A8_%D8%A7%D9%84%D8%BA%D8%A7%D9%84%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Galya_Sava%C5%9Flar%C4%B1"
+    }
    },
    {
     "name": "Battle of Bibracte",
@@ -2156,7 +2331,11 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=9s2LmedEEAs"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Bibracte",
+     "tr": "https://tr.wikipedia.org/wiki/Bibracte_Muharebesi"
+    }
    },
    {
     "name": "Battle of the Vosges",
@@ -2191,7 +2370,11 @@
       "by": "HISTORICAL BATTLES",
       "url": "https://www.youtube.com/watch?v=LTvqs7i5Bfk"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Vosges_(58_BC)",
+     "tr": "https://tr.wikipedia.org/wiki/Vosges_Muharebesi"
+    }
    },
    {
     "name": "The Aisne",
@@ -2234,7 +2417,11 @@
       "by": "TrendingKnowledgeOnly",
       "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Axona",
+     "tr": "https://tr.wikipedia.org/wiki/Axona_Muharebesi"
+    }
    },
    {
     "name": "Battle of the Sabis",
@@ -2274,7 +2461,11 @@
       "by": "Echoes of the Past",
       "url": "https://www.youtube.com/watch?v=0eSgopB8a_Y"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Sabis",
+     "tr": "https://tr.wikipedia.org/wiki/Sabis_Muharebesi"
+    }
    },
    {
     "name": "Battle of the Morbihan Gulf",
@@ -2317,7 +2508,10 @@
       "by": "TrendingKnowledgeOnly",
       "url": "https://www.youtube.com/watch?v=syD-cbNyTAA"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Morbihan"
+    }
    },
    {
     "name": "The bridge over the Rhine",
@@ -2363,7 +2557,11 @@
       "by": "JPR History",
       "url": "https://www.youtube.com/watch?v=YXhM4d9g4LM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Caesar's_Rhine_bridges",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%88%D8%B1_%D9%82%D9%8A%D8%B5%D8%B1_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D9%86"
+    }
    },
    {
     "name": "The first landing in Britain",
@@ -2410,7 +2608,12 @@
       "by": "The History Chap",
       "url": "https://www.youtube.com/watch?v=Y10rjw1IOgo"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Julius_Caesar's_invasions_of_Britain",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88_%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1_%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/J%C3%BCl_Sezar'%C4%B1n_Britanya_seferleri"
+    }
    },
    {
     "name": "Beyond the Thames",
@@ -2455,7 +2658,12 @@
       "by": "The History Chap",
       "url": "https://www.youtube.com/watch?v=Y10rjw1IOgo"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Julius_Caesar's_invasions_of_Britain",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88_%D9%8A%D9%88%D9%84%D9%8A%D9%88%D8%B3_%D9%82%D9%8A%D8%B5%D8%B1_%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/J%C3%BCl_Sezar'%C4%B1n_Britanya_seferleri"
+    }
    },
    {
     "name": "The rescue of Cicero's camp",
@@ -2504,7 +2712,10 @@
       "by": "History & War",
       "url": "https://www.youtube.com/watch?v=9QN41dWajYU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Ambiorix's_revolt"
+    }
    },
    {
     "name": "Siege of Avaricum",
@@ -2546,7 +2757,11 @@
       "by": "History & War",
       "url": "https://www.youtube.com/watch?v=Hr7UBX81OIU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Avaricum",
+     "tr": "https://tr.wikipedia.org/wiki/Avaricum_Muharebesi"
+    }
    },
    {
     "battle": "gergovia",
@@ -2666,7 +2881,11 @@
       "by": "Echoes of the Past",
       "url": "https://www.youtube.com/watch?v=TpA3XWCZ3IM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Uxellodunum",
+     "tr": "https://tr.wikipedia.org/wiki/Uxellodunum_Muharebesi"
+    }
    }
   ]
  },
@@ -2729,7 +2948,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Saladin",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A",
+     "tr": "https://tr.wikipedia.org/wiki/Selahaddin_Eyy%C3%BBb%C3%AE"
+    }
    },
    {
     "name": "Damascus",
@@ -2779,7 +3003,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Ayyubid_dynasty",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Eyy%C3%BBb%C3%AEler"
+    }
    },
    {
     "name": "Battle of the Horns of Hama",
@@ -2813,7 +3042,11 @@
       "by": "History Remaster",
       "url": "https://www.youtube.com/watch?v=NBYDpFh_qpk"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Horns_of_Hama",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%82%D8%B1%D9%88%D9%86_%D8%AD%D9%85%D8%A7%D8%A9"
+    }
    },
    {
     "name": "Battle of Montgisard",
@@ -2868,7 +3101,12 @@
       "by": "History Remaster",
       "url": "https://www.youtube.com/watch?v=4-Ql6Hyuxhc"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Montgisard",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AA%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/Montgisard_Muharebesi"
+    }
    },
    {
     "name": "Battle of Marj Ayyun",
@@ -2922,7 +3160,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Marj_Ayyun",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%B1%D8%AC_%D8%B9%D9%8A%D9%88%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Marj_Ayyun_Muharebesi"
+    }
    },
    {
     "name": "Siege of Jacob's Ford",
@@ -2950,7 +3193,11 @@
       "by": "Real History",
       "url": "https://www.youtube.com/watch?v=GWJ80TK5Is0"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Jacob's_Ford",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%AE%D8%A7%D8%B6%D8%A9_%D9%8A%D8%B9%D9%82%D9%88%D8%A8"
+    }
    },
    {
     "name": "Aleppo",
@@ -3008,7 +3255,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Aleppo",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D8%A8",
+     "tr": "https://tr.wikipedia.org/wiki/Halep"
+    }
    },
    {
     "name": "Siege of Kerak",
@@ -3050,7 +3302,10 @@
       "by": "Traces of History",
       "url": "https://www.youtube.com/watch?v=Wzy3iNiDHso"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Kerak"
+    }
    },
    {
     "battle": "hattin",
@@ -3117,7 +3372,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Acre,_Israel",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B9%D9%83%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Akka"
+    }
    },
    {
     "name": "Siege of Jerusalem",
@@ -3173,7 +3433,12 @@
       "by": "Bellum et Historia",
       "url": "https://www.youtube.com/watch?v=TkG095GIGKM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D8%B3_(1187)",
+     "tr": "https://tr.wikipedia.org/wiki/Kud%C3%BCs'%C3%BCn_Fethi_(1187)"
+    }
    },
    {
     "name": "Siege of Tyre",
@@ -3207,7 +3472,12 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(1187)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B5%D9%88%D8%B1_(1187)",
+     "tr": "https://tr.wikipedia.org/wiki/Sur_Ku%C5%9Fatmas%C4%B1_(1187)"
+    }
    },
    {
     "name": "Sahyun castle",
@@ -3253,7 +3523,11 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Sahyun_Castle",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%87%D9%8A%D9%88%D9%86"
+    }
    },
    {
     "name": "Siege of Acre",
@@ -3301,15 +3575,15 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=jCyCSgsFXKQ"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189%E2%80%931191)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B9%D9%83%D8%A7_(1189%E2%80%9391)",
+     "tr": "https://tr.wikipedia.org/wiki/Akka_Ku%C5%9Fatmas%C4%B1_(1189-1191)"
+    }
    },
    {
-    "name": "Battle of Arsuf",
-    "date": "7 September 1191",
-    "lat": 32.21,
-    "lon": 34.82,
-    "what": "His archers harass Richard's column for days along the coast. When the knights finally charge, his army breaks, but it survives.",
-    "kind": "battle",
+    "battle": "arsuf",
     "via": [
      [
       32.72,
@@ -3397,7 +3671,11 @@
       "by": "Real Crusades History",
       "url": "https://www.youtube.com/watch?v=mh-E2ZSXhVc"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Jaffa_(1192)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%8A%D8%A7%D9%81%D8%A7_(1192)"
+    }
    },
    {
     "name": "Damascus",
@@ -3448,7 +3726,11 @@
       "by": "The People Profiles",
       "url": "https://www.youtube.com/watch?v=H5wdq3mVsXY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Mausoleum_of_Saladin",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B6%D8%B1%D9%8A%D8%AD_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A"
+    }
    }
   ]
  },
@@ -3458,6 +3740,11 @@
   "leader": "Genghis Khan",
   "start": 1206,
   "end": 1227,
+  "war": [
+   "mongol-xia",
+   "mongol-jin",
+   "mongol-khwarazm"
+  ],
   "about": "Temujin unites the peoples of the steppe, breaks into northern China, and crosses Asia to destroy the empire of Khwarazm.",
   "note": "The stops come from the Secret History of the Mongols, Juvaini and modern histories. Distances are huge and the records thin, so the line is a likely path, not a recorded one. Dashed stretches are the least certain. Army sizes are modern estimates that differ widely.",
   "sources": [
@@ -3510,15 +3797,15 @@
       "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=294s",
       "from": "4:54"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Kurultai",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%B1%D9%88%D9%84%D8%AA%D8%A7%D9%8A",
+     "tr": "https://tr.wikipedia.org/wiki/Kurultay"
+    }
    },
    {
-    "name": "Siege of Zhongxing",
-    "date": "1209 to 1210",
-    "lat": 38.47,
-    "lon": 106.27,
-    "what": "His first war against a walled state. He tries to flood the Western Xia capital, the dike bursts over his own camp, and the emperor submits anyway.",
-    "kind": "siege",
+    "battle": "zhongxing",
     "via": [
      [
       47.2,
@@ -3537,7 +3824,6 @@
       106.8
      ]
     ],
-    "place": "Today's Yinchuan.",
     "refs": [
      {
       "kind": "book",
@@ -3561,13 +3847,7 @@
     ]
    },
    {
-    "name": "Battle of Yehuling",
-    "date": "Autumn 1211",
-    "lat": 41.1,
-    "lon": 114.7,
-    "what": "He beats the main army of the Jin dynasty in the passes north of Beijing. For years afterwards the bones are said to lie in the grass.",
-    "kind": "battle",
-    "army": "about 90,000",
+    "battle": "yehuling",
     "via": [
      [
       41.1,
@@ -3590,7 +3870,6 @@
       113.8
      ]
     ],
-    "place": "The pass lies near today's Zhangjiakou.",
     "refs": [
      {
       "kind": "book",
@@ -3620,12 +3899,7 @@
     ]
    },
    {
-    "name": "Siege of Zhongdu",
-    "date": "1214 to 1215",
-    "lat": 39.9,
-    "lon": 116.36,
-    "what": "He shuts in the Jin capital, takes a princess and tribute, and leaves. When the court flees south he sends his generals back, and Beijing falls.",
-    "kind": "siege",
+    "battle": "zhongdu",
     "via": [
      [
       40.29,
@@ -3655,13 +3929,7 @@
     ]
    },
    {
-    "name": "Siege of Otrar",
-    "date": "Autumn 1219 to early 1220",
-    "lat": 42.85,
-    "lon": 68.3,
-    "what": "The governor here had killed his merchants as spies, and the shah killed his envoy. He crosses Asia to answer it.",
-    "kind": "siege",
-    "army": "perhaps 75,000 to 130,000 in all",
+    "battle": "otrar",
     "via": [
      [
       42.6,
@@ -3726,13 +3994,7 @@
     ]
    },
    {
-    "name": "Bukhara",
-    "date": "February 1220",
-    "lat": 39.77,
-    "lon": 64.42,
-    "what": "He leads a column through the Kyzylkum desert and appears far behind the shah's lines. The city falls in days and burns.",
-    "kind": "siege",
-    "army": "about 50,000 with him and his son Tolui",
+    "battle": "bukhara",
     "via": [
      [
       42.0,
@@ -3766,12 +4028,7 @@
     ]
    },
    {
-    "name": "Samarkand",
-    "date": "March 1220",
-    "lat": 39.67,
-    "lon": 66.97,
-    "what": "The richest city of Khwarazm surrenders after about five days. Shah Muhammad runs for the Caspian Sea, where he dies.",
-    "kind": "siege",
+    "battle": "samarkand",
     "refs": [
      {
       "kind": "book",
@@ -3837,7 +4094,12 @@
       "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=993s",
       "from": "16:33"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Balkh",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AE",
+     "tr": "https://tr.wikipedia.org/wiki/Belh"
+    }
    },
    {
     "name": "Bamiyan",
@@ -3871,16 +4133,13 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=WjS1FbHLIxM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Bamyan"
+    }
    },
    {
-    "name": "Battle of the Indus",
-    "date": "24 November 1221",
-    "lat": 33.77,
-    "lon": 72.18,
-    "what": "Prince Jalal al-Din has beaten a Mongol army at Parwan. Genghis traps him against the river, and the prince escapes by leaping his horse into it.",
-    "kind": "battle",
-    "army": "at least 50,000",
+    "battle": "indus",
     "via": [
      [
       35.1,
@@ -3895,6 +4154,7 @@
       70.6
      ]
     ],
+    "also": "parwan",
     "refs": [
      {
       "kind": "book",
@@ -3965,7 +4225,10 @@
       "by": "Kings and Generals",
       "url": "https://www.youtube.com/watch?v=bzatw32j-i4"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Qiu_Chuji"
+    }
    },
    {
     "name": "Home to the Tuul",
@@ -4024,7 +4287,11 @@
       "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=1691s",
       "from": "28:11"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Tuul_River",
+     "tr": "https://tr.wikipedia.org/wiki/Tula_Nehri"
+    }
    },
    {
     "name": "Khara-Khoto",
@@ -4059,15 +4326,14 @@
       "url": "https://www.youtube.com/watch?v=bzatw32j-i4&t=1691s",
       "from": "28:11"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Khara-Khoto",
+     "tr": "https://tr.wikipedia.org/wiki/Hara-Hoto"
+    }
    },
    {
-    "name": "Lingwu and the Yellow River",
-    "date": "November to December 1226",
-    "lat": 38.1,
-    "lon": 106.34,
-    "what": "City after city falls. He destroys the relief army of the Western Xia by the frozen Yellow River and closes in on their capital.",
-    "kind": "battle",
+    "battle": "yellow-river",
     "via": [
      [
       39.74,
@@ -4139,7 +4405,12 @@
       "by": "The Jackmeister: Mongol History",
       "url": "https://www.youtube.com/watch?v=hzhY3accFZM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Genghis_Khan",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D9%83%D9%8A%D8%B2_%D8%AE%D8%A7%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Cengiz_Han"
+    }
    },
    {
     "name": "Burkhan Khaldun",
@@ -4187,7 +4458,12 @@
       "by": "The Jackmeister: Mongol History",
       "url": "https://www.youtube.com/watch?v=hzhY3accFZM"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Burkhan_Khaldun",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AE%D8%A7%D9%86_%D8%AE%D9%84%D8%AF%D9%88%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Burhan_Haldun_Da%C4%9F%C4%B1"
+    }
    }
   ]
  },
@@ -4250,7 +4526,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Toulon_(1793)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B7%D9%88%D9%84%D9%88%D9%86"
+    }
    },
    {
     "name": "Battle of Montenotte",
@@ -4288,7 +4568,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Montenotte",
+     "tr": "https://tr.wikipedia.org/wiki/Montenotte_Muharebesi"
+    }
    },
    {
     "name": "Battle of Lodi",
@@ -4330,7 +4614,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Lodi",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%84%D9%88%D8%AF%D9%8A"
+    }
    },
    {
     "name": "Battle of Arcole",
@@ -4373,7 +4661,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=hmyq99G5bfg"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Arcole",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D8%B1%D9%83%D9%88%D9%84"
+    }
    },
    {
     "name": "Battle of Rivoli",
@@ -4401,7 +4693,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=KakvuIRZGrY"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Rivoli",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B1%D9%8A%D9%81%D9%88%D9%84%D9%8A"
+    }
    },
    {
     "name": "The fleet sails from Toulon",
@@ -4462,7 +4758,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9_%D8%B9%D9%84%D9%89_%D9%85%D8%B5%D8%B1_%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Fransa'n%C4%B1n_M%C4%B1s%C4%B1r_ve_Suriye_seferi"
+    }
    },
    {
     "name": "Alexandria",
@@ -4509,15 +4810,15 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9_%D8%B9%D9%84%D9%89_%D9%85%D8%B5%D8%B1_%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Fransa'n%C4%B1n_M%C4%B1s%C4%B1r_ve_Suriye_seferi"
+    }
    },
    {
-    "name": "Battle of the Pyramids",
-    "date": "21 July 1798",
-    "lat": 30.08,
-    "lon": 31.18,
-    "what": "The Mamluk cavalry charges his infantry squares and is shot to pieces. Cairo opens to him.",
-    "kind": "battle",
+    "battle": "pyramids",
     "army": "about 25,000",
     "via": [
      [
@@ -4587,7 +4888,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Jaffa",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D9%88%D9%85%D8%B0%D8%A8%D8%AD%D8%A9_%D9%8A%D8%A7%D9%81%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Yafa_Ku%C5%9Fatmas%C4%B1"
+    }
    },
    {
     "name": "Siege of Acre",
@@ -4615,7 +4921,12 @@
       "by": "Britain's History",
       "url": "https://www.youtube.com/watch?v=5r-5ZMd_7J0"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1799)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B9%D9%83%D8%A7_(1799)",
+     "tr": "https://tr.wikipedia.org/wiki/Akka_Ku%C5%9Fatmas%C4%B1_(1799)"
+    }
    },
    {
     "name": "Battle of Abukir",
@@ -4661,7 +4972,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Abukir_(1799)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D8%A8%D9%8A_%D9%82%D9%8A%D8%B1_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89_(1799)",
+     "tr": "https://tr.wikipedia.org/wiki/Abukir_Muharebesi_(1799)"
+    }
    },
    {
     "name": "Back in France",
@@ -4707,7 +5023,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8_18_%D8%A8%D8%B1%D9%88%D9%85%D9%8A%D8%B1_(%D9%81%D8%B1%D9%86%D8%B3%D8%A7)",
+     "tr": "https://tr.wikipedia.org/wiki/18_Brumaire_darbesi"
+    }
    },
    {
     "name": "The Great St Bernard Pass",
@@ -4753,7 +5074,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Great_St_Bernard_Pass",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D8%B1_%D8%B3%D8%A7%D9%86%D8%AA_%D8%A8%D8%B1%D9%86%D8%A7%D8%B1%D8%AF"
+    }
    },
    {
     "name": "Battle of Marengo",
@@ -4796,7 +5121,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=BARSrLpQ9VU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Marengo",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%A7%D8%B1%D9%86%D8%AC%D9%88",
+     "tr": "https://tr.wikipedia.org/wiki/Marengo_Muharebesi"
+    }
    },
    {
     "name": "Ulm",
@@ -4855,7 +5185,11 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=E9VfahNloQA"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ulm",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D9%88%D9%84%D9%85"
+    }
    },
    {
     "battle": "austerlitz",
@@ -4953,7 +5287,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=odPUHTJO8to"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%8A%D9%8A%D9%86%D8%A7-%D8%A3%D9%88%D8%B1%D8%B4%D8%AA%D8%AA",
+     "tr": "https://tr.wikipedia.org/wiki/Jena-Auerstedt_Muharebesi"
+    }
    },
    {
     "name": "Battle of Eylau",
@@ -4999,7 +5338,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=E9VfahNloQA"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Eylau",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A2%D9%8A%D9%84%D8%A7%D9%88",
+     "tr": "https://tr.wikipedia.org/wiki/Eylau_Muharebesi"
+    }
    },
    {
     "name": "Battle of Friedland",
@@ -5027,7 +5371,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=cTy2Ghbt3Vs"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Friedland",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%81%D8%B1%D9%8A%D8%AF%D9%84%D9%86%D8%AF",
+     "tr": "https://tr.wikipedia.org/wiki/Friedland_Muharebesi"
+    }
    },
    {
     "name": "Madrid",
@@ -5090,7 +5439,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=_SMXT6dTwEo"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Peninsular_War",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Yar%C4%B1mada_Sava%C5%9F%C4%B1"
+    }
    },
    {
     "name": "Battle of Wagram",
@@ -5154,7 +5508,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=2qMYCpyy1LU"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Wagram",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%81%D8%A7%D8%BA%D8%B1%D8%A7%D9%85",
+     "tr": "https://tr.wikipedia.org/wiki/Wagram_Muharebesi"
+    }
    },
    {
     "name": "Across the Niemen",
@@ -5212,15 +5571,15 @@
       "by": "Epic History, free on Tubi",
       "url": "https://tubitv.com/tv-shows/200094905/s01-e09-russia-1812-napoleon-invades"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B2%D9%88_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A_%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Napolyon'un_Rusya_seferi"
+    }
    },
    {
-    "name": "Battle of Borodino",
-    "date": "7 September 1812",
-    "lat": 55.52,
-    "lon": 35.82,
-    "what": "The bloodiest day of his wars, with some 70,000 killed or wounded. He holds back his Guard, and the Russian army gets away.",
-    "kind": "battle",
+    "battle": "borodino",
     "via": [
      [
       54.69,
@@ -5292,7 +5651,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=lNReCCShKJQ"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D9%8A%D9%82_%D9%85%D9%88%D8%B3%D9%83%D9%88_(1812)",
+     "tr": "https://tr.wikipedia.org/wiki/Moskova_Yang%C4%B1n%C4%B1_(1812)"
+    }
    },
    {
     "name": "The Berezina",
@@ -5339,7 +5703,12 @@
       "by": "Epic History",
       "url": "https://www.youtube.com/watch?v=lNReCCShKJQ"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Berezina",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A8%D9%8A%D8%B1%D9%8A%D8%B2%D9%8A%D9%86%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Berezina_Muharebesi"
+    }
    },
    {
     "battle": "leipzig",
@@ -5447,7 +5816,11 @@
       "by": "Epic History, free on Tubi",
       "url": "https://tubitv.com/tv-shows/200094903/s01-e15-napoleon-endgame-france-1814"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Six_Days'_Campaign",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85_%D8%A7%D9%84%D8%B3%D8%AA%D8%A9"
+    }
    },
    {
     "name": "Fontainebleau",
@@ -5484,7 +5857,12 @@
       "by": "Epic History, free on Tubi",
       "url": "https://tubitv.com/tv-shows/200094903/s01-e15-napoleon-endgame-france-1814"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(1814)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%87%D8%AF%D8%A9_%D9%81%D9%88%D9%86%D8%AA%D9%8A%D9%86%D8%A8%D9%84%D9%88",
+     "tr": "https://tr.wikipedia.org/wiki/1814_Fontainebleau_Antla%C5%9Fmas%C4%B1"
+    }
    },
    {
     "name": "Elba",
@@ -5533,7 +5911,12 @@
       "by": "Historia Orbis",
       "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Elba",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%84%D8%A8%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Elba"
+    }
    },
    {
     "name": "The landing at Golfe-Juan",
@@ -5568,7 +5951,12 @@
       "by": "Historia Orbis",
       "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hundred_Days",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A6%D8%A9_%D9%8A%D9%88%D9%85",
+     "tr": "https://tr.wikipedia.org/wiki/Y%C3%BCz_G%C3%BCn"
+    }
    },
    {
     "name": "Paris",
@@ -5613,7 +6001,12 @@
       "by": "Historia Orbis",
       "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
      }
-    ]
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Hundred_Days",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A6%D8%A9_%D9%8A%D9%88%D9%85",
+     "tr": "https://tr.wikipedia.org/wiki/Y%C3%BCz_G%C3%BCn"
+    }
    },
    {
     "battle": "waterloo",
@@ -5692,7 +6085,4762 @@
       "by": "Historia Orbis",
       "url": "https://www.youtube.com/watch?v=xuW6N3GV17w"
      }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Rochefort,_Charente-Maritime",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B4%D9%81%D9%88%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/Rochefort,_Charente-Maritime"
+    }
+   }
+  ]
+ },
+ {
+  "id": "khalid",
+  "name": "Khalid's campaigns",
+  "leader": "Khalid",
+  "start": 625,
+  "end": 642,
+  "war": [
+   "muslim-quraysh",
+   "conquest-persia",
+   "conquest-syria"
+  ],
+  "about": "Khalid ibn al-Walid fights against the first Muslims, then for them. In four years he helps to break the power of two empires.",
+  "note": "Most of what is known was written down more than a century later, and the accounts disagree on dates, numbers and even who commanded. Dates here follow the usual order. The line is a likely path, dashed where it is least certain.",
+  "sources": [
+   [
+    "Khalid ibn al-Walid",
+    "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid"
+   ],
+   [
+    "Early Muslim conquest of Iraq",
+    "https://en.wikipedia.org/wiki/Arab_conquest_of_Mesopotamia"
+   ],
+   [
+    "Battle of the Yarmuk",
+    "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk"
+   ]
+  ],
+  "stops": [
+   {
+    "battle": "uhud",
+    "army": "about 3,000 Meccans. Khalid, not yet a Muslim, leads part of the cavalry",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "The archers at Uhud",
+      "by": "Sahih al-Bukhari, a collection of reports",
+      "url": "https://sunnah.com/bukhari:4043"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
     ]
+   },
+   {
+    "name": "Battle of Mu'ta",
+    "date": "September 629",
+    "lat": 31.09,
+    "lon": 35.7,
+    "what": "Now a Muslim, he is in the ranks when three commanders fall one after another. He takes the banner and brings the army home. A report has him say that nine swords broke in his hand.",
+    "kind": "battle",
+    "army": "about 3,000, by the traditional count",
+    "via": [
+     [
+      24.47,
+      39.61
+     ],
+     [
+      26.61,
+      37.92
+     ],
+     [
+      28.38,
+      36.57
+     ],
+     [
+      30.19,
+      35.73
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "Nine swords broken at Mu'ta",
+      "by": "Sahih al-Bukhari, a collection of reports",
+      "url": "https://sunnah.com/bukhari:4265"
+     },
+     {
+      "kind": "video",
+      "title": "How Khalid ibn al-Walid saved 3,000 men",
+      "by": "Broken Front History",
+      "url": "https://www.youtube.com/watch?v=fDS4Nw_yVw0"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Mu'tah",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D9%85%D8%A4%D8%AA%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Mute_Muharebesi"
+    }
+   },
+   {
+    "name": "Mecca",
+    "date": "January 630",
+    "lat": 21.42,
+    "lon": 39.83,
+    "what": "The Prophet Muhammad enters the city almost without a fight. Khalid leads one of the columns, and his is the one that meets resistance.",
+    "via": [
+     [
+      30.19,
+      35.73
+     ],
+     [
+      28.38,
+      36.57
+     ],
+     [
+      24.47,
+      39.61
+     ],
+     [
+      22.8,
+      39.03
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Islamic Conquests AD 632 to 750",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/ca/great-islamic-conquests-ad-632750-9781846032738"
+     },
+     {
+      "kind": "text",
+      "title": "The day Mecca was taken",
+      "by": "Sahih al-Bukhari, a collection of reports",
+      "url": "https://sunnah.com/bukhari:4280"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Conquest_of_Mecca",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D9%85%D9%83%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Mekke'nin_Fethi"
+    }
+   },
+   {
+    "name": "Dumat al-Jandal",
+    "date": "Late 630",
+    "lat": 29.81,
+    "lon": 39.87,
+    "what": "He rides to this oasis on the road to Syria and captures its ruler, who agrees to pay tribute. The accounts disagree on the date and on who led.",
+    "kind": "siege",
+    "army": "about 420 horsemen, by the traditional count",
+    "via": [
+     [
+      24.47,
+      39.61
+     ],
+     [
+      26.61,
+      37.92
+     ],
+     [
+      28.38,
+      36.57
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Dumat al-Jandal",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Dumat_al-Jandal",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+     "tr": "https://tr.wikipedia.org/wiki/Dumet-%C3%BCl_Cendel"
+    }
+   },
+   {
+    "name": "Battle of Buzakha",
+    "date": "September 632",
+    "lat": 27.26,
+    "lon": 41.4,
+    "what": "The Prophet has died, and many tribes break away. Khalid beats Tulayha, a rival who also claims to be a prophet.",
+    "kind": "battle",
+    "place": "The wells are lost. This is the area, not the exact spot.",
+    "via": [
+     [
+      28.38,
+      36.57
+     ],
+     [
+      24.47,
+      39.61
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on the wars after 632",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "The Ridda Wars",
+      "by": "Naseeha Studio",
+      "url": "https://www.youtube.com/watch?v=5P-ve8KfTWo"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Buzakha",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A8%D8%B2%D8%A7%D8%AE%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Buzaha_Muharebesi"
+    }
+   },
+   {
+    "name": "Butah",
+    "date": "Late 632",
+    "lat": 25.9,
+    "lon": 43.9,
+    "what": "His men kill Malik ibn Nuwayra, a chief who may have been a Muslim. Umar wants Khalid dismissed. The caliph, Abu Bakr, keeps him. Muslims have argued about it ever since.",
+    "place": "The place is not known exactly.",
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Annals of the Early Caliphate, 1883 (free to read)",
+      "by": "William Muir",
+      "url": "https://gutenberg.org/files/72386/72386-h/72386-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Malik ibn Nuwayra",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "The Ridda Wars",
+      "by": "Naseeha Studio",
+      "url": "https://www.youtube.com/watch?v=5P-ve8KfTWo"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Malik_ibn_Nuwayra",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%84%D9%83_%D8%A8%D9%86_%D9%86%D9%88%D9%8A%D8%B1%D8%A9"
+    }
+   },
+   {
+    "name": "Battle of Yamama",
+    "date": "Early 633",
+    "lat": 24.89,
+    "lon": 46.47,
+    "what": "His hardest battle in Arabia ends in a walled garden, where Musaylima is killed. So many who know the Quran by heart die that, by tradition, it is now collected in writing.",
+    "kind": "battle",
+    "army": "about 4,500, by one early account",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "Collecting the Quran after Yamama",
+      "by": "Sahih al-Bukhari, a collection of reports",
+      "url": "https://sunnah.com/bukhari:4986"
+     },
+     {
+      "kind": "video",
+      "title": "The Ridda Wars",
+      "by": "Naseeha Studio",
+      "url": "https://www.youtube.com/watch?v=5P-ve8KfTWo"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_al-Yamama",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%8A%D9%85%D8%A7%D9%85%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Yemame_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of the Chains",
+    "date": "April 633",
+    "lat": 29.5,
+    "lon": 47.8,
+    "what": "He crosses into Persian territory near the Gulf. The battle is named for chains that Persian soldiers are said to have worn.",
+    "kind": "battle",
+    "via": [
+     [
+      26.3,
+      46.3
+     ],
+     [
+      28.0,
+      47.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Islamic Conquests AD 632 to 750",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/ca/great-islamic-conquests-ad-632750-9781846032738"
+     },
+     {
+      "kind": "book",
+      "title": "Annals of the Early Caliphate, 1883 (free to read)",
+      "by": "William Muir",
+      "url": "https://gutenberg.org/files/72386/72386-h/72386-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Iraq",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Chains",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B0%D8%A7%D8%AA_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%B3%D9%84",
+     "tr": "https://tr.wikipedia.org/wiki/Zincirler_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of Walaja",
+    "date": "May 633",
+    "lat": 31.2,
+    "lon": 45.5,
+    "what": "Horsemen hidden behind the hills are said to have closed on the Persians from both sides. Writers often compare it with Hannibal's victory at Cannae.",
+    "kind": "battle",
+    "place": "The place is an estimate.",
+    "via": [
+     [
+      30.5,
+      46.8
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Iraq",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Walaja",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%88%D9%84%D8%AC%D8%A9"
+    }
+   },
+   {
+    "name": "Battle of Ullais",
+    "date": "May 633",
+    "lat": 31.6,
+    "lon": 45.0,
+    "what": "A hard fight against Persians and their Christian Arab allies. The chronicles say he had captives killed at the river. Their figures are probably far too high.",
+    "kind": "battle",
+    "place": "The place is an estimate.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Annals of the Early Caliphate, 1883 (free to read)",
+      "by": "William Muir",
+      "url": "https://gutenberg.org/files/72386/72386-h/72386-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Iraq",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ullais",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D9%84%D9%8A%D8%B3"
+    }
+   },
+   {
+    "name": "Hira",
+    "date": "May to June 633",
+    "lat": 31.95,
+    "lon": 44.45,
+    "what": "The old Arab capital on the Euphrates gives in after a short siege. It pays a yearly tribute, and its people keep their churches.",
+    "kind": "siege",
+    "army": "perhaps 1,000 of his own men, plus allies",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Hira",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Hira",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%AD%D9%8A%D8%B1%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/H%C3%AEre_Muharebesi"
+    }
+   },
+   {
+    "name": "Ayn al-Tamr",
+    "date": "Late 633",
+    "lat": 32.55,
+    "lon": 43.48,
+    "what": "He takes Anbar, then this fort at the edge of the desert. Several captives taken here had sons who became famous in Islamic history.",
+    "kind": "siege",
+    "via": [
+     [
+      32.6,
+      44.2
+     ],
+     [
+      33.38,
+      43.72
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Ayn al-Tamr",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ayn_al-Tamr",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B9%D9%8A%D9%86_%D8%A7%D9%84%D8%AA%D9%85%D8%B1"
+    }
+   },
+   {
+    "name": "Battle of Firaz",
+    "date": "January 634",
+    "lat": 34.4,
+    "lon": 40.95,
+    "what": "On the Euphrates frontier he is said to have beaten Persians and Byzantines who had joined forces. A recent study argues that it did not happen that way.",
+    "kind": "battle",
+    "via": [
+     [
+      33.64,
+      42.83
+     ],
+     [
+      34.37,
+      41.99
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "book",
+      "title": "The day on which Khalid did not defeat both Byzantines and Persians (article)",
+      "by": "Journal of Medieval Military History",
+      "url": "https://www.cambridge.org/core/books/journal-of-medieval-military-history/battle-of-firad-the-day-on-which-khalid-b-alwalid-did-not-defeat-both-byzantines-and-persians/476A229E680237670593FEF5103A7AF7"
+     },
+     {
+      "kind": "video",
+      "title": "Khalid's campaign in Iraq, all battles",
+      "by": "Historic War Lens",
+      "url": "https://www.youtube.com/watch?v=gCQAAI02qhc"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Firaz",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%B6",
+     "tr": "https://tr.wikipedia.org/wiki/Firaz_Muharebesi"
+    }
+   },
+   {
+    "name": "The desert march",
+    "date": "March to April 634",
+    "lat": 33.6,
+    "lon": 38.3,
+    "what": "Ordered to Syria, he crosses land without wells in about six days. The story goes that camels were made to drink deeply and were killed on the way for their water.",
+    "army": "500 to 800 men",
+    "place": "The route is disputed. This is one of several suggestions.",
+    "via": [
+     [
+      33.64,
+      42.83
+     ],
+     [
+      32.55,
+      43.48
+     ],
+     [
+      31.0,
+      41.0
+     ],
+     [
+      31.0,
+      38.6
+     ],
+     [
+      32.3,
+      38.3
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "The Muslim conquest of Syria",
+      "by": "al-Baladhuri",
+      "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/al-baladhuri-on-the-muslim-conquest-of-syria/"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF",
+     "tr": "https://tr.wikipedia.org/wiki/H%C3%A2lid_bin_Vel%C3%AEd"
+    }
+   },
+   {
+    "name": "Marj Rahit",
+    "date": "24 April 634",
+    "lat": 33.65,
+    "lon": 36.55,
+    "what": "He comes out of the desert behind the Byzantine lines on Easter Sunday and raids their Arab allies, the Ghassanids, during the feast.",
+    "kind": "battle",
+    "via": [
+     [
+      34.55,
+      38.27
+     ],
+     [
+      34.23,
+      37.24
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/uk/yarmuk-ad-636-9781855324145"
+     },
+     {
+      "kind": "text",
+      "title": "The Muslim conquest of Syria",
+      "by": "al-Baladhuri",
+      "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/al-baladhuri-on-the-muslim-conquest-of-syria/"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Marj_Rahit_(634)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%B1%D8%AC_%D8%B1%D8%A7%D9%87%D8%B7_(634)",
+     "tr": "https://tr.wikipedia.org/wiki/Mercirahit_Muharebesi_(634)"
+    }
+   },
+   {
+    "name": "Bosra",
+    "date": "May 634",
+    "lat": 32.52,
+    "lon": 36.48,
+    "what": "He joins the other Muslim armies in Syria. Bosra becomes the first important Syrian town to surrender.",
+    "kind": "siege",
+    "via": [
+     [
+      33.3,
+      36.75
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/uk/yarmuk-ad-636-9781855324145"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Bosra",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Bosra",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A8%D8%B5%D8%B1%D9%89",
+     "tr": "https://tr.wikipedia.org/wiki/Busra_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of Ajnadayn",
+    "date": "July 634",
+    "lat": 31.68,
+    "lon": 34.96,
+    "what": "The armies unite and win the first great battle against the Byzantines. The place has never been found for certain.",
+    "kind": "battle",
+    "place": "Somewhere between Ramla and Bayt Jibrin.",
+    "via": [
+     [
+      31.9,
+      35.93
+     ],
+     [
+      31.2,
+      35.7
+     ],
+     [
+      31.05,
+      35.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/uk/yarmuk-ad-636-9781855324145"
+     },
+     {
+      "kind": "text",
+      "title": "The Muslim conquest of Syria",
+      "by": "al-Baladhuri",
+      "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/al-baladhuri-on-the-muslim-conquest-of-syria/"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Ajnadayn",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A3%D8%AC%D9%86%D8%A7%D8%AF%D9%8A%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Ecnadeyn_Muharebesi"
+    }
+   },
+   {
+    "name": "Damascus",
+    "date": "634 to 635",
+    "lat": 33.51,
+    "lon": 36.31,
+    "what": "After a long siege he enters by the eastern gate. His terms promise the people their lives, property and churches. About now Umar gives the chief command to Abu Ubayda, and Khalid serves under him.",
+    "kind": "siege",
+    "via": [
+     [
+      31.95,
+      35.3
+     ],
+     [
+      32.45,
+      35.61
+     ],
+     [
+      32.9,
+      36.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "The Muslim conquest of Syria",
+      "by": "al-Baladhuri",
+      "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/al-baladhuri-on-the-muslim-conquest-of-syria/"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(634)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%AF%D9%85%D8%B4%D9%82",
+     "tr": "https://tr.wikipedia.org/wiki/%C5%9Eam_Ku%C5%9Fatmas%C4%B1_(634)"
+    }
+   },
+   {
+    "battle": "yarmouk",
+    "army": "15,000 to 40,000 by modern estimates",
+    "via": [
+     [
+      34.73,
+      36.71
+     ],
+     [
+      33.51,
+      36.31
+     ],
+     [
+      33.1,
+      36.1
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/uk/yarmuk-ad-636-9781855324145"
+     },
+     {
+      "kind": "text",
+      "title": "The Battle of the Yarmuk, 636",
+      "by": "al-Baladhuri",
+      "url": "https://sourcebooks.web.fordham.edu/source/yarmuk.asp"
+     },
+     {
+      "kind": "text",
+      "title": "The Muslim conquest of Syria",
+      "by": "al-Baladhuri",
+      "url": "https://kpu.pressbooks.pub/ancientandmedievalworld/chapter/al-baladhuri-on-the-muslim-conquest-of-syria/"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ]
+   },
+   {
+    "name": "Homs",
+    "date": "Winter 636 to 637",
+    "lat": 34.73,
+    "lon": 36.71,
+    "what": "Homs holds out through a cold winter and then surrenders. The emperor Heraclius leaves Syria for good.",
+    "kind": "siege",
+    "via": [
+     [
+      33.51,
+      36.31
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Yarmuk AD 636: The Muslim Conquest of Syria",
+      "by": "David Nicolle",
+      "url": "https://ospreypublishing.com/uk/yarmuk-ad-636-9781855324145"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Homs",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Emesa",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%AD%D9%85%D8%B5",
+     "tr": "https://tr.wikipedia.org/wiki/Emesa_Ku%C5%9Fatmas%C4%B1"
+    }
+   },
+   {
+    "name": "Qinnasrin",
+    "date": "637 to 638",
+    "lat": 35.99,
+    "lon": 36.98,
+    "what": "His last big victory opens the north. Umar then dismisses him. By one account Umar feared that people trusted in Khalid instead of God.",
+    "kind": "siege",
+    "via": [
+     [
+      35.13,
+      36.75
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Great Arab Conquests",
+      "by": "Hugh Kennedy",
+      "url": "https://www.hachettebookgroup.com/titles/hugh-kennedy/the-great-arab-conquests/9780306817403"
+     },
+     {
+      "kind": "text",
+      "title": "The Origins of the Islamic State, on Qinnasrin",
+      "by": "al-Baladhuri, 9th century",
+      "url": "https://archive.org/details/originsofislamic00balarich"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Hazir",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%AD%D8%A7%D8%B6%D8%B1"
+    }
+   },
+   {
+    "name": "Homs",
+    "date": "About 642",
+    "lat": 34.73,
+    "lon": 36.71,
+    "what": "He dies in his bed, about four years after losing his command. Some accounts say it was in Medina, but his tomb is shown here.",
+    "via": [
+     [
+      35.13,
+      36.75
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sword of Allah: Khalid bin al-Waleed",
+      "by": "A. I. Akram",
+      "url": "https://openlibrary.org/works/OL5586046W/The_sword_of_Allah"
+     },
+     {
+      "kind": "text",
+      "title": "Reports about Khalid",
+      "by": "a page of collected hadith",
+      "url": "https://sunnah.com/narrator/2630"
+     },
+     {
+      "kind": "video",
+      "title": "Early Muslim expansion: Khalid, Yarmouk and al-Qadisiyyah",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid_Mosque",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF",
+     "tr": "https://tr.wikipedia.org/wiki/Halid_bin_Velid_Camii"
+    }
+   }
+  ]
+ },
+ {
+  "id": "suleiman",
+  "name": "Suleiman's campaigns",
+  "leader": "Suleiman",
+  "start": 1520,
+  "end": 1566,
+  "war": "hungarian-ottoman",
+  "about": "The longest-reigning Ottoman sultan leads thirteen campaigns, from Vienna to Baghdad, and dies on the last of them at 71.",
+  "note": "The dates come from lists of his thirteen campaigns, which follow the Ottoman campaign diaries. The line is a likely path along the army roads. His journeys home are mostly left out, so most legs start again from Istanbul.",
+  "sources": [
+   [
+    "Campaigns of Suleiman the Magnificent",
+    "https://en.wikipedia.org/wiki/List_of_campaigns_of_Suleiman_the_Magnificent"
+   ],
+   [
+    "Suleiman the Magnificent",
+    "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+   ],
+   [
+    "Siege of Szigetvár",
+    "https://en.wikipedia.org/wiki/Siege_of_Szigetv%C3%A1r"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Istanbul",
+    "date": "September 1520",
+    "lat": 41.01,
+    "lon": 28.98,
+    "what": "His father Selim dies on the road, and Suleiman takes the throne at 25. Many in Europe expect a quiet sultan.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A",
+     "tr": "https://tr.wikipedia.org/wiki/I._S%C3%BCleyman"
+    }
+   },
+   {
+    "name": "Siege of Belgrade",
+    "date": "July to August 1521",
+    "lat": 44.82,
+    "lon": 20.45,
+    "what": "His great-grandfather Mehmed failed here in 1456. Suleiman bombards the fortress from an island in the Danube and takes it in his first campaign.",
+    "kind": "siege",
+    "via": [
+     [
+      41.68,
+      26.56
+     ],
+     [
+      42.14,
+      24.75
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      43.32,
+      21.9
+     ],
+     [
+      44.66,
+      20.93
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Belgrade, 1521",
+      "by": "Medievalists",
+      "url": "https://www.youtube.com/watch?v=ESJQQUrUZXo"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1521)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A8%D9%84%D8%BA%D8%B1%D8%A7%D8%AF_(1521)",
+     "tr": "https://tr.wikipedia.org/wiki/Belgrad'%C4%B1n_Fethi"
+    }
+   },
+   {
+    "name": "Siege of Rhodes",
+    "date": "June to December 1522",
+    "lat": 36.44,
+    "lon": 28.22,
+    "what": "The Knights of Saint John hold out for about six months. He lets the survivors leave with their arms. Eight years later they settle in Malta.",
+    "kind": "siege",
+    "army": "about 100,000 men and 400 ships, probably rounded up",
+    "via": [
+     [
+      41.01,
+      28.98
+     ],
+     [
+      40.43,
+      29.72
+     ],
+     [
+      39.42,
+      29.98
+     ],
+     [
+      37.77,
+      29.09
+     ],
+     [
+      36.86,
+      28.27
+     ]
+    ],
+    "sea": [
+     5,
+     6
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Empires of the Sea",
+      "by": "Roger Crowley",
+      "url": "https://www.penguinrandomhouse.com/books/33947/empires-of-the-sea-by-roger-crowley/9780812977646/"
+     },
+     {
+      "kind": "text",
+      "title": "Letters and notes from Rhodes, 1522 (English summaries)",
+      "by": "the Knights and their Grand Master",
+      "url": "https://www.spaetmittelalter.uni-hamburg.de/hospitallers/sources/hosp1522.html"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman against the Knights: the siege of Rhodes",
+      "by": "Sir Bacon",
+      "url": "https://www.youtube.com/watch?v=43sIPg1NbM8"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D8%B1%D9%88%D8%AF%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Rodos_Ku%C5%9Fatmas%C4%B1_(1522)"
+    }
+   },
+   {
+    "battle": "mohacs",
+    "via": [
+     [
+      36.86,
+      28.27
+     ],
+     [
+      37.77,
+      29.09
+     ],
+     [
+      39.42,
+      29.98
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      42.14,
+      24.75
+     ],
+     [
+      43.32,
+      21.9
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      45.25,
+      19.86
+     ],
+     [
+      45.55,
+      18.69
+     ]
+    ],
+    "sea": [
+     0,
+     1
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "book",
+      "title": "The Sieges of Vienna by the Turks (free to read)",
+      "by": "Karl August Schimmer",
+      "url": "https://gutenberg.org/files/54731/54731-h/54731-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes, on Mohács",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Mohács, 1526 (on Facebook)",
+      "by": "Kings and Generals",
+      "url": "https://www.facebook.com/KingsGenerals/videos/battle-of-mohacs-1526-ottoman-wars-documentary/268612204057786/"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ]
+   },
+   {
+    "name": "Buda",
+    "date": "September 1526",
+    "lat": 47.5,
+    "lon": 19.04,
+    "what": "The Hungarian capital is undefended. He takes King Matthias's bronzes and part of his famous library, and leaves for the winter.",
+    "via": [
+     [
+      46.35,
+      18.7
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Bibliotheca_Corviniana",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D9%83%D9%88%D8%B1%D9%81%D9%8A%D9%86%D9%8A%D8%A7%D9%86%D8%A7"
+    }
+   },
+   {
+    "name": "Siege of Vienna",
+    "date": "27 September to 15 October 1529",
+    "lat": 48.21,
+    "lon": 16.37,
+    "what": "Rain has kept the heavy guns stuck on the road, and it is already autumn. After about two and a half weeks and a last failed assault he turns back.",
+    "kind": "siege",
+    "army": "about 100,000 or more; the city has perhaps 16,000 to 20,000",
+    "via": [
+     [
+      47.74,
+      18.12
+     ],
+     [
+      47.69,
+      17.63
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sieges of Vienna by the Turks (free to read)",
+      "by": "Karl August Schimmer",
+      "url": "https://gutenberg.org/files/54731/54731-h/54731-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The siege as told by people of the time, in chapters 3 to 8",
+      "by": "collected by Karl August Schimmer",
+      "url": "https://gutenberg.org/files/54731/54731-h/54731-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "The siege of Vienna, 1529",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=fWcf9ur542o"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D9%81%D9%8A%D9%8A%D9%86%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/I._Viyana_Ku%C5%9Fatmas%C4%B1"
+    }
+   },
+   {
+    "name": "Siege of Güns",
+    "date": "August 1532",
+    "lat": 47.39,
+    "lon": 16.54,
+    "what": "On the way to Vienna again, he is held up for over three weeks by fewer than a thousand defenders in this small town, now Kőszeg. Vienna is left alone.",
+    "kind": "siege",
+    "via": [
+     [
+      47.5,
+      19.04
+     ],
+     [
+      45.55,
+      18.69
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      45.55,
+      18.69
+     ],
+     [
+      46.45,
+      17.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Sieges of Vienna by the Turks (free to read)",
+      "by": "Karl August Schimmer",
+      "url": "https://gutenberg.org/files/54731/54731-h/54731-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/K%C5%91szeg",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B3%D9%8A%D8%BA",
+     "tr": "https://tr.wikipedia.org/wiki/K%C5%91szeg"
+    }
+   },
+   {
+    "name": "Tabriz",
+    "date": "September 1534",
+    "lat": 38.07,
+    "lon": 46.3,
+    "what": "He turns east against the Safavids of Persia. Shah Tahmasp keeps retreating and refuses the battle that Suleiman wants.",
+    "via": [
+     [
+      47.5,
+      19.04
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      37.87,
+      32.48
+     ],
+     [
+      39.75,
+      37.02
+     ],
+     [
+      39.9,
+      41.27
+     ],
+     [
+      39.0,
+      43.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Ottomans against Safavids, 1532 to 1555",
+      "by": "MadeInTurkey",
+      "url": "https://www.youtube.com/watch?v=QvUR7mKJyVs"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Safavid_War_(1532%E2%80%931555)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9_%D8%A7%D9%84%D8%B5%D9%81%D9%88%D9%8A%D8%A9_(1532%E2%80%931555)",
+     "tr": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1-Safev%C3%AE_Sava%C5%9F%C4%B1_(1532-1555)"
+    }
+   },
+   {
+    "name": "Baghdad",
+    "date": "December 1534",
+    "lat": 33.34,
+    "lon": 44.4,
+    "what": "After a hard winter march across the mountains, the city opens its gates. He spends the winter here and visits the shrines of Sunnis and Shiites alike.",
+    "via": [
+     [
+      36.43,
+      48.8
+     ],
+     [
+      34.8,
+      48.52
+     ],
+     [
+      34.31,
+      47.07
+     ],
+     [
+      34.35,
+      45.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "The battle for Baghdad",
+      "by": "Sir Bacon",
+      "url": "https://www.youtube.com/watch?v=8h6LAt50Lt8"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Capture_of_Baghdad_(1534)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF_(1534)",
+     "tr": "https://tr.wikipedia.org/wiki/Ba%C4%9Fdat'%C4%B1n_ele_ge%C3%A7irilmesi_(1534)"
+    }
+   },
+   {
+    "name": "Corfu",
+    "date": "August to September 1537",
+    "lat": 39.62,
+    "lon": 19.92,
+    "what": "An attack on the Venetian island, from the Albanian coast. The fortress holds, the weather turns bad and sickness spreads in the camp. He leaves after about three weeks.",
+    "kind": "siege",
+    "via": [
+     [
+      36.34,
+      43.13
+     ],
+     [
+      37.91,
+      40.24
+     ],
+     [
+      36.2,
+      37.16
+     ],
+     [
+      37.87,
+      32.48
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      41.1,
+      25.4
+     ],
+     [
+      40.64,
+      22.94
+     ],
+     [
+      41.12,
+      20.8
+     ],
+     [
+      40.47,
+      19.49
+     ],
+     [
+      39.88,
+      20.0
+     ]
+    ],
+    "sea": [
+     10,
+     11
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Empires of the Sea",
+      "by": "Roger Crowley",
+      "url": "https://www.penguinrandomhouse.com/books/33947/empires-of-the-sea-by-roger-crowley/9780812977646/"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Corfu_(1537)",
+     "tr": "https://tr.wikipedia.org/wiki/Korfu_Ku%C5%9Fatmas%C4%B1_(1537)"
+    }
+   },
+   {
+    "name": "Suceava",
+    "date": "September 1538",
+    "lat": 47.65,
+    "lon": 26.26,
+    "what": "He marches into Moldavia, whose prince flees, and puts another on the throne. The coast between the Danube and the Dniester comes under Ottoman rule.",
+    "via": [
+     [
+      39.88,
+      20.0
+     ],
+     [
+      41.12,
+      20.8
+     ],
+     [
+      40.64,
+      22.94
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      42.7,
+      27.3
+     ],
+     [
+      44.9,
+      28.72
+     ],
+     [
+      47.16,
+      27.59
+     ]
+    ],
+    "sea": [
+     0,
+     1
+    ],
+    "refs": [
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Moldavian_Campaign_(1538)",
+     "tr": "https://tr.wikipedia.org/wiki/Bo%C4%9Fdan_Seferi_(1538)"
+    }
+   },
+   {
+    "name": "Buda",
+    "date": "August 1541",
+    "lat": 47.5,
+    "lon": 19.04,
+    "what": "The Hungarian king he supported has died, and a Habsburg army is at the gates. He drives it off, then keeps the city. It stays Ottoman for 145 years.",
+    "kind": "siege",
+    "via": [
+     [
+      44.9,
+      28.72
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      45.55,
+      18.69
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Buda_(1541)",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%AD_%D8%A8%D9%88%D8%AF%D8%A7_(1541)",
+     "tr": "https://tr.wikipedia.org/wiki/Budin_Ku%C5%9Fatmas%C4%B1_(1541)"
+    }
+   },
+   {
+    "name": "Siege of Esztergom",
+    "date": "July to August 1543",
+    "lat": 47.79,
+    "lon": 18.74,
+    "what": "The seat of the Hungarian church falls after about two weeks of shelling. The Ottoman frontier now runs close to Vienna.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Esztergom_(1543)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%A5%D8%B3%D8%AA%D8%B1%D8%BA%D9%88%D9%85",
+     "tr": "https://tr.wikipedia.org/wiki/Estergon_Ku%C5%9Fatmas%C4%B1_(1543)"
+    }
+   },
+   {
+    "name": "Siege of Van",
+    "date": "August 1548",
+    "lat": 38.5,
+    "lon": 43.38,
+    "what": "His second war with Persia begins with a rebel brother of the shah at his side. Tabriz is taken and left again, but the fortress of Van stays Ottoman.",
+    "kind": "siege",
+    "via": [
+     [
+      47.5,
+      19.04
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      39.75,
+      37.02
+     ],
+     [
+      39.9,
+      41.27
+     ],
+     [
+      39.0,
+      43.4
+     ],
+     [
+      38.07,
+      46.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Ottomans against Safavids, 1532 to 1555",
+      "by": "MadeInTurkey",
+      "url": "https://www.youtube.com/watch?v=QvUR7mKJyVs"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Van_Fortress",
+     "tr": "https://tr.wikipedia.org/wiki/Van_Kalesi"
+    }
+   },
+   {
+    "name": "Nakhchivan",
+    "date": "Summer 1554",
+    "lat": 39.21,
+    "lon": 45.41,
+    "what": "On the third war with Persia he has his own son Mustafa killed in the camp, near Konya. The army then lays waste the Safavid borderland.",
+    "via": [
+     [
+      39.9,
+      41.27
+     ],
+     [
+      39.75,
+      37.02
+     ],
+     [
+      41.01,
+      28.98
+     ],
+     [
+      37.51,
+      34.05
+     ],
+     [
+      36.2,
+      37.16
+     ],
+     [
+      37.91,
+      40.24
+     ],
+     [
+      39.9,
+      41.27
+     ],
+     [
+      40.6,
+      43.1
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "Turkish Letters, on Mustafa's death",
+      "by": "Busbecq, the emperor's ambassador, 1550s",
+      "url": "https://gutenberg.org/cache/epub/53681/pg53681-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Ottomans against Safavids, 1532 to 1555",
+      "by": "MadeInTurkey",
+      "url": "https://www.youtube.com/watch?v=QvUR7mKJyVs"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/%C5%9Eehzade_Mustafa_(son_of_Suleiman_the_Magnificent)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%87%D8%B2%D8%A7%D8%AF%D9%87_%D9%85%D8%B5%D8%B7%D9%81%D9%89",
+     "tr": "https://tr.wikipedia.org/wiki/%C5%9Eehzade_Mustafa"
+    }
+   },
+   {
+    "name": "Peace of Amasya",
+    "date": "May 1555",
+    "lat": 40.65,
+    "lon": 35.83,
+    "what": "The first formal peace with the Safavids. Suleiman keeps Baghdad. The Habsburg ambassador Busbecq is there and describes the camp and its discipline.",
+    "via": [
+     [
+      39.9,
+      41.27
+     ],
+     [
+      39.75,
+      39.5
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "Turkish Letters, on Amasya",
+      "by": "Busbecq, the emperor's ambassador, 1550s",
+      "url": "https://gutenberg.org/cache/epub/53681/pg53681-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Ottomans against Safavids, 1532 to 1555",
+      "by": "MadeInTurkey",
+      "url": "https://www.youtube.com/watch?v=QvUR7mKJyVs"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Peace_of_Amasya",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A7%D9%87%D8%AF%D8%A9_%D8%A3%D9%85%D8%A7%D8%B3%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Amasya_Antla%C5%9Fmas%C4%B1"
+    }
+   },
+   {
+    "name": "Siege of Szigetvár",
+    "date": "August to September 1566",
+    "lat": 46.05,
+    "lon": 17.8,
+    "what": "At 71 he can hardly ride and travels in a carriage. He dies in his tent during the night before the fortress falls. The defenders, led by Miklós Zrínyi, die in a last charge.",
+    "kind": "siege",
+    "via": [
+     [
+      41.01,
+      28.98
+     ],
+     [
+      42.7,
+      23.32
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      45.55,
+      18.69
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "The Generall Historie of the Turkes",
+      "by": "Richard Knolles, 1603",
+      "url": "https://archive.org/stream/dli.ministry.02270/12105.E33028_The_general_Historie_of_the_turkes_djvu.txt"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Szigetv%C3%A1r",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B3%D9%8A%D9%83%D8%AA%D9%88%D8%A7%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/Zigetvar_Ku%C5%9Fatmas%C4%B1"
+    }
+   },
+   {
+    "name": "Istanbul",
+    "date": "November 1566",
+    "lat": 41.01,
+    "lon": 28.98,
+    "what": "The grand vizier hides the death for 48 days, until the new sultan, Selim, has reached the army. Suleiman is buried beside the great mosque that Sinan built for him.",
+    "via": [
+     [
+      45.55,
+      18.69
+     ],
+     [
+      44.82,
+      20.45
+     ],
+     [
+      43.32,
+      21.9
+     ],
+     [
+      42.14,
+      24.75
+     ],
+     [
+      41.68,
+      26.56
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peerless among Princes: The Life and Times of Sultan Süleyman",
+      "by": "Kaya Şahin",
+      "url": "https://fivebooks.com/book/peerless-among-princes-kaya-sahin"
+     },
+     {
+      "kind": "text",
+      "title": "Turkish Letters",
+      "by": "Busbecq, the emperor's ambassador, 1550s",
+      "url": "https://gutenberg.org/cache/epub/53681/pg53681-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Suleiman the Magnificent, the sultan who invaded Europe",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=6oaZNbb-dlk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A",
+     "tr": "https://tr.wikipedia.org/wiki/S%C3%BCleymaniye_Camii"
+    }
+   }
+  ]
+ },
+ {
+  "id": "timur",
+  "name": "Timur's conquests",
+  "leader": "Timur",
+  "start": 1370,
+  "end": 1405,
+  "war": "timurid",
+  "about": "From Samarkand, Timur beats the Golden Horde, the Sultanate of Delhi, the Mamluks and the Ottomans, and ruins many of the cities he takes.",
+  "note": "The stops come from court histories, travellers and his enemies. Their numbers of soldiers and of the dead are often far too high. The line is a likely path that leaves out many journeys home, and it is dashed where it is least certain.",
+  "sources": [
+   [
+    "Timur",
+    "https://en.wikipedia.org/wiki/Timur"
+   ],
+   [
+    "Timurid conquests and invasions",
+    "https://en.wikipedia.org/wiki/Timurid_conquests_and_invasions"
+   ],
+   [
+    "Battle of Ankara",
+    "https://en.wikipedia.org/wiki/Battle_of_Ankara"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Balkh",
+    "date": "April 1370",
+    "lat": 36.76,
+    "lon": 66.9,
+    "what": "He defeats Husayn, once his ally, and becomes master of the lands around Samarkand. He is not a descendant of Genghis Khan, so he rules in the name of a khan who is.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Rise and Rule of Tamerlane",
+      "by": "Beatrice Forbes Manz",
+      "url": "https://www.librarything.com/work/74180"
+     },
+     {
+      "kind": "text",
+      "title": "Memoirs in Timur's name (some scholars doubt they are his)",
+      "by": "translated by Charles Stewart",
+      "url": "https://gutenberg.org/cache/epub/76195/pg76195-images.html"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Timur",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85%D9%88%D8%B1%D9%84%D9%86%D9%83",
+     "tr": "https://tr.wikipedia.org/wiki/Timur"
+    }
+   },
+   {
+    "name": "Urgench",
+    "date": "1379",
+    "lat": 42.33,
+    "lon": 59.15,
+    "what": "After several campaigns against Khwarazm, he takes its rich capital by siege. Craftsmen are sent to Samarkand to build his own.",
+    "kind": "siege",
+    "via": [
+     [
+      37.22,
+      67.28
+     ],
+     [
+      39.05,
+      66.83
+     ],
+     [
+      39.65,
+      66.97
+     ],
+     [
+      39.77,
+      64.43
+     ],
+     [
+      41.38,
+      60.36
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Rise and Rule of Tamerlane",
+      "by": "Beatrice Forbes Manz",
+      "url": "https://www.librarything.com/work/74180"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Konye-Urgench",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%83%D9%87%D9%86%D9%87_%D8%BA%D8%B1%D8%BA%D8%A7%D9%86%D8%AC",
+     "tr": "https://tr.wikipedia.org/wiki/K%C3%B6hne_%C3%9Crgen%C3%A7"
+    }
+   },
+   {
+    "name": "Herat",
+    "date": "1381",
+    "lat": 34.34,
+    "lon": 62.2,
+    "what": "The city surrenders and loses its walls and its iron gates. Two years later a revolt is put down with great cruelty.",
+    "kind": "siege",
+    "via": [
+     [
+      41.38,
+      60.36
+     ],
+     [
+      39.77,
+      64.43
+     ],
+     [
+      37.66,
+      62.17
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Kart_dynasty",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A2%D9%84_%D9%83%D8%B1%D8%AA",
+     "tr": "https://tr.wikipedia.org/wiki/Kert_Hanedan%C4%B1"
+    }
+   },
+   {
+    "name": "Isfahan",
+    "date": "November 1387",
+    "lat": 32.65,
+    "lon": 51.67,
+    "what": "The city gives in, then kills his tax collectors. He orders a massacre, and the chronicles describe towers built of skulls. Some give 70,000 dead.",
+    "kind": "siege",
+    "via": [
+     [
+      36.21,
+      58.8
+     ],
+     [
+      35.6,
+      51.43
+     ],
+     [
+      38.07,
+      46.3
+     ],
+     [
+      36.27,
+      50.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Isfahan",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Isfahan",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/%C4%B0sfahan"
+    }
+   },
+   {
+    "name": "Battle of the Kondurcha",
+    "date": "June 1391",
+    "lat": 53.5,
+    "lon": 50.4,
+    "what": "He crosses the empty steppe for months to find Toqtamish, khan of the Golden Horde, whom he had helped to power. He wins, but the khan escapes.",
+    "kind": "battle",
+    "via": [
+     [
+      29.61,
+      52.53
+     ],
+     [
+      36.21,
+      58.8
+     ],
+     [
+      39.65,
+      66.97
+     ],
+     [
+      41.3,
+      69.24
+     ],
+     [
+      43.3,
+      68.27
+     ],
+     [
+      48.66,
+      66.9
+     ],
+     [
+      52.0,
+      64.0
+     ],
+     [
+      53.2,
+      58.5
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Rise and Rule of Tamerlane",
+      "by": "Beatrice Forbes Manz",
+      "url": "https://www.librarything.com/work/74180"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "The rise of Timur and the war against Toqtamish",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=y95sYUkQJuA"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Kondurcha_River",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%86%D9%87%D8%B1_%D9%83%D9%88%D9%86%D8%AF%D9%88%D8%B1%D8%B4%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Kunduzca_Muharebesi"
+    }
+   },
+   {
+    "name": "Baghdad",
+    "date": "August 1393",
+    "lat": 33.34,
+    "lon": 44.4,
+    "what": "He reaches the city after a fast eight-day march. Its ruler flees across the desert, and the people pay a ransom.",
+    "kind": "siege",
+    "via": [
+     [
+      48.66,
+      66.9
+     ],
+     [
+      41.3,
+      69.24
+     ],
+     [
+      39.65,
+      66.97
+     ],
+     [
+      36.21,
+      58.8
+     ],
+     [
+      35.6,
+      51.43
+     ],
+     [
+      29.61,
+      52.53
+     ],
+     [
+      32.65,
+      51.67
+     ],
+     [
+      34.8,
+      48.52
+     ],
+     [
+      34.35,
+      45.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Baghdad",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Jalayirid_Sultanate",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Cel%C3%A2yir_Sultanl%C4%B1%C4%9F%C4%B1"
+    }
+   },
+   {
+    "name": "Battle of the Terek",
+    "date": "April 1395",
+    "lat": 43.7,
+    "lon": 44.7,
+    "what": "Toqtamish raids across the Caucasus once too often. In a hard battle, with Timur himself in danger, the Golden Horde is broken for good.",
+    "kind": "battle",
+    "via": [
+     [
+      36.34,
+      43.13
+     ],
+     [
+      37.91,
+      40.24
+     ],
+     [
+      39.7,
+      43.05
+     ],
+     [
+      41.7,
+      44.8
+     ],
+     [
+      40.4,
+      49.85
+     ],
+     [
+      42.06,
+      48.29
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Rise and Rule of Tamerlane",
+      "by": "Beatrice Forbes Manz",
+      "url": "https://www.librarything.com/work/74180"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "The rise of Timur and the war against Toqtamish",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=y95sYUkQJuA"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Terek_River",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%86%D9%87%D8%B1_%D8%AA%D9%8A%D8%B1%D9%8A%D9%83",
+     "tr": "https://tr.wikipedia.org/wiki/Terek_Muharebesi"
+    }
+   },
+   {
+    "name": "Sarai",
+    "date": "Winter 1395 to 1396",
+    "lat": 47.17,
+    "lon": 47.44,
+    "what": "He burns the capital of the Golden Horde, and Astrakhan too. The trade road north of the Caspian does not recover, and more goods go through his lands.",
+    "kind": "siege",
+    "via": [
+     [
+      47.27,
+      39.7
+     ],
+     [
+      52.0,
+      38.6
+     ],
+     [
+      47.27,
+      39.7
+     ],
+     [
+      46.35,
+      48.04
+     ]
+    ],
+    "guess": true,
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Embassy to Tamerlane",
+      "by": "Clavijo, Spain's ambassador, 1403 to 1406",
+      "url": "https://depts.washington.edu/silkroad/texts/clavijo/cltxt1.html"
+     },
+     {
+      "kind": "video",
+      "title": "The rise of Timur and the war against Toqtamish",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=y95sYUkQJuA"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Sarai_(city)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D8%B1%D8%A7%D9%8A_(%D9%85%D8%AF%D9%8A%D9%86%D8%A9)",
+     "tr": "https://tr.wikipedia.org/wiki/Saray_(Rusya)"
+    }
+   },
+   {
+    "name": "Crossing the Indus",
+    "date": "September 1398",
+    "lat": 33.0,
+    "lon": 71.4,
+    "what": "Now over 60, he turns to India and says that its Muslim rulers are too kind to unbelievers. He crosses near where Genghis Khan had once stopped.",
+    "army": "90,000 horsemen, by the traditional count",
+    "place": "The place is an estimate.",
+    "via": [
+     [
+      42.06,
+      48.29
+     ],
+     [
+      36.7,
+      51.0
+     ],
+     [
+      36.21,
+      58.8
+     ],
+     [
+      39.65,
+      66.97
+     ],
+     [
+      37.22,
+      67.28
+     ],
+     [
+      35.6,
+      69.1
+     ],
+     [
+      34.53,
+      69.17
+     ],
+     [
+      33.3,
+      70.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "The invasion of India, told in Timur's name",
+      "by": "from the memoirs, translated in Elliot's History of India",
+      "url": "https://www.ibiblio.org/britishraj/Jackson5/chapter09.html"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Timurid_conquests_and_invasions",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B2%D9%88%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%8A%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A7%D9%84%D8%AA%D9%8A%D9%85%D9%88%D8%B1%D9%8A%D8%A9",
+     "tr": "https://tr.wikipedia.org/wiki/Timurlu_fetihleri"
+    }
+   },
+   {
+    "name": "Battle of Delhi",
+    "date": "December 1398",
+    "lat": 28.65,
+    "lon": 77.23,
+    "what": "Before the battle he has his prisoners killed, 100,000 by his own chronicles. He beats the sultan's elephants, and the city is sacked for days.",
+    "kind": "battle",
+    "via": [
+     [
+      30.6,
+      71.8
+     ],
+     [
+      29.8,
+      73.0
+     ],
+     [
+      29.54,
+      75.03
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "The invasion of India, told in Timur's name, on Delhi",
+      "by": "from the memoirs, translated in Elliot's History of India",
+      "url": "https://www.ibiblio.org/britishraj/Jackson5/chapter09.html"
+     },
+     {
+      "kind": "video",
+      "title": "The sack of Delhi, 1398",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=issEot6c0d0"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)"
+    }
+   },
+   {
+    "name": "Siege of Sivas",
+    "date": "August 1400",
+    "lat": 39.75,
+    "lon": 37.02,
+    "what": "He enters Anatolia, where the Ottomans are taking over his allies. The story goes that he promised to spill no blood and buried the garrison alive.",
+    "kind": "siege",
+    "via": [
+     [
+      31.5,
+      74.3
+     ],
+     [
+      34.0,
+      71.5
+     ],
+     [
+      34.53,
+      69.17
+     ],
+     [
+      39.65,
+      66.97
+     ],
+     [
+      36.21,
+      58.8
+     ],
+     [
+      36.27,
+      50.0
+     ],
+     [
+      38.07,
+      46.3
+     ],
+     [
+      39.9,
+      41.27
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Sivas",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Sivas",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D9%88%D8%A7%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Sivas"
+    }
+   },
+   {
+    "name": "Aleppo",
+    "date": "November 1400",
+    "lat": 36.2,
+    "lon": 37.16,
+    "what": "The Mamluk governors come out to fight and are crushed in front of the walls. The city is sacked.",
+    "kind": "siege",
+    "via": [
+     [
+      38.35,
+      38.3
+     ],
+     [
+      37.07,
+      37.38
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Syria",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Sack_of_Aleppo_(1400)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%AD%D9%84%D8%A8_(1400)",
+     "tr": "https://tr.wikipedia.org/wiki/Halep'in_Ya%C4%9Fmalanmas%C4%B1_(1400)"
+    }
+   },
+   {
+    "name": "Damascus",
+    "date": "December 1400 to March 1401",
+    "lat": 33.51,
+    "lon": 36.31,
+    "what": "The historian Ibn Khaldun is let down over the wall by ropes to talk with him, and they meet for weeks. Then the city is plundered and its great mosque burns.",
+    "kind": "siege",
+    "via": [
+     [
+      35.13,
+      36.75
+     ],
+     [
+      34.73,
+      36.71
+     ],
+     [
+      34.0,
+      36.2
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Damascus",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1400)",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%AF%D9%85%D8%B4%D9%82_(1400)",
+     "tr": "https://tr.wikipedia.org/wiki/%C5%9Eam_Ku%C5%9Fatmas%C4%B1_(1400)"
+    }
+   },
+   {
+    "name": "Baghdad",
+    "date": "July 1401",
+    "lat": 33.34,
+    "lon": 44.4,
+    "what": "The city has slipped from his grip, so he storms it in the heat of summer. By the chronicles, every soldier had to bring heads.",
+    "kind": "siege",
+    "via": [
+     [
+      34.73,
+      36.71
+     ],
+     [
+      36.2,
+      37.16
+     ],
+     [
+      37.16,
+      38.79
+     ],
+     [
+      37.31,
+      40.74
+     ],
+     [
+      36.34,
+      43.13
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on Baghdad",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1401)"
+    }
+   },
+   {
+    "battle": "ankara",
+    "army": "140,000 is often given, and is probably too high",
+    "via": [
+     [
+      36.34,
+      43.13
+     ],
+     [
+      38.07,
+      46.3
+     ],
+     [
+      39.98,
+      45.0
+     ],
+     [
+      39.9,
+      41.27
+     ],
+     [
+      39.75,
+      37.02
+     ],
+     [
+      38.73,
+      35.48
+     ],
+     [
+      39.15,
+      34.16
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Osman's Dream",
+      "by": "Caroline Finkel",
+      "url": "https://www.hachette.co.uk/titles/caroline-finkel/osmans-dream/9781399843843/"
+     },
+     {
+      "kind": "text",
+      "title": "Embassy to Tamerlane, on the battle",
+      "by": "Clavijo, Spain's ambassador, 1403 to 1406",
+      "url": "https://depts.washington.edu/silkroad/texts/clavijo/cltxt1.html"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "Ankara, 1402: the battle that broke the Ottoman Empire",
+      "by": "Ottoman Engine",
+      "url": "https://www.youtube.com/watch?v=yJzhNWF8r_E"
+     }
+    ]
+   },
+   {
+    "name": "Siege of Smyrna",
+    "date": "December 1402",
+    "lat": 38.42,
+    "lon": 27.14,
+    "what": "In about two weeks he takes the harbour castle of the Knights of Saint John, which the Ottomans had never captured.",
+    "kind": "siege",
+    "place": "Now İzmir.",
+    "via": [
+     [
+      39.77,
+      30.52
+     ],
+     [
+      39.42,
+      29.98
+     ],
+     [
+      38.74,
+      29.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Sources on Tamerlane, 1336 to 1405",
+      "by": "Ibn Arabshah, Clavijo and others",
+      "url": "https://deremilitari.org/2018/04/sources-on-tamerlane-1336-1405-including-the-battle-of-angora-1402/"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Smyrna",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%B3%D9%85%D9%8A%D8%B1%D9%86%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/%C4%B0zmir_Ku%C5%9Fatmas%C4%B1"
+    }
+   },
+   {
+    "name": "Samarkand",
+    "date": "Autumn 1404",
+    "lat": 39.65,
+    "lon": 66.97,
+    "what": "Home with artists and craftsmen from every conquered city. The Spanish envoy Clavijo describes his gardens, his feasts and the building work all over the city.",
+    "via": [
+     [
+      37.87,
+      32.48
+     ],
+     [
+      39.9,
+      41.27
+     ],
+     [
+      41.7,
+      44.8
+     ],
+     [
+      38.07,
+      46.3
+     ],
+     [
+      36.27,
+      50.0
+     ],
+     [
+      36.21,
+      58.8
+     ],
+     [
+      37.66,
+      62.17
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Rise and Rule of Tamerlane",
+      "by": "Beatrice Forbes Manz",
+      "url": "https://www.librarything.com/work/74180"
+     },
+     {
+      "kind": "text",
+      "title": "Embassy to Tamerlane, on Samarkand",
+      "by": "Clavijo, Spain's ambassador, 1403 to 1406",
+      "url": "https://depts.washington.edu/silkroad/texts/clavijo/cltxt1.html"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A8%D9%8A%D8%A8%D9%8A_%D8%AE%D8%A7%D9%86%D9%85",
+     "tr": "https://tr.wikipedia.org/wiki/B%C3%AEb%C3%AE_Han%C4%B1m_Camii"
+    }
+   },
+   {
+    "name": "Otrar",
+    "date": "February 1405",
+    "lat": 42.85,
+    "lon": 68.3,
+    "what": "He sets out in midwinter to conquer China and falls ill here. He dies at about 69, and the army goes home.",
+    "via": [
+     [
+      41.3,
+      69.24
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Tamerlane: Sword of Islam, Conqueror of the World",
+      "by": "Justin Marozzi",
+      "url": "https://www.publishersweekly.com/9780306814655"
+     },
+     {
+      "kind": "text",
+      "title": "Embassy to Tamerlane, on his death",
+      "by": "Clavijo, Spain's ambassador, 1403 to 1406",
+      "url": "https://depts.washington.edu/silkroad/texts/clavijo/cltxt1.html"
+     },
+     {
+      "kind": "text",
+      "title": "Bondage and Travels, on his death",
+      "by": "Johann Schiltberger, a captive who served Timur",
+      "url": "https://www.gutenberg.org/files/52569/52569-h/52569-h.htm"
+     },
+     {
+      "kind": "video",
+      "title": "Tamerlane, from raider to conqueror",
+      "by": "The People Profiles",
+      "url": "https://www.youtube.com/watch?v=D3ciaunJEuk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Otrar",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B1%D8%A7%D8%A8",
+     "tr": "https://tr.wikipedia.org/wiki/Otrar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "charles-xii",
+  "name": "Charles XII's wars",
+  "leader": "Charles",
+  "start": 1700,
+  "end": 1718,
+  "war": "great-northern",
+  "about": "Three neighbours attack Sweden and its 18-year-old king. He beats them one by one, marches into Russia, and loses an empire.",
+  "note": "Dates are in today's calendar. Sweden and Russia each used their own then, so other books can differ by ten or eleven days. The line is a likely path, dashed where it is least certain.",
+  "sources": [
+   [
+    "Charles XII of Sweden",
+    "https://en.wikipedia.org/wiki/Charles_XII_of_Sweden"
+   ],
+   [
+    "Great Northern War",
+    "https://en.wikipedia.org/wiki/Great_Northern_War"
+   ],
+   [
+    "Battle of Poltava",
+    "https://en.wikipedia.org/wiki/Battle_of_Poltava"
+   ],
+   [
+    "Skirmish at Bender",
+    "https://en.wikipedia.org/wiki/Skirmish_at_Bender"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Landing at Humlebæk",
+    "date": "4 August 1700",
+    "lat": 55.96,
+    "lon": 12.54,
+    "what": "Denmark, Saxony and Russia have joined against him. He lands near Copenhagen with a small army, and Denmark makes peace within two weeks.",
+    "kind": "battle",
+    "army": "about 8,000 men",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Landing_at_Humleb%C3%A6k",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%B2%D8%A7%D9%84_%D9%87%D9%88%D9%85%D9%84%D8%A8%D9%8A%D9%83"
+    }
+   },
+   {
+    "battle": "narva",
+    "army": "about 10,500 men",
+    "via": [
+     [
+      55.87,
+      12.83
+     ],
+     [
+      56.17,
+      14.86
+     ],
+     [
+      57.9,
+      21.0
+     ],
+     [
+      57.95,
+      23.6
+     ],
+     [
+      58.38,
+      24.5
+     ],
+     [
+      59.35,
+      26.36
+     ]
+    ],
+    "sea": [
+     2,
+     5
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "video",
+      "title": "Narva, 1700: how Sweden broke the Russian army",
+      "by": "HistoryMarche",
+      "url": "https://www.youtube.com/watch?v=8JG0W2o8ULs"
+     }
+    ]
+   },
+   {
+    "name": "Crossing of the Düna",
+    "date": "19 July 1701",
+    "lat": 56.9,
+    "lon": 24.0,
+    "what": "He crosses the wide river beside Riga under a smoke screen and beats the Saxons on the far bank. Instead of turning on Russia, he heads for Poland.",
+    "kind": "battle",
+    "via": [
+     [
+      58.8,
+      26.55
+     ],
+     [
+      58.38,
+      26.72
+     ],
+     [
+      57.54,
+      25.42
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "video",
+      "title": "The crossing of the Düna, 1701",
+      "by": "The Siberian Productions",
+      "url": "https://www.youtube.com/watch?v=cAzBX9yia7c"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Crossing_of_the_D%C3%BCna"
+    }
+   },
+   {
+    "name": "Battle of Kliszów",
+    "date": "19 July 1702",
+    "lat": 50.63,
+    "lon": 20.53,
+    "what": "Warsaw has opened its gates. Outnumbered by the Saxons and Poles of King Augustus, he wins and marches into Kraków.",
+    "kind": "battle",
+    "army": "about 12,000 men",
+    "via": [
+     [
+      56.65,
+      23.71
+     ],
+     [
+      55.9,
+      22.5
+     ],
+     [
+      54.9,
+      23.9
+     ],
+     [
+      53.68,
+      23.83
+     ],
+     [
+      52.23,
+      21.01
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Kliszów, 1702",
+      "by": "The Siberian Productions",
+      "url": "https://www.youtube.com/watch?v=yqevf-uAi8k"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Klisz%C3%B3w",
+     "tr": "https://tr.wikipedia.org/wiki/Klisz%C3%B3w_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of Pułtusk",
+    "date": "1 May 1703",
+    "lat": 52.7,
+    "lon": 21.08,
+    "what": "His cavalry rides through the night and surprises the Saxons. Most of them run before the fight has really begun.",
+    "kind": "battle",
+    "via": [
+     [
+      50.06,
+      19.94
+     ],
+     [
+      51.4,
+      21.15
+     ],
+     [
+      52.23,
+      21.01
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Pu%C5%82tusk_(1703)"
+    }
+   },
+   {
+    "name": "Siege of Thorn",
+    "date": "May to October 1703",
+    "lat": 53.01,
+    "lon": 18.6,
+    "what": "The fortress city on the Vistula, now Toruń, holds out for almost five months. A year later he has his own man, Stanisław Leszczyński, elected king of Poland.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 2",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIa"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 3",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Thorn_(1703)"
+    }
+   },
+   {
+    "name": "Lemberg",
+    "date": "6 September 1704",
+    "lat": 49.84,
+    "lon": 24.03,
+    "what": "He storms the city, now Lviv, in about half an hour. In the same weeks Augustus takes Warsaw back for a while.",
+    "kind": "siege",
+    "via": [
+     [
+      52.23,
+      21.01
+     ],
+     [
+      50.68,
+      21.75
+     ],
+     [
+      50.04,
+      22.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 3",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Lviv",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%84%D9%81%D9%8A%D9%81",
+     "tr": "https://tr.wikipedia.org/wiki/Lviv"
+    }
+   },
+   {
+    "name": "Grodno",
+    "date": "January to April 1706",
+    "lat": 53.68,
+    "lon": 23.83,
+    "what": "He crosses the frozen Neman and cuts off a Russian army inside Grodno. In spring it slips away through the marshes.",
+    "kind": "siege",
+    "via": [
+     [
+      50.68,
+      21.75
+     ],
+     [
+      52.23,
+      21.01
+     ],
+     [
+      52.4,
+      22.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 3",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIIa"
+     },
+     {
+      "kind": "video",
+      "title": "Charles XII against Peter the Great",
+      "by": "Fires of History",
+      "url": "https://www.youtube.com/watch?v=NkuFsn5Ya7I"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Grodno_(1706)"
+    }
+   },
+   {
+    "name": "Altranstädt",
+    "date": "September 1706 to August 1707",
+    "lat": 51.28,
+    "lon": 12.22,
+    "what": "He marches into Saxony, and Augustus gives up the Polish crown. For a year the envoys of Europe come to his camp to learn what he will do next.",
+    "via": [
+     [
+      52.11,
+      26.1
+     ],
+     [
+      50.75,
+      25.34
+     ],
+     [
+      51.25,
+      22.57
+     ],
+     [
+      51.4,
+      19.7
+     ],
+     [
+      51.11,
+      17.03
+     ],
+     [
+      51.15,
+      14.99
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 3",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Treaty_of_Altranst%C3%A4dt_(1706)"
+    }
+   },
+   {
+    "name": "Battle of Holowczyn",
+    "date": "14 July 1708",
+    "lat": 54.05,
+    "lon": 29.7,
+    "what": "On the road to Moscow he wades a river in the dark and splits the Russian line. It is his last great victory, and he is said to have called it his favourite.",
+    "kind": "battle",
+    "via": [
+     [
+      51.11,
+      17.03
+     ],
+     [
+      52.41,
+      16.93
+     ],
+     [
+      52.65,
+      19.07
+     ],
+     [
+      53.68,
+      23.83
+     ],
+     [
+      54.48,
+      26.4
+     ],
+     [
+      53.9,
+      28.0
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 4",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IVa"
+     },
+     {
+      "kind": "video",
+      "title": "Charles XII against Peter the Great",
+      "by": "Fires of History",
+      "url": "https://www.youtube.com/watch?v=NkuFsn5Ya7I"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Holowczyn"
+    }
+   },
+   {
+    "name": "Turn to the south",
+    "date": "September 1708",
+    "lat": 53.8,
+    "lon": 31.98,
+    "what": "The Russians burn everything in front of him. He gives up the road to Moscow and turns to Ukraine without waiting for his supply column, which is then lost at Lesnaya.",
+    "place": "Near Tatarsk, on what was then the border with Russia.",
+    "via": [
+     [
+      53.9,
+      30.33
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 4",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IVa"
+     },
+     {
+      "kind": "video",
+      "title": "Poltava, 1709: the Great Northern War",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=vMkiWDExIY8"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Swedish_invasion_of_Russia",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%BA%D8%B2%D9%88_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A_%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A7"
+    }
+   },
+   {
+    "name": "Veprik",
+    "date": "January 1709",
+    "lat": 50.37,
+    "lon": 34.18,
+    "what": "The coldest winter in memory kills thousands of his men. This small fort costs him about a thousand more.",
+    "kind": "siege",
+    "via": [
+     [
+      52.75,
+      32.6
+     ],
+     [
+      51.99,
+      33.26
+     ],
+     [
+      51.3,
+      33.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 4",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IVa"
+     },
+     {
+      "kind": "video",
+      "title": "Charles XII against Peter the Great",
+      "by": "Fires of History",
+      "url": "https://www.youtube.com/watch?v=NkuFsn5Ya7I"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Veprik"
+    }
+   },
+   {
+    "battle": "poltava",
+    "army": "about 25,000 in all, 16,500 of them in the battle. A foot wound keeps Charles on a stretcher",
+    "via": [
+     [
+      50.31,
+      34.9
+     ],
+     [
+      49.9,
+      34.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 4",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IVa"
+     },
+     {
+      "kind": "video",
+      "title": "Poltava, 1709: the Great Northern War",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=vMkiWDExIY8"
+     }
+    ]
+   },
+   {
+    "name": "Perevolochna",
+    "date": "11 July 1709",
+    "lat": 48.82,
+    "lon": 34.12,
+    "what": "Charles crosses the Dnieper with about 3,000 people, the Cossack leader Mazepa among them. The rest of the army surrenders on the bank: 12,000 to 20,000, by different counts.",
+    "place": "The old riverbank is now partly under a reservoir.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 4",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_IVa"
+     },
+     {
+      "kind": "video",
+      "title": "Poltava, 1709: the Great Northern War",
+      "by": "Kings and Generals",
+      "url": "https://www.youtube.com/watch?v=vMkiWDExIY8"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Surrender_at_Perevolochna"
+    }
+   },
+   {
+    "name": "Bender",
+    "date": "1709 to February 1713",
+    "lat": 46.83,
+    "lon": 29.48,
+    "what": "He lives here for years as a guest of the sultan and pushes the Ottomans into war with Russia. When they want him to go, he fights a small army from his house with a few dozen men.",
+    "kind": "battle",
+    "via": [
+     [
+      47.8,
+      33.2
+     ],
+     [
+      46.7,
+      31.9
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 5",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_Va"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 6",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIa"
+     },
+     {
+      "kind": "video",
+      "title": "The skirmish at Bender",
+      "by": "Your Pets Our History",
+      "url": "https://www.youtube.com/watch?v=TCFOH53z9RE"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Skirmish_at_Bender",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D8%BA%D8%A8_%D9%81%D9%8A_%D8%A8%D9%8A%D9%86%D8%AF%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/Bender_%C3%87at%C4%B1%C5%9Fmas%C4%B1"
+    }
+   },
+   {
+    "name": "Siege of Stralsund",
+    "date": "November 1714 to December 1715",
+    "lat": 54.31,
+    "lon": 13.09,
+    "what": "He rides across Europe in about two weeks under a false name. Then he defends the city for months and escapes by boat just before it falls.",
+    "kind": "siege",
+    "via": [
+     [
+      41.35,
+      26.5
+     ],
+     [
+      43.85,
+      25.95
+     ],
+     [
+      44.86,
+      24.87
+     ],
+     [
+      45.8,
+      24.15
+     ],
+     [
+      47.5,
+      19.04
+     ],
+     [
+      48.21,
+      16.37
+     ],
+     [
+      49.02,
+      12.1
+     ],
+     [
+      49.45,
+      11.08
+     ],
+     [
+      51.31,
+      9.49
+     ],
+     [
+      53.63,
+      11.41
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Peter the Great: His Life and World",
+      "by": "Robert K. Massie",
+      "url": "https://www.penguinrandomhouse.com/books/108903/peter-the-great-his-life-and-world-by-robert-k-massie/9780345298065"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 7",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIIa"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 8",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1711%E2%80%931715)"
+    }
+   },
+   {
+    "name": "Lund",
+    "date": "December 1715 to 1718",
+    "lat": 55.7,
+    "lon": 13.19,
+    "what": "Home after fifteen years, he does not go to Stockholm. From this town he raises a new army.",
+    "via": [
+     [
+      55.38,
+      13.16
+     ]
+    ],
+    "sea": [
+     0,
+     1
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 8",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Lund",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%86%D8%AF_(%D8%B3%D9%83%D9%88%D9%86%D9%87)",
+     "tr": "https://tr.wikipedia.org/wiki/Lund"
+    }
+   },
+   {
+    "name": "Christiania",
+    "date": "March to April 1716",
+    "lat": 59.91,
+    "lon": 10.75,
+    "what": "He invades Norway, then ruled by Denmark, and takes the town that is now Oslo. The fortress above it holds, and he has to leave.",
+    "kind": "siege",
+    "via": [
+     [
+      57.7,
+      11.97
+     ],
+     [
+      59.3,
+      12.1
+     ],
+     [
+      59.83,
+      11.45
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Charles XII of Sweden, 1899 (free PDF)",
+      "by": "Oscar Browning",
+      "url": "https://www.archive.org/download/charlesxiiofswed00browuoft/charlesxiiofswed00browuoft.pdf"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 8",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIIIa"
+     },
+     {
+      "kind": "video",
+      "title": "The Great Northern War",
+      "by": "The Armchair Historian",
+      "url": "https://www.youtube.com/watch?v=pp7l-JQQ2IY"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Akershus_Fortress",
+     "tr": "https://tr.wikipedia.org/wiki/Akershus_Kalesi"
+    }
+   },
+   {
+    "name": "Siege of Fredriksten",
+    "date": "11 December 1718",
+    "lat": 59.12,
+    "lon": 11.4,
+    "what": "A shot goes through his head as he looks over a trench at night. Who fired it is still argued about. Sweden's time as a great power ends soon after.",
+    "kind": "siege",
+    "army": "about 40,000 on two fronts in Norway",
+    "via": [
+     [
+      59.83,
+      11.45
+     ],
+     [
+      59.3,
+      12.1
+     ],
+     [
+      57.7,
+      11.97
+     ],
+     [
+      55.7,
+      13.19
+     ],
+     [
+      57.7,
+      11.97
+     ],
+     [
+      58.88,
+      11.6
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "The Battle That Shook Europe: Poltava and the Birth of the Russian Empire",
+      "by": "Peter Englund",
+      "url": "https://theportobellobookshop.com/9781780764764"
+     },
+     {
+      "kind": "text",
+      "title": "History of Charles XII, book 8",
+      "by": "Voltaire, 1731, who spoke to people who were there",
+      "url": "https://www.gutenberg.org/cache/epub/73122/pg73122-images.html#BOOK_VIIIa"
+     },
+     {
+      "kind": "video",
+      "title": "Who shot Sweden's warrior king?",
+      "by": "Whitetree History",
+      "url": "https://www.youtube.com/watch?v=eev4ciJV1Mw"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Fredriksten"
+    }
+   }
+  ]
+ },
+ {
+  "id": "grant",
+  "name": "Grant's campaigns",
+  "leader": "Grant",
+  "start": 1861,
+  "end": 1865,
+  "war": "us-civil",
+  "about": "A former captain who had failed in business opens the Mississippi, takes command of all Union armies, and accepts the surrender that ends the war in Virginia.",
+  "note": "The stops follow Grant's own memoirs and the usual histories. The line follows the rivers, railways and roads his army used, roughly. Trips between commands are simplified.",
+  "sources": [
+   [
+    "Ulysses S. Grant",
+    "https://en.wikipedia.org/wiki/Ulysses_S._Grant"
+   ],
+   [
+    "Vicksburg campaign",
+    "https://en.wikipedia.org/wiki/Vicksburg_campaign"
+   ],
+   [
+    "Overland Campaign",
+    "https://en.wikipedia.org/wiki/Overland_Campaign"
+   ],
+   [
+    "Siege of Petersburg",
+    "https://en.wikipedia.org/wiki/Siege_of_Petersburg"
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Cairo",
+    "date": "September 1861",
+    "lat": 37.0,
+    "lon": -89.18,
+    "what": "He takes command where the Ohio meets the Mississippi. Within days he occupies Paducah, across the river in Kentucky, before the Confederates can.",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 19",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch19"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Cairo,_Illinois",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_(%D8%A5%D9%84%D9%8A%D9%86%D9%88%D9%8A)",
+     "tr": "https://tr.wikipedia.org/wiki/Cairo,_Illinois"
+    }
+   },
+   {
+    "name": "Battle of Belmont",
+    "date": "7 November 1861",
+    "lat": 36.77,
+    "lon": -89.12,
+    "what": "His first battle of the war. He overruns a camp, is almost cut off, and is the last man back on the boats.",
+    "kind": "battle",
+    "army": "about 3,000 men",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 20",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch20"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Belmont"
+    }
+   },
+   {
+    "name": "Fort Henry",
+    "date": "6 February 1862",
+    "lat": 36.5,
+    "lon": -88.05,
+    "what": "Gunboats batter the half-flooded fort into surrender before his soldiers arrive. The Tennessee River is open as far as Alabama.",
+    "kind": "siege",
+    "army": "about 15,000 men",
+    "via": [
+     [
+      37.0,
+      -89.18
+     ],
+     [
+      37.08,
+      -88.6
+     ],
+     [
+      36.85,
+      -88.3
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 21",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch21"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Fort_Henry",
+     "tr": "https://tr.wikipedia.org/wiki/Fort_Henry_Muharebesi"
+    }
+   },
+   {
+    "name": "Fort Donelson",
+    "date": "February 1862",
+    "lat": 36.49,
+    "lon": -87.86,
+    "what": "Asked for terms, he answers that only unconditional surrender will do. About 12,000 men give up, the first big Union victory.",
+    "kind": "siege",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 22",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch22"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Fort Donelson",
+      "by": "History Gone Wilder",
+      "url": "https://www.youtube.com/watch?v=eTUbNAbs9sI"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Fort_Donelson",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%AD%D8%B5%D9%86_%D8%AF%D9%88%D9%86%D9%8A%D9%84%D8%B3%D9%88%D9%86",
+     "tr": "https://tr.wikipedia.org/wiki/Fort_Donelson_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of Shiloh",
+    "date": "6 and 7 April 1862",
+    "lat": 35.14,
+    "lon": -88.34,
+    "what": "Surprised at dawn and pushed back to the river, he stays. Fresh troops come in the night, and he attacks in the morning. Nearly 24,000 men on both sides are killed, wounded or missing.",
+    "kind": "battle",
+    "army": "about 45,000 on the first day",
+    "via": [
+     [
+      36.5,
+      -88.05
+     ],
+     [
+      35.9,
+      -88.03
+     ],
+     [
+      35.23,
+      -88.25
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 24",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch24"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 25",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch25"
+     },
+     {
+      "kind": "video",
+      "title": "Shiloh, an animated battle map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=Tlhlk3bp-f4"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Shiloh",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%B4%D9%8A%D9%84%D9%88%D9%87",
+     "tr": "https://tr.wikipedia.org/wiki/Shiloh_Muharebesi"
+    }
+   },
+   {
+    "name": "Corinth",
+    "date": "May 1862",
+    "lat": 34.93,
+    "lon": -88.52,
+    "what": "Over 100,000 men creep to this railway junction in a month, and the enemy slips away. Grant is second in command with nothing to do, and nearly goes home.",
+    "kind": "siege",
+    "army": "about 120,000, under Halleck",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Nothing but Victory: The Army of the Tennessee",
+      "by": "Steven E. Woodworth",
+      "url": "https://www.penguinrandomhouse.com/books/193816/nothing-but-victory-by-steven-e-woodworth/9780375726606"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 26",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch26"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Corinth",
+     "tr": "https://tr.wikipedia.org/wiki/Corinth_Ku%C5%9Fatmas%C4%B1"
+    }
+   },
+   {
+    "name": "Holly Springs",
+    "date": "December 1862",
+    "lat": 34.77,
+    "lon": -89.45,
+    "what": "His first move on Vicksburg ends here. Cavalry burns his supply depot behind him, and he learns that his army can live off the land.",
+    "via": [
+     [
+      35.05,
+      -88.8
+     ],
+     [
+      34.37,
+      -89.52
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Vicksburg: Grant's Campaign That Broke the Confederacy",
+      "by": "Donald L. Miller",
+      "url": "https://www.simonandschuster.com/books/Vicksburg/Donald-L-Miller/9781451641370"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 31",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch31"
+     },
+     {
+      "kind": "video",
+      "title": "Vicksburg, an animated battle map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=1eSgimZ8GKQ"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Holly_Springs_Raid"
+    }
+   },
+   {
+    "name": "Crossing at Bruinsburg",
+    "date": "30 April 1863",
+    "lat": 31.96,
+    "lon": -91.1,
+    "what": "After a winter of failed canals he marches down the west bank. The gunboats run past the guns of Vicksburg at night and ferry him over, below the city.",
+    "via": [
+     [
+      35.15,
+      -90.05
+     ],
+     [
+      34.0,
+      -90.95
+     ],
+     [
+      32.55,
+      -91.1
+     ],
+     [
+      32.05,
+      -91.25
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Vicksburg: Grant's Campaign That Broke the Confederacy",
+      "by": "Donald L. Miller",
+      "url": "https://www.simonandschuster.com/books/Vicksburg/Donald-L-Miller/9781451641370"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 33",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch33"
+     },
+     {
+      "kind": "video",
+      "title": "Vicksburg, an animated battle map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=1eSgimZ8GKQ"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Port_Gibson"
+    }
+   },
+   {
+    "name": "Jackson",
+    "date": "14 May 1863",
+    "lat": 32.3,
+    "lon": -90.18,
+    "what": "He cuts loose from his supply line, moves inland and takes the state capital, so that no help can reach Vicksburg from the east.",
+    "kind": "battle",
+    "via": [
+     [
+      31.96,
+      -90.98
+     ],
+     [
+      32.2,
+      -90.75
+     ],
+     [
+      32.31,
+      -90.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Vicksburg: Grant's Campaign That Broke the Confederacy",
+      "by": "Donald L. Miller",
+      "url": "https://www.simonandschuster.com/books/Vicksburg/Donald-L-Miller/9781451641370"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 34",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch34"
+     },
+     {
+      "kind": "video",
+      "title": "Vicksburg, an animated battle map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=1eSgimZ8GKQ"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Jackson"
+    }
+   },
+   {
+    "name": "Battle of Champion Hill",
+    "date": "16 May 1863",
+    "lat": 32.32,
+    "lon": -90.53,
+    "what": "The deciding battle of the campaign. The hill changes hands three times before the Confederates fall back into Vicksburg.",
+    "kind": "battle",
+    "army": "about 32,000 men",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Vicksburg: Grant's Campaign That Broke the Confederacy",
+      "by": "Donald L. Miller",
+      "url": "https://www.simonandschuster.com/books/Vicksburg/Donald-L-Miller/9781451641370"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 35",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch35"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Champion Hill, an animated map",
+      "by": "CivilWarMinuteByMinute",
+      "url": "https://www.youtube.com/watch?v=5qgUvRnEkPQ"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Champion_Hill"
+    }
+   },
+   {
+    "battle": "vicksburg",
+    "army": "about 77,000 by the end",
+    "via": [
+     [
+      32.35,
+      -90.7
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Vicksburg: Grant's Campaign That Broke the Confederacy",
+      "by": "Donald L. Miller",
+      "url": "https://www.simonandschuster.com/books/Vicksburg/Donald-L-Miller/9781451641370"
+     },
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 38",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch38"
+     },
+     {
+      "kind": "video",
+      "title": "Vicksburg, an animated battle map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=1eSgimZ8GKQ"
+     }
+    ]
+   },
+   {
+    "name": "Battles for Chattanooga",
+    "date": "23 to 25 November 1863",
+    "lat": 35.02,
+    "lon": -85.27,
+    "what": "He opens a supply line to a starving Union army. Then its soldiers storm Missionary Ridge without waiting for orders, and the road into Georgia is open.",
+    "kind": "battle",
+    "army": "about 70,000 men",
+    "via": [
+     [
+      34.0,
+      -90.95
+     ],
+     [
+      35.15,
+      -90.05
+     ],
+     [
+      37.0,
+      -89.18
+     ],
+     [
+      38.25,
+      -85.76
+     ],
+     [
+      36.16,
+      -86.78
+     ],
+     [
+      34.98,
+      -85.72
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 43",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch43"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 44",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch44"
+     },
+     {
+      "kind": "video",
+      "title": "The battles of Chattanooga in four minutes",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=YpeqJictmNQ"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Chattanooga_campaign",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D9%84%D8%A9_%D8%AA%D8%B4%D8%A7%D8%AA%D8%A7%D9%86%D9%88%D8%BA%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Chattanooga_Seferi"
+    }
+   },
+   {
+    "name": "Washington",
+    "date": "March 1864",
+    "lat": 38.9,
+    "lon": -77.04,
+    "what": "Lincoln makes him lieutenant general, in command of every Union army. He chooses to travel with the army in Virginia that faces Lee.",
+    "via": [
+     [
+      36.16,
+      -86.78
+     ],
+     [
+      38.25,
+      -85.76
+     ],
+     [
+      39.1,
+      -84.51
+     ],
+     [
+      39.96,
+      -83.0
+     ],
+     [
+      40.44,
+      -80.0
+     ],
+     [
+      39.29,
+      -76.61
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 46",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch46"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Ulysses_S._Grant",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D9%84%D9%8A%D8%B3%D9%8A%D8%B3_%D8%AC%D8%B1%D8%A7%D9%86%D8%AA",
+     "tr": "https://tr.wikipedia.org/wiki/Ulysses_S._Grant"
+    }
+   },
+   {
+    "name": "Battle of the Wilderness",
+    "date": "5 to 7 May 1864",
+    "lat": 38.32,
+    "lon": -77.72,
+    "what": "Two days of blind fighting in burning woods cost him over 17,000 men. Others had turned back after such a battle. He turns south.",
+    "kind": "battle",
+    "army": "about 119,000 men",
+    "via": [
+     [
+      38.47,
+      -77.99
+     ],
+     [
+      38.38,
+      -77.8
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 50",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch50"
+     },
+     {
+      "kind": "video",
+      "title": "The Wilderness to Cold Harbor: Grant's Overland Campaign, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=gxJTfwQjixE"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_the_Wilderness",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%88%D9%8A%D9%84%D8%AF%D8%B1%D9%86%D8%B3",
+     "tr": "https://tr.wikipedia.org/wiki/Wilderness_Muharebesi"
+    }
+   },
+   {
+    "name": "Battle of Spotsylvania",
+    "date": "8 to 21 May 1864",
+    "lat": 38.22,
+    "lon": -77.6,
+    "what": "Lee gets there first and digs in. At one bend in the line men fight hand to hand for most of a day in the rain. Grant writes that he will fight it out on this line if it takes all summer.",
+    "kind": "battle",
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 52",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch52"
+     },
+     {
+      "kind": "video",
+      "title": "The Wilderness to Cold Harbor: Grant's Overland Campaign, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=gxJTfwQjixE"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Spotsylvania_Court_House",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%B3%D8%A8%D9%88%D8%AA%D8%B3%D9%8A%D9%84%D9%81%D8%A7%D9%86%D9%8A%D8%A7",
+     "tr": "https://tr.wikipedia.org/wiki/Spotsylvania_Court_House_Muharebesi"
+    }
+   },
+   {
+    "name": "North Anna",
+    "date": "23 to 26 May 1864",
+    "lat": 37.89,
+    "lon": -77.47,
+    "what": "Lee sets a trap behind the river that splits Grant's army in three, but he is too ill to spring it. Grant moves around him once more.",
+    "kind": "battle",
+    "via": [
+     [
+      38.05,
+      -77.35
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 54",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch54"
+     },
+     {
+      "kind": "video",
+      "title": "The Wilderness to Cold Harbor: Grant's Overland Campaign, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=gxJTfwQjixE"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_North_Anna",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%86%D9%88%D8%B1%D8%AB_%D8%A2%D9%86%D8%A7"
+    }
+   },
+   {
+    "name": "Battle of Cold Harbor",
+    "date": "31 May to 12 June 1864",
+    "lat": 37.59,
+    "lon": -77.28,
+    "what": "On 3 June he attacks strong trenches head on and loses thousands within an hour or so. In his memoirs he regrets it.",
+    "kind": "battle",
+    "via": [
+     [
+      37.77,
+      -77.13
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 55",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch55"
+     },
+     {
+      "kind": "video",
+      "title": "The Battle of Cold Harbor",
+      "by": "American Battlefield Trust",
+      "url": "https://www.youtube.com/watch?v=Bj103Ctdk2M"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Cold_Harbor",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%83%D9%88%D9%84%D8%AF_%D9%87%D8%A7%D8%B1%D8%A8%D9%88%D8%B1",
+     "tr": "https://tr.wikipedia.org/wiki/Cold_Harbor_Muharebesi"
+    }
+   },
+   {
+    "name": "Siege of Petersburg",
+    "date": "June 1864 to April 1865",
+    "lat": 37.22,
+    "lon": -77.38,
+    "what": "He slips across the James River and almost takes the rail hub that feeds Richmond. Nine months of trenches follow, until he breaks through on 2 April.",
+    "kind": "siege",
+    "army": "about 125,000 men at the end",
+    "via": [
+     [
+      37.43,
+      -77.05
+     ],
+     [
+      37.32,
+      -77.08
+     ],
+     [
+      37.32,
+      -77.28
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 56",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch56"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 65",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch65"
+     },
+     {
+      "kind": "video",
+      "title": "The whole Civil War, an animated map",
+      "by": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/maps/civil-war-animated-map"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Siege_of_Petersburg",
+     "ar": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D8%A7%D8%B1_%D8%A8%D8%B7%D8%B1%D8%B3%D8%A8%D8%B1%D8%BA"
+    }
+   },
+   {
+    "name": "Appomattox Court House",
+    "date": "9 April 1865",
+    "lat": 37.38,
+    "lon": -78.8,
+    "what": "He gets ahead of Lee's retreat and cuts it off. The terms are mild: the men may go home and keep their horses. The other Confederate armies soon follow.",
+    "via": [
+     [
+      37.3,
+      -78.05
+     ],
+     [
+      37.29,
+      -78.4
+     ]
+    ],
+    "refs": [
+     {
+      "kind": "book",
+      "title": "Grant",
+      "by": "Ron Chernow",
+      "url": "https://www.penguinrandomhouse.com/books/311248/grant-by-ron-chernow/9780143110637/"
+     },
+     {
+      "kind": "text",
+      "title": "Personal Memoirs, chapter 67",
+      "by": "Ulysses S. Grant",
+      "url": "https://www.gutenberg.org/cache/epub/4367/pg4367-images.html#ch67"
+     },
+     {
+      "kind": "video",
+      "title": "The Appomattox campaign",
+      "by": "History Gone Wilder",
+      "url": "https://www.youtube.com/watch?v=SVV0LB2TaAk"
+     }
+    ],
+    "wiki": {
+     "en": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+     "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D9%85%D8%AD%D9%83%D9%85%D8%A9_%D8%A3%D8%A8%D9%88%D9%85%D8%A7%D8%AA%D9%88%D9%83%D8%B3"
+    }
    }
   ]
  }

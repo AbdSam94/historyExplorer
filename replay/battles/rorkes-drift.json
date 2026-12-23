@@ -1,0 +1,2695 @@
+{
+ "id": "rorkes-drift",
+ "title": "Rorke's Drift, 1879",
+ "summary": "About 150 men behind walls of grain bags and biscuit boxes held out for a night against 3,000 to 4,000 Zulus.",
+ "date": "22 to 23 January 1879",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Rorke's Drift, KwaZulu-Natal, South Africa",
+  "text": "A small mission station with two stone houses, below a rocky hill and close to a ford.",
+  "note": "The place of the houses and the hill is known. The walls of bags are drawn from descriptions.",
+  "at": [
+   -28.3581,
+   30.5367
+  ],
+  "label": "Rorke's Drift",
+  "views": [
+   [
+    "Region",
+    -28.3581,
+    30.5367,
+    2.4
+   ],
+   [
+    "Battlefield",
+    -28.3581,
+    30.5367,
+    160
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/rorkes-drift-region.jpg",
+    "x": 0.5750732421875,
+    "y": 0.574371337890625,
+    "w": 0.019439697265625,
+    "h": 0.015777587890625
+   },
+   {
+    "file": "maps/rorkes-drift-field.jpg",
+    "x": 0.5847656726837158,
+    "y": 0.5821576118469238,
+    "w": 0.0001163482666015625,
+    "h": 8.630752563476562e-05
+   }
+  ],
+  "places": [
+   [
+    "Isandlwana",
+    -28.353,
+    30.651,
+    "city",
+    1,
+    "The British camp destroyed on the same day"
+   ],
+   [
+    "Durban",
+    -29.858,
+    31.022,
+    "city",
+    1,
+    ""
+   ],
+   [
+    "Ulundi",
+    -28.333,
+    31.417,
+    "city",
+    1,
+    "Seat of King Cetshwayo"
+   ]
+  ]
+ },
+ "terrain": "battles/rorkes-drift-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 0.25,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.25 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 340.0
+ },
+ "figure": {
+  "men": 2,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Britain",
+   "short": "Britain",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "John Chard",
+     "",
+     ""
+    ],
+    [
+     "Gonville Bromhead",
+     "",
+     ""
+    ],
+    [
+     "James Dalton",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Zulu Kingdom",
+   "short": "Zulu Kingdom",
+   "color": "#3a5f8a",
+   "leaders": [
+    [
+     "Dabulamanzi kaMpande",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 150",
+    "3,000 to 4,000"
+   ],
+   [
+    "Losses",
+    "17 killed, 15 wounded",
+    "At least 351 killed, about 500 wounded"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 705 and 3,750. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 3361,
+   "hills": 393
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 27,
+   "title": "22 January 1879: bags and boxes",
+   "text": "At noon a Zulu army destroys the British camp at Isandlwana, 10 km away. Riders bring the news to the small post at Rorke's Drift. Lieutenants Chard and Bromhead decide to stay. Their men build walls from bags of maize and biscuit boxes.",
+   "sure": [
+    [
+     "attested",
+     "The news, the decision and the walls."
+    ]
+   ],
+   "camera": {
+    "r": 200,
+    "f": 0,
+    "dist": 1700,
+    "turn": 100,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 55,
+   "title": "About 150 men are left",
+   "text": "At half past four the Zulus come round the hill, 3,000 to 4,000 men under Prince Dabulamanzi. About 100 African riders and a company of African soldiers leave when they see them. Only some 150 men stay behind the walls.",
+   "sure": [
+    [
+     "attested",
+     "The hour, the men who left and the numbers."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": -300,
+    "dist": 1300,
+    "turn": 150,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 23,
+   "title": "The burning hospital",
+   "text": "The Zulus grab at the rifles over the wall and stab with their short spears. At six Chard gives up half the yard. The hospital roof burns. Inside, a few soldiers cut holes from room to room and pull the patients out. Nine of eleven reach the yard.",
+   "sure": [
+    [
+     "attested",
+     "The retreat behind the boxes, the fire and the rescue."
+    ],
+    [
+     "approximate",
+     "The hour of the fire."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": 80,
+    "dist": 800,
+    "turn": -40,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:30",
+   "play": 18,
+   "title": "The kraal",
+   "text": "In the dark the attacks grow stronger. By ten o'clock the stone cattle pen is lost too. The defenders hold only the storehouse and a small round wall of bags beside it.",
+   "sure": [
+    [
+     "attested",
+     "The loss of the pen and the last wall."
+    ]
+   ],
+   "camera": {
+    "r": 250,
+    "f": 0,
+    "dist": 800,
+    "turn": 40,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "12:30",
+   "end": "14:00",
+   "play": 19,
+   "title": "Nine hundred bullets",
+   "text": "The attacks go on until two in the morning, and the shooting until four. Almost every man is hurt. Of 20,000 spare cartridges 900 are left. The Zulus have marched for days and have hardly eaten.",
+   "sure": [
+    [
+     "attested",
+     "The hours, the 900 cartridges and the hungry attackers."
+    ]
+   ],
+   "camera": {
+    "r": 200,
+    "f": 0,
+    "dist": 750,
+    "turn": -140,
+    "tilt": 22
+   }
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "play": 52,
+   "title": "The morning after",
+   "text": "The Zulus come once more, look, and go home. An hour later British troops arrive. Seventeen defenders are dead. The British count 351 dead Zulus and then kill many of the wounded. Eleven defenders get the Victoria Cross.",
+   "sure": [
+    [
+     "attested",
+     "The numbers, the killing of wounded men and the eleven medals."
+    ],
+    [
+     "disputed",
+     "All Zulu dead: estimates go from 351 to more than 800."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": -100,
+    "dist": 1700,
+    "turn": 110,
+    "tilt": 24
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "g_n",
+   "side": "a",
+   "kind": "foot",
+   "label": "North wall",
+   "men": 70,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "Men of B Company, 24th Regiment, under Gonville Bromhead.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:34",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:19",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -90.0,
+     60.0,
+     0.0,
+     420.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -90.0,
+     60.0,
+     0.0,
+     420.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -90.0,
+     60.0,
+     0.0,
+     420.0,
+     14.0,
+     0,
+     0,
+     0.9624,
+     0.25
+    ],
+    [
+     "09:54",
+     -90.0,
+     60.0,
+     0.0,
+     420.0,
+     14.0,
+     0,
+     0,
+     0.9624,
+     0.25
+    ],
+    [
+     "10:24",
+     190.0,
+     60.0,
+     0.0,
+     230.0,
+     14.0,
+     0,
+     0,
+     0.9361,
+     0.25
+    ],
+    [
+     "11:00",
+     190.0,
+     60.0,
+     0.0,
+     230.0,
+     14.0,
+     0,
+     0,
+     0.8748,
+     0.25
+    ],
+    [
+     "12:30",
+     190.0,
+     60.0,
+     0.0,
+     230.0,
+     14.0,
+     0,
+     0,
+     0.8497,
+     0.25
+    ],
+    [
+     "14:00",
+     190.0,
+     60.0,
+     0.0,
+     230.0,
+     14.0,
+     0,
+     0,
+     0.8372,
+     0.25
+    ],
+    [
+     "15:00",
+     190.0,
+     60.0,
+     0.0,
+     230.0,
+     14.0,
+     0,
+     0,
+     0.8372,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "South wall",
+   "men": 45,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "James Dalton fought here and was badly wounded.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:34",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:19",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -40.0,
+     -50.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -40.0,
+     -50.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -40.0,
+     -50.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     0.975,
+     0.25
+    ],
+    [
+     "09:54",
+     -40.0,
+     -50.0,
+     180.0,
+     260.0,
+     14.0,
+     0,
+     0,
+     0.975,
+     0.25
+    ],
+    [
+     "10:24",
+     150.0,
+     -60.0,
+     180.0,
+     170.0,
+     14.0,
+     0,
+     0,
+     0.9562,
+     0.25
+    ],
+    [
+     "11:00",
+     150.0,
+     -60.0,
+     180.0,
+     170.0,
+     14.0,
+     0,
+     0,
+     0.9123,
+     0.25
+    ],
+    [
+     "12:30",
+     150.0,
+     -60.0,
+     180.0,
+     170.0,
+     14.0,
+     0,
+     0,
+     0.8873,
+     0.25
+    ],
+    [
+     "14:00",
+     150.0,
+     -60.0,
+     180.0,
+     170.0,
+     14.0,
+     0,
+     0,
+     0.8748,
+     0.25
+    ],
+    [
+     "15:00",
+     150.0,
+     -60.0,
+     180.0,
+     170.0,
+     14.0,
+     0,
+     0,
+     0.8748,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_h",
+   "side": "a",
+   "kind": "foot",
+   "label": "Hospital",
+   "men": 25,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "Six soldiers and the patients who could hold a rifle.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ],
+    [
+     "militia",
+     0.3
+    ]
+   ],
+   "fight": [
+    [
+     "07:34",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:48",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -240.0,
+     0.0,
+     -90.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -240.0,
+     0.0,
+     -90.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -240.0,
+     0.0,
+     -90.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     0.9374,
+     0.25
+    ],
+    [
+     "10:00",
+     -240.0,
+     0.0,
+     -90.0,
+     90.0,
+     40.0,
+     0,
+     0,
+     0.9374,
+     0.25
+    ],
+    [
+     "10:54",
+     100.0,
+     0.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.8134,
+     0.25
+    ],
+    [
+     "11:00",
+     100.0,
+     0.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.5241,
+     0.25
+    ],
+    [
+     "11:04",
+     100.0,
+     0.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.5241,
+     0.25
+    ],
+    [
+     "12:12",
+     210.0,
+     20.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.5166,
+     0.25
+    ],
+    [
+     "12:30",
+     210.0,
+     20.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.499,
+     0.25
+    ],
+    [
+     "14:00",
+     210.0,
+     20.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.499,
+     0.25
+    ],
+    [
+     "15:00",
+     210.0,
+     20.0,
+     -90.0,
+     60.0,
+     40.0,
+     0,
+     0,
+     0.499,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_k",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men in the kraal",
+   "men": 15,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "british-colonial",
+     1.0
+    ],
+    [
+     "natal-native",
+     0.3
+    ]
+   ],
+   "fight": [
+    [
+     "07:34",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     385.0,
+     0.0,
+     90.0,
+     80.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     385.0,
+     0.0,
+     90.0,
+     80.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     385.0,
+     0.0,
+     90.0,
+     80.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     385.0,
+     0.0,
+     90.0,
+     80.0,
+     20.0,
+     0,
+     0,
+     0.9123,
+     0.25
+    ],
+    [
+     "11:36",
+     385.0,
+     0.0,
+     90.0,
+     80.0,
+     20.0,
+     0,
+     0,
+     0.9123,
+     0.25
+    ],
+    [
+     "12:12",
+     250.0,
+     10.0,
+     90.0,
+     70.0,
+     20.0,
+     0,
+     0,
+     0.8898,
+     0.25
+    ],
+    [
+     "12:30",
+     250.0,
+     10.0,
+     90.0,
+     70.0,
+     20.0,
+     0,
+     0,
+     0.8372,
+     0.25
+    ],
+    [
+     "14:00",
+     250.0,
+     10.0,
+     90.0,
+     70.0,
+     20.0,
+     0,
+     0,
+     0.8372,
+     0.25
+    ],
+    [
+     "15:00",
+     250.0,
+     10.0,
+     90.0,
+     70.0,
+     20.0,
+     0,
+     0,
+     0.8372,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "g_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Stevenson's African company",
+   "men": 250,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "They had few rifles and little reason to die there. Not counted in the 150.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "natal-native",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     390.0,
+     20.0,
+     0.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     390.0,
+     20.0,
+     0.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:51",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:00",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "11:00",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -2000.0,
+     1300.0,
+     -60.0,
+     110.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "g_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Natal Native Horse",
+   "men": 100,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "African riders who had already fought at Isandlwana that day. Not counted in the 150.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "boer",
+     0.3
+    ],
+    [
+     "cossack",
+     0.7
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     700.0,
+     -300.0,
+     150.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     700.0,
+     -300.0,
+     150.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     1000.0,
+     -1500.0,
+     150.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1000.0,
+     -1500.0,
+     150.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:35",
+     1000.0,
+     -1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:00",
+     -1700.0,
+     1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "11:00",
+     -1700.0,
+     1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     -1700.0,
+     1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     -1700.0,
+     1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     -1700.0,
+     1500.0,
+     -50.0,
+     160.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "until": "09:00"
+  },
+  {
+   "id": "g_v",
+   "side": "a",
+   "kind": "horse",
+   "label": "Relief",
+   "men": 200,
+   "led": "John Chard, Gonville Bromhead, James Dalton",
+   "about": "The first men of Lord Chelmsford's column. Not counted in the 150.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "lancer-khaki",
+     1.0
+    ],
+    [
+     "boer",
+     0.5
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:30",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:18",
+     2400.0,
+     1900.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     700.0,
+     500.0,
+     -120.0,
+     250.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "from": "14:00"
+  },
+  {
+   "id": "z_i",
+   "side": "b",
+   "kind": "foot",
+   "label": "iNdluyengwe",
+   "men": 600,
+   "led": "Dabulamanzi kaMpande",
+   "about": "Young unmarried men. They attacked first, from the south.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:29",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1000.0,
+     -3500.0,
+     -10.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     1000.0,
+     -3500.0,
+     -10.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     700.0,
+     -2300.0,
+     -10.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     700.0,
+     -2300.0,
+     -10.0,
+     350.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:33",
+     -20.0,
+     -230.0,
+     0.0,
+     380.0,
+     70.0,
+     0,
+     0,
+     0.9708,
+     0.25
+    ],
+    [
+     "09:00",
+     -20.0,
+     -230.0,
+     0.0,
+     380.0,
+     70.0,
+     0,
+     0,
+     0.9026,
+     0.25
+    ],
+    [
+     "09:06",
+     -20.0,
+     -230.0,
+     0.0,
+     380.0,
+     70.0,
+     0,
+     0,
+     0.9026,
+     0.25
+    ],
+    [
+     "10:36",
+     -420.0,
+     -60.0,
+     60.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.8709,
+     0.25
+    ],
+    [
+     "11:00",
+     -420.0,
+     -60.0,
+     60.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7971,
+     0.25
+    ],
+    [
+     "11:04",
+     -420.0,
+     -60.0,
+     60.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7971,
+     0.25
+    ],
+    [
+     "12:12",
+     -150.0,
+     -150.0,
+     40.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7849,
+     0.25
+    ],
+    [
+     "12:30",
+     -150.0,
+     -150.0,
+     40.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7565,
+     0.25
+    ],
+    [
+     "12:34",
+     -150.0,
+     -150.0,
+     40.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7565,
+     0.25
+    ],
+    [
+     "13:42",
+     20.0,
+     -150.0,
+     20.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7468,
+     0.25
+    ],
+    [
+     "14:00",
+     20.0,
+     -150.0,
+     20.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.724,
+     0.25
+    ],
+    [
+     "14:07",
+     20.0,
+     -150.0,
+     170.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.724,
+     0.85
+    ],
+    [
+     "15:00",
+     800.0,
+     -2600.0,
+     170.0,
+     240.0,
+     90.0,
+     0,
+     0,
+     0.7159,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_u",
+   "side": "b",
+   "kind": "foot",
+   "label": "uThulwana",
+   "men": 1100,
+   "led": "Dabulamanzi kaMpande",
+   "about": "Married men of 30 to 45 years.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu-veteran",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:55",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1300.0,
+     -3900.0,
+     -10.0,
+     450.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     1300.0,
+     -3900.0,
+     -10.0,
+     450.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     1000.0,
+     -2700.0,
+     -10.0,
+     450.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1000.0,
+     -2700.0,
+     -10.0,
+     450.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:46",
+     1000.0,
+     -2700.0,
+     170.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:00",
+     -300.0,
+     220.0,
+     170.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9594,
+     0.25
+    ],
+    [
+     "09:06",
+     -300.0,
+     220.0,
+     170.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9594,
+     0.25
+    ],
+    [
+     "10:36",
+     -150.0,
+     190.0,
+     175.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.9278,
+     0.25
+    ],
+    [
+     "11:00",
+     -150.0,
+     190.0,
+     175.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.8539,
+     0.25
+    ],
+    [
+     "11:04",
+     -150.0,
+     190.0,
+     175.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.8539,
+     0.25
+    ],
+    [
+     "12:12",
+     120.0,
+     190.0,
+     180.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.8393,
+     0.25
+    ],
+    [
+     "12:30",
+     120.0,
+     190.0,
+     180.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.8052,
+     0.25
+    ],
+    [
+     "12:34",
+     120.0,
+     190.0,
+     180.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.8052,
+     0.25
+    ],
+    [
+     "13:42",
+     170.0,
+     170.0,
+     180.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.793,
+     0.25
+    ],
+    [
+     "14:00",
+     170.0,
+     170.0,
+     180.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.7646,
+     0.25
+    ],
+    [
+     "15:00",
+     -300.0,
+     -2600.0,
+     190.0,
+     400.0,
+     90.0,
+     0,
+     0,
+     0.7565,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_d",
+   "side": "b",
+   "kind": "foot",
+   "label": "uDloko",
+   "men": 1000,
+   "led": "Dabulamanzi kaMpande",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu-veteran",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:55",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "13:38",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1500.0,
+     -4200.0,
+     -10.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     1500.0,
+     -4200.0,
+     -10.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     1200.0,
+     -3000.0,
+     -10.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1200.0,
+     -3000.0,
+     -10.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:43",
+     1200.0,
+     -3000.0,
+     185.0,
+     420.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:00",
+     150.0,
+     300.0,
+     185.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9675,
+     0.25
+    ],
+    [
+     "09:06",
+     150.0,
+     300.0,
+     185.0,
+     420.0,
+     90.0,
+     0,
+     0,
+     0.9675,
+     0.25
+    ],
+    [
+     "10:36",
+     -330.0,
+     150.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.9408,
+     0.25
+    ],
+    [
+     "11:00",
+     -330.0,
+     150.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.8783,
+     0.25
+    ],
+    [
+     "11:04",
+     -330.0,
+     150.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.8783,
+     0.25
+    ],
+    [
+     "12:12",
+     -60.0,
+     20.0,
+     90.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.8588,
+     0.25
+    ],
+    [
+     "12:30",
+     -60.0,
+     20.0,
+     90.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.8133,
+     0.25
+    ],
+    [
+     "12:34",
+     -60.0,
+     20.0,
+     90.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.8133,
+     0.25
+    ],
+    [
+     "13:42",
+     0.0,
+     20.0,
+     90.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.8011,
+     0.25
+    ],
+    [
+     "14:00",
+     0.0,
+     20.0,
+     90.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.7727,
+     0.25
+    ],
+    [
+     "15:00",
+     200.0,
+     -2800.0,
+     175.0,
+     150.0,
+     120.0,
+     0,
+     0,
+     0.7646,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "iNdlondlo",
+   "men": 850,
+   "led": "Dabulamanzi kaMpande",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu-veteran",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:31",
+     "10:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:29",
+     "front"
+    ],
+    [
+     "12:34",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1700.0,
+     -4500.0,
+     -10.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:04",
+     1700.0,
+     -4500.0,
+     -10.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:12",
+     1400.0,
+     -3300.0,
+     -10.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1400.0,
+     -3300.0,
+     -10.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:41",
+     1400.0,
+     -3300.0,
+     200.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     750.0,
+     400.0,
+     200.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     750.0,
+     400.0,
+     200.0,
+     400.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:36",
+     520.0,
+     120.0,
+     -110.0,
+     220.0,
+     110.0,
+     0,
+     0,
+     0.983,
+     0.25
+    ],
+    [
+     "11:00",
+     520.0,
+     120.0,
+     -110.0,
+     220.0,
+     110.0,
+     0,
+     0,
+     0.9432,
+     0.25
+    ],
+    [
+     "11:04",
+     520.0,
+     120.0,
+     -110.0,
+     220.0,
+     110.0,
+     0,
+     0,
+     0.9432,
+     0.25
+    ],
+    [
+     "12:12",
+     400.0,
+     10.0,
+     -90.0,
+     130.0,
+     120.0,
+     0,
+     0,
+     0.9115,
+     0.25
+    ],
+    [
+     "12:30",
+     400.0,
+     10.0,
+     -90.0,
+     130.0,
+     120.0,
+     0,
+     0,
+     0.8377,
+     0.25
+    ],
+    [
+     "14:00",
+     400.0,
+     10.0,
+     -90.0,
+     130.0,
+     120.0,
+     0,
+     0,
+     0.8052,
+     0.25
+    ],
+    [
+     "15:00",
+     600.0,
+     -3000.0,
+     170.0,
+     130.0,
+     120.0,
+     0,
+     0,
+     0.7971,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "z_g",
+   "side": "b",
+   "kind": "light",
+   "label": "Marksmen on the hill",
+   "men": 200,
+   "led": "Dabulamanzi kaMpande",
+   "about": "With old guns and some rifles taken at Isandlwana.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "zulu",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:29",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "12:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     900.0,
+     -3300.0,
+     -10.0,
+     250.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "06:04",
+     900.0,
+     -3300.0,
+     -10.0,
+     250.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:12",
+     700.0,
+     -2100.0,
+     -10.0,
+     250.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:30",
+     700.0,
+     -2100.0,
+     -10.0,
+     250.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:33",
+     1150.0,
+     -650.0,
+     -60.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:00",
+     1150.0,
+     -650.0,
+     -60.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     1150.0,
+     -650.0,
+     -60.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:30",
+     1150.0,
+     -650.0,
+     -60.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9757,
+     0.25
+    ],
+    [
+     "14:00",
+     1150.0,
+     -650.0,
+     -60.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9757,
+     0.4
+    ],
+    [
+     "14:07",
+     1150.0,
+     -650.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9757,
+     0.85
+    ],
+    [
+     "15:00",
+     900.0,
+     -2700.0,
+     170.0,
+     260.0,
+     80.0,
+     0,
+     0,
+     0.9757,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Hospital",
+   "kind": "town",
+   "r": -250.0,
+   "f": 0.0,
+   "note": "A stone house with a thatched roof and sick men inside.",
+   "count": 2,
+   "style": "thatch",
+   "landmark": null
+  },
+  {
+   "name": "Storehouse",
+   "kind": "town",
+   "r": 200.0,
+   "f": -20.0,
+   "note": "",
+   "count": 2,
+   "style": "europe",
+   "landmark": null
+  },
+  {
+   "name": "Oscarberg",
+   "kind": "hill",
+   "r": 3700.0,
+   "f": -1000.0,
+   "note": "The Zulu name is Shiyane."
+  },
+  {
+   "name": "North wall",
+   "kind": "trench",
+   "height": 6,
+   "line": [
+    [
+     -330.0,
+     75.0
+    ],
+    [
+     -100.0,
+     85.0
+    ],
+    [
+     120.0,
+     70.0
+    ],
+    [
+     330.0,
+     60.0
+    ]
+   ],
+   "r": -330.0,
+   "f": 75.0,
+   "note": "Bags of maize, shoulder high."
+  },
+  {
+   "name": "South wall",
+   "kind": "trench",
+   "height": 6,
+   "line": [
+    [
+     -330.0,
+     75.0
+    ],
+    [
+     -335.0,
+     -50.0
+    ],
+    [
+     -180.0,
+     -65.0
+    ]
+   ],
+   "r": -330.0,
+   "f": 75.0,
+   "note": "Bags of maize and two wagons."
+  },
+  {
+   "name": "South wall by the store",
+   "kind": "trench",
+   "height": 6,
+   "line": [
+    [
+     -160.0,
+     -65.0
+    ],
+    [
+     100.0,
+     -70.0
+    ]
+   ],
+   "r": -160.0,
+   "f": -65.0,
+   "note": ""
+  },
+  {
+   "name": "Biscuit boxes",
+   "kind": "trench",
+   "height": 5,
+   "line": [
+    [
+     60.0,
+     75.0
+    ],
+    [
+     60.0,
+     -65.0
+    ]
+   ],
+   "r": 60.0,
+   "f": 75.0,
+   "note": "The second line, built in a hurry."
+  },
+  {
+   "name": "Cattle kraal",
+   "kind": "wall",
+   "height": 7,
+   "line": [
+    [
+     330.0,
+     60.0
+    ],
+    [
+     440.0,
+     50.0
+    ],
+    [
+     450.0,
+     -50.0
+    ],
+    [
+     330.0,
+     -60.0
+    ],
+    [
+     330.0,
+     60.0
+    ]
+   ],
+   "r": 330.0,
+   "f": 60.0,
+   "note": "A stone pen."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "Who was there",
+   "The 154 to 156 defenders were British soldiers with some colonial troops and civilians. The Zulu regiments are known by name, but not how many men each one had."
+  ],
+  [
+   "disputed",
+   "Zulu losses",
+   "The British counted 351 dead at the station. Many more died of wounds or were killed when they were found. The replay counts 351 dead and 500 wounded together."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Rorke's Drift, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Rorke's_Drift"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Buffalo River",
+  "note": "The border between British Natal and the Zulu kingdom. Its old course is approximate.",
+  "width": 220,
+  "line": [
+   [
+    1915,
+    5336
+   ],
+   [
+    2142,
+    5088
+   ],
+   [
+    2320,
+    4876
+   ],
+   [
+    2502,
+    4668
+   ],
+   [
+    2686,
+    4463
+   ],
+   [
+    2862,
+    4249
+   ],
+   [
+    3015,
+    4030
+   ],
+   [
+    3281,
+    3847
+   ],
+   [
+    3557,
+    3686
+   ],
+   [
+    3845,
+    3546
+   ],
+   [
+    4136,
+    3415
+   ],
+   [
+    4418,
+    3264
+   ],
+   [
+    4698,
+    3111
+   ],
+   [
+    4991,
+    2976
+   ],
+   [
+    5310,
+    2909
+   ],
+   [
+    5644,
+    2881
+   ],
+   [
+    5961,
+    2808
+   ],
+   [
+    6265,
+    2700
+   ],
+   [
+    6563,
+    2578
+   ],
+   [
+    6867,
+    2472
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "09:00",
+   "light": "dusk",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The hospital burned as night fell."
+  },
+  {
+   "at": "11:00",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The attacks went on in the dark."
+  },
+  {
+   "at": "14:00",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 1
+}

@@ -119,8 +119,8 @@
    ],
    [
     "Losses",
-    "22 to 37 killed",
-    "About 70 killed"
+    "22 to 35 killed",
+    "62 to 75 killed"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 3,000 and 700."
@@ -2071,5 +2071,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 3
 }

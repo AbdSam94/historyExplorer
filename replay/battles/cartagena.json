@@ -1,0 +1,2411 @@
+{
+ "id": "cartagena",
+ "title": "Cartagena de Indias, 1741",
+ "summary": "A British fleet of about 124 ships broke into the harbour but failed before the last fort. Then fever killed the army.",
+ "date": "13 March to 20 May 1741",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Cartagena, Colombia",
+  "text": "A walled port on the Caribbean, behind a large bay with one narrow entrance.",
+  "note": "The city walls and several forts still stand. The coast is the modern one.",
+  "at": [
+   10.365,
+   -75.54
+  ],
+  "label": "Cartagena de Indias",
+  "views": [
+   [
+    "Region",
+    10.365,
+    -75.54,
+    2.4
+   ],
+   [
+    "Battlefield",
+    10.365,
+    -75.54,
+    22.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/cartagena-region.jpg",
+    "x": 0.280426025390625,
+    "y": 0.463958740234375,
+    "w": 0.019439697265625,
+    "h": 0.01409912109375
+   },
+   {
+    "file": "maps/cartagena-field.jpg",
+    "x": 0.2896451950073242,
+    "y": 0.47066307067871094,
+    "w": 0.0010423660278320312,
+    "h": 0.0007715225219726562
+   }
+  ],
+  "places": [
+   [
+    "Bogotá",
+    4.711,
+    -74.072,
+    "city",
+    1,
+    "Capital of New Granada"
+   ],
+   [
+    "Kingston",
+    17.971,
+    -76.793,
+    "city",
+    1,
+    "The British base in Jamaica"
+   ],
+   [
+    "Portobelo",
+    9.554,
+    -79.655,
+    "city",
+    1,
+    "Vernon had taken it in 1739 with six ships"
+   ]
+  ]
+ },
+ "terrain": "battles/cartagena-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 0.0
+ },
+ "figure": {
+  "men": 5,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Spain",
+   "short": "Spain",
+   "color": "#d9a51c",
+   "leaders": [
+    [
+     "Blas de Lezo",
+     "",
+     ""
+    ],
+    [
+     "Sebastián de Eslava",
+     "",
+     ""
+    ],
+    [
+     "Carlos Desnaux",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Britain and its colonies",
+   "short": "Britain and its colonies",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Edward Vernon",
+     "",
+     ""
+    ],
+    [
+     "Thomas Wentworth",
+     "",
+     ""
+    ],
+    [
+     "John Grant",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "3,000 to 6,000 with 6 ships of the line",
+    "27,400 to 30,000 with 29 ships of the line"
+   ],
+   [
+    "Losses",
+    "About 800 killed, 1,200 wounded",
+    "9,500 to 11,500 dead, most of them from disease"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 4,006 and 11,549. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8d7b50",
+  "scrub": "#4f6f3d",
+  "rock": "#a39a80",
+  "damp": "#6f9148",
+  "grass": "#6f9148",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 1,
+   "groves": 160,
+   "open": 3017,
+   "hills": 29
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "08:50",
+   "play": 40,
+   "title": "The greatest fleet",
+   "text": "Britain and Spain are at war over trade. In March 1741 Admiral Vernon comes to Cartagena with 29 ships of the line, dozens of smaller ships and some 27,000 sailors and soldiers. In the city are perhaps 4,000 to 6,000 fighters. Blas de Lezo leads their ships. In earlier wars he lost a leg, an eye and the use of an arm.",
+   "sure": [
+    [
+     "attested",
+     "The size of the fleet, the garrison and the wounds of Lezo."
+    ]
+   ],
+   "camera": {
+    "r": -2500,
+    "f": 900,
+    "dist": 1500,
+    "turn": -120,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:50",
+   "end": "11:00",
+   "play": 55,
+   "title": "The narrow entrance",
+   "text": "Only one channel leads into the bay. The British land beside Fort San Luis, drag up heavy guns and break its wall. On 5 April they storm it. Lezo sinks his own ships to block the way.",
+   "sure": [
+    [
+     "attested",
+     "The landing, the breach and the sunken ships."
+    ]
+   ],
+   "camera": {
+    "r": -1900,
+    "f": -1900,
+    "dist": 1300,
+    "turn": -60,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:50",
+   "play": 55,
+   "title": "Victory, almost",
+   "text": "The fleet sails into the great bay. The Spanish give up the outer forts and gather in the city and on the hill of San Lázaro. Vernon is so sure of winning that he sends a ship home with the good news.",
+   "sure": [
+    [
+     "attested",
+     "The empty forts and the message of victory. In London medals were sold."
+    ]
+   ],
+   "camera": {
+    "r": 100,
+    "f": 1700,
+    "dist": 2300,
+    "turn": -30,
+    "tilt": 28
+   }
+  },
+  {
+   "start": "12:50",
+   "end": "14:30",
+   "play": 26,
+   "title": "20 April, before dawn",
+   "text": "The British attack San Lázaro at four in the morning, without having shot a hole in its walls. The ladders are ten feet too short. When the sun comes up, hundreds of men stand below the wall under fire. When Spanish soldiers march out of the city to cut them off from their ships, they run.",
+   "sure": [
+    [
+     "attested",
+     "The hour, the missing breach, the short ladders and the column from the city."
+    ]
+   ],
+   "camera": {
+    "r": 120,
+    "f": 2350,
+    "dist": 800,
+    "turn": -50,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:40",
+   "play": 26,
+   "title": "Yellow fever",
+   "text": "The admiral and the general blame each other. In the wet heat yellow fever goes through the camps and ships. In a few days half of the soldiers on land cannot stand up any more.",
+   "sure": [
+    [
+     "attested",
+     "The quarrel and the fall from 6,500 fit men to 3,200."
+    ]
+   ],
+   "camera": {
+    "r": 550,
+    "f": 1750,
+    "dist": 1300,
+    "turn": 30,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "16:40",
+   "end": "18:20",
+   "play": 55,
+   "title": "20 May: the fleet leaves",
+   "text": "After 67 days the British sail away. Some 18,000 of them are dead or too sick to serve. Of 3,600 men from the American colonies only 300 come home. Lezo dies less than four months later. Spain keeps its empire in America for 80 more years.",
+   "sure": [
+    [
+     "attested",
+     "The 67 days, the losses and the death of Lezo."
+    ],
+    [
+     "approximate",
+     "80 years."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": 1600,
+    "dist": 3000,
+    "turn": -20,
+    "tilt": 30
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "s_c",
+   "side": "a",
+   "kind": "foot",
+   "label": "Garrison of the city",
+   "men": 1300,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "Under the viceroy Sebastián de Eslava.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "spanish-1700",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -450.0,
+     2560.0,
+     170.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -450.0,
+     2560.0,
+     170.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -450.0,
+     2560.0,
+     170.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     -450.0,
+     2560.0,
+     170.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     -450.0,
+     2560.0,
+     170.0,
+     700.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     -200.0,
+     2540.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     -200.0,
+     2540.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:40",
+     -200.0,
+     2540.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:20",
+     -200.0,
+     2540.0,
+     120.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_l",
+   "side": "a",
+   "kind": "foot",
+   "label": "San Lázaro, Colonel Desnaux",
+   "men": 900,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "Carlos Desnaux was an engineer. He had defended San Luis too.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "spanish-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:06",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     30.0,
+     2480.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     30.0,
+     2480.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     30.0,
+     2480.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     30.0,
+     2480.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     30.0,
+     2480.0,
+     180.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     90.0,
+     2430.0,
+     150.0,
+     250.0,
+     70.0,
+     0,
+     0,
+     0.2888,
+     0.25
+    ],
+    [
+     "14:30",
+     90.0,
+     2430.0,
+     150.0,
+     250.0,
+     70.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "16:40",
+     90.0,
+     2430.0,
+     150.0,
+     250.0,
+     70.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:20",
+     90.0,
+     2430.0,
+     150.0,
+     250.0,
+     70.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_s",
+   "side": "a",
+   "kind": "foot",
+   "label": "Garrison of San Luis",
+   "men": 500,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "spanish-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:56",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1850.0,
+     -1990.0,
+     200.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -1850.0,
+     -1990.0,
+     200.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -1850.0,
+     -1990.0,
+     200.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "11:05",
+     -1850.0,
+     -1990.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.85
+    ],
+    [
+     "12:50",
+     -300.0,
+     2300.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.85
+    ],
+    [
+     "14:30",
+     -300.0,
+     2300.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "16:40",
+     -300.0,
+     2300.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:20",
+     -300.0,
+     2300.0,
+     0.0,
+     150.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_i",
+   "side": "a",
+   "kind": "foot",
+   "label": "Archers",
+   "men": 600,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "Six hundred Indians from the country around.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "native-bow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:06",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     250.0,
+     2750.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     250.0,
+     2750.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     250.0,
+     2750.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     250.0,
+     2750.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     250.0,
+     2750.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     260.0,
+     2550.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.492,
+     0.25
+    ],
+    [
+     "14:30",
+     260.0,
+     2550.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "16:40",
+     260.0,
+     2550.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:20",
+     260.0,
+     2550.0,
+     150.0,
+     300.0,
+     80.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "s_n",
+   "side": "a",
+   "kind": "ship",
+   "label": "Lezo's ships",
+   "men": 6,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "Six ships against twenty-nine.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "sail",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:56",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "12:50",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "14:30",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "16:40",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "18:20",
+     -1300.0,
+     -2150.0,
+     250.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "until": "12:50"
+  },
+  {
+   "id": "s_m",
+   "side": "a",
+   "kind": "foot",
+   "label": "Citizens and sailors",
+   "men": 700,
+   "led": "Blas de Lezo, Sebastián de Eslava, Carlos Desnaux",
+   "about": "Free Black men served here too.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "militia",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:40",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:20",
+     -350.0,
+     2750.0,
+     60.0,
+     400.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_f",
+   "side": "b",
+   "kind": "ship",
+   "label": "Ships of the line under Vernon",
+   "men": 29,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "The transports and small ships are not drawn.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "frigate",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:28",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2700.0,
+     1900.0,
+     90.0,
+     2200.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:06",
+     -2700.0,
+     1900.0,
+     90.0,
+     2200.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:28",
+     -2600.0,
+     500.0,
+     110.0,
+     2000.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -2600.0,
+     500.0,
+     110.0,
+     2000.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:56",
+     -2600.0,
+     500.0,
+     110.0,
+     2000.0,
+     250.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     -2300.0,
+     -2150.0,
+     60.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.9604,
+     0.25
+    ],
+    [
+     "11:00",
+     -2300.0,
+     -2150.0,
+     60.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.8679,
+     0.25
+    ],
+    [
+     "11:11",
+     -2300.0,
+     -2150.0,
+     60.0,
+     1300.0,
+     250.0,
+     0,
+     0,
+     0.8679,
+     0.25
+    ],
+    [
+     "12:44",
+     -500.0,
+     600.0,
+     20.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "12:50",
+     -500.0,
+     600.0,
+     20.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "14:30",
+     -500.0,
+     600.0,
+     20.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "16:40",
+     -500.0,
+     600.0,
+     20.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "16:50",
+     -500.0,
+     600.0,
+     20.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "17:14",
+     -500.0,
+     600.0,
+     250.0,
+     900.0,
+     900.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "18:20",
+     -2900.0,
+     -3300.0,
+     250.0,
+     1500.0,
+     400.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "b_a",
+   "side": "b",
+   "kind": "foot",
+   "label": "The men who took San Luis",
+   "men": 2500,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "British soldiers. Afterwards the ships carried them across the bay.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "redcoat-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:28",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -2020.0,
+     -700.0,
+     190.0,
+     350.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -2020.0,
+     -700.0,
+     190.0,
+     350.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:56",
+     -2020.0,
+     -700.0,
+     190.0,
+     350.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9723,
+     0.25
+    ],
+    [
+     "11:00",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9075,
+     0.25
+    ],
+    [
+     "12:50",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9075,
+     0.05
+    ],
+    [
+     "14:30",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9075,
+     0.05
+    ],
+    [
+     "16:40",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9075,
+     0.05
+    ],
+    [
+     "18:20",
+     -2050.0,
+     -1480.0,
+     180.0,
+     380.0,
+     130.0,
+     0,
+     0,
+     0.9075,
+     0.05
+    ]
+   ],
+   "from": "08:50",
+   "until": "11:00"
+  },
+  {
+   "id": "b_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "British regiments",
+   "men": 2000,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "Under Thomas Wentworth, who had never commanded a battle. They came ashore at a place called Texar de Gracias.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "redcoat-1700",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     550.0,
+     1150.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     550.0,
+     1150.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     550.0,
+     1150.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     550.0,
+     1150.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:28",
+     600.0,
+     1750.0,
+     -10.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     600.0,
+     1750.0,
+     -10.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:55",
+     600.0,
+     1750.0,
+     -10.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:10",
+     450.0,
+     1950.0,
+     -20.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.9802,
+     0.05
+    ],
+    [
+     "14:30",
+     450.0,
+     1950.0,
+     -20.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.8679,
+     0.05
+    ],
+    [
+     "16:40",
+     450.0,
+     1950.0,
+     -20.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.2733,
+     0.05
+    ],
+    [
+     "16:45",
+     450.0,
+     1950.0,
+     -20.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.2733,
+     0.05
+    ],
+    [
+     "17:18",
+     450.0,
+     1950.0,
+     180.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.2733,
+     0.85
+    ],
+    [
+     "18:00",
+     480.0,
+     1150.0,
+     180.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.2634,
+     0.85
+    ],
+    [
+     "18:20",
+     480.0,
+     1150.0,
+     180.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.2072,
+     0.85
+    ]
+   ],
+   "from": "11:00"
+  },
+  {
+   "id": "b_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Grenadiers and Grant's column",
+   "men": 1500,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "Chosen men for the attack on San Lázaro.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "redcoat-1700",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:28",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     450.0,
+     1100.0,
+     0.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     450.0,
+     1100.0,
+     0.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     450.0,
+     1100.0,
+     0.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     450.0,
+     1100.0,
+     0.0,
+     250.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:28",
+     350.0,
+     1900.0,
+     -20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     350.0,
+     1900.0,
+     -20.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     170.0,
+     2330.0,
+     -30.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.8216,
+     0.25
+    ],
+    [
+     "14:30",
+     170.0,
+     2330.0,
+     -30.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.4054,
+     0.25
+    ],
+    [
+     "14:36",
+     170.0,
+     2330.0,
+     -30.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.4054,
+     0.25
+    ],
+    [
+     "15:15",
+     170.0,
+     2330.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.4054,
+     0.85
+    ],
+    [
+     "16:14",
+     450.0,
+     1800.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.3559,
+     0.85
+    ],
+    [
+     "16:40",
+     450.0,
+     1800.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.0751,
+     0.85
+    ],
+    [
+     "16:45",
+     450.0,
+     1800.0,
+     150.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.0751,
+     0.85
+    ],
+    [
+     "18:00",
+     450.0,
+     1150.0,
+     180.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.0711,
+     0.85
+    ],
+    [
+     "18:20",
+     450.0,
+     1150.0,
+     180.0,
+     250.0,
+     120.0,
+     0,
+     0,
+     0.0486,
+     0.85
+    ]
+   ],
+   "from": "11:00"
+  },
+  {
+   "id": "b_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men from the American colonies",
+   "men": 3000,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "One of them was Lawrence Washington, a half-brother of George. He later named his house Mount Vernon.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "colonial-1741",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:37",
+     "14:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     750.0,
+     1000.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     750.0,
+     1000.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     750.0,
+     1000.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     750.0,
+     1000.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:28",
+     800.0,
+     1550.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     800.0,
+     1550.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:40",
+     380.0,
+     2150.0,
+     -25.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.9207,
+     0.25
+    ],
+    [
+     "14:30",
+     380.0,
+     2150.0,
+     -25.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.7357,
+     0.25
+    ],
+    [
+     "14:36",
+     380.0,
+     2150.0,
+     -25.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.7357,
+     0.25
+    ],
+    [
+     "15:15",
+     380.0,
+     2150.0,
+     150.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.7357,
+     0.85
+    ],
+    [
+     "16:14",
+     800.0,
+     1600.0,
+     150.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.6366,
+     0.85
+    ],
+    [
+     "16:40",
+     800.0,
+     1600.0,
+     150.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.0751,
+     0.85
+    ],
+    [
+     "16:45",
+     800.0,
+     1600.0,
+     150.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.0751,
+     0.85
+    ],
+    [
+     "18:00",
+     700.0,
+     1050.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.0394,
+     0.85
+    ],
+    [
+     "18:20",
+     700.0,
+     1050.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.02,
+     0.85
+    ]
+   ],
+   "from": "11:00"
+  },
+  {
+   "id": "b_j",
+   "side": "b",
+   "kind": "foot",
+   "label": "Workers and gunners",
+   "men": 2500,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "Enslaved Black men from Jamaica carried guns and dug trenches.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "redcoat-1700",
+     0.3
+    ],
+    [
+     "militia",
+     0.7
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     950.0,
+     900.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     950.0,
+     900.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     950.0,
+     900.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     950.0,
+     900.0,
+     0.0,
+     350.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:28",
+     950.0,
+     1300.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:50",
+     950.0,
+     1300.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     950.0,
+     1300.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.8018,
+     0.05
+    ],
+    [
+     "16:40",
+     950.0,
+     1300.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.2072,
+     0.05
+    ],
+    [
+     "16:45",
+     950.0,
+     1300.0,
+     -10.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.2072,
+     0.05
+    ],
+    [
+     "17:22",
+     950.0,
+     1300.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.2072,
+     0.85
+    ],
+    [
+     "18:00",
+     900.0,
+     950.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.1874,
+     0.85
+    ],
+    [
+     "18:20",
+     900.0,
+     950.0,
+     180.0,
+     400.0,
+     120.0,
+     0,
+     0,
+     0.0751,
+     0.85
+    ]
+   ],
+   "from": "11:00"
+  },
+  {
+   "id": "b_b",
+   "side": "b",
+   "kind": "gun",
+   "label": "Siege guns",
+   "men": 20,
+   "led": "Edward Vernon, Thomas Wentworth, John Grant",
+   "about": "Twenty heavy guns against San Luis. They never reached San Lázaro.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "cannon",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:28",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -1500.0,
+     -1200.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:50",
+     -1500.0,
+     -1200.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:56",
+     -1500.0,
+     -1200.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:34",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "12:50",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:30",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:40",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:20",
+     -2000.0,
+     -1660.0,
+     190.0,
+     300.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "from": "08:50",
+   "until": "14:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Cartagena",
+   "kind": "city",
+   "r": -480.0,
+   "f": 2650.0,
+   "note": "The richest port of Spanish South America.",
+   "landmark": "church"
+  },
+  {
+   "name": "San Lázaro",
+   "kind": "fort",
+   "r": 48.0,
+   "f": 2556.0,
+   "note": "Also called San Felipe de Barajas. A steep fort on a hill.",
+   "size": 170
+  },
+  {
+   "name": "San Luis",
+   "kind": "fort",
+   "r": -1850.0,
+   "f": -1960.0,
+   "note": "The fort that guarded the entrance, with 300 men and 49 guns.",
+   "size": 150
+  },
+  {
+   "name": "San José",
+   "kind": "fort",
+   "r": -1640.0,
+   "f": -2170.0,
+   "note": "",
+   "size": 90
+  },
+  {
+   "name": "La Popa",
+   "kind": "hill",
+   "r": 657.0,
+   "f": 2423.0,
+   "note": "The hill with a monastery."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "Who is counted",
+   "The numbers beside the map count everyone in the fleet. The replay shows the soldiers who landed, about 11,500, and the 29 largest ships. The sailors who fell sick are not in it."
+  ],
+  [
+   "disputed",
+   "British losses",
+   "18,000 dead or unfit is the number for the whole expedition. Most died of disease, not in battle."
+  ],
+  [
+   "disputed",
+   "A famous letter",
+   "An exchange of proud letters between Vernon and Lezo is often quoted. There is no proof that it is real."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2.5 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Cartagena de Indias, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Cartagena_de_Indias"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather at the end of the dry season is assumed."
+  },
+  {
+   "at": "12:50",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The attack began at four in the morning."
+  },
+  {
+   "at": "13:45",
+   "light": "dawn"
+  },
+  {
+   "at": "14:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "The rainy season was beginning. Clouds and wet ground are assumed."
+  },
+  {
+   "at": "16:40",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Rain is assumed."
+  }
+ ],
+ "month": 3
+}

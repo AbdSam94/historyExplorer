@@ -1,0 +1,51 @@
+at 21.355 -157.960
+bearing 180
+scale 2
+exag 1
+lake 0.6
+cover tropical
+dead 29 210
+count a aircraft
+count b ships and aircraft
+lossword lost
+level detailed
+where Pearl Harbor, Oahu, Hawaii :: A shallow harbour with Ford Island in the middle and airfields all round. :: The coast is modern. The Arizona still lies where it sank.
+city Honolulu 21.307 -157.858 The capital of Hawaii
+place town 52 -445 Ford Island :: An airfield in the middle of the harbour.
+place water -430 -340 Battleship Row :: Seven battleships lay here, most of them in pairs.
+place town -518 1111 Hickam Field :: Base of the bombers.
+place town;landmark=works -296 700 Navy yard :: Docks and workshops.
+place hill -1037 -278 Fuel tanks :: They were never hit.
+flood 518,3056 -518,3056 -207,2056 0,833 0,167 726,167 622,833 415,2056
+flood 726,389 0,389 -518,222 -881,-56 -1089,-611 -1244,-1389 -778,-1778 104,-1778 518,-1167 933,-500
+flood 726,167 933,-500 1244,-1167 2074,-1667 2488,-1111 1814,-278 1296,389
+island 311,-56 -104,-222 -467,-639 -311,-861 467,-417
+side a #b8322c
+side b #1668a8
+phase 25 07:35 Sunday morning :: On 7 December 1941 six Japanese aircraft carriers lie 370 km north of Hawaii. They have crossed the ocean in secret. A radar station sees a cloud of aircraft. The officer on duty thinks they are American and says not to worry. :: attested=The radar report and the mistake. ; approximate=The distance of the carriers.
+phase 15 Tora, tora, tora :: From 7:48 on, 183 aircraft arrive. Torpedo bombers fly low over the water towards Battleship Row, while others hit the airfields. No war has been declared. :: attested=The first wave and its targets.
+phase 25 The Arizona :: At about eight minutes past eight a bomb goes deep into the battleship Arizona and sets off her ammunition. 1,177 men die on her. The Oklahoma rolls over with hundreds inside. :: attested=The losses of the two ships. ; approximate=The minute of the explosion.
+phase 40 The second wave :: Nearly an hour later 170 more aircraft come. The battleship Nevada tries to reach the open sea, under fire, and runs herself aground so that she will not block the channel. :: attested=The second wave and the Nevada.
+phase 40 What was not there :: Admiral Nagumo does not send a third wave. The docks and the fuel are untouched, and the three American aircraft carriers were at sea. Six of the eight battleships will fight again. :: attested=The missing carriers, the tanks and the repaired ships. ; disputed=Whether his officers begged him for a third attack.
+phase 30 A world war :: 2,403 Americans are dead. The next day the United States is at war with Japan, and three days later with Germany and Italy too. In February 120,000 people of Japanese descent on the west coast begin to be locked up. :: attested=The dead, the declarations of war and the camps of 1942.
+unit j_t a plane 40 plane-pale -600,-5200,5,500,300 Torpedo bombers :: Their torpedoes had wooden fins, made for shallow water.
+-1500,-2600,0 | !-900,-500,85 *0.9 @0-0.5 | ~!300,-2500,-10 *0.87 | - | - | -
+unit j_l a plane 49 plane-pale -300,-5500,0,600,300 High-level bombers :: Led by Mitsuo Fuchida.
+-300,-3000 | -400,-1700 | !-450,500 | ~-1800,-4000,-160 | - | -
+unit j_d a plane 51 plane 900,-5300,0,600,300 Dive bombers :: They went for the airfields.
+800,-2800 | !100,-450 @0-0.6 | !-500,1000 | ~1500,-4000,170 *0.95 | - | -
+unit j_z a plane 43 plane-pale 200,-4700,0,700,200 Zero fighters :: 
+200,-2300 | !500,500 @0-0.6 | !-600,900,-60 | ~1800,-4300,170 *0.8 | - | -
+unit j_2 a plane 170 plane-pale 800,-5400,0,1100,600 Second wave :: Led by Shigekazu Shimazaki.
+- | - | 800,-3500 | !-200,100 *0.9 @0-0.6 | ~!-700,-1500,-150 *0.88 | ~-900,-5300,-170
+unit u_b b ship 6 battleship -240,-150,43,110,620 Battleship Row :: Arizona, Oklahoma, West Virginia, California, Maryland and Tennessee. The Pennsylvania was in dry dock.
+. | !*0.8 | !*0.35 | . | . | .
+unit u_n b ship 1 battleship -690,-520,43,40,60 Nevada :: The only battleship that got under way.
+. | !. | . | !120,480,15 *0.9 @0.1-0.9 | . | .
+unit u_c b ship 60 steam -350,-900,0,1100,500 Cruisers, destroyers and others :: Ninety or more ships were in the harbour.
+. | . | !*0.95 | !*0.93 | . | .
+unit u_a b plane 200 plane-blue -500,1500,180,700,300 Aircraft on the ground :: They stood close together, to protect them against sabotage.
+. | !*0.7 | !*0.4 | !*0.2 | . | .
+unit u_f b gun 30 field-gun -300,900,180,1600,60 Anti-aircraft guns :: 
+. | . | !. | !. | . | .
+doubt disputed Did Washington know? :: American experts had read Japanese diplomatic messages and expected war, but nothing that named Pearl Harbor has ever been found. Nearly all historians reject the idea of a plot.

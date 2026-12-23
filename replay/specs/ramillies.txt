@@ -9,7 +9,7 @@ where Ramillies, Belgium :: Open farmland, some of the best in Europe, with vill
 city Brussels 50.847 4.352 Fell to the Allies a few days later
 city Leuven 50.879 4.701 Villeroi had marched from here
 river 45 3300,-900 1900,-520 900,-230 400,-60 Petite Gheete :: A small, wet stream in front of the French left.
-place town 0 60 Ramillies :: The village in the middle.
+place town 60 240 Ramillies :: The village in the middle.
 place town 900 60 Offus :: 
 place town 1950 -480 Autre-Église :: The northern end of the French line.
 place town -1520 -780 Taviers :: The southern end, beside the Mehaigne.

@@ -16,7 +16,7 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   const fx = pill('Battle sounds', async () => { soundsOn = !soundsOn; fx.setAttribute('aria-pressed', soundsOn); if (soundsOn) await openMixer(); });
   fx.setAttribute('aria-pressed', true);
   say.hidden = true;
-  fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null).then(v => { if (v?.at?.length === B.phases.length) { lines = v.at; say.hidden = false; say.title = v.voice || ''; } }).catch(() => {});
+  (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { if (v?.at?.length === B.phases.length) { lines = v.at; say.hidden = false; say.title = v.voice || ''; } }).catch(() => {});
 
   // ---------- narration ----------
   const voice = new Audio(); let ready = null, over = false;            // over: the current line has been said
@@ -53,24 +53,26 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   }
   // What each unit does between two points of its track: how fast it moves and whether it is losing men.
   const HEAD = { gun: 25, ship: 150, tank: 20, plane: 20 };              // people per machine, so fleets and foot can be compared
+  const year = /BC/.test(B.date) ? 0 : +(/(\d{3,4})\D*$/.exec(B.date)?.[1] ?? 0); // ships carried cannon from about 1500
   const armies = B.units.map(u => {
     const looks = (Array.isArray(u.look?.[0]) ? u.look.map(l => l[0]) : [u.look?.[0] ?? '']).join(' '), is = re => re.test(looks), foot = u.kind === 'foot' || u.kind === 'light';
     return {
-      kind: u.kind, foot, horse: ['horse', 'elephant', 'chariot'].includes(u.kind), men: u.men * (HEAD[u.kind] || 1),
-      oared: u.kind === 'ship' && is(/galley|trireme|quinquereme|ram-ship/), arm: u.kind === 'gun' && is(/catapult|trebuchet/), mg: is(/machine-gun|soviet/),
+      kind: u.kind, foot, horse: ['horse', 'elephant', 'chariot', 'cattle'].includes(u.kind), men: u.men * (is(/canoe/) ? 6 : HEAD[u.kind] || 1),
+      oared: u.kind === 'ship' && is(/galley|trireme|quinquereme|ram-ship|junk|canoe|brigantine/), arm: u.kind === 'gun' && is(/catapult|trebuchet/), ram: u.kind === 'gun' && is(/siege-tower/), // towers and battering rams
+      mg: is(/machine-gun|soviet|anzac|desert-|viet-minh|-19\d\d/),
       powder: foot && looks.split(' ').some(l => window.Figures?.smoke?.[l] > 0),
-      big: u.kind === 'tank' || u.kind === 'plane' || (u.kind === 'gun' ? is(/field-gun|siege-gun|bombard|cannon|howitzer/) : u.kind === 'ship' && is(/sail|frigate|steam|ironclad|battleship|carrier|carrack/)),
+      big: u.kind === 'tank' || u.kind === 'plane' || (u.kind === 'gun' ? is(/field-gun|siege-gun|bombard|cannon|howitzer|camel|zamburak/) : u.kind === 'ship' && is(year < 1500 ? /steam/ : /sail|frigate|steam|ironclad|battleship|carrier|carrack|brigantine|galley|junk/)),
       fight: (u.fight || []).map(([a, b]) => [mins(a), mins(b)]), track: u.track.map(k => [mins(k[0]), ...k.slice(1)])
     };
   });
   const any = f => armies.some(f), afloat = any(u => u.kind === 'ship');
   const loops = Object.entries({
     wind: true, march: any(u => u.foot), hooves: any(u => u.horse), clash: any(u => u.foot && !u.powder || u.horse), crowd: true, musket: any(u => u.powder), cannon: any(u => u.big),
-    sea: afloat, oars: any(u => u.oared), timber: any(u => u.oared), catapult: any(u => u.arm), engine: any(u => u.kind === 'tank'), plane: any(u => u.kind === 'plane'), mg: any(u => u.mg)
+    sea: afloat, oars: any(u => u.oared), timber: any(u => u.oared || u.ram), catapult: any(u => u.arm), engine: any(u => u.kind === 'tank'), plane: any(u => u.kind === 'plane'), mg: any(u => u.mg)
   }).filter(l => l[1]).map(l => l[0]);
   const all = armies.reduce((n, u) => n + u.men, 0), riders = armies.reduce((n, u) => n + (u.horse ? u.men : 0), 0) || 1;
   function mixAt(t) {
-    let foot = 0, horse = 0, blade = 0, shots = 0, hulls = 0; const on = { big: 0, arm: 0, mg: 0, oars: 0, tank: 0, plane: 0 };
+    let foot = 0, horse = 0, blade = 0, shots = 0, hulls = 0; const on = { big: 0, arm: 0, ram: 0, mg: 0, oars: 0, tank: 0, plane: 0 };
     for (const u of armies) {
       const k = u.track.findIndex((q, i) => i && q[0] >= t); if (k < 1) continue;
       const a = u.track[k - 1], b = u.track[k], men = u.men * a[8], moved = Math.hypot(b[1] - a[1], b[2] - a[2]) / Math.max(1, b[0] - a[0]) > 1;
@@ -78,13 +80,13 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
       if (moved) { if (u.horse) horse += men; else if (u.foot) foot += men; else if (u.oared) on.oars = 1; }
       if (u.kind === 'tank') on.tank = moved ? 1 : 0.5; if (u.kind === 'plane') on.plane = 1;
       if (!(u.fight.length ? u.fight.some(([p, q]) => t >= p && t <= q) : a[8] - b[8] > 0.004)) continue;
-      if (u.big) on.big = 1; if (u.arm) on.arm = 1; if (u.mg) on.mg = 1;
+      if (u.big) on.big = 1; if (u.arm) on.arm = 1; if (u.ram) on.ram = 1; if (u.mg) on.mg = 1;
       if (u.powder) shots += men; else if (u.oared) hulls += men; else if (u.foot || u.horse) blade += men;
     }
     const loud = n => Math.sqrt(clamp(n / all / 0.6, 0, 1)), f = loud(blade + shots + hulls), blades = loud(blade + hulls);
     return {
       wind: 0.35 - 0.2 * f, march: 0.55 * Math.sqrt(foot / all), hooves: 0.8 * Math.sqrt(horse / riders), clash: 0.6 * loud(blade + hulls * 0.3), crowd: 0.75 * blades + 0.35 * (f - blades), musket: 0.8 * loud(shots), cannon: 0.85 * on.big,
-      sea: 0.35, oars: 0.6 * on.oars, timber: 0.8 * loud(hulls), catapult: 0.6 * on.arm, engine: 0.6 * on.tank, plane: 0.6 * on.plane, mg: 0.7 * on.mg
+      sea: 0.35, oars: 0.6 * on.oars, timber: Math.max(0.8 * loud(hulls), 0.5 * on.ram), catapult: 0.6 * on.arm, engine: 0.6 * on.tank, plane: 0.6 * on.plane, mg: 0.7 * on.mg
     };
   }
 

@@ -1,0 +1,60 @@
+at -33.5170 -70.7720
+bearing 200
+scale 0.7
+exag 3
+cover fields
+level detailed
+lossword lost
+dead 1800 3800
+where The plain of Maipú, south-west of Santiago, Chile :: Low, bare hills on a dry plain, with the farm of Lo Espejo at the southern end. :: A temple built to thank for the victory stands near the place. The city covers the field today, and the lines are approximate.
+city Santiago -33.440 -70.650 The capital that both sides wanted
+city Valparaíso -33.047 -71.613 The port and the way out for the royalists
+city Mendoza -32.890 -68.845 From here San Martín had crossed the Andes
+place hill -100 -1300 Patriot ridge :: Long and low, only a few metres high.
+place hill 150 650 Royalist ridge :: Shaped like a triangle.
+place town;count=9;style=desert;landmark=church -441 2500 Lo Espejo :: The farm where the battle ended.
+side a #2f62ad
+side b #b8432a
+view 1 0,-200,3000,-35,26
+view 2 0,-300,2300,-40,24
+view 3 1300,-100,1300,-50,20
+view 4 -300,300,1500,-40,20
+view 5 0,1000,1900,-35,24
+view 6 -441,2200,1200,-40,22
+phase 45 10:45 The last army of the king :: On 5 April 1818 two armies of about 5,000 men face each other near Santiago. José de San Martín leads Argentines and Chileans. Mariano Osorio leads the soldiers of the Spanish king. The winner gets Chile. :: attested=The two armies, their size and their commanders.
+phase 30 Half an hour of noise :: At half past eleven San Martín's guns open fire, and the royalists answer. For half an hour nobody is hit. Then he sends his foot soldiers forward, Las Heras on the right and Alvarado on the left. :: attested=The hour, the useless shelling and the advance.
+phase 40 The grenadiers ride :: Royalist horsemen attack on the right. Zapiola's mounted grenadiers throw them back, chase them too far and are shot at from a hill. They come back with help and win the second time. :: attested=The two charges of the grenadiers.
+phase 50 The line bends :: Ordóñez attacks in the middle with the Burgos battalion, and the patriot line begins to give way. San Martín sends in his reserve. It splits the Burgos battalion and scatters the Arequipa battalion. On the left Ramón Freire's riders win too, but Colonel Bueras is killed. :: attested=The attack, the three battalions of the reserve and the death of Bueras.
+phase 60 Squares on the plain :: The royalists form squares and hold out against up to ten charges while they fall back. Osorio leaves the field. Ordóñez takes command and gathers his men at the farm of Lo Espejo. :: attested=The squares, the ten charges and Osorio's flight.
+phase 100 The farm of Lo Espejo :: The Coquimbo battalion runs straight at the farm and is shot to pieces. Then the guns do the work, and Ordóñez gives up. Some 1,500 royalists are dead and 2,289 are prisoners. Chile stays free, and San Martín looks towards Peru. :: attested=The failed attack, the surrender and the numbers.
+unit p_h a foot 1150 andes-line,chile-line 750,-1250,0,650,70 Las Heras :: Juan Gregorio de Las Heras led the right.
+. | 700,-500 @0.6-1 | !650,-50 *0.95 | !*0.88 | !500,1000 *0.86 | !300,1800,-25 *0.82
+unit p_a a foot 1150 andes-line:.4,chile-line -600,-1200,0,650,70 Alvarado :: Rudecindo Alvarado led the left.
+. | -550,-450 @0.6-1 | !-500,-20 *0.9 | !-480,-150 *0.75 | !-400,950 *0.72 | !-350,1950 *0.66
+unit p_r a foot 1100 andes-line,chile-line 50,-1750,0,600,70 Quintana's reserve :: Three battalions, among them the 7th of the Andes with many freed slaves.
+. | . | -50,-950 | !-250,180,0,650,70 *0.92 @0.1-0.6 | !50,1000 *0.9 | !-150,1800 *0.86
+unit p_c a foot 250 chile-line -950,-1500,0,150,50 Coquimbo battalion :: It attacked the farm alone and lost almost everybody.
+. | . | -900,-800 | . | -700,1400 | !-520,2150 *0.35 @0-0.4
+unit p_g a horse 650 andes-grenadier 1650,-1200,0,300,60 Mounted grenadiers :: José Matías Zapiola's riders. San Martín had founded the regiment.
+. | 1650,-900 | !1500,350 *0.9 | 1500,250 | !1000,1300,-30 *0.84 | 600,2300,-60
+unit p_f a horse 500 andes-grenadier -1500,-1200,0,250,60 Cazadores :: Ramón Freire's horsemen.
+. | -1500,-900 | -1500,-500 | !-1350,500 *0.88 | !-1000,1500,20 *0.83 | -1000,2500,60
+unit p_o a light 500 militia -200,-3900,0,400,90 O'Higgins's militia :: Bernardo O'Higgins was wounded from an earlier battle, but he came with the men he could find.
+- | - | - | . | -200,-1500 | -900,1700
+unit p_1 a gun 21 field-gun 100,-1100,0,1600,20 Patriot guns :: Under Blanco Encalada and Borgoño.
+. | !. | !. | !. | 100,-200 @0-0.9 | !-250,1350,0,700,20 @0-0.6
+unit r_p b foot 1100 royalist-1818 900,650,190,600,70 Primo de Rivera :: On the hill in the west.
+. | . | !*0.93 | !*0.85 | ~!350,1500 *0.7 | !-150,2350 *0.25 @0-0.3
+unit r_m b foot 1200 royalist-1818 150,600,180,600,70 Morla ::
+. | . | !130,450 *0.95 | !100,330 *0.8 | !100,1500,180,250,170 *0.55 | !-350,2450 *0.15 @0-0.3
+unit r_o b foot 1200 royalist-1818 -600,700,180,600,70 Ordóñez :: José Ordóñez, the best officer of the royalists. He took command at the end.
+. | . | !-550,400 *0.95 | !-450,100 *0.8 | !-450,1600,180,250,170 *0.6 | !-500,2550,180,250,100 *0.12 @0-0.3
+unit r_b b foot 700 royalist-1818 -150,1100,180,450,60 Burgos and Arequipa :: Battalions sent to help Ordóñez.
+. | . | -150,850 | !-200,150 *0.5 @0-0.45 | ~-300,1900 *0.35 | !-600,2350 *0.08 @0-0.4
+unit r_d b horse 450 royalist-rider 1650,750,185,260,60 Dragoons of the Frontier :: They watched the road to Valparaíso.
+. | 1650,600 | !1500,-250 *0.8 @0-0.4 | ~1600,1700,10 *0.7 | ~1600,3500 *0.6 | ~1900,5300 *0.5
+unit r_l b horse 350 royalist-rider -1500,750,175,220,60 Horsemen of the right wing :: Lancers and dragoons.
+. | . | . | !-1450,350 *0.65 | ~-1700,3000 *0.5 | ~-1900,5300 *0.4
+unit r_g b gun 12 field-gun 200,560,180,1300,20 Royalist guns ::
+. | !. | !. | !. | *0.4 | *0.05
+doubt approximate Losses :: One count gives the patriots 800 killed and 1,000 wounded, another 1,000 in all. The other side lost 1,500 dead and 2,289 prisoners. The replay adds them together.

@@ -3571,5 +3571,22 @@
     6860
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "05:00",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Morning haze on the hills is assumed."
+  },
+  {
+   "at": "08:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear September weather is assumed."
+  }
+ ],
+ "month": 9
 }

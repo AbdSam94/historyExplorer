@@ -1,0 +1,2273 @@
+{
+ "id": "antioch",
+ "title": "Siege of Antioch, 1098",
+ "summary": "The starving crusaders got in through a bribed guard, then beat a relief army outside.",
+ "date": "October 1097 to June 1098",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Antioch, today Antakya in southern Turkey",
+  "text": "A walled city between the River Orontes and a steep mountain.",
+  "note": "The walls are drawn roughly, from the parts that are known.",
+  "at": [
+   36.204,
+   36.162
+  ],
+  "label": "Siege of Antioch",
+  "views": [
+   [
+    "Region",
+    36.204,
+    36.162,
+    2.4
+   ],
+   [
+    "Battlefield",
+    36.204,
+    36.162,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/antioch-region.jpg",
+    "x": 0.5906982421875,
+    "y": 0.383209228515625,
+    "w": 0.019439697265625,
+    "h": 0.0172119140625
+   },
+   {
+    "file": "maps/antioch-field.jpg",
+    "x": 0.6000685691833496,
+    "y": 0.39170169830322266,
+    "w": 0.0007619857788085938,
+    "h": 0.0005645751953125
+   }
+  ],
+  "places": [
+   [
+    "Aleppo",
+    36.202,
+    37.134,
+    "city",
+    1,
+    "Home of Ridwan, who tried to help"
+   ],
+   [
+    "Mosul",
+    36.34,
+    43.13,
+    "city",
+    1,
+    "Home of Kerbogha"
+   ],
+   [
+    "Saint Symeon",
+    36.115,
+    35.93,
+    "city",
+    1,
+    "The port, where a few ships brought food"
+   ]
+  ]
+ },
+ "terrain": "battles/antioch-terrain.json",
+ "exaggeration": 1.2,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 315.0
+ },
+ "figure": {
+  "men": 22,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Crusaders",
+   "short": "Crusaders",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Bohemond of Taranto",
+     "",
+     ""
+    ],
+    [
+     "Raymond of Toulouse",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Seljuk garrison and relief army",
+   "short": "Seljuk garrison and relief army",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Yağısıyan",
+     "",
+     ""
+    ],
+    [
+     "Kerbogha",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 40,000 at the start",
+    "About 5,000 in the garrison, 35,000 or more in relief"
+   ],
+   [
+    "Losses",
+    "Heavy, much of it from hunger",
+    "Heavy"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 49,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#bfa266",
+  "scrub": "#83854f",
+  "rock": "#a39a80",
+  "damp": "#a3a05c",
+  "grass": "#a3a05c",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.6,
+   "oak": 0.3,
+   "bush": 0.7,
+   "groves": 40,
+   "open": 3500,
+   "hills": 383
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "07:00",
+   "end": "09:30",
+   "play": 19,
+   "title": "October 1097: walls too long",
+   "text": "About 40,000 people of the First Crusade reach Antioch. They camp before the northern gates, but the wall is too long to close every gate. Governor Yaghi-Siyan has about 5,000 men.",
+   "sure": [
+    [
+     "attested",
+     "The camps before the gates."
+    ],
+    [
+     "approximate",
+     "The numbers."
+    ]
+   ],
+   "camera": {
+    "r": 565,
+    "f": 162,
+    "dist": 1766,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "12:00",
+   "play": 38,
+   "title": "Winter: hunger",
+   "text": "The food runs out, and many people starve or leave. Two armies come to save the city, on 31 December and 9 February. Horsemen led by Bohemond help to beat them both.",
+   "sure": [
+    [
+     "attested",
+     "The famine and the two defeated relief armies."
+    ]
+   ],
+   "camera": {
+    "r": 3207,
+    "f": 27,
+    "dist": 705,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 55,
+   "title": "Night of 2 June 1098: a ladder",
+   "text": "Bohemond has a friend inside: Firouz, who guards a tower. Crusaders climb in at night and open the gates. They kill Muslims and Christians alike. Only the citadel holds out.",
+   "sure": [
+    [
+     "attested",
+     "Firouz, the climb at the Tower of the Two Sisters and the killing."
+    ]
+   ],
+   "camera": {
+    "r": -254,
+    "f": -847,
+    "dist": 600,
+    "turn": -155,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:00",
+   "play": 55,
+   "title": "5 June: locked in",
+   "text": "Now Kerbogha of Mosul arrives with a much larger army. The besiegers are besieged in a city without food. An attack on 7 June fails at the walls.",
+   "sure": [
+    [
+     "attested",
+     "Kerbogha's arrival and the failed attack."
+    ]
+   ],
+   "camera": {
+    "r": -312,
+    "f": -105,
+    "dist": 1090,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "play": 18,
+   "title": "The Holy Lance",
+   "text": "A poor man, Peter Bartholomew, says that a saint showed him where the lance lies that wounded Jesus. They dig and find a piece of iron. Many doubt it, but the army takes heart.",
+   "sure": [
+    [
+     "attested",
+     "The find and the doubts about it."
+    ]
+   ],
+   "camera": {
+    "r": 565,
+    "f": 162,
+    "dist": 1403,
+    "turn": -50,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "16:00",
+   "end": "18:00",
+   "play": 48,
+   "title": "28 June: out of the gate",
+   "text": "The crusaders march out, most of them on foot. Kerbogha lets them all come out. Then his emirs begin to leave him, and his army breaks. The citadel gives up. Bohemond keeps the city.",
+   "sure": [
+    [
+     "attested",
+     "The sortie, the desertion of the emirs and the surrender of the citadel."
+    ]
+   ],
+   "camera": {
+    "r": 165,
+    "f": 895,
+    "dist": 1047,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "c_b",
+   "side": "a",
+   "kind": "foot",
+   "label": "Bohemond's Normans",
+   "men": 5000,
+   "led": "Bohemond of Taranto, Raymond of Toulouse",
+   "about": "From southern Italy. They camped at Saint Paul's Gate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:16",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:31",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1291.0,
+     -191.0,
+     225.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     1291.0,
+     -191.0,
+     225.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     1291.0,
+     -191.0,
+     225.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.8223,
+     0.05
+    ],
+    [
+     "12:23",
+     1291.0,
+     -191.0,
+     45.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.8223,
+     0.25
+    ],
+    [
+     "13:21",
+     -254.0,
+     -847.0,
+     45.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.8164,
+     0.25
+    ],
+    [
+     "13:30",
+     -254.0,
+     -847.0,
+     45.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.8026,
+     0.25
+    ],
+    [
+     "13:34",
+     -254.0,
+     -847.0,
+     45.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.8026,
+     0.25
+    ],
+    [
+     "14:42",
+     288.0,
+     -813.0,
+     135.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.7789,
+     0.25
+    ],
+    [
+     "15:00",
+     288.0,
+     -813.0,
+     135.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.7236,
+     0.25
+    ],
+    [
+     "16:00",
+     288.0,
+     -813.0,
+     135.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.7039,
+     0.05
+    ],
+    [
+     "16:06",
+     288.0,
+     -813.0,
+     135.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.7039,
+     0.05
+    ],
+    [
+     "16:26",
+     288.0,
+     -813.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.7039,
+     0.25
+    ],
+    [
+     "17:36",
+     185.0,
+     863.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.692,
+     0.25
+    ],
+    [
+     "18:00",
+     185.0,
+     863.0,
+     0.0,
+     420.0,
+     130.0,
+     0,
+     0,
+     0.6644,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "c_n",
+   "side": "a",
+   "kind": "foot",
+   "label": "Northern French, Normans and Flemings",
+   "men": 9000,
+   "led": "Bohemond of Taranto, Raymond of Toulouse",
+   "about": "Under Hugh, Stephen of Blois and two Roberts.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:31",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     847.0,
+     254.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     847.0,
+     254.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     847.0,
+     254.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "12:54",
+     847.0,
+     254.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:12",
+     847.0,
+     254.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:30",
+     179.0,
+     -75.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7533,
+     0.05
+    ],
+    [
+     "13:34",
+     179.0,
+     -75.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7533,
+     0.05
+    ],
+    [
+     "14:42",
+     216.0,
+     46.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.7385,
+     0.25
+    ],
+    [
+     "15:00",
+     216.0,
+     46.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.7039,
+     0.25
+    ],
+    [
+     "16:00",
+     216.0,
+     46.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "16:06",
+     216.0,
+     46.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "17:36",
+     617.0,
+     956.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.6724,
+     0.25
+    ],
+    [
+     "18:00",
+     617.0,
+     956.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.6447,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "c_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Raymond and Bishop Adhemar",
+   "men": 8000,
+   "led": "Bohemond of Taranto, Raymond of Toulouse",
+   "about": "From the south of France, before the Dog Gate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:31",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     230.0,
+     399.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     230.0,
+     399.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     230.0,
+     399.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "12:54",
+     230.0,
+     399.0,
+     180.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:12",
+     230.0,
+     399.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:30",
+     -389.0,
+     -135.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7533,
+     0.05
+    ],
+    [
+     "13:34",
+     -389.0,
+     -135.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.7533,
+     0.05
+    ],
+    [
+     "14:42",
+     -384.0,
+     -88.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.7385,
+     0.25
+    ],
+    [
+     "15:00",
+     -384.0,
+     -88.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.7039,
+     0.25
+    ],
+    [
+     "16:00",
+     -384.0,
+     -88.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "16:06",
+     -384.0,
+     -88.0,
+     0.0,
+     560.0,
+     90.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "17:36",
+     -331.0,
+     855.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.6724,
+     0.25
+    ],
+    [
+     "18:00",
+     -331.0,
+     855.0,
+     0.0,
+     560.0,
+     150.0,
+     0,
+     0,
+     0.6447,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "c_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Godfrey's Lorrainers",
+   "men": 6500,
+   "led": "Bohemond of Taranto, Raymond of Toulouse",
+   "about": "At the Duke's Gate, close to the river.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:34",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     -234.0,
+     444.0,
+     160.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     -234.0,
+     444.0,
+     160.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -234.0,
+     444.0,
+     160.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "12:54",
+     -234.0,
+     444.0,
+     160.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:09",
+     -234.0,
+     444.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.7631,
+     0.05
+    ],
+    [
+     "13:30",
+     -852.0,
+     -301.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.7533,
+     0.05
+    ],
+    [
+     "15:00",
+     -852.0,
+     -301.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.7039,
+     0.25
+    ],
+    [
+     "16:00",
+     -852.0,
+     -301.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "16:06",
+     -852.0,
+     -301.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.6842,
+     0.05
+    ],
+    [
+     "17:36",
+     -456.0,
+     561.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.6798,
+     0.05
+    ],
+    [
+     "18:00",
+     -456.0,
+     561.0,
+     0.0,
+     480.0,
+     140.0,
+     0,
+     0,
+     0.6546,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "c_k",
+   "side": "a",
+   "kind": "horse",
+   "label": "Knights",
+   "men": 1500,
+   "led": "Bohemond of Taranto, Raymond of Toulouse",
+   "about": "By the end most of them had no horse left.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:24",
+     "11:59",
+     "front"
+    ],
+    [
+     "17:31",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1379.0,
+     193.0,
+     200.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     1379.0,
+     193.0,
+     200.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:15",
+     1379.0,
+     193.0,
+     200.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:30",
+     2907.0,
+     28.0,
+     100.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.8816,
+     0.25
+    ],
+    [
+     "12:00",
+     2907.0,
+     28.0,
+     100.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.6052,
+     0.25
+    ],
+    [
+     "12:54",
+     2907.0,
+     28.0,
+     100.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.6052,
+     0.25
+    ],
+    [
+     "13:30",
+     528.0,
+     -319.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.5855,
+     0.05
+    ],
+    [
+     "15:00",
+     528.0,
+     -319.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.4078,
+     0.05
+    ],
+    [
+     "16:00",
+     528.0,
+     -319.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.3585,
+     0.05
+    ],
+    [
+     "16:06",
+     528.0,
+     -319.0,
+     0.0,
+     300.0,
+     120.0,
+     0,
+     0,
+     0.3585,
+     0.05
+    ],
+    [
+     "17:36",
+     1061.0,
+     722.0,
+     20.0,
+     160.0,
+     100.0,
+     0,
+     0,
+     0.3437,
+     0.25
+    ],
+    [
+     "18:00",
+     1061.0,
+     722.0,
+     20.0,
+     160.0,
+     100.0,
+     0,
+     0,
+     0.3091,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "y_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Yaghi-Siyan's garrison",
+   "men": 5000,
+   "led": "Yağısıyan, Kerbogha",
+   "about": "The governor fled in the night and was killed.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:07",
+     "09:29",
+     "front"
+    ],
+    [
+     "09:37",
+     "11:59",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     349.0,
+     -244.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     349.0,
+     -244.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "12:00",
+     349.0,
+     -244.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.8498,
+     0.25
+    ],
+    [
+     "12:04",
+     349.0,
+     -244.0,
+     0.0,
+     900.0,
+     140.0,
+     0,
+     0,
+     0.8498,
+     0.25
+    ],
+    [
+     "13:12",
+     432.0,
+     -1008.0,
+     0.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.6546,
+     0.85
+    ],
+    [
+     "13:30",
+     432.0,
+     -1008.0,
+     0.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.199,
+     0.85
+    ],
+    [
+     "15:00",
+     432.0,
+     -1008.0,
+     0.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.199,
+     0.05
+    ],
+    [
+     "16:00",
+     432.0,
+     -1008.0,
+     0.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.189,
+     0.05
+    ],
+    [
+     "18:00",
+     432.0,
+     -1008.0,
+     0.0,
+     240.0,
+     120.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "y_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "Armies of Damascus and Aleppo",
+   "men": 9000,
+   "led": "Yağısıyan, Kerbogha",
+   "about": "They came one after the other and never together.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:55",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     4551.0,
+     62.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     4551.0,
+     62.0,
+     180.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.9399,
+     0.25
+    ],
+    [
+     "12:00",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7998,
+     0.25
+    ],
+    [
+     "13:30",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7998,
+     0.05
+    ],
+    [
+     "15:00",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7998,
+     0.05
+    ],
+    [
+     "16:00",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7998,
+     0.05
+    ],
+    [
+     "18:00",
+     3329.0,
+     26.0,
+     260.0,
+     800.0,
+     180.0,
+     0,
+     0,
+     0.7998,
+     0.05
+    ]
+   ],
+   "from": "09:30",
+   "until": "12:00"
+  },
+  {
+   "id": "y_1",
+   "side": "b",
+   "kind": "horse",
+   "label": "Kerbogha's cavalry",
+   "men": 12000,
+   "led": "Yağısıyan, Kerbogha",
+   "about": "From Mosul and Mesopotamia.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:54",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     3970.0,
+     328.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     3970.0,
+     328.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     3970.0,
+     328.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     3970.0,
+     328.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:34",
+     3970.0,
+     328.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:42",
+     415.0,
+     1262.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "15:00",
+     415.0,
+     1262.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "16:00",
+     415.0,
+     1262.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "17:00",
+     415.0,
+     1262.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "18:00",
+     2016.0,
+     1339.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7998,
+     0.85
+    ]
+   ],
+   "from": "12:00"
+  },
+  {
+   "id": "y_2",
+   "side": "b",
+   "kind": "foot",
+   "label": "Kerbogha's foot",
+   "men": 12000,
+   "led": "Yağısıyan, Kerbogha",
+   "about": "They camped across the river.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ],
+    [
+     "17:54",
+     "17:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     2440.0,
+     915.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     2440.0,
+     915.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     2440.0,
+     915.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     2440.0,
+     915.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:34",
+     2440.0,
+     915.0,
+     180.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:42",
+     -333.0,
+     1276.0,
+     150.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "15:00",
+     -333.0,
+     1276.0,
+     150.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "16:00",
+     -333.0,
+     1276.0,
+     150.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "17:00",
+     -333.0,
+     1276.0,
+     150.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.98,
+     0.05
+    ],
+    [
+     "18:00",
+     855.0,
+     1871.0,
+     150.0,
+     900.0,
+     200.0,
+     0,
+     0,
+     0.7397,
+     0.85
+    ]
+   ],
+   "from": "12:00"
+  },
+  {
+   "id": "y_3",
+   "side": "b",
+   "kind": "foot",
+   "label": "Emirs who came with him",
+   "men": 11000,
+   "led": "Yağısıyan, Kerbogha",
+   "about": "Many feared that Kerbogha would become too strong.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "azap",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:00",
+     4549.0,
+     484.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:30",
+     4549.0,
+     484.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     4549.0,
+     484.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:30",
+     4549.0,
+     484.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:34",
+     4549.0,
+     484.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:42",
+     1186.0,
+     1016.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     1186.0,
+     1016.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     1186.0,
+     1016.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:12",
+     1186.0,
+     1016.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "18:00",
+     3228.0,
+     1280.0,
+     180.0,
+     800.0,
+     200.0,
+     0,
+     0,
+     0.9299,
+     0.85
+    ]
+   ],
+   "from": "12:00"
+  }
+ ],
+ "places": [
+  {
+   "name": "City walls",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     986.0,
+     -200.0
+    ],
+    [
+     363.0,
+     109.0
+    ],
+    [
+     -295.0,
+     86.0
+    ],
+    [
+     -1042.0,
+     -111.0
+    ],
+    [
+     -1272.0,
+     -510.0
+    ],
+    [
+     -712.0,
+     -966.0
+    ],
+    [
+     137.0,
+     -1133.0
+    ],
+    [
+     647.0,
+     -962.0
+    ],
+    [
+     936.0,
+     -673.0
+    ],
+    [
+     986.0,
+     -200.0
+    ]
+   ],
+   "r": 986.0,
+   "f": -200.0,
+   "note": "Said to have 400 towers."
+  },
+  {
+   "name": "Citadel",
+   "kind": "hill",
+   "r": 432.0,
+   "f": -1008.0,
+   "note": "High above the city on Mount Silpius."
+  },
+  {
+   "name": "Antioch",
+   "kind": "town",
+   "r": 22.0,
+   "f": -232.0,
+   "note": "One of the great cities of the East."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Crusaders",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Seljuk garrison and relief army",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Antioch, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Antioch"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "River Orontes",
+  "note": "Drawn along today's course. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    6845,
+    904
+   ],
+   [
+    6541,
+    951
+   ],
+   [
+    6239,
+    954
+   ],
+   [
+    5940,
+    932
+   ],
+   [
+    5643,
+    891
+   ],
+   [
+    5343,
+    871
+   ],
+   [
+    5043,
+    865
+   ],
+   [
+    4743,
+    851
+   ],
+   [
+    4445,
+    811
+   ],
+   [
+    4149,
+    754
+   ],
+   [
+    3851,
+    718
+   ],
+   [
+    3550,
+    714
+   ],
+   [
+    3271,
+    729
+   ],
+   [
+    2994,
+    729
+   ],
+   [
+    2719,
+    705
+   ],
+   [
+    2445,
+    663
+   ],
+   [
+    2169,
+    635
+   ],
+   [
+    1889,
+    644
+   ],
+   [
+    1593,
+    640
+   ],
+   [
+    1297,
+    634
+   ],
+   [
+    1015,
+    557
+   ],
+   [
+    744,
+    427
+   ],
+   [
+    497,
+    341
+   ],
+   [
+    250,
+    263
+   ],
+   [
+    19,
+    200
+   ],
+   [
+    -310,
+    87
+   ],
+   [
+    -644,
+    -21
+   ],
+   [
+    -897,
+    -93
+   ],
+   [
+    -1156,
+    -140
+   ],
+   [
+    -1452,
+    -174
+   ],
+   [
+    -1796,
+    -169
+   ],
+   [
+    -2140,
+    -184
+   ],
+   [
+    -2490,
+    -213
+   ],
+   [
+    -2759,
+    -219
+   ],
+   [
+    -3028,
+    -202
+   ],
+   [
+    -3296,
+    -165
+   ],
+   [
+    -3564,
+    -145
+   ],
+   [
+    -3864,
+    -144
+   ],
+   [
+    -4164,
+    -140
+   ],
+   [
+    -4464,
+    -116
+   ],
+   [
+    -4763,
+    -67
+   ],
+   [
+    -5062,
+    -30
+   ],
+   [
+    -5362,
+    -23
+   ],
+   [
+    -5663,
+    -50
+   ],
+   [
+    -5964,
+    -82
+   ],
+   [
+    -6264,
+    -94
+   ],
+   [
+    -6564,
+    -74
+   ],
+   [
+    -6863,
+    -35
+   ],
+   [
+    -7163,
+    -28
+   ],
+   [
+    -7463,
+    -38
+   ],
+   [
+    -7763,
+    -38
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "07:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear autumn weather is assumed."
+  },
+  {
+   "at": "09:30",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Weeks of unusually bad rain and cold are recorded."
+  },
+  {
+   "at": "12:00",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The ladder was climbed at night. The clear sky is assumed."
+  },
+  {
+   "at": "13:03",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "13:30",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 10
+}

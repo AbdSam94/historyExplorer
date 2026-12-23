@@ -1936,5 +1936,22 @@
     -321
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "14:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed. The strong south-east wind of the attack is recorded."
+  },
+  {
+   "at": "21:00",
+   "weather": "rain",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The road was so wet that straw had to be laid for the horses. The rain itself is assumed."
+  }
+ ],
+ "month": 1
 }

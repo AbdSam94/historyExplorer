@@ -32,7 +32,7 @@ A few modern place names and hilltops in the Trasimene and Zama replays were loo
 
 ## Voice and sounds
 
-- The narration in `replay/audio/<battle>/` is a computer voice, `bm_george` from [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache 2.0). The scripts are part of this project. The shouting crowd in the battle sounds is made from the same model's voices.
+- The narration in `replay/audio/<battle>.mp3` is a computer voice, `bm_george` from [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache 2.0). The scripts are part of this project. The shouting crowd in the battle sounds is made from the same model's voices.
 - Swords, shields, footsteps and landings in `replay/audio/battle/` are built from Freesound recordings, all CC0, by [Fenodyrie](https://freesound.org/people/Fenodyrie/sounds/568790/), [PixelsphereStudios](https://freesound.org/people/PixelsphereStudios/sounds/182112/), [SoundsForHim](https://freesound.org/people/SoundsForHim/sounds/395562/), [SoundDesignForYou](https://freesound.org/people/SoundDesignForYou/sounds/646664/), [nhill2003](https://freesound.org/people/nhill2003/sounds/572459/) and [alegemaate](https://freesound.org/people/alegemaate/sounds/364690/), taken from the [sfxbrew](https://www.npmjs.com/package/sfxbrew) package.
 - The other battle sounds are synthesised by the scripts in `replay/tools/audio/`.
 
@@ -42,4 +42,4 @@ Alegreya Sans and Marcellus, both under the SIL Open Font License, are loaded fr
 
 ## Text and history
 
-The descriptions, captions, unit positions, soldiers and drawings were made for this project with an AI assistant (Claude). Facts were taken from general knowledge and from the sources each battle, campaign and event links to, mostly Wikipedia. Books, articles and videos are linked, not copied.
+The descriptions, captions, unit positions, soldiers and drawings were made for this project with an AI assistant (Claude). Facts were taken from general knowledge and from the sources each battle, campaign and event links to, mostly Wikipedia (the edition of October 2025). Books, articles and videos are linked, not copied. The addresses of Wikipedia pages in three languages, in `tools/wiki_pages.json` and `replay/leaders.json`, come from Wikipedia's own links between languages.

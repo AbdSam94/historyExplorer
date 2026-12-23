@@ -114,17 +114,18 @@
   "table": [
    [
     "Strength",
-    "Unknown",
-    "Unknown"
+    "16,000 to 18,000",
+    "21,000 to 25,000"
    ],
    [
     "Losses",
-    "Unknown",
-    "Heavy; the city was sacked"
+    "Heavy",
+    "5,000 or more, and many civilians"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,060 and 30,150."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -2168,6 +2169,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 1.6 to 1 so the whole area fits, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Rome",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
   ]
  ],
  "sources": [
@@ -2181,5 +2187,39 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear weather is assumed."
+  },
+  {
+   "at": "12:30",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The northern wall was climbed at night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "13:42",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "14:00",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The summer heat and the sickness are recorded."
+  }
  ]
 }

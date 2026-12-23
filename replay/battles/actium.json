@@ -130,7 +130,7 @@
    [
     "Losses",
     "About 2,500 killed",
-    "About 5,000 killed, 200 or more ships lost"
+    "About 5,000 killed, up to 250 ships lost"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 260 and 290."
@@ -2050,8 +2050,8 @@
   {
    "name": "Antony's camp",
    "kind": "camp",
-   "r": -278.0,
-   "f": 2728.0,
+   "r": -430.0,
+   "f": 2935.0,
    "note": "On the Actium side."
   }
  ],
@@ -2079,5 +2079,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  }
+ ],
+ "month": 9
 }

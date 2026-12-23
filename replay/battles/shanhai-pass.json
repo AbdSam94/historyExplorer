@@ -2552,5 +2552,22 @@
     756
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "05:00",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Grey weather is assumed."
+  },
+  {
+   "at": "10:00",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "A violent sandstorm is described late in the day."
+  }
+ ],
+ "month": 5
 }

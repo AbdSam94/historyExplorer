@@ -42,7 +42,7 @@ def clock(t):
         s,e=m(p['start']),m(p['end']);a+=p['play']*min(1,max(0,(t-s)/(e-s)))
     return a
 for u in B['units']:
-    lim=100 if u['kind'] in('horse','elephant') else 72
+    lim=100 if u['kind'] in('horse','cattle','elephant') else 72
     for a,c in zip(u['track'],u['track'][1:]):
         d=max(math.hypot(*(p-q for p,q in zip(pt(a[1:],x,y),pt(c[1:],x,y)))) for x in(-1,0,1) for y in(0,1));dt=clock(m(c[0]))-clock(m(a[0]))
         d0=math.hypot(c[1]-a[1],c[2]-a[2])

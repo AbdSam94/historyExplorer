@@ -1,0 +1,2814 @@
+{
+ "id": "dara",
+ "title": "Dara, 530",
+ "summary": "Belisarius dug ditches in front of a smaller army and hid riders on the flank. They broke both Persian wings.",
+ "date": "June 530",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Dara, now Oğuz near Mardin, Turkey",
+  "text": "A fortress town at the foot of the hills. In front of it the plain of Mesopotamia begins.",
+  "note": "The ruins of the town are well known. The ditches have not been found, so their line is a reconstruction.",
+  "at": [
+   37.172,
+   40.9545
+  ],
+  "label": "Dara",
+  "views": [
+   [
+    "Region",
+    37.172,
+    40.9545,
+    2.4
+   ],
+   [
+    "Battlefield",
+    37.172,
+    40.9545,
+    110.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/dara-region.jpg",
+    "x": 0.604034423828125,
+    "y": 0.3797607421875,
+    "w": 0.019439697265625,
+    "h": 0.017425537109375
+   },
+   {
+    "file": "maps/dara-field.jpg",
+    "x": 0.6136336326599121,
+    "y": 0.388535737991333,
+    "w": 0.00025725364685058594,
+    "h": 0.00019049644470214844
+   }
+  ],
+  "places": [
+   [
+    "Nisibis",
+    37.067,
+    41.215,
+    "city",
+    1,
+    "Persian fortress, 25 km away"
+   ],
+   [
+    "Constantinople",
+    41.01,
+    28.98,
+    "city",
+    1,
+    "Capital of the Eastern Roman Empire"
+   ],
+   [
+    "Ctesiphon",
+    33.094,
+    44.581,
+    "city",
+    1,
+    "Capital of Persia"
+   ]
+  ]
+ },
+ "terrain": "battles/dara-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 0.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 23,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Byzantine Empire",
+   "short": "Byzantine Empire",
+   "color": "#8a2f6b",
+   "leaders": [
+    [
+     "Belisarius",
+     "",
+     ""
+    ],
+    [
+     "Hermogenes",
+     "",
+     ""
+    ],
+    [
+     "Pharas",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Sasanian Empire",
+   "short": "Sasanian Empire",
+   "color": "#2b7a78",
+   "leaders": [
+    [
+     "Perozes",
+     "",
+     ""
+    ],
+    [
+     "Pityaxes",
+     "",
+     ""
+    ],
+    [
+     "Baresmanas",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 25,000",
+    "40,000, then 50,000"
+   ],
+   [
+    "Losses",
+    "Fewer than 5,000",
+    "More than 8,000"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 23,400 and 50,000."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#b9a56b",
+  "scrub": "#90915a",
+  "rock": "#a39a80",
+  "damp": "#a7a562",
+  "grass": "#a7a562",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0.08,
+   "oak": 0,
+   "bush": 0.35,
+   "stone": 0.3,
+   "groves": 0,
+   "open": 3500,
+   "hills": 151
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:00",
+   "play": 42,
+   "title": "A ditch before the walls",
+   "text": "In June 530 a Persian army of 40,000 marches on Dara. Belisarius has 25,000 men, and he does not trust his foot soldiers. He digs a ditch in front of the town. The middle lies back, close to the walls, and the wings are pushed forward.",
+   "sure": [
+    [
+     "attested",
+     "The ditch, its shape and the size of both armies."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 100,
+    "dist": 3300,
+    "turn": 150,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "07:00",
+   "end": "08:30",
+   "play": 21,
+   "title": "The bath attendant",
+   "text": "On the first day the armies only watch each other. A Persian rider calls for a duel. Andreas, who works in the baths, rides out and kills him. Later he kills a second one. In the evening the Persians go back to their camp.",
+   "sure": [
+    [
+     "attested",
+     "The duels, told by Procopius, who was on the staff of Belisarius."
+    ],
+    [
+     "disputed",
+     "Some historians think that he improved the story."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": 1500,
+    "dist": 1300,
+    "turn": -50,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:00",
+   "play": 31,
+   "title": "Ten thousand more",
+   "text": "Belisarius writes a letter and offers talks, without success. On the second day 10,000 fresh Persians arrive. Around noon both sides shoot clouds of arrows. The wind blows from the Roman side and weakens the Persian arrows.",
+   "sure": [
+    [
+     "attested",
+     "The letter, the 10,000 men and the wind."
+    ],
+    [
+     "approximate",
+     "The hour."
+    ]
+   ],
+   "camera": {
+    "r": 0,
+    "f": 1300,
+    "dist": 2600,
+    "turn": -35,
+    "tilt": 26
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "11:00",
+   "play": 37,
+   "title": "Hidden behind a hill",
+   "text": "The Persian right crosses the ditch and pushes the Roman left back. Then Sunicas and his Huns hit it from one side. Pharas and his Heruli come out from behind a hill and hit it from the other side. The Persians run.",
+   "sure": [
+    [
+     "attested",
+     "The attack and the two blows from the side."
+    ]
+   ],
+   "camera": {
+    "r": -2200,
+    "f": 800,
+    "dist": 1800,
+    "turn": -30,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "12:15",
+   "play": 53,
+   "title": "The Immortals",
+   "text": "Now Perozes sends his best riders, the Immortals, against the other wing. The Romans fall back to the town. Belisarius throws in the Huns and his own guard and cuts the attackers in two. Baresmanas is killed, and 5,000 Persians die with him.",
+   "sure": [
+    [
+     "attested",
+     "The attack of the Immortals, the split and the death of Baresmanas."
+    ]
+   ],
+   "camera": {
+    "r": 1700,
+    "f": 800,
+    "dist": 1800,
+    "turn": 40,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "12:15",
+   "end": "13:15",
+   "play": 55,
+   "title": "A short chase",
+   "text": "The Romans who had fallen back turn and beat their pursuers. Belisarius allows a chase of only a few miles and lets most of the Persians escape. A year later the Persians beat him at Callinicum, but Dara stays Roman.",
+   "sure": [
+    [
+     "attested",
+     "The short pursuit and the defeat at Callinicum."
+    ]
+   ],
+   "camera": {
+    "r": 1500,
+    "f": 2200,
+    "dist": 2900,
+    "turn": -20,
+    "tilt": 28
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "r_i",
+   "side": "a",
+   "kind": "foot",
+   "label": "Roman foot soldiers",
+   "men": 10000,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "They stood behind the middle ditch, within reach of the archers on the walls.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "late-roman",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:34",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.25
+    ],
+    [
+     "11:00",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.05
+    ],
+    [
+     "12:15",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.05
+    ],
+    [
+     "12:18",
+     0.0,
+     -150.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.05
+    ],
+    [
+     "13:03",
+     0.0,
+     900.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.05
+    ],
+    [
+     "13:15",
+     0.0,
+     900.0,
+     0.0,
+     1250.0,
+     110.0,
+     0,
+     0,
+     0.9782,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_l",
+   "side": "a",
+   "kind": "horse",
+   "label": "Left wing",
+   "men": 5500,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "Roman cavalry.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:34",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:45",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.9709,
+     0.25
+    ],
+    [
+     "10:03",
+     -1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.9709,
+     0.25
+    ],
+    [
+     "10:48",
+     -1600.0,
+     -250.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "11:00",
+     -1600.0,
+     -250.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.8252,
+     0.25
+    ],
+    [
+     "12:15",
+     -1600.0,
+     -250.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.8252,
+     0.05
+    ],
+    [
+     "12:18",
+     -1600.0,
+     -250.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.8252,
+     0.05
+    ],
+    [
+     "13:03",
+     -1500.0,
+     1600.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.8252,
+     0.05
+    ],
+    [
+     "13:15",
+     -1500.0,
+     1600.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.8252,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_h",
+   "side": "a",
+   "kind": "horse",
+   "label": "Huns of Sunicas and Aigan",
+   "men": 300,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "Placed where the ditch turns, so that they could strike from the side.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:45",
+     "10:59",
+     "front"
+    ],
+    [
+     "11:42",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:24",
+     -800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:48",
+     -1000.0,
+     650.0,
+     -75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9782,
+     0.25
+    ],
+    [
+     "11:00",
+     -1000.0,
+     650.0,
+     -75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "11:08",
+     -1000.0,
+     650.0,
+     -75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "11:12",
+     -1000.0,
+     650.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "11:45",
+     900.0,
+     250.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9053,
+     0.25
+    ],
+    [
+     "12:15",
+     900.0,
+     250.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.25
+    ],
+    [
+     "12:18",
+     900.0,
+     250.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.25
+    ],
+    [
+     "13:03",
+     1200.0,
+     2600.0,
+     10.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.05
+    ],
+    [
+     "13:15",
+     1200.0,
+     2600.0,
+     10.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_p",
+   "side": "a",
+   "kind": "horse",
+   "label": "Heruli of Pharas",
+   "men": 300,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "A Germanic people in Roman service.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "german-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:45",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -3500.0,
+     -150.0,
+     60.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -3500.0,
+     -150.0,
+     60.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -3500.0,
+     -150.0,
+     60.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -3500.0,
+     -150.0,
+     60.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:24",
+     -3500.0,
+     -150.0,
+     60.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:48",
+     -2350.0,
+     650.0,
+     70.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9782,
+     0.25
+    ],
+    [
+     "11:00",
+     -2350.0,
+     650.0,
+     70.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "12:15",
+     -2350.0,
+     650.0,
+     70.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9272,
+     0.05
+    ],
+    [
+     "12:18",
+     -2350.0,
+     650.0,
+     70.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9272,
+     0.05
+    ],
+    [
+     "13:03",
+     -2300.0,
+     1800.0,
+     10.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9272,
+     0.05
+    ],
+    [
+     "13:15",
+     -2300.0,
+     1800.0,
+     10.0,
+     170.0,
+     70.0,
+     0,
+     0,
+     0.9272,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Right wing",
+   "men": 5500,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "Roman cavalry.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "byzantine-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:34",
+     "09:59",
+     "front"
+    ],
+    [
+     "11:35",
+     "12:14",
+     "front"
+    ],
+    [
+     "13:00",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.9709,
+     0.25
+    ],
+    [
+     "11:00",
+     1600.0,
+     500.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.9709,
+     0.05
+    ],
+    [
+     "11:38",
+     1750.0,
+     -450.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.901,
+     0.25
+    ],
+    [
+     "12:15",
+     1750.0,
+     -450.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.7379,
+     0.25
+    ],
+    [
+     "12:18",
+     1750.0,
+     -450.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.7379,
+     0.25
+    ],
+    [
+     "13:03",
+     2000.0,
+     2100.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.7291,
+     0.25
+    ],
+    [
+     "13:15",
+     2000.0,
+     2100.0,
+     0.0,
+     1300.0,
+     130.0,
+     0,
+     0,
+     0.7087,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "r_s",
+   "side": "a",
+   "kind": "horse",
+   "label": "Huns of Simmas and Ascan",
+   "men": 300,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "On the inner side of the right wing.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "hun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:49",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:22",
+     800.0,
+     600.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:52",
+     1150.0,
+     350.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.9563,
+     0.25
+    ],
+    [
+     "12:15",
+     1150.0,
+     350.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.25
+    ],
+    [
+     "12:18",
+     1150.0,
+     350.0,
+     75.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.25
+    ],
+    [
+     "13:03",
+     1000.0,
+     2500.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.05
+    ],
+    [
+     "13:15",
+     1000.0,
+     2500.0,
+     0.0,
+     180.0,
+     60.0,
+     0,
+     0,
+     0.8544,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "r_b",
+   "side": "a",
+   "kind": "horse",
+   "label": "Guard of Belisarius",
+   "men": 1500,
+   "led": "Belisarius, Hermogenes, Pharas",
+   "about": "His own household riders, led by John the Armenian.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "cataphract",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:53",
+     "12:14",
+     "front"
+    ],
+    [
+     "13:00",
+     "13:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:22",
+     0.0,
+     -420.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:56",
+     1100.0,
+     -50.0,
+     75.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9782,
+     0.25
+    ],
+    [
+     "12:15",
+     1100.0,
+     -50.0,
+     75.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "12:18",
+     1100.0,
+     -50.0,
+     75.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "13:03",
+     1500.0,
+     1900.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ],
+    [
+     "13:15",
+     1500.0,
+     1900.0,
+     0.0,
+     600.0,
+     90.0,
+     0,
+     0,
+     0.9272,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "p_r",
+   "side": "b",
+   "kind": "horse",
+   "label": "Persian right wing",
+   "men": 9000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "Under Pityaxes.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-rider",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:28",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -1700.0,
+     4300.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     -1700.0,
+     4300.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     -1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     -1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     -1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:34",
+     -1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:42",
+     -1600.0,
+     1650.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.9954,
+     0.25
+    ],
+    [
+     "10:00",
+     -1600.0,
+     1650.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.9845,
+     0.25
+    ],
+    [
+     "10:30",
+     -1600.0,
+     250.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.9195,
+     0.85
+    ],
+    [
+     "11:00",
+     -1600.0,
+     250.0,
+     180.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.7679,
+     0.85
+    ],
+    [
+     "11:31",
+     -1600.0,
+     250.0,
+     0.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.7679,
+     0.85
+    ],
+    [
+     "12:15",
+     -1700.0,
+     3200.0,
+     0.0,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.7602,
+     0.85
+    ],
+    [
+     "13:15",
+     -1900.0,
+     5000.0,
+     -6.3,
+     1300.0,
+     190.0,
+     0,
+     0,
+     0.7602,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_c",
+   "side": "b",
+   "kind": "foot",
+   "label": "Persian foot soldiers",
+   "men": 14000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "The middle of the army.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     4500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     0.0,
+     4500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     0.0,
+     2600.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     2600.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     0.0,
+     2600.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     0.0,
+     2900.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     2900.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:34",
+     0.0,
+     2900.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:42",
+     0.0,
+     1500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9965,
+     0.25
+    ],
+    [
+     "10:00",
+     0.0,
+     1500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9884,
+     0.25
+    ],
+    [
+     "11:00",
+     0.0,
+     1500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9884,
+     0.05
+    ],
+    [
+     "12:15",
+     0.0,
+     1500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9845,
+     0.05
+    ],
+    [
+     "12:18",
+     0.0,
+     1500.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9845,
+     0.05
+    ],
+    [
+     "13:03",
+     -200.0,
+     5300.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9787,
+     0.85
+    ],
+    [
+     "13:15",
+     -200.0,
+     5300.0,
+     180.0,
+     1500.0,
+     170.0,
+     0,
+     0,
+     0.9458,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_a",
+   "side": "b",
+   "kind": "light",
+   "label": "Persian archers",
+   "men": 6000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "Fresh men always took the place of tired ones, so their arrows flew more thickly.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     4200.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "06:03",
+     0.0,
+     4200.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "06:48",
+     0.0,
+     2300.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:00",
+     0.0,
+     2300.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "07:04",
+     0.0,
+     2300.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:12",
+     0.0,
+     2600.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:30",
+     0.0,
+     2600.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "08:34",
+     0.0,
+     2600.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     1.0,
+     0.4
+    ],
+    [
+     "09:42",
+     0.0,
+     1250.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.993,
+     0.25
+    ],
+    [
+     "10:00",
+     0.0,
+     1250.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.25
+    ],
+    [
+     "10:03",
+     0.0,
+     1250.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.25
+    ],
+    [
+     "10:48",
+     0.0,
+     1900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.4
+    ],
+    [
+     "11:00",
+     0.0,
+     1900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.4
+    ],
+    [
+     "12:15",
+     0.0,
+     1900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.4
+    ],
+    [
+     "12:18",
+     0.0,
+     1900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9768,
+     0.4
+    ],
+    [
+     "13:03",
+     -100.0,
+     4900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9721,
+     0.85
+    ],
+    [
+     "13:15",
+     -100.0,
+     4900.0,
+     180.0,
+     2300.0,
+     90.0,
+     0,
+     0,
+     0.9458,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_l",
+   "side": "b",
+   "kind": "horse",
+   "label": "Persian left wing",
+   "men": 8000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "Under Baresmanas.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-cataphract",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:38",
+     "09:59",
+     "front"
+    ],
+    [
+     "11:35",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1700.0,
+     4300.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     1700.0,
+     4300.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     1700.0,
+     2400.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:34",
+     1700.0,
+     2700.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:42",
+     1600.0,
+     1650.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.9954,
+     0.25
+    ],
+    [
+     "10:00",
+     1600.0,
+     1650.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.9845,
+     0.25
+    ],
+    [
+     "11:00",
+     1600.0,
+     1650.0,
+     180.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.9845,
+     0.05
+    ],
+    [
+     "11:38",
+     1900.0,
+     250.0,
+     167.9,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.8963,
+     0.85
+    ],
+    [
+     "12:15",
+     1900.0,
+     250.0,
+     167.9,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6905,
+     0.85
+    ],
+    [
+     "12:35",
+     1900.0,
+     250.0,
+     0.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6905,
+     0.85
+    ],
+    [
+     "13:15",
+     2000.0,
+     4000.0,
+     0.0,
+     1300.0,
+     180.0,
+     0,
+     0,
+     0.6132,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_i",
+   "side": "b",
+   "kind": "horse",
+   "label": "Immortals",
+   "men": 3000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "Riders in armour, the best troops of Persia.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-cataphract",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:35",
+     "12:14",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     5200.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:03",
+     0.0,
+     5200.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:48",
+     0.0,
+     3300.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     0.0,
+     3300.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:04",
+     0.0,
+     3300.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     0.0,
+     3600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     3600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:34",
+     0.0,
+     3600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:42",
+     0.0,
+     2600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     0.0,
+     2600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:03",
+     0.0,
+     2600.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:48",
+     1300.0,
+     2300.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     1300.0,
+     2300.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:38",
+     1500.0,
+     400.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.8723,
+     0.25
+    ],
+    [
+     "12:15",
+     1500.0,
+     400.0,
+     180.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.5745,
+     0.25
+    ],
+    [
+     "12:29",
+     1500.0,
+     400.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.5745,
+     0.85
+    ],
+    [
+     "13:15",
+     1650.0,
+     4100.0,
+     0.0,
+     700.0,
+     110.0,
+     0,
+     0,
+     0.4971,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "p_n",
+   "side": "b",
+   "kind": "horse",
+   "label": "Men from Nisibis",
+   "men": 10000,
+   "led": "Perozes, Pityaxes, Baresmanas",
+   "about": "They arrived on the second day.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "persian-rider",
+     1.0
+    ],
+    [
+     "persian-foot",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -600.0,
+     5400.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -600.0,
+     5400.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:30",
+     -600.0,
+     5400.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:34",
+     -600.0,
+     5400.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:42",
+     -300.0,
+     3300.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -300.0,
+     3300.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:00",
+     -300.0,
+     3300.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:15",
+     -300.0,
+     3300.0,
+     180.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:45",
+     -300.0,
+     3300.0,
+     0.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "13:15",
+     -600.0,
+     5000.0,
+     0.0,
+     1500.0,
+     190.0,
+     0,
+     0,
+     0.9845,
+     0.85
+    ]
+   ],
+   "from": "08:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Dara",
+   "kind": "city",
+   "r": 0.0,
+   "f": -1500.0,
+   "note": "A Roman fortress town only a few kilometres from the Persian border.",
+   "size": 900,
+   "landmark": "church"
+  },
+  {
+   "name": "City wall",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     -750.0,
+     -800.0
+    ],
+    [
+     -300.0,
+     -700.0
+    ],
+    [
+     300.0,
+     -700.0
+    ],
+    [
+     750.0,
+     -800.0
+    ]
+   ],
+   "r": -750.0,
+   "f": -800.0,
+   "note": "Soldiers could shoot from here over the heads of their own line."
+  },
+  {
+   "name": "The ditch",
+   "kind": "trench",
+   "height": 5,
+   "line": [
+    [
+     -2500.0,
+     900.0
+    ],
+    [
+     -700.0,
+     900.0
+    ],
+    [
+     -700.0,
+     350.0
+    ],
+    [
+     700.0,
+     350.0
+    ],
+    [
+     700.0,
+     900.0
+    ],
+    [
+     2500.0,
+     900.0
+    ]
+   ],
+   "r": -2500.0,
+   "f": 900.0,
+   "note": "With gaps, so that the Romans could ride out. Its middle part lay farther back."
+  },
+  {
+   "name": "Hill of the Heruli",
+   "kind": "hill",
+   "r": -3300.0,
+   "f": 250.0,
+   "note": "Pharas hid his riders behind it."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "Losses",
+   "The Roman losses are given only as fewer than 5,000. The replay shows 3,000. For the Persians one source counts 5,000 in the last fight and 8,000 or more in all."
+  ],
+  [
+   "disputed",
+   "The two days",
+   "Procopius tells the battle with duels and letters. Another source, perhaps based on official papers, puts the duels at another moment and does not mention Andreas."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Dara, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Dara"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear, hot June weather is assumed."
+  },
+  {
+   "at": "08:30",
+   "weather": "dust",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Procopius records a steady wind from the Roman side. The dust is assumed."
+  },
+  {
+   "at": "10:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Very hot, perhaps 45 degrees."
+  }
+ ],
+ "month": 6
+}

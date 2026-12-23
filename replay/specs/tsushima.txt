@@ -1,0 +1,41 @@
+at 34.57 130.15
+bearing 20
+scale 3.5
+exag 1
+sea
+cover sea
+dead 3 21
+count a ships
+count b ships
+lossword lost
+level outline
+where The Tsushima Strait, between Korea and Japan :: Open sea east of the island of Tsushima, with mist and high waves. :: The courses follow descriptions of the battle and are drawn in a simple way.
+city Vladivostok 43.115 131.886 Where the Russians wanted to go
+city Busan 35.180 129.076 The Japanese fleet had waited near here
+side a #b8322c
+side b #2f6f4f
+phase 120 11:30 Half way round the world :: The Russian Baltic Fleet has sailed 33,000 kilometres in seven months to save Port Arthur, and Port Arthur has already fallen. On 27 May 1905 it tries to slip through to Vladivostok. A Japanese ship has seen its lights. :: attested=The long voyage and the sighting before dawn.
+phase 45 The turn :: At 13:55 Admiral Tōgō hoists a flag: the fate of the empire depends on this battle. Then his ships turn one after the other, under fire, to sail beside the Russians. :: attested=The signal and the turn in sequence at about 14:05. ; tradition=The story that he traced the turn with his right hand.
+phase 60 Crossing the T :: The Japanese ships are faster. They pull ahead and bend in front of the Russian line, so that all their guns can fire on the first ships. The battleship Oslyabya sinks at about ten past three. :: attested=The higher speed and the loss of the Oslyabya.
+phase 240 Four battleships :: The flagship Suvorov burns and cannot steer. Admiral Rozhestvensky is badly wounded and taken off. By half past seven the Alexander III, the Borodino and the Suvorov are gone too. :: attested=The wounded admiral and the sinking of the three ships.
+phase 90 Night :: When it gets dark, small torpedo boats come in from all sides, very close. They sink or cripple four more large ships and lose three boats. :: attested=The night attack and the three lost boats.
+phase 120 The flag comes down :: The next morning Admiral Nebogatov has five ships left and is surrounded. He surrenders. Only three ships reach Vladivostok. In September Russia makes peace. An Asian power has beaten a great European one. :: attested=The surrender on 28 May, the three ships and the peace of Portsmouth.
+unit j_1 a ship 6 battleship -900,3800,160,250,1300 Tōgō's first division :: Mikasa, Shikishima, Fuji, Asahi, Kasuga and Nisshin.
+-1400,1300,190 | !-750,900,55 | !200,1300,95 | !900,2600,100 | 500,3300,30 | -200,4200,120
+unit j_2 a ship 6 battleship -1500,4300,165,250,1300 Kamimura's armoured cruisers :: 
+-1700,2300,190 | !-1300,700,50 | !-500,1200,75 | !-100,2300,80 | -200,3000,30 | 1300,3800,-120
+unit j_c a ship 21 steam -2600,3500,165,700,900 Cruisers :: They attacked the end of the Russian line and the supply ships.
+-2600,500,175 | -2300,-1500,150 | !-1100,-1700,60 | !-700,-500,30 | -900,1200,20 | -900,3200,60
+unit j_t a ship 40 steam -3600,2500,160,900,900 Destroyers and torpedo boats :: 
+-3500,700 | . | -3000,300 | -1700,1500,60 | !300,1500,80 *0.92 | 1200,2600,30
+unit r_1 b ship 4 battleship -100,-3000,0,80,700 First division :: The newest ships: Suvorov, Alexander III, Borodino and Oryol.
+100,-300,0 | !120,250,5 | !500,700,60 *0.95 | !900,1300,40 *0.25 | 500,2300,0 | 100,3100,0
+unit r_2 b ship 4 battleship -100,-3800,0,80,700 Second division :: Led by the Oslyabya. Its admiral, Fölkersam, had died four days earlier. The crews were not told.
+-20,-1200,0 | !40,-600,0 | !250,-100,40 *0.75 | !700,500,30 *0.75 | !400,1300,0 *0.25 | *0
+unit r_3 b ship 4 ironclad -100,-4600,0,80,700 Nebogatov's division :: One old battleship and three small coast defence ships.
+100,-2000,0 | 100,-1400,0 | !200,-900,30 | !550,-250,20 | 250,1700,0 | 0,2900,0
+unit r_c b ship 9 steam 350,-4000,0,200,900 Cruisers :: Three of them escaped to Manila.
+450,-1700 | 450,-1100 | !500,-1000,40 *0.95 | !900,-900,60 *0.8 | 1500,-1800,170 *0.55 | *0.5
+unit r_t b ship 17 steam 650,-4500,0,350,900 Destroyers and supply ships :: 
+800,-2200 | 800,-1600 | !900,-1400,60 | !1200,-1500,120 *0.65 | 1500,-500,20 *0.5 | *0.35
+doubt disputed The turn :: Some call Tōgō's turn a gamble, because every ship had to pass the same point under fire. Others say that the Russians were too far away and shot too badly to use the chance.

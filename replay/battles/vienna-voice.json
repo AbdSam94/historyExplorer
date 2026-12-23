@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   17.81
+  ],
+  [
+   19.41,
+   10.58
+  ],
+  [
+   30.79,
+   6.55
+  ],
+  [
+   38.14,
+   6.36
+  ],
+  [
+   45.3,
+   11.52
+  ],
+  [
+   57.62,
+   11.97
+  ]
+ ],
+ "lines": [
+  "September, sixteen eighty-three. Vienna has been under siege for two months, and its walls are breaking. Over the wooded hills comes a relief army, led by John Sobieski, king of Poland. At dawn, the Germans on the left start to fight their way down, towards the Danube.",
+  "House by house, and vineyard by vineyard, they take the villages. Kara Mustafa, the Ottoman commander, keeps his best troops in the trenches, in front of the city.",
+  "In the early afternoon, the Poles come out of the woods, on the right. Cheers go up along the whole line.",
+  "The allies close in from the north. A small group of hussars charges first, to test the ground.",
+  "At about six, Sobieski leads the cavalry down the hill, in one of the greatest charges in history. In front ride some three thousand winged hussars. The Ottoman line breaks.",
+  "Within three hours, the camp is taken. We came, we saw, God conquered, writes Sobieski to the Pope. Kara Mustafa is executed. And the Ottomans never threaten Vienna again."
+ ]
+}

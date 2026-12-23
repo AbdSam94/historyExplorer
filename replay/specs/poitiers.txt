@@ -1,0 +1,40 @@
+# dead 260 5300
+at 46.5300 0.4020
+bearing 320
+scale 0.8
+exag 1.8
+cover woods
+lossword lost
+river 16 1009,-5202 -231,-3254 -722,-1753 -1943,-1273 -2156,-187 -2369,899 -1811,2608 River Miosson :: Drawn along today's course.
+where Near Nouaillé, south of Poitiers, France :: A wooded hill with hedges, vines and a marshy little river. :: The hedge, the wood and the river are known from the accounts. Their exact lines are not.
+city Poitiers 46.580 0.340 King John camped nearby
+city Bordeaux 44.838 -0.579 The Black Prince was on his way back here
+city Tours 47.394 0.685
+place hill -100 -500 Wood of Nouaillé :: Baggage and horses stood here.
+place water 900 -250 Marsh :: It covered the archers on the left side.
+place town -964 -2638 Nouaillé abbey :: By the river crossing.
+wood -900,-300 -200,-350 500,-500 500,-1100 -900,-1100
+phase 90 05:40 19 September 1356: a hedge with one gap :: Edward, the Black Prince, has raided central France with 6,000 men. A French army more than twice as large has caught him. His men stand behind a thick hedge with one gap in it. :: attested=The hedge, the gap and the two armies, about 6,000 against 14,000 to 16,000.
+phase 60 Horses first :: The French see a banner move and think that the English are leaving. Two marshals charge with picked horsemen. Archers in the marsh shoot the horses from the side. :: attested=The two mounted attacks and the archers who shot at the horses' hindquarters. ; disputed=Whether the English were really leaving.
+phase 90 The Dauphin on foot :: Now the French come on foot. The king's eldest son leads 4,000 men in armour against the hedge. They fight for about two hours and then go back in good order. :: attested=The Dauphin's attack of about two hours.
+phase 60 A division walks away :: The next division, under the Duke of Orléans, leaves the field, and half of it never fights. The English think that they have won. :: attested=The withdrawal of Orléans. ; disputed=Why he left.
+phase 60 King John comes himself :: Then the last and best French division comes up, with the king in front. The English are exhausted and out of arrows. They leave the hedge and attack. :: attested=The king's advance. ; disputed=Who ordered the English to attack.
+phase 60 A hundred and sixty men :: The Captal de Buch has ridden round the hill with 160 men. He hits the French from behind, and they break. King John is caught with his youngest son. His ransom almost ruins France. :: attested=The attack by the Captal's 160 men and the capture of the king.
+unit e_w a foot 2000 plate-man,longbow 480,0,0,420,70 Left, Warwick :: Half archers, half men in armour, down by the marsh.
+. | !480,60 *0.9907 | !480,40 *0.9768 | . | !420,330 *0.9629 | !450,560,330 *0.9582
+unit e_s a foot 2000 plate-man,longbow -420,0,0,420,70 Right, Salisbury :: Behind the hedge.
+. | !-420,30 *0.9907 | !-420,20 *0.9768 | . | !-380,330 *0.9629 | !-400,560,30 *0.9582
+unit e_p a foot 1840 plate-man,crossbow 40,-300,0,420,80 Centre, the Black Prince :: English knights and men from Gascony.
+. | . | !30,10 *0.9907 | . | !20,350 *0.9629 | !30,540 *0.9536
+unit e_c a horse 160 rider,knight -150,-420,0,120,40 The Captal de Buch :: A lord from Gascony with 60 men-at-arms and 100 archers.
+. | . | . | -900,100,330 | -1000,900,350 | !-250,1150,150 @0-0.7 *0.9536
+unit f_m b horse 500 plate-rider 0,1000,180,500,60 The two marshals :: On armoured horses. One was killed and one was taken.
+0,800 | !150,110 @0-0.6 *0.2014 | ~300,1500,0 *0.1514 | - | - | -
+unit f_1 b foot 5000 crossbow,plate-man 0,1200,180,900,90 First division, the Constable :: With 200 Scots under Douglas.
+0,950 | !0,130 @0.2-0.8 *0.7804 | ~-200,1700,0 *0.7005 | ~-600,3000,0 | . | .
+unit f_2 b foot 4000 plate-man 0,1550,180,800,100 The Dauphin Charles :: He was 18.
+0,1350 | 0,900 | !0,110 @0-0.3 *0.7205 | ~200,1700,0 *0.7005 | ~400,3400,0 | .
+unit f_3 b foot 3200 plate-man 0,1900,180,800,90 The Duke of Orléans :: The king's brother.
+0,1750 | 0,1400 | 0,1200 | ~-300,2300,0 @0-0.8 *0.99 | !~-500,3400,0 *0.9501 | .
+unit f_4 b foot 2300 plate-man,crossbow 0,2300,180,700,110 King John II :: He carried an axe, and the red flag that meant no prisoners.
+0,2150 | 0,1900 | 0,1700 | 0,1150 | !0,430 *0.8003 | !0,620 *0.1215

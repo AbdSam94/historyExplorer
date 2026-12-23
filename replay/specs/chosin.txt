@@ -1,0 +1,58 @@
+at 40.33 127.20
+bearing 0
+scale 9
+exag 1.2
+cover snow
+clock days
+dead 54000 14000
+lossword lost
+level outline
+where The Changjin Reservoir, North Korea :: Wild mountains with one narrow road, at minus 30 degrees. :: Chosin is the Japanese name that the American maps used. The outline of the lake is approximate.
+city Hungnam 39.830 127.620 The harbour where the ships waited
+city Pyongyang 39.020 125.750 Capital of North Korea, taken by the UN in October
+flood 150,800 420,850 560,1300 480,1900 300,2500 380,3200 -50,3100 -150,2400 -500,2100 -300,1800 100,1700
+place water 200 2000 Chosin Reservoir :: 
+place town -801 1852 Yudam-ni :: 
+place town 462 667 Hagaru-ri :: Here a runway was cut into the frozen ground.
+place town 943 -580 Koto-ri :: 
+place pass -377 1111 Toktong Pass :: Held for five days by a single company.
+place pass 943 -1420 Funchilin Pass :: The bridge that had to come by air.
+side a #b8322c
+side b #1668a8
+phase 130 04:00 27 November 1950: into the cold :: MacArthur has promised to be home by Christmas. American Marines go up a mountain road to a frozen lake. Nobody knows that 120,000 Chinese soldiers have marched there by night, many of them in thin cotton shoes. :: attested=The hidden army and its lack of winter clothes. ; disputed=Its strength. Some give 60,000 men in the fight.
+phase 120 The bugles :: In the night they attack from all sides, at every village along the road at once. Rifles freeze. Medics keep morphine in their mouths, so that it stays liquid. :: attested=The attacks of 27 and 28 November and the frost.
+phase 120 East of the lake :: An American army group of about 2,500 men tries to break out on 1 December. The trucks with the wounded are caught on the road. About a thousand come through over the ice. :: attested=The end of the group and the losses.
+phase 130 One hill, one company :: The Marines fight their way back from Yudam-ni. On Toktong Pass Fox Company has held the road for five days. "We are attacking in another direction," says General Smith. :: attested=The stand of Fox Company. ; tradition=Smith's words, which are handed down in several forms.
+phase 130 The bridge :: South of Koto-ri the only bridge is blown up. Aircraft drop a new one in pieces, on parachutes. The whole column rolls over it. On the hills around, whole Chinese companies lie frozen to death in their positions. :: attested=The dropped bridge and the frozen soldiers.
+phase 110 Hungnam :: By Christmas 105,000 soldiers and almost as many Korean refugees have left by ship. China has pushed the UN out of the north, at a terrible price. The war goes on until 1953. :: attested=The evacuation. ; estimated=The number of refugees, usually given as 86,000 to 100,000.
+unit c_59 a foot 15000 chinese-1950 -2300,1000,60,700,200 59th Division :: 
+-1500,1100 | !-650,1000 *0.8 | !*0.65 | !-600,700 *0.5 | *0.45 | .
+unit c_79 a foot 15000 chinese-1950 -1600,4000,160,900,200 79th Division :: 
+-1000,2700 | !-850,2050 *0.75 | !*0.62 | !-600,1700,150 *0.55 | *0.5 | .
+unit c_89 a foot 15000 chinese-1950 -3300,2300,95,900,200 89th Division :: 
+-1700,1900 | !-1100,1850 *0.8 | !*0.68 | !-800,1500,120 *0.6 | *0.5 | .
+unit c_58 a foot 15000 chinese-1950 -1200,-600,40,900,200 58th Division :: 
+-300,200 | !200,550,60 *0.78 | !*0.66 | !*0.58 | !300,-200,100 *0.5 | *0.45
+unit c_60 a foot 15000 chinese-1950 -900,-2000,60,900,200 60th Division :: 
+200,-900 | !700,-500,80 *0.85 | !*0.75 | !*0.68 | !600,-1300,90 *0.5 | *0.45
+unit c_80 a foot 25000 chinese-1950 1700,3900,200,900,220 80th and 81st Divisions :: 
+1000,2700 | !750,2300 *0.82 | !700,1500,185 *0.65 | !650,1100 *0.6 | *0.55 | .
+unit c_26 a foot 20000 chinese-1950 2700,3500,210,900,220 26th Army :: It arrived too late, held up by frost and hunger.
+- | - | 2000,2000 | 1500,700 | !1300,-300,230 *0.75 | !1200,-900 *0.65
+unit u_y b foot 8000 american-1944 -801,1700,-10,450,250 5th and 7th Marines :: 
+!-810,1900 *0.98 | !*0.88 | !-700,1600,150 *0.82 | !300,680,120,250,400 *0.72 @0-1 | !950,-600,160 *0.66 @0-1 | 1230,-2700 *0.65
+unit u_f b foot 240 american-1944 -377,1111,-60,90,50 Fox Company :: 
+. | !*0.75 | !*0.5 | . | 940,-550,160 @0-1 | 1230,-2550
+unit u_h b foot 4000 american-1944 462,650,0,250,200 Men at Hagaru-ri :: Cooks, drivers and clerks fought here too.
+. | !*0.9 | !*0.85 | !*0.82 | !940,-700,160 *0.77 @0-1 | 1250,-2850
+unit u_k b foot 4200 american-1944 943,-560,-10,250,200 Men at Koto-ri :: With 250 British commandos.
+. | !*0.95 | !700,-100,-20 *0.85 | 940,-560 | !940,-1250,175 *0.8 | 1240,-3000
+unit u_31 b foot 3200 american-1944 650,2100,10,250,250 Task Force Faith :: 
+. | !*0.85 | !~620,1300,180 *0.4 | ~480,700 *0.33 | 940,-650 @0-1 | 1240,-2900
+unit u_t b tank 60 tank 500,350,0,120,200 Tanks :: 
+. | !. | !*0.9 | !. | 960,-800,170 *0.75 @0-1 | 1240,-3100
+unit u_3 b foot 8000 american-1944 1300,-3300,0,500,250 3rd Division :: It came up from the coast to keep the pass open.
+. | . | . | 1230,-2700 | !1150,-2000,-10 *0.95 | 1300,-3600,180
+unit u_p b plane 200 plane-blue 2300,-4800,-20,700,400 Aircraft :: Without them, all agreed, nobody would have got out.
+- | - | !700,1600 | !-500,1400,-20 | !900,-900 | 2000,-3700
+doubt disputed Victory or defeat? :: Both sides are proud of it. China drove the UN out of the north. The Marines broke seven divisions and brought out their wounded and their equipment.

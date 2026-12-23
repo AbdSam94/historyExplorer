@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   18.65
+  ],
+  [
+   20.25,
+   8.51
+  ],
+  [
+   29.56,
+   11.63
+  ],
+  [
+   41.98,
+   10.67
+  ],
+  [
+   53.45,
+   9.96
+  ],
+  [
+   64.21,
+   9.86
+  ]
+ ],
+ "lines": [
+  "May, sixteen forty-three. The French general, the Duke of Enghien, is twenty-one years old. The king of France has just died, and Enghien has kept the news to himself. He leads his army through a narrow gap, which the Spanish have left open. At dawn, both armies stand face to face.",
+  "On the right, the French break the Spanish horsemen. On the left, they attack against orders, and are thrown back, and their guns are lost.",
+  "Enghien does not chase the beaten riders. He turns left, behind the Spanish army, and cuts right through to the other wing. In front, the French reserves stop the Spanish attack.",
+  "The German, Walloon and Italian troops leave the field. Only the old Spanish regiments stay, in a square like a fort. They beat back one charge after another.",
+  "Enghien brings up his guns. The Spanish signal that they will talk. But some of them fire at him, and the French storm in, and at first, give no mercy.",
+  "For more than a century, nobody had beaten Spanish infantry in the open. Their old commander lies dead, beside the chair in which he had been carried."
+ ]
+}

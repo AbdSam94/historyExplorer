@@ -1841,5 +1841,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "06:30",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Heat and haze are assumed."
+  }
+ ],
+ "month": 10
 }

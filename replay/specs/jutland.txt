@@ -1,0 +1,43 @@
+at 56.90 5.90
+bearing 0
+scale 9
+exag 1
+sea
+cover sea
+dead 14 11
+count a ships
+count b ships
+lossword lost
+level outline
+where The North Sea, west of Denmark :: Grey, misty water off the Jutland coast. :: The courses follow the times and directions in the accounts, drawn in a simple way.
+city Scapa Flow 58.900 -3.050 The British base in Orkney
+city Wilhelmshaven 53.530 8.110 The German base
+side a #1668a8
+side b #4d5a52
+phase 75 14:30 31 May 1916: the scouts meet :: For two years the two largest fleets in the world have waited. A small steamer lies between them, and ships from both sides come to look at it. So they find each other. :: attested=The first shots at 14:28. ; attested=151 British and 99 German ships.
+phase 55 The run to the south :: Admiral Hipper's battlecruisers turn and lead Beatty south, towards the main German fleet. Two British battlecruisers blow up within half an hour. Some 2,300 men die in them. :: attested=The loss of the Indefatigable and the Queen Mary.
+phase 95 The run to the north :: Now Beatty sees the whole German fleet in front of him. He turns round and leads it north, straight into the arms of Admiral Jellicoe. :: attested=The turn at 16:40.
+phase 45 Crossing the T :: At a quarter past six Jellicoe puts 24 battleships in one line across the German path. All his guns can fire. The Invincible explodes and breaks in two, but the Germans are in a trap. :: attested=The deployment at 18:15 and the loss of the Invincible at 18:30.
+phase 60 The turn away :: Admiral Scheer makes all his ships turn at the same moment and vanishes into the mist. Then he comes back, runs into the same line and turns again. His battlecruisers charge to cover him, and torpedo boats make Jellicoe turn away. :: attested=The turns at 18:33 and 19:17 and the charge of the battlecruisers.
+phase 200 Night :: In the dark the Germans break through behind the British fleet, at close range and under searchlights. By morning they are home. Britain has lost more ships, but its blockade of Germany goes on. :: attested=The way home past Horns Reef and the losses of both sides. ; disputed=Who won. Both sides claimed it.
+unit b_bc a ship 6 battleship -4600,900,110,100,700 Beatty's battlecruisers :: Lion, Princess Royal, Queen Mary, Tiger, New Zealand, Indefatigable.
+-3700,-300,140 | !-2700,-2200,155 *0.66 | !-1300,1300,25 @0-0.95 | !900,2200,95 | !2300,600,170 | 2600,-3000,180
+unit b_5 a ship 4 battleship -4900,1500,115,90,500 Fifth Battle Squadron :: Four of the newest and fastest battleships.
+-4300,700,140 | !-3200,-1200,155 | !-1600,500,25 @0.05-0.95 | !-300,1900,80 | 1400,1300,170 | 1800,-2600,180
+unit b_g a ship 24 battleship -2900,5300,135,500,900 Grand Fleet, Jellicoe :: 24 battleships in six columns.
+-2200,4300 | -1500,3600 | -300,2700,130 | !500,2200,95,120,2600 | !1600,900,185,120,2600 | 2200,-2900,180,400,1000
+unit b_i a ship 3 battleship -1200,4600,135,80,350 Hood's battlecruisers :: Led by the Invincible.
+-600,3900 | 200,3000 | 900,2300,150 | !1300,1700,140 *0.66 | 2300,900,175 | 2700,-2700,180
+unit b_c a ship 34 steam -3700,3300,125,1800,600 British cruisers :: 
+-3000,2200 | -2100,1300 | !-400,1700,120 *0.97 | !700,1700,110 *0.93 | 2000,1300,175 | 1700,-1900,180 *0.91
+unit b_d a ship 80 steam -3300,4300,130,2200,700 British destroyers :: 
+-2500,3200 | !-2300,1300 *0.99 | -700,2600 | 300,2700,100 | !1300,1600,180 | !1700,-1500,190 *0.92
+unit g_bc b ship 5 battleship -900,-2000,-15,90,600 Hipper's battlecruisers :: Lützow, Derfflinger, Seydlitz, Moltke, Von der Tann.
+-1400,-400,-60 | !-1700,-2300,155 @0-0.95 | !-300,700,20 @0.05-0.95 | !300,900,70 | !900,500,80 *0.85 @0-0.4 | 900,-4500,160 *0.8
+unit g_h b ship 22 battleship 300,-5400,-5,150,2600 High Seas Fleet, Scheer :: 16 battleships and six older ones.
+0,-4900 | !-700,-3300,-15 | !-300,200,20 | !200,700,45 | !-900,-300,240 @0-0.5 | !700,-4600,150,150,2600 *0.955 @0-0.9
+unit g_c b ship 11 steam -500,-1300,-15,900,300 German light cruisers :: 
+-900,400 | !-900,-1500,155 | !300,900,30 *0.95 | !500,500 *0.9 | -500,-500,230 | !900,-3800,150 *0.64
+unit g_t b ship 61 steam -200,-3000,-5,1300,900 German torpedo boats :: 
+-400,-2500 | !-1200,-2400 *0.98 | 100,-300,20 | !400,200 | !1000,300,90 *0.95 | !700,-4000,150 *0.92
+doubt disputed Why did they blow up? :: British ammunition was often handled carelessly to fire faster, with doors left open. This probably mattered more than thin armour.

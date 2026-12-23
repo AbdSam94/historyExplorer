@@ -10,7 +10,7 @@ city Patrae 38.246 21.735 Antony's winter quarters
 city Corcyra 39.624 19.922 Held by Octavian's side
 city Nicopolis 39.012 20.733 City founded by Octavian after the victory
 place camp -3336 1429 Octavian's camp :: His army under Taurus watched from the shore. Position approximate.
-place camp -278 2728 Antony's camp :: On the Actium side.
+place camp -430 2935 Antony's camp :: On the Actium side.
 phase 120 06:00 Antony comes out :: Antony has been shut inside the gulf for months and his men are short of food. His big galleys row out through the strait. Octavian's lighter ships wait in a long line at sea. :: attested=Antony's fleet left the gulf in the morning. ; disputed=Antony had perhaps 140 to 230 warships besides Cleopatra's; older totals reach 500.
 phase 240 Hours of waiting :: Around noon the fleets face each other. Octavian stays out of range, because Antony's heavy ships are safest near the shore. Agrippa commands on the left, against Antony himself. :: attested=The pause at noon and who faced whom.
 phase 120 Ramming and boarding :: Antony's left moves first, and Agrippa stretches his line to get round Antony's right. Small ships swarm round the big ones. Neither side is winning. :: attested=The fighting was undecided through the afternoon. ; approximate=The stretching of the lines to the north.

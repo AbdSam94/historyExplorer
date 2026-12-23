@@ -1,0 +1,46 @@
+# dead 1500 70000
+at 40.3530 115.6000
+bearing 0
+scale 1.6
+exag 1.4
+cover steppe
+clock days
+river 60 -4719,507 -3017,-299 -2354,-2127 -1437,-2488 -498,-2300 1129,-3468 313,-5574 River in the south :: The only water nearby. Part of this land lies under a lake today.
+where Tumu, in Hebei, China :: A dry slope between bare mountains in the north and a river in the south. :: Tumu was a small post station on the road to Beijing. The lines are approximate.
+city Beijing 39.904 116.407 Capital of the Ming, 100 km away
+city Datong 40.077 113.300 The fort where the emperor turned back
+city Xuanhua 40.610 115.040 Then Xuanfu, the last strong place behind him
+city Yu 39.840 114.570 Home of Wang Zhen
+place town 0 2363 Tumu :: A post station with a low wall.
+place town 3711 -903 Huailai :: The walled town, about 10 km away. The place is approximate.
+place opencamp -106 1737 Camp of the emperor :: Without a well or a stream.
+phase 90 06:00 August 1449: an emperor in the rain :: Esen, leader of the Oirat Mongols, has attacked the border. The young emperor Yingzong wants to lead the army himself. His favourite, the eunuch Wang Zhen, agrees. For days the men march in heavy rain, with little food. At Datong they turn back. :: attested=The march, the rain and the hunger.
+phase 90 31 August: a camp without water :: The Mongols have already destroyed the rearguard. The army stops at Tumu. The walls of Huailai are only 10 km away, and the ministers beg to go on. Wang Zhen says no. He is waiting for his baggage. :: attested=The refusal and the lost rearguard.
+phase 90 The river is closed :: There is no water at Tumu. The river lies to the south, and Esen sends riders to stand between it and the thirsty army. By morning the camp is surrounded. :: attested=The blocked river and the circle round the camp.
+phase 60 1 September: down to the water :: Esen offers to talk. Wang Zhen does not listen. He orders the whole army to march to the river, and all order is lost on the way. :: attested=The offer and the march to the river.
+phase 90 Twenty thousand riders :: The Mongols attack from all sides. They are only 20,000, and Esen himself does not even take part. But the thirsty soldiers can hardly fight. Nearly half of the army is lost. :: attested=The attack and the 20,000 riders. ; disputed=The size of the Ming army.
+phase 60 An emperor in Mongol hands :: One of his own officers kills Wang Zhen. The emperor is caught and led away. But Beijing puts his brother on the throne, closes its gates and holds out. A year later the Mongols send Yingzong home. :: attested=The capture, the new emperor and the return in 1450.
+unit o_e a horse 4000 mongol -3977,2988,90,600,160 Esen Taishi :: Leader of the Oirats. He watched from the west.
+-3181,2919 | . | -2333,2363 | . | . | -1856,1877
+unit o_n a horse 5000 horse-archer -3446,4309,120,700,180 Riders from the north :: They had followed the army for days.
+-2333,3822 | -1591,3336,130 | 265,3266,180 | 265,2780,180 | !318,1807,180 *0.9227 | 424,1320
+unit o_w a horse 5000 mongol -4242,2224,90,700,180 Riders from the west :: Archers on small, tough horses.
+-3075,1877 | -2651,1598 | -1909,1181 | -1591,764 | !-795,209,90 *0.9072 | -530,-348
+unit o_s a horse 6000 mongol-lancer -4507,1181,100,700,180 Riders at the river :: They closed the way to the water.
+-3287,486 | -2333,-209 | -265,-1390,0,1500,130 | . | !-212,-626,0 *0.8918 | 636,-209
+unit d_k b horse 5000 ming-rider -3446,2780,90,500,180 Emperor Yingzong :: 21 years old, with his bodyguard.
+-1856,2363 | -159,1737,180 | . | -106,903,180 | !-53,486 *0.3658 | *0.1846
+unit d_w b foot 15000 ming -2916,2988,90,600,300 Wang Zhen and the baggage :: He would not leave his carts behind.
+-1326,2571 | 53,2154,180 | . | 53,1460 | !0,1320 *0.547 | ~795,1668 *0.4564 @0-1 
+unit d_1 b foot 28000 ming -1856,2571,90,900,320 Foot soldiers, front :: Called up in a few days, without enough food.
+-530,2085 | 0,1460,180 | . *0.9909 | -159,0,180,1200,260 | !-106,-209 *0.5017 | ~1750,278 *0.4201 @0-1 
+unit d_2 b foot 28000 ming -2651,2085,90,900,320 Foot soldiers, west :: They saw the first arrows.
+-1379,1877 | -795,1668,270 | . *0.9909 | -848,556,200 | !-689,486 *0.5017 | ~1591,1112 *0.4383 @0-1 
+unit d_3 b foot 28000 ming -1485,3197,90,900,320 Foot soldiers, east :: Many of them got away to the mountains.
+53,2571 | 848,1807,90 | . *0.9909 | 689,486,170 | !689,486 *0.6376 | ~2227,1737 *0.547 @0-1 
+unit d_g b foot 16000 ming-gun -795,2988,90,900,120 Men with firearms :: Thousands of guns were found on the field later.
+636,2571 | 424,2085,0 | . *0.9909 | 424,1043,180 | !477,1043 *0.547 | ~1591,1877 *0.4745 @0-1 
+unit d_r b horse 10000 ming-rider -795,2015,90,900,200 Cavalry :: Hungry riders on thirsty horses.
+265,1668 | 318,1181,180 | . *0.9909 | 530,-417,180 | !477,-417 *0.5923 | ~2545,-278 *0.5289 @0-1 
+doubt disputed How many fought :: Many books give the emperor 500,000 men. The real number was probably much smaller. This replay shows 130,000, which is a guess.
+doubt approximate The road and the river :: The river of that time and the town of Huailai lie partly under a modern lake. They are placed approximately.

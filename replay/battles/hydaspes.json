@@ -4162,5 +4162,28 @@
     5703
    ]
   ]
- }
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "night",
+   "weather": "storm",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "Alexander crossed during a night of thunder and rain."
+  },
+  {
+   "at": "07:12",
+   "light": "dawn"
+  },
+  {
+   "at": "07:30",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "mud",
+   "sure": "attested",
+   "note": "The ground was still so wet that the chariots stuck."
+  }
+ ],
+ "month": 5
 }

@@ -1,0 +1,68 @@
+at 35.8880 14.5180
+bearing 180
+scale 0.6
+exag 1.5
+sea
+cover mediterranean
+clock days
+level detailed
+lossword lost
+dead 2700 28000
+where The Grand Harbour, Malta :: Long, narrow tongues of land reach into a deep harbour. Forts stand on their tips. :: Valletta was built on the bare hill of Sciberras after the siege. The forts Saint Angelo and Saint Elmo still stand.
+city Mdina 35.886 14.403 The old capital in the middle of the island
+city Istanbul 41.01 28.98
+city Syracuse 37.075 15.287 The relief army came from Sicily
+place fort;size=230 60 -2380 Fort St Elmo :: A small star-shaped fort at the mouth of the harbour.
+place fort;size=170 -200 -620 Fort St Angelo :: The seat of Grand Master de Valette.
+place town;size=460;style=desert;landmark=church -600 -80 Birgu :: The town of the Knights.
+place town;size=300;style=desert;landmark=null 210 -20 Senglea ::
+place fort;size=110 20 430 Fort St Michael ::
+wall 12 -1150,350 -900,520 -600,560 -440,480 Walls of Birgu ::
+wall 12 -260,560 20,610 240,520 Walls of Senglea ::
+place opencamp;size=700 3200 2300 Ottoman camp at Marsa ::
+place hill -601 1500 Santa Margherita :: Ottoman guns stood here.
+place hill 1203 -1500 Mount Sciberras :: Bare rock in 1565. Valletta stands on it today.
+side a #b8322c
+side b #2f7d4f
+view 1 400,400,3300,150,30
+view 2 300,-2000,2100,-60,26
+view 3 200,-1900,1800,-40,24
+view 4 500,200,1600,-50,24
+view 5 -300,900,2000,30,24
+view 6 3600,1600,2700,-30,26
+phase 60 06:00 18 May 1565: the sails :: Sultan Suleiman the Magnificent sends almost 200 ships and more than 30,000 men to Malta. The island belongs to the Knights of Saint John. Grand Master Jean de Valette is about 70 years old and has some 6,000 people who can fight. :: attested=The date, the fleet and the defenders. ; disputed=The Ottoman army: estimates go from 22,000 to 48,000.
+phase 120 The little fort :: The Ottomans first want Saint Elmo, because it closes the harbour for their fleet. They think that it needs a few days. Three dozen guns turn the walls into rubble. Every night boats bring fresh men over and take the wounded away. :: attested=The guns, the rubble and the boats at night.
+phase 90 Thirty days :: The fort falls on 23 June, after almost a month. Some 1,500 defenders are dead, but also 6,000 Ottomans, among them half of the Janissaries in the army. The old corsair Dragut is killed too. Both sides cut off the heads of prisoners. :: attested=The date, the losses on both sides and the killings. ; disputed=Who fired the shot that killed Dragut.
+phase 90 Boats over the hill :: The Ottomans drag 100 small boats over the hill into the inner harbour. On 15 July a thousand Janissaries row towards Senglea. Five hidden guns at the water wait until they are close. After two salvos nearly all the boats are gone, and 800 men are dead. :: attested=The boats, the hidden guns and the 800 dead.
+phase 120 Through the wall :: On 7 August the walls of Birgu are broken and the town seems lost. Then the attackers suddenly turn back. Horsemen from Mdina have raided their camp, and they think that a relief army has come. Later in August old de Valette himself leads men to the broken wall, by one account. :: attested=The breach, the raid and the retreat. ; disputed=What exactly happened between 19 and 21 August.
+phase 90 The great relief :: On 7 September about 8,000 men from Sicily land in the north. The Ottomans, tired and sick, go back to their ships and lose one more fight. Perhaps 25,000 of them are dead. On the bare hill the Knights build a new city and call it Valletta. :: attested=The landing, the last fight and the new city. ; disputed=The dead: from 25,000 to 35,000.
+unit k_e a foot 1500 malta-knight:.1,arquebusier:.5,maltese:.4 60,-2320,0,190,110 Garrison of St Elmo :: Spanish soldiers, Maltese and about 100 knights, with everybody who was sent over later.
+. | !*0.5 | !*0.02 | - | - | -
+unit k_b a foot 2400 arquebusier:.4,maltese:.4,malta-knight:.2 -780,330,0,560,60 Birgu :: De Valette led the defence from here.
+. | . | . | !*0.95 | !-780,430 *0.72 | -780,280
+unit k_s a foot 1500 arquebusier:.45,maltese:.4,malta-knight:.15 0,500,0,380,50 Senglea and St Michael :: Melchor de Robles came in July with 600 more men.
+. | . | . | !*0.88 | !*0.6 | .
+unit k_g a gun 5 cannon -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
+. | . | . | !. | . | .
+unit k_m a horse 150 rider 5200,400,-90,120,60 Riders from Mdina :: Captain Vincenzo Anastagi's horsemen.
+. | . | . | . | !3500,1700,120 @0-0.7 | 4800,600
+unit k_r a foot 8000 arquebusier,pikeman-tercio:.5,malta-knight:.05 5400,-2400,150,700,260 Relief from Sicily :: Sent by García de Toledo. Not counted in the 6,100 defenders.
+- | - | - | - | - | !4300,900,120 *0.985 @0-0.7
+unit o_j b foot 6000 janissary 3000,1700,180,650,160 Janissaries :: The sultan's best soldiers.
+2100,-600,160 | !600,-1950,115,420,140 *0.7 | !260,-2230,115,320,140 *0.48 | 1000,1400,180 | !0,820,180,380,140 *0.4 | ~3600,3600,120 *0.38
+unit o_1 b foot 9000 azap,janissary-bow:.3 3500,2100,180,900,200 Siege troops on Sciberras ::
+1900,-900,120 | !750,-1700,110,700,200 *0.85 | !600,-2000,110,500,200 *0.75 | 1700,900,200 | !-650,1050,185,800,180 *0.5 | ~2700,3300,120 *0.38 @0-1
+unit o_2 b foot 9000 azap,janissary-bow:.3 2800,2700,180,900,200 Troops on Santa Margherita ::
+600,1600,190 | -300,1300,180 | . *0.97 | !-600,1000 *0.85 | !-850,850 *0.45 | ~1700,3900,110 *0.36 @0-1
+unit o_s b foot 7000 azap 3700,2700,180,800,200 Sick and reserve in the camp ::
+. | . *0.93 | . *0.85 | . *0.75 | !*0.5 | !~3900,3300,120 *0.35
+unit o_c b foot 1500 azap,saracen:.5 4200,1500,170,350,120 Corsairs from Algiers and Tripoli :: Dragut, the most feared captain of his time, brought some of them.
+. | !1900,-1300,90 *0.9 @0-0.95 | . *0.85 | !30,850,180 *0.6 | 900,1300 *0.45 | ~3700,3600 *0.4 @0-1
+unit o_b b ship 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissaries :: Pulled over the hill to get past the guns of St Angelo.
+- | - | - | !700,-80,-90 *0.05 @0-0.6 | - | -
+unit o_g b gun 65 siege-gun 3300,2000,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
+2200,-700 | !900,-1700,90,500,40 | !. | !0,1500,180,1200,40 @0-1 | !. | ~2700,3200,120 @0-1
+unit o_f b ship 130 galley 4900,-5000,180,900,500 Ottoman fleet :: It lay in a southern bay first and came to the harbour north of Sciberras when St Elmo had fallen.
+. | . | . | 2300,-3500,180,300,900 | . | .
+doubt disputed The size of the Ottoman army :: De Valette himself once wrote 15,000 and later 40,000. The official historian of the order counts about 30,000. The replay shows 33,000.
+doubt approximate The defenders :: The first garrison was about 6,100 people with servants and galley slaves. The 8,000 men of the relief army came only at the end and are counted on top.

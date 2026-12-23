@@ -1,0 +1,59 @@
+at 40.2680 27.2948
+bearing 55
+scale 1
+exag 1.5
+cover mediterranean
+level detailed
+dead 115 5500
+river 45 -5211,134 -4734,795 -3995,495 -3358,339 -2444,384 -1917,150 -1454,365 -752,-85 -6,-493 519,-519 1074,-462 1600,-447 2154,-5 3516,390 6509,-1167 Granicus :: Today the Biga river. It may have run farther east at that time.
+where The river Biga near Gümüşçay, Turkey :: A small river with steep banks in a wide valley. Behind it the ground rises to a low ridge. :: The ford is placed between Gümüşçay and Çeşmealtı, as the historian N. G. L. Hammond argued. Others place it farther downstream.
+city Abydus 40.195 26.405 Alexander came from here
+city Dascylium 40.133 28.067 Seat of a Persian satrap
+city Troy 39.957 26.239
+place hill 2600 1500 Ridge ::
+side a #7a3fa0
+side b #c2762b
+view 1 700,-500,2700,-35,30
+view 2 1600,-150,1700,-60,24
+view 3 1900,-250,900,-40,20
+view 4 1300,0,1000,-30,20
+view 5 700,300,2300,-35,28
+view 6 400,1700,1300,-40,24
+phase 40 15:30 A river in the way :: In May 334 BC Alexander, 21 years old, has just crossed into Asia. At the little river Granicus the Persian governors wait for him on the far bank. Their horsemen stand in front, and their Greek mercenaries wait far behind. :: attested=The river, the horsemen on the bank and the mercenaries behind them. ; approximate=The hour of the day.
+phase 20 The advice of Memnon :: Memnon, a Greek in Persian service, had warned them to burn the land and avoid a battle. The governors did not want to ruin their people's fields. Now they see Alexander opposite their left wing and move more riders there. :: attested=Memnon's advice, the refusal and the riders moved to the left wing.
+phase 15 The first riders go in :: After a moment of silence Alexander sends Amyntas into the river with one squadron, light horsemen and some foot soldiers. Javelins rain down on them from the high bank. They are pushed back with losses. :: attested=The silence, the first attack and its failure. ; disputed=Whether it was a trick to draw the Persians out of their line.
+phase 20 Cleitus saves the king :: Alexander charges with the rest of the Companions. His lance breaks, and he gets another one. A Persian noble hits him on the helmet. A second one lifts his sword behind him, and Cleitus the Black cuts off the arm. :: attested=The broken lance, the blow on the helmet and the deed of Cleitus.
+phase 30 The bank is lost :: The long Macedonian lances are better than javelins at close quarters. The Persian left gives way first, then the middle. In the end both wings of horsemen flee. The phalanx is across the river too. :: attested=The order in which the Persian line broke.
+phase 45 No mercy for the Greeks :: The Greek mercenaries still stand where they were. Plutarch says that they asked for terms and Alexander refused. The phalanx attacks from the front and the horsemen from all other sides. About 2,000 are taken prisoner. Asia Minor lies open. :: attested=The encirclement and the 2,000 prisoners. ; disputed=How many mercenaries there were and how many died.
+unit m_c a horse 1600 companion 1900,-1050,0,560,90 Companions :: Alexander's own horsemen, armed with long lances.
+. | . | 1750,-850 | !1450,-40,-8,520,90 *0.965 | !1000,700,-30 *0.955 | !-150,1750,95,420,120 *0.95
+unit m_s a horse 200 companion 1500,-850,0,130,60 Squadron of Socrates :: It went first, led by Ptolemy, son of Philip. Twenty-five Companions fell here.
+. | . | !1950,-80 *0.9 | !1750,-60 | 1500,500,10 | !650,2050,-140 *0.87
+unit m_p a horse 900 prodromoi 2350,-900,0,420,70 Scouts and Paeonians :: Light horsemen under Amyntas, son of Arrhabaeus.
+. | . | !2150,-60 *0.985 | !2050,60 | 1800,900,20 | !500,2250,-160 *0.98
+unit m_l a light 1000 peltast,archer:.5 2550,-1200,0,380,90 Agrianians and archers :: Light foot soldiers who fought between the horses.
+. | . | !2350,-250 *0.995 | !2000,-100 | 1800,350 | 900,1500,-20
+unit m_h a foot 3000 hypaspist 1050,-900,0,420,60 Hypaspists :: The guards on foot, under Nicanor, son of Parmenion.
+. | . | 1050,-700 | !850,-250 *0.999 | 700,500 | !350,1300,0 *0.997
+unit m_f a foot 9000 phalangite 80,-950,0,1250,80 Phalanx :: Six battalions with pikes of over four metres.
+. | . | . | 80,-650 | -50,250,5 | !-150,1330,8,900,110 *0.9976
+unit m_t a horse 1800 thessalian -1050,-650,0,480,90 Thessalians :: On the left wing with Parmenion.
+. | . | . | !-1000,130 *0.998 | !-900,800 *0.996 | !-550,2150,130 *0.994
+unit m_g a horse 750 greek-rider -1700,-300,0,280,80 Greek and Thracian horsemen :: The far left.
+. | . | . | !-1600,400 *0.997 | !-1500,1000 | -1300,1900,60
+unit p_m b horse 1600 persian-rider 2450,350,190,460,90 Memnon and Arsames :: Memnon knew the Macedonians. The governors did not trust him.
+. | 2350,300 | !2250,180 *0.99 | !2150,300 *0.93 | ~2700,1900 *0.87 | ~3300,5300 *0.86
+unit p_a b horse 1700 persian-rider 1800,60,180,480,90 Arsites and Spithridates :: Riders from Paphlagonia and Hyrcania.
+. | 1800,-60 | !1800,-90 *0.99 | !1600,150 *0.85 | ~1900,1900 *0.8 | ~2400,5400 *0.79
+unit p_n b horse 1200 persian-rider -350,150,180,420,90 Riders for the left wing :: Moved when the Persians saw where Alexander stood.
+. | 1250,0 @0.1-0.95 | . | !1050,200 *0.9 | ~1000,2300 *0.84 | ~1300,5400 *0.83
+unit p_c b horse 2000 persian-rider 500,-120,180,620,90 Persian centre :: Horsemen of several peoples.
+. | . | . | !500,-40 *0.95 | ~700,2500 *0.88 | ~700,5400 *0.87
+unit p_b b horse 2000 bactrian -900,250,180,560,90 Bactrians :: Riders from what is now Afghanistan.
+. | . | . | !-900,330 *0.98 | ~-600,2700 *0.95 | ~-300,5400 *0.94
+unit p_r b horse 1500 persian-rider -1650,700,180,440,90 Medes and Rheomithres :: The right wing.
+. | . | . | !-1600,720 *0.985 | ~-1500,2900 *0.95 | ~-1300,5300 *0.94
+unit p_g b foot 5000 hoplite 0,1650,180,800,90 Greek mercenaries :: Under the Persian Omares. They were left out of the battle until it was lost.
+. | . | . | . | . | !0,1700,180,560,160 *0.16
+doubt disputed How the battle began :: The replay follows Arrian and Plutarch. Diodorus tells it differently: in his account Alexander crossed at dawn without a fight and the armies met on the far side.
+doubt disputed The size of the Persian army :: Arrian gives 20,000 horsemen and 20,000 mercenaries. A modern study argues for 10,000 horsemen and 4,000 to 5,000 mercenaries. The replay shows 15,000 men.

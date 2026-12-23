@@ -1,0 +1,43 @@
+# dead 5000 10000
+at 8.6250 39.0850
+bearing 270
+scale 1.2
+exag 1.6
+cover mediterranean
+river 30 3540,-1834 2289,-2504 649,-2999 -1084,-2678 -2743,-2302 -4411,-2137 -5986,-1541 -6941,-128 Modjo :: A small river in a narrow valley.
+where Shimbra Kure, in the highlands of Ethiopia :: High, open grassland between hills, about 1,800 m above the sea. :: The field has never been found for certain. This place near Mojo is a rough guess.
+city Harar 9.312 42.124 The heart of the imam's power
+city Zeila 11.354 43.474 Port of Adal on the Red Sea coast
+city Aksum 14.130 38.720 The holy city of the Ethiopian kings
+place opencamp 0 -2110 Camp of the imam :: The place is a guess.
+place opencamp 93 3027 Camp of the emperor :: The place is a guess.
+phase 40 07:00 9 March 1529: a white mark on a black bull :: Imam Ahmad ibn Ibrahim of Adal has marched into the highlands. Emperor Dawit II comes with a far larger army. A chronicler says the Muslims looked like the white mark on the hide of a black bull. :: attested=The two leaders, the date and the chronicler's words.
+phase 40 Do not move your feet :: Ahmad forms three groups: Harla on the right, Somalis on the left, his best men in the centre. They want to attack. He holds them back: do not fight until they have begun to fight you. :: attested=The three groups and the order to wait.
+phase 60 The emperor strikes the right :: The Ethiopians charge the right wing in three lines, one behind the other. The Harla hold. The fight turns round and round like a millstone. :: attested=The charge on the right and the stand of the Harla.
+phase 60 The left breaks :: On the left the Somalis are far outnumbered. Many run, and 3,000 are killed. Their leader Matan stays and fights on with those who are left. :: attested=The broken left, the 3,000 dead and the stand of Matan.
+phase 60 Dust :: The dust is so thick that nobody can see. Some Ethiopians kill each other by mistake. Then the imam's riders come out of the centre, and the great army begins to go back. :: attested=The dust and the fight among friends. ; approximate=The attack from the centre.
+phase 45 The first battle of a long war :: The Ethiopians are pushed back into the men behind them, and thousands die. Ahmad has won, but his own people want to go home. He comes back two years later, and the war lasts until 1543. :: attested=The victory, and the return to Adal.
+unit a_c a horse 560 adal-rider 0,-1284,0,420,110 Ahmad ibn Ibrahim :: The imam with his riders, many from Harar.
+0,-1009 | . | . | . | !-46,550,0 *0.8991 | -46,1559 *0.879
+unit a_m a foot 4000 adal-foot 0,-1009,0,900,160 The Malassay :: The best soldiers of Adal.
+0,-688 | . | !. *0.9697 | !*0.9294 | !0,367 *0.8487 | 0,1192 *0.8184
+unit a_r a foot 4000 adal-foot 1112,-1009,0,900,180 Harla, the right :: They took the first blow and stood.
+1112,-688 | . | !. *0.879 | !*0.7983 | !1019,275 *0.7478 | 1019,1009 *0.7277
+unit a_l a foot 3000 adal-foot -1112,-1009,0,750,180 Somalis, the left :: Far outnumbered. About 3,000 of the wing died.
+-1112,-688 | . | !*0.9496 | !~-1205,-1467 *0.1931 @0-1 | ~-1112,-1926 *0.1124 @0-1 | -741,-1376,0
+unit a_x a foot 1000 adal-foot -788,-1101,0,300,160 Matan ibn Uthman :: Brother-in-law of the imam. He did not run.
+-788,-734 | . | !*0.9496 | !*0.6974 | !-741,-367 *0.5461 | -649,367
+unit e_k b horse 6000 habesha-rider 93,2476,180,900,240 Emperor Dawit II :: The king's own horsemen, under the royal standard.
+93,2018 | . | 463,1376 | 0,1009 | !0,871,180 *0.8801 | ~93,3394 *0.8082 @0-1 
+unit e_a b foot 14000 habesha-foot 1112,2110,180,1500,300 First and second line :: Spearmen from every part of the empire.
+1112,1376 | 1112,1009 | !1112,-321,180 *0.9424 | !*0.8945 | !1066,459 *0.8082 | ~1112,2660 *0.7602 @0-1 
+unit e_b b light 7000 habesha-bow 0,1926,180,1500,160 Archers :: The chronicler counts 10,000 dead among the archers alone.
+0,1192 | 0,734 | !0,0 *0.976 | !*0.9424 | !0,734 *0.8082 | ~-93,2660 *0.7602 @0-1 
+unit e_c b foot 12000 habesha-foot -1112,2110,180,1500,280 Southern wing :: It broke the Somalis and chased them.
+-1112,1376 | -1112,1009 | -1112,183 | !-1205,-917,180 *0.976 | !-1158,-459 *0.8801 | ~-1297,2018 *0.8082 @0-1 
+unit e_r b foot 9000 habesha-foot 0,3394,180,2200,240 The lines behind :: So many men that they could not all fight.
+0,2660 | . | 556,1926 | . | !93,1467 *0.9281 | ~93,3577 *0.8801 @0-1 
+unit e_h b horse 2000 habesha-rider 1946,2110,180,600,200 Riders of the north :: Under the governors of Tigray.
+1946,1376 | . | !1668,-92,170 *0.952 | !*0.9041 | !1761,550 *0.8321 | ~2039,2660 *0.7842 @0-1 
+doubt disputed How many fought :: The chronicler of the imam counts 16,000 riders and 200,000 men on foot for the emperor. That is far too many. This replay shows 50,000, which is a guess.
+doubt disputed The first guns in Ethiopia? :: Some historians think that a few of the imam's men had matchlock guns. The chronicle does not make it clear, so none are shown.

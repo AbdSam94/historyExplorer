@@ -1,0 +1,66 @@
+at 49.128 16.755
+bearing 95
+scale 2.2
+exag 1.6
+cover fields
+dead 8300 32000
+lossword lost
+level outline
+where Austerlitz, today Slavkov u Brna, Czech Republic :: Low hills west of the town, with the Pratzen heights in the middle and frozen ponds in the south. :: The villages and hills stand where they did. The Satschan ponds were drained later and are redrawn by hand.
+city Brno 49.195 16.608 Napoleon's base before the battle
+city Vienna 48.208 16.373 Taken by the French on 13 November
+place hill 27 268 Pratzen heights :: The key to the field.
+place hill -943 350 Staré Vinohrady :: The northern top of the heights.
+place town 2785 -1119 Telnitz :: Today Telnice.
+place town 1655 -952 Sokolnitz :: A village with a castle, today Sokolnice.
+place hill -2990 -594 Santon :: The hill that held the French left.
+place hill -2270 -1295 Žuráň :: Napoleon's first command post.
+place town -1607 3881 Austerlitz :: Today Slavkov u Brna.
+flood 2500,80 3300,60 3450,400 3000,560 2450,420
+side a #1668a8
+side b #2f7d4f
+phase 90 06:30 Mist :: On 2 December 1805, one year after his coronation, Napoleon waits behind a stream. He has left the Pratzen heights empty and made his right wing look weak. He wants the emperors of Russia and Austria to attack it. :: attested=The weak right and the empty heights were a plan. ; estimated=65,000 to 75,000 French, 73,000 to 89,000 allies.
+phase 75 Telnitz and Sokolnitz :: The allies fall for it. Four long columns go down from the heights and storm the villages in the south. Davout's men, who have marched from Vienna, arrive just in time to hold them. :: attested=The attack from about eight o'clock, and Davout's forced march.
+phase 60 The heights :: At about a quarter to nine the sun breaks through. Marshal Soult sends 16,000 men up the Pratzen, into the gap. The last allied column is taken by surprise and fights hard, but loses the hill. :: attested=Soult's attack, its time and its strength.
+phase 90 The Russian Guard :: Grand Duke Constantine leads the Russian Guard uphill and breaks a French battalion. Napoleon sends in the cavalry of his own Guard, and the Russians are driven back. :: attested=The clash of the two Guards on the heights.
+phase 75 The northern road :: In the north Lannes and Murat fight Bagration all morning. In the end he retreats in good order. The allied army is now cut in two. :: attested=The fight between Lannes, Murat and Bagration.
+phase 90 The frozen ponds :: Soult turns south and falls on the back of the allied columns. Many men flee across the ice, and French guns break it. The Holy Roman Empire comes to an end eight months later. :: attested=The attack from behind and the flight over the ice. ; disputed=How many drowned. Napoleon claimed thousands, but few bodies were found.
+unit f_leg a foot 7000 french-line 2000,-1500,0,1500,90 Legrand's division :: They were alone in the south until Davout came.
+. | !2100,-1250 *0.9 | !. *0.87 | . | !. *0.84 | !2100,-650 *0.82
+unit f_dav a foot 8000 french-line 3600,-4200,10,700,200 Davout's corps :: They marched more than 110 km in about two days.
+3300,-3000 | !2600,-1500 *0.92 | !. *0.88 | . | !. *0.84 | !2650,-700 *0.8
+unit f_hil a foot 8000 french-line 100,-1350,0,900,150 Saint-Hilaire's division :: Part of Soult's corps, hidden in the mist.
+. | . | !40,150 *0.92 | !60,300,20 *0.85 | . | !1700,350,70 *0.82
+unit f_van a foot 8000 french-line -800,-1300,0,900,150 Vandamme's division :: Part of Soult's corps.
+. | . | !-800,120 *0.95 | !-850,350 *0.88 | . | !1300,900,80 *0.86
+unit f_ber a foot 11000 french-line -1500,-1900,0,900,200 Bernadotte's corps :: 
+. | . | -1300,-900 | -1300,100 *0.99 | !-1400,900 *0.97 | -800,1500
+unit f_grd a foot 5500 imperial-guard -2000,-1750,0,600,150 Imperial Guard and grenadiers :: Napoleon's last reserve.
+. | . | -1300,-1200 | -700,-250 | . | 700,-100,60
+unit f_gca a horse 1200 horse-1700,cuirassier -1700,-1800,0,400,80 Guard cavalry :: 
+. | . | -1200,-1300 | !-800,500 *0.93 | . | 200,900
+unit f_lan a foot 13000 french-line -2800,-1200,0,1100,170 Lannes's corps :: 
+. | -2700,-500 | !-2650,0 *0.95 | !-2600,350 *0.9 | !-2600,900 *0.88 | .
+unit f_mur a horse 7500 cuirassier,hussar -2050,-900,0,900,120 Murat's cavalry :: 
+. | -2000,-450 | !-1900,0 *0.96 | !-1800,350 *0.92 | !-1800,1000 *0.9 | -1700,1700
+unit f_gun a gun 30 field-gun -1000,-1150,0,3600,40 French guns :: 
+. | . | !-800,-300 | !-800,100 | !. | !700,300,60,1600,40
+unit r_k b foot 5000 austrian 2900,500,200,700,150 Kienmayer's vanguard :: Austrians, leading the way.
+2850,-300 | !2800,-950 *0.85 | !. *0.8 | . | !. *0.72 | ~3000,1500 *0.55
+unit r_1 b foot 13500 russian 2200,900,200,900,220 Dokhturov's column :: Under General Buxhöwden.
+2500,0 | !2600,-750 *0.94 | !. *0.9 | . | !. *0.82 | ~2800,1700,30 *0.55
+unit r_2 b foot 11500 russian 1300,800,200,800,200 Langeron's column :: 
+1700,0 | !1800,-700 *0.94 | !. *0.88 | . | !. *0.78 | ~2500,1500,40 *0.42
+unit r_3 b foot 7500 russian 500,800,205,700,180 Przybyszewski's column :: 
+1000,100 | !1350,-650 *0.94 | !. *0.86 | . | !. *0.7 | !*0.2
+unit r_4 b foot 16000 russian,austrian -200,1200,190,900,250 Kolowrat's and Miloradovich's column :: Kutuzov, the commander, rode with them. He had not wanted to attack.
+-100,900 | -50,700 | !0,500 *0.85 | !200,900 *0.7 | ~300,2100 *0.62 | ~-600,3600 *0.6
+unit r_g b foot 8500 russian -1200,2600,185,700,150 Russian Guard :: The tsar's own soldiers, under his brother Constantine.
+-1200,2100 | -1150,1500 | -1100,1100 | !-900,700 *0.82 | ~-1000,2000 *0.78 | -1500,3500
+unit r_l b horse 5500 heavy-cavalry,hussar -1300,1800,185,900,120 Liechtenstein's cavalry :: 
+-1500,1300 | -1700,900 | !-1750,350 *0.92 | !-1700,750 *0.84 | ~-1600,2000 *0.8 | -1500,3300
+unit r_b b foot 13000 russian,cossack:.3 -2700,1900,180,1200,200 Bagration's men :: 
+-2700,1200 | -2700,700 | !-2650,420 *0.94 | !-2650,750 *0.87 | !-2650,1400 *0.78 | -2500,3000
+unit r_gun b gun 40 field-gun 0,850,190,3600,40 Allied guns :: They lost 186 guns in all.
+. | !900,-250 | !. *0.8 | !*0.6 | *0.5 | !*0.2
+doubt disputed The ponds :: Napoleon's report said that 20,000 men drowned. When the ponds were emptied, only a few bodies were found.

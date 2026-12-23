@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.83
+  ],
+  [
+   17.43,
+   11.97
+  ],
+  [
+   30.2,
+   9.07
+  ],
+  [
+   40.06,
+   10.41
+  ],
+  [
+   51.27,
+   9.02
+  ],
+  [
+   61.1,
+   9.22
+  ]
+ ],
+ "lines": [
+  "August, nineteen twenty. Russia wants to carry its revolution to Germany, over Poland. The armies of Marshal Tukhachevsky have marched six hundred kilometres in six weeks. Warsaw is in front of them. Foreign diplomats pack their bags.",
+  "The Red Army takes a small town, twenty-five kilometres from Warsaw. Workers and students go out, to help the soldiers. After two days of fighting, the town is Polish again.",
+  "North of the city, General Sikorski attacks, though he is outnumbered. The Poles have broken the Soviet codes, and they know what is coming.",
+  "In secret, Marshal Piłsudski has gathered his best divisions, in the south. On the sixteenth of August, they march north. There is almost nobody in front of them.",
+  "In four days, they come up behind the whole Soviet front. The order to retreat comes too late. The cavalry that could have helped is far away.",
+  "Some sixty-five thousand men are taken prisoner. People call it the miracle on the Vistula. Poland keeps its freedom, for nineteen years."
+ ]
+}

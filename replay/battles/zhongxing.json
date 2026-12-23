@@ -1,0 +1,2142 @@
+{
+ "id": "zhongxing",
+ "title": "Siege of Zhongxing, 1210",
+ "summary": "The Mongols shut in a walled capital and tried to flood it, but the dike broke and drowned their own camp.",
+ "date": "May 1209 to January 1210",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Zhongxing, now Yinchuan, in Ningxia, China",
+  "text": "A flat, watered plain between the Helan Mountains and the Yellow River.",
+  "note": "The walls are drawn about where the old town of Yinchuan stands. The canal and the dike are approximate.",
+  "at": [
+   38.468,
+   106.272
+  ],
+  "label": "Siege of Zhongxing",
+  "views": [
+   [
+    "Region",
+    38.468,
+    106.272,
+    2.4
+   ],
+   [
+    "Battlefield",
+    38.468,
+    106.272,
+    36.7
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/zhongxing-region.jpg",
+    "x": 0.78546142578125,
+    "y": 0.375030517578125,
+    "w": 0.019439697265625,
+    "h": 0.017730712890625
+   },
+   {
+    "file": "maps/zhongxing-field.jpg",
+    "x": 0.794806957244873,
+    "y": 0.38378238677978516,
+    "w": 0.0007853507995605469,
+    "h": 0.0005817413330078125
+   }
+  ],
+  "places": [
+   [
+    "Yinchuan",
+    38.466,
+    106.278,
+    "city",
+    1,
+    "The modern city on the same place"
+   ],
+   [
+    "Kaifeng",
+    34.797,
+    114.307,
+    "city",
+    1,
+    "A rich city of the Jin, the rivals of the Western Xia"
+   ],
+   [
+    "Zhongdu",
+    39.889,
+    116.345,
+    "city",
+    1,
+    "Capital of the Jin, who sent no help"
+   ]
+  ]
+ },
+ "terrain": "battles/zhongxing-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 1.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 1.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 34,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Mongols",
+   "short": "Mongols",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Genghis Khan",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Western Xia",
+   "short": "Western Xia",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Emperor Xiangzong",
+     "",
+     ""
+    ],
+    [
+     "Weiming Linggong",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "Perhaps 75,000",
+    "Up to 150,000 reported, probably far too many"
+   ],
+   [
+    "Losses",
+    "Unknown; the flood destroyed the camp",
+    "Unknown"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 75,000 and 40,300."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3208,
+   "hills": 12
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 35,
+   "title": "May 1209: out of the desert",
+   "text": "Genghis Khan has crossed the Gobi. A fort in the Helan Mountains stopped him for two months. Then he pretended to leave, the garrison came out, and he crushed it. Now the last riders flee to the capital.",
+   "sure": [
+    [
+     "attested",
+     "The false retreat at the mountain fort and the defeat of General Weiming Linggong."
+    ]
+   ],
+   "camera": {
+    "r": 87,
+    "f": 238,
+    "dist": 1964,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 39,
+   "title": "The ring closes",
+   "text": "The Mongols surround the city. But they are riders from the steppe. They have never taken a great walled city, and they have hardly any siege machines.",
+   "sure": [
+    [
+     "attested",
+     "The siege from May 1209 and the lack of siege skill."
+    ]
+   ],
+   "camera": {
+    "r": 89,
+    "f": -261,
+    "dist": 675,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "11:00",
+   "play": 15,
+   "title": "A long summer",
+   "text": "Emperor Xiangzong keeps his men on the walls. He asks the Jin, his neighbours in the east, for help. None comes.",
+   "sure": [
+    [
+     "attested",
+     "The defence and the lost hope of help from the Jin."
+    ]
+   ],
+   "camera": {
+    "r": 1557,
+    "f": 581,
+    "dist": 1013,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "11:00",
+   "end": "13:00",
+   "play": 55,
+   "title": "Autumn: a dike against the walls",
+   "text": "If the walls cannot be climbed, perhaps water can break them. The Mongols build a dike and turn the river water of the canals against the city. Slowly the walls begin to soften.",
+   "sure": [
+    [
+     "attested",
+     "The dike and the flooding."
+    ],
+    [
+     "guess",
+     "Where the dike stood."
+    ]
+   ],
+   "camera": {
+    "r": -1538,
+    "f": 973,
+    "dist": 1250,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:30",
+   "play": 51,
+   "title": "January 1210: the water turns round",
+   "text": "The walls are close to falling when the dike breaks. The water pours into the Mongol camp, and the besiegers run for higher ground.",
+   "sure": [
+    [
+     "attested",
+     "The broken dike and the flooded camp."
+    ]
+   ],
+   "camera": {
+    "r": 482,
+    "f": -2556,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "14:30",
+   "end": "16:00",
+   "play": 50,
+   "title": "Peace and a princess",
+   "text": "Both sides have had enough. Xiangzong becomes a vassal. He gives Genghis Khan his daughter Chaka, with camels, falcons and cloth. The road into China is open.",
+   "sure": [
+    [
+     "attested",
+     "The submission, the marriage and the tribute."
+    ]
+   ],
+   "camera": {
+    "r": 315,
+    "f": -1975,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "m_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Genghis Khan",
+   "men": 25000,
+   "led": "Genghis Khan",
+   "about": "Three years earlier he had united all the Mongols.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     148.0,
+     -3428.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     148.0,
+     -3428.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     148.0,
+     -1917.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     148.0,
+     -1917.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     148.0,
+     -1917.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     148.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     148.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     148.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     148.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     148.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:38",
+     148.0,
+     -1685.0,
+     180.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "14:12",
+     593.0,
+     -2847.0,
+     180.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9954,
+     0.85
+    ],
+    [
+     "14:30",
+     593.0,
+     -2847.0,
+     180.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9695,
+     0.85
+    ],
+    [
+     "14:34",
+     593.0,
+     -2847.0,
+     180.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9695,
+     0.85
+    ],
+    [
+     "15:08",
+     593.0,
+     -2847.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9695,
+     0.05
+    ],
+    [
+     "15:42",
+     222.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9695,
+     0.05
+    ],
+    [
+     "16:00",
+     222.0,
+     -1685.0,
+     0.0,
+     1500.0,
+     260.0,
+     0,
+     0,
+     0.9695,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_l",
+   "side": "a",
+   "kind": "horse",
+   "label": "Left wing",
+   "men": 25000,
+   "led": "Genghis Khan",
+   "about": "Lancers and archers, each man with several horses.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mongol-lancer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -2076.0,
+     -3138.0,
+     20.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -2076.0,
+     -3138.0,
+     20.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     -1260.0,
+     -1046.0,
+     40.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.9985,
+     0.25
+    ],
+    [
+     "07:30",
+     -1260.0,
+     -1046.0,
+     40.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.9949,
+     0.25
+    ],
+    [
+     "07:34",
+     -1260.0,
+     -1046.0,
+     40.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     0.9949,
+     0.25
+    ],
+    [
+     "08:42",
+     -1260.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "09:00",
+     -1260.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "11:00",
+     -1260.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "11:06",
+     -1260.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "12:36",
+     -1631.0,
+     1046.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "13:00",
+     -1631.0,
+     1046.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "13:04",
+     -1631.0,
+     1046.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "14:12",
+     -2298.0,
+     1395.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9926,
+     0.85
+    ],
+    [
+     "14:30",
+     -2298.0,
+     1395.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9797,
+     0.85
+    ],
+    [
+     "14:34",
+     -2298.0,
+     1395.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9797,
+     0.85
+    ],
+    [
+     "15:42",
+     -1483.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9797,
+     0.05
+    ],
+    [
+     "16:00",
+     -1483.0,
+     755.0,
+     90.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9797,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_r",
+   "side": "a",
+   "kind": "horse",
+   "label": "Right wing",
+   "men": 20000,
+   "led": "Genghis Khan",
+   "about": "They burn the villages and feed their horses on the fields.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     2076.0,
+     -3138.0,
+     340.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     2076.0,
+     -3138.0,
+     340.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     1779.0,
+     -1395.0,
+     330.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1779.0,
+     -1395.0,
+     330.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     1779.0,
+     -1395.0,
+     330.0,
+     1300.0,
+     240.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     1557.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1557.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     1557.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.25
+    ],
+    [
+     "13:00",
+     1557.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "13:04",
+     1557.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9949,
+     0.05
+    ],
+    [
+     "14:12",
+     2372.0,
+     1046.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9941,
+     0.85
+    ],
+    [
+     "14:30",
+     2372.0,
+     1046.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9898,
+     0.85
+    ],
+    [
+     "14:34",
+     2372.0,
+     1046.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9898,
+     0.85
+    ],
+    [
+     "15:42",
+     1631.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9898,
+     0.05
+    ],
+    [
+     "16:00",
+     1631.0,
+     581.0,
+     270.0,
+     1500.0,
+     220.0,
+     0,
+     0,
+     0.9898,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "m_d",
+   "side": "a",
+   "kind": "foot",
+   "label": "Men with spades",
+   "men": 5000,
+   "led": "Genghis Khan",
+   "about": "Prisoners and herders. The number is a guess.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "citizen",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -2002.0,
+     -2150.0,
+     0.0,
+     700.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -2002.0,
+     -2150.0,
+     0.0,
+     700.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -2002.0,
+     -2150.0,
+     0.0,
+     700.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -2002.0,
+     -2150.0,
+     0.0,
+     700.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -1557.0,
+     -581.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -1557.0,
+     -581.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:04",
+     -1557.0,
+     -581.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:12",
+     -2446.0,
+     -232.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.9542,
+     0.85
+    ],
+    [
+     "14:30",
+     -2446.0,
+     -232.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.6949,
+     0.85
+    ],
+    [
+     "16:00",
+     -2446.0,
+     -232.0,
+     90.0,
+     900.0,
+     80.0,
+     0,
+     0,
+     0.6949,
+     0.05
+    ]
+   ],
+   "from": "11:00"
+  },
+  {
+   "id": "x_h",
+   "side": "b",
+   "kind": "horse",
+   "label": "Weiming Linggong's riders",
+   "men": 8000,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "Armoured horsemen, all that is left of the mountain garrison.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "cataphract",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -74.0,
+     -1627.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     -74.0,
+     -1627.0,
+     0.0,
+     900.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     74.0,
+     -116.0,
+     0.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.8476,
+     0.85
+    ],
+    [
+     "07:30",
+     74.0,
+     -116.0,
+     0.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.4921,
+     0.85
+    ],
+    [
+     "07:34",
+     74.0,
+     -116.0,
+     0.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.4921,
+     0.85
+    ],
+    [
+     "08:08",
+     74.0,
+     -116.0,
+     180.0,
+     600.0,
+     160.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "08:42",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "09:00",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "11:00",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "13:00",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "14:30",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ],
+    [
+     "16:00",
+     74.0,
+     465.0,
+     180.0,
+     600.0,
+     140.0,
+     0,
+     0,
+     0.4921,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Western wall",
+   "men": 9000,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "Crossbowmen behind the battlements.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:34",
+     "08:59",
+     "front"
+    ],
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.9391,
+     0.25
+    ],
+    [
+     "11:00",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.8578,
+     0.25
+    ],
+    [
+     "13:00",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.8578,
+     0.05
+    ],
+    [
+     "14:30",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.7968,
+     0.05
+    ],
+    [
+     "16:00",
+     89.0,
+     -261.0,
+     180.0,
+     1000.0,
+     60.0,
+     0,
+     0,
+     0.7968,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Northern wall",
+   "men": 9000,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "This side faced the dike.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9187,
+     0.25
+    ],
+    [
+     "13:00",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.8375,
+     0.05
+    ],
+    [
+     "14:30",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.7359,
+     0.05
+    ],
+    [
+     "16:00",
+     -408.0,
+     494.0,
+     270.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.7359,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Southern wall",
+   "men": 9000,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "Soldiers and townsmen.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-crossbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:05",
+     "10:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9187,
+     0.25
+    ],
+    [
+     "13:00",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9187,
+     0.05
+    ],
+    [
+     "14:30",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9187,
+     0.05
+    ],
+    [
+     "16:00",
+     593.0,
+     494.0,
+     90.0,
+     1300.0,
+     60.0,
+     0,
+     0,
+     0.9187,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_g",
+   "side": "b",
+   "kind": "foot",
+   "label": "Palace guard",
+   "men": 5000,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "They stayed with the emperor.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-ancient",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "16:00",
+     89.0,
+     668.0,
+     180.0,
+     500.0,
+     160.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "x_t",
+   "side": "b",
+   "kind": "horse",
+   "label": "The tribute",
+   "men": 300,
+   "led": "Emperor Xiangzong, Weiming Linggong",
+   "about": "Camels, falcons and bales of cloth.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "camel",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:00",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:34",
+     89.0,
+     -116.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "15:42",
+     148.0,
+     -1162.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     148.0,
+     -1162.0,
+     180.0,
+     300.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "from": "14:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Walls of Zhongxing",
+   "kind": "wall",
+   "height": 12,
+   "line": [
+    [
+     -482.0,
+     -349.0
+    ],
+    [
+     -482.0,
+     1336.0
+    ],
+    [
+     667.0,
+     1336.0
+    ],
+    [
+     667.0,
+     -349.0
+    ],
+    [
+     -482.0,
+     -349.0
+    ]
+   ],
+   "r": -482.0,
+   "f": -349.0,
+   "note": "Too high for an army without siege machines."
+  },
+  {
+   "name": "Mongol dike",
+   "kind": "wall",
+   "height": 4,
+   "line": [
+    [
+     -1631.0,
+     -1104.0
+    ],
+    [
+     -1260.0,
+     -116.0
+    ],
+    [
+     -815.0,
+     639.0
+    ]
+   ],
+   "r": -1631.0,
+   "f": -1104.0,
+   "note": "Built to turn the water against the city. The place is a guess."
+  },
+  {
+   "name": "Zhongxing",
+   "kind": "city",
+   "r": 89.0,
+   "f": 813.0,
+   "note": "Capital of the Western Xia, a kingdom of the Tangut people."
+  },
+  {
+   "name": "Mongol camp",
+   "kind": "camp",
+   "r": 297.0,
+   "f": -2034.0,
+   "note": "On low ground near the canal. The place is a guess."
+  },
+  {
+   "name": "Palace",
+   "kind": "town",
+   "r": 89.0,
+   "f": 232.0,
+   "note": "Home of Emperor Xiangzong."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "approximate",
+   "How many fought",
+   "No reliable count survives. The Mongols may have had about 75,000 men. Reports give the Western Xia up to 150,000, which is probably far too many. This replay shows 40,000."
+  ],
+  [
+   "guess",
+   "The losses",
+   "No source gives them. The numbers here only show that the siege was slow and the fighting small."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Mongols",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ],
+  [
+   "guess",
+   "Losses of Western Xia",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Zhongxing, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "river": {
+  "name": "Canal from the Yellow River",
+  "note": "Old canals still water this plain. The line is approximate. Its old course is approximate, and it is drawn wider than life.",
+  "width": 60,
+  "line": [
+   [
+    5597,
+    -2484
+   ],
+   [
+    5315,
+    -2378
+   ],
+   [
+    5025,
+    -2300
+   ],
+   [
+    4729,
+    -2246
+   ],
+   [
+    4433,
+    -2191
+   ],
+   [
+    4143,
+    -2111
+   ],
+   [
+    3859,
+    -2013
+   ],
+   [
+    3574,
+    -1920
+   ],
+   [
+    3261,
+    -1846
+   ],
+   [
+    2945,
+    -1787
+   ],
+   [
+    2631,
+    -1717
+   ],
+   [
+    2327,
+    -1614
+   ],
+   [
+    2027,
+    -1493
+   ],
+   [
+    1714,
+    -1383
+   ],
+   [
+    1405,
+    -1347
+   ],
+   [
+    1094,
+    -1326
+   ],
+   [
+    785,
+    -1286
+   ],
+   [
+    480,
+    -1219
+   ],
+   [
+    175,
+    -1150
+   ],
+   [
+    -133,
+    -1107
+   ],
+   [
+    -454,
+    -1087
+   ],
+   [
+    -774,
+    -1065
+   ],
+   [
+    -1091,
+    -1018
+   ],
+   [
+    -1405,
+    -946
+   ],
+   [
+    -1715,
+    -848
+   ],
+   [
+    -2029,
+    -775
+   ],
+   [
+    -2331,
+    -736
+   ],
+   [
+    -2614,
+    -699
+   ],
+   [
+    -2896,
+    -661
+   ],
+   [
+    -3182,
+    -643
+   ],
+   [
+    -3467,
+    -616
+   ],
+   [
+    -3753,
+    -597
+   ],
+   [
+    -4038,
+    -570
+   ],
+   [
+    -4317,
+    -518
+   ],
+   [
+    -4591,
+    -443
+   ],
+   [
+    -4879,
+    -354
+   ],
+   [
+    -5171,
+    -284
+   ],
+   [
+    -5468,
+    -236
+   ]
+  ]
+ },
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear, dry weather is assumed for most of the siege."
+  },
+  {
+   "at": "11:00",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed"
+  },
+  {
+   "at": "13:00",
+   "light": "dawn",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "The hour and the weather are assumed."
+  },
+  {
+   "at": "14:30",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 5
+}

@@ -8,10 +8,11 @@ const yr = y => y < 0 ? `${-y} BC` : `${y}`;
 const span = w => w.start === w.end ? yr(w.start) : w.start < 0 && w.end < 0 ? `${-w.start}–${yr(w.end)}` : w.start < 0 ? `${yr(w.start)} – AD ${w.end}` : `${w.start}–${w.end}`;
 const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const age = c => c === -99 ? 'before 4000 BC' : `${nth(Math.abs(c))} century${c < 0 ? ' BC' : ''}`;
-const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f]/g, '').replace(/đ/g, 'd').toLowerCase().replace(/ı/g, 'i').replace(/ة/g, 'ه').replace(/ى/g, 'ي'); // Arabic vowel signs and letter variants are left out as well
+const tr = s => window.lang?.tr(s) ?? s; // lang/lang.js translates what is on the page; this is for text that has to be known here
 const NAMES = [['Europe', 50, 20, 1], ['Asia', 48, 90, 1], ['Africa', 8, 20, 1], ['North America', 45, -102, 1], ['South America', -12, -58, 1], ['Australia', -25, 134, 1],
   ['Spain', 40.2, -4.2, 5], ['France', 46.6, 2.4, 4], ['England', 52.6, -1.4, 7], ['Germany', 51.2, 10, 5], ['Italy', 42.8, 12.4, 5], ['Greece', 39.3, 21.8, 7], ['Turkey', 39, 33.5, 3], ['Egypt', 27, 29.5, 3], ['Syria', 35, 38.5, 5], ['Iraq', 32.8, 43.2, 5], ['Iran', 32.5, 54, 3], ['Saudi Arabia', 24, 44.5, 3], ['Tunisia', 34.2, 9.4, 7], ['Poland', 52, 19.3, 5], ['Ukraine', 49, 31.5, 4], ['Russia', 56, 39, 4], ['Hungary', 47.1, 19.4, 7], ['Serbia', 44, 20.8, 8], ['Bulgaria', 42.7, 25.3, 7], ['India', 22, 79, 3], ['Pakistan', 29.5, 68.5, 4], ['Afghanistan', 33.8, 66, 4], ['China', 32.5, 104, 3], ['Mongolia', 46.5, 103, 4], ['Korea', 37.8, 128, 5], ['Japan', 36.2, 138.3, 4], ['Vietnam', 15, 108, 5], ['Philippines', 12.5, 122.8, 4], ['Ethiopia', 9, 39.5, 3], ['Peru', -9.5, -75.5, 3], ['Mexico', 24, -102.5, 3], ['United States', 39.5, -98, 3], ['Canada', 51, -85, 3], ['Haiti', 19.2, -72.8, 12]];
-let battles, wars, more, events, map, trips, borders, past, list = [];
+let battles, wars, more, events, reading, pages, map, trips, borders, past, list = [];
 const at = { century: null, war: null, battle: null, event: null, layers: new Set(['battle', 'explore', 'invent', 'science', 'build', 'art', 'turn', 'harm']), wide: new Set(), campaign: null, stop: 0, replay: false, only3d: false, q: '' };
 const warOf = {}, battleOf = {}, inWar = {};
 
@@ -27,6 +28,9 @@ function prepare() {
   for (const e of events) e.text = plain([e.name, e.place, e.who, e.what, past.layers.find(l => l[0] === e.layer)[1], yr(e.year)].join(' '));
   for (const b of battles) b.text = plain([b.name, b.country, b.a.name, b.a.led, b.b.name, b.b.led, warOf[b.war].name, warOf[b.war].group || '', yr(b.year)].join(' '));
 }
+function names() { // what the search also finds in the chosen language
+  for (const e of events) e.local = plain([e.name, e.place, e.who].map(tr).join(' ')); for (const b of battles) b.local = plain([b.name, b.country, b.a.name, b.a.led, b.b.name, b.b.led, warOf[b.war].name].map(tr).join(' '));
+}
 // ---------- panels ----------
 // Each panel folds to its name. The choice is kept in the browser, next to the replay's own panels (same key, other names).
 const saved = () => { try { return JSON.parse(localStorage.getItem('panels')) || {}; } catch { return {}; } };
@@ -37,12 +41,12 @@ function folds() {
   for (const b of document.querySelectorAll('.fold')) { const off = shut[b.dataset.fold]; b.setAttribute('aria-expanded', !off); b.title = b.ariaLabel = `${off ? 'Show' : 'Hide'} ${b.dataset.fold === 'mapList' ? 'the list' : 'the centuries'}`; }
   $('hide').textContent = all ? 'Show' : 'Hide'; $('hide').ariaLabel = `${all ? 'Show' : 'Hide'} the panels`;
   $('title').textContent = shut.mapList && view.querySelector('h2')?.textContent || 'History explorer'; $('sub').textContent = shut.mapList ? view.querySelector('.when')?.textContent || (at.century || at.q ? $('count')?.textContent || '' : '') : '';
-  const c = $('bars').querySelector('[aria-pressed=true]')?.ariaLabel.replace(/, \d+ on the map$/, ''), y = borders.state.said; $('nowtime').textContent = (c ? c[0].toUpperCase() + c.slice(1) : 'All centuries') + (y ? `, borders of ${y}` : ''); $('nowtime').ariaLabel = `Show the centuries. Now: ${$('nowtime').textContent}`;
+  const on = $('bars').querySelector('[aria-pressed=true]'), c = on && age(+on.dataset.c), y = borders.state.said; $('nowtime').textContent = (c ? c[0].toUpperCase() + c.slice(1) : 'All centuries') + (y ? `, borders of ${y}` : ''); $('nowtime').ariaLabel = `Show the centuries. Now: ${$('nowtime').textContent}`;
   measure();
 }
 function measure() { const wide = innerWidth >= 900; room.list = wide && shut.mapList ? $('panel').offsetHeight + 16 : 0; room.time = wide ? $('time').offsetHeight + 20 : 0; map.ask(); }
 // the part of the map not covered by panels; strip is the height of the folded list, kept clear when fitting but still drawn on
-const free = () => { const m = $('map').getBoundingClientRect(), x = innerWidth >= 900 && !shut.mapList ? 396 : 0, strip = room.list; return { x, y: strip, strip, w: m.width - x, h: m.height - strip - room.time }; };
+const free = () => { const m = $('map').getBoundingClientRect(), side = innerWidth >= 900 && !shut.mapList ? 396 : 0, strip = room.list; return { x: window.lang?.rtl ? 0 : side, y: strip, strip, w: m.width - side, h: m.height - strip - room.time }; };
 
 // ---------- moving between views ----------
 const hash = () => at.replay ? 'replay-' + at.battle : at.battle ? at.battle : at.event ? 'event-' + at.event : at.campaign ? `campaign-${at.campaign}${at.stop ? '/' + at.stop : ''}` : at.war ? 'war-' + at.war : at.century ? `century-${Math.abs(at.century)}${at.century < 0 ? '-bc' : ''}` : '';
@@ -74,12 +78,12 @@ function showReplay() {
   $('filmname').textContent = `${b.name}, ${yr(b.year)}`; if (!box.hidden && box.dataset.id === b.id) return;
   const f = el('iframe'); f.title = `3D replay of ${b.name}`; f.allow = 'fullscreen; autoplay'; f.src = `replay/index.html#${b.id}`; f.onload = () => { box.className = 'ready'; if (document.activeElement === $('back') || document.activeElement === document.body) f.focus(); }; box.className = ''; $('stage').replaceChildren(f); box.dataset.id = b.id; box.hidden = false; $('back').focus(); // our own way back shows only until the viewer, which has one, is there
 }
-const found = b => { const words = plain(at.q).split(/\s+/).filter(Boolean); return words.length ? words.every(w => b.text.includes(w)) : !at.century || b.century === at.century; };
+const found = b => { const words = plain(at.q).split(/\s+/).filter(Boolean); return words.length ? words.every(w => b.text.includes(w) || b.local.includes(w)) : !at.century || b.century === at.century; };
 const layerOf = b => b.layer || 'battle', seen = b => at.layers.has(layerOf(b)) && (!at.only3d || b.replay);
 const everything = () => [...battles, ...events].sort((a, b) => a.year - b.year);
 const many = (n, one, more) => `${n} ${n === 1 ? one : more}`;
 const chip = (b, n) => el('span', `n ${b.kind} ${b.top ? 'top' : ''}`, n ?? '');
-function row(b, n, where) { const r = btn('row' + (b.top ? ' top' : ''), () => pick(b), n ? chip(b, n) : el('span'), el('span', '', el('b', '', b.name), b.replay ? el('span', 'tag', '3D') : null), el('small', '', where ? b.short : yr(b.year))); r.dataset.key = b.key; return r; }
+function row(b, n, where) { const r = btn('row' + (b.top ? ' top' : ''), () => pick(b), n ? chip(b, n) : el('span'), el('span', '', el('b', '', b.name), b.replay ? el('span', 'tag', '3D') : null, b.note && !b.top && !b.layer ? el('small', 'doubt', b.note) : null), el('small', '', where ? b.short : yr(b.year))); r.dataset.key = b.key; return r; }
 function layerSection([id, name], es) { // folded in the full list, open once a century or a search has narrowed it
   const fold = !at.century && !at.q && at.layers.size > 1, shut = fold && !at.wide.has(id), head = el('span', '', el('h3', '', el('i', `n ev ${id}`), name), el('small', '', many(es.length, 'event', 'events')));
   const rows = shut ? null : el('div', es.length > 3 ? 'rows' : '', ...es.map(e => row(e)));
@@ -109,13 +113,27 @@ function showWar() {
   $('view').replaceChildren(btn('back', () => open({}), '‹ All battles'), el('div', 'sheet',
     el('div', '', el('h2', '', w.name), el('p', 'when', `${span(w)}. ${all.length} ${all.length === 1 ? 'battle' : 'battles and sieges'} on the map.`)), el('p', '', w.about), ...trips.links(c => [c.war].flat().includes(w.id)), key,
     el('div', 'rows', ...all.map((b, i) => row(b, i + 1, true))),
-    el('p', 'fine', extra ? 'These are the main battles and sieges, not a complete list. Dates and places for the ones without a details page come from general reference knowledge and only a sample was checked, so treat pins as approximate.' : 'No other battles of this war are recorded well enough to place here.'),
+    el('p', 'fine', extra ? 'These are the main battles and sieges, not a complete list. Most dates and places were compared with Wikipedia (edition of October 2025). Some pins are approximate.' : 'No other battles of this war are recorded well enough to place here.'), references(null, w.wiki),
     ...(kin.length ? [el('h3', '', `Also part of the ${w.group}`), ...kin.map(o => btn('link', () => open({ war: o.id }), el('span', '', o.name, el('small', '', span(o))), el('i', '', `${inWar[o.id].length}`)))] : [])));
   map.setPins(all.map((b, i) => Object.assign(b, { num: i + 1, rank: b.top ? 6 : 4 }))); map.fit(all);
 }
+const KINDS = [['book', 'Books'], ['text', 'Original sources'], ['article', 'Articles'], ['video', 'Videos'], ['wiki', 'Wikipedia']];
+const TONGUES = [['en', 'English'], ['ar', 'Arabic'], ['tr', 'Turkish']];
+function references(own, wiki) { // wiki: { en: address, ar?, tr? }
+  const refs = [...own || [], ...TONGUES.filter(([l]) => wiki?.[l]).map(([l, by]) => ({ kind: 'wiki', title: decodeURIComponent(wiki[l].split('/wiki/')[1]).replaceAll('_', ' '), by, url: wiki[l], tongue: l }))];
+  if (!refs.length) return null;
+  const line = r => { const a = el('a', '', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; if (r.tongue) a.lang = r.tongue; return el('li', '', a, el('small', '', [r.by, r.from && `from ${r.from}`, r.lang].filter(Boolean).join(', '))); };
+  return el('div', 'refs', el('h4', '', 'Read and watch'), ...KINDS.map(([kind, name]) => [name, refs.filter(r => r.kind === kind)]).filter(([, some]) => some.length)
+    .map(([name, some]) => el('div', '', el('h5', '', name), el('ul', '', ...some.map(line)))));
+}
+// each leader's name opens the Wikipedia page, in the chosen language if there is one
+function leaders(b, led) {
+  const page = n => { const p = pages[`${b.id}:${n}`] || pages[n]; return p && (p[window.lang?.now] || p.en); }, names = page(led) ? [led] : led.split(', ');
+  return names.flatMap((n, i) => { const url = page(n), a = el(url ? 'a' : 'span', '', n); if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.title = 'Wikipedia'; } return i ? [window.lang?.rtl ? '، ' : ', ', a] : [a]; });
+}
 function showBattle() {
   const b = battleOf[at.battle], w = warOf[b.war], i = battles.indexOf(b), n = inWar[w.id].length, was = backTo && (backTo.war ? warOf[backTo.war] : trips.of[backTo.campaign]);
-  const side = (x, c) => el('section', c, el('h3', '', x.name), el('dl', '', ...[['Leaders', x.led], ['Forces', x.force], ['Losses', x.losses]].map(([k, v]) => el('div', '', el('dt', '', k), el('dd', '', v)))));
+  const side = (x, c) => el('section', c, el('h3', '', x.name), el('dl', '', ...[['Leaders', x.led], ['Forces', x.force], ['Losses', x.losses]].map(([k, v]) => el('div', '', el('dt', '', k), k === 'Leaders' ? el('dd', '', ...leaders(b, v)) : el('dd', '', v)))));
   const src = el('a', '', 'Wikipedia'); src.href = b.source; src.target = '_blank'; src.rel = 'noopener';
   const watch = b.replay ? btn('big', () => open({ battle: b.id, replay: true }), 'Watch the 3D replay') : el('p', 'fine none', 'The 3D replay of this battle isn’t made yet.');
   const step = d => { const o = battles[i + d]; return o ? btn('', () => toBattle(o, null, true), `${d < 0 ? '‹ ' : ''}${o.name}, ${yr(o.year)}${d > 0 ? ' ›' : ''}`) : null; };
@@ -125,7 +143,7 @@ function showBattle() {
     ...trips.links(c => c.stops.some(s => s.battle === b.id)),
     el('p', 'res', b.result), el('div', 'sides', side(b.a, ''), side(b.b, '')), el('p', '', b.what), el('p', '', b.why),
     b.placeNote ? el('p', 'fine', `Place on the map: ${b.placeNote}`) : null,
-    el('p', 'fine', 'Numbers are estimates and often disputed. ', b.checked ? (b.numbersChecked ? '' : 'The losses here are not yet checked against a source. ') : 'This entry is not yet checked against a source. ', 'Read more: ', src, '.'), el('div', 'step', ...[step(-1), step(1)].filter(Boolean))));
+    el('p', 'fine', 'Numbers are estimates and often disputed. ', b.checked ? (b.numbersChecked ? '' : 'The losses here are not yet checked against a source. ') : 'This entry is not yet checked against a source. ', 'Read more: ', src, '.'), references(reading[b.id], b.wiki), el('div', 'step', ...[step(-1), step(1)].filter(Boolean))));
   const around = everything().filter(o => o === b || o.century === b.century && at.layers.has(layerOf(o))); map.setPins(around.map(o => Object.assign(o, { num: 0, rank: 5 }))); map.mark(b.key); map.go(b, 9);
 }
 function showBorders() {
@@ -152,10 +170,11 @@ function bars() {
 function century(c) { at.q = $('find').value = ''; open({ century: c }); }
 
 async function start() {
+  await window.lang?.ready;
   const get = async f => { const r = await fetch(f); if (!r.ok) throw new Error(`${f} answered ${r.status}`); return r.json(); };
-  let tiles, films, routes, eras; [battles, wars, more, events, tiles, films, routes, eras] = await Promise.all(['data/battles.json', 'data/wars.json', 'data/engagements.json', 'data/events.json', 'map/tiles.json', 'replay/battles/index.json', 'data/campaigns.json', 'borders/index.json'].map(get));
+  let tiles, films, routes, eras; [battles, wars, more, events, tiles, films, routes, eras, reading, pages] = await Promise.all(['data/battles.json', 'data/wars.json', 'data/engagements.json', 'data/events.json', 'map/tiles.json', 'replay/battles/index.json', 'data/campaigns.json', 'borders/index.json', 'data/reading.json', 'replay/leaders.json'].map(get));
   const made = new Set(films.map(f => f.id)); for (const b of battles) b.replay = made.has(b.id);
-  map = makeWorld($('map'), tiles, free, NAMES, pick); past = makeEvents({ events, map, open, el, btn, yr }); prepare(); trips = makeCampaigns({ routes, map, battleOf, open, toBattle, view: $('view'), el, btn, yr, span }); borders = makeBorders(map, $('borders'), eras); layers(); bars();
+  map = makeWorld($('map'), tiles, free, NAMES, pick); past = makeEvents({ events, map, open, el, btn, yr }); prepare(); names(); trips = makeCampaigns({ routes, map, battleOf, open, toBattle, view: $('view'), el, btn, yr, span }); borders = makeBorders(map, $('borders'), eras); layers(); bars();
   for (const b of document.querySelectorAll('.fold')) b.onclick = () => fold({ [b.dataset.fold]: !shut[b.dataset.fold] });
   const hide = () => { const off = !(shut.mapList && shut.mapTime); fold({ mapList: off, mapTime: off }); };
   $('hide').onclick = hide; $('nowtime').onclick = () => fold({ mapTime: false }); $('borders').addEventListener('painted', folds); const size = new ResizeObserver(measure); for (const id of ['time', 'panel', 'map']) size.observe($(id));
@@ -165,6 +184,7 @@ async function start() {
   $('all').onclick = () => at.campaign && !at.battle ? trips.fit() : at.war ? map.fit(inWar[at.war]) : at.battle ? map.go(battleOf[at.battle], 9) : at.event ? past.frame(past.of[at.event]) : map.fit(list, 7);
   addEventListener('message', e => { if (at.replay && e.source === $('stage').firstChild?.contentWindow && e.data?.type === 'back-to-map') leaveReplay(); }); // the viewer's own way back
   addEventListener('hashchange', fromHash); addEventListener('keydown', e => { if (e.key.toLowerCase() === 'h' && !at.replay && !e.metaKey && !e.ctrlKey && !e.altKey && !/INPUT|TEXTAREA/.test(e.target.tagName)) return hide(); if (e.key !== 'Escape') return; if (at.replay) leaveReplay(); else if (at.battle || at.event || at.war || at.campaign) open({}); });
+  addEventListener('language', () => { names(); layers(); bars(); show(true); map.relabel(); });
   fromHash(); $('load').hidden = true; window.directory = { map, borders, at, open, trips, past };
 }
 start().catch(e => { console.error(e); $('loadp').textContent = `The directory could not open: ${e.message}`; });

@@ -1,0 +1,2619 @@
+{
+ "id": "inchon",
+ "title": "Inchon, 1950",
+ "summary": "A landing through difficult tides struck far behind North Korean lines.",
+ "date": "10 to 19 September 1950",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Incheon and Seoul, South Korea",
+  "text": "A harbour with one of the highest tides in the world, with mud flats and sea walls.",
+  "note": "The coast is modern. Large parts of the mud flats have been filled in since, so the shore of 1950 lay further inland.",
+  "at": [
+   37.47,
+   126.66
+  ],
+  "label": "Inchon",
+  "views": [
+   [
+    "Region",
+    37.47,
+    126.66,
+    2.4
+   ],
+   [
+    "Battlefield",
+    37.47,
+    126.66,
+    13.8
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/inchon-region.jpg",
+    "x": 0.84210205078125,
+    "y": 0.378662109375,
+    "w": 0.019439697265625,
+    "h": 0.017486572265625
+   },
+   {
+    "file": "maps/inchon-field.jpg",
+    "x": 0.850799560546875,
+    "y": 0.3868217468261719,
+    "w": 0.0020656585693359375,
+    "h": 0.001529693603515625
+   }
+  ],
+  "places": [
+   [
+    "Seoul",
+    37.566,
+    126.978,
+    "city",
+    1,
+    "The capital, in North Korean hands since June"
+   ],
+   [
+    "Busan",
+    35.18,
+    129.076,
+    "city",
+    1,
+    "The last corner that the UN still held"
+   ]
+  ]
+ },
+ "terrain": "battles/inchon-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 4.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 4 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 90.0
+ },
+ "figure": {
+  "men": 15,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "United Nations",
+   "short": "United Nations",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Douglas MacArthur",
+     "",
+     ""
+    ],
+    [
+     "Edward Almond",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "North Korea",
+   "short": "North Korea",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Choe Yong-kun",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "About 40,000",
+    "About 6,500"
+   ],
+   [
+    "Losses",
+    "About 220 killed, 800 wounded",
+    "About 1,350 killed"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 33,246 and 6,530. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "clock": "days",
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#a5985f",
+  "scrub": "#6f7d4c",
+  "rock": "#a39a80",
+  "damp": "#8fa05a",
+  "grass": "#8fa05a",
+  "base": 0,
+  "fields": 0.3,
+  "cover": {
+   "olive": 0.7,
+   "oak": 0.9,
+   "bush": 0.4,
+   "groves": 50,
+   "open": 3500,
+   "hills": 54
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "04:00",
+   "end": "06:00",
+   "play": 22,
+   "title": "15 September 1950: an odd place",
+   "text": "North Korea has overrun almost the whole south. General MacArthur wants to land far behind its army, at Incheon. His own staff thinks it is mad. The tide is ten metres high, and ships can come in for only a few hours a day.",
+   "sure": [
+    [
+     "attested",
+     "The doubts and the tide."
+    ]
+   ],
+   "camera": {
+    "r": -22,
+    "f": -842,
+    "dist": 900,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 25,
+   "title": "Green Beach",
+   "text": "At half past six in the morning Marines land with tanks on the small island of Wolmido. It is over by noon. Then the water runs out, and for the whole day they sit alone in a sea of mud.",
+   "sure": [
+    [
+     "attested",
+     "The landing, its time and the wait for the tide."
+    ]
+   ],
+   "camera": {
+    "r": -88,
+    "f": -1404,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:30",
+   "play": 36,
+   "title": "Ladders",
+   "text": "With the evening tide the others come. At Red Beach men climb the sea wall with ladders made of wood. At Blue Beach swimming tanks crawl through the mud. By midnight the town is almost surrounded.",
+   "sure": [
+    [
+     "attested",
+     "The evening landing, the ladders and the amphibious tractors."
+    ]
+   ],
+   "camera": {
+    "r": -125,
+    "f": -725,
+    "dist": 600,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "09:30",
+   "end": "11:30",
+   "play": 55,
+   "title": "Kimpo",
+   "text": "The Marines meet a few tanks and burn them. On the 18th they hold Kimpo, the largest airfield in Korea.",
+   "sure": [
+    [
+     "attested",
+     "The fight with the tanks and the fall of the airfield."
+    ]
+   ],
+   "camera": {
+    "r": -314,
+    "f": 1919,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "11:30",
+   "end": "13:30",
+   "play": 55,
+   "title": "The way to Seoul",
+   "text": "More men come ashore every day and push to the River Han. For the North Korean army in the south the road home is cut, and it falls apart.",
+   "sure": [
+    [
+     "attested",
+     "The advance to the river and the collapse in the south."
+    ]
+   ],
+   "camera": {
+    "r": -1168,
+    "f": 3971,
+    "dist": 984,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:10",
+   "play": 49,
+   "title": "Seoul",
+   "text": "The city is taken house by house, by 28 September. MacArthur goes on to the north, up to the border of China. That will bring a new enemy into the war.",
+   "sure": [
+    [
+     "attested",
+     "The fall of Seoul and the later Chinese attack."
+    ]
+   ],
+   "camera": {
+    "r": 200,
+    "f": 4100,
+    "dist": 600,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "u_5",
+   "side": "a",
+   "kind": "foot",
+   "label": "5th Marines",
+   "men": 7000,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "american-1944",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:51",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:24",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -150.0,
+     -2300.0,
+     0.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -150.0,
+     -2300.0,
+     0.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:54",
+     -90.0,
+     -1430.0,
+     10.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.9997,
+     0.25
+    ],
+    [
+     "07:30",
+     -90.0,
+     -1430.0,
+     10.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.9988,
+     0.25
+    ],
+    [
+     "07:36",
+     -90.0,
+     -1430.0,
+     10.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.9988,
+     0.25
+    ],
+    [
+     "09:06",
+     -200.0,
+     -850.0,
+     0.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.9939,
+     0.25
+    ],
+    [
+     "09:30",
+     -200.0,
+     -850.0,
+     0.0,
+     450.0,
+     120.0,
+     0,
+     0,
+     0.9825,
+     0.25
+    ],
+    [
+     "11:30",
+     -2000.0,
+     2300.0,
+     -20.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9708,
+     0.25
+    ],
+    [
+     "11:36",
+     -2000.0,
+     2300.0,
+     -20.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9708,
+     0.25
+    ],
+    [
+     "13:06",
+     -2700.0,
+     3600.0,
+     30.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9673,
+     0.25
+    ],
+    [
+     "13:30",
+     -2700.0,
+     3600.0,
+     30.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9592,
+     0.25
+    ],
+    [
+     "13:35",
+     -2700.0,
+     3600.0,
+     30.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9592,
+     0.25
+    ],
+    [
+     "14:50",
+     -2900.0,
+     5000.0,
+     30.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9583,
+     0.05
+    ],
+    [
+     "15:10",
+     -2900.0,
+     5000.0,
+     30.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.9533,
+     0.05
+    ]
+   ],
+   "from": "06:00"
+  },
+  {
+   "id": "u_1",
+   "side": "a",
+   "kind": "foot",
+   "label": "1st Marines",
+   "men": 7000,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "Under Chesty Puller.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "american-1944",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:24",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:46",
+     "15:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     700.0,
+     -1900.0,
+     0.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     700.0,
+     -1900.0,
+     0.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     700.0,
+     -1900.0,
+     0.0,
+     300.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     650.0,
+     -150.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9965,
+     0.25
+    ],
+    [
+     "09:30",
+     650.0,
+     -150.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9883,
+     0.25
+    ],
+    [
+     "11:30",
+     -300.0,
+     1900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "11:36",
+     -300.0,
+     1900.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9767,
+     0.25
+    ],
+    [
+     "13:06",
+     -1200.0,
+     3700.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9732,
+     0.25
+    ],
+    [
+     "13:30",
+     -1200.0,
+     3700.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.965,
+     0.25
+    ],
+    [
+     "13:35",
+     -1200.0,
+     3700.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.965,
+     0.25
+    ],
+    [
+     "14:50",
+     -1500.0,
+     5100.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9563,
+     0.25
+    ],
+    [
+     "15:10",
+     -1500.0,
+     5100.0,
+     0.0,
+     600.0,
+     120.0,
+     0,
+     0,
+     0.9358,
+     0.25
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "u_k",
+   "side": "a",
+   "kind": "foot",
+   "label": "South Korean Marines",
+   "men": 3000,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "american-1944",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:15",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     300.0,
+     -1700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     300.0,
+     -1700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     300.0,
+     -1700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     300.0,
+     -1700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:18",
+     -100.0,
+     -300.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9983,
+     0.25
+    ],
+    [
+     "11:30",
+     -100.0,
+     -300.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9942,
+     0.25
+    ],
+    [
+     "13:30",
+     -2400.0,
+     2700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9942,
+     0.05
+    ],
+    [
+     "13:35",
+     -2400.0,
+     2700.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9942,
+     0.05
+    ],
+    [
+     "14:50",
+     -2300.0,
+     4800.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9924,
+     0.05
+    ],
+    [
+     "15:10",
+     -2300.0,
+     4800.0,
+     0.0,
+     300.0,
+     150.0,
+     0,
+     0,
+     0.9825,
+     0.05
+    ]
+   ],
+   "from": "09:30"
+  },
+  {
+   "id": "u_7",
+   "side": "a",
+   "kind": "foot",
+   "label": "7th Infantry Division",
+   "men": 16000,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "american-1944",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "15:05",
+     "15:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     1200.0,
+     -1500.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     1200.0,
+     -1500.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     1200.0,
+     -1500.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     1200.0,
+     -1500.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     1200.0,
+     -1500.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     600.0,
+     1200.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:10",
+     200.0,
+     4100.0,
+     0.0,
+     500.0,
+     200.0,
+     0,
+     0,
+     0.9883,
+     0.25
+    ]
+   ],
+   "from": "11:30"
+  },
+  {
+   "id": "u_t",
+   "side": "a",
+   "kind": "tank",
+   "label": "Marine tanks",
+   "men": 60,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tank",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "06:51",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:24",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:46",
+     "15:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -100.0,
+     -1900.0,
+     0.0,
+     250.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -100.0,
+     -1900.0,
+     0.0,
+     250.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:54",
+     -90.0,
+     -1330.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:30",
+     -90.0,
+     -1330.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:36",
+     -90.0,
+     -1330.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:06",
+     -100.0,
+     -700.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:30",
+     -100.0,
+     -700.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:30",
+     -1300.0,
+     2100.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9708,
+     0.25
+    ],
+    [
+     "11:36",
+     -1300.0,
+     2100.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9708,
+     0.25
+    ],
+    [
+     "13:06",
+     -1600.0,
+     3800.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9621,
+     0.25
+    ],
+    [
+     "13:30",
+     -1600.0,
+     3800.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9417,
+     0.25
+    ],
+    [
+     "13:35",
+     -1600.0,
+     3800.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9417,
+     0.25
+    ],
+    [
+     "14:50",
+     -1700.0,
+     5000.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9329,
+     0.25
+    ],
+    [
+     "15:10",
+     -1700.0,
+     5000.0,
+     10.0,
+     100.0,
+     50.0,
+     0,
+     0,
+     0.9125,
+     0.25
+    ]
+   ],
+   "from": "06:00"
+  },
+  {
+   "id": "u_s",
+   "side": "a",
+   "kind": "ship",
+   "label": "Fleet",
+   "men": 60,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "230 ships and more in all.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "04:00",
+     -300.0,
+     -4300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:06",
+     -300.0,
+     -4300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:36",
+     -300.0,
+     -3300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -300.0,
+     -3300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -300.0,
+     -3300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -300.0,
+     -3300.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     -300.0,
+     -2700.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -300.0,
+     -2700.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -300.0,
+     -2700.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -300.0,
+     -2700.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:10",
+     -300.0,
+     -2700.0,
+     0.0,
+     1800.0,
+     900.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_c",
+   "side": "a",
+   "kind": "ship",
+   "label": "Destroyers",
+   "men": 6,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "They went in close, to make the guns on the island give themselves away.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:05",
+     "05:59",
+     "front"
+    ],
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ],
+    [
+     "07:35",
+     "09:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:30",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:30",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:30",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:10",
+     -100.0,
+     -2500.0,
+     0.0,
+     400.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_p",
+   "side": "a",
+   "kind": "plane",
+   "label": "Corsairs",
+   "men": 120,
+   "led": "Douglas MacArthur, Edward Almond",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "05:31",
+     "05:59",
+     "front"
+    ],
+    [
+     "07:08",
+     "07:29",
+     "front"
+    ],
+    [
+     "09:01",
+     "09:29",
+     "front"
+    ],
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -500.0,
+     -5000.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:06",
+     -500.0,
+     -5000.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:36",
+     0.0,
+     -1300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "06:00",
+     0.0,
+     -1300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "06:04",
+     0.0,
+     -1300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:12",
+     0.0,
+     -600.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:30",
+     0.0,
+     -600.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:36",
+     0.0,
+     -600.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:06",
+     0.0,
+     300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:30",
+     0.0,
+     300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:36",
+     0.0,
+     300.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:06",
+     -1000.0,
+     3400.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:30",
+     -1000.0,
+     3400.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:36",
+     -1000.0,
+     3400.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:06",
+     -1200.0,
+     4700.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:30",
+     -1200.0,
+     4700.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:10",
+     -1200.0,
+     4700.0,
+     0.0,
+     900.0,
+     400.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "n_w",
+   "side": "b",
+   "kind": "foot",
+   "label": "Garrison of Wolmido",
+   "men": 500,
+   "led": "Choe Yong-kun",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-1950",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:05",
+     "05:59",
+     "front"
+    ],
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.9584,
+     0.25
+    ],
+    [
+     "07:30",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.6053,
+     0.25
+    ],
+    [
+     "09:30",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.6053,
+     0.05
+    ],
+    [
+     "11:30",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.6053,
+     0.05
+    ],
+    [
+     "13:30",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.6053,
+     0.05
+    ],
+    [
+     "15:10",
+     -80.0,
+     -1330.0,
+     180.0,
+     130.0,
+     60.0,
+     0,
+     0,
+     0.6053,
+     0.05
+    ]
+   ],
+   "until": "07:30"
+  },
+  {
+   "id": "n_i",
+   "side": "b",
+   "kind": "foot",
+   "label": "Garrison of Incheon",
+   "men": 2000,
+   "led": "Choe Yong-kun",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-1950",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:35",
+     "09:29",
+     "front"
+    ],
+    [
+     "13:01",
+     "13:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     0.0,
+     -500.0,
+     180.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -500.0,
+     180.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -500.0,
+     180.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     0.0,
+     -500.0,
+     180.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.25
+    ],
+    [
+     "09:36",
+     0.0,
+     -500.0,
+     180.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.25
+    ],
+    [
+     "10:04",
+     0.0,
+     -500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.85
+    ],
+    [
+     "11:06",
+     -600.0,
+     1500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.866,
+     0.85
+    ],
+    [
+     "11:30",
+     -600.0,
+     1500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.813,
+     0.85
+    ],
+    [
+     "11:36",
+     -600.0,
+     1500.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.813,
+     0.85
+    ],
+    [
+     "13:06",
+     -1100.0,
+     4300.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.8068,
+     0.85
+    ],
+    [
+     "13:30",
+     -1100.0,
+     4300.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.7922,
+     0.85
+    ],
+    [
+     "15:10",
+     -1100.0,
+     4300.0,
+     0.0,
+     600.0,
+     150.0,
+     0,
+     0,
+     0.7507,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "n_k",
+   "side": "b",
+   "kind": "foot",
+   "label": "Troops at Kimpo",
+   "men": 1500,
+   "led": "Choe Yong-kun",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-1950",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:35",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.25
+    ],
+    [
+     "11:36",
+     -2300.0,
+     3000.0,
+     220.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.25
+    ],
+    [
+     "12:02",
+     -2300.0,
+     3000.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8753,
+     0.85
+    ],
+    [
+     "13:06",
+     -2700.0,
+     4700.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8722,
+     0.85
+    ],
+    [
+     "13:30",
+     -2700.0,
+     4700.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.8546,
+     0.85
+    ],
+    [
+     "15:10",
+     -2700.0,
+     4700.0,
+     20.0,
+     500.0,
+     150.0,
+     0,
+     0,
+     0.813,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "n_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Defenders of Seoul",
+   "men": 2500,
+   "led": "Choe Yong-kun",
+   "about": "Later many more came.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "chinese-1950",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:35",
+     "13:29",
+     "front"
+    ],
+    [
+     "13:34",
+     "15:09",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:30",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     0.9584,
+     0.25
+    ],
+    [
+     "15:10",
+     -1500.0,
+     5300.0,
+     200.0,
+     1000.0,
+     150.0,
+     0,
+     0,
+     0.8546,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "n_t",
+   "side": "b",
+   "kind": "tank",
+   "label": "T-34 tanks",
+   "men": 18,
+   "led": "Choe Yong-kun",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "tank-sand",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:01",
+     "11:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     -900.0,
+     4500.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     -900.0,
+     4500.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     -900.0,
+     4500.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -900.0,
+     4500.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:06",
+     -600.0,
+     2700.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     -600.0,
+     2700.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:36",
+     -600.0,
+     2700.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:06",
+     -600.0,
+     2300.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.9127,
+     0.25
+    ],
+    [
+     "11:30",
+     -600.0,
+     2300.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.7091,
+     0.25
+    ],
+    [
+     "13:30",
+     -600.0,
+     2300.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.6676,
+     0.05
+    ],
+    [
+     "15:10",
+     -600.0,
+     2300.0,
+     190.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.6676,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "n_g",
+   "side": "b",
+   "kind": "gun",
+   "label": "Coast guns",
+   "men": 12,
+   "led": "Choe Yong-kun",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "04:05",
+     "05:59",
+     "front"
+    ],
+    [
+     "06:04",
+     "07:29",
+     "front"
+    ],
+    [
+     "07:35",
+     "09:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:30",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.8753,
+     0.25
+    ],
+    [
+     "09:30",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.6676,
+     0.25
+    ],
+    [
+     "11:30",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.6676,
+     0.05
+    ],
+    [
+     "13:30",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.6676,
+     0.05
+    ],
+    [
+     "15:10",
+     0.0,
+     -650.0,
+     180.0,
+     500.0,
+     30.0,
+     0,
+     0,
+     0.6676,
+     0.05
+    ]
+   ],
+   "until": "09:30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Wolmido",
+   "kind": "pass",
+   "r": -83.0,
+   "f": -1392.0,
+   "note": "The island in front of the harbour."
+  },
+  {
+   "name": "Red Beach",
+   "kind": "pass",
+   "r": -194.0,
+   "f": -972.0,
+   "note": ""
+  },
+  {
+   "name": "Blue Beach",
+   "kind": "pass",
+   "r": 695.0,
+   "f": -331.0,
+   "note": ""
+  },
+  {
+   "name": "Incheon",
+   "kind": "town",
+   "r": 0.0,
+   "f": -500.0,
+   "note": ""
+  },
+  {
+   "name": "Kimpo airfield",
+   "kind": "town",
+   "r": -2445.0,
+   "f": 2871.0,
+   "note": ""
+  },
+  {
+   "name": "Yeongdeungpo",
+   "kind": "town",
+   "r": -1389.0,
+   "f": 5301.0,
+   "note": ""
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Luck or genius?",
+   "MacArthur's risk paid off, partly because so few enemy soldiers were there. The North Koreans had been warned but believed in it too late."
+  ],
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 4 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ]
+ ],
+ "sources": [
+  [
+   "Inchon, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Inchon"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "04:00",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "06:00",
+   "light": "dawn",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The first landing was at half past six in the morning. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "06:45",
+   "light": "day",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "07:30",
+   "light": "dusk",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Smoke and showers are assumed for the evening landing."
+  },
+  {
+   "at": "09:30",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 9
+}

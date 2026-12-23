@@ -14,7 +14,7 @@ place camp 0 -2600 Afghan camp ::
 side a #2f7d4f
 side b #c77718
 phase 120 08:00 Hunger decides :: The Marathas have marched the length of India. Ahmad Shah has cut their supplies, and they are starving. At dawn they come out with sweets in their mouths and saffron on their faces, to win or die. :: attested=The cut supplies and the march out before dawn. ; approximate=The saffron.
-phase 120 Ibrahim Gardi's infantry :: On the Maratha left 9,000 infantry drilled in the French way march on the Rohillas and shoot them down in rows. :: attested=The Gardi volleys and three hours of fighting there.
+phase 120 Ibrahim Gardi's infantry :: On the Maratha left 8,000 infantry drilled in the French way march on the Rohillas and shoot them down in rows. :: attested=The Gardi volleys and three hours of fighting there.
 phase 90 The centre nearly breaks :: Sadashivrao Bhau charges the Afghan vizier, Shah Wali, in person. The Afghan centre bends and men begin to run. :: attested=The charge that almost broke the Afghan centre.
 phase 120 Fresh troops and camel guns :: Ahmad Shah has kept thousands of armoured riders back. In the early afternoon he sends them in, with small guns on camels. Weak horses and hungry men cannot stand it. :: attested=The reserves and the camel guns.
 phase 60 The prince is shot :: The Peshwa's young son, Vishwasrao, is killed by a bullet. Bhau gets off his elephant, and his men think he is dead. Holkar and Scindia's men ride away. :: attested=The death of Vishwasrao and the departure of the right wing.

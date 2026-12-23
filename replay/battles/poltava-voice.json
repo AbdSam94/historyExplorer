@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.68
+  ],
+  [
+   17.28,
+   10.52
+  ],
+  [
+   28.6,
+   10.58
+  ],
+  [
+   39.98,
+   11.52
+  ],
+  [
+   52.3,
+   10.65
+  ],
+  [
+   63.74,
+   12.27
+  ]
+ ],
+ "lines": [
+  "Summer, seventeen oh nine. Charles the Twelfth of Sweden has invaded Russia, and the worst winter in memory has halved his army. He is wounded, and is carried on a litter. In the dark, his men form up, in front of a row of small Russian forts.",
+  "The plan is to rush past the forts, without stopping. Most of the columns do. But one general, Roos, stays behind, and attacks one fort again, and again.",
+  "The Swedes gather in the open, beyond the forts, and wait for him. A third of their infantry is missing. Russian troops surround Roos in the woods, and he surrenders.",
+  "Then Tsar Peter leads his army out of the camp, and draws it up in two lines, with its guns. About four thousand Swedish foot soldiers stand opposite twenty-two thousand.",
+  "The Swedes walk into the fire, without shooting back. Their right wing even breaks the first Russian line. But on the left, a gap opens, and the Russians pour in.",
+  "Within half an hour, it is over. Charles escapes to the Ottomans, with about fifteen hundred men. Three days later, the rest surrender. From now on, Russia is the great power of the north."
+ ]
+}

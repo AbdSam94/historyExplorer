@@ -1,0 +1,79 @@
+at 44.5320 33.6200
+bearing 90
+scale 0.9
+exag 1.5
+cover steppe
+level detailed
+lossword lost
+where The valleys north of Balaclava, Crimea :: Two shallow valleys with a low ridge between them. The road to Sevastopol runs along the ridge. In the west stand the Sapouné Heights. :: The hills are where they were. The places of the small forts are known within about 100 metres.
+city Sevastopol 44.605 33.522 The Russian naval base under siege
+city Yevpatoria 45.190 33.367 The Allies had landed near here in September
+city Istanbul 41.01 28.98
+place town;count=30;style=south;landmark=null 3650 -1650 Balaclava :: The small harbour through which the British got everything.
+place town;size=220;style=south;landmark=church 2284 -1499 Kadikoi ::
+place fort;size=130 123 3086 No. 1 redoubt :: On Canrobert's Hill, with 600 Ottoman soldiers.
+place fort;size=100 -222 2248 No. 2 redoubt ::
+place fort;size=100 -62 1587 No. 3 redoubt ::
+place fort;size=100 185 705 No. 4 redoubt ::
+place hill -1729 705 Fedioukine Heights ::
+place hill -100 -3300 Sapouné Heights :: Lord Raglan watched the battle from here, 200 m above the valley.
+place water 4600 -1750 Black Sea ::
+side a #b8322c
+side b #4f6f3d
+view 1 200,1100,3300,-50,28
+view 2 150,2700,1500,-40,22
+view 3 1700,-600,1500,-60,20
+view 4 700,-100,1200,-50,20
+view 5 -800,500,1700,-50,22
+view 6 -850,700,1500,-60,22
+phase 40 05:20 Six small forts on a ridge :: Britain, France and the Ottomans besiege Sevastopol. All British supplies come through the little harbour of Balaclava. On 25 October 1854 a Russian army comes to cut it off. More than a thousand Ottoman soldiers hold small earth forts on the ridge in front. :: attested=The siege, the harbour and the forts on the ridge.
+phase 150 Alone against thousands :: The Russian guns open fire at six. The 600 Ottoman soldiers in the first fort hold out for an hour and a half, and about 170 of them die. No help comes. The men in the other forts leave them, and Cossacks chase them. :: attested=The hours, the 600 men and the 170 dead.
+phase 40 The thin red line :: Some 400 Russian horsemen ride towards the harbour. Only Colin Campbell's 93rd Highlanders stand in the way. He does not form a square but leaves them in two ranks. Three volleys, and the riders turn away. A reporter writes of a "thin red streak". :: attested=The two ranks, the three volleys and the reporter's words.
+phase 40 Uphill at a trot :: At the same time General Scarlett meets the main Russian cavalry on the slope. He has 800 men against perhaps 2,000. He takes his time to put his own men in line, and then the first 300 ride uphill into the mass. After ten minutes the Russians run. :: attested=The first 300 riders, the ten minutes and the flight. ; disputed=The Russian strength: 2,000 to 3,000.
+phase 125 Into the wrong valley :: Lord Raglan wants the Light Brigade to stop the Russians from taking guns away on the ridge. The order is unclear, and Captain Nolan points down the valley. So about 670 men ride straight at a battery two kilometres away, with guns on both sides. Nolan is one of the first to die. :: attested=The order, Nolan's gesture and his death. ; disputed=Whose fault it was.
+phase 30 Twenty minutes :: The survivors reach the guns, drive off the horsemen behind them, and then have to ride back through the same fire. French riders silence the guns on the left. The brigade has 271 casualties: 110 dead and the rest wounded or captured. The Russians keep the ridge and the forts. :: attested=The numbers, the French charge and the result.
+unit a_t1 a foot 600 ottoman-1854 123,3060,0,150,60 Ottoman soldiers in No. 1 redoubt :: Turks and Tunisians, many of them new recruits.
+. | !. *0.6 @0.55-1 | ~1500,900,-140 *0.55 @0-0.8 | 2150,-1050,0 | . | .
+unit a_t2 a foot 900 ottoman-1854 -30,1550,0,700,40 Ottoman soldiers in the other redoubts :: About 300 in each of three forts.
+. | !~1600,-250,-140 *0.95 @0.3-1 | 1850,-900,0,350,40 | . | . | .
+unit a_h a foot 550 highlander 2050,-1150,0,220,30 93rd Highlanders :: Colin Campbell told them: "There is no retreat from here."
+. | 1950,-1000 | !1750,-850,-10,330,20 *0.997 | . | . | .
+unit a_k1 a horse 300 scots-grey,heavy-1854:.35 750,-1500,0,200,50 Scots Greys and Inniskillings :: The first squadrons that charged. James Scarlett rode in front of them.
+. | 900,-1000 | 850,-500,-30 | !560,-110,-30 *0.8 @0-0.35 | -350,-700,0 | .
+unit a_k2 a horse 500 heavy-1854 900,-1700,0,300,50 Other regiments of the Heavy Brigade :: They came in from the sides. Later they stopped halfway down the valley.
+. | 1050,-1200 | 1000,-650,-30 | !760,-80,-40 *0.93 @0.2-0.5 | !-800,300,0 *0.88 @0.5-0.95 | -700,-600
+unit a_l a horse 670 light-brigade,light-lancer:.2,light-hussar:.35 -350,-1700,0,300,60 Light Brigade :: The 17th Lancers, light dragoons and hussars. Lord Cardigan rode in front.
+. | -350,-1300 | . | . | !-900,1900,0,260,150 *0.78 @0.35-1 | !~-850,-700,180,230,140 *0.595 @0.3-1
+unit a_f a horse 250 chasseur-afrique -1100,-2000,0,200,50 Chasseurs d'Afrique :: French riders who knew war from Algeria. About 150 of them charged.
+. | -1100,-1700 | . | -1250,-1300 | !-1700,-350,10 *0.98 @0.8-1 | !-1650,350,10 *0.85
+unit a_1 a foot 5000 british-1854 1300,-5100,0,500,150 1st Division :: The Duke of Cambridge's division marched down from the siege lines.
+- | - | 900,-3900 | 700,-3000 | 650,-1200 | .
+unit a_4 a foot 4000 british-1854 1800,-5200,0,450,150 4th Division :: George Cathcart's men came last.
+- | - | . | 1500,-4000 | 250,-900 | !200,-400 *0.998
+unit a_b a foot 5000 zouave,french-line -300,-3700,0,700,130 French brigades :: They held the heights in the west.
+. | . | . | . | -500,-2900 | .
+unit a_g a gun 41 field-gun 1100,-1300,0,1200,20 British guns :: Horse artillery and field batteries.
+. | !350,350,0,900,20 @0.1-0.5 | !1500,-900 | !900,-600 | . | .
+unit r_1 b foot 4500 russian-1854 1300,5000,215,500,130 Gribbe :: His guns fired at the first fort from the village of Kamara.
+900,4300 | !450,3650 *0.995 | 350,3400 | . | . | .
+unit r_2 b foot 5000 russian-1854 200,5200,180,600,140 Semyakin :: He led the attack on the first fort himself, waving his hat.
+200,4300 | !130,3220 *0.965 @0.3-0.9 | 100,3100 *0.963 | . | . | .
+unit r_3 b foot 3500 russian-1854 -500,5200,185,500,120 Levutsky ::
+-500,4400 | !-150,2400 *0.993 @0.4-1 | -120,2000 | . | . | .
+unit r_4 b foot 4000 russian-1854 -1200,5200,190,500,130 Skyuderi :: The Odessa regiment.
+-1200,4400 | !-300,1500 @0.4-1 | -150,1350 | -250,1400,200 | !. *0.995 | .
+unit r_i b horse 400 russian-hussar-1854 -1000,5000,180,160,60 Ingermanland Hussars :: They rode at the Highlanders.
+- | -700,2600 @0.1-1 | !1450,-300,205 *0.97 @0-0.9 | ~250,1300,20 @0-1 | -900,3000,180 | ~-1300,3700,-20 *0.95
+unit r_c b horse 2100 russian-hussar-1854,cossack:.35 -1100,5300,180,500,130 Ryzhov's hussars and Cossacks :: The main Russian cavalry.
+- | -850,2700 @0.1-1 | 520,350,205 @0-1 | !420,80,195 *0.875 | -900,2700,180 @0-1 | ~-1600,3900,-20 *0.86
+unit r_z b foot 4500 russian-1854 -2300,5000,190,600,130 Zhabokritsky :: His men and guns held the northern hills.
+-2300,4200 | -2050,2500 @0.3-1 | -1850,1300,165 @0-1 | . | !. *0.995 | !*0.99
+unit r_n b horse 900 russian-lancer -2300,5300,190,400,80 Lancers :: Hidden on both sides of the valley. They tried to close the way back.
+- | -2300,3200 @0.5-1 | -1900,2100 | . | . | !-1150,1500,150 *0.96
+unit r_b b gun 8 field-gun -900,5200,180,220,20 Don Cossack battery :: The eight guns at the end of the valley.
+- | - | -900,3300 | -900,2050 | !. | !*0.6
+unit r_g b gun 58 field-gun 300,4700,190,2000,30 Russian guns :: On the ridge and on the northern hills.
+200,4000 | !150,3400 | -50,2500,190,1500,30 | !. | !-200,1900,250,1100,30 | !.
+doubt disputed How many rode :: The caption says about 670. Another count names 697 men.
+doubt disputed Who was to blame :: Raglan's order was unclear, Lucan and Cardigan did not ask enough, and Nolan pointed the wrong way. People have argued about it since 1854.
+doubt approximate Who is drawn here :: The replay shows the British, French and Ottoman troops near the field, about 18,000 of the 28,000 in the area.

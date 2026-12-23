@@ -1,0 +1,62 @@
+at 34.9230 137.5250
+bearing 90
+scale 0.9
+exag 1
+cover woods
+level detailed
+dead 3000 10000
+river 14 -900,-120 -531,-51 37,51 600,0 1235,-142 1753,-223 2000,-233 2600,-600 3297,-1197 3470,-1937 3322,-2414 3593,-2850 Rengo :: A small stream between the two armies.
+where Shitaragahara near Nagashino Castle, Shinshiro, Japan :: Rice fields and low hills beside a stream. Nagashino Castle stands 3 km to the east. :: The stream, the hills and the castle are known. The line of the fences follows the stream.
+city Okazaki 34.955 137.174 Here Nobunaga and Ieyasu met
+city Gifu 35.423 136.761 Nobunaga's capital
+city Kōfu 35.662 138.568 Home of the Takeda
+place fort;size=190 49 3489 Nagashino Castle :: Five hundred defenders held it against the whole Takeda army.
+place hill 803 4158 Mount Tobigasu :: The Takeda fort behind the castle.
+place hill -500 -1500 Nobunaga's hill :: He kept most of his army hidden in the hollows.
+place hill 1050 -900 Mount Takamatsu :: Ieyasu's camp.
+trench 5 -900,-330 -400,-300 200,-230 700,-280 1250,-420 1800,-480 Fences and earth banks :: Wooden fences against horses, with gaps. Here only the bank is drawn.
+side a #c28a1f
+side b #a8322c
+view 1 600,900,3300,-40,30
+view 2 300,3700,1400,-30,24
+view 3 700,150,2300,-60,24
+view 4 500,0,1000,-60,18
+view 5 700,100,1500,-120,20
+view 6 600,900,2700,-60,28
+phase 60 00:30 The army in the hollow :: Takeda Katsuyori has besieged Nagashino Castle with 15,000 men. In June 1575 Oda Nobunaga and Tokugawa Ieyasu come to help with 38,000. They stop behind a small stream, build wooden fences and hide how many they are. :: attested=The siege, the fences and the army hidden in low ground.
+phase 270 Out of the dark :: In the night Sakai Tadatsugu leads 4,000 men round through the hills. At dawn they storm the Takeda fort behind the castle and join the garrison. Katsuyori now has enemies in his back. :: attested=The night march with about 4,000 men and 500 guns, and the fall of the fort.
+phase 90 Forward, across the stream :: Katsuyori can only go forward. His generals attack one after the other over the stream and up to the fences. Nobunaga has placed about 1,000 gunners under five officers in the front line. :: attested=The attacks one after the other and the gunners under five officers. ; disputed=Some copies of the chronicle say 3,000 guns.
+phase 210 Guns behind the fence :: Every attack stops at the fence and falls back under fire. Yamagata Masakage, one of the most famous Takeda generals, is shot. Men on foot and men on horseback fight side by side on both sides. There is no great cavalry charge as in the films. :: attested=The failed attacks and Yamagata's death by a bullet. ; disputed=The story of three rows firing in turn comes from a later book.
+phase 120 The line gives way :: Around midday the Takeda army begins to break. Nobunaga lets his men out from behind the fences. Most of the Takeda generals die now, on the retreat, and not in front of the guns. :: attested=The hour and the deaths on the retreat.
+phase 90 The end of a legend :: The chronicle counts 10,000 dead on the Takeda side, among them Baba, Naitō and Hara. Katsuyori escapes to his home in Kai. He holds out for seven more years, but Nobunaga is now the strongest man in Japan. :: attested=The names of the dead generals and Katsuyori's escape. ; disputed=The 10,000 dead.
+unit o_g a foot 1000 ashigaru-gun -50,-370,0,1500,30 Gunners :: Under Sassa Narimasa, Maeda Toshiie and three others.
+. | . | !. *0.99 | !. *0.97 | . | 100,150
+unit o_1 a foot 9000 ashigaru,samurai:.2 -150,-650,0,1300,150 Oda front line :: Spearmen behind the fence.
+. | . | !. *0.99 | !-150,-480 *0.96 | !0,600 *0.93 | 100,1600
+unit o_2 a foot 12000 ashigaru,samurai:.2,ashigaru-gun:.1 -700,-1650,0,1300,260 Hidden Oda troops :: Nobunaga had brought 30,000 men, but the Takeda saw only a few.
+. | . | . | -600,-1150 | !-500,250 *0.985 | -300,1300
+unit o_n a foot 4000 samurai,ashigaru -700,-2300,0,600,130 Guard of Oda Nobunaga :: Nobunaga later came to the front to lead from there.
+. | . | 200,-1500 | 700,-1000 | 600,-600 | 500,300
+unit o_t a foot 6500 ashigaru,samurai:.25,ashigaru-gun:.2 1300,-750,-5,1000,150 Tokugawa Ieyasu :: The right wing. Honda Tadakatsu and Ōkubo Tadayo fought here.
+. | . | !1300,-640 *0.98 | !*0.92 | !1300,350 *0.89 | 1200,1300
+unit o_s a foot 4000 ashigaru,samurai:.3,ashigaru-gun:.12 2800,300,60,250,500 Sakai Tadatsugu :: A follower of Ieyasu. The night march was his idea.
+2900,2000,30 @0-0.95 | !900,4150,-60,600,150 *0.97 @0-0.8 | !250,3650,-90,400,120 *0.95 | . | 200,2700,180 | !300,2200,180
+unit o_c a foot 500 samurai,ashigaru-gun:.4 49,3480,-90,150,100 Garrison of Nagashino :: Under Okudaira Nobumasa.
+. | !*0.8 | 40,3350 | . | . | .
+unit t_1 b foot 2600 samurai:.3,ashigaru:.6,samurai-rider:.1 1350,1100,180,650,130 Yamagata Masakage :: The left wing of the Takeda.
+. | . | !1300,-180 *0.85 | !~1300,150 *0.5 @0.3-0.8 | ~900,1800 *0.3 | ~300,4600,-10 *0.25 @0-1
+unit t_2 b foot 2600 samurai:.3,ashigaru:.6,samurai-rider:.1 650,1200,180,650,130 Naitō and Hara :: Generals who had served Katsuyori's father Shingen.
+. | . | 650,500 | !600,-90 *0.55 @0-0.4 | !~600,1500 *0.3 | ~100,4400,-10 *0.22 @0-1
+unit t_3 b foot 2300 samurai:.3,ashigaru:.6,samurai-rider:.1 -500,1100,180,600,130 Baba and Sanada :: Baba Nobuharu covered the flight of his lord and died.
+. | . | 0,600 | !-350,-60 *0.6 @0.1-0.5 | !-300,1500 *0.35 | !~-100,2500 *0.08
+unit t_4 b foot 2000 ashigaru-gun,ashigaru 100,1050,180,1100,60 Takeda gunners and spearmen :: The Takeda had guns too, but little powder and lead.
+. | . | !250,220 *0.9 | !*0.65 | ~200,1900 *0.45 | ~-600,5000 *0.38
+unit t_k b foot 2500 samurai,ashigaru:.5,samurai-rider:.2 300,1900,180,700,150 Takeda Katsuyori :: He was about 30 years old.
+. | . | 300,1300 | !300,800 *0.9 | ~100,2600 *0.65 | ~-1200,5000,-15 *0.5 @0-1
+unit t_f b foot 1000 ashigaru,samurai:.3 850,4100,120,350,90 Fort on Mount Tobigasu :: Under Takeda Nobuzane, an uncle of Katsuyori.
+. | !*0.35 | ~300,5200 *0.3 | - | - | -
+unit t_s b foot 2000 ashigaru,samurai:.2 -350,3400,90,150,500 Siege troops :: They stayed behind to watch the castle.
+. | !-400,3350 *0.8 | ~-900,2900 *0.75 | . | ~-1300,4300,0 *0.7 | ~-1500,5300 *0.7
+doubt disputed Three rows of guns :: The famous picture of 3,000 guns firing in three turns comes from a book of the Edo period. The older chronicle speaks of about 1,000 guns under five officers and says nothing about turns. The replay follows the older one.
+doubt disputed The day :: Most accounts give 28 June 1575. Others put the night march on 28 June and the battle on the morning of 29 June.
+doubt disputed Losses :: Up to 6,000 dead are given for the winners and 10,000 for the Takeda. Both numbers are uncertain. The replay shows 3,000 and 10,000.

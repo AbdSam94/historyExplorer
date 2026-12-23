@@ -105,7 +105,7 @@
    [
     "Strength",
     "About 7,000",
-    "40,000 to 300,000"
+    "120,000 to 300,000 (modern estimates)"
    ],
    [
     "Losses",
@@ -115,6 +115,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 7,100 and 55,000."
  },
+ "clock": "days",
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
@@ -151,7 +152,7 @@
     ],
     [
      "disputed",
-     "The size of the Persian army. Modern estimates run from 40,000 to 300,000."
+     "The size of the Persian army. Modern estimates run from 120,000 to 300,000."
     ]
    ],
    "camera": {
@@ -2870,6 +2871,11 @@
  "alternatives": [],
  "doubts": [
   [
+   "approximate",
+   "The size of the Persian army",
+   "The replay shows about 55,000 of the king's men, fewer than half of the lowest modern estimate. Most of the army waited outside the pass."
+  ],
+  [
    "guess",
    "How exact this replay is",
    "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
@@ -2891,5 +2897,45 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "08:00",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Clear summer weather is assumed."
+  },
+  {
+   "at": "15:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "16:12",
+   "light": "night",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Hydarnes marched by night. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "18:00",
+   "light": "dawn",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "The last day began at dawn. The hour is recorded, the weather is assumed."
+  },
+  {
+   "at": "18:54",
+   "light": "day",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed"
+  }
+ ],
+ "month": 7
 }

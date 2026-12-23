@@ -10,7 +10,7 @@ where Saratoga, New York :: Thick woods and a few small farms on high ground abo
 city Albany 42.653 -73.757 Burgoyne's goal
 city Québec 46.813 -71.208 Where Burgoyne's march began
 river 160 1700,-4500 1900,-2300 2035,-500 2500,1200 3100,2800 3300,4800 Hudson River :: The only road south ran along it.
-place town -140 900 Freeman's Farm :: A clearing of about 15 acres, with one house.
+place town;count=1 -140 900 Freeman's Farm :: A clearing of about 15 acres, with one house.
 place hill 350 -1900 Bemis Heights :: The American camp, laid out by the Polish engineer Kościuszko.
 wall 6 -500,-1500 200,-1300 900,-1500 1450,-2100 American works :: Earth walls on the heights.
 wall 6 -500,1250 -250,1100 100,1150 Balcarres redoubt :: Built by the British after the first battle.

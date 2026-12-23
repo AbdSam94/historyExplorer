@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   19.24
+  ],
+  [
+   20.84,
+   10.52
+  ],
+  [
+   32.16,
+   8.98
+  ],
+  [
+   41.94,
+   14.81
+  ],
+  [
+   57.55,
+   9.73
+  ],
+  [
+   68.07,
+   13.59
+  ]
+ ],
+ "lines": [
+  "Two hundred and five BC. General Han Xin comes through the mountains, with thirty thousand men, many of them new. In front of him waits the army of Zhao, said to be two hundred thousand strong. In the night, he sends two thousand riders, along a goat path, into the hills behind the enemy camp.",
+  "Before dawn, he sends ten thousand men ahead. He makes them stand with their backs to the river, where nobody can run away. The soldiers of Zhao see it, and laugh.",
+  "Now Han Xin himself comes out of the pass, with drums, and with the flags of the general. The army of Zhao comes out, to catch him.",
+  "After a while, the Han soldiers seem to give up. They drop flags, and drums, and run back to the river. The line there opens, lets them in, and closes again. Zhao follows, with every man. But nobody by the river gives way.",
+  "The camp of Zhao is almost empty. The two thousand riders gallop in, pull down the flags of Zhao, and put up two thousand red flags, of Han.",
+  "Tired, the men of Zhao turn back, and see red flags on their own walls. They panic. Han Xin attacks from the front, and the great army is gone. In China, people still speak of fighting with your back to the river."
+ ]
+}

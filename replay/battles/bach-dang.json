@@ -1,0 +1,1833 @@
+{
+ "id": "bach-dang",
+ "title": "Bạch Đằng, 938",
+ "summary": "Iron-tipped stakes hidden under the tide holed the Southern Han fleet.",
+ "date": "Autumn 938",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The Bach Dang River, east of Haiphong, Vietnam",
+  "text": "A wide, muddy river close to the sea. The tide lifts it by several metres.",
+  "note": "The course of the river has moved. This replay uses the river of today, near the stake fields found by archaeologists.",
+  "at": [
+   20.93,
+   106.766
+  ],
+  "label": "Bạch Đằng",
+  "views": [
+   [
+    "Region",
+    20.93,
+    106.766,
+    2.4
+   ],
+   [
+    "Battlefield",
+    20.93,
+    106.766,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/bach-dang-region.jpg",
+    "x": 0.786834716796875,
+    "y": 0.433013916015625,
+    "w": 0.019439697265625,
+    "h": 0.014862060546875
+   },
+   {
+    "file": "maps/bach-dang-field.jpg",
+    "x": 0.7961330413818359,
+    "y": 0.4401974678039551,
+    "w": 0.0008778572082519531,
+    "h": 0.0006504058837890625
+   }
+  ],
+  "places": [
+   [
+    "Haiphong",
+    20.845,
+    106.688,
+    "city",
+    1,
+    ""
+   ],
+   [
+    "Co Loa",
+    21.113,
+    105.871,
+    "city",
+    1,
+    "Ngô Quyền's later capital"
+   ],
+   [
+    "Guangzhou",
+    23.129,
+    113.264,
+    "city",
+    1,
+    "Capital of Southern Han"
+   ]
+  ]
+ },
+ "terrain": "battles/bach-dang-terrain.json",
+ "exaggeration": 1.5,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Ngô Quyền",
+   "short": "Ngô Quyền",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Ngô Quyền",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  },
+  "b": {
+   "name": "Southern Han",
+   "short": "Southern Han",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Liu Hongcao",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "5,000 to 10,000",
+    "About 20,000"
+   ],
+   [
+    "Losses",
+    "Unknown",
+    "About 10,000"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 200 and 400."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8d7b50",
+  "scrub": "#4f6f3d",
+  "rock": "#a39a80",
+  "damp": "#6f9148",
+  "grass": "#6f9148",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 1,
+   "groves": 160,
+   "open": 2606,
+   "hills": 16
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 19,
+   "title": "A trap under water",
+   "text": "Southern Han sends a fleet to take northern Vietnam, led by Prince Liu Hongcao. Ngô Quyền has sharp trunks tipped with iron driven into the river bed. At high tide nobody can see them.",
+   "sure": [
+    [
+     "attested",
+     "The iron-tipped stakes and the prince's fleet."
+    ],
+    [
+     "approximate",
+     "The number of ships, worked out from 20,000 men at 50 in each ship."
+    ]
+   ],
+   "camera": {
+    "r": 343,
+    "f": 2039,
+    "dist": 1009,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "09:00",
+   "play": 50,
+   "title": "The bait",
+   "text": "On the rising tide small Vietnamese boats row up to the big ships, start a fight and flee upstream. The prince chases them, straight over the hidden stakes.",
+   "sure": [
+    [
+     "attested",
+     "The small boats that lured the fleet upstream at high tide."
+    ]
+   ],
+   "camera": {
+    "r": -140,
+    "f": -723,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "09:00",
+   "end": "10:30",
+   "play": 55,
+   "title": "The water falls",
+   "text": "The tide turns. Now Ngô Quyền's whole fleet comes out and attacks. The heavy ships try to get back to the sea.",
+   "sure": [
+    [
+     "attested",
+     "The counterattack as the tide fell."
+    ],
+    [
+     "guess",
+     "Where the Vietnamese boats waited."
+    ]
+   ],
+   "camera": {
+    "r": -217,
+    "f": -424,
+    "dist": 853,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:00",
+   "play": 25,
+   "title": "On the stakes",
+   "text": "The falling water carries the ships back onto the points. They stick fast, break and roll over.",
+   "sure": [
+    [
+     "attested",
+     "The ships caught and broken on the stakes."
+    ]
+   ],
+   "camera": {
+    "r": -235,
+    "f": 749,
+    "dist": 600,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "play": 20,
+   "title": "Half an army drowned",
+   "text": "About half of the Han soldiers die, most of them in the water. Prince Liu Hongcao is among the dead.",
+   "sure": [
+    [
+     "attested",
+     "The death of the prince and of about half his men."
+    ]
+   ],
+   "camera": {
+    "r": -278,
+    "f": 154,
+    "dist": 1250,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:30",
+   "end": "15:00",
+   "play": 23,
+   "title": "A king again",
+   "text": "The emperor of Southern Han turns back with his other troops. In 939 Ngô Quyền becomes king. It ends about a thousand years of Chinese rule.",
+   "sure": [
+    [
+     "attested",
+     "The retreat of the emperor and Ngô Quyền's kingship in 939."
+    ]
+   ],
+   "camera": {
+    "r": 505,
+    "f": 2428,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "v_1",
+   "side": "a",
+   "kind": "ship",
+   "label": "Small boats",
+   "men": 60,
+   "led": "Ngô Quyền",
+   "about": "Light and flat, made to be fast.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:04",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:25",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -218.0,
+     500.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -218.0,
+     500.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     -10.0,
+     1334.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9904,
+     0.25
+    ],
+    [
+     "09:00",
+     -10.0,
+     1334.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9679,
+     0.25
+    ],
+    [
+     "09:27",
+     -10.0,
+     1334.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9679,
+     0.25
+    ],
+    [
+     "10:30",
+     -62.0,
+     -1056.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "10:34",
+     -62.0,
+     -1056.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "11:42",
+     -99.0,
+     -189.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.94,
+     0.25
+    ],
+    [
+     "12:00",
+     -99.0,
+     -189.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "12:04",
+     -99.0,
+     -189.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.925,
+     0.25
+    ],
+    [
+     "13:12",
+     -62.0,
+     111.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.925,
+     0.05
+    ],
+    [
+     "13:30",
+     -62.0,
+     111.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.925,
+     0.05
+    ],
+    [
+     "15:00",
+     -62.0,
+     111.0,
+     0.0,
+     200.0,
+     200.0,
+     0,
+     0,
+     0.925,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_2",
+   "side": "a",
+   "kind": "ship",
+   "label": "Fleet from upstream",
+   "men": 70,
+   "led": "Ngô Quyền",
+   "about": "It waited round the bend.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:08",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -114.0,
+     -2002.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -114.0,
+     -2002.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -114.0,
+     -2002.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -114.0,
+     -2002.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -244.0,
+     -1168.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9936,
+     0.25
+    ],
+    [
+     "10:30",
+     -244.0,
+     -1168.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "10:34",
+     -244.0,
+     -1168.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "11:42",
+     -322.0,
+     -278.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9689,
+     0.25
+    ],
+    [
+     "12:00",
+     -322.0,
+     -278.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "12:04",
+     -322.0,
+     -278.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "13:12",
+     -322.0,
+     0.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ],
+    [
+     "13:30",
+     -322.0,
+     0.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ],
+    [
+     "15:00",
+     -322.0,
+     0.0,
+     0.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "v_3",
+   "side": "a",
+   "kind": "ship",
+   "label": "Fleet from the side river",
+   "men": 70,
+   "led": "Ngô Quyền",
+   "about": "Hidden behind the trees.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "galley",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:25",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -676.0,
+     -250.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -676.0,
+     -250.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:00",
+     -676.0,
+     -250.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:18",
+     -676.0,
+     -250.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -483.0,
+     -189.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "10:34",
+     -483.0,
+     -189.0,
+     90.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9786,
+     0.25
+    ],
+    [
+     "11:42",
+     -421.0,
+     445.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9689,
+     0.25
+    ],
+    [
+     "12:00",
+     -421.0,
+     445.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "12:04",
+     -421.0,
+     445.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.25
+    ],
+    [
+     "13:12",
+     -426.0,
+     500.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ],
+    [
+     "13:30",
+     -426.0,
+     500.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ],
+    [
+     "15:00",
+     -426.0,
+     500.0,
+     60.0,
+     120.0,
+     260.0,
+     0,
+     0,
+     0.9464,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "h_1",
+   "side": "b",
+   "kind": "ship",
+   "label": "Prince Liu Hongcao",
+   "men": 100,
+   "led": "Liu Hongcao",
+   "about": "The emperor's young son, in front.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:38",
+     "08:59",
+     "front"
+    ],
+    [
+     "10:08",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     224.0,
+     1835.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     224.0,
+     1835.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     94.0,
+     1446.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     94.0,
+     1446.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     94.0,
+     1446.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -140.0,
+     -723.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:00",
+     -140.0,
+     -723.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "09:04",
+     -140.0,
+     -723.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "10:12",
+     -166.0,
+     -445.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.9638,
+     0.25
+    ],
+    [
+     "10:30",
+     -166.0,
+     -445.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.8793,
+     0.25
+    ],
+    [
+     "10:34",
+     -166.0,
+     -445.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.8793,
+     0.25
+    ],
+    [
+     "11:42",
+     -244.0,
+     667.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.7466,
+     0.85
+    ],
+    [
+     "12:00",
+     -244.0,
+     667.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.4368,
+     0.85
+    ],
+    [
+     "13:30",
+     -244.0,
+     667.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.292,
+     0.05
+    ],
+    [
+     "15:00",
+     -244.0,
+     667.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.292,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "h_2",
+   "side": "b",
+   "kind": "ship",
+   "label": "Second squadron",
+   "men": 100,
+   "led": "Liu Hongcao",
+   "about": "Each ship carried about 50 men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:08",
+     "10:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     442.0,
+     2263.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     442.0,
+     2263.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     224.0,
+     1835.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     224.0,
+     1835.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     224.0,
+     1835.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -166.0,
+     -334.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -166.0,
+     -334.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -166.0,
+     -334.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -166.0,
+     -111.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.9758,
+     0.25
+    ],
+    [
+     "10:30",
+     -166.0,
+     -111.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.9195,
+     0.25
+    ],
+    [
+     "10:34",
+     -166.0,
+     -111.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.9195,
+     0.25
+    ],
+    [
+     "11:42",
+     -192.0,
+     834.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.7867,
+     0.85
+    ],
+    [
+     "12:00",
+     -192.0,
+     834.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.477,
+     0.85
+    ],
+    [
+     "13:30",
+     -192.0,
+     834.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.3161,
+     0.05
+    ],
+    [
+     "15:00",
+     -192.0,
+     834.0,
+     180.0,
+     260.0,
+     220.0,
+     0,
+     0,
+     0.3161,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "h_3",
+   "side": "b",
+   "kind": "ship",
+   "label": "Third squadron",
+   "men": 100,
+   "led": "Liu Hongcao",
+   "about": "Soldiers from the south of China.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     613.0,
+     2613.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     613.0,
+     2613.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     442.0,
+     2263.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     442.0,
+     2263.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     442.0,
+     2263.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -192.0,
+     111.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -192.0,
+     111.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -192.0,
+     111.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -192.0,
+     334.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.994,
+     0.05
+    ],
+    [
+     "10:30",
+     -192.0,
+     334.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9598,
+     0.05
+    ],
+    [
+     "10:34",
+     -192.0,
+     334.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9598,
+     0.05
+    ],
+    [
+     "11:42",
+     -114.0,
+     1001.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8391,
+     0.85
+    ],
+    [
+     "12:00",
+     -114.0,
+     1001.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.5575,
+     0.85
+    ],
+    [
+     "12:04",
+     -114.0,
+     1001.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.5575,
+     0.85
+    ],
+    [
+     "13:12",
+     182.0,
+     1707.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.5394,
+     0.85
+    ],
+    [
+     "13:30",
+     182.0,
+     1707.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.4368,
+     0.85
+    ],
+    [
+     "13:34",
+     182.0,
+     1707.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.4368,
+     0.85
+    ],
+    [
+     "14:42",
+     613.0,
+     2669.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.4344,
+     0.85
+    ],
+    [
+     "15:00",
+     613.0,
+     2669.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.4207,
+     0.85
+    ]
+   ]
+  },
+  {
+   "id": "h_4",
+   "side": "b",
+   "kind": "ship",
+   "label": "Rear squadron",
+   "men": 100,
+   "led": "Liu Hongcao",
+   "about": "The last to come in and the first to get out.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "junk",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     613.0,
+     3002.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     613.0,
+     3002.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     613.0,
+     2613.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     613.0,
+     2613.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:34",
+     613.0,
+     2613.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:42",
+     -218.0,
+     667.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -218.0,
+     667.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:04",
+     -218.0,
+     667.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:12",
+     -73.0,
+     1212.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9964,
+     0.05
+    ],
+    [
+     "10:30",
+     -73.0,
+     1212.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9759,
+     0.05
+    ],
+    [
+     "10:34",
+     -73.0,
+     1212.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9759,
+     0.05
+    ],
+    [
+     "11:42",
+     328.0,
+     2024.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.965,
+     0.85
+    ],
+    [
+     "12:00",
+     328.0,
+     2024.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9034,
+     0.85
+    ],
+    [
+     "12:04",
+     328.0,
+     2024.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.9034,
+     0.85
+    ],
+    [
+     "13:12",
+     613.0,
+     2891.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8986,
+     0.85
+    ],
+    [
+     "13:30",
+     613.0,
+     2891.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8713,
+     0.85
+    ],
+    [
+     "13:34",
+     613.0,
+     2891.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8713,
+     0.85
+    ],
+    [
+     "14:42",
+     613.0,
+     3336.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8713,
+     0.85
+    ],
+    [
+     "15:00",
+     613.0,
+     3336.0,
+     180.0,
+     240.0,
+     220.0,
+     0,
+     0,
+     0.8713,
+     0.85
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Iron-tipped stakes",
+   "kind": "water",
+   "r": -156.0,
+   "f": 723.0,
+   "note": "Tree trunks driven into the river bed, hidden at high tide."
+  },
+  {
+   "name": "To the sea",
+   "kind": "water",
+   "r": 572.0,
+   "f": 2780.0,
+   "note": "The fleet came in this way."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Ngô Quyền",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Bạch Đằng, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Battle_of_Bạch_Đằng_(938)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "assumed",
+   "note": "Grey winter weather is assumed."
+  }
+ ],
+ "month": 10
+}

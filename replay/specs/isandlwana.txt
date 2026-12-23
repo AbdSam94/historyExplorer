@@ -1,0 +1,43 @@
+at -28.3560 30.6580
+bearing 180
+scale 1.2
+exag 1.2
+cover steppe
+dead 2500 1300
+level detailed
+where Isandlwana, KwaZulu-Natal, South Africa :: A lonely rock like a crouching animal, above a wide grass plain. :: The hill, the ridge and the stream bed are where they were. White stones on the field mark the graves.
+city Durban -29.858 31.022 The British port
+city Ulundi -28.335 31.417 King Cetshwayo's capital
+place hill 571 0 Isandlwana :: 
+place hill -1633 0 Conical Hill :: 
+place hill -327 -2223 Nyoni ridge :: The heights that hid the Zulu army.
+place opencamp 260 30 British camp :: Rows of tents, without a wall or a ditch.
+place pass 653 556 The saddle :: The road back to Natal.
+side a #1f7a6a
+side b #b8322c
+phase 150 08:00 A camp without walls :: On 22 January 1879 a British army has invaded the Zulu kingdom. Lord Chelmsford has gone off with half his men to look for the enemy. About 1,800 men stay in an open camp under the rock. :: attested=The divided army and the camp without defences.
+phase 75 The valley :: At about eleven, scouts look over the edge of a valley. In it sit some 20,000 Zulu soldiers, silent. The army gets up as one and comes over the ridge. :: attested=The discovery of the army. ; tradition=That it had planned to fight only the next day.
+phase 90 The horns of the buffalo :: They attack in an old formation. The chest goes straight at the camp, and two horns run round the sides. The British stand in a thin line far from the tents and fire fast. :: attested=The formation and the long firing line.
+phase 45 The line breaks :: Durnford's riders hold a stream bed against the left horn until their bullets run low. When they go back, the line is open. The chest rises and charges. :: attested=Durnford's stand and retreat. ; disputed=Whether the other companies ran out of ammunition.
+phase 45 In the camp :: The right horn has already come round behind the rock. Men fight back to back among the tents. At this hour the sun goes dark in an eclipse. :: attested=The way back cut off, the last stands and the eclipse at about half past two.
+phase 60 News for London :: Some 1,300 of the soldiers and their African allies are dead. It is the worst defeat of the empire by an African army. The British come back with more men, and by July they burn Ulundi. :: attested=The losses and the end of the war in July.
+unit z_ch a foot 8000 zulu -300,-4200,0,1200,200 The chest :: Several regiments, led by Ntshingwayo kaMahole.
+. | -300,-2300,0,1700,180 | !-150,-1150,0,1400,150 *0.93 | !0,-330 *0.87 | !200,0,0,900,250 *0.84 | .
+unit z_l a foot 5000 zulu -1300,-4200,0,700,200 The left horn :: Young men of the iNgobamakhosi and others.
+. | -1700,-2300,0,800,150 | !-1950,300,60,800,130 *0.95 | !-1100,650,70 *0.9 | !0,450,80 *0.86 | .
+unit z_r a foot 4000 zulu 700,-4300,0,600,180 The right horn :: They ran round behind the hill.
+. | 900,-2700,10 | 1500,-900,0 | 1350,500,-30 | !750,500,-90 *0.94 | .
+unit z_re a foot 3500 zulu 200,-4700,0,800,180 The reserve :: The older men. They went on to attack Rorke's Drift.
+. | 700,-3300 | 1700,-1700 | 2100,-200 | 2400,1100,30 | 3600,2700,40
+unit b_24 b foot 580 british-colonial 250,-60,180,350,40 24th Regiment :: Five companies and one more, under Henry Pulleine.
+. | 100,-250 | !100,-560,175,1200,20 *0.95 | !100,-250,175,900,30 *0.6 | !400,120,175,300,120 *0.05 | *0
+unit b_n b foot 700 zulu 100,100,180,400,60 Natal Native Contingent :: African soldiers on the British side. Only one man in ten had a gun.
+. | -200,-300 | !-350,-480,170,300,40 *0.9 | ~250,100,40 *0.6 | ~800,700,45 *0.35 | *0.3
+unit b_d b horse 450 boer:.4,cossack:.6 900,1000,-60,120,100 Durnford's riders :: Mostly African horsemen from Natal, who fought very well.
+400,300 @0.5-0.95 | -1500,-300,-60 | !-1300,600,-90,400,40 *0.92 | ~0,350,80 *0.7 | ~!900,900,50 *0.45 | *0.3
+unit b_m b foot 70 british-colonial 200,60,180,120,60 Men of the camp :: Cooks, clerks, drivers and medical staff.
+. | . | . | . | !*0.1 | *0
+unit b_g b gun 2 field-gun 150,-80,180,40,10 Two guns :: 
+. | -100,-350 | !-50,-560,175 | 200,100 | ~900,900,40 *0.1 | *0
+view 2 -200,-2500,2600,150,24
+doubt disputed The bullets :: An old story says the quartermasters would not open the boxes. Finds on the field show that the main line had cartridges. Durnford's men, far from the camp, did run short.

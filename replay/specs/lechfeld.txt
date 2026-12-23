@@ -1,0 +1,38 @@
+# dead 3000 5400
+at 48.3350 10.8700
+bearing 110
+scale 2
+exag 1.5
+cover fields
+clock days
+river 40 5692,3056 2827,2801 -39,2545 -1644,2079 -2857,535 -4108,-905 -6008,-2187 River Lech :: Drawn along today's course. It had many arms then.
+where The Lechfeld, south of Augsburg, Germany :: A flat plain beside the River Lech, with wooded hills to the west. :: Sources from the time are short. The order of the fighting is a reconstruction.
+city Regensburg 49.013 12.102 Chief town of Bavaria
+city Ulm 48.401 9.988 Near where Otto's army gathered
+place town -2131 327 Augsburg :: Its low walls had no towers.
+place camp 1478 1955 Hungarian camp :: On the open plain.
+place camp -1339 -3637 German camp :: North-west of the plain.
+phase 150 07:00 8 August: the walls of Augsburg :: Hungarian horsemen have raided Germany for half a century. This time they bring foot soldiers and siege machines, and storm Augsburg's east gate. Bishop Ulrich and his men hold it. :: attested=The attack on the east gate and Bishop Ulrich's defence.
+phase 150 9 August: help is near :: King Otto comes from the north-west with about eight divisions of a thousand horsemen each: Bavarians, Franks, Swabians, Bohemians and his own men. The Hungarians leave the town to meet him. :: attested=The eight divisions and the end of the siege. ; approximate=Their size.
+phase 90 10 August: hit from behind :: A Hungarian force rides round the column and showers its rear with arrows. The Bohemians break, then the Swabians. But the riders stop to plunder the baggage. :: attested=The attack on the rear and the plundering of the baggage. ; guess=The way they rode.
+phase 60 Conrad strikes back :: Otto sends Duke Conrad with the Franks. He drives off the plunderers and frees the prisoners. :: attested=Conrad's counterattack.
+phase 90 The charge :: Now Otto attacks the main army. Hand to hand, light riders with bows cannot stop men in mail with lances. Conrad is killed. :: attested=Otto's attack and Conrad's death. ; approximate=Where the lines met.
+phase 150 11 and 12 August: the crossings :: The Hungarians get away over the Lech, but rain has filled the rivers and the crossings are guarded. Most are caught there. Their leaders are hanged. The great raids end, and in 962 Otto becomes emperor. :: attested=The floods, the guarded crossings and the hanged leaders.
+unit g_b a horse 3000 german-rider -1473,-4080,0,700,120 Bavarians :: Three divisions. Their duke was too ill to come.
+. | 749,-594,0 | . | . | !1012,959 *0.7063 | 816,2148 *0.6853
+unit g_o a horse 1200 german-rider -1648,-4577,0,360,120 King Otto :: The largest division, with picked young men from all others.
+. | 225,-942,0 | . | . | !336,1028 *0.7273 | 230,2131 *0.7063
+unit g_f a horse 1000 german-rider -1795,-4985,0,320,110 Conrad's Franks :: Conrad had once rebelled against Otto, his father-in-law.
+. | -170,-1322,0 | . | !115,-2754,190 *0.8741 | !-225,942,0 *0.6014 | -213,2049 *0.5804
+unit g_s a horse 1900 german-rider -1957,-5516,0,480,110 Swabians :: Two divisions under Duke Burchard.
+. | -142,-2375 | !~-648,-2283,340 @0.4-1 *0.6643 | -502,-2034,20 | -426,-943,0 *0.6224 | .
+unit g_c a horse 900 norman-knight -2118,-6047,0,320,110 Bohemians :: At the rear, with the baggage.
+. | -204,-3342 | !~-976,-3820,290 @0.1-1 *0.3916 | . | *0.3706 | .
+unit m_1 b horse 3700 horse-archer -1743,1374,220,700,200 Bulcsú's horsemen :: Fast riders who shot from the saddle.
+!*0.9903 | 460,1664,180,700,200 | . | . | !833,1288 *0.7667 | ~835,4045 *0.4363
+unit m_2 b horse 3000 horse-archer -1223,1248,220,600,200 Lél's horsemen :: Lél is remembered in a famous legend about his horn.
+!*0.9903 | -297,1467,180,600,200 | . | . | !0,1300 *0.7667 | ~-545,3936 *0.4168
+unit m_f b horse 1500 horse-archer -809,1084,220,400,160 The flanking force :: Sent round to strike the baggage.
+. | 1614,-1184,150 | !-148,-3007,270 @0-0.6 *0.9611 | !~1587,-2572 *0.4654 | ~2723,-978 *0.4168 | ~3269,1584 *0.3197
+unit m_i b foot 800 levy -2151,871,180,260,90 Foot with siege machines :: Driven forward with whips, says one writer.
+!-2180,624 *0.8542 | 1180,2123,180 @0-1 | . | . | . | ~1309,3233 *0.3197

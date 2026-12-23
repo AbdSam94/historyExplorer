@@ -1,0 +1,2240 @@
+{
+ "id": "jerusalem-1099",
+ "title": "Siege of Jerusalem, 1099",
+ "summary": "The crusaders stormed the walls with siege towers and massacred many inhabitants.",
+ "date": "7 June to 15 July 1099",
+ "level": "outline",
+ "locator": {
+  "title": "Where it happened",
+  "short": "The old city of Jerusalem",
+  "text": "A walled city on a hill, with steep valleys to the east, south and west. The north side is nearly level.",
+  "note": "The walls are drawn along the line of today's walls, which is close to the old one.",
+  "at": [
+   31.778,
+   35.2325
+  ],
+  "label": "Siege of Jerusalem",
+  "views": [
+   [
+    "Region",
+    31.778,
+    35.2325,
+    2.4
+   ],
+   [
+    "Battlefield",
+    31.778,
+    35.2325,
+    110.0
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/jerusalem-1099-region.jpg",
+    "x": 0.588134765625,
+    "y": 0.398529052734375,
+    "w": 0.019439697265625,
+    "h": 0.016326904296875
+   },
+   {
+    "file": "maps/jerusalem-1099-field.jpg",
+    "x": 0.5977473258972168,
+    "y": 0.40673017501831055,
+    "w": 0.0002410411834716797,
+    "h": 0.0001785755157470703
+   }
+  ],
+  "places": [
+   [
+    "Jaffa",
+    32.054,
+    34.752,
+    "city",
+    1,
+    "Six ships landed here with timber and tools"
+   ],
+   [
+    "Ascalon",
+    31.669,
+    34.571,
+    "city",
+    1,
+    "Where an Egyptian army was expected"
+   ],
+   [
+    "Bethlehem",
+    31.705,
+    35.202,
+    "city",
+    1,
+    ""
+   ]
+  ]
+ },
+ "terrain": "battles/jerusalem-1099-terrain.json",
+ "exaggeration": 1.3,
+ "scale": 0.5,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 0.5 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 6,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Crusaders",
+   "short": "Crusaders",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Godfrey of Bouillon",
+     "",
+     ""
+    ],
+    [
+     "Raymond of Toulouse",
+     "",
+     ""
+    ]
+   ]
+  },
+  "b": {
+   "name": "Fatimids",
+   "short": "Fatimids",
+   "color": "#b8232f",
+   "leaders": [
+    [
+     "Iftikhar ad-Dawla",
+     "",
+     ""
+    ]
+   ]
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "12,000 to 15,000",
+    "3,000 to 4,500"
+   ],
+   [
+    "Losses",
+    "About 3,000",
+    "Garrison mostly killed, with thousands of residents"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13,014 and 3,900."
+ },
+ "clock": "days",
+ "lossWord": "killed",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#d3b680",
+  "scrub": "#ab9866",
+  "rock": "#a39a80",
+  "damp": "#c2ab72",
+  "grass": "#c2ab72",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 0,
+   "oak": 0,
+   "poplar": 0.2,
+   "bush": 0.12,
+   "stone": 0.7,
+   "groves": 0,
+   "open": 2240,
+   "hills": 294
+  }
+ },
+ "clockNote": "The clock is compressed: the real events took far longer than shown.",
+ "phases": [
+  {
+   "start": "06:00",
+   "end": "07:30",
+   "play": 55,
+   "title": "7 June 1099: Jerusalem",
+   "text": "After three years on the road the crusaders see the city. Of all who set out, 12,000 to 15,000 are left. The governor, Iftikhar ad-Dawla, holds it for the Fatimids of Egypt with a few thousand men.",
+   "sure": [
+    [
+     "attested",
+     "The date and the governor."
+    ],
+    [
+     "approximate",
+     "The numbers."
+    ]
+   ],
+   "camera": {
+    "r": 219,
+    "f": -1584,
+    "dist": 1373,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "07:30",
+   "end": "08:30",
+   "play": 17,
+   "title": "13 June: too few ladders",
+   "text": "They attack at once, almost without ladders, and are beaten back. There is little water around the city.",
+   "sure": [
+    [
+     "attested",
+     "The failed first attack on 13 June."
+    ]
+   ],
+   "camera": {
+    "r": -23,
+    "f": -1102,
+    "dist": 793,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:30",
+   "end": "10:30",
+   "play": 26,
+   "title": "Wood from the ships",
+   "text": "On 17 June ships reach Jaffa with timber and tools. The crusaders build two siege towers, a ram and catapults, one tower for the north and one for the south.",
+   "sure": [
+    [
+     "attested",
+     "The ships at Jaffa, the two towers and the ram."
+    ]
+   ],
+   "camera": {
+    "r": -200,
+    "f": -1687,
+    "dist": 1250,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "10:30",
+   "end": "12:00",
+   "play": 16,
+   "title": "14 July: two sides at once",
+   "text": "Godfrey attacks from the north, Raymond from the south. The garrison answers with stones and fire. Raymond's tower gets stuck and burns.",
+   "sure": [
+    [
+     "attested",
+     "The double attack."
+    ],
+    [
+     "disputed",
+     "How Raymond's tower was lost."
+    ]
+   ],
+   "camera": {
+    "r": -224,
+    "f": -1145,
+    "dist": 765,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "play": 55,
+   "title": "15 July: over the wall",
+   "text": "Godfrey's tower reaches the northern wall. Around midday two brothers from Tournai are the first to cross. The gates are opened, and the defenders run.",
+   "sure": [
+    [
+     "attested",
+     "The crossing in the north, with Ludolf of Tournai first."
+    ]
+   ],
+   "camera": {
+    "r": -217,
+    "f": -470,
+    "dist": 822,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "13:00",
+   "end": "14:30",
+   "play": 37,
+   "title": "The massacre",
+   "text": "The crusaders kill people in the streets, houses and holy places, Muslims and Jews together. The governor gives up the Tower of David and may leave.",
+   "sure": [
+    [
+     "attested",
+     "The massacre and the surrender of the tower."
+    ],
+    [
+     "disputed",
+     "The number of dead: from 3,000 in modern studies to 70,000 in later Arab books."
+    ]
+   ],
+   "camera": {
+    "r": -108,
+    "f": -225,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "j_g",
+   "side": "a",
+   "kind": "foot",
+   "label": "Godfrey of Bouillon",
+   "men": 4200,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "Four days before the end he moved his tower to a weaker part of the wall.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:15",
+     "08:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:57",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     284.0,
+     -1156.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9873,
+     0.25
+    ],
+    [
+     "08:30",
+     284.0,
+     -1156.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "08:36",
+     284.0,
+     -1156.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "10:06",
+     -662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9544,
+     0.05
+    ],
+    [
+     "10:30",
+     -662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "10:34",
+     -662.0,
+     -1824.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "11:42",
+     -511.0,
+     -1245.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.9173,
+     0.25
+    ],
+    [
+     "12:00",
+     -511.0,
+     -1245.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8728,
+     0.25
+    ],
+    [
+     "12:24",
+     -511.0,
+     -1245.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8728,
+     0.25
+    ],
+    [
+     "13:00",
+     -379.0,
+     -556.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8198,
+     0.25
+    ],
+    [
+     "13:04",
+     -379.0,
+     -556.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8198,
+     0.25
+    ],
+    [
+     "14:12",
+     -189.0,
+     -111.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8182,
+     0.05
+    ],
+    [
+     "14:30",
+     -189.0,
+     -111.0,
+     0.0,
+     560.0,
+     140.0,
+     0,
+     0,
+     0.8092,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_f",
+   "side": "a",
+   "kind": "foot",
+   "label": "Robert of Flanders and Robert of Normandy",
+   "men": 3800,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "Before the northern gate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-foot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:15",
+     "08:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:57",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     -1779.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     -1779.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     0.0,
+     -1779.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     -246.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9873,
+     0.25
+    ],
+    [
+     "08:30",
+     -246.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "08:36",
+     -246.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "10:06",
+     132.0,
+     -1890.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9544,
+     0.05
+    ],
+    [
+     "10:30",
+     132.0,
+     -1890.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "10:34",
+     132.0,
+     -1890.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "11:42",
+     57.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9173,
+     0.25
+    ],
+    [
+     "12:00",
+     57.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8728,
+     0.25
+    ],
+    [
+     "12:30",
+     57.0,
+     -1201.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8728,
+     0.25
+    ],
+    [
+     "13:00",
+     132.0,
+     -623.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8304,
+     0.25
+    ],
+    [
+     "13:04",
+     132.0,
+     -623.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8304,
+     0.25
+    ],
+    [
+     "14:12",
+     246.0,
+     -44.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8272,
+     0.05
+    ],
+    [
+     "14:30",
+     246.0,
+     -44.0,
+     0.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.8092,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_t",
+   "side": "a",
+   "kind": "horse",
+   "label": "Tancred",
+   "men": 700,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "A young Norman, camped in the north-west.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "norman-knight",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1703.0,
+     -1223.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     1703.0,
+     -1223.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     1703.0,
+     -1223.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     1609.0,
+     -1112.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9968,
+     0.05
+    ],
+    [
+     "08:30",
+     1609.0,
+     -1112.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9788,
+     0.05
+    ],
+    [
+     "10:30",
+     1609.0,
+     -1112.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9788,
+     0.05
+    ],
+    [
+     "10:34",
+     1609.0,
+     -1112.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9788,
+     0.05
+    ],
+    [
+     "11:42",
+     1192.0,
+     -778.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9629,
+     0.25
+    ],
+    [
+     "12:00",
+     1192.0,
+     -778.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9258,
+     0.25
+    ],
+    [
+     "12:30",
+     1192.0,
+     -778.0,
+     310.0,
+     260.0,
+     100.0,
+     0,
+     0,
+     0.9258,
+     0.25
+    ],
+    [
+     "12:48",
+     -95.0,
+     -934.0,
+     0.0,
+     120.0,
+     120.0,
+     0,
+     0,
+     0.9258,
+     0.05
+    ],
+    [
+     "13:00",
+     -95.0,
+     -934.0,
+     0.0,
+     120.0,
+     120.0,
+     0,
+     0,
+     0.9258,
+     0.05
+    ],
+    [
+     "13:36",
+     -700.0,
+     -111.0,
+     0.0,
+     160.0,
+     100.0,
+     0,
+     0,
+     0.9242,
+     0.05
+    ],
+    [
+     "14:30",
+     -700.0,
+     -111.0,
+     0.0,
+     160.0,
+     100.0,
+     0,
+     0,
+     0.9152,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_r",
+   "side": "a",
+   "kind": "foot",
+   "label": "Raymond of Toulouse",
+   "men": 4300,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "The richest leader, with the men of southern France.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "crusader",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:15",
+     "08:29",
+     "front"
+    ],
+    [
+     "11:38",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1893.0,
+     334.0,
+     270.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:04",
+     1893.0,
+     334.0,
+     270.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:12",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:33",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:18",
+     606.0,
+     1690.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9873,
+     0.25
+    ],
+    [
+     "08:30",
+     606.0,
+     1690.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "08:36",
+     606.0,
+     1690.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9576,
+     0.25
+    ],
+    [
+     "10:06",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9544,
+     0.05
+    ],
+    [
+     "10:30",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "10:34",
+     662.0,
+     2002.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.9364,
+     0.05
+    ],
+    [
+     "11:42",
+     606.0,
+     1646.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.876,
+     0.25
+    ],
+    [
+     "12:00",
+     606.0,
+     1646.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.735,
+     0.25
+    ],
+    [
+     "13:00",
+     606.0,
+     1646.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.682,
+     0.05
+    ],
+    [
+     "13:36",
+     473.0,
+     778.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.6804,
+     0.05
+    ],
+    [
+     "14:30",
+     473.0,
+     778.0,
+     180.0,
+     520.0,
+     140.0,
+     0,
+     0,
+     0.6714,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "j_n",
+   "side": "a",
+   "kind": "gun",
+   "label": "Godfrey's tower",
+   "men": 1,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "Three floors high, covered with hides.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-tower",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     -568.0,
+     -1557.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -568.0,
+     -1557.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -568.0,
+     -1557.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -568.0,
+     -1557.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:34",
+     -568.0,
+     -1557.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:42",
+     -511.0,
+     -1156.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -511.0,
+     -1156.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:03",
+     -511.0,
+     -1156.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     -492.0,
+     -1068.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     -492.0,
+     -1068.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "14:30",
+     -492.0,
+     -1068.0,
+     0.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "j_s",
+   "side": "a",
+   "kind": "gun",
+   "label": "Raymond's tower",
+   "men": 1,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "Built by sailors from Genoa.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-tower",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     549.0,
+     1846.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     549.0,
+     1846.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     549.0,
+     1846.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     549.0,
+     1846.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:51",
+     587.0,
+     1601.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.853,
+     0.05
+    ],
+    [
+     "12:00",
+     587.0,
+     1601.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "13:00",
+     587.0,
+     1601.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "14:30",
+     587.0,
+     1601.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "j_c",
+   "side": "a",
+   "kind": "gun",
+   "label": "Stone throwers",
+   "men": 12,
+   "led": "Godfrey of Bouillon, Raymond of Toulouse",
+   "about": "Made from the wood of the ships.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "catapult",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:34",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:02",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "13:00",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.25
+    ],
+    [
+     "14:30",
+     -246.0,
+     -1512.0,
+     0.0,
+     300.0,
+     30.0,
+     0,
+     0,
+     1,
+     0.05
+    ]
+   ],
+   "from": "08:30"
+  },
+  {
+   "id": "f_n",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the northern wall",
+   "men": 1400,
+   "led": "Iftikhar ad-Dawla",
+   "about": "Archers and men with stones and fire pots.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:32",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:34",
+     "11:59",
+     "front"
+    ],
+    [
+     "12:57",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     0.9682,
+     0.25
+    ],
+    [
+     "10:30",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     0.9682,
+     0.05
+    ],
+    [
+     "12:00",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     0.8411,
+     0.25
+    ],
+    [
+     "12:24",
+     -189.0,
+     -845.0,
+     180.0,
+     800.0,
+     20.0,
+     0,
+     0,
+     0.8411,
+     0.25
+    ],
+    [
+     "12:42",
+     -189.0,
+     -845.0,
+     0.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.8411,
+     0.85
+    ],
+    [
+     "13:00",
+     -511.0,
+     -67.0,
+     0.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.2583,
+     0.85
+    ],
+    [
+     "14:30",
+     -511.0,
+     -67.0,
+     0.0,
+     200.0,
+     80.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_s",
+   "side": "b",
+   "kind": "foot",
+   "label": "Men on the southern wall",
+   "men": 1200,
+   "led": "Iftikhar ad-Dawla",
+   "about": "Sudanese and Arab soldiers.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:32",
+     "08:29",
+     "front"
+    ],
+    [
+     "10:34",
+     "11:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     0.9682,
+     0.25
+    ],
+    [
+     "10:30",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     0.9682,
+     0.05
+    ],
+    [
+     "12:00",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     0.8517,
+     0.25
+    ],
+    [
+     "12:30",
+     379.0,
+     1001.0,
+     0.0,
+     420.0,
+     20.0,
+     0,
+     0,
+     0.8517,
+     0.25
+    ],
+    [
+     "13:00",
+     700.0,
+     400.0,
+     300.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.3643,
+     0.85
+    ],
+    [
+     "14:30",
+     700.0,
+     400.0,
+     300.0,
+     160.0,
+     80.0,
+     0,
+     0,
+     0.0676,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_r",
+   "side": "b",
+   "kind": "foot",
+   "label": "Reserve",
+   "men": 900,
+   "led": "Iftikhar ad-Dawla",
+   "about": "The governor's best men.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:57",
+     "12:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     0.0,
+     0.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     0.0,
+     0.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     0.0,
+     0.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     0.0,
+     0.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:34",
+     0.0,
+     0.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:42",
+     -189.0,
+     -445.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -189.0,
+     -445.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:24",
+     -189.0,
+     -445.0,
+     180.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:39",
+     -189.0,
+     -445.0,
+     0.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     1,
+     0.85
+    ],
+    [
+     "13:00",
+     -473.0,
+     178.0,
+     0.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.3643,
+     0.85
+    ],
+    [
+     "14:30",
+     -473.0,
+     178.0,
+     0.0,
+     300.0,
+     100.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "f_c",
+   "side": "b",
+   "kind": "horse",
+   "label": "Horsemen",
+   "men": 400,
+   "led": "Iftikhar ad-Dawla",
+   "about": "They had come from Egypt just before the siege.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "mamluk",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "06:00",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:30",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "10:30",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:00",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:03",
+     662.0,
+     178.0,
+     180.0,
+     140.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:48",
+     795.0,
+     289.0,
+     180.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     0.9523,
+     0.05
+    ],
+    [
+     "13:00",
+     795.0,
+     289.0,
+     180.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     0.6821,
+     0.05
+    ],
+    [
+     "14:30",
+     795.0,
+     289.0,
+     180.0,
+     90.0,
+     60.0,
+     0,
+     0,
+     0.6821,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "City walls",
+   "kind": "wall",
+   "height": 14,
+   "line": [
+    [
+     -890.0,
+     -934.0
+    ],
+    [
+     -284.0,
+     -1001.0
+    ],
+    [
+     416.0,
+     -823.0
+    ],
+    [
+     1192.0,
+     -334.0
+    ],
+    [
+     927.0,
+     334.0
+    ],
+    [
+     795.0,
+     1423.0
+    ],
+    [
+     511.0,
+     1179.0
+    ],
+    [
+     -284.0,
+     734.0
+    ],
+    [
+     -852.0,
+     445.0
+    ],
+    [
+     -890.0,
+     -934.0
+    ]
+   ],
+   "r": -890.0,
+   "f": -934.0,
+   "note": "About 4 km long."
+  },
+  {
+   "name": "Dome of the Rock",
+   "kind": "town",
+   "r": -549.0,
+   "f": 0.0,
+   "note": "Built four centuries earlier by the caliph Abd al-Malik."
+  },
+  {
+   "name": "Church of the Holy Sepulchre",
+   "kind": "city",
+   "r": 530.0,
+   "f": -111.0,
+   "note": "The place the crusaders had come for.",
+   "landmark": "church"
+  },
+  {
+   "name": "Tower of David",
+   "kind": "hill",
+   "r": 852.0,
+   "f": 334.0,
+   "note": "The fortress by the western gate."
+  },
+  {
+   "name": "Mount Zion",
+   "kind": "hill",
+   "r": 662.0,
+   "f": 1779.0,
+   "note": "Raymond's camp, outside the wall."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "guess",
+   "How exact this replay is",
+   "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "guess",
+   "Losses of Fatimids",
+   "The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown."
+  ]
+ ],
+ "sources": [
+  [
+   "Siege of Jerusalem, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "06:00",
+   "light": "day",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Heat and dry ground are assumed. The lack of water is recorded."
+  }
+ ],
+ "month": 6
+}

@@ -1,0 +1,2018 @@
+{
+ "id": "pearl-harbor",
+ "title": "Attack on Pearl Harbor, 1941",
+ "summary": "Carrier aircraft struck the American fleet at anchor on a Sunday morning.",
+ "date": "7 December 1941",
+ "level": "detailed",
+ "locator": {
+  "title": "Where it happened",
+  "short": "Pearl Harbor, Oahu, Hawaii",
+  "text": "A shallow harbour with Ford Island in the middle and airfields all round.",
+  "note": "The coast is modern. The Arizona still lies where it sank.",
+  "at": [
+   21.355,
+   -157.96
+  ],
+  "label": "Attack on Pearl Harbor",
+  "views": [
+   [
+    "Region",
+    21.355,
+    -157.96,
+    2.4
+   ],
+   [
+    "Battlefield",
+    21.355,
+    -157.96,
+    27.5
+   ]
+  ],
+  "images": [
+   {
+    "file": "maps/pearl-harbor-region.jpg",
+    "x": 0.051483154296875,
+    "y": 0.431732177734375,
+    "w": 0.019439697265625,
+    "h": 0.014892578125
+   },
+   {
+    "file": "maps/pearl-harbor-field.jpg",
+    "x": 0.06078147888183594,
+    "y": 0.4389309883117676,
+    "w": 0.0008807182312011719,
+    "h": 0.000652313232421875
+   }
+  ],
+  "places": [
+   [
+    "Honolulu",
+    21.307,
+    -157.858,
+    "city",
+    1,
+    "The capital of Hawaii"
+   ]
+  ]
+ },
+ "terrain": "battles/pearl-harbor-terrain.json",
+ "exaggeration": 1.0,
+ "scale": 2.0,
+ "frame": {
+  "about": "Positions are metres from the middle of the field, each standing for 2 real metres. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.",
+  "bearing": 180.0
+ },
+ "figure": {
+  "men": 1,
+  "height": 10
+ },
+ "sides": {
+  "a": {
+   "name": "Japan",
+   "short": "Japan",
+   "color": "#b8322c",
+   "leaders": [
+    [
+     "Isoroku Yamamoto",
+     "",
+     ""
+    ],
+    [
+     "Chūichi Nagumo",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "aircraft"
+  },
+  "b": {
+   "name": "United States",
+   "short": "United States",
+   "color": "#1668a8",
+   "leaders": [
+    [
+     "Husband Kimmel",
+     "",
+     ""
+    ],
+    [
+     "Walter Short",
+     "",
+     ""
+    ]
+   ],
+   "countWord": "ships and aircraft"
+  }
+ },
+ "numbers": {
+  "table": [
+   [
+    "Strength",
+    "6 carriers, 353 aircraft in the attack",
+    "8 battleships, about 390 aircraft"
+   ],
+   [
+    "Losses",
+    "64 killed, 29 aircraft, 5 midget submarines",
+    "2,403 killed, 1,178 wounded, 4 battleships sunk"
+   ]
+  ],
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 353 and 297. Men who drop out include the wounded and captured, not only the dead."
+ },
+ "lossWord": "lost",
+ "dress": "Clothing is a simplified reconstruction for the period.",
+ "land": {
+  "soil": "#8d7b50",
+  "scrub": "#4f6f3d",
+  "rock": "#a39a80",
+  "damp": "#6f9148",
+  "grass": "#6f9148",
+  "base": 0,
+  "fields": 0,
+  "cover": {
+   "olive": 1,
+   "oak": 1,
+   "bush": 1,
+   "groves": 160,
+   "open": 3500,
+   "hills": 105
+  },
+  "water": 0,
+  "waterColor": "#3f7f92"
+ },
+ "clockNote": "Clock times are estimates.",
+ "phases": [
+  {
+   "start": "07:35",
+   "end": "08:00",
+   "play": 21,
+   "title": "Sunday morning",
+   "text": "On 7 December 1941 six Japanese aircraft carriers lie 370 km north of Hawaii. They have crossed the ocean in secret. A radar station sees a cloud of aircraft. The officer on duty thinks they are American and says not to worry.",
+   "sure": [
+    [
+     "attested",
+     "The radar report and the mistake."
+    ],
+    [
+     "approximate",
+     "The distance of the carriers."
+    ]
+   ],
+   "camera": {
+    "r": -422,
+    "f": 1168,
+    "dist": 2241,
+    "turn": -35,
+    "tilt": 24
+   }
+  },
+  {
+   "start": "08:00",
+   "end": "08:15",
+   "play": 22,
+   "title": "Tora, tora, tora",
+   "text": "From 7:48 on, 183 aircraft arrive. Torpedo bombers fly low over the water towards Battleship Row, while others hit the airfields. No war has been declared.",
+   "sure": [
+    [
+     "attested",
+     "The first wave and its targets."
+    ]
+   ],
+   "camera": {
+    "r": -500,
+    "f": 1500,
+    "dist": 600,
+    "turn": 28,
+    "tilt": 18
+   }
+  },
+  {
+   "start": "08:15",
+   "end": "08:40",
+   "play": 18,
+   "title": "The Arizona",
+   "text": "At about eight minutes past eight a bomb goes deep into the battleship Arizona and sets off her ammunition. 1,177 men die on her. The Oklahoma rolls over with hundreds inside.",
+   "sure": [
+    [
+     "attested",
+     "The losses of the two ships."
+    ],
+    [
+     "approximate",
+     "The minute of the explosion."
+    ]
+   ],
+   "camera": {
+    "r": -480,
+    "f": 1059,
+    "dist": 1324,
+    "turn": -55,
+    "tilt": 20
+   }
+  },
+  {
+   "start": "08:40",
+   "end": "09:20",
+   "play": 38,
+   "title": "The second wave",
+   "text": "Nearly an hour later 170 more aircraft come. The battleship Nevada tries to reach the open sea, under fire, and runs herself aground so that she will not block the channel.",
+   "sure": [
+    [
+     "attested",
+     "The second wave and the Nevada."
+    ]
+   ],
+   "camera": {
+    "r": -417,
+    "f": 1291,
+    "dist": 1238,
+    "turn": 40,
+    "tilt": 23
+   }
+  },
+  {
+   "start": "09:20",
+   "end": "10:00",
+   "play": 19,
+   "title": "What was not there",
+   "text": "Admiral Nagumo does not send a third wave. The docks and the fuel are untouched, and the three American aircraft carriers were at sea. Six of the eight battleships will fight again.",
+   "sure": [
+    [
+     "attested",
+     "The missing carriers, the tanks and the repaired ships."
+    ],
+    [
+     "disputed",
+     "Whether his officers begged him for a third attack."
+    ]
+   ],
+   "camera": {
+    "r": -700,
+    "f": -1500,
+    "dist": 742,
+    "turn": -20,
+    "tilt": 17
+   }
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "play": 23,
+   "title": "A world war",
+   "text": "2,403 Americans are dead. The next day the United States is at war with Japan, and three days later with Germany and Italy too. In February 120,000 people of Japanese descent on the west coast begin to be locked up.",
+   "sure": [
+    [
+     "attested",
+     "The dead, the declarations of war and the camps of 1942."
+    ]
+   ],
+   "camera": {
+    "r": -850,
+    "f": -4350,
+    "dist": 1250,
+    "turn": 55,
+    "tilt": 26
+   }
+  }
+ ],
+ "trackColumns": [
+  "time",
+  "r",
+  "f",
+  "h",
+  "width",
+  "depth",
+  "bendFront",
+  "bendRear",
+  "alive",
+  "loose"
+ ],
+ "units": [
+  {
+   "id": "j_t",
+   "side": "a",
+   "kind": "plane",
+   "label": "Torpedo bombers",
+   "men": 40,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "Their torpedoes had wooden fins, made for shallow water.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:07",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:34",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -600.0,
+     -5200.0,
+     5.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -600.0,
+     -5200.0,
+     5.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:55",
+     -1500.0,
+     -2600.0,
+     0.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -1500.0,
+     -2600.0,
+     0.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:08",
+     -900.0,
+     -500.0,
+     85.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.9763,
+     0.25
+    ],
+    [
+     "08:15",
+     -900.0,
+     -500.0,
+     85.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.9211,
+     0.25
+    ],
+    [
+     "08:16",
+     -900.0,
+     -500.0,
+     85.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.9211,
+     0.25
+    ],
+    [
+     "08:35",
+     300.0,
+     -2500.0,
+     -10.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.914,
+     0.85
+    ],
+    [
+     "08:40",
+     300.0,
+     -2500.0,
+     -10.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8974,
+     0.85
+    ],
+    [
+     "09:20",
+     300.0,
+     -2500.0,
+     -10.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8974,
+     0.05
+    ],
+    [
+     "10:00",
+     300.0,
+     -2500.0,
+     -10.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8974,
+     0.05
+    ],
+    [
+     "10:30",
+     300.0,
+     -2500.0,
+     -10.0,
+     500.0,
+     300.0,
+     0,
+     0,
+     0.8974,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "08:40"
+  },
+  {
+   "id": "j_l",
+   "side": "a",
+   "kind": "plane",
+   "label": "High-level bombers",
+   "men": 49,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "Led by Mitsuo Fuchida.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:34",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -300.0,
+     -5500.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     -300.0,
+     -5500.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:55",
+     -300.0,
+     -3000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -300.0,
+     -3000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:01",
+     -300.0,
+     -3000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:12",
+     -400.0,
+     -1700.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -400.0,
+     -1700.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:16",
+     -400.0,
+     -1700.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:35",
+     -450.0,
+     500.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:40",
+     -450.0,
+     500.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:42",
+     -450.0,
+     500.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:47",
+     -450.0,
+     500.0,
+     -160.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:12",
+     -1800.0,
+     -4000.0,
+     -160.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:20",
+     -1800.0,
+     -4000.0,
+     -160.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "10:00",
+     -1800.0,
+     -4000.0,
+     -160.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -1800.0,
+     -4000.0,
+     -160.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "09:20"
+  },
+  {
+   "id": "j_d",
+   "side": "a",
+   "kind": "plane",
+   "label": "Dive bombers",
+   "men": 51,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "They went for the airfields.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:34",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     900.0,
+     -5300.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     900.0,
+     -5300.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:55",
+     800.0,
+     -2800.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     800.0,
+     -2800.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:09",
+     100.0,
+     -450.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:15",
+     100.0,
+     -450.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:16",
+     100.0,
+     -450.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:35",
+     -500.0,
+     1000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:40",
+     -500.0,
+     1000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:42",
+     -500.0,
+     1000.0,
+     0.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:46",
+     -500.0,
+     1000.0,
+     170.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:12",
+     1500.0,
+     -4000.0,
+     170.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.9941,
+     0.85
+    ],
+    [
+     "09:20",
+     1500.0,
+     -4000.0,
+     170.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.9605,
+     0.85
+    ],
+    [
+     "10:00",
+     1500.0,
+     -4000.0,
+     170.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.9605,
+     0.05
+    ],
+    [
+     "10:30",
+     1500.0,
+     -4000.0,
+     170.0,
+     600.0,
+     300.0,
+     0,
+     0,
+     0.9605,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "09:20"
+  },
+  {
+   "id": "j_z",
+   "side": "a",
+   "kind": "plane",
+   "label": "Zero fighters",
+   "men": 43,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:34",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     200.0,
+     -4700.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:36",
+     200.0,
+     -4700.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:55",
+     200.0,
+     -2300.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     200.0,
+     -2300.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:09",
+     500.0,
+     500.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:15",
+     500.0,
+     500.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:16",
+     500.0,
+     500.0,
+     0.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:35",
+     -600.0,
+     900.0,
+     -60.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:40",
+     -600.0,
+     900.0,
+     -60.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:42",
+     -600.0,
+     900.0,
+     -60.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:46",
+     -600.0,
+     900.0,
+     170.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "09:12",
+     1800.0,
+     -4300.0,
+     170.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.9763,
+     0.85
+    ],
+    [
+     "09:20",
+     1800.0,
+     -4300.0,
+     170.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.8422,
+     0.85
+    ],
+    [
+     "10:00",
+     1800.0,
+     -4300.0,
+     170.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.8422,
+     0.05
+    ],
+    [
+     "10:30",
+     1800.0,
+     -4300.0,
+     170.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     0.8422,
+     0.05
+    ]
+   ],
+   "altitude": 130,
+   "until": "09:20"
+  },
+  {
+   "id": "j_2",
+   "side": "a",
+   "kind": "plane",
+   "label": "Second wave",
+   "men": 170,
+   "led": "Isoroku Yamamoto, Chūichi Nagumo",
+   "about": "Led by Shigekazu Shimazaki.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-pale",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:02",
+     "09:19",
+     "front"
+    ],
+    [
+     "09:50",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     800.0,
+     -5400.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     800.0,
+     -5400.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     800.0,
+     -5400.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:16",
+     800.0,
+     -5400.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:35",
+     800.0,
+     -3500.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:40",
+     800.0,
+     -3500.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:04",
+     -200.0,
+     100.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9763,
+     0.25
+    ],
+    [
+     "09:20",
+     -200.0,
+     100.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9211,
+     0.25
+    ],
+    [
+     "09:22",
+     -200.0,
+     100.0,
+     0.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9211,
+     0.25
+    ],
+    [
+     "09:36",
+     -200.0,
+     100.0,
+     -150.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9211,
+     0.85
+    ],
+    [
+     "09:52",
+     -700.0,
+     -1500.0,
+     -150.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9164,
+     0.85
+    ],
+    [
+     "10:00",
+     -700.0,
+     -1500.0,
+     -150.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9053,
+     0.85
+    ],
+    [
+     "10:02",
+     -700.0,
+     -1500.0,
+     -150.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9053,
+     0.85
+    ],
+    [
+     "10:24",
+     -900.0,
+     -5300.0,
+     -170.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9053,
+     0.85
+    ],
+    [
+     "10:30",
+     -900.0,
+     -5300.0,
+     -170.0,
+     1100.0,
+     600.0,
+     0,
+     0,
+     0.9053,
+     0.85
+    ]
+   ],
+   "altitude": 130,
+   "from": "08:15"
+  },
+  {
+   "id": "u_b",
+   "side": "b",
+   "kind": "ship",
+   "label": "Battleship Row",
+   "men": 6,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "Arizona, Oklahoma, West Virginia, California, Maryland and Tennessee. The Pennsylvania was in dry dock.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "battleship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:16",
+     "08:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     0.6558,
+     0.25
+    ],
+    [
+     "08:40",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "09:20",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "10:00",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "10:30",
+     -240.0,
+     -150.0,
+     43.0,
+     110.0,
+     620.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_n",
+   "side": "b",
+   "kind": "ship",
+   "label": "Nevada",
+   "men": 1,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "The only battleship that got under way.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "battleship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ],
+    [
+     "09:14",
+     "09:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -690.0,
+     -520.0,
+     43.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -690.0,
+     -520.0,
+     43.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -690.0,
+     -520.0,
+     43.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "08:40",
+     -690.0,
+     -520.0,
+     43.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:44",
+     -690.0,
+     -520.0,
+     43.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:16",
+     120.0,
+     480.0,
+     15.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.9484,
+     0.25
+    ],
+    [
+     "09:20",
+     120.0,
+     480.0,
+     15.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.8279,
+     0.25
+    ],
+    [
+     "10:00",
+     120.0,
+     480.0,
+     15.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.8279,
+     0.05
+    ],
+    [
+     "10:30",
+     120.0,
+     480.0,
+     15.0,
+     40.0,
+     60.0,
+     0,
+     0,
+     0.8279,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_c",
+   "side": "b",
+   "kind": "ship",
+   "label": "Cruisers, destroyers and others",
+   "men": 60,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "Ninety or more ships were in the harbour.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "steam",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:16",
+     "08:39",
+     "front"
+    ],
+    [
+     "08:41",
+     "09:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:40",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.9139,
+     0.25
+    ],
+    [
+     "09:20",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.8795,
+     0.25
+    ],
+    [
+     "10:00",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.8795,
+     0.05
+    ],
+    [
+     "10:30",
+     -350.0,
+     -900.0,
+     0.0,
+     1100.0,
+     500.0,
+     0,
+     0,
+     0.8795,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "u_a",
+   "side": "b",
+   "kind": "plane",
+   "label": "Aircraft on the ground",
+   "men": 200,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "They stood close together, to protect them against sabotage.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plane-blue",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:00",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:16",
+     "08:39",
+     "front"
+    ],
+    [
+     "08:41",
+     "09:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.4837,
+     0.25
+    ],
+    [
+     "08:40",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "09:20",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "10:00",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ],
+    [
+     "10:30",
+     -500.0,
+     1500.0,
+     180.0,
+     700.0,
+     300.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "altitude": 130
+  },
+  {
+   "id": "u_f",
+   "side": "b",
+   "kind": "gun",
+   "label": "Anti-aircraft guns",
+   "men": 30,
+   "led": "Husband Kimmel, Walter Short",
+   "about": "",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-gun",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:16",
+     "08:39",
+     "front"
+    ],
+    [
+     "08:41",
+     "09:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:35",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:00",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:40",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:20",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:00",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -300.0,
+     900.0,
+     180.0,
+     1600.0,
+     60.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Ford Island",
+   "kind": "town",
+   "r": 52.0,
+   "f": -445.0,
+   "note": "An airfield in the middle of the harbour."
+  },
+  {
+   "name": "Battleship Row",
+   "kind": "water",
+   "r": -430.0,
+   "f": -340.0,
+   "note": "Seven battleships lay here, most of them in pairs."
+  },
+  {
+   "name": "Hickam Field",
+   "kind": "town",
+   "r": -518.0,
+   "f": 1111.0,
+   "note": "Base of the bombers."
+  },
+  {
+   "name": "Navy yard",
+   "kind": "town",
+   "r": -296.0,
+   "f": 700.0,
+   "note": "Docks and workshops.",
+   "landmark": "works"
+  },
+  {
+   "name": "Fuel tanks",
+   "kind": "hill",
+   "r": -1037.0,
+   "f": -278.0,
+   "note": "They were never hit."
+  }
+ ],
+ "alternatives": [],
+ "doubts": [
+  [
+   "disputed",
+   "Did Washington know?",
+   "American experts had read Japanese diplomatic messages and expected war, but nothing that named Pearl Harbor has ever been found. Nearly all historians reject the idea of a plot."
+  ],
+  [
+   "approximate",
+   "How exact this replay is",
+   "The main moves follow the written accounts. Unit sizes, distances and times are estimates."
+  ],
+  [
+   "approximate",
+   "The ground",
+   "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ]
+ ],
+ "sources": [
+  [
+   "Attack on Pearl Harbor, Wikipedia",
+   "Numbers, commanders and course",
+   "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  ],
+  [
+   "Terrain Tiles on AWS",
+   "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
+   "https://registry.opendata.aws/terrain-tiles"
+  ]
+ ],
+ "sky": [
+  {
+   "at": "07:35",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Broken cloud and sunshine are assumed."
+  },
+  {
+   "at": "08:15",
+   "weather": "haze",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Smoke."
+  }
+ ],
+ "month": 12
+}

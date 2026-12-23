@@ -1,0 +1,43 @@
+# dead 3000 30000
+at 38.0700 114.1680
+bearing 115
+scale 1
+exag 1.2
+cover fields
+river 60 9309,-2070 6792,-1726 4909,-1608 3143,-1793 1486,-2266 672,-1862 -165,-2146 -256,-2846 -1237,-3662 -3133,-4623 Mianman :: The river of the story, today called Ye. Drawn along its present course.
+where Jingxing, in Hebei, China :: A narrow valley with a river, where the road leaves the Taihang Mountains for the great plain. :: Chinese writers have looked for the field in several places near Jingxing. This one is a guess.
+city Handan 36.625 114.539 Capital of Zhao
+city Xingtai 37.070 114.504 Old Xiangguo, where the king of Zhao was killed
+city Xingyang 34.787 113.383 Where Liu Bang held out against Xiang Yu
+place camp -204 2806 Zhao camp :: With earth walls and gates. The place is a guess.
+place hill -1940 739 Hiding place :: The hills above the Zhao camp.
+phase 100 03:00 Night: 2,000 red flags :: Han Xin comes through the mountains with 30,000 men, many of them new. In front of him waits the army of Zhao, said to be 200,000 strong. In the night he sends 2,000 riders along a goat path into the hills behind the enemy camp. :: attested=The night ride of the 2,000. ; disputed=The size of the Zhao army.
+phase 50 Their backs to the river :: Before dawn he sends 10,000 men ahead. He makes them stand with their backs to the river, where nobody can run away. The soldiers of Zhao see it and laugh. :: attested=The position by the river and the laughter.
+phase 50 Dawn: the general comes out :: Now Han Xin himself comes out of the pass, with drums and the flags of the general. Chen Yu, who leads the men of Zhao, sends his army out to catch him. :: attested=The attack at dawn.
+phase 60 Drums in the dust :: After a while the Han soldiers seem to give up. They drop flags and drums and run back to the river. The line there opens, lets them in and closes again. Zhao follows with every man, but nobody by the river gives way. :: attested=The false flight and the stand by the river.
+phase 45 Red flags over the camp :: The camp of Zhao is almost empty. The 2,000 riders gallop in, pull down the flags of Zhao and put up the red flags of Han. :: attested=The capture of the camp.
+phase 60 Between two armies :: Tired, the men of Zhao turn back and see red flags on their own walls. They panic. Han Xin attacks from the front, and the great army is gone. Chen Yu is killed. In China people still speak of fighting with your back to the river. :: attested=The panic, the attack and the death of Chen Yu.
+unit h_k a horse 1000 han-rider 4118,-1464,20,350,140 Han Xin :: He won the north of China for the first Han emperor.
+. | 2907,-1497,20 | !296,-635,0 *0.9767 | 38,-1529,0 @0-0.6 | . | !-92,1118 *0.9457
+unit h_m a foot 17000 han-foot 5036,-1326,20,700,300 Main army :: With the older, better soldiers.
+. | 3373,-1444,20 | !434,-668,0,900,220 *0.9612 | !95,-1387,0 @0-0.5 *0.938 | !. *0.9225 | !-31,856 *0.8915
+unit h_a a foot 7000 han-foot 3134,-1459,20,400,300 The men by the river, north :: Most had never fought before.
+. | -89,-1782,0,900,140 | . | !*0.9457 | !*0.907 | !-599,494,0 *0.876
+unit h_b a foot 3000 chinese-crossbow 3604,-1414,20,300,200 The men by the river, south :: Crossbows on the right.
+. | 1048,-1590,0,600,120 | . | !*0.9612 | !*0.938 | 679,123,0
+unit h_r a horse 2000 han-rider -1470,-1846,60,300,160 The 2,000 :: Fast riders, each group with red flags.
+-2104,566,150 @0-1 | . | . | . | !-300,2616,150 @0-0.7 *0.9767 | !-125,2504,290
+unit z_f b foot 22000 zhao-foot 72,2741,180,900,260 Zhao centre :: Some had fought against the emperor of Qin.
+. | . | !178,276,180 *0.9697 | !44,-753 *0.9242 | !*0.8864 | ~452,1661 *0.6212 @0-1 
+unit z_g b foot 20000 zhao-foot 824,2705,180,900,260 Zhao left :: They ran after the flags and drums.
+. | . | 786,947,180 | !736,-527 *0.9394 | !*0.8939 | ~1359,2084 *0.6212 @0-1 
+unit z_h b foot 20000 zhao-foot -1010,2430,180,900,260 Zhao right :: At the foot of the northern hills.
+. | . | -662,368,180 | !-634,-876 *0.9394 | !*0.8939 | ~-364,1571 *0.6212 @0-1 
+unit z_x b light 8000 chinese-crossbow 82,2456,180,1200,100 Crossbowmen :: In front of the army.
+. | . | !207,-49,180 | -37,79 | . | ~331,2185 *0.6591 @0-1 
+unit z_r b horse 6000 zhao-rider 125,3153,180,700,200 Chen Yu :: He thought that tricks were beneath him.
+. | . | 160,1235,180 | -71,547 | . | ~915,3037 *0.6212 @0-1 
+unit z_c b foot 4000 zhao-foot -172,2869,180,500,160 Men left in the camp :: In the end they too went out to help.
+. | . | . | -120,2362 *0.9848 | !~390,3373 *0.6212 @0-1 | -
+doubt disputed How many fought :: The historian Sima Qian gives 200,000 men for Zhao, which few believe. This replay shows 80,000, which is a guess.
+doubt disputed The date :: Texts give October 205 BC. Some books count the same autumn as 204 BC.

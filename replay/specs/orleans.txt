@@ -1,0 +1,39 @@
+# dead 1300 1850
+at 47.8990 1.9100
+bearing 180
+scale 0.9
+exag 1.5
+cover fields
+clock days
+river 340 5805,1112 4146,556 2073,247 0,185 -1659,-124 -3732,-556 -5805,-494 River Loire :: Drawn along today's course.
+where Orléans, on the River Loire, France :: A walled city on the northern bank, with a long bridge to the south. :: The bridge and the city are certain. The English forts are placed from old descriptions.
+city Paris 48.857 2.352 In English hands
+city Chinon 47.167 0.243 Where Joan met the Dauphin
+city Reims 49.258 4.032 Where the king was crowned in July
+wall 12 663,-62 663,-741 -539,-803 -539,-161 City walls :: Closed on the river side too.
+place town 41 -432 Orléans :: The last big city loyal to the Dauphin on this river.
+place hill 456 556 Les Tourelles :: The fort at the end of the bridge.
+place camp 456 927 The Augustins :: A ruined monastery, turned into a fort.
+place camp -2488 -680 Saint-Loup :: The English fort in the east.
+phase 120 07:00 October 1428: the bridge is lost :: The English want the city that opens the way to southern France. On 24 October they storm the fort at the end of the bridge. Their leader Salisbury is killed soon after by a cannon shot. :: attested=The capture of the Tourelles on 24 October and Salisbury's death.
+phase 150 Winter: a ring with gaps :: There are too few English to close the whole circle. They build forts and wait for hunger. In February a French attack on a supply train fails. The city loses hope. :: attested=The forts and the lost Battle of the Herrings, 12 February 1429.
+phase 90 29 April 1429: Joan :: Joan of Arc is about 17, a farmer's daughter who says that God has sent her. She rides into the city with food and soldiers. People crowd round to touch her. :: attested=Her arrival on 29 April. ; approximate=The crowds.
+phase 60 4 May: the first fort :: The French storm Saint-Loup, the lonely fort in the east. It is their first success for months. :: attested=The fall of Saint-Loup, with about 140 English killed and 40 captured.
+phase 120 6 and 7 May: the bridge :: They cross the river and take the Augustins. The next day they attack the Tourelles. An arrow hits Joan, but she comes back in the evening, and the fort falls. The drawbridge breaks, and the captain Glasdale drowns. :: attested=The two attacks, Joan's wound and Glasdale's death. ; disputed=The hour when she was hit.
+phase 60 8 May: the English leave :: The English line up for battle, wait and then march away. In July the Dauphin is crowned king. Two years later Joan is burned, 19 years old. :: attested=The withdrawal on 8 May.
+unit f_g a foot 2400 crossbow,plate-man 332,-371,0,440,160 Garrison, Dunois :: Dunois was a cousin of the Dauphin.
+!456,371 @0-0.4 *0.9176 | 332,-371 *0.8351 | . | !-1161,-618,270 @0-1 *0.8186 | !290,803 @0-0.6 *0.7362 | 663,-927,150,440,110 *0.728
+unit f_m a foot 3000 levy -166,-494,0,440,160 Citizens :: Every tower had its own street to defend it.
+. *0.9835 | . *0.9423 | . | . | !431,62,0,200,240 @0.3-0.9 *0.9011 | 249,-964,180,440,110
+unit f_j a foot 1700 plate-man,crossbow -2819,-865,265,320,130 Joan of Arc, La Hire and the relief army :: They crossed the river east of the city.
+- | - | -373,-556,0 @0-0.9 | !-2198,-741,270 @0-0.6 *0.9588 | !539,766 @0-0.75 *0.7939 | 995,-988,120,320,110
+unit e_l b foot 1300 plate-man,longbow 3649,124,90,360,140 Saint-Laurent, the main fort :: Under Suffolk, west of the city.
+1907,-124,270 | . *0.7216 | . | . | . | 1990,-1483,300 *0.652
+unit e_p b foot 1200 longbow,plate-man 1161,-2595,180,400,120 Northern forts, Talbot :: The forts were named London, Rouen and Paris.
+580,-1730,180 | . *0.7216 | . | 415,-1730 | . | 1244,-1915,180 *0.652
+unit e_s b foot 200 longbow -3732,-1359,270,120,90 Saint-Loup :: Two kilometres from any help.
+-2471,-680,90 | . | . | !*0.02 | . | .
+unit e_t b foot 800 plate-man,longbow 498,2100,180,240,120 Tourelles and Augustins, Glasdale :: He had sworn to kill everybody in the city.
+!456,680 @0-0.6 *0.652 | . *0.4432 | . | . | !456,593,0,120,100 @0-0.5 *0.02 | .
+unit e_b b foot 1500 swordsman -995,-2348,180,300,120 Burgundians :: Their duke called them home in April.
+- | -829,-1606,180 | ~-1576,-3212,0 | - | - | -

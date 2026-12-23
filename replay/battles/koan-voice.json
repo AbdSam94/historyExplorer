@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   15.74
+  ],
+  [
+   17.34,
+   8.02
+  ],
+  [
+   26.17,
+   9.37
+  ],
+  [
+   36.33,
+   12.1
+  ],
+  [
+   49.23,
+   9.64
+  ],
+  [
+   59.67,
+   7.89
+  ]
+ ],
+ "lines": [
+  "June, twelve eighty-one. Kublai Khan sends two fleets against Japan. The first one, from Korea, reaches Hakata Bay. For days, samurai fight it on the beaches, and it cannot get off the shore. It pulls back, to the islands in the west.",
+  "By night, again and again, samurai row out in small boats. They climb on to the big ships, and fight, and set fires.",
+  "In August, the second fleet arrives at last, a huge one, from southern China. Now thousands of ships lie packed together, around one island.",
+  "Then a typhoon hits the bay. Ships crash into each other, and on to the rocks. In one night, most of the fleet is destroyed. The Japanese call it kamikaze, the wind of the gods.",
+  "The commanders get away, in the ships that still float. Tens of thousands of soldiers stay behind on the island, without food, and without boats.",
+  "A week later, the samurai land there. They kill most of the men, and take the rest prisoner. The Mongols never come back."
+ ]
+}

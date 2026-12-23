@@ -1,0 +1,37 @@
+{
+ "voice": "Computer voice (Kokoro 82M, Apache 2.0)",
+ "at": [
+  [
+   0.8,
+   16.28
+  ],
+  [
+   17.88,
+   7.17
+  ],
+  [
+   25.85,
+   8.09
+  ],
+  [
+   34.73,
+   11.33
+  ],
+  [
+   46.86,
+   8.77
+  ],
+  [
+   56.43,
+   9.71
+  ]
+ ],
+ "lines": [
+  "November, sixteen thirty-two. Winter is coming, and Wallenstein has sent part of his army away. The Swedish king, Gustavus Adolphus, sees his chance. But a stream, and thick fog, cost him the morning. Couriers ride out, to call Pappenheim back.",
+  "At eleven, the Swedes attack. On the right, the king's horsemen cross the ditch, and push the imperial left back.",
+  "Pappenheim comes up at a gallop, with more than two thousand riders, and throws the Swedes back. Then a cannonball kills him.",
+  "Smoke and fog roll in. Gustavus rides to help his infantry. He loses his way, and is shot, among the enemy. His horse runs along the line, with an empty saddle.",
+  "Bernard of Weimar takes over, and tells the men that the king is dead. They storm the burning town, and the guns beside the windmills.",
+  "In the night, Wallenstein leaves, without his guns. Both armies have lost about a third of their men. The Swedes hold the field. But they have lost their king."
+ ]
+}

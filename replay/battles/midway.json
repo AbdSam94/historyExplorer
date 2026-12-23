@@ -2768,7 +2768,8 @@
    "kind": "town",
    "r": 1140.0,
    "f": -4420.0,
-   "note": "Two small islands with an airfield."
+   "note": "Two small islands with an airfield.",
+   "count": 6
   },
   {
    "name": "Point Luck",
@@ -2793,7 +2794,7 @@
   [
    "approximate",
    "The ground",
-   "Hills are modern elevation data, shrunk 45 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+   "Hills are modern elevation data, shrunk 45 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
   ]
  ],
  "sources": [
@@ -2807,5 +2808,15 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
- ]
+ ],
+ "sky": [
+  {
+   "at": "04:30",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "Broken cloud is described over the Japanese fleet. How much is assumed."
+  }
+ ],
+ "month": 6
 }
