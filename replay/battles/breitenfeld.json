@@ -535,12 +535,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "swede-1700",
-     1.0
+     "swede-1630",
+     0.6
     ],
     [
-     "musketeer-1600",
-     1.0
+     "swede-pike-1630",
+     0.4
     ]
    ],
    "fight": [
@@ -731,12 +731,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "swede-1700",
-     1.0
+     "swede-1630",
+     0.6
     ],
     [
-     "musketeer-1600",
-     1.0
+     "swede-pike-1630",
+     0.4
     ]
    ],
    "fight": [

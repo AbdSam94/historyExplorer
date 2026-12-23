@@ -26,9 +26,9 @@ phase 120 Spring 718: crews change sides :: New fleets come from Egypt and Afric
 phase 120 The Bulgars :: Leo's ally Tervel, khan of the Bulgars, falls on the camp from the north-west. The army that besieges the city is now besieged itself. :: attested=The Bulgar attacks and a heavy Arab defeat. ; approximate=When the main attack came.
 phase 120 15 August 718: they leave :: After a year the caliph calls the army home. Storms wreck most of the ships on the way. Constantinople stays Christian for seven more centuries. :: attested=The withdrawal on 15 August 718 and the losses at sea. ; disputed=The dead: 150,000 to 300,000 in old books.
 flood 150,-1750 420,-1750 520,-1200 400,-1000 150,-1000
-unit b_w a foot 9000 byzantine 0,605,0,1700,40 Men on the walls :: Soldiers and townspeople.
+unit b_w a foot 9000 byzantine-early 0,605,0,1700,40 Men on the walls :: Soldiers and townspeople.
 . | . | *0.9611 | . | !. *0.9351 | .
-unit b_r a foot 5900 byzantine 44,101,0,700,70 Reserve :: Inside the city, with grain for a year in store.
+unit b_r a foot 5900 byzantine-early 44,101,0,700,70 Reserve :: Inside the city, with grain for a year in store.
 . | . | *0.9611 | . | . | .
 unit b_s a ship 100 galley 285,-1247,205,240,120 Leo's fire ships :: They blew burning liquid from tubes on the bow.
 . | !-489,-1714,230,240,140 *0.9611 | 262,-1253,202,160,160 | !-2535,-3024,240,300,160 @0.2-0.9 *0.9222 | . | -311,-2117,270

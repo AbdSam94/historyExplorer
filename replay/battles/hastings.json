@@ -562,12 +562,7 @@
      0.5
     ]
    ],
-   "look": [
-    [
-     "norman-archer",
-     1
-    ]
-   ],
+   "look": [["norman-archer",13],["norman-crossbow",1]],
    "fight": [
     [
      "09:08",
@@ -2139,12 +2134,7 @@
      0.4
     ]
    ],
-   "look": [
-    [
-     "housecarl",
-     1
-    ]
-   ],
+   "look": [["housecarl-shield",1],["housecarl-axe",1]],
    "fight": [
     [
      "09:40",

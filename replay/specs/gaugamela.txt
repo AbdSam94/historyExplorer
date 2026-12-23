@@ -50,8 +50,12 @@ unit p_bac b horse 9000 bactrian 1450,250,180,750,130 Bactrian and Scythian cava
 . | !1720,-330,205,600,170 *.98 | !1700,-330,215 *.94 | !1720,-200,215 *.9 | ~1800,900 *.88 | ~1900,2200 | ~2000,3600 *.85
 unit p_left b foot 6000 persian-foot,persian-rider 900,280,180,350,130 Persians, Susians and Cadusians :: Mixed horse and foot between the wing and the centre.
 . | 1150,200 | 1250,120 | !1200,250 *.9 | ~1150,1100 *.8 | ~1200,2300 *.72 | ~1300,3500 *.68
-unit p_ch1 b chariot 200 scythed-chariot 700,60,180,900,30 Scythed chariots :: Two-wheeled chariots with blades, 200 in all.
-. | . | !750,-420,180 *.3 | ~900,-900 *.1 | *.05 | . | .
+unit p_ch1 b chariot 100 scythed-chariot 900,60,180,500,30 Scythed chariots, left :: Two-wheeled chariots with blades. A hundred stood in front of the Persian left, of 200 in all.
+. | . | !900,-420,180 *.3 | ~950,-900 *.1 | *.05 | . | .
+unit p_ch2 b chariot 50 scythed-chariot 60,60,180,260,30 Scythed chariots, centre :: Fifty stood in front of the king.
+. | . | !200,-420,180 *.3 | ~200,-1000 *.1 | *.05 | . | .
+unit p_ch3 b chariot 50 scythed-chariot -900,60,180,260,30 Scythed chariots, right :: Fifty stood in front of Mazaeus's wing.
+. | . | !-420,-420,180 *.3 | ~-250,-1000 *.1 | *.05 | . | .
 unit p_dar b horse 1000 persian-guard 0,330,180,160,60 Darius and his kinsmen :: The king in his chariot, with his household horsemen.
 . | . | . | !. *.8 | ~-60,1900 @0-0.95 *.7 | ~-100,3300 | ~-100,4500
 unit p_imm b foot 10000 immortal 0,240,180,520,90 Apple-bearers and royal foot :: The king's foot guards, named for the golden apples on their spear butts.
@@ -67,3 +71,6 @@ unit p_levy b foot 44000 persian-foot 0,700,180,2600,260 Levies from the provinc
 doubt disputed Which field it was :: Tell Gomel, Karamlesh and several other mounds have been proposed. Nothing found so far settles it.
 source Arrian, Anabasis 3.7 to 3.16 :: The main ancient account :: https://iranchamber.com/history/achaemenids/arrian_battle_of_gaugamela.php
 source The Battle of Gaugamela and the question of visibility on the battlefield, Iraq 83 (2021) :: The case for Tell Gomel. Only the abstract could be read :: https://www.cambridge.org/core/journals/iraq/article/battle-of-gaugamela-and-the-question-of-visibility-on-the-battlefield/F32530FFEA360D4CE959361638C7CFC2
+
+doubt disputed Who left first :: The Babylonian diary says that the troops left their king, not that he ran first.
+doubt disputed The elephants :: Fifteen elephants stood in the Persian line on paper, but nobody describes them fighting.

@@ -997,8 +997,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hoplite",
-     1.0
+     "judean",
+     0.6
+    ],
+    [
+     "citizen",
+     0.4
     ]
    ],
    "fight": [

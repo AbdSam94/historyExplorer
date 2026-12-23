@@ -14,7 +14,9 @@ def join(b):
   for i in range(n):
     a=line(f'{rec}/{b}/{i+1}.wav');at.append([round(pos/SR,2),round(len(a)/SR,2)]);parts+=[a,quiet];pos+=len(a)+len(quiet)
   subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-b:a','64k',f'{root}/audio/{b}.mp3'],input=np.concatenate(parts).tobytes(),check=True)
-  json.dump({'voice':script['voice'],'at':at,'lines':script['lines']},open(f'{root}/battles/{b}-voice.json','w'),indent=1,ensure_ascii=False)
+  try:old={k:v for k,v in json.load(open(f'{root}/battles/{b}-voice.json')).items() if k in('ar','tr')}   # keep the other languages
+  except FileNotFoundError:old={}
+  json.dump({'voice':script['voice'],'at':at,'lines':script['lines'],**old},open(f'{root}/battles/{b}-voice.json','w'),indent=1,ensure_ascii=False)
   return b,n,round(pos/SR,1)
 with ThreadPoolExecutor(4) as e:
   for r in e.map(join,sys.argv[3:]):print(*r)

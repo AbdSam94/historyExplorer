@@ -19,7 +19,7 @@ place pass -121 642 Meskenah :: The night camp without water.
 phase 120 06:00 3 July 1187: leaving the water :: Saladin attacks Tiberias to draw the crusaders out, and it works. King Guy marches with almost every soldier of his kingdom, about 1,200 knights and 15,000 foot, into the July heat. :: attested=The siege as bait, and the march from Saffuriya. ; approximate=The numbers.
 phase 150 Arrows all day :: The army passes the spring at Turan and goes on. Saladin's men close in behind it. Mounted archers shoot at the rear until it cannot move. :: attested=The attacks on the rearguard and the loss of the road back to the spring.
 phase 120 A night without water :: Guy camps at Meskenah. Men and horses have nothing to drink. All night they hear drums and prayers from the other side, where water has come up by camel. :: attested=The waterless camp. ; approximate=The details of the night.
-phase 90 4 July: smoke :: Saladin's men set fire to the dry grass. Smoke blows into the eyes of thirsty men. Raymond of Tripoli charges, the enemy line opens and lets him out, and he rides away. :: attested=The grass fires and Raymond's escape.
+phase 90 4 July: smoke :: Saladin's men set fire to the dry grass. From about nine in the morning smoke blows into the eyes of thirsty men. Raymond of Tripoli charges, the enemy line opens and lets him out, and he rides away. :: attested=The grass fires and Raymond's escape.
 phase 90 The Horns :: The foot soldiers give up the line and climb the hill. They will not come down again. Guy and his knights fight on around his red tent and charge twice at Saladin. :: attested=The flight of the infantry to the Horns and the last charges.
 phase 60 The red tent falls :: The king is taken. Saladin gives him water, but kills Raynald of Châtillon himself. About 200 knights of the orders are executed. In October Jerusalem opens its gates. :: attested=The capture, the death of Raynald and the executions.
 unit s_t a horse 8000 saracen-rider 1251,-953,0,800,180 Right wing, Taqi al-Din :: Saladin's nephew.
@@ -30,13 +30,13 @@ unit s_f a foot 6000 saracen -952,-2940,0,900,120 Foot soldiers and volunteers :
 -684,-2041 | -416,-1143 | . | -480,-1319 | -900,-2311 @0-0.4 | .
 unit s_g a horse 7000 horse-archer -1690,-580,0,700,180 Left wing, Gökböri :: Turkish riders from northern Iraq.
 -1138,613,10 | !-280,1994,130 *0.9662 | -272,1692,130 | !-455,863,150 *0.9324 | !-626,-419,160 *0.8874 | -561,-891,170
-unit f_v b horse 500 knight 424,3929,180,300,110 Van, Raymond of Tripoli :: Tiberias was his town and his wife was inside. He had advised against the march.
+unit f_v b horse 500 knight-1187 424,3929,180,300,110 Van, Raymond of Tripoli :: Tiberias was his town and his wife was inside. He had advised against the march.
 38,1729 | -113,340 *0.9419 | . | !1101,-550,130 @0.2-1 *0.758 | 2248,-1465,130,160,80 *0.7096 | -
-unit f_f b foot 12000 crusader 484,4255,180,420,500 Foot soldiers :: Crossbowmen and spearmen around the knights.
+unit f_f b foot 12000 crusader-foot,crusader-crossbow 484,4255,180,420,500 Foot soldiers :: Crossbowmen and spearmen around the knights.
 97,2056 | !-95,632 *0.9516 | . *0.9419 | !-179,-84 *0.8064 | !~-281,-1342,180,360,260 @0-0.6 *0.4192 | *0.0901
-unit f_k b horse 500 knight 416,4230,180,300,120 King Guy and his knights :: With the relic of the True Cross.
+unit f_k b horse 500 knight-1187 416,4230,180,300,120 King Guy and his knights :: With the relic of the True Cross.
 71,2065 | -105,686 *0.9613 | . | !-173,13 *0.8064 | !-370,-1260 *0.4192 | !*0.1094
 unit f_m b foot 4500 levy 581,4767,180,400,300 Rear foot :: Pilgrims and townsmen, many armed only for this war.
 179,2524 | !-72,1022 *0.9226 | . *0.9032 | !-181,315 *0.7096 | !~-285,-1191,180,300,160 @0-0.7 *0.3224 | *0.0804
-unit f_r b horse 1000 crusader 667,5085,180,320,120 Rearguard: Balian, Templars, Hospitallers :: They took the worst of the arrows.
+unit f_r b horse 1000 templar:.4,hospitaller:.4,knight-1187:.2 667,5085,180,320,120 Rearguard: Balian, Templars, Hospitallers :: They took the worst of the arrows.
 249,2797 | !-18,1251,0 *0.8064 | . | !-127,544 *0.6128 | !-332,-1074 *0.3708 | *0.1481

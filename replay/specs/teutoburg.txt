@@ -34,7 +34,7 @@ unit r_18 b foot 5000 legionary 2100,220,270,60,900 Eighteenth Legion :: One of 
 1700,220 | !1550,220 *0.8624 | 500,300,270,200,300 | !100,0,180,500,60 *0.5415 | !~-100,200,270,300,150 *0.193 | *0.1013
 unit r_19 b foot 5000 legionary 3200,240,270,60,900 Nineteenth Legion :: An iron bolt with its number was found in the area of the campaign.
 2800,240 | !2500,240 *0.8624 | 950,330,270,200,300 | !600,40,180,500,60 *0.5415 | !~400,200,270,300,150 *0.193 | *0.1013
-unit r_a b foot 3600 late-roman 200,190,270,60,600 Auxiliaries :: Soldiers from allied peoples, at the head of the march.
+unit r_a b foot 3600 roman-imperial 200,190,270,60,600 Auxiliaries :: Soldiers from allied peoples, at the head of the march.
 -200,190 | !-300,190 *0.8624 | -500,230,270,200,200 | !-900,60,250,260,60 *0.4956 | !~-1000,200,270 *0.1747 | *0.1013
 unit r_c b horse 900 eques 700,330,270,80,200 Vala's cavalry :: Three squadrons of horsemen.
 300,330 | !200,330 *0.9083 | -200,420 | !-700,250 *0.7249 | !~-1700,500,285 *0.1288 | .

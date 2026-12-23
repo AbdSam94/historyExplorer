@@ -40,7 +40,7 @@ unit b_h1 b horse 3000 cuirassier-1600 900,500,180,400,80 Bohemian cavalry, left
 . | ~850,900,0 *0.95 | ~700,1300 | ~600,1900 | ~600,2600 *0.9 | .
 unit b_ha b horse 1500 cuirassier-1600 200,800,180,250,70 Young Anhalt's riders :: Led by the commander's 21-year-old son.
 . | . | !450,290 *0.9 | !~400,700 *0.6 | ~400,1500 | ~500,2800
-unit b_hu b horse 3500 hussar 300,1000,180,600,80 Hungarian horsemen :: Allies from Transylvania. Most rode off early.
+unit b_hu b horse 3500 hungarian-rider 300,1000,180,600,80 Hungarian horsemen :: Allies from Transylvania. Most rode off early.
 . | . | ~200,1600,20 | ~200,2300 *0.96 | ~300,3200 | .
 unit b_g b gun 10 cannon 0,470,180,900,20 Bohemian guns :: 
 !. | !. | !. | . *0.6 | *0.1 | .

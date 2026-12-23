@@ -1,22 +1,39 @@
 // Optional narration and battle sounds. Battle sounds start on and begin with Play;
-// narration starts off. Nothing is downloaded before it is needed.
+// narration starts off. Both choices are kept in the browser for the next battle. Nothing is downloaded before it is needed.
 // Narration: battles/<id>-voice.json has one line per phase and, in `at`, where each line starts and how long it lasts in audio/<id>.mp3.
+// Other languages stand in the same file as blocks of the same form, `ar` and `tr`, with their recordings in audio/<language>/<id>.webm.
+// Without a block for the chosen language the English one is used. `file` and `part` name a joined recording and the bytes in it.
 // Battle sounds: loops in audio/battle/, mixed from what the units are doing, so every battle gets them.
 // The viewer calls makeSound() once, limit() while playing and tick() every frame.
 window.makeSound = (B, { starts, total, bar, speed }) => {
   const LOOP = 12;   // each file holds a 12 s cycle plus 1 s
   const clamp = (x, a, b) => Math.min(b, Math.max(a, x)), mins = s => { const [h, m] = s.split(':'); return h * 60 + +m; };
   const endOf = i => i + 1 < starts.length ? starts[i + 1] : total;
-  let lines = null, voiceOn = false, soundsOn = true, spoken = -1, waited = 0, heard = 0, lastSec = 0, was = {};
+  const kept = () => { try { return JSON.parse(localStorage.getItem('sound')) || {}; } catch { return {}; } }, keep = () => { try { localStorage.setItem('sound', JSON.stringify({ voice: voiceOn, fx: soundsOn })); } catch { /* private window: lasts until the page closes */ } };
+  let lines = null, takes = null, voiceOn = !!kept().voice, soundsOn = kept().fx !== false, spoken = -1, waited = 0, heard = 0, lastSec = 0, was = {};
 
   // ---------- buttons ----------
   const box = document.createElement('div'); box.className = 'pills'; box.id = 'sounds'; bar.append(box);
   const pill = (text, press) => { const b = document.createElement('button'); b.className = 'pill'; b.textContent = text; b.setAttribute('aria-pressed', false); b.onclick = press; box.append(b); return b; };
-  const say = pill('Narration', () => { voiceOn = !voiceOn; say.setAttribute('aria-pressed', voiceOn); spoken = -1; if (voiceOn) unlock(); else voice.pause(); });
-  const fx = pill('Battle sounds', async () => { soundsOn = !soundsOn; fx.setAttribute('aria-pressed', soundsOn); if (soundsOn) await openMixer(); });
-  fx.setAttribute('aria-pressed', true);
-  say.hidden = true;
-  (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { if (v?.at?.length === B.phases.length) { lines = v.at; say.hidden = false; say.title = v.voice || ''; } }).catch(() => {});
+  const fx = pill('Battle sounds', async () => { soundsOn = !soundsOn; keep(); fx.setAttribute('aria-pressed', soundsOn); if (soundsOn) await openMixer(); });
+  fx.setAttribute('aria-pressed', soundsOn);
+  // Narration has its place in the play bar, where it is seen; on a small screen only its picture shows
+  const say = pill('', () => { voiceOn = !voiceOn; keep(); say.setAttribute('aria-pressed', voiceOn); spoken = -1; if (voiceOn) unlock(); else voice.pause(); }), dock = document.getElementById('dock');
+  say.id = 'say'; say.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9zM14.5 8.2v7.6a4.2 4.2 0 0 0 0-7.6zM14.5 4.6v2.2a5.6 5.6 0 0 1 0 10.4v2.2a7.7 7.7 0 0 0 0-14.8z"/></svg><span>Narration</span>';
+  const word = say.lastChild; say.setAttribute('aria-pressed', voiceOn); say.setAttribute('aria-label', 'Narration'); say.hidden = true;
+  if (dock) {
+    const look = document.createElement('style'); look.textContent = '#dock{grid-template-columns:auto minmax(0,1fr) auto auto}#say{display:flex;align-items:center;gap:6px;width:auto;min-height:44px;white-space:nowrap}#say[hidden]{display:none}@media(max-width:600px){#say{padding:0 10px}#say span{display:none}}';
+    document.head.append(look); document.getElementById('speed').before(say);
+  }
+  const named = () => { word.textContent = window.lang && window.lang.now !== 'en' && !lines?.from.code ? 'Narration in English' : 'Narration'; };
+  function choose() { // the recording in the chosen language, or the English one
+    const own = takes?.[window.lang?.now], v = own?.at?.length === B.phases.length ? { ...own, code: window.lang.now } : takes; if (v?.at?.length !== B.phases.length) return;
+    const other = lines && v !== lines.from && v.code !== lines.from.code; lines = Object.assign(v.at, { from: v }); say.hidden = false; say.title = v.voice || ''; named();
+    if (other) { voice.pause(); voice.loaded = false; ready = null; spoken = -1; if (voiceOn) unlock(); }
+  }
+  (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { takes = v; choose(); }).catch(() => {});
+  addEventListener('language', choose);
+  for (const t of ['click', 'keydown']) addEventListener(t, () => { if (voiceOn && lines && !ready) unlock(); }, true); // narration kept on from the last battle: the first press lets it start
 
   // ---------- narration ----------
   const voice = new Audio(); let ready = null, over = false;            // over: the current line has been said
@@ -26,10 +43,11 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   function unlock() {
     if (ready) return;
     voice.src = SILENCE; voice.play().catch(() => {});
-    ready = fetch(`audio/${B.id}.mp3`).then(r => { if (!r.ok) throw new Error('narration answered ' + r.status); return r.blob(); })
-      .then(b => new Promise((ok, no) => { voice.onloadedmetadata = ok; voice.onerror = no; voice.src = URL.createObjectURL(b); }))
-      .then(() => { voice.loaded = true; })
-      .catch(e => { console.error(e); ready = null; voiceOn = false; say.setAttribute('aria-pressed', false); say.textContent = 'Narration failed, try again'; });
+    const { file, part, code } = lines.from, name = file ? (file.includes('.') ? file : file + '.mp3') : code ? `${code}/${B.id}.webm` : `${B.id}.mp3`; named();
+    const mine = ready = fetch(`audio/${name}`).then(r => { if (!r.ok) throw new Error('narration answered ' + r.status); return r.blob(); })
+      .then(b => part ? b.slice(...part, name.endsWith('webm') ? 'audio/webm' : 'audio/mpeg') : b).then(b => { if (mine !== ready) throw new Error('another language was chosen'); return b; }).then(b => new Promise((ok, no) => { voice.onloadedmetadata = ok; voice.onerror = part || !name.endsWith('webm') ? no : () => { voice.onerror = no; voice.src = `audio/${name}`; }; voice.src = URL.createObjectURL(b); })) // Safari before 17.5 plays WebM only from its own address
+      .then(() => { if (mine === ready) voice.loaded = true; })
+      .catch(e => { if (mine !== ready) return; console.error(e); ready = null; voiceOn = false; say.setAttribute('aria-pressed', false); word.textContent = say.title = 'Narration failed, try again'; });
   }
   function speak(i, into) { const [at, long] = lines[i]; spoken = i; waited = heard = 0; over = into >= long; voice.currentTime = at + (into < 1.5 ? 0 : Math.min(into, long)); }
   const checkEnd = () => { if (spoken >= 0 && lines && voice.loaded && voice.currentTime >= lines[spoken][0] + lines[spoken][1] + 0.1) { over = true; voice.pause(); } };

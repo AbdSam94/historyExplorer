@@ -84,6 +84,16 @@
      "George G. Meade",
      "",
      ""
+    ],
+    [
+     "Winfield Scott Hancock",
+     "",
+     ""
+    ],
+    [
+     "John F. Reynolds",
+     "",
+     ""
     ]
    ]
   },
@@ -94,6 +104,16 @@
    "leaders": [
     [
      "Robert E. Lee",
+     "",
+     ""
+    ],
+    [
+     "James Longstreet",
+     "",
+     ""
+    ],
+    [
+     "George Pickett",
      "",
      ""
     ]
@@ -306,16 +326,16 @@
   {
    "id": "u_buf",
    "side": "a",
-   "kind": "horse",
+   "kind": "foot",
    "label": "Buford's cavalry",
    "men": 2700,
-   "led": "George G. Meade",
+   "led": "John Buford",
    "about": "They fought on foot to delay the Confederates until the infantry came.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "union-dismounted",
      1.0
     ]
    ],
@@ -479,7 +499,7 @@
    "kind": "foot",
    "label": "First Corps",
    "men": 9500,
-   "led": "George G. Meade",
+   "led": "John F. Reynolds",
    "about": "Reynolds's corps, the first Union infantry to arrive.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -683,7 +703,7 @@
    "kind": "foot",
    "label": "Eleventh Corps",
    "men": 9000,
-   "led": "George G. Meade",
+   "led": "Oliver O. Howard",
    "about": "Howard's corps, broken north of the town.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -870,7 +890,7 @@
    "kind": "foot",
    "label": "Twelfth Corps",
    "men": 9700,
-   "led": "George G. Meade",
+   "led": "Henry Slocum",
    "about": "Slocum's corps, on Culp's Hill.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -1045,7 +1065,7 @@
    "kind": "foot",
    "label": "Second Corps",
    "men": 11300,
-   "led": "George G. Meade",
+   "led": "Winfield Scott Hancock",
    "about": "Hancock's corps, in the centre on Cemetery Ridge.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -1225,7 +1245,7 @@
    "kind": "foot",
    "label": "Third Corps",
    "men": 10700,
-   "led": "George G. Meade",
+   "led": "Daniel Sickles",
    "about": "Sickles's corps, pushed out too far on 2 July.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -1407,7 +1427,7 @@
    "kind": "foot",
    "label": "Fifth Corps",
    "men": 11000,
-   "led": "George G. Meade",
+   "led": "George Sykes",
    "about": "Sykes's corps. Its men held Little Round Top.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -1601,7 +1621,7 @@
    "kind": "foot",
    "label": "Sixth Corps",
    "men": 13800,
-   "led": "George G. Meade",
+   "led": "John Sedgwick",
    "about": "Sedgwick's corps, the last to arrive after a march of more than 30 miles.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -1945,7 +1965,7 @@
    "kind": "horse",
    "label": "Union cavalry",
    "men": 8000,
-   "led": "George G. Meade",
+   "led": "David Gregg, George Custer",
    "about": "Gregg and Custer met Stuart's horsemen in the fields three miles east of the town on 3 July.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -2120,7 +2140,7 @@
    "kind": "foot",
    "label": "Heth's and Pender's divisions",
    "men": 14000,
-   "led": "Robert E. Lee",
+   "led": "A. P. Hill",
    "about": "Hill's corps, which opened the battle.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -2360,7 +2380,7 @@
    "kind": "foot",
    "label": "Rodes's and Early's divisions",
    "men": 15000,
-   "led": "Robert E. Lee",
+   "led": "Richard S. Ewell",
    "about": "Ewell's corps, arriving from the north.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -2583,7 +2603,7 @@
    "kind": "foot",
    "label": "Johnson's division",
    "men": 6400,
-   "led": "Robert E. Lee",
+   "led": "Richard S. Ewell",
    "about": "They attacked Culp's Hill twice.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -2830,7 +2850,7 @@
    "kind": "foot",
    "label": "Hood's and McLaws's divisions",
    "men": 14500,
-   "led": "Robert E. Lee",
+   "led": "James Longstreet",
    "about": "Longstreet's men, who attacked the Union left.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -3077,7 +3097,7 @@
    "kind": "foot",
    "label": "Anderson's division",
    "men": 7000,
-   "led": "Robert E. Lee",
+   "led": "Richard H. Anderson, under A. P. Hill",
    "about": "Hill's third division. One brigade briefly reached the ridge on 2 July.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -3295,7 +3315,7 @@
    "kind": "foot",
    "label": "Pickett's division",
    "men": 5500,
-   "led": "Robert E. Lee",
+   "led": "George Pickett",
    "about": "Fresh Virginians who led the charge on 3 July. More than half were lost.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -3729,7 +3749,7 @@
    "kind": "horse",
    "label": "Stuart's cavalry",
    "men": 6000,
-   "led": "Robert E. Lee",
+   "led": "J. E. B. Stuart",
    "about": "Away on a long ride, they arrived on 2 July, too late to scout for Lee.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
@@ -4002,6 +4022,30 @@
    "r": -430.0,
    "f": 20.0,
    "note": "A low farm wall in front of the Union line."
+  },
+  {
+   "name": "Breastworks on Culp's Hill",
+   "kind": "trench",
+   "from": "12:00",
+   "until": "15:40",
+   "height": 2,
+   "line": [
+    [
+     525.0,
+     -462.0
+    ],
+    [
+     413.0,
+     -657.0
+    ],
+    [
+     301.0,
+     -852.0
+    ]
+   ],
+   "r": 525.0,
+   "f": -462.0,
+   "note": "Logs, earth and stones, put up by the Twelfth Corps on 2 July."
   }
  ],
  "alternatives": [],
@@ -4038,30 +4082,51 @@
   {
    "at": "07:30",
    "light": "day",
-   "weather": "clear",
+   "weather": "cloud",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "Hot summer weather."
+   "sure": "attested",
+   "note": "1 July was cloudy."
+  },
+  {
+   "at": "11:10",
+   "weather": "cloud",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "2 July was cloudy."
+  },
+  {
+   "at": "11:50",
+   "weather": "rain",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Light rain fell in the afternoon of 2 July."
   },
   {
    "at": "12:50",
    "light": "dusk",
+   "weather": "cloud",
+   "ground": "wet",
+   "sure": "attested"
+  },
+  {
+   "at": "13:30",
+   "light": "night",
    "weather": "clear",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "Culp's Hill was fought over into the dark. The hour is recorded, the weather is assumed."
+   "sure": "attested",
+   "note": "Culp's Hill was fought over into the night, by moonlight."
   },
   {
    "at": "14:10",
    "light": "day",
    "weather": "haze",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "Heat and gun smoke."
+   "sure": "attested",
+   "note": "3 July was hot and very humid."
   },
   {
    "at": "16:40",
-   "weather": "clear",
+   "weather": "haze",
    "ground": "dry",
    "sure": "assumed"
   },

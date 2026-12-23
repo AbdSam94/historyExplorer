@@ -2010,6 +2010,21 @@
  "alternatives": [],
  "doubts": [
   [
+   "disputed",
+   "The date",
+   "One source gives 29 September 480 BC. The day is not certain."
+  ],
+  [
+   "disputed",
+   "The message of Themistocles",
+   "The story of the trick may or may not be true."
+  ],
+  [
+   "disputed",
+   "The Egyptian ships",
+   "An Egyptian squadron may have tried to close the western way out, where the Corinthians stood."
+  ],
+  [
    "guess",
    "How exact this replay is",
    "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
@@ -2039,6 +2054,13 @@
    "ground": "dry",
    "sure": "assumed",
    "note": "A clear night is assumed. The accounts do not describe the sky."
+  },
+  {
+   "at": "06:30",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "assumed",
+   "note": "A light wind came up in the morning, says Plutarch."
   }
  ],
  "month": 9

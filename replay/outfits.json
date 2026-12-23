@@ -325,7 +325,7 @@
  "plate-man": {
   "tunic": "#e9e2d2",
   "armour": "plate",
-  "helmet": "great",
+  "helmet": "bascinet",
   "weapon": "sword"
  },
  "plate-rider": {
@@ -632,7 +632,8 @@
   "like": "continental",
   "tunic": "#8a6b45",
   "helmet": "slouch",
-  "belts": null
+  "belts": null,
+  "bayonet": false
  },
  "spanish-1800": {
   "like": "redcoat",
@@ -779,11 +780,12 @@
  "british-1914": {
   "tunic": "#77704f",
   "trousers": "#77704f",
-  "helmet": "brodie",
+  "helmet": "flatcap",
   "metal": "#6b6547",
   "weapon": "rifle",
   "pack": "#5b533c",
-  "roll": "#77704f"
+  "roll": "#77704f",
+  "cap": "#77704f"
  },
  "french-1914": {
   "tunic": "#7f93a8",
@@ -797,11 +799,12 @@
  "german-1914": {
   "tunic": "#6f7768",
   "trousers": "#6f7768",
-  "helmet": "coal",
+  "helmet": "spike",
   "metal": "#5f665a",
   "weapon": "rifle",
   "pack": "#5b533c",
-  "roll": "#6f7768"
+  "roll": "#6f7768",
+  "cap": "#7f8468"
  },
  "russian-1914": {
   "tunic": "#8a8260",
@@ -977,7 +980,13 @@
   "like": "redcoat"
  },
  "rifleman": {
-  "like": "american-1944"
+  "tunic": "#9a7f55",
+  "trousers": "#8a7452",
+  "helmet": "slouch",
+  "cap": "#4a3a2a",
+  "weapon": "musket",
+  "bayonet": false,
+  "hem": "#7a6240"
  },
  "rider": {
   "like": "horse-archer"
@@ -1211,10 +1220,14 @@
   "shield": "round"
  },
  "camel": {
-  "like": "horse-archer",
+  "like": "arab-foot",
+  "mount": true,
+  "camel": true,
   "coat": "#c2a06a",
-  "mane": "#a88850",
-  "cloth": "#8e2430"
+  "mane": "#a07f4c",
+  "cloth": "#8e2430",
+  "weapon": "spear",
+  "shield": "none"
  },
  "egyptian-chariot": {
   "model": "chariot"
@@ -1550,7 +1563,8 @@
   "mane": "#a88850",
   "weapon": "musket",
   "shield": "none",
-  "bayonet": false
+  "bayonet": false,
+  "camel": true
  },
  "moroccan-foot": {
   "like": "saracen",
@@ -2516,5 +2530,286 @@
   "like": "judean",
   "armour": "mail",
   "helmet": "kettle"
+ },
+ "moroccan-gun-rider": {
+  "like": "saracen-rider",
+  "armour": "none",
+  "helmet": "turban",
+  "cap": "#efe8d6",
+  "tunic": "#8e3a2c",
+  "weapon": "musket",
+  "bayonet": false,
+  "shield": "none"
+ },
+ "moroccan-rider": {
+  "like": "saracen-rider",
+  "armour": "none",
+  "helmet": "turban",
+  "cap": "#efe8d6",
+  "tunic": "#efe8d6"
+ },
+ "knight-1187": {
+  "like": "knight",
+  "helmet": "cone"
+ },
+ "byzantine-early": {
+  "like": "byzantine",
+  "shield": "oval"
+ },
+ "frankish-foot": {
+  "like": "housecarl",
+  "weapon": "spear",
+  "shield": "round",
+  "shieldColor": "#7a5a3a"
+ },
+ "frankish-sword": {
+  "like": "housecarl",
+  "weapon": "sword",
+  "shield": "round",
+  "shieldColor": "#5b6a7d"
+ },
+ "aquitaine-rider": {
+  "like": "norman-knight",
+  "shield": "round",
+  "shieldColor": "#a8763a"
+ },
+ "german-1916": {
+  "tunic": "#6f7768",
+  "trousers": "#6f7768",
+  "helmet": "coal",
+  "metal": "#5f665a",
+  "weapon": "rifle",
+  "pack": "#5b533c",
+  "roll": "#6f7768"
+ },
+ "british-1916": {
+  "tunic": "#77704f",
+  "trousers": "#77704f",
+  "helmet": "brodie",
+  "metal": "#6b6547",
+  "weapon": "rifle",
+  "pack": "#5b533c",
+  "roll": "#77704f"
+ },
+ "british-1915": {
+  "like": "british-1914",
+  "helmet": "pith",
+  "cap": "#c9bc93"
+ },
+ "frank-rider": {
+  "like": "norman-knight",
+  "shield": "round",
+  "armour": "mail"
+ },
+ "ottonian-rider": {
+  "like": "norman-knight",
+  "shield": "round",
+  "shieldColor": "#3f5f9a",
+  "shieldRim": "#e9dfc6",
+  "cloth": "#3f5f9a"
+ },
+ "visigoth-rider": {
+  "like": "norman-knight",
+  "shield": "round",
+  "shieldColor": "#7b5a2a",
+  "cloth": "#5b6f3a"
+ },
+ "soviet-winter": {
+  "like": "soviet",
+  "helmet": "ushanka",
+  "cap": "#7d6f5c",
+  "fur": "#8f8270",
+  "greatcoat": "#857a5a"
+ },
+ "soviet-snow": {
+  "like": "soviet",
+  "helmet": "ushanka",
+  "cap": "#e8ebec",
+  "greatcoat": "#e6eaec",
+  "trousers": "#dfe4e6"
+ },
+ "german-winter": {
+  "like": "german-1944",
+  "greatcoat": "#666f68"
+ },
+ "romanian-winter": {
+  "like": "german-1944",
+  "helmet": "ushanka",
+  "cap": "#cfc3a8",
+  "greatcoat": "#7d7556",
+  "trousers": "#7d7556"
+ },
+ "chinese-winter": {
+  "like": "chinese-1950",
+  "helmet": "ushanka",
+  "cap": "#a3946a",
+  "fur": "#6b5a48",
+  "greatcoat": "#b3a67c"
+ },
+ "american-winter": {
+  "like": "american-1944",
+  "greatcoat": "#747150",
+  "collar": "#8f8468"
+ },
+ "arvn": {
+  "like": "american-1968",
+  "tunic": "#6d6f3c",
+  "trousers": "#6d6f3c",
+  "skin": "#c99a70",
+  "roll": "#8a8a5c"
+ },
+ "arab-foot": {
+  "tunic": "#d9c9a0",
+  "skin": "#a8754f",
+  "beard": true,
+  "hair": "#231811",
+  "helmet": "turban",
+  "cap": "#efe8d6",
+  "weapon": "sword",
+  "shield": "round",
+  "shieldColor": "#8a5f38",
+  "shieldRim": "#5b3f28"
+ },
+ "arab-spear": {
+  "like": "arab-foot",
+  "tunic": "#b99a68",
+  "cap": "#d8c8a4",
+  "weapon": "spear"
+ },
+ "arab-bow": {
+  "like": "arab-foot",
+  "tunic": "#cdbb93",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "arab-mail": {
+  "like": "arab-foot",
+  "armour": "mail",
+  "coif": true,
+  "helmet": "cone"
+ },
+ "arab-rider": {
+  "like": "arab-foot",
+  "mount": true,
+  "weapon": "spear",
+  "coat": "#8a5a33",
+  "cloth": "#7a5a3a"
+ },
+ "arab-mail-rider": {
+  "like": "arab-mail",
+  "mount": true,
+  "weapon": "spear",
+  "coat": "#5a3a22",
+  "cloth": "#7a5a3a"
+ },
+ "arab-camel": {
+  "like": "camel"
+ },
+ "native-american-bow": {
+  "like": "native-american",
+  "weapon": "bow"
+ },
+ "native-american-bow-rider": {
+  "like": "native-american-rider",
+  "weapon": "bow"
+ },
+ "natal-native-gun": {
+  "like": "natal-native",
+  "weapon": "rifle",
+  "shield": "none",
+  "bayonet": false
+ },
+ "mounted-infantry-1879": {
+  "mount": true,
+  "tunic": "#a8322c",
+  "trousers": "#5b5648",
+  "helmet": "pith",
+  "cap": "#e2d5b5",
+  "weapon": "rifle",
+  "bayonet": false
+ },
+ "rocket-1813": {
+  "like": "redcoat",
+  "tunic": "#27395c",
+  "trousers": "#8c8c86",
+  "helmet": "crestedDragoon",
+  "weapon": "sabre",
+  "pack": null
+ },
+ "rocket-1879": {
+  "like": "british-colonial",
+  "tunic": "#2b3a5c",
+  "trousers": "#2b3a5c",
+  "bayonet": false
+ },
+ "swede-1813": {
+  "like": "redcoat",
+  "tunic": "#2b4478",
+  "trousers": "#8c8c86"
+ },
+ "saxon-1813": {
+  "like": "redcoat",
+  "tunic": "#e2ddd0",
+  "trousers": "#e2ddd0"
+ },
+ "volkssturm": {
+  "tunic": "#3b3a3c",
+  "trousers": "#4a453e",
+  "helmet": "cap",
+  "cap": "#2f2e30",
+  "weapon": "rifle",
+  "bayonet": false
+ },
+ "italian-1942": {
+  "like": "desert-german",
+  "tunic": "#a39c7c",
+  "trousers": "#a39c7c",
+  "metal": "#8a8468"
+ },
+ "imperial-1683": {
+  "like": "austrian-1700",
+  "tunic": "#b9b3a0",
+  "helmet": "slouch",
+  "cap": "#4a3d30"
+ },
+ "bavarian-1683": {
+  "like": "bavarian-1700",
+  "helmet": "slouch",
+  "cap": "#4a3d30"
+ },
+ "saxon-1683": {
+  "like": "redcoat-1700",
+  "tunic": "#9c3b2e",
+  "helmet": "slouch",
+  "cap": "#4a3d30"
+ },
+ "polish-foot-1683": {
+  "like": "redcoat-1700",
+  "tunic": "#4f6b8a",
+  "helmet": "cap",
+  "cap": "#5b3a22"
+ },
+ "conquistador-crossbow": {
+  "like": "conquistador",
+  "weapon": "crossbow",
+  "shield": "none"
+ },
+ "aztec-bow": {
+  "like": "aztec",
+  "weapon": "bow",
+  "shield": "none",
+  "helmet": "bare",
+  "hair": "#19110c"
+ },
+ "aztec-spear": {
+  "like": "aztec",
+  "weapon": "spear"
+ },
+ "aztec-sling": {
+  "like": "aztec",
+  "weapon": "sling",
+  "shield": "none",
+  "helmet": "bare",
+  "hair": "#19110c"
  }
 }

@@ -20,9 +20,9 @@ phase 60 The king takes the hill :: Gustavus rides up the Galgenberg with his ri
 phase 90 The squares die :: The squares are shot to pieces until dark. Tilly escapes, wounded. Protestant Germany has its first great victory. :: attested=Tilly's wound and the end of the battle at night.
 unit s_ba a horse 4000 cuirassier-1600 1050,-500,0,750,110 Banér's cavalry :: Swedish and Finnish riders, with musketeers between them.
 . | !1150,-430,30 *0.97 | !1200,-400,40 *0.94 | 900,0 | !500,600,-30 *0.92 | !200,650,-70 *0.9
-unit s_i1 a foot 7500 swede-1700,musketeer-1600 100,-450,0,1000,70 Swedish brigades, first line :: Smaller units than the enemy's, able to turn quickly.
+unit s_i1 a foot 7500 swede-1630:.6,swede-pike-1630:.4 100,-450,0,1000,70 Swedish brigades, first line :: Smaller units than the enemy's, able to turn quickly.
 !. *0.99 | . | . | 100,-250 | !50,250,-20 *0.96 | !-100,500,-60 *0.94
-unit s_i2 a foot 5500 swede-1700,musketeer-1600 100,-750,0,900,70 Swedish brigades, second line :: Hepburn's Scots stood here.
+unit s_i2 a foot 5500 swede-1630:.6,swede-pike-1630:.4 100,-750,0,900,70 Swedish brigades, second line :: Hepburn's Scots stood here.
 . | . | . | !-550,-450,-80,500,70 *0.97 | !-650,-250,-70 *0.93 | !-600,0,-60 *0.91
 unit s_ho a horse 3500 cuirassier-1600 -750,-500,0,500,110 Horn's cavalry :: The left wing of the Swedes.
 . | . | . | !-750,-420,-75 *0.95 | !-800,-250,-70 *0.9 | !-850,50,-45 *0.86

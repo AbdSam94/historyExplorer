@@ -21,6 +21,7 @@ view 3 -700,350,1300,-35,22
 view 4 -1000,100,1100,40,22
 view 5 -100,600,1200,150,20
 view 6 0,30,950,-50,18
+trench;from=3.5;until=6 2 525,-462 413,-657 301,-852 Breastworks on Culp's Hill :: Logs, earth and stones, put up by the Twelfth Corps on 2 July.
 side a #1668a8
 side b #7d6a55
 phase 120 07:30 1 July, morning: the first shots :: Confederate infantry marches on Gettysburg and meets Union cavalry on the ridges west of town. The Union First Corps hurries up to help, and its commander, General Reynolds, is killed almost at once. :: attested=The start at about 7:30, the arrival of the First Corps and the death of Reynolds.
@@ -30,7 +31,7 @@ phase 80 2 July, evening: holding the ends :: Union brigades reach Little Round 
 phase 90 3 July: the bombardment :: Union troops win back their lost trenches on Culp's Hill in the morning. At about one o'clock some 150 to 170 Confederate guns open fire on the Union centre. Much of it goes too high. :: attested=The bombardment at about 1 o'clock.
 phase 60 3 July: Pickett's Charge :: About 12,500 Confederates walk across three-quarters of a mile of open fields towards the stone wall. Cannon and rifle fire tear the lines apart. A few hundred men get over the wall at the Angle, and none of them stay. :: attested=The charge at about 3 o'clock and the repulse. ; approximate=10,500 to 12,500 men took part.
 phase 60 Lee turns south :: Each army has lost about 23,000 men or more, killed, wounded, captured or missing. Lee waits a day in the rain, then retreats to Virginia. He never again invades the North in such strength. :: approximate=Union losses of 23,055. Confederate estimates run from about 23,000 to 28,000.
-unit u_buf a horse 2700 union-cavalry 1450,900,0,600,40 Buford's cavalry :: They fought on foot to delay the Confederates until the infantry came.
+unit u_buf a foot 2700 union-dismounted 1450,900,0,600,40 Buford's cavalry :: They fought on foot to delay the Confederates until the infantry came.
 !1430,680 *.97 | 200,-500,0 | . | . | . | . | .
 unit u_1 a foot 9500 union 1000,-300,30,300,120 First Corps :: Reynolds's corps, the first Union infantry to arrive.
 !1420,600,0,650,50 *.8 | !~480,-300 *.45 | 450,-330,60 | !*.44 | . | . | .
@@ -67,3 +68,20 @@ unit c_g b gun 160 field-gun 900,1800,180,400,80 Confederate guns :: Between 150
 unit c_stu b horse 6000 confederate-cavalry 3200,-1600,200,250,200 Stuart's cavalry :: Away on a long ride, they arrived on 2 July, too late to scout for Lee.
 . | . | 2000,-900 | . | !1300,-1900,250 *.97 | !. *.95 | 1800,300
 doubt approximate Three days in one clock :: The clock is squeezed. The battle lasted three days, from 1 to 3 July 1863, and each phase names its day.
+led u_buf John Buford
+led u_1 John F. Reynolds
+led u_11 Oliver O. Howard
+led u_12 Henry Slocum
+led u_2 Winfield Scott Hancock
+led u_3 Daniel Sickles
+led u_5 George Sykes
+led u_6 John Sedgwick
+led u_g George G. Meade
+led u_cv David Gregg, George Custer
+led c_heth A. P. Hill
+led c_ewl,c_joh Richard S. Ewell
+led c_long James Longstreet
+led c_and Richard H. Anderson, under A. P. Hill
+led c_pick George Pickett
+led c_g Robert E. Lee
+led c_stu J. E. B. Stuart

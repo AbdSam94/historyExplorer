@@ -2,38 +2,16 @@
 // Everything is drawn in the battle frame: r to the right, f up the page.
 {
 const RAD = Math.PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
-window.makePlan = ({ B, T, units, mins, stateAt }) => {
+window.makePlan = ({ B, T, units, mins, stateAt, march }) => {
   const turn = B.frame.bearing * RAD, sn = Math.sin(turn), cs = Math.cos(turn), L = B.land;
-  const pale = c => rgb(c).map((v, i) => Math.round((v + [246, 241, 226][i]) / 2)), css = c => `rgb(${c})`;
   const frame = (x, z) => [x * cs + z * sn, x * sn - z * cs]; // world to battle frame
-  const ground = paintGround(), { around, paper } = paintAround();
+  const ground = window.makeRelief({ B, T, sn, cs });
   // One block is a round number of men. Guns, ships and the like count separately, in their own round number.
   const sort = u => ['gun', 'ship', 'tank', 'plane', 'elephant', 'cattle', 'chariot'].includes(u.d.kind) ? u.d.kind : 'men', sum = {}; for (const u of [...units].sort((a, b) => (sort(b) === 'men') - (sort(a) === 'men'))) sum[sort(u)] = (sum[sort(u)] || 0) + u.d.men;
   const all = Object.values(sum).reduce((a, b) => a + b, 0), round = v => { const e = 10 ** Math.floor(Math.log10(Math.max(1, v))); return Math.max(1, [1, 2, 5, 10].find(m => m * e >= v * 0.75) * e); };
   const worth = Object.fromEntries(Object.entries(sum).map(([s, n]) => [s, round(n / (n > all / 2 ? 100 : 15))])), blocks = u => Math.max(1, Math.round(u.d.men / worth[sort(u)]));
   const cell = (() => { const t = mins(B.phases[Math.min(1, B.phases.length - 1)].end), a = units.map(u => { const s = stateAt(u.track, t); return Math.sqrt(s[4] * s[5] / blocks(u) / 0.7); }).sort((x, y) => x - y); return clamp(a[a.length >> 1], 25, 260); })(); // metres of front for one block
 
-  function paintGround() {               // the terrain once, seen from above with light from the north-west
-    const N = 1400, c = Object.assign(document.createElement('canvas'), { width: N, height: N }), g = c.getContext('2d'), im = g.createImageData(N, N), d = im.data, step = 2 * T.half / N;
-    const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k), soil = pale(L.soil), scrub = pale(L.scrub), sea = pale(L.waterColor || '#567f78'), hills = L.cover?.hills ?? 26;
-    for (let j = 0, o = 0; j < N; j++) for (let i = 0; i < N; i++, o += 4) {
-      const x = (i + 0.5) * step - T.half, z = (j + 0.5) * step - T.half, y = T.at(x, z); let k = sea;
-      if (y > T.water) { const e = step * 1.5, light = clamp(1 + ((T.at(x + e, z) - T.at(x - e, z)) + (T.at(x, z + e) - T.at(x, z - e))) / (2 * e) * 1.5, 0.66, 1.14), h = clamp((y - hills + 4) / 60, 0, 1); k = mix(soil, scrub, h * 0.8).map(v => v * light); }
-      d[o] = k[0]; d[o + 1] = k[1]; d[o + 2] = k[2]; d[o + 3] = 255 * clamp(Math.min(i, j, N - 1 - i, N - 1 - j) / 90, 0, 1); // fades out at the edge of the terrain
-    }
-    g.putImageData(im, 0, 0); return c;
-  }
-  // Beyond the measured square its edge goes on, sea as sea and land as plain land. Farther out the paper has the colour of whatever most of the edge is.
-  function paintAround() {
-    const N = 192, c = Object.assign(document.createElement('canvas'), { width: N, height: N }), g = c.getContext('2d'), im = g.createImageData(N, N), d = im.data, land = pale(L.soil), sea = pale(L.waterColor || '#567f78'), rim = T.half * 0.985, wetAt = (x, z) => T.at(x, z) <= T.water;
-    let wet = 0; for (let i = 0; i < 100; i++) { const v = (i / 50 - 1) * rim; wet += wetAt(v, rim) + wetAt(v, -rim) + wetAt(rim, v) + wetAt(-rim, v); }
-    const far = wet > 200 ? sea : land;
-    for (let j = 0, o = 0; j < N; j++) for (let i = 0; i < N; i++, o += 4) {
-      const k = 6 * T.half / N, x = (i + 0.5) * k - 3 * T.half, z = (j + 0.5) * k - 3 * T.half, v = wetAt(clamp(x, -rim, rim), clamp(z, -rim, rim)) ? sea : land;
-      d[o] = v[0]; d[o + 1] = v[1]; d[o + 2] = v[2]; d[o + 3] = 255 * clamp(Math.min(i, j, N - 1 - i, N - 1 - j) / 40, 0, 1);
-    }
-    g.putImageData(im, 0, 0); return { around: c, paper: css(far) };
-  }
   const line = (g, pts, close) => { g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); if (close) g.closePath(); };
 
   const quad = (x, z, w, d, turn, P) => { const c = Math.cos(turn), s = Math.sin(turn); return [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => { const u = a * w / 2, v = b * d / 2; return P(frame(x + u * c + v * s, z - u * s + v * c)); }); };
@@ -41,7 +19,7 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
   // ---- weather on the paper. air is what weather.js gives for this moment, plus night (0 to 1)
   const chance = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
   const cloud = tint => { const c = Object.assign(document.createElement('canvas'), { width: 64, height: 64 }), g = c.getContext('2d'), a = g.createRadialGradient(32, 32, 0, 32, 32, 32); for (const [at, q] of [[0, 0.95], [0.45, 0.6], [1, 0]]) a.addColorStop(at, `rgba(${tint},${q})`); g.fillStyle = a; g.fillRect(0, 0, 64, 64); return c; };
-  const SMOKE = cloud('246,246,243'), FOG = cloud('236,239,240'), DUST = cloud('226,200,150'), DIRT = cloud('92,74,54');
+  const SMOKE = cloud('246,246,243'), FOG = cloud('236,239,240'), DUST = cloud('226,200,150'), DIRT = cloud('92,74,54'), SOOT = cloud('48,43,40');
   const wash = (g, W, H, color, amount, mode = 'multiply') => { if (amount < 0.01) return; g.globalCompositeOperation = mode; g.globalAlpha = Math.min(1, amount); g.fillStyle = color; g.fillRect(0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; };
   const wind = (([x, z]) => frame(x, -z))(B.wind || [6, 4]), gust = Math.hypot(...wind) || 1; // where the wind blows, in the battle frame
   function mistOver(g, W, H, view, amount, sprite, now) { // banks of fog or dust that lie on the ground and drift
@@ -69,26 +47,28 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
   // every: seconds between two shots of one shooter; fly: part of that time in the air; reach: metres; apart: pixels of front for one shooter; arc: how high it is drawn
   const SHOTS = { arrow: { every: 1.7, fly: 0.62, reach: 420, apart: 9, arc: 0.16 }, javelin: { every: 2, fly: 0.35, reach: 130, apart: 12, arc: 0.12 }, sling: { every: 1.6, fly: 0.45, reach: 260, apart: 11, arc: 0.1 }, stone: { every: 4, fly: 0.45, reach: 700, apart: 22, arc: 0.2 },
     shot: { every: 2.4, fly: 0.12, reach: 260, apart: 10, arc: 0 }, bullet: { every: 1.5, fly: 0.12, reach: 700, apart: 11, arc: 0 }, shell: { every: 3, fly: 0.24, reach: 1800, apart: 12, arc: 0.05 }, bomb: { every: 2.2, fly: 0, reach: 900, apart: 20, arc: 0 } };
-  const arms = new Map(units.map(u => { const m = {}, all = u.d.look.reduce((a, l) => a + l[1], 0); for (const [name, part] of u.d.look) { const a = Figures.shoots(name); if (a) m[a] = (m[a] || 0) + part / all; } return [u, Object.entries(m)]; }));
-  function shooting(g, here, k, t, now, night) {
+  const arms = new Map(units.map(u => { const m = {}, all = u.d.look.reduce((a, l) => a + l[1], 0); for (const [name, part] of u.d.look) { const a = Figures.shoots(name); if (a) m[a] = (m[a] || 0) + part / all; } if (u.d.sortie?.bombs && !m.bomb) m.bomb = 1; return [u, Object.entries(m)]; }));
+  function shooting(g, here, k, t, now, night, Pt, sec) {
+    const z0 = () => clamp(Math.sqrt(k / 0.14), 0.75, 1.7);
     const z = clamp(Math.sqrt(k / 0.14), 0.75, 1.7), px = Math.max(2 / k, 1), blow = [wind[0] / gust, -wind[1] / gust], puff = (sprite, x, y, r, a) => { g.globalAlpha = a; g.drawImage(sprite, x - r, y - r, 2 * r, 2 * r); g.globalAlpha = 1; };
-    const flying = [], stones = [], tracers = [], flashes = [];
+    const P0 = Pt, hit = [0, 0, 0], flying = [], stones = [], tracers = [], flashes = [];
+    for (const p of B.places) if (p.fires?.length) { const [cx, cz] = p.stand, grow = Math.max(1, 30 / (k * (p.size || (p.kind === 'city' ? 840 : 230)))), every = Math.ceil(p.fires.length / 12); p.fires.forEach(([x, , z], i) => { if (i % every) return; const [a, b] = Pt(frame(cx + (x - cx) * grow, cz + (z - cz) * grow)), q = (now / 2.6 + chance(i * 3.1)) % 1; puff(SOOT, a + blow[0] * q * 26 * z0(), b + blow[1] * q * 26 * z0() - q * 8, (6 + 13 * Math.sqrt(q)) * z0(), 0.75 * (1 - q)); flashes.push([a + chance(i) * 3, b, (2.2 + Math.sin(now * 9 + i)) * z0()]); }); } // burning houses
     for (const h of here) {
       const { u, s } = h, busy = Math.max(0, ...u.fights.map(([a, b]) => clamp(Math.min(t - a, b - t) / 2 + 0.5, 0, 1))); if (busy < 0.3 || !arms.get(u).length) continue;
       const seed = u.d.id.length * 31 + u.d.men + (u.d.track[0][1] | 0) % 97, foes = here.filter(o => o.u.d.side !== u.d.side).map(o => [Math.hypot(o.s[1] - s[1], o.s[2] - s[2]) - (o.wide + h.wide) / 4, o]).sort((a, b) => a[0] - b[0]), foe = foes[0]?.[1];
       for (const [kind, part] of arms.get(u)) {
-        const S = SHOTS[kind], n = clamp(Math.round(h.wide * k / S.apart * part * Math.min(1, s[8] + 0.2) * busy), 1, kind === 'shell' || kind === 'stone' || kind === 'bomb' ? Math.max(2, Math.min(10, h.n)) : 34);
+        const slow = kind === 'shell' ? B.pace?.[0] || 1 : kind === 'shot' ? B.pace?.[1] || 1 : 1, S = slow === 1 ? SHOTS[kind] : { ...SHOTS[kind], every: SHOTS[kind].every * slow, fly: SHOTS[kind].fly / slow }, n = clamp(Math.round(h.wide * k / S.apart * part * Math.min(1, s[8] + 0.2) * busy), 1, kind === 'shell' || kind === 'stone' || kind === 'bomb' ? Math.max(2, Math.min(10, h.n)) : 34);
         for (let i = 0; i < n; i++) {
-          const run = now / S.every + chance(seed + i * 3.3), turnNo = Math.floor(run), p = run - turnNo, q = seed + i * 17.1 + (turnNo % 997) * 5.7, x = (i + 0.2 + 0.6 * chance(q)) / n * 2 - 1, a = h.at(x * h.wide / 2, h.bend(x, 0) + px);
+          const run = now / S.every + chance(seed + i * 3.3), turnNo = Math.floor(run), p = run - turnNo, q = seed + i * 17.1 + (turnNo % 997) * 5.7, x = (i + 0.2 + 0.6 * chance(q)) / n * 2 - 1, air = u.how.up && h.one, o = air && h.one[i % h.one.length], late = kind === 'bomb' ? sec - (p - S.fly) * S.every : 0, a = !air ? h.at(x * h.wide / 2, h.bend(x, 0) + px) : kind === 'bomb' ? P0(march.fly(u, o.a, o.b, i % h.one.length % Math.min(3, h.one.length), Math.min(3, h.one.length), late, hit)) : P0([o.r, o.f]); if (air && kind === 'bomb' && hit[2] < 0.6) continue;
           // aim at the nearest part of the nearest enemy, or straight ahead when nobody is in reach
-          let b = null; if (foe) { let best = 1e9; for (let j = -2; j <= 2; j++) { const v = clamp(j * 0.45 + (chance(q + 1) - 0.5) * 0.3, -1, 1), c = foe.at(v * foe.wide / 2, foe.bend(v, 0.15 + 0.7 * chance(q + 2))), d = Math.hypot(c[0] - a[0], c[1] - a[1]); if (d < best) { best = d; b = c; } } if (best > S.reach * k * 1.6) b = null; }
+          let b = null; if (air) { const m = kind === 'bomb' ? [(chance(q + 3) - 0.5) * 160, (chance(q + 4) - 0.5) * 160 + 40] : [Math.sin(o.face * RAD) * S.reach * 0.5, Math.cos(o.face * RAD) * S.reach * 0.5]; b = P0(kind === 'bomb' ? [hit[0] + m[0], hit[1] + m[1]] : [o.r + m[0], o.f + m[1]]); } else if (foe) { let best = 1e9; for (let j = -2; j <= 2; j++) { const v = clamp(j * 0.45 + (chance(q + 1) - 0.5) * 0.3, -1, 1), c = foe.at(v * foe.wide / 2, foe.bend(v, 0.15 + 0.7 * chance(q + 2))), d = Math.hypot(c[0] - a[0], c[1] - a[1]); if (d < best) { best = d; b = c; } } if (best > S.reach * k * 1.6) b = null; }
           if (!b) b = h.at(x * h.wide / 2 + (chance(q + 3) - 0.5) * S.reach * 0.1, h.bend(x, 0) + S.reach * (0.7 + 0.25 * chance(q + 4)));
           if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 8 && SHOTS[kind].reach > 200) { const e = chance(q + 5) * 6.28; b = [a[0] + 7 * Math.cos(e), a[1] + 7 * Math.sin(e)]; } // at close quarters only the smoke shows
           const dx = b[0] - a[0], dy = b[1] - a[1], far = Math.hypot(dx, dy), w = p / S.fly;
           if (kind === 'shot' || kind === 'bullet' || kind === 'shell') { // flash, smoke drifting off, and the ball
             const big = kind === 'shell' ? 1.7 : kind === 'shot' ? 1 : 0.6, ux = dx / (far || 1), uy = dy / (far || 1), out = (3 + 5 * p) * big * z;
             puff(SMOKE, a[0] + ux * out + blow[0] * p * 9 * z, a[1] + uy * out + blow[1] * p * 9 * z, (5 + 9 * Math.sqrt(p)) * big * z, Math.min(1, 1.7 * (1 - p)) * (1 - night * 0.45));
-            if (p < 0.09) flashes.push([a[0] + ux * 3 * big * z, a[1] + uy * 3 * big * z, 2.6 * big * z]);
+            if (p * slow < 0.09) flashes.push([a[0] + ux * 3 * big * z, a[1] + uy * 3 * big * z, 2.6 * big * z]);
             if (w < 1 && far > 10) { if (kind === 'shell') stones.push([a[0] + dx * w, a[1] + dy * w - Math.sin(w * Math.PI) * far * S.arc, 1.9 * z]); else { const e = Math.min(1, w + 7 / far); tracers.push([a[0] + dx * w, a[1] + dy * w, a[0] + dx * e, a[1] + dy * e]); } }
           } else if (w < 1 && S.fly) {
             if (far < 12) continue; // hand to hand: nothing flies
@@ -105,21 +85,34 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
 
   // view: { r, f, k } is the middle of the picture and pixels per metre. small: the overview, without details.
   // air: the weather and light now. now: the playback second, which moves rain and shots.
-  function draw(canvas, view, t, { small = false, eye = null, air = null, now = 0 } = {}) {
+  // the outline round a group of points
+  const hull = pts => { const p = [...pts].sort((a, b) => a[0] - b[0] || a[1] - b[1]), half = l => { const o = []; for (const q of l) { while (o.length > 1 && (o.at(-1)[0] - o.at(-2)[0]) * (q[1] - o.at(-2)[1]) - (o.at(-1)[1] - o.at(-2)[1]) * (q[0] - o.at(-2)[0]) <= 0) o.pop(); o.push(q); } o.pop(); return o; }; return [...half(p), ...half(p.reverse())]; };
+  // every block goes its own way (march.js). When a unit forms up with more or fewer files, its blocks walk to their new places
+  const herd = [], corner = {}, kept = new Map(); let lastSec = -9;
+  function moveBlocks(here, sec) {
+    const dt = sec - lastSec, on = dt >= 0 && dt < 0.5, ease = 1 - Math.exp(-dt * 3); lastSec = sec; herd.length = 0;
+    for (const h of here) { const { u, n, files, ranks, wide, deep, size } = h; if (u.d.duel || u.d.marker) { herd.push({ u, r: h.s[1], f: h.s[2], vr: 0, vf: 0, rad: 25, heavy: true }); continue; }
+      const step = wide / files, spots = Array.from({ length: n }, (_, i) => { const row = (i / files) | 0, many = Math.min(files, n - row * files); return [2 * (i % files - (many - 1) / 2) * step / wide, (row + 0.5) / ranks]; });
+      let K = kept.get(u); if (!K || K.one.length !== n) kept.set(u, K = { one: [], at: [], files }); const seen = on && K.sec === K.last && K.at.length; march.parts(u, spots, sec, K.one, { W: wide, D: deep, keep: true });
+      K.one.forEach((o, i) => { if (!seen) { o.pr = o.pf = o.er = o.ef = 0; o.fresh = true; } else if (K.files !== files) { o.gr = o.er = K.at[i][0] - o.r - o.pr; o.gf = o.ef = K.at[i][1] - o.f - o.pf; o.way = 0; } else if (o.er || o.ef) { o.way = Math.min(1, o.way + dt / 1.6); const e = 1 - o.way * o.way * (3 - 2 * o.way); o.er = o.gr * e; o.ef = o.gf * e; } if (!u.up) herd.push({ u, o, r: o.r + o.er, f: o.f + o.ef, vr: o.vr, vf: o.vf, rad: size * 0.42 * (i < h.s[8] * n ? 1 : 0.1) }); }); K.files = files; h.one = K.one; K.here = sec;
+    }
+    march.apart(herd); for (const { o, pr, pf } of herd) if (o) { const e = o.fresh ? 1 : ease; o.pr += (pr - o.pr) * e; o.pf += (pf - o.pf) * e; o.fresh = false; }
+    for (const [u, K] of kept) { if (K.here === sec) { K.sec = K.last = sec; K.at = K.one.map(o => [o.r + o.pr + o.er, o.f + o.pf + o.ef]); } else K.at = []; }
+  }
+  function draw(canvas, view, t, { small = false, eye = null, air = null, now = 0, sec = 0 } = {}) {
     const W = canvas.clientWidth, H = canvas.clientHeight, D = Math.min(devicePixelRatio || 1, 2); if (!W || !H) return [];
     if (canvas.width !== Math.round(W * D) || canvas.height !== Math.round(H * D)) { canvas.width = Math.round(W * D); canvas.height = Math.round(H * D); }
     const g = canvas.getContext('2d'), { k } = view, X = r => W / 2 + (r - view.r) * k, Y = f => H / 2 - (f - view.f) * k, P = q => [X(q[0]), Y(q[1])], shapes = [];
-    g.setTransform(D, 0, 0, D, 0, 0); g.fillStyle = paper; g.fillRect(0, 0, W, H);
-    g.save(); g.transform(cs * k, -sn * k, sn * k, cs * k, W / 2 - view.r * k, H / 2 + view.f * k); g.imageSmoothingQuality = 'high'; g.drawImage(around, -3 * T.half, -3 * T.half, 6 * T.half, 6 * T.half); g.drawImage(ground, -T.half, -T.half, 2 * T.half, 2 * T.half); g.restore();
-    if (air) { wash(g, W, H, '#8b7a66', air.wet * 0.28 + air.mud * 0.14); wash(g, W, H, '#e6edf3', air.white * 0.72, 'source-over'); }
+    ground.draw(canvas, g, view, W, H, D, small);
+    if (air) { wash(g, W, H, '#8b7a66', air.wet * 0.14 + air.mud * 0.08); wash(g, W, H, '#e6edf3', air.white * 0.72, 'source-over'); }
     g.lineJoin = g.lineCap = 'round';
-    for (const w of L.woods || []) { line(g, w.map(P), true); g.fillStyle = '#5f7a4870'; g.fill(); }
-    if (T.flow?.length) { line(g, T.flow.map(p => P(frame(...p)))); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#4d8ea6'; g.lineWidth = Math.max(small ? 1.5 : 3, B.river.width * k); g.stroke(); }
+    if (T.flow?.length) { line(g, T.flow.map(p => P(frame(...p)))); const wide = Math.max(small ? 1.5 : 3.5, B.river.width * k); g.strokeStyle = '#3b6f86'; g.lineWidth = wide + (small ? 0 : 2); g.stroke(); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#6fb0c9'; g.lineWidth = wide; g.stroke(); }
     // 0: the wall stands, up to 1: it is down
     const broken = (p, r, f) => Math.max(0, ...(p.breaches || []).map(b => { const from = mins(b.from), end = b.open || b.until ? mins(b.open || b.until) : from + 2; return Math.hypot(b.r - r, b.f - f) < (b.width || 80) / 2 ? clamp((t - from) / (end - from), 0, 1) : 0; }));
     for (const p of B.places) {
-      const gone = p.until && t >= mins(p.until); if (p.from && t < mins(p.from) || gone && !p.ruin) continue;
+      const gone = p.until && t >= mins(p.until); if (p.from && t < mins(p.from) || gone && !p.stumps) continue;
       if (p.line && p.kind === 'logroad') { line(g, p.line.map(P)); g.strokeStyle = '#8a6238'; g.lineWidth = small ? 1.5 : Math.max(7, (p.width || 30) * k); g.lineCap = 'butt'; if (!small) g.setLineDash([2.5, 2.5]); g.stroke(); g.setLineDash([]); g.lineCap = 'round'; }
+      if (p.line && p.kind === 'stakes' && !small) { g.strokeStyle = '#5b4226'; g.lineWidth = 1.5; g.beginPath(); for (let q = 1; q < p.line.length; q++) { const [a, b] = [P(p.line[q - 1]), P(p.line[q])], len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(2, Math.round(len / 7)), ux = (b[0] - a[0]) / len, uy = (b[1] - a[1]) / len; for (let i = 0; i <= n; i++) { const x = a[0] + (b[0] - a[0]) * i / n, y = a[1] + (b[1] - a[1]) * i / n; if (p.style === 'beach') { g.moveTo(x - 3, y - 3); g.lineTo(x + 3, y + 3); g.moveTo(x + 3, y - 3); g.lineTo(x - 3, y + 3); } else { g.moveTo(x, y); g.lineTo(x + uy * 7, y - ux * 7); } } } g.stroke(); }
       if (p.line && (p.kind === 'wall' || p.kind === 'trench' || p.kind === 'fort')) {
         const w = small ? 1.5 : 4; g.strokeStyle = p.kind !== 'trench' ? '#4a4034' : '#7d6846'; g.lineWidth = w; if (p.kind === 'trench') g.setLineDash([6, 5]);
         if (!p.breaches) { line(g, p.line.map(P)); g.stroke(); } else { // a wall with gaps where it has come down
@@ -135,11 +128,12 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
 if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.strokeStyle = '#4a4034'; g.lineWidth = 1; for (const [m, l] of gone ? [[-0.42, 0.16], [0.42, 0.16]] : p.boats ? [...Array(Math.min(p.boats, small ? 3 : 9))].map((_, i, q) => [(i + 0.5) / q.length - 0.5, 0.75 / q.length]) : [[0, 1]]) { line(g, quad(x + Math.cos(turn) * a * m, z - Math.sin(turn) * a * m, a * l, Math.max(b, 5 / k), turn, P), true); g.fill(); g.stroke(); } }
       if (p.homes?.length) { // the houses themselves, spread a little when they would be too small to see
         const [cx, cz] = p.stand, grow = Math.max(1, (small ? 7 : 30) / (k * (p.size || (p.kind === 'city' ? 840 : 230)))), least = Math.max(1, (small ? 1.6 : 4.5) / (k * 28)); g.fillStyle = p.roof; g.strokeStyle = '#3b3128'; g.lineWidth = 0.6;
-        for (const [x, z, w, d, turn, mark] of small || grow > 1.5 ? p.homes.filter((_, i, l) => i % Math.ceil(l.length / (small ? 12 : 16)) === 0 || l[i][5]) : p.homes) { line(g, quad(cx + (x - cx) * grow, cz + (z - cz) * grow, w * least * (mark ? 1.3 : 1), d * least * (mark ? 1.3 : 1), turn, P), true); g.fillStyle = mark ? '#4a4034' : p.roof; g.fill(); if (!small && w * least * k > 7) g.stroke(); }
+        const downAt = new Map(); if (p.built && p.down > 0) for (const h of p.built) if (h.at <= p.down + 0.005) downAt.set(p.homes[h.home], h);
+        for (const home of small || grow > 1.5 ? p.homes.filter((_, i, l) => i % Math.ceil(l.length / (small ? 12 : 16)) === 0 || l[i][5]) : p.homes) { const [x, z, w, d, turn, mark] = home; line(g, quad(cx + (x - cx) * grow, cz + (z - cz) * grow, w * least * (mark ? 1.3 : 1), d * least * (mark ? 1.3 : 1), turn, P), true); g.fillStyle = mark ? '#4a4034' : p.roof; if (downAt.has(home)) { g.fillStyle = '#8d8276'; g.fill(); if (!small) { const [a, b] = P(frame(cx + (x - cx) * grow, cz + (z - cz) * grow)), e = clamp(w * least * k * 0.5, 2, 6); g.strokeStyle = '#2e2824'; g.lineWidth = 1.3; line(g, [[a - e, b - e * 0.7], [a + e, b + e * 0.7]]); g.stroke(); line(g, [[a + e, b - e * 0.7], [a - e, b + e * 0.7]]); g.stroke(); g.lineWidth = 0.6; g.strokeStyle = '#3b3128'; } continue; } g.fill(); if (!small && w * least * k > 7) g.stroke(); }
       }
     }
     if (air) { // light first, then what hangs in the air; the blocks go on top and keep their colours
-      wash(g, W, H, '#aab4bc', air.cloud * air.cloud * 0.24 * (1 - air.night)); wash(g, W, H, '#f0b877', clamp((30 - air.up) / 26, 0, 1) * 0.36 * (1 - air.night) * (1 - air.cloud * 0.7)); wash(g, W, H, '#465a8c', air.night * 0.88);
+      wash(g, W, H, '#aab4bc', air.cloud * air.cloud * 0.15 * (1 - air.night)); wash(g, W, H, '#f0b877', clamp((30 - air.up) / 26, 0, 1) * 0.36 * (1 - air.night) * (1 - air.cloud * 0.7)); wash(g, W, H, '#465a8c', air.night * 0.88);
       const thick = air.fog * (1 - 0.45 * air.night); if (thick > 0.02) { wash(g, W, H, air.dust > 0.3 ? '#e0c898' : '#e6eaeb', thick * 0.38, 'source-over'); if (!small) mistOver(g, W, H, view, Math.min(0.85, thick * 1.2), air.dust > 0.3 ? DUST : FOG, now); }
     }
     const here = [], end = mins(B.phases[view.phase || 0].end);
@@ -157,6 +151,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
       const n = Math.atan2(b[1] - a[1], b[0] - a[0]); g.strokeStyle = g.fillStyle = color; g.globalAlpha = 0.75; g.lineWidth = 2.5; g.setLineDash([7, 6]); line(g, way); g.stroke(); g.setLineDash([]);
       line(g, [[b[0] + 5 * Math.cos(n), b[1] + 5 * Math.sin(n)], ...[2.5, -2.5].map(e => [b[0] + 11 * Math.cos(n + e), b[1] + 11 * Math.sin(n + e)])], true); g.fill(); g.globalAlpha = 1;
     }
+    if (!small) moveBlocks(here, sec);
     for (const { u, s, color } of here) if (u.d.duel || u.d.marker) { // single fighters: a ring in the colour of the side
       const [x, y] = P([s[1], s[2]]), r = small ? 2 : 8, there = here.find(h => h.u.d.id === u.d.duel); if (small) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = color; g.fill(); continue; }
       if (there && u.d.id < there.u.d.id) { line(g, [[x, y], P([there.s[1], there.s[2]])]); g.strokeStyle = '#14272e99'; g.lineWidth = 1.5; g.setLineDash([3, 4]); g.stroke(); g.setLineDash([]); }
@@ -165,20 +160,21 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
     }
     for (const h of here) {
       if (h.u.d.duel || h.u.d.marker) continue;
-      const { u, s, at, bend, wide, deep, body, color, n, files, ranks, size } = h, left = clamp(s[8], 0, 1);
-      if (small) { line(g, body, true); g.fillStyle = color; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 0.7; g.stroke(); continue; }
-      const gap = Math.min(size * 0.13, 2.2 / k), step = wide / files, bw = (Math.min(step, size) - gap) / 2, bh = size * 0.7 - gap, up = left * n; // blocks still standing; the last one can be part full
-      line(g, body, true); g.fillStyle = '#fff'; g.globalAlpha = 0.45; g.fill(); g.globalAlpha = 1; g.lineWidth = 1;
+      const { u, s, wide, deep, color, n, files, ranks, size, one } = h, left = clamp(s[8], 0, 1);
+      if (small) { const p = march.pose(u, t, corner), body = [[-1, 0], [1, 0], [1, 1], [-1, 1]].map(([a, b]) => P(march.seat(p, a, b, wide, deep, [0, 0]))); line(g, body, true); g.fillStyle = color; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 0.7; g.stroke(); continue; }
+      const gap = Math.min(size * 0.13, 2.2 / k), step = wide / files, bw = (Math.min(step, size) - gap) / 2, bh = (size * 0.7 - gap) / 2, up = left * n, all = []; // blocks still standing; the last one can be part full
+      g.lineWidth = 1; let tip = [0, 0], tips = 0;
       for (let i = 0; i < n; i++) {
-        const row = (i / files) | 0, many = Math.min(files, n - row * files), x = (i % files - (many - 1) / 2) * step, ax = 2 * x / wide, y0 = bend(ax, row / ranks) - gap / 2;
-        const sl = (bend(ax + 0.02, row / ranks) - bend(ax - 0.02, row / ranks)) / (0.02 * wide), box = f => [at(x - bw, y0 - bw * sl), at(x - bw + 2 * bw * f, y0 - bw * sl + 2 * bw * f * sl), at(x - bw + 2 * bw * f, y0 - bh - bw * sl + 2 * bw * f * sl), at(x - bw, y0 - bh - bw * sl)], full = clamp(up - i, 0, 1), P4 = box(1);
-        line(g, P4, true); g.fillStyle = color; g.globalAlpha = 0.22; g.fill(); g.globalAlpha = 1; if (full > 0.04) { line(g, box(full), true); g.fill(); }
+        const o = one[i], r = o.r + o.pr + o.er, f = o.f + o.pf + o.ef, a = (o.lie + o.turn) * RAD, c = Math.cos(a), q = Math.sin(a), at = (x, y) => P([r + x * c + y * q, f - x * q + y * c]), box = v => [at(-bw, bh), at(-bw + 2 * bw * v, bh), at(-bw + 2 * bw * v, -bh), at(-bw, -bh)], full = clamp(up - i, 0, 1), P4 = box(1);
+        line(g, P4, true); g.fillStyle = color; g.globalAlpha = 0.16; g.fill(); g.globalAlpha = 1; if (full > 0.04) { line(g, box(full), true); g.fill(); all.push(...P4); }
         if (u.how.horse && full > 0.5) { line(g, [P4[3], P4[1]]); g.strokeStyle = '#ffffffd9'; g.stroke(); } // the usual sign for cavalry
+        if (u.how.up && full > 0.5) { line(g, [at(-bw * 0.6, -bh * 0.3), at(0, bh * 0.75), at(bw * 0.6, -bh * 0.3)]); g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.6; g.stroke(); g.lineWidth = 1; } // aircraft: which way each group flies
+        if (march.front(o.pose, o.b) < 1 / ranks && Math.abs(o.a) < 1.6 / files + 0.01 && full > 0.04) { tip[0] += r; tip[1] += f; tips++; }
       }
-      const e = 7 / k; line(g, [at(-e, bend(0, 0) + 2 / k), at(0, bend(0, 0) + e * 1.3), at(e, bend(0, 0) + 2 / k)], true); g.fillStyle = color; g.fill(); g.lineWidth = 1; g.stroke(); // which way it faces
-      const ys = body.map(p => p[1]), xs = body.map(p => p[0]); shapes.push({ u, body, box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], top: [0, 0], alive: left });
+      if (tips && !u.how.up) { const e = 7 / k, a = s[3] * RAD, c = Math.cos(a), q = Math.sin(a), m = size * 0.35 + 2 / k, at = (x, y) => P([tip[0] / tips + x * c + y * q, tip[1] / tips - x * q + y * c]); line(g, [at(-e, m), at(0, m + e * 1.3), at(e, m)], true); g.fillStyle = color; g.fill(); g.lineWidth = 1; g.strokeStyle = '#ffffffd9'; g.stroke(); } // which way it faces
+      if (!all.length) continue; const body = hull(all), ys = body.map(p => p[1]), xs = body.map(p => p[0]); shapes.push({ u, body, box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], top: [0, 0], alive: left });
     }
-    if (!small) shooting(g, here, k, t, now, air?.night || 0); if (!small && air) falling(g, W, H, air, now);
+    if (!small) shooting(g, here, k, t, now, air?.night || 0, P, sec); if (!small && air) falling(g, W, H, air, now);
     if (eye) { // what the 3D view is showing
       line(g, eye.map(p => P(frame(...p))), true); g.fillStyle = '#ffffff4d'; g.fill(); g.strokeStyle = '#14272e'; g.lineWidth = 1.5; g.stroke();
     }
@@ -202,6 +198,6 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
     if (a > b) { a = c = -1500; b = d = 1500; }
     return { r: (a + b) / 2, f: (c + d) / 2, k: Math.min((W - pad) / (b - a), (H - pad) / (d - c), pairs.length ? 1.5 : 0.6) };
   }
-  return { draw, fit, frame, worth, world: (r, f) => T.world(r, f) };
+  return { draw, fit, frame, worth, lines: ground.every, blocks: kept, world: (r, f) => T.world(r, f) };
 };
 }

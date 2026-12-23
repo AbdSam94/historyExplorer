@@ -31,9 +31,9 @@ unit m_a a foot 12000 moroccan-gun 0,2700,180,1400,120 Andalusian and Moroccan g
 . | 0,1000 | !0,350 *0.93 | !0,250 *0.87 | !0,-100 *0.84 | .
 unit m_s a foot 8000 moroccan-foot,moroccan-gun 0,3100,180,900,150 The sultan's guard :: Abd al-Malik was carried in their middle.
 . | 0,1450 | 0,1000 | !0,750 *0.96 | !0,250 *0.93 | 0,-500
-unit m_w a horse 5000 saracen-rider 2600,2700,180,800,150 Riders of the right wing :: 
+unit m_w a horse 5000 moroccan-rider:.67,moroccan-gun-rider:.33 2600,2700,180,800,150 Riders of the right wing :: Some shot from the saddle with an arquebus, others fought with spear and sword.
 . | 1900,700,200 | 1900,-100,240 | !900,-500,260 *0.96 | !650,-800,280 *0.92 | 600,-1900,190
-unit m_e a horse 5000 saracen-rider -2600,2700,180,800,150 Riders of the left wing :: 
+unit m_e a horse 5000 moroccan-rider:.67,moroccan-gun-rider:.33 -2600,2700,180,800,150 Riders of the left wing :: Some shot from the saddle with an arquebus, others fought with spear and sword.
 . | -1900,700,160 | -1900,-100,120 | !-900,-500,100 *0.96 | !-650,-800,80 *0.92 | -500,-1300,170
 unit m_f1 a foot 15000 moroccan-foot 1700,3000,180,1100,250 Tribes, right :: Men from all over the country who had come for the holy war.
 . | 1300,1300,190 | 1200,700,200 | !900,250,230 *0.95 | !600,-200,250 *0.88 | 500,-400
@@ -57,3 +57,4 @@ unit p_t b gun 40 cannon 0,-300,0,1000,20 Portuguese guns ::
 . | . | !. | *0.6 | *0 | .
 doubt disputed Whether Ottoman soldiers were there :: Some writers say that Ottoman troops fought for Abd al-Malik, who had lived in Istanbul. Others doubt it. The replay shows none.
 doubt disputed Losses :: Portuguese dead are given as 8,000 to 12,000, and nearly everyone else was captured. Moroccan dead are given as 1,500 to 7,000.
+doubt approximate Guns on horseback :: Riders with an arquebus are recorded. That they were about a third of each wing is an estimate.

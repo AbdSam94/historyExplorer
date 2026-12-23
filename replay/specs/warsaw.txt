@@ -36,7 +36,7 @@ unit p_s a foot 32000 polish-1920 2400,-4600,15,1700,150 Assault group, Piłsuds
 . | . | . | !2800,-1900 *0.95 @0-1 | !3200,1300 *0.88 @0-1 | 3700,3300
 unit p_3 a foot 18000 polish-1920 5000,-4500,20,1200,120 Third Army :: 
 . | . | . | 5000,-3200 | 5200,-1000 | .
-unit p_c a horse 3000 hussar -3100,2500,20,300,100 Uhlans :: Polish cavalry.
+unit p_c a horse 3000 uhlan-1920 -3100,2500,20,300,100 Uhlans :: Polish cavalry.
 . | . | !-2900,3600 *0.93 | . | !-2100,4200,60 *0.88 | -1200,4700
 unit p_g a gun 25 field-gun -900,300,80,2000,40 Polish guns :: 
 . | !. | !. | . | 0,700 | .

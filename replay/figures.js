@@ -22,6 +22,7 @@ function builder(hi) {
     ball(p, s, color, tilt = 0) { const g = new THREE.SphereGeometry(0.5, hi ? 10 : 5, hi ? 7 : 3).scale(...s); if (tilt) g.rotateX(tilt); put(g.translate(p.x, p.y, p.z), color); return k; },
     dome(p, s, color) { put(new THREE.SphereGeometry(0.5, hi ? 10 : 5, hi ? 4 : 2, 0, Math.PI * 2, 0, Math.PI / 2).scale(...s).translate(p.x, p.y, p.z), color); return k; },
     box(p, s, color, rx = 0, ry = 0, rz = 0) { put(new THREE.BoxGeometry(...s).rotateZ(rz).rotateX(rx).rotateY(ry).translate(p.x, p.y, p.z), color); return k; },
+    mesh(g, color) { put(g, color); return k; }, // any shape
     // curved shield, bulging to the front (-z); w and h in figure heights
     shell(p, w, h, color, rim, turn = 0, curve = 0.09) {
       const disc = (s, z, colour) => { const g = new THREE.CircleGeometry(0.5, hi ? 18 : 7), q = g.attributes.position; for (let i = 0; i < q.count; i++) { const x = q.getX(i), y = q.getY(i); q.setXYZ(i, x * w * s, y * h * s, -(1 - 4 * x * x) * curve - z); }
@@ -74,6 +75,10 @@ const hats = {                          // later headgear; q is the middle of th
   slouch(k, o, q) { const c = o.cap || '#8a7a5e'; k.limb(V(0, 0.92, 0), V(0, 0.935, 0), 0.155, 0.15, c).dome(V(0, 0.93, 0), [0.17, 0.17, 0.18], c); },
   straw(k, o, q) { k.limb(V(0, 0.91, 0), V(0, 1.02, 0), 0.19, 0.01, o.cap || '#cdb271'); },
   spike(k, o, q) { const c = o.cap || '#23262a'; k.dome(V(0, 0.9, 0), [0.18, 0.2, 0.2], c).limb(V(0, 0.99, 0), V(0, 1.09, 0), 0.02, 0.006, '#c9a24a', 1, 4).box(V(0, 0.905, -0.105), [0.12, 0.012, 0.05], c, 0.2); },
+  bascinet(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.885, 0.008), [0.185, 0.3, 0.205], c).limb(V(0, 0.77, 0), V(0, 0.86, 0.004), 0.125, 0.092, mail).limb(V(0, 0.885, -0.05), V(0, 0.868, -0.17), 0.072, 0.012, c, 1.05); if (k.hi) k.box(V(0, 0.915, -0.092), [0.11, 0.012, 0.03], '#1d2226').ball(V(-0.092, 0.92, -0.01), [0.02, 0.04, 0.04], '#8a8f94').ball(V(0.092, 0.92, -0.01), [0.02, 0.04, 0.04], '#8a8f94'); if (o.plume) k.ball(V(0, 1.06, 0.05), [0.03, 0.12, 0.1], o.plume, -0.4); }, // pointed skull, visor with a snout, mail at the neck
+  flatcap(k, o, q) { const c = o.cap || '#77704f'; k.limb(V(0, 0.92, 0), V(0, 0.955, 0), 0.087, 0.09, c).limb(V(0, 0.955, -0.004), V(0, 0.985, 0), 0.115, 0.1, c).box(V(0, 0.925, -0.1), [0.12, 0.012, 0.055], '#3d3526', 0.3); },
+  pith(k, o, q) { const c = o.cap || '#d8cba4'; k.dome(V(0, 0.92, 0), [0.18, 0.2, 0.2], c).limb(V(0, 0.91, 0.004), V(0, 0.93, 0), 0.142, 0.1, c); },
+  ushanka(k, o, q) { const c = o.cap || '#6b5a48'; k.limb(V(0, 0.92, 0), V(0, 1.0, 0), 0.105, 0.098, c).box(V(-0.085, 0.86, 0.01), [0.03, 0.14, 0.1], c).box(V(0.085, 0.86, 0.01), [0.03, 0.14, 0.1], c).box(V(0, 0.95, -0.098), [0.13, 0.055, 0.02], o.fur || c); },
   steel(k, o, q) { k.dome(V(0, 0.905, 0.003), [0.2, 0.2, 0.225], o.metal || '#5b6147'); },
   brodie(k, o, q) { const c = o.metal || '#6b6547'; k.dome(V(0, 0.92, 0), [0.18, 0.14, 0.19], c).limb(V(0, 0.915, 0), V(0, 0.93, 0), 0.14, 0.12, c); },
   coal(k, o, q) { const c = o.metal || '#4d534b'; k.dome(V(0, 0.9, 0), [0.19, 0.2, 0.2], c).limb(V(0, 0.855, 0.012), V(0, 0.905, 0.008), 0.115, 0.095, c); }
@@ -103,6 +108,7 @@ function man(k, o) {
     k.at(J.body);
   }
   if (o.belts) k.box(V(0, 0.665, -0.115), [0.034, 0.27, 0.012], o.belts, 0.1, 0, 0.55).box(V(0, 0.665, -0.118), [0.034, 0.27, 0.012], o.belts, 0.1, 0, -0.55);
+  if (o.greatcoat) { const c = o.greatcoat; k.limb(V(0, 0.2, 0), V(0, 0.6, 0), 0.2, 0.135, c, 0.8).limb(V(0, 0.55, 0), V(0, 0.775, 0), 0.128, 0.168, c, 0.74).limb(V(0, 0.765, 0), V(0, 0.81, 0), 0.085, 0.09, o.collar || c); if (k.hi) k.limb(V(0, 0.545, 0), V(0, 0.575, 0), 0.146, 0.144, leather, 0.82); }
   if (o.sash) k.limb(V(0, 0.545, 0), V(0, 0.59, 0), 0.136, 0.134, o.sash, 0.82);
   if (o.pack) k.box(V(0, 0.68, 0.15), [0.2, 0.17, 0.09], o.pack).limb(V(-0.1, 0.785, 0.15), V(0.1, 0.785, 0.15), 0.032, 0.032, o.roll || '#8c8c86');
   if (o.cloak) k.box(V(0, 0.6, 0.118), [0.29, 0.36, 0.028], o.cloak, -0.16).limb(V(-0.13, 0.76, 0.02), V(0.13, 0.76, 0.02), 0.06, 0.06, o.cloak, 1);
@@ -125,8 +131,8 @@ function man(k, o) {
   arms(k, o, s, 0.74);
 }
 function arms(k, o, s, y) {
-  const sleeve = o.sleeve || (o.mail ? mail : o.tunic || s), h = V(0.2, y - 0.17, -0.17); // right hand
-  k.at(J.arm, y).limb(V(0.165, y + 0.01, 0), V(0.19, y - 0.15, 0.015), 0.05, 0.038, s, 1).limb(V(0.163, y + 0.015, 0), V(0.18, y - 0.075, 0.008), 0.062, 0.055, sleeve, 1).limb(V(0.19, y - 0.15, 0.015), h, 0.037, 0.028, s, 1);
+  const sleeve = o.sleeve || (o.mail ? mail : o.greatcoat || o.tunic || s), arm = o.greatcoat || (o.trousers && o.tunic && !o.bare ? o.steel && o.sleeve || o.tunic : o.steel && o.sleeve || s), h = V(0.2, y - 0.17, -0.17); // right hand
+  k.at(J.arm, y).limb(V(0.165, y + 0.01, 0), V(0.19, y - 0.15, 0.015), 0.05, 0.038, arm, 1).limb(V(0.163, y + 0.015, 0), V(0.18, y - 0.075, 0.008), 0.062, 0.055, sleeve, 1).limb(V(0.19, y - 0.15, 0.015), h, 0.037, 0.028, arm, 1); if (arm !== s) k.ball(h, [0.055, 0.06, 0.06], s);
   const w = o.weapon;
   if (w === 'pilum') k.limb(V(h.x, h.y - 0.38, h.z + 0.05), V(h.x, h.y + 0.42, h.z - 0.05), 0.014, 0.014, wood, 1, 4).limb(V(h.x, h.y + 0.42, h.z - 0.05), V(h.x, h.y + 0.75, h.z - 0.09), 0.008, 0.005, iron, 1, 4);
   if (w === 'spear') k.limb(V(h.x, h.y - 0.45, h.z + 0.07), V(h.x, h.y + 0.75, h.z - 0.11), 0.013, 0.012, wood, 1, 4).limb(V(h.x, h.y + 0.75, h.z - 0.11), V(h.x, h.y + 0.88, h.z - 0.13), 0.026, 0.002, iron, 1, 4);
@@ -142,7 +148,7 @@ function arms(k, o, s, y) {
   if (w === 'axe') k.limb(V(h.x, h.y - 0.3, h.z + 0.04), V(h.x, h.y + 0.42, h.z - 0.06), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.37, h.z - 0.13), [0.016, 0.17, 0.12], '#b9bfc4', 0.12);
   if (w === 'bow') { const q = [[-0.36, 0.09], [-0.2, -0.02], [0, -0.05], [0.2, -0.02], [0.36, 0.09]].map(([a, b]) => V(h.x, h.y + a, h.z + b)); for (let i = 1; i < 5; i++) k.limb(q[i - 1], q[i], 0.012, 0.012, wood, 1, 4); k.limb(q[0], q[4], 0.003, 0.003, '#e8dfc8', 1, 3); }
   if (w === 'sling') k.limb(V(h.x, h.y, h.z), V(h.x + 0.02, h.y - 0.22, h.z - 0.02), 0.006, 0.006, '#d9c9a0', 1, 3).ball(V(h.x + 0.02, h.y - 0.23, h.z - 0.02), [0.05, 0.04, 0.05], '#8b8577');
-  k.at(J.shield, y).limb(V(-0.165, y + 0.01, 0), V(-0.185, y - 0.16, -0.02), 0.05, 0.036, s, 1).limb(V(-0.163, y + 0.015, 0), V(-0.178, y - 0.075, -0.008), 0.062, 0.055, sleeve, 1).limb(V(-0.185, y - 0.16, -0.02), V(-0.13, y - 0.18, -0.16), 0.035, 0.027, s, 1);
+  k.at(J.shield, y).limb(V(-0.165, y + 0.01, 0), V(-0.185, y - 0.16, -0.02), 0.05, 0.036, arm, 1).limb(V(-0.163, y + 0.015, 0), V(-0.178, y - 0.075, -0.008), 0.062, 0.055, sleeve, 1).limb(V(-0.185, y - 0.16, -0.02), V(-0.13, y - 0.18, -0.16), 0.035, 0.027, arm, 1); if (arm !== s) k.ball(V(-0.13, y - 0.18, -0.16), [0.055, 0.06, 0.06], s);
   const d = o.shield; if (!d) return;
   const p = V(-0.12, y - (d.drop || 0.2), -0.2);
   if (d.kite) { // round top, long point
@@ -179,8 +185,18 @@ function cow(k, o) {
   k.at(J.tail, 0.7, 0.52).limb(V(0, 0.7, 0.52), V(0, 0.3, 0.6), 0.02, 0.012, c).ball(V(0, 0.27, 0.6), [0.05, 0.12, 0.05], hoof);
   for (const [x, z, up, low] of [[-0.12, -0.34, J.legFL, J.footFL], [0.12, -0.34, J.legFR, J.footFR], [-0.13, 0.38, J.legBL, J.footBL], [0.13, 0.38, J.legBR, J.footBR]]) { k.at(up, 0.5, z).limb(V(x, 0.54, z), V(x, 0.26, z), 0.085, 0.045, c, 1.2); k.at(low, 0.5, z, 0.26).limb(V(x, 0.27, z), V(x, 0.05, z), 0.044, 0.034, c).limb(V(x, 0.055, z), V(x, 0, z - 0.012), 0.036, 0.046, hoof); }
 }
+// ---- a dromedary: long legs, one hump, a neck that dips and rises, the head carried high
+function dromedary(k, o) {
+  const c = o.coat || '#c2a06a', d = o.mane || '#a88850';
+  k.at(J.horse).ball(V(0, 0.8, 0.02), [0.32, 0.36, 0.86], c).ball(V(0, 0.82, -0.26), [0.3, 0.36, 0.36], c).ball(V(0, 0.79, 0.34), [0.28, 0.32, 0.32], c).ball(V(0, 1.0, 0.14), [0.2, 0.26, 0.34], d);
+  k.at(J.neck, 0.8, -0.4).limb(V(0, 0.82, -0.36), V(0, 0.76, -0.66), 0.12, 0.075, c, 1.25).limb(V(0, 0.76, -0.66), V(0, 1.24, -0.82), 0.075, 0.05, c, 1.1).limb(V(0, 1.27, -0.78), V(0, 1.2, -1.06), 0.066, 0.045, c, 1.1).ball(V(0, 1.19, -1.06), [0.08, 0.08, 0.08], d);
+  if (k.hi) k.limb(V(-0.045, 1.31, -0.78), V(-0.06, 1.37, -0.76), 0.02, 0.005, d, 1, 4).limb(V(0.045, 1.31, -0.78), V(0.06, 1.37, -0.76), 0.02, 0.005, d, 1, 4).limb(V(0, 0.72, -0.62), V(0, 0.82, -0.72), 0.06, 0.05, d).limb(V(0.04, 1.2, -1.0), V(0.1, 1.05, -0.2), 0.007, 0.007, leather, 1, 3);
+  k.at(J.tail, 0.84, 0.48).limb(V(0, 0.84, 0.48), V(0, 0.5, 0.56), 0.025, 0.012, d);
+  for (const [x, z, up, low] of [[-0.1, -0.32, J.legFL, J.footFL], [0.1, -0.32, J.legFR, J.footFR], [-0.1, 0.36, J.legBL, J.footBL], [0.1, 0.36, J.legBR, J.footBR]]) { k.at(up, 0.72, z).limb(V(x, 0.78, z), V(x, 0.38, z), z > 0 ? 0.09 : 0.066, 0.036, c, 1.2); k.at(low, 0.72, z, 0.36).limb(V(x, 0.39, z), V(x, 0.05, z), 0.036, 0.026, c).ball(V(x, 0.03, z - 0.01), [0.1, 0.06, 0.12], d); }
+}
 function rider(k, o) {
-  steed(k, o);
+  if (o.camel) { dromedary(k, o); const low = k, up = 0.24, m = p => V(p.x, p.y + up, p.z + 0.02); k = Object.create(low); for (const n of ['ball', 'dome', 'box', 'shell', 'fan']) k[n] = (p, ...r) => { low[n](m(p), ...r); return k; }; k.limb = (a, b, ...r) => { low.limb(m(a), m(b), ...r); return k; }; k.at = (t, y, ...r) => { low.at(t, (y || 0) + up, ...r); return k; }; } // the saddle sits higher
+  else steed(k, o);
   k.at(J.horse); if (!o.bareback) k.box(V(0, 0.785, 0.03), [0.25, 0.03, 0.34], o.cloth || '#7b2a23').box(V(-0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, -0.14).box(V(0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, 0.14);
   // the rider: the same man from the hips up, seated, with bent legs
   const s = o.skin || '#c8946c', lift = 0.3;
@@ -315,6 +331,7 @@ window.Figures = {
   shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
   model(name, kind, draw, puff = 0) { looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
+  bombs(name) { throws[name] = 'bomb'; }, // an aircraft that drops bombs
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {
     const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };

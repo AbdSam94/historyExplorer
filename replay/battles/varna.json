@@ -309,12 +309,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "janissary",
-     1.0
+     "janissary-bow",
+     0.9
     ],
     [
-     "janissary-bow",
-     1.0
+     "janissary",
+     0.1
     ]
    ],
    "fight": [

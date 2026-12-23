@@ -1419,8 +1419,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hoplite",
-     1.0
+     "judean",
+     0.6
+    ],
+    [
+     "citizen",
+     0.25
+    ],
+    [
+     "judean-captured",
+     0.15
     ]
    ],
    "fight": [
@@ -1635,8 +1643,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hoplite",
-     1.0
+     "judean",
+     0.6
+    ],
+    [
+     "citizen",
+     0.2
+    ],
+    [
+     "judean-captured",
+     0.2
     ]
    ],
    "fight": [
@@ -1861,8 +1877,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hoplite",
-     1.0
+     "judean",
+     0.6
+    ],
+    [
+     "citizen",
+     0.2
+    ],
+    [
+     "judean-captured",
+     0.2
     ]
    ],
    "fight": [

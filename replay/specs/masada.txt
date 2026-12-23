@@ -30,7 +30,7 @@ unit s_w a foot 1500 citizen 56,-1125,0,300,120 Ramp builders :: Soldiers and la
 . | 19,-888 | -19,-523,0,70,280 | 56,-919,180 | . | .
 unit s_t a gun 1 siege-tower -19,-888,0,30,30 Siege tower :: About 28 m high, says Josephus, with a ram inside.
 . | . | . | !-19,-254 @0-0.7 | . | .
-unit d_m b foot 300 hoplite 19,-159,180,220,30 Fighting men :: Under Eleazar ben Ya'ir.
+unit d_m b foot 300 judean:.6,citizen:.4 19,-159,180,220,30 Fighting men :: Under Eleazar ben Ya'ir.
 . | . | . | !. | -222,-16 *0.02 | .
 unit d_f b foot 660 citizen -222,63,180,160,60 Families :: Women, children and old people.
 . | . | . | . | *0.02 | .

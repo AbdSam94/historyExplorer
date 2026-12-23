@@ -11,10 +11,10 @@ city Damascus 33.513 36.292 Freed five days after the battle
 place water 581 402 Spring of Goliath :: Ain Jalut in Arabic. The Mongols camped here first.
 place hill 1162 3648 Mount Gilboa :: Its slopes cover one side of the valley.
 place hill -3093 -1787 Hill of Moreh :: A good place to watch the valley.
-phase 90 07:00 The only army left :: The Mongols have destroyed Baghdad and taken Damascus. Egypt is next. Sultan Qutuz does not wait for them. He marches north and hides most of his men in the hills around this valley. :: attested=The march from Cairo and the main force hidden in the hills. ; disputed=The numbers on both sides.
-phase 90 Baybars as bait :: Baybars rides forward with the vanguard. For hours he attacks, turns away and attacks again. :: attested=The hit-and-run fighting, which lasted many hours.
+phase 90 05:30 The only army left :: The Mongols have destroyed Baghdad and taken Damascus. Egypt is next. Sultan Qutuz does not wait for them. He marches north and hides most of his men in the hills around this valley. :: attested=The march from Cairo and the main force hidden in the hills. ; disputed=The numbers on both sides.
+phase 120 Baybars as bait :: Baybars rides forward with the vanguard. For hours he attacks, turns away and attacks again. :: attested=The hit-and-run fighting, which lasted many hours.
 phase 90 Into the trap :: Then he flees, and Kitbuqa follows with his whole army. From the slopes on both sides hidden Mamluks shoot and charge. :: attested=The false retreat and the ambush. ; guess=Which slopes they used.
-phase 90 The left wing bends :: The Mongols do not break. They hit the Mamluk left so hard that it starts to give way. Qutuz rides there himself, shouting, and brings his men back. :: attested=The crisis on the left and the sultan's counterattack.
+phase 90 The left wing bends :: The Mongols do not break. They hit the Mamluk left so hard that it starts to give way. Qutuz throws off his helmet so that they can see him, rides there shouting, and brings his men back. :: attested=The crisis on the left and the sultan's counterattack.
 phase 60 Kitbuqa falls :: The Mongol general is killed. His men ride east along the valley. :: attested=The death of Kitbuqa and the flight towards Beisan.
 phase 60 A last stand at Beisan :: Near Beisan they turn once more and are beaten again. The Mongols never take Egypt. On the way home Qutuz is murdered, and Baybars becomes sultan. :: attested=The second stand near Beisan. ; disputed=What Baybars had to do with the murder.
 unit q_b a horse 4000 mamluk 188,-1983,0,700,160 Vanguard, Baybars :: He knew this country from earlier years.
@@ -33,3 +33,5 @@ unit k_l b horse 2000 saracen-rider 678,1352,180,500,130 Syrian allies :: Some w
 741,691 | 780,433 | !649,-1216 @0.1-0.9 *0.8783 | !610,-958 *0.6957 | ~467,1805,0 *0.4421 | ~1382,4578,0 *0.3914
 unit k_g b horse 1000 byzantine-rider 251,1566,180,300,110 Georgians and Armenians :: Christian kingdoms under Mongol rule.
 302,1107 | . | !289,-970 @0.1-0.9 *0.8479 | !329,-882 *0.6146 | !~333,1742,0 *0.3407 | ~1089,4856,0 *0.29
+doubt disputed The date :: The battle is usually dated to 3 September 1260. The medieval account read for this replay gives 8 September.
+doubt disputed How Kitbuqa died :: He was killed in the fight, or his horse fell, he was captured and then beheaded.

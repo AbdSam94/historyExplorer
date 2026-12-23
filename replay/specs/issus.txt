@@ -10,8 +10,8 @@ city Issus 36.840 36.170 Taken by Darius just before the battle, position approx
 city Tarsus 36.917 34.895 Where Alexander had been ill
 river 25 -2500,350 0,350 2500,350 River Pinarus :: The Persians lined its bank and put up stakes in places.
 place hill 1700 200 Foothills :: Persian troops here threatened Alexander's right.
-phase 120 11:00 Back to back :: Two armies looking for each other have passed on either side of the mountains. Darius III is now behind Alexander. Alexander turns round and marches north up the narrow coast. :: attested=The armies passed each other, and Darius took Issus. ; disputed=The size of the Persian army. Modern estimates run from 50,000 to 158,000.
-phase 60 Facing each other over the river :: Darius stands behind the Pinarus with his Greek hired soldiers in the middle and most of his horsemen by the sea. Alexander sends the Thessalian cavalry to Parmenion on the left to meet them. :: attested=The order of both lines (Arrian). ; disputed=Which river it was.
+phase 180 11:00 Back to back :: Two armies looking for each other have passed on either side of the mountains. Darius III is now behind Alexander. Alexander turns round and marches north up the narrow coast. :: attested=The armies passed each other, and Darius took Issus. ; disputed=The size of the Persian army. Modern estimates run from 50,000 to 158,000.
+phase 90 Facing each other over the river :: Darius stands behind the Pinarus with his Greek hired soldiers in the middle and most of his horsemen by the sea. Alexander sends the Thessalian cavalry to Parmenion on the left to meet them. :: attested=The order of both lines (Arrian). ; disputed=Which river it was.
 phase 40 Two attacks at once :: Persian heavy cavalry charges along the beach at Parmenion. In the middle the pikemen lose their order in the river bed, and the Greek mercenaries drive them back. :: attested=The trouble of the phalanx and the cavalry fight by the sea.
 phase 30 Alexander crosses :: On the right, the guards storm the bank and break the Persian infantry there. Alexander rides through the gap with his Companions and turns towards Darius. :: attested=The breakthrough on the right and the ride at Darius.
 phase 40 Darius leaves the field :: The Great King turns his chariot and flees. The mercenaries, struck from the side, fall apart. When the horsemen by the sea see that the king is gone, they run too. :: attested=The flight of Darius and the collapse that followed.
@@ -34,7 +34,7 @@ unit p_car b horse 11000 persian-cataphract -800,1500,180,560,250 Persian heavy 
 . | -800,600 | !-810,-160,180,520,280 *0.9726 | !-800,-280 *0.9453 | ~-750,900 *0.8358 | ~-500,3300 *0.7445
 unit p_gr b foot 10000 hoplite 50,1200,180,760,60 Greek mercenaries :: Hired spearmen in front of the king.
 . | 50,420 | !50,280 *0.9818 | !. *0.9544 | !~200,700 *0.7719 | ~900,3000 *0.6807
-unit p_cd b foot 20000 kardakes 760,1200,185,640,130 Kardakes :: Young Persians trained as heavier infantry.
+unit p_cd b foot 20000 kardakes 760,1200,185,640,130 Kardakes :: Young Persians trained as heavier infantry. They opened their line to let their archers back through, and Alexander charged into them.
 . | 760,420 | . | !~780,650 *0.8905 | ~800,1700 *0.7719 | ~1000,3600 *0.6807
 unit p_dk b horse 3000 persian-guard 50,1450,180,260,70 Darius and his guard :: The king in his chariot, with his household horsemen.
 . | 50,620 | . | !. *0.9726 | ~300,1900 @0-1 *0.8631 | ~900,4000 *0.8175

@@ -34,13 +34,13 @@ unit f_van b foot 4800 plate-man 0,560,180,900,90 French vanguard :: Dismounted 
 . | . | . | !0,-410,180,620,150 *.88 | !0,-390,180,560,170 *.3 | *.22 | *.2
 unit f_main b foot 3000 plate-man 0,760,180,900,80 French main battle :: The second line on foot.
 . | . | . | 0,0,180,700,100 *.98 | !0,-200,180,600,130 *.55 | ~0,900 *.5 | ~0,2000 *.48
-unit f_cavl b horse 500 knight 650,520,180,220,50 French horsemen, their left :: Picked riders sent to break the archers.
+unit f_cavl b horse 500 plate-rider 650,520,180,220,50 French horsemen, their left :: Picked riders sent to break the archers.
 . | . | !560,-270,195 *.7 | ~560,1200 *.65 | . | . | ~600,2200
-unit f_cavr b horse 500 knight -650,520,180,220,50 French horsemen, their right :: Picked riders sent to break the archers.
+unit f_cavr b horse 500 plate-rider -650,520,180,220,50 French horsemen, their right :: Picked riders sent to break the archers.
 . | . | !-560,-270,165 *.7 | ~-560,1200 *.65 | . | . | ~-600,2200
 unit f_x b light 3500 crossbow 0,900,180,900,60 Crossbowmen and archers :: Placed behind or beside the men-at-arms, where they could do little.
 . | . | . | . | *.98 | ~0,1500 | ~0,2500
-unit f_rear b horse 2000 knight 0,1150,180,900,80 French rearguard :: Mounted men who were left without clear orders.
+unit f_rear b horse 2000 plate-rider 0,1150,180,900,80 French rearguard :: Mounted men who were left without clear orders.
 . | . | . | . | . | 0,800 | ~0,2600
 unit f_raid b light 600 levy 1300,-300,200,120,60 Baggage raiders :: Local men led by Ysembart d'Azincourt.
 . | . | . | . | 900,-1300,220 | !250,-1480,260 *.95 | ~1300,-900

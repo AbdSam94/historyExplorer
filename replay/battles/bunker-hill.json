@@ -298,7 +298,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -562,7 +562,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -790,7 +790,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -1030,7 +1030,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -1270,7 +1270,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -2806,8 +2806,8 @@
    "at": "11:00",
    "weather": "clear",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+   "sure": "attested",
+   "note": "The day was clear, still and hot."
   }
  ],
  "month": 6

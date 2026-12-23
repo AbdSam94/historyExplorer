@@ -2,7 +2,7 @@
 megiddo | 1 clear/dry ~ Dry season weather is assumed. ; 2.6 clear/dry/night ~ The army took its places in the dark. The hour is recorded, the weather is assumed. ; 3 clear/dry/dawn ~ ; 3.4 clear/dry/day ~
 muye | 1 cloud/dry ~ A cold, grey morning is assumed.
 thermopylae | 1 clear/dry/day ~ Clear summer weather is assumed. ; 4 clear/dry/day ~ ; 4.4 clear/dry/night ~ Hydarnes marched by night. The hour is recorded, the weather is assumed. ; 5 clear/dry/dawn ~ The last day began at dawn. The hour is recorded, the weather is assumed. ; 5.6 clear/dry/day ~
-salamis | 1 clear/dry ~ A clear night is assumed. The accounts do not describe the sky.
+salamis | 1 clear/dry ~ A clear night is assumed. The accounts do not describe the sky. ; 3 clear/dry ~ A light wind came up in the morning, says Plutarch.
 hydaspes | 1 storm/mud/night + Alexander crossed during a night of thunder and rain. ; 1.8 =dawn ; 2 cloud/mud/day + The ground was still so wet that the chariots stuck.
 trebia | 1 snow/snow + A cold and snowy December day is recorded. ; 6 snow/snow ~ The snow is assumed to have lasted.
 tyre | 1 clear/dry/day ~ Clear weather is assumed for most of the seven months.
@@ -40,13 +40,13 @@ yamen | 1 cloud/wet ~ Grey spring weather is assumed. ; 6 rain/wet ~ Some accoun
 koan | 1 clear/dry/day ~ Clear summer weather is assumed. ; 2 clear/dry/night ~ The small boats came at night. The hour is recorded, the weather is assumed. ; 3 cloud/dry/day ~ ; 4 storm/wet/day + The typhoon of 15 August destroyed the fleet. ; 5 cloud/wet/day ~ ; 6 clear/dry/day ~
 bannockburn | 1 clear/dry/day ~ Midsummer weather is assumed. ; 3 clear/wet/night ~ The English spent the short night on wet ground. The hour is recorded, the weather is assumed. ; 3.5 clear/wet/dawn ~ ; 4 clear/wet/day ~
 sluys | 1 clear/dry + The English waited until the sun was behind them.
-crecy | 1 cloud/dry ~ ; 2 storm/wet + A sudden rainstorm broke over the field. ; 2.5 cloud/mud + The mud slowed the horsemen. The clearing sky is assumed. ; 6 fog/wet ~ Fog on the next morning is described in some accounts.
+crecy | 1 cloud/dry ~ ; 2 storm/wet + A sudden rainstorm broke over the field. ; 2.5 clear/mud + The sky cleared, and the low sun shone into the eyes of the French. ; 6 fog/wet ~ Fog on the next morning is described in some accounts.
 ankara | 1 haze/dry + The heat and the thirst are recorded. ; 6.6 =dusk
 grunwald | 1 clear/dry + The knights stood in the sun for hours. ; 2 rain/wet + A shower wetted the powder. ; 3 cloud/wet ~ ; 4 clear/dry ~
 agincourt | 1 cloud/mud + Heavy rain in the night had turned the ploughed field into deep mud.
 orleans | 1 cloud/dry/day ~ ; 2 cloud/wet/day ~ Grey winter weather is assumed. ; 3 clear/dry/day ~ Spring weather is assumed. ; 5.7 clear/dry/dusk ~ The Tourelles fell in the evening. The hour is recorded, the weather is assumed. ; 6 clear/dry/day ~
 varna | 1 cloud/dry ~ Grey November weather is assumed. ; 6.6 =dusk
-constantinople-1453 | 1 clear/dry/day ~ Clear spring weather is assumed. ; 2.7 clear/dry/night ~ The walls were mended at night. The hour is recorded, the weather is assumed. ; 3 clear/dry/day ~ ; 4 clear/dry/night ~ The last assault began in the dark. The hour is recorded, the weather is assumed. ; 5.5 clear/dry/dawn ~ The hour is recorded, the weather is assumed. ; 6 clear/dry/day ~
+constantinople-1453 | 1 clear/dry/day ~ Clear spring weather is assumed. ; 2.7 clear/dry/night ~ The walls were mended at night. The hour is recorded, the weather is assumed. ; 3 clear/dry/day ~ ; 3.75 fog/dry/day + Thick fog lay over the city in the last days before the assault. ; 4 clear/dry/night ~ The last assault began in the dark. The hour is recorded, the weather is assumed. ; 5.5 clear/dry/dawn ~ The hour is recorded, the weather is assumed. ; 6 clear/dry/day ~
 castillon | 1 clear/dry ~ Clear July weather is assumed. The dust behind the camp is recorded.
 noche-triste | 1 rain/mud + The Spanish left on a dark and rainy night.
 tenochtitlan | 1 clear/dry/day ~ ; 2 clear/dry/day + A wind came up and helped the brigantines. ; 3 rain/wet/day ~ Rain is assumed, because the siege ran into the rainy season. ; 4 cloud/wet/day ~ ; 6 rain/wet/day ~
@@ -71,7 +71,7 @@ quebec | 1 cloud/dry ~ A dark, quiet night is assumed. ; 2 cloud/wet ~ Clouds an
 quiberon-bay | 1 storm/wet + A gale from the west blew all day.
 panipat-1761 | 1 haze/dry ~ Winter haze is assumed.
 trenton | 1 snow/snow + Snow, sleet and ice are recorded. ; 5 cloud/snow ~
-saratoga | 1 fog/dry/day + The morning fog of 19 September lifted at about ten. ; 1.6 clear/dry/day ~ ; 5 clear/dry/dusk ~ The dark that ended the second fight is recorded, the clear sky is assumed. ; 6 rain/mud/day ~ Rain on the retreat is described in some accounts.
+saratoga | 1 fog/dry/day + The morning fog of 19 September lifted at about ten. ; 1.6 clear/dry/day ~ ; 5 clear/dry/dusk ~ The dark that ended the second fight is recorded, the clear sky is assumed. ; 6 rain/mud/day + It rained on the retreat.
 yorktown | 1 clear/dry/day ~ Clear autumn weather is assumed. ; 2 rain/wet/night + The first trench was dug at night in stormy weather, under heavy cloud. ; 2.6 clear/dry/day ~ ; 3 cloud/dry/night ~ The two forts were stormed after dark. The clouds are assumed. ; 4 storm/wet/night + A squall scattered the boats. ; 5 clear/dry/day ~
 valmy | 1 fog/mud + Heavy rain on the march, and fog and rain in the morning. ; 2 cloud/mud + The fog lifted. ; 5 cloud/mud ~
 vertieres | 1 cloud/dry ~ ; 5 storm/mud + A sudden downpour ended the fighting.
@@ -81,7 +81,7 @@ leipzig | 1 cloud/wet/day ~ Grey, wet October weather is assumed. ; 4 rain/mud/d
 waterloo | 1 cloud/mud + Heavy rain in the night had soaked the ground. ; 4 cloud/mud ~ ; 7 cloud/wet ~
 boyaca | 1 cloud/wet ~ Clouds and wet ground are assumed, because it was the rainy season.
 antietam | 1 haze/wet ~ Ground mist in the early morning is assumed. ; 2 clear/dry ~
-gettysburg | 1 clear/dry/day ~ Hot summer weather. ; 4 clear/dry/dusk ~ Culp's Hill was fought over into the dark. The hour is recorded, the weather is assumed. ; 5 haze/dry/day ~ Heat and gun smoke. ; 7 clear/dry/day ~ ; 7.5 rain/wet/day + It rained on 4 July.
+gettysburg | 1 cloud/dry/day + 1 July was cloudy. ; 3 cloud/dry/day + 2 July was cloudy. ; 3.4 rain/wet/day + Light rain fell in the afternoon of 2 July. ; 4 cloud/wet/dusk + ; 4.5 clear/dry/night + Culp's Hill was fought over into the night, by moonlight. ; 5 haze/dry/day + 3 July was hot and very humid. ; 7 haze/dry/day ~ ; 7.5 rain/wet/day + It rained on 4 July.
 vicksburg | 1 clear/dry/day ~ Hot, dry weather is assumed.
 koniggratz | 1 rain/wet + Rain and fog in the morning. ; 2 fog/wet + Rain and fog lasted into the morning. ; 4 cloud/wet ~
 sedan | 1 fog/dry + Mist lay in the valley at dawn. ; 3 clear/dry ~
@@ -100,7 +100,7 @@ moscow | 1 cloud/dry/day ~ ; 2 rain/mud/day + The rain and the deep mud of Octob
 pearl-harbor | 1 clear/dry ~ Broken cloud and sunshine are assumed. ; 3 haze/dry ~ Smoke.
 midway | 1 cloud/dry ~ Broken cloud is described over the Japanese fleet. How much is assumed.
 el-alamein | 1 clear/dry/day ~ ; 2 clear/dry/night + The attack began under a full moon. ; 3 dust/dry/day + Dust and traffic jams in the minefields. ; 4 clear/dry/night ~ The Australians attacked at night. The hour is recorded, the weather is assumed. ; 5 dust/dry/day ~ ; 6.6 rain/mud/day ~ Rain slowed the pursuit after the battle.
-stalingrad | 1 clear/dry/day ~ Hot, dry summer weather is assumed. ; 2 haze/dry/day ~ Smoke over the city. ; 3 haze/dry/day ~ ; 4 fog/snow/day + The attack began in thick fog. The snow on the ground is assumed. ; 4.6 snow/snow/day + A blizzard blinded the tank crews. ; 5 snow/snow/day ~ ; 6 cloud/snow/day ~ Hard winter weather is assumed.
+stalingrad | 1 clear/dry/day ~ Hot, dry summer weather is assumed. ; 2 haze/dry/day ~ Smoke over the city. ; 3 haze/dry/day ~ ; 4 fog/snow/day + The attack began in thick fog, with snow on the ground. ; 4.6 snow/snow/day + A blizzard blinded the tank crews. ; 5 snow/snow/day ~ ; 6 cloud/snow/day ~ Hard winter weather is assumed.
 kursk | 1 clear/dry/day ~ ; 4 storm/mud/day ~ Thunderstorms are described in several accounts. ; 5 cloud/wet/day ~ ; 6 clear/dry/day ~
 normandy | 1 cloud/wet + Clouds and wind scattered the parachutists. ; 2 cloud/wet + Clouds hid the beaches from the bombers. ; 4 cloud/wet ~
 leyte-gulf | 1 clear/dry/dawn ~ The submarines attacked at dawn. The hour is recorded, the weather is assumed. ; 1.4 clear/dry/day ~ ; 3 clear/dry/night ~ The strait was fought over at night. The hour is recorded, the weather is assumed. ; 4 cloud/dry/night ~ Kurita came through in the dark. The clouds are assumed. ; 5 cloud/dry/dawn ~ ; 5.3 rain/dry/day + Low cloud and rain squalls hid the American carriers for a while. ; 6 clear/dry/day ~
@@ -119,8 +119,8 @@ marathon | 1 clear/dry ~ No source used here describes the weather. A clear sky 
 plataea | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season. ; 3 =night The Greeks moved back by night. ; 3.7 =dawn ; 4 =clock
 leuctra | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 chaeronea | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
-issus | 1 cloud/dry ~ No source used here describes the weather. Clouds and dry ground are assumed for the season.
-gaugamela | 1 haze/dry ~ No source used here describes the weather. Haze and dry ground are assumed for the season.
+issus | 1 cloud/mud + The ground at the river was wet and muddy. ; 6.5 =dusk
+gaugamela | 1 haze/dry ~ Haze and dry ground are assumed for the season. ; 4 dust/dry + The dust of the charge is described.
 changping | 1 clear/dry/day ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 metaurus | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 zama | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
@@ -146,7 +146,7 @@ hansan | 1 clear/dry ~ No source used here describes the weather. A clear sky an
 myeongnyang | 1 cloud/dry ~ No source used here describes the weather. Clouds and dry ground are assumed for the season.
 rocroi | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 ramillies | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
-bunker-hill | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
+bunker-hill | 1 clear/dry + The day was clear, still and hot.
 ayacucho | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 adwa | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for the season.
 kalka | 1 clear/dry ~ No source used here describes the weather. A clear sky and dry ground are assumed for late May.

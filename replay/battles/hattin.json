@@ -227,7 +227,7 @@
    "end": "14:00",
    "play": 22,
    "title": "4 July: smoke",
-   "text": "Saladin's men set fire to the dry grass. Smoke blows into the eyes of thirsty men. Raymond of Tripoli charges, the enemy line opens and lets him out, and he rides away.",
+   "text": "Saladin's men set fire to the dry grass. From about nine in the morning smoke blows into the eyes of thirsty men. Raymond of Tripoli charges, the enemy line opens and lets him out, and he rides away.",
    "sure": [
     [
      "attested",
@@ -1252,7 +1252,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "knight-1187",
      1.0
     ]
    ],
@@ -1447,7 +1447,11 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
+     "crusader-foot",
+     1.0
+    ],
+    [
+     "crusader-crossbow",
      1.0
     ]
    ],
@@ -1651,7 +1655,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "knight-1187",
      1.0
     ]
    ],
@@ -2071,8 +2075,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
-     1.0
+     "templar",
+     0.4
+    ],
+    [
+     "hospitaller",
+     0.4
+    ],
+    [
+     "knight-1187",
+     0.2
     ]
    ],
    "fight": [

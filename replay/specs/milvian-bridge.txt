@@ -33,5 +33,5 @@ unit m_1 b foot 9000 late-roman -250,1500,180,560,70 Infantry of Maxentius, righ
 . | -330,130,180,620,70 | . | !-260,300 *0.9231 | !~0,560,0,300,150 *0.7564 | ~60,1100,0 *0.7115
 unit m_2 b foot 9000 late-roman 350,1500,180,560,70 Infantry of Maxentius, left :: They had beaten off two earlier attacks on Rome.
 . | 330,130,180,620,70 | . | !270,290 *0.9231 | !~150,560,0,300,150 *0.7564 | ~150,1150,0 *0.7115
-unit m_p b foot 2000 legionary 50,1450,180,260,50 Praetorian Guard :: Constantine closed the Guard down for good after the battle.
+unit m_p b foot 2000 late-roman 50,1450,180,260,50 Praetorian Guard :: Constantine closed the Guard down for good after the battle.
 . | 0,250,180 | . | !0,330 *0.8397 | !. *0.4551 | *0.3782

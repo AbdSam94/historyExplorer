@@ -11,6 +11,7 @@ A world map of history you can watch. Pick a century, a war or a campaign, press
 - **3D replays** of 201 battles, on real terrain, with a timeline, a flat 2D plan, weather and light, a caption for each phase, battle sounds, and spoken narration.
 - **Borders over time**: 40 maps of who ruled where, from 1500 BC to 1994.
 - **Events**: 277 moments beside the battles, such as Everest, Columbus and the typewriter, in layers you can switch on and off.
+- **Search** over all of it, in three languages, with other names and small spelling mistakes.
 - **Campaigns**: 11 routes to follow stop by stop, such as those of Hannibal, Alexander, Saladin and Napoleon.
 - **Languages**: English, Arabic and Turkish. The narration is in English only.
 
@@ -43,7 +44,7 @@ Plain JavaScript, HTML and CSS, with no framework and no build step. The 3D repl
 | Where | What |
 |---|---|
 | `index.html`, `app.js`, `map.js` | The world map, search, centuries and wars |
-| `borders.js`, `campaigns.js`, `events.js` | Borders, campaigns and event layers on that map |
+| `borders.js`, `campaigns.js`, `events.js`, `search.js` | Borders, campaigns, event layers and search |
 | `data/` | Battles, wars, events, campaigns and reading lists |
 | `lang/`, `replay/lang/` | Arabic and Turkish. [`lang/README.md`](lang/README.md) explains how to add or correct texts |
 | `map/`, `borders/` | Relief images and border maps |

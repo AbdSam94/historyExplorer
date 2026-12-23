@@ -772,13 +772,17 @@
    "label": "Riders of the right wing",
    "men": 5000,
    "led": "Abd al-Malik I, Ahmad al-Mansur",
-   "about": "",
+   "about": "Some shot from the saddle with an arquebus, others fought with spear and sword.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "saracen-rider",
-     1.0
+     "moroccan-rider",
+     0.67
+    ],
+    [
+     "moroccan-gun-rider",
+     0.33
     ]
    ],
    "fight": [
@@ -1007,13 +1011,17 @@
    "label": "Riders of the left wing",
    "men": 5000,
    "led": "Abd al-Malik I, Ahmad al-Mansur",
-   "about": "",
+   "about": "Some shot from the saddle with an arquebus, others fought with spear and sword.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "saracen-rider",
-     1.0
+     "moroccan-rider",
+     0.67
+    ],
+    [
+     "moroccan-gun-rider",
+     0.33
     ]
    ],
    "fight": [
@@ -3329,6 +3337,11 @@
    "disputed",
    "Losses",
    "Portuguese dead are given as 8,000 to 12,000, and nearly everyone else was captured. Moroccan dead are given as 1,500 to 7,000."
+  ],
+  [
+   "approximate",
+   "Guns on horseback",
+   "Riders with an arquebus are recorded. That they were about a third of each wing is an estimate."
   ],
   [
    "guess",

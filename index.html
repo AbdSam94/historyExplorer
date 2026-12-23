@@ -30,7 +30,8 @@ button{cursor:pointer}
 #find{width:100%;min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--tint)}
 #view{overflow-y:auto;flex:1;padding:6px 18px 24px;overscroll-behavior:contain}
 #count{color:var(--soft);padding:8px 0 2px}
-#view>.only+.war{border:0}
+#view>.kinds+.war{border:0}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.kinds .only{margin:0;padding:0 11px}
 .war{border-top:1px solid var(--line);padding:12px 0 8px}
 .warname{display:flex;gap:10px;justify-content:space-between;align-items:center;width:100%;min-height:40px;padding:2px 0;border:0;background:none;text-align:start}
 .warname:hover h3{text-decoration:underline}
@@ -108,11 +109,12 @@ dl{margin:0;display:grid;gap:10px}dt{font-size:14px;color:var(--soft)}dd{margin:
 .ev.turn{background:#a3246c;--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 1h3v1h15l-4 6 4 6H7v9H4z'/%3E%3C/svg%3E")}
 .ev.art{background:#2d5fa8;--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 3l12-2v15a4 3.5 0 1 1-3-3.4V7l-6 1v11a4 3.5 0 1 1-3-3.4z'/%3E%3C/svg%3E")}
 .ev.harm{background:#4a4f55;--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 0 4 14h6l-2 10L20 9h-7z'/%3E%3C/svg%3E")}
-.pin .ev{width:21px;height:21px;border-width:1.5px}
+.pin .ev{width:21px;height:21px;border-width:1.5px}.pin.tiny:not(.on):not(:hover) .ev{width:11px;height:11px}.pin.tiny:not(.on):not(:hover) .ev::before{display:none}
+.hit>.n{width:18px;height:18px;margin:4px}.hit>.n.ev{width:22px;height:22px;margin:2px}
 #layers{display:flex;flex-wrap:wrap;gap:6px}#layers[hidden]{display:none}
 #layers button{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 11px 0 8px;border:1px solid var(--line);border-radius:20px;background:none;color:var(--soft);font-size:15px;white-space:nowrap;flex:none}
-#layers button:hover{border-color:currentColor}#layers button[aria-pressed=true]{background:var(--tint);color:var(--ink);border-color:var(--soft)}
-#layers .n{width:20px;height:20px}#layers button[aria-pressed=false] .n{opacity:.35}#layers button[aria-pressed=false]{text-decoration:line-through}
+#layers button:hover{border-color:currentColor}#layers button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}#layers button[data-layer=all]{padding-inline:12px}
+#layers .n{width:20px;height:20px}#layers.some button[aria-pressed=false] .n{opacity:.4}
 .warname h3 .n{display:inline-grid;vertical-align:-6px;margin-inline-end:8px}.warname.still:hover h3{text-decoration:none}
 .kind{display:flex;align-items:center;gap:8px;color:var(--soft);font-weight:700;margin-bottom:6px}.kind .n{width:24px;height:24px}
 .land{position:absolute;left:0;top:0;translate:-50% -50%;font:400 15px Marcellus,Georgia,serif;color:#14272ecc;text-shadow:0 0 4px #fff,0 0 4px #fff;white-space:nowrap;pointer-events:none}
@@ -139,15 +141,15 @@ body{display:flex;flex-direction:column}
 .lang{position:relative;width:44px;height:44px;border-radius:8px;background:var(--bg);box-shadow:0 2px 8px #0a171c40;display:grid;place-items:center;font-size:15px;font-weight:700}.lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font:16px system-ui,sans-serif;cursor:pointer}.lang:focus-within{outline:3px solid #e0a100;outline-offset:2px}
 html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Alegreya Sans",system-ui,sans-serif;font-size:16px;line-height:1.6}html[lang=ar] :is(h1,h2,h3,.land,#film b){font-family:Amiri,Marcellus,Georgia,serif;line-height:1.35}html[lang=ar] :is(.row,.link,.step button,.sides section){line-height:1.45}
 </style></head><body>
-<main id="map" aria-label="World map of battles and events"><canvas></canvas><div id="names"></div><div id="pins"></div><div id="credit"><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener" style="color:inherit;pointer-events:auto">Terrain Tiles on AWS and their sources</a></div></main>
+<main id="map" tabindex="0" aria-label="World map of battles and events"><canvas></canvas><div id="names"></div><div id="pins"></div><div id="credit"><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener" style="color:inherit;pointer-events:auto">Terrain Tiles on AWS and their sources</a></div></main>
 <div id="zoom"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button><button id="all" aria-label="Fit everything shown">Fit</button><button id="hide" title="Hide or show the panels. Key: H">Hide</button><label class="lang" title="Language, Dil, اللغة" translate="no"><span data-lang-now aria-hidden="true">EN</span><select data-lang></select></label></div>
 <section id="time" aria-label="Time">
 <div id="borders" aria-label="Borders on the map" hidden></div>
 <nav id="ages" aria-label="Century"><button id="every" aria-pressed="true">All</button><button id="prev" aria-label="Previous century">‹</button><div id="bars"></div><button id="next" aria-label="Next century">›</button><button class="fold" data-fold="mapTime"></button></nav>
 <button id="nowtime"></button>
 </section>
-<aside id="panel"><div id="head"><div id="name"><h1 id="title">History explorer</h1><p id="sub"></p></div><button class="fold" data-fold="mapList"></button><input id="find" type="search" placeholder="Search battle, person, invention, place" aria-label="Search"><div id="layers" role="group" aria-label="Map layers"></div></div><div id="view"></div></aside>
+<aside id="panel"><div id="head"><div id="name"><h1 id="title">History explorer</h1><p id="sub"></p></div><button class="fold" data-fold="mapList"></button><input id="find" type="search" placeholder="Search battle, war, person, place, year" aria-label="Search"><div id="layers" role="group" aria-label="Map layers"></div></div><div id="view"></div></aside>
 <section id="film" aria-label="3D replay" hidden><header><button id="back">‹ World map</button><b id="filmname"></b></header><div id="stage"></div></section>
 <div id="load"><h2>History explorer</h2><p id="loadp">Loading the map</p></div>
-<script src="lang/lang.js" data-load="ui battles wars engagements events campaigns borders"></script><script src="map.js"></script><script src="borders.js"></script><script src="campaigns.js"></script><script src="events.js"></script><script src="app.js"></script>
+<script src="lang/lang.js" data-load="ui battles wars engagements events campaigns borders"></script><script src="map.js"></script><script src="borders.js"></script><script src="campaigns.js"></script><script src="events.js"></script><script src="search.js"></script><script src="app.js"></script>
 </body></html>

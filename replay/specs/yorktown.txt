@@ -43,15 +43,15 @@ unit f_g a gun 100 field-gun 0,-3000,0,1200,60 Siege guns :: French and American
 0,-1700 | !200,-600,0,1500,20 | !. | !. | !50,-170,0,1000,20 | .
 unit f_s a ship 6 sail 4200,500,-60,300,700 French warships :: The main fleet stayed at the mouth of the bay.
 3600,700 | . | . | . | . | .
-unit k_1 b foot 4200 redcoat -150,560,180,1100,90 British regiments :: 
+unit k_1 b foot 4200 redcoat-1700 -150,560,180,1100,90 British regiments :: 
 !. *0.98 | !. *0.95 | !. *0.93 | !. *0.9 | !*0.86 | 380,-200,180,50,1000
 unit k_2 b foot;dry 2600 prussian-1700 500,650,180,600,90 German regiments :: From Hesse and Ansbach.
 . | !. *0.97 | !. *0.95 | . | !*0.9 | 420,900,180,50,900
-unit k_9 b foot 130 prussian-1700,redcoat 625,85,180,100,60 Garrison of redoubt 9 :: 
+unit k_9 b foot 130 prussian-1700,redcoat-1700 625,85,180,100,60 Garrison of redoubt 9 :: 
 . | !. *0.95 | !*0.4 | *0.35 | . | .
-unit k_10 b foot 70 redcoat 965,205,180,90,60 Garrison of redoubt 10 :: 
+unit k_10 b foot 70 redcoat-1700 965,205,180,90,60 Garrison of redoubt 10 :: 
 . | !. *0.95 | !*0.4 | *0.35 | . | .
-unit k_g b foot 1000 redcoat -350,3400,190,400,100 Tarleton's men at Gloucester :: Across the river, watched by French and American troops.
+unit k_g b foot 1000 redcoat-1700 -350,3400,190,400,100 Tarleton's men at Gloucester :: Across the river, watched by French and American troops.
 . | . | . | . | . | .
 unit k_a b gun 65 field-gun 0,430,180,1300,20 British guns :: Most of them were knocked out in the first days.
 !. *0.9 | !*0.5 | !*0.4 | *0.3 | *0.15 | .

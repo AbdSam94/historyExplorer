@@ -20,7 +20,7 @@ phase 60 The right wing breaks :: The bishops on the right chase them too far. A
 phase 90 Hunyadi holds :: On the left the Hungarians beat back every attack. Their general, John Hunyadi, rides to where help is needed. He tells the king to wait. :: attested=The Ottoman attacks on the left that were beaten back. ; approximate=Hunyadi's advice.
 phase 60 The king's charge :: The king does not wait. With about 500 Polish knights he rides straight at the sultan. He almost reaches the tent. Then his horse goes down among the Janissaries. :: attested=The charge of about 500 knights and the king's fall.
 phase 60 An army without a king :: Without him the army falls apart. Hunyadi escapes in the dark. Nine years later Constantinople falls. :: attested=The collapse of the army. ; disputed=The king's body was never found, and some believed that he lived.
-unit o_j a foot 9000 janissary,janissary-bow 0,-900,0,700,150 Janissaries, Murad II :: Behind a ditch and two fences.
+unit o_j a foot 9000 janissary-bow:.9,janissary:.1 0,-900,0,700,150 Janissaries, Murad II :: Behind a ditch and two fences.
 . | . | . | . | !0,-880 *0.9061 | 0,-700 *0.9061
 unit o_l a foot 8000 azap 0,-1200,0,1200,140 Foot soldiers from the Balkans :: Called up from the villages.
 . | . | . | 0,-1150 | !0,-1130 *0.953 | 0,-500

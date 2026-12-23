@@ -19,11 +19,11 @@ place town -1607 3881 Austerlitz :: Today Slavkov u Brna.
 flood 2500,80 3300,60 3450,400 3000,560 2450,420
 side a #1668a8
 side b #2f7d4f
-phase 90 06:30 Mist :: On 2 December 1805, one year after his coronation, Napoleon waits behind a stream. He has left the Pratzen heights empty and made his right wing look weak. He wants the emperors of Russia and Austria to attack it. :: attested=The weak right and the empty heights were a plan. ; estimated=65,000 to 75,000 French, 73,000 to 89,000 allies.
+phase 60 06:30 Mist :: On 2 December 1805, one year after his coronation, Napoleon waits behind a stream. He has left the Pratzen heights empty and made his right wing look weak. He wants the emperors of Russia and Austria to attack it. :: attested=The weak right and the empty heights were a plan. ; estimated=65,000 to 75,000 French, 73,000 to 89,000 allies.
 phase 75 Telnitz and Sokolnitz :: The allies fall for it. Four long columns go down from the heights and storm the villages in the south. Davout's men, who have marched from Vienna, arrive just in time to hold them. :: attested=The attack from about eight o'clock, and Davout's forced march.
-phase 60 The heights :: At about a quarter to nine the sun breaks through. Marshal Soult sends 16,000 men up the Pratzen, into the gap. The last allied column is taken by surprise and fights hard, but loses the hill. :: attested=Soult's attack, its time and its strength.
+phase 195 The heights :: At about a quarter to nine the sun breaks through. Marshal Soult sends 16,000 men up the Pratzen, into the gap. The last allied column is taken by surprise and fights hard, but loses the hill. :: attested=Soult's attack, its time and its strength.
 phase 90 The Russian Guard :: Grand Duke Constantine leads the Russian Guard uphill and breaks a French battalion. Napoleon sends in the cavalry of his own Guard, and the Russians are driven back. :: attested=The clash of the two Guards on the heights.
-phase 75 The northern road :: In the north Lannes and Murat fight Bagration all morning. In the end he retreats in good order. The allied army is now cut in two. :: attested=The fight between Lannes, Murat and Bagration.
+phase 60 The northern road :: In the north Lannes and Murat fight Bagration all morning. In the end he retreats in good order. The allied army is now cut in two. :: attested=The fight between Lannes, Murat and Bagration.
 phase 90 The frozen ponds :: Soult turns south and falls on the back of the allied columns. Many men flee across the ice, and French guns break it. The Holy Roman Empire comes to an end eight months later. :: attested=The attack from behind and the flight over the ice. ; disputed=How many drowned. Napoleon claimed thousands, but few bodies were found.
 unit f_leg a foot 7000 french-line 2000,-1500,0,1500,90 Legrand's division :: They were alone in the south until Davout came.
 . | !2100,-1250 *0.9 | !. *0.87 | . | !. *0.84 | !2100,-650 *0.82
@@ -64,3 +64,14 @@ unit r_b b foot 13000 russian,cossack:.3 -2700,1900,180,1200,200 Bagration's men
 unit r_gun b gun 40 field-gun 0,850,190,3600,40 Allied guns :: They lost 186 guns in all.
 . | !900,-250 | !. *0.8 | !*0.6 | *0.5 | !*0.2
 doubt disputed The ponds :: Napoleon's report said that 20,000 men drowned. When the ponds were emptied, only a few bodies were found.
+led f_leg,f_hil,f_van Marshal Soult
+led f_dav Marshal Davout
+led f_ber Marshal Bernadotte
+led f_lan Marshal Lannes
+led f_mur Joachim Murat
+led f_grd,f_gca,f_gun Napoleon
+led r_b Pyotr Bagration
+led r_g Grand Duke Constantine
+led r_1 Dmitry Dokhturov, under Buxhöwden
+led r_4 Mikhail Kutuzov
+led r_l Prince Liechtenstein

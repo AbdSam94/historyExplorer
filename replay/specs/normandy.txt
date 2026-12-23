@@ -37,7 +37,7 @@ unit a_ut a foot 23000 american-1944 3500,-330,5,350,160 Utah beach :: Theodore 
 - | - | !3550,-150 *0.995 | 3650,50 | !3800,200 *0.99 | .
 unit a_om a foot 34000 american-1944 1050,-240,0,600,120 Omaha beach :: 
 - | - | !1050,-170 *0.96 | !1050,-70 *0.94 | !1000,40 *0.93 | .
-unit a_ra a foot 225 american-1944 2020,-390,0,60,30 Rangers at Pointe du Hoc :: They climbed the cliff on ropes.
+unit a_ra a foot 225 american-1944 2020,-390,0,60,30 Rangers at Pointe du Hoc :: They climbed the cliff on ropes. The guns had already been moved.
 - | - | !2015,-330 *0.8 | !2010,-250 *0.65 | !*0.45 | .
 unit a_go a foot 25000 british-1944 -1420,-330,0,500,150 Gold beach :: 
 - | - | - | !-1350,-50 *0.98 | !-1000,350 *0.96 | -900,420

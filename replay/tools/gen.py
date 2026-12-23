@@ -17,6 +17,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  duel K A-B R,F,H :: SIDE ID LOOK NAME dies|lives :: SIDE ID LOOK NAME dies|lives :: ABOUT
    two single fighters in the part A-B (0 to 1) of phase K; the first faces H, the second faces him. LOOK;light shows only a light with the name,
    LOOK;horse a rider, LOOK;from=300 where he starts his run. Take the men out of a unit nearby, so that the totals stay right
+ led ID,ID,... NAMES                     (who led these units, where the list of all leaders of the side would mislead)
  play PHASE_NUMBER SECONDS               (shortest playing time of the phase)
  side a|b COLOR
  river WIDTH R,F R,F ... NAME :: NOTE    (WIDTH in viewer metres; two or more points where it matters; it is carried on to the edges and settles into the lowest ground within 200 m)
@@ -76,6 +77,7 @@ def parse(id):
         elif k=='river':
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['river']=dict(name=m[3],note=c[1] if len(c)>1 else '',width=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()])
         elif k=='ruin':S.setdefault('ruin',[]).append([c[0],[[float(y) for y in x.split('=')] for x in c[1].split()]])
+        elif k=='led':a=v.split(None,1);S.setdefault('led',{}).update({x:a[1] for x in a[0].split(',')})
         elif k=='play':a=v.split();S.setdefault('play',{})[int(a[0])-1]=float(a[1])
         elif k=='duel':
             a=c[0].split();q=[]
@@ -148,7 +150,7 @@ def build(id,ground=True):
                 out[-1]=[out[-1][0]]+q[1:]
             else:out.append(q)
         for q in range(1,len(out)):out[q][8]=min(out[q][8],out[q-1][8])
-        e=dict(id=u['id'],side=u['side'],kind=u['kind'],label=u['label'],men=u['men'],led=F[u['side']]['led'],about=u['about'],sure='approximate',source='Unit sizes split a modern total; positions are a reconstruction.',look=u['look'],fight=fight,track=[[hm(q[0])]+q[1:] for q in out])
+        e=dict(id=u['id'],side=u['side'],kind=u['kind'],label=u['label'],men=u['men'],led=S.get('led',{}).get(u['id'],F[u['side']]['led']),about=u['about'],sure='approximate',source='Unit sizes split a modern total; positions are a reconstruction.',look=u['look'],fight=fight,track=[[hm(q[0])]+q[1:] for q in out])
         if u['kind']=='plane':e['altitude']=130
         if u.get('hauled'):e['hauled']=True
         if u.get('bombs'):e['sortie']={'radius':u['bombs'],'bombs':True}
@@ -346,6 +348,12 @@ def inside(E,N_,poly,b):
     for (x1,y1),(x2,y2) in zip(P,P[1:]+P[:1]):
         if y1!=y2:M^=((y1>N_)!=(y2>N_))&(E<(x2-x1)*(N_-y1)/(y2-y1)+x1)
     return M
+def edge(E,N_,poly,b):
+    # distance of every grid point from the outline
+    c,s=math.cos(b),math.sin(b);P=[(r*c+f_*s,-r*s+f_*c) for r,f_ in poly];d=np.full(E.shape,1e9)
+    for (x1,y1),(x2,y2) in zip(P,P[1:]+P[:1]):
+        vx,vy=x2-x1,y2-y1;t=np.clip(((E-x1)*vx+(N_-y1)*vy)/(vx*vx+vy*vy or 1),0,1);d=np.minimum(d,np.hypot(E-x1-vx*t,N_-y1-vy*t))
+    return d
 def ponds(H,least=160):
     # small low spots are not sea: lift every patch of water below `least` cells
     w=H<=0;seen=np.zeros(w.shape,bool);n=w.shape[0]
@@ -399,7 +407,9 @@ def ter(out,lat,lon,N,S,K,z,lake,spec):
         b_=math.radians(spec.get('bearing',0));E,O=np.meshgrid(g*S,-g*S);d=np.hypot(E-(r*math.cos(b_)+f_*math.sin(b_)),O-(-r*math.sin(b_)+f_*math.cos(b_)));H=np.where(d<R,np.median(H[(d>=R)&(d<R+90)]),H)
     if spec['flood'] or spec['island']:
         E,O=np.meshgrid(g*S,-g*S);b_=math.radians(spec.get('bearing',0))
-        for p in spec['flood']:H=np.where(inside(E,O,p,b_),0,np.maximum(H,.0))
+        for p in spec['flood']:
+            # the shore slopes gently for 100 m on both sides of the outline; a sharp step would follow the 50 m grid like a staircase
+            M=inside(E,O,p,b_);d=edge(E,O,p,b_);H=np.where(M,-np.minimum(d*.03,3),np.where(d<100,np.minimum(np.maximum(H,0),.2+d*.06),np.maximum(H,0)))
         for p in spec['island']:M=inside(E,O,p,b_);H=np.where(M,np.maximum(H,2.2),H)
     H=np.minimum(H,3200);q=np.round(H*10).astype('<i2')
     json.dump({"about":"Heights in decimetres above the base, divided by the square root of the scale, little-endian int16, base64. Rows run north to south, columns west to east.","origin":[lat,lon],"base":round(base,1),"scale":K,"size":N,"spacing":S,"heights":base64.b64encode(q.tobytes()).decode()},open(out,'w'),indent=0)

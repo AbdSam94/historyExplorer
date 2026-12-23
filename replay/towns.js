@@ -51,6 +51,13 @@ const LAND = {                           // the building that everyone recognise
   works: () => { const k = kit().box(60, 18, 34, 0, -4, 0, '#a89a8a'); for (let i = 0; i < 4; i++) k.roof(34, 7, 15, 0, 0, 0, '#6d7072'); return kit().box(62, 20, 34, 0, -4, 0, '#a5806a').roof(63, 8, 18, 0, 16, 8.5, '#6d7072', 0, '#a5806a').roof(63, 8, 18, 0, 16, -8.5, '#6d7072', 0, '#a5806a').tube(3, 2.2, 42, 24, 0, -21, '#96654f').tube(3, 2.2, 42, 12, 0, -21, '#96654f').done(); }
 };
 function gabledChurch(wall, roof) { const k = kit().box(40, 24, 18, 4, -6, 0, wall); for (let i = 0; i < 4; i++) for (const s of [-1, 1]) k.box(2.4, 8, 0.6, -8 + i * 8, 6, s * 9, DARK); return k.roof(41, 13, 21, 4, 17.4, 0, roof, 0, wall).box(13, 42, 13, -21, -6, 0, wall).box(0.6, 8, 5, -27.6, 0, 0, DARK).tube(9, 0.2, 22, -21, 36, 0, roof, 4).done(); }
+// what is left of a house: broken walls of different height, burnt inside, with rubble round them
+const ruined = (v, tall) => {
+  const k = kit(), h = tall ? 24 : 9, wall = ['#a89a86', '#94877a', '#b3a48c'][v], burnt = '#3a332e', r = i => Math.abs(Math.sin((i + v * 7.3) * 12.9898) * 43758.5453) % 1;
+  for (let i = 0; i < 6; i++) { k.box(4.6, h * (0.2 + 0.8 * r(i)), 1.4, -11.5 + i * 4.6, 0, -9, i % 3 === 1 ? burnt : wall).box(4.6, h * (0.12 + 0.55 * r(i + 9)), 1.4, -11.5 + i * 4.6, 0, 9, i % 3 === 2 ? burnt : wall); }
+  for (let i = 0; i < 4; i++) k.box(1.4, h * (0.25 + 0.75 * r(i + 20)), 4.4, -13, 0, -6.6 + i * 4.4, wall).box(1.4, h * (0.1 + 0.5 * r(i + 30)), 4.4, 13, 0, -6.6 + i * 4.4, i % 2 ? burnt : wall);
+  k.box(25, 0.8, 17, 0, 0, 0, burnt); for (let i = 0; i < 16; i++) k.box(1.5 + 3 * r(i + 40), 0.8 + 2.4 * r(i + 60), 1.5 + 3 * r(i + 80), (r(i + 100) - 0.5) * 34, 0, (r(i + 120) - 0.5) * 27, i % 3 ? wall : '#6f665b'); return k.done();
+};
 const STYLES = {                         // two or three houses, the landmark, the roof colour on the plan
   europe: { homes: () => [gabled('#e6dcc6', '#7c4334'), gabled('#d9ccb0', '#8a6f45', 32, 10, 18, 14), gabled('#efe7d6', '#8a5140', 24, 17, 18, 11, 2)], mark: 'church', roof: '#9a4f38' },
   thatch: { homes: () => [gabled('#c9b48c', '#9c8350', 30, 8, 18, 14), gabled('#bfa67a', '#8f774a', 24, 8, 16, 13)], mark: 'hall', roof: '#8f774a' },
@@ -102,7 +109,7 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
   const RW = B.river?.width || 0, river = T.river || [], bank = RW * 0.85 + 20, made = {};
   const toRiver = (x, z) => { let d = 1e9; for (let q = 1; q < river.length; q++) { const [ax, az] = river[q - 1], [bx, bz] = river[q], dx = bx - ax, dz = bz - az, k = clamp(((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz || 1), 0, 1); d = Math.min(d, Math.hypot(x - ax - k * dx, z - az - k * dz)); } return d; };
   const dry = (x, z, r = 18) => Math.abs(x) < T.half - 20 && Math.abs(z) < T.half - 20 && [[0, 0], [r, r], [r, -r], [-r, r], [-r, -r]].every(([a, b]) => T.at(x + a, z + b) > T.water + 0.4) && (!RW || toRiver(x, z) > (r ? bank : RW * 0.72));
-  const add = (key, make, x, z, angle, size, tone) => (made[key] ||= { make, at: [] }).at.push([x, z, angle, size, tone]);
+  const add = (key, make, x, z, angle, size, tone) => { const l = (made[key] ||= { make, at: [] }).at, e = [x, z, angle, size, tone]; l.push(e); e.home = () => ({ mesh: made[key].mesh, i: l.indexOf(e) }); return e; };
   B.places.forEach((p, n) => {
     if (p.kind !== 'town' && p.kind !== 'city') return;
     const name = styleOf(B, p), S = STYLES[name], usual = markOf(B, name), city = p.kind === 'city', seed = n * 31 + String(p.name).length * 7, [x0, z0] = T.world(p.r, p.f), sq = T.world(0, 1), big = p.size || (city ? 840 : 230), few = p.count;
@@ -119,9 +126,13 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
     const kind = p.landmark === undefined ? (few ? null : usual === 'mosque' || usual === 'church' || hash(seed + 2) < 0.6 || city ? usual : null) : LAND[p.landmark] ? p.landmark : null, marks = [];
     if (kind) for (let i = 0; i < (city ? 3 : 1); i++) { const goal = i ? [at[0] + Math.cos(i * 2.4 + seed) * A * 0.5, at[1] + Math.sin(i * 2.4 + seed) * C * 0.5] : at, near = [...best].filter(q => dry(q[0], q[1], 30)).sort((a, b) => Math.hypot(a[0] - goal[0], a[1] - goal[1]) - Math.hypot(b[0] - goal[0], b[1] - goal[1]))[0]; if (!near || marks.some(m => Math.hypot(m[0] - near[0], m[1] - near[1]) < 120)) continue; marks.push(near); best = best.filter(q => Math.hypot(q[0] - near[0], q[1] - near[1]) > (kind === 'pyramid' ? 52 : 40)); }
     const homes = S.homes.length;
-    best.forEach(([x, z, a], i) => { const v = (hash(i * 3.3 + seed) * homes) | 0; add(`${name}${v}`, () => (S.made ||= S.homes())[v], x, z, a, 0.88 + 0.26 * hash(i * 5.1 + seed), 0.84 + 0.3 * hash(i * 7.7 + seed)); });
-    marks.forEach(([x, z, a]) => add(kind, LAND[kind], x, z, a, p.landmark || city ? 1.25 : 1, 1));
-    p.homes = [...best.map(q => [q[0], q[1], 28, 19, q[2]]), ...marks.map(q => [q[0], q[1], 44, 22, q[2], true])]; p.roof = S.roof; p.stand = at;
+    const built = []; best.forEach(([x, z, a], i) => { const v = (hash(i * 3.3 + seed) * homes) | 0; built.push(add(`${name}${v}`, () => (S.made ||= S.homes())[v], x, z, a, 0.88 + 0.26 * hash(i * 5.1 + seed), 0.84 + 0.3 * hash(i * 7.7 + seed))); });
+    marks.forEach(([x, z, a]) => built.push(add(kind, LAND[kind], x, z, a, p.landmark || city ? 1.25 : 1, 1)));
+    if (p.ruin) { // every house has its turn: by chance, the middle rather sooner, the landmark late
+      const tall = name === 'modern', turn = built.map((e, i) => [i >= best.length ? 0.8 : hash(i * 9.1 + seed) * 0.75 + 0.25 * Math.hypot(e[0] - at[0], e[1] - at[1]) / (A || 1), e]).sort((a, b) => a[0] - b[0]);
+      p.built = turn.map(([, e], i) => ({ at: (i + 1) / turn.length, x: e[0], z: e[1], e, k: 0 })); p.rubble = p.built.map((h, i) => { h.r = add(`ruin${tall}${i % 3}`, () => ruined(i % 3, tall), h.x, h.z, h.e[2], h.e[3], 0.8 + 0.3 * hash(i * 1.3 + seed)); return h.r; });
+    }
+    p.homes = [...best.map(q => [q[0], q[1], 28, 19, q[2]]), ...marks.map(q => [q[0], q[1], 44, 22, q[2], true])]; p.roof = S.roof; p.stand = at; if (p.ruin) for (const h of p.built) h.home = built.indexOf(h.e);
   });
   // a camp: rows of tents with two streets and the commander's tent in the middle, a ring of wagons, or circles of tipis open to the east
   for (const p of B.places) if (p.kind === 'camp') {
@@ -146,21 +157,25 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
       const k = kit(), boats = Math.max(3, Math.round(len / 13)), rnd = i => Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1; k.box(len, 0.9, 9, 0, 1.6, 0, '#a98c62'); for (const s of [-1, 1]) k.box(len, 0.7, 0.7, 0, 2.6, s * 4.4, '#6f5638');
       for (let i = 0; i < Math.round(len / 3); i++) k.box(0.35, 0.25, 9, (i + 0.5) * 3 - len / 2, 2.2, 0, rnd(i) < 0.5 ? '#8a6c48' : '#7b603f'); for (let i = 0; i < boats; i++) { const u = ((i + 0.5) / boats - 0.5) * len; k.box(4.6, 2.6, 17, u, -0.6, 0, '#5d4630').box(3, 2, 4, u, -0.1, 10, '#6b5238').box(3, 2, 4, u, -0.1, -10, '#6b5238'); }
       p.things = [place(paintIt(k), groundY(x, z) + 0.4)]; p.deck = [x, z, len, 12, a]; p.stand = [x, z]; p.boats = boats; if (!p.until) continue;
-      const w = kit(); for (const s of [-1, 1]) w.box(len * 0.16, 0.9, 9, s * len * 0.42, 1.2, 0, '#a98c62').box(4.6, 2.6, 17, s * len * 0.38, -0.8, 0, '#5d4630'); p.ruin = place(paintIt(w), groundY(x, z) + 0.4); continue;
+      const w = kit(); for (const s of [-1, 1]) w.box(len * 0.16, 0.9, 9, s * len * 0.42, 1.2, 0, '#a98c62').box(4.6, 2.6, 17, s * len * 0.38, -0.8, 0, '#5d4630'); p.stumps = place(paintIt(w), groundY(x, z) + 0.4); continue;
     }
     const stone = p.style !== 'wood', k = kit(), color = stone ? '#b9ab90' : '#8a6c48', arches = Math.max(2, Math.round(len / 34)); k.box(len, 3, 22, 0, -0.6, 0, color).box(len, 5, 1.6, 0, 1, 10.4, color).box(len, 5, 1.6, 0, 1, -10.4, color); for (let i = 1; i < arches; i++) k.box(stone ? 7 : 2.5, 26, 20, (i / arches - 0.5) * len, -26, 0, stone ? '#a3967c' : '#6f5638');
     p.things = [place(paintIt(k), top + 0.5)];
     if (p.until) { // what is left when it has come down: both ends, and the piers broken off above the water
       const w = kit(), pier = stone ? '#a3967c' : '#6f5638'; for (const s of [-1, 1]) w.box(len * 0.17, 3, 22, s * len * 0.415, -0.6, 0, color).box(len * 0.15, 5, 1.6, s * len * 0.425, 1, 10.4, color).box(len * 0.12, 5, 1.6, s * len * 0.44, 1, -10.4, color).box(len * 0.05, 2.4, 13, s * len * 0.31, -1.4, 3, color);
       for (let i = 1; i < arches; i++) { const drop = 6 + 7 * ((i * 0.618) % 1); w.box(stone ? 7 : 2.5, 26 - drop, 18, (i / arches - 0.5) * len, -26, 0, pier); }
-      p.ruin = place(paintIt(w), top + 0.5);
+      p.stumps = place(paintIt(w), top + 0.5);
     }
     p.deck = [x, z, len, 22, a]; p.stand = [x, z];
   }
   const o = new THREE.Object3D(), c = new THREE.Color(), paint = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide });
-  for (const { make, at } of Object.values(made)) {
+  for (const [key, { make, at }] of Object.entries(made)) {
     const m = new THREE.InstancedMesh(make(), paint, at.length); m.castShadow = m.receiveShadow = true; m.frustumCulled = false;
-    at.forEach(([x, z, a, size, tone], i) => { o.position.set(x, groundY(x, z), z); o.rotation.set(0, a, 0); o.scale.setScalar(size); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.setScalar(tone)); }); scene.add(m);
+    at.forEach(([x, z, a, size, tone], i) => { o.position.set(x, groundY(x, z), z); o.rotation.set(0, a, 0); o.scale.setScalar(size); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.setScalar(tone)); }); scene.add(m); made[key].mesh = m;
+  }
+  for (const p of B.places) for (const h of p.built || []) { // the house sinks into itself, and what is left of its walls stays
+    const whole = h.e.home(), rest = h.r.home(), lay = ({ mesh, i }, [x, z, a, size], y) => { o.position.set(x, groundY(x, z), z); o.rotation.set(0, a, 0); o.scale.set(size * (y > 0.01 ? 1 : 0), size * y, size * (y > 0.01 ? 1 : 0)); o.updateMatrix(); mesh.setMatrixAt(i, o.matrix); mesh.instanceMatrix.needsUpdate = true; };
+    h.set = k => { lay(whole, h.e, 1 - k); lay(rest, h.r, Math.min(1, k * 1.4)); }; h.set(0);
   }
   return { dry };
 };

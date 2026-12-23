@@ -31,3 +31,6 @@ unit p_ce b ship 220 trireme 1500,2700,200,400,320 Cilicians, Cypriots and other
 . | 60,350,180,360,420 | !60,-60 *0.9863 | !50,350,180,360,420 *0.9176 | !~250,1100 *0.8169 | ~1700,2700 *0.794
 unit p_io b ship 180 trireme 2150,3000,200,400,300 Ionians and Carians :: Greeks from Asia who had to serve the king, on the left.
 . | 420,300,180,300,360 | !410,-60 *0.9908 | !400,330 *0.9451 | !~600,1000 *0.8627 | ~2300,3000 *0.8261
+doubt disputed The date :: One source gives 29 September 480 BC. The day is not certain.
+doubt disputed The message of Themistocles :: The story of the trick may or may not be true.
+doubt disputed The Egyptian ships :: An Egyptian squadron may have tried to close the western way out, where the Corinthians stood.

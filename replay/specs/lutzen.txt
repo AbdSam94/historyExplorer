@@ -21,7 +21,7 @@ phase 90 The windmills :: Bernard of Weimar takes over and tells the men that th
 phase 60 Dark :: Wallenstein leaves in the night without his guns. Both armies have lost about a third of their men. :: attested=The retreat and the lost guns. ; disputed=Who really won.
 unit s_kr a horse 3200 cuirassier-1600 1100,-900,0,700,90 The king's cavalry :: Swedish and Finnish riders on the right wing.
 1100,-450 | !1100,150 *0.95 | !1050,-50 *0.86 | !500,60,-30 *0.76 | !900,-100,0 *0.72 | 900,-50
-unit s_i1 a foot 6300 swede-1700,musketeer-1600 100,-850,0,1000,80 Swedish infantry, first line :: The Yellow and the Blue brigade lost most of their men.
+unit s_i1 a foot 6300 swede-1630:.6,swede-pike-1630:.4 100,-850,0,1000,80 Swedish infantry, first line :: The Yellow and the Blue brigade lost most of their men.
 100,-420 | !100,90 *0.93 | !100,-20 *0.8 | !. *0.66 | !50,60 *0.58 | 50,0 *0.56
 unit s_i2 a foot 5500 musketeer-1600,pikeman-tercio 100,-1250,0,950,80 Second line :: Knyphausen's reserve kept its order when others lost theirs.
 100,-900 | 100,-500 | 100,-330 | !50,-180 *0.96 | !-100,130 *0.8 | . *0.78
@@ -29,7 +29,7 @@ unit s_kl a horse 3600 cuirassier-1600 -900,-900,0,700,90 Bernard's cavalry :: T
 -900,-450 | !-850,-100 *0.96 | !. *0.9 | !-850,-60 *0.85 | !-780,250 *0.76 | . *0.75
 unit s_g a gun 40 cannon 0,-600,0,1500,20 Swedish guns :: 
 0,-330 | !. | !. | !. | !-300,-50 | .
-unit w_l b horse 3500 cuirassier-1600,hussar 1150,350,180,800,90 Imperial cavalry, left :: Under Holk, with Croat light horse at the end of the line.
+unit w_l b horse 3500 cuirassier-1600,croat-rider 1150,350,180,800,90 Imperial cavalry, left :: Under Holk, with Croat light horse at the end of the line.
 . | !1100,480 *0.92 | !~1100,900 *0.86 | !700,400,190 *0.8 | . *0.76 | 700,1700,0
 unit w_p b horse 2300 cuirassier-1600 1500,3600,180,400,90 Pappenheim's cavalry :: They had ridden about 35 km through the night.
 1500,2800 | 1400,1300 | !1100,200 *0.9 | !700,250,210 *0.8 | . *0.78 | 800,1900,0

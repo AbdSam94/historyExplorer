@@ -17,13 +17,13 @@ phase 90 Like a wall of ice :: Again and again the horsemen come back. Some brea
 phase 60 Trouble in the camp :: Word spreads that Franks are robbing the camp. Part of the cavalry turns back to save its loot. :: disputed=This is told by later Arab writers.
 phase 60 The governor falls :: Abd al-Rahman tries to stop his men and is killed. Darkness ends the fighting. :: attested=The death of Abd al-Rahman and the end at nightfall.
 phase 120 Empty tents :: At dawn the Franks form up again, but nobody comes. The tents are standing and the army has gone. :: attested=The empty camp in the morning. ; disputed=Whether this battle saved Christian Europe, as older books say, or ended a large raid.
-unit f_c a foot 9000 housecarl 0,-420,0,620,110 Austrasian Franks :: Charles's own veterans, who had fought with him for years.
+unit f_c a foot 9000 frankish-foot:.5,frankish-sword:.3,housecarl:.2 0,-420,0,620,110 Austrasian Franks :: Charles's own veterans, who had fought with him for years.
 . | !. *0.9835 | !. *0.9615 | !. *0.9505 | !0,-360 *0.9394 | 0,-100
 unit f_l a foot 4500 fyrd 480,-440,0,340,100 Burgundians and Neustrians :: From the west and south of the Frankish lands.
 . | !. *0.9835 | !. *0.9615 | !. *0.9505 | !470,-380 *0.9394 | 450,-120
 unit f_r a foot 4500 viking -480,-440,0,340,100 Men from beyond the Rhine :: Alemanni, Bavarians, Thuringians and Frisians.
 . | !. *0.9835 | !. *0.9615 | !. *0.9505 | !-470,-380 *0.9394 | -450,-120
-unit f_o a horse 2000 norman-knight 1300,-650,0,300,80 Odo of Aquitaine :: Beaten at Bordeaux, he had asked his old rival Charles for help.
+unit f_o a horse 2000 aquitaine-rider 1300,-650,0,300,80 Odo of Aquitaine :: Beaten at Bordeaux, he had asked his old rival Charles for help.
 . | . | 1400,300,10 | !500,1750,-40 @0.1-1 *0.945 | 1200,900,-20 | 700,900,0
 unit u_1 b horse 6000 saracen-rider -520,900,180,620,100 Berber cavalry :: Light horsemen from North Africa.
 -480,250 | !-420,-270 *0.9357 | !-420,-250 @0.4-1 *0.8714 | !-420,-150 *0.8393 | ~-350,900,0 *0.7643 | ~-300,3600 *0.7214

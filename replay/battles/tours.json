@@ -303,8 +303,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "frankish-foot",
+     0.5
+    ],
+    [
+     "frankish-sword",
+     0.3
+    ],
+    [
      "housecarl",
-     1.0
+     0.2
     ]
    ],
    "fight": [
@@ -822,7 +830,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "norman-knight",
+     "aquitaine-rider",
      1.0
     ]
    ],

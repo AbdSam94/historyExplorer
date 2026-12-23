@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `plan.js` (the 2D plan), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`: the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`: the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -43,14 +43,22 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 ## Outfits
 `outfits.json` holds the shared troop types; `outfits: {...}` in a battle file adds or replaces some. Example: `"norman-knight": {"mount": true, "tunic": "#7a5a3a", "armour": "mail", "coif": true, "helmet": "cone", "weapon": "lance", "shield": "kite", "shieldColor": "#b8392e"}`. `like: "redcoat"` starts from another outfit in the same list. Colours are hex strings.
 - `mount` true puts him on a horse: `coat`, `mane`, `cloth`, `bareback`, `pony`.
-- Clothes: `tunic`, `hem`, `chest`, `sleeve`, `trousers`, `cloak`, `sash`, `belts` (crossed), `pack`, `roll`, `shoes`, `skin`, `hair`, `long`, `beard`, `moustache`, `band`.
+- Clothes: `tunic`, `hem`, `chest`, `sleeve`, `trousers`, `cloak`, `sash`, `belts` (crossed), `pack`, `roll`, `shoes`, `greatcoat` (a long winter coat of that colour, with `collar`), `skin`, `hair`, `long`, `beard`, `moustache`, `band`.
 - `armour`: mail, plate, cuirass, scale, linen or none; `metal`, `steel` and `skirt` recolour it. Also `coif`, `greaves`.
-- `helmet`: helmet (Roman), cone, crested, phrygian, kettle, great, morion, spiked, turban, tall, hood, cap, wolf, straw, shako, bearskin, busby, tricorne, bicorne, crestedDragoon, kepi, slouch, spike, steel, brodie, coal, or bare. `cap` colours cloth hats, `metal` metal ones, `plume` the plume.
+- `helmet`: helmet (Roman), cone, crested, phrygian, kettle, great, morion, spiked, turban, tall, hood, cap, wolf, straw, shako, bearskin, busby, tricorne, bicorne, crestedDragoon, kepi, slouch, flatcap (1914 cloth cap), pith (sun helmet), ushanka (`cap`, `fur`), bascinet (visored, 1350 to 1450), spike, steel, brodie, coal, or bare. `cap` colours cloth hats, `metal` metal ones, `plume` the plume.
 - `weapon`: spear, lance, pike, pilum, javelin, sword, sabre, short, axe, halberd, bow, crossbow, sling, musket, rifle, smg. `bayonet: false` leaves it off.
 - `shield`: round, big, oval, tall, kite, heater or none, with `shieldColor` and `shieldRim`.
 - `fight` (thrust, slash, throw, sling, shoot) is worked out from the weapon if left out. Muskets and rifles give off smoke when the unit fights.
 
 ## Machines
+Named types (machines.js) come first; the plain names below them are for units without a known type.
+- tank: t-34, t-34-85, t-34-white, kv-1, panzer-iii, panzer-iv (both also -sand), panzer-iv-late, tiger, tiger-grey, sherman, sherman-sand, sherman-late, super-sherman, chaffee, chaffee-nationalist, pershing, patton, patton-sand, crusader, m13-40, chi-ha, t-54, t-55, t-62, centurion, mark-i
+- plane: stuka, bf-109, he-111, ju-88, ju-52, spitfire, hurricane, hurricane-sand, kittyhawk, p-40, boston, lancaster, flying-fortress, thunderbolt, mustang, mustang-china, dauntless, devastator, hellcat, corsair, zero, val, kate, il-2, yak-1, i-16, i-15, bearcat, invader, dakota, skyraider, phantom, phantom-israel, skyhawk, mirage, mig-17, mig-21, su-7, huey
+- gun: field-cannon (1700 to 1815), napoleon, parrott, rifled-gun, gatling, maxim-1898, siege-mortar, gun-1900, gun-75, gun-77, howitzer-heavy, howitzer-11-inch, maxim, vickers, mortar, zis-3, pak-40, flak-88, 25-pounder, howitzer-105, gun-122, katyusha. `field-cannon@#9c3b2e@tricorne` gives the men a coat colour and, if wanted, a `helmet` from the list above.
+- ship: panokseon, turtle-ship, atakebune, sekibune, galleass
+- `sortie: {radius, bombs, r, f}` on an aircraft unit: it circles in waves during its `fight` times and drops bombs. Without `r` and `f` the circle lies round the unit's own place.
+
+Plain names:
 Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the viewer draws at most a few dozen and `each` overrides that. `size` scales a unit.
 - gun: field-gun, siege-gun, bombard, machine-gun, cannon, howitzer, catapult, trebuchet, siege-tower
 - chariot: chariot, scythed-chariot
@@ -71,6 +79,15 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
   - `from` and `until` (clock times) on a bridge, wall, trench, fort, chain or log road: it is only there between them. A bridge leaves its stumps. `"pontoon": true` makes a bridge of boats. Towns, houses and tents do not come and go.
 - Ground beyond the measured square (1.5 to 4.5 km) is invented: the hills are mirrored and run out into a plain, rivers flow on, narrow arms of the sea end in a cove. Keep land units inside the square all the same.
 - Single fighters: a unit with `"men": 1` and `"duel": "<id of the opponent>"` is drawn three times as large, always with its name, and as a ring in 2D. Give it `from` and `until`, `"fight": [[from, until, "all"]]`, and put the pair about 2.8 times `figure.height` apart (28 m at 10). While such units are out, the 2D view looks at them. `"marker": "light"` draws a column of light and no person.
+
+- `kind: "stakes"` with `line`: sharpened stakes that point to the left of the line's direction (drawn from left to right as the defenders see it). `style: "beach"` makes steel and log obstacles, `style: "abatis"` felled trees. `rows`, `from` and `until` are optional. A place without `name` gets no label.
+- `ruin: [["09:06", 0], ["12:00", 0.35]]` on a town or city: how much of it is destroyed at that time, with fire and smoke while the share grows.
+
+## Ground in 2D
+`ground.js` paints it from the same terrain as 3D: colour by height, shade, height lines, fields, trees, rivers, coasts. `land.woods: [[[r, f], ...]]` are wood outlines. `land.marsh: [[[r, f], ...]]` (outlines) and `land.roads: [[[r, f], ...]]` (lines) are drawn in both views when the sources give them. `land.fields` from 0 to 1 says how much farmland there is; use 0 in deserts.
+
+## Movement
+`march.js` moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
 
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.

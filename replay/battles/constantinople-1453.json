@@ -330,8 +330,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "janissary-bow",
+     0.9
+    ],
+    [
      "janissary",
-     1.0
+     0.1
     ]
    ],
    "fight": [
@@ -3328,6 +3332,114 @@
    "r": 0.0,
    "f": -1100.0,
    "note": "Mehmed's tent stood opposite the weak middle of the wall."
+  },
+  {
+   "name": "The moat, north",
+   "kind": "trench",
+   "height": 4,
+   "line": [
+    [
+     -1163.0,
+     332.0
+    ],
+    [
+     -1218.0,
+     257.0
+    ],
+    [
+     -1196.0,
+     241.0
+    ],
+    [
+     -1113.0,
+     211.0
+    ],
+    [
+     -1034.0,
+     193.0
+    ],
+    [
+     -953.0,
+     215.0
+    ],
+    [
+     -871.0,
+     272.0
+    ],
+    [
+     -752.0,
+     195.0
+    ],
+    [
+     -656.0,
+     138.0
+    ],
+    [
+     -537.0,
+     100.0
+    ],
+    [
+     -282.0,
+     -14.0
+    ]
+   ],
+   "r": -1163.0,
+   "f": 332.0,
+   "note": "A ditch about 20 m wide lay in front of the land walls."
+  },
+  {
+   "name": "The moat, south",
+   "kind": "trench",
+   "height": 4,
+   "line": [
+    [
+     -78.0,
+     -111.0
+    ],
+    [
+     191.0,
+     -173.0
+    ],
+    [
+     375.0,
+     -172.0
+    ],
+    [
+     634.0,
+     -85.0
+    ],
+    [
+     819.0,
+     -70.0
+    ],
+    [
+     1149.0,
+     -35.0
+    ],
+    [
+     1443.0,
+     114.0
+    ],
+    [
+     1539.0,
+     161.0
+    ],
+    [
+     1719.0,
+     114.0
+    ],
+    [
+     1757.0,
+     145.0
+    ],
+    [
+     1.0,
+     -38.0
+    ]
+   ],
+   "r": -78.0,
+   "f": -111.0,
+   "note": "The attackers filled it in at the Lycus valley."
   }
  ],
  "alternatives": [],
@@ -3336,6 +3448,11 @@
    "approximate",
    "Seven weeks in one clock",
    "The clock is squeezed. The siege ran from 6 April to 29 May 1453, and the captions give the real dates."
+  ],
+  [
+   "disputed",
+   "The small gate",
+   "Some accounts say the first Janissaries came in by a small gate, the Kerkoporta, that had been left open. Others do not mention it."
   ],
   [
    "approximate",
@@ -3403,6 +3520,13 @@
    "weather": "clear",
    "ground": "dry",
    "sure": "assumed"
+  },
+  {
+   "at": "11:30",
+   "weather": "fog",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "Thick fog lay over the city in the last days before the assault."
   },
   {
    "at": "12:00",

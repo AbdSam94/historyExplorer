@@ -356,7 +356,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rifleman",
+     "militia",
      1.0
     ]
    ],
@@ -1531,7 +1531,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -1807,7 +1807,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "redcoat",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -3258,8 +3258,8 @@
    "light": "day",
    "weather": "rain",
    "ground": "mud",
-   "sure": "assumed",
-   "note": "Rain on the retreat is described in some accounts."
+   "sure": "attested",
+   "note": "It rained on the retreat."
   }
  ],
  "month": 9
