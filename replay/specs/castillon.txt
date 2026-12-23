@@ -10,7 +10,7 @@ city Bordeaux 44.838 -0.579 English for 300 years
 city Libourne 44.913 -0.243 Where Talbot rested for a few hours
 city Paris 48.857 2.352
 place town 2053 2342 Castillon :: Held by a small English garrison.
-place camp -57 -606 French camp :: A wall of earth and tree trunks with a ditch, about 600 m long.
+place camp -57 -1156 French camp :: A wall of earth and tree trunks with a ditch, about 600 m long.
 place hill 2043 752 The priory :: French archers slept here.
 wall 5 1072,-41 537,150 159,-228 -376,-150 -701,-604 -972,-1133 Camp wall :: Built in a zigzag, so that the guns could shoot along it.
 phase 60 05:30 17 July 1453: a bad start for the archers :: The French besiege Castillon to win back the south-west. Old John Talbot rides through the night with 1,300 horsemen, surprises the archers in the priory and drives them out. :: attested=The night ride and the fight at the priory.

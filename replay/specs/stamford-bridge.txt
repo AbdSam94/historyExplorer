@@ -9,7 +9,7 @@ where Stamford Bridge, east of York, England :: A river crossing with meadows on
 city York 53.959 -1.081 Taken by the Norwegians days before
 city Riccall 53.833 -1.060 Where the Norwegian ships lay
 city London 51.507 -0.128 Harold started his march here
-place pass -278 -426 The bridge :: Narrow and made of wood.
+place bridge;style=wood -278 -392 The bridge :: Narrow and made of wood.
 place hill -49 707 The higher ground :: Later called Battle Flats.
 phase 60 09:00 A cloud of dust :: Harald Hardrada, king of Norway, and Tostig, the English king's own brother, wait here for hostages from York. Instead King Harold of England arrives with an army, after a fast march from London. :: attested=The surprise and the hostages. ; disputed=Army sizes. Modern estimates run from 10,500 to 15,000 English and 9,000 to 11,000 Norwegians.
 phase 45 The west bank :: The Norwegians on the near side of the river are cut off. Some are killed, and the rest run for the bridge. :: attested=The fight on the west bank.

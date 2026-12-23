@@ -27,11 +27,11 @@ unit a_o a foot 9000 redcoat-1700 1800,-1500,0,900,120 Orkney's redcoats :: Brit
 1700,-1150 | !1350,-330 *0.96 | !. *0.93 | 600,-1150,180 | !500,-250,0 *0.92 | 700,500
 unit a_oh a horse 5000 horse-1700 2300,-1700,0,800,100 British cavalry :: The Scots Greys were among them.
 2200,-1300 | 2050,-1000 | . | . | !1800,-350 *0.98 | !1000,1500
-unit a_i a foot 22000 dutch-1700,redcoat-1700 100,-1500,0,1300,160 Infantry of the centre :: Dutch, Germans, Swiss and Scots.
+unit a_i a foot;dry 22000 dutch-1700,redcoat-1700 100,-1500,0,1300,160 Infantry of the centre :: Dutch, Germans, Swiss and Scots.
 100,-1000 | !100,-450 *0.98 | !50,-180 *0.94 | !30,-100 *0.91 | !0,150 *0.89 | 0,1100
 unit a_t a foot 3000 dutch-1700 -1450,-1800,0,350,90 Dutch guards :: They had two guns with them.
 -1450,-1350 | !-1500,-850 *0.94 | -1500,-700 | . | -1450,-300 | .
-unit a_d a horse 9500 dutch-horse-1700 -800,-1700,0,1000,140 Overkirk's Dutch cavalry :: 
+unit a_d a horse;dry 9500 dutch-horse-1700 -800,-1700,0,1000,140 Overkirk's Dutch cavalry :: 
 -800,-1200 | -800,-700 | !-780,-250 *0.93 | !. *0.9 | !-700,300 *0.88 | -300,1700,20
 unit a_k a horse 4000 austrian-horse-1700 -1200,-1900,0,500,120 Danish cavalry :: Under the Duke of Württemberg.
 -1200,-1450 | -1300,-1000 | -1250,-600 | !-1450,-100 *0.98 | !-900,700,60 *0.95 | 0,1900,30
@@ -43,7 +43,7 @@ unit f_l b foot 14000 bavarian-1700,french-1700 1400,250,180,1500,110 Infantry o
 1400,50 | !1350,-120 *0.97 | !. *0.95 | . | !~1200,700,0 *0.85 | ~900,3000 *0.76
 unit f_lh b horse 8500 french-horse-1700 1500,900,180,1300,130 The Elector's cavalry :: Fifty squadrons that never struck a blow in time.
 . | . | . | . | 1100,1100 | ~800,3400,0 *0.88
-unit f_c b foot 13000 french-1700 50,300,180,900,130 Infantry at Ramillies :: 
+unit f_c b foot;dry 13000 french-1700 50,300,180,900,130 Infantry at Ramillies :: 
 50,150 | !50,60 *0.97 | !50,20 *0.9 | !50,40 *0.84 | !~200,800,0 *0.7 | ~400,3000 *0.6
 unit f_v b foot 7000 french-1700 200,900,180,900,110 Reserve infantry :: Sent north by Villeroi.
 . | 1200,600,140 | . | . | 900,1100,200 | ~700,3200,0 *0.8

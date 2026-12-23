@@ -10,7 +10,7 @@ city Athelney 51.058 -2.934 The marsh where Alfred hid
 city Winchester 51.063 -1.308 Chief town of Wessex
 place hill -200 -700 Edge of the downs :: Open grass on top, a steep drop to the north.
 place town 200 900 Edington :: A royal estate in Alfred's time.
-place camp 500 2700 Danish stronghold :: Probably Chippenham, 20 km to the north, drawn much closer.
+place camp 500 2550 Danish stronghold :: Probably Chippenham, 20 km to the north, drawn much closer.
 phase 120 05:30 The king comes back :: In January Guthrum's Danes drove Alfred into the marshes. In May he calls out the men of Somerset, Wiltshire and Hampshire. They are glad to see him alive, and march with him for two days. :: attested=The hiding place at Athelney and the meeting at Egbert's Stone.
 phase 90 Two shield walls :: Guthrum has come out to meet him. Both sides fight on foot, with shields locked together. :: approximate=The Danes near Edington. ; guess=Who stood where. No source says.
 phase 120 A long, hard fight :: Asser, who knew Alfred, writes that the king fought fiercely in a dense shield wall and kept at it for a long time. :: attested=The dense shield wall, in Asser's Life of Alfred.

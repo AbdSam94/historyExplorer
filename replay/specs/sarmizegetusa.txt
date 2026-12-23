@@ -5,6 +5,7 @@ scale 0.5
 exag 1
 cover woods
 clock days
+ruin Sarmizegetusa :: 5=0 6=.8
 side a #b8232f
 side b #1f7a8c
 where Sarmizegetusa Regia, in the mountains of Transylvania :: A fortress of stone and wood on a ridge about 1,000 m high, with holy places and houses on terraces around it. :: The fortress, the paved road and the round sanctuary have been dug out. The Roman lines are an estimate.
@@ -15,7 +16,7 @@ wall 5 -190,120 -60,290 120,300 210,130 190,-110 40,-230 -130,-170 -190,120 Daci
 wall 3 -760,150 -520,560 -60,780 420,700 720,330 640,-250 250,-640 -330,-660 -700,-330 -760,150 Roman siege wall :: A wall right round the city, shown on Trajan's Column. Its line here is a guess.
 place town;size=300;style=thatch;landmark=hall 0 30 Sarmizegetusa :: The seat of King Decebalus.
 place temple -40 -380 Sacred terraces :: In truth they lie just east of the fortress, below its gate. A paved road led down to them.
-place camp -1050 -560 Roman camp :: Position approximate.
+place camp -1200 -360 Roman camp :: Position approximate.
 phase 120 06:00 Summer 106: three columns :: King Decebalus broke the peace that he had made with Rome. Emperor Trajan comes back over his new bridge on the Danube. Three columns march into the mountains, take one fort after another and meet below the capital. :: attested=The columns and the legions that took part. ; approximate=The routes near the city.
 phase 60 The first attack fails :: The legions climb the steep slope with ladders. The Dacians throw stones and swing the falx, a curved blade that cuts through shields and helmets. The Romans fall back. :: attested=The failed first attack, read from the pictures on Trajan's Column.
 phase 120 A ring round the mountain :: The Romans build a wall right round the city. Catapults shoot stones at the fortress while soldiers raise a platform against its wall. :: approximate=The siege wall, the catapults and the platform are read from Trajan's Column.

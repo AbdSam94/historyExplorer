@@ -13,7 +13,7 @@ city Constantinople 41.009 28.980 Its emperor hoped for this army
 place town 1064 3538 Varna :: Behind the Christian army, with the sea.
 place hill -2781 383 Franga Plateau :: Woods and steep slopes.
 place camp 62 -1686 Murad's mound :: An ancient burial mound. The sultan stood here.
-place camp 301 1467 Wagon fort :: Wagons tied together, with small guns.
+place camp 501 1617 Wagon fort :: Wagons tied together, with small guns.
 phase 90 09:00 10 November 1444: trapped :: A crusade led by King Władysław, who is 20, wants to push the Ottomans out of Europe. Instead Sultan Murad has brought a much larger army behind them. There is only sea at their backs. :: attested=The position between the lake, the plateau and the sea. ; approximate=The numbers: about 20,000 against 40,000 to 60,000.
 phase 60 The first attack :: Light Ottoman riders come down from the plateau and strike the Christian right. Guns stop them. :: attested=The attack by light cavalry and the gunfire that stopped it.
 phase 60 The right wing breaks :: The bishops on the right chase them too far. Anatolian horsemen hit them from the side. The wing flees towards the marshes, and most of it is lost. :: attested=The chase, the flank attack and the end of the right wing.

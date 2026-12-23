@@ -22,7 +22,7 @@ unit v_1 a ship 60 galley -218,500,0,200,200 Small boats :: Light and flat, made
 . | !-10,1334 *0.9679 @0-0.4 | !-62,-1056,0 @0.3-1 *0.9464 | !-99,-189 *0.925 | -62,111 | .
 unit v_2 a ship 70 galley -114,-2002,0,200,260 Fleet from upstream :: It waited round the bend.
 . | . | !-244,-1168 *0.9786 | !-322,-278 *0.9464 | -322,0 | .
-unit v_3 a ship 70 galley -676,-250,90,120,260 Fleet from the side river :: Hidden behind the trees.
+unit v_3 a ship;wet 70 galley -676,-250,90,120,260 Fleet from the side river :: Hidden behind the trees.
 . | . | !-483,-189,90 @0.2-1 *0.9786 | !-421,445,60 *0.9464 | -426,500,60 | .
 unit h_1 b ship 100 junk 224,1835,180,260,220 Prince Liu Hongcao :: The emperor's young son, in front.
 94,1446 | !-140,-723 | !-166,-445 *0.8793 | !~-244,667 *0.4368 | *0.292 | .

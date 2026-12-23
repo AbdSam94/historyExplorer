@@ -2769,7 +2769,17 @@
    "r": 1140.0,
    "f": -4420.0,
    "note": "Two small islands with an airfield.",
-   "count": 6
+   "count": 6,
+   "ruin": [
+    [
+     "05:42",
+     0.0
+    ],
+    [
+     "06:24",
+     0.35
+    ]
+   ]
   },
   {
    "name": "Point Luck",
@@ -2795,6 +2805,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 45 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

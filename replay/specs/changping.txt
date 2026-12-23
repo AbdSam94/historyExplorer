@@ -30,7 +30,7 @@ unit q_cv a horse 5000 qin-rider -1900,-1500,20,200,120 Qin cavalry :: 5,000 rid
 . | . | -2100,-600 | !-200,450,120,350,100 *0.9212 | 1100,900,200 *0.9015 | . | .
 unit q_new a foot 100000 qin-foot -400,-2700,0,1200,150 New levies :: Every man over fifteen from the nearest province.
 . | . | . | . | 0,1900,0,2000,120 @0-1 | . | .
-unit z_a b foot 230000 zhao-foot 0,650,180,1500,250 Zhao main army :: Zhao Kuo's attack force.
+unit z_a b foot;dry 230000 zhao-foot 0,650,180,1500,250 Zhao main army :: Zhao Kuo's attack force.
 !. *0.9608 | . | !0,-550 *0.8529 | !0,-100,180,900,300 *0.7843 | !0,60,180,750,350 *0.6078 | !0,0 *0.4608 | ~0,150 *0.049
 unit z_b b foot 150000 zhao-foot 0,1050,180,2200,200 Zhao second line :: The men holding the walls.
 . *0.9804 | . | 0,450 *0.9706 | !0,650,180,1100,300 *0.8824 | !0,560,0,900,300 *0.6569 | !*0.5098 | ~0,450 *0.049

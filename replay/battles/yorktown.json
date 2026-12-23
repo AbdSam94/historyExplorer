@@ -2261,8 +2261,8 @@
    "track": [
     [
      "07:00",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2273,8 +2273,8 @@
     ],
     [
      "08:30",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2285,8 +2285,8 @@
     ],
     [
      "10:00",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2297,8 +2297,8 @@
     ],
     [
      "11:00",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2309,8 +2309,8 @@
     ],
     [
      "12:00",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2321,8 +2321,8 @@
     ],
     [
      "13:00",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2333,8 +2333,8 @@
     ],
     [
      "13:04",
-     500.0,
-     650.0,
+     475.0,
+     525.0,
      180.0,
      600.0,
      90.0,
@@ -2345,11 +2345,11 @@
     ],
     [
      "14:12",
-     420.0,
-     900.0,
+     270.0,
+     425.0,
      180.0,
-     50.0,
-     900.0,
+     17.5,
+     315.0,
      0,
      0,
      0.9458,
@@ -2357,11 +2357,11 @@
     ],
     [
      "14:30",
-     420.0,
-     900.0,
+     270.0,
+     425.0,
      180.0,
-     50.0,
-     900.0,
+     17.5,
+     315.0,
      0,
      0,
      0.9458,
@@ -2834,7 +2834,17 @@
    "kind": "town",
    "r": 100.0,
    "f": 520.0,
-   "note": "Shot to pieces during the siege."
+   "note": "Shot to pieces during the siege.",
+   "ruin": [
+    [
+     "09:06",
+     0.0
+    ],
+    [
+     "12:00",
+     0.35
+    ]
+   ]
   },
   {
    "name": "British works",
@@ -2995,6 +3005,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

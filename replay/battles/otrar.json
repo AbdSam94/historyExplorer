@@ -2124,14 +2124,38 @@
    "kind": "town",
    "r": 0.0,
    "f": 22.0,
-   "note": "The seat of the governor."
+   "note": "The seat of the governor.",
+   "ruin": [
+    [
+     "12:30",
+     0.0
+    ],
+    [
+     "15:30",
+     0.7
+    ]
+   ]
   },
   {
    "name": "Outer town",
    "kind": "town",
    "r": -82.0,
    "f": 500.0,
-   "note": "Markets, workshops and baths on the road to China."
+   "note": "Markets, workshops and baths on the road to China.",
+   "ruin": [
+    [
+     "11:00",
+     0.0
+    ],
+    [
+     "12:30",
+     0.3
+    ],
+    [
+     "15:30",
+     0.7
+    ]
+   ]
   },
   {
    "name": "Camp of the brothers",
@@ -2163,6 +2187,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

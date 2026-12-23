@@ -1135,7 +1135,7 @@
     [
      "06:00",
      1779.0,
-     4898.0,
+     4882.2,
      200.0,
      1300.0,
      240.0,
@@ -1147,7 +1147,7 @@
     [
      "06:06",
      1779.0,
-     4898.0,
+     4882.2,
      200.0,
      1300.0,
      240.0,
@@ -2241,21 +2241,50 @@
    ],
    "r": 1186.0,
    "f": 930.0,
-   "note": "Brick, with a ditch and many towers."
+   "note": "Brick, with a ditch and many towers.",
+   "breaches": [
+    {
+     "r": -272.0,
+     "f": -1596.0,
+     "width": 150.0,
+     "from": "10:00",
+     "open": "12:00"
+    }
+   ]
   },
   {
    "name": "Palace of the caliphs",
    "kind": "city",
    "r": 0.0,
    "f": -434.0,
-   "note": "Home of the Abbasids for five centuries."
+   "note": "Home of the Abbasids for five centuries.",
+   "ruin": [
+    [
+     "14:30",
+     0.0
+    ],
+    [
+     "16:30",
+     0.6
+    ]
+   ]
   },
   {
    "name": "Karkh",
    "kind": "city",
    "r": 0.0,
    "f": 1550.0,
-   "note": "The western quarter. The old round city stood close by."
+   "note": "The western quarter. The old round city stood close by.",
+   "ruin": [
+    [
+     "14:30",
+     0.0
+    ],
+    [
+     "16:30",
+     0.4
+    ]
+   ]
   },
   {
    "name": "Ajami Tower",
@@ -2263,6 +2292,57 @@
    "r": -222.0,
    "f": -1612.0,
    "note": "The first to fall."
+  },
+  {
+   "name": "The Mongol siege wall",
+   "kind": "trench",
+   "from": "09:12",
+   "height": 5,
+   "line": [
+    [
+     1700.0,
+     1000.0
+    ],
+    [
+     1700.0,
+     -60.0
+    ],
+    [
+     860.0,
+     -1480.0
+    ],
+    [
+     -300.0,
+     -2060.0
+    ],
+    [
+     -1700.0,
+     -1560.0
+    ]
+   ],
+   "r": 1700.0,
+   "f": 1000.0,
+   "note": "Dug and built of wood in a day and a night. The line is approximate."
+  },
+  {
+   "name": "Upper bridge of boats",
+   "kind": "bridge",
+   "r": 987.0,
+   "f": 1182.0,
+   "note": "It closed the river above the city. Position approximate.",
+   "style": "wood",
+   "pontoon": 1,
+   "from": "09:00"
+  },
+  {
+   "name": "Lower bridge of boats",
+   "kind": "bridge",
+   "r": -1631.0,
+   "f": -1306.0,
+   "note": "It closed the river below the city. Position approximate.",
+   "style": "wood",
+   "pontoon": 1,
+   "from": "09:00"
   }
  ],
  "alternatives": [],
@@ -2276,6 +2356,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

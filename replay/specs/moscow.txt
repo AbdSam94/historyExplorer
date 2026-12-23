@@ -50,7 +50,7 @@ unit g_t3 b tank 480 tank-grey -300,-5100,10,700,200 Third and Fourth Panzer Gro
 !600,-3300,40 *0.85 @0-1 | -700,-1900,-10 *0.7 | . | !-1150,300,30 *0.4 | ~-1300,-1000 *0.2 | ~-900,-2300 *0.12
 unit g_t2 b tank 330 tank-grey 5200,-4700,-10,600,200 Guderian's tanks :: 
 !4600,-3000,-40 *0.85 @0-1 | !4000,-200 *0.65 | . | !3100,1250,-30 *0.35 | ~3500,-300 *0.2 | ~3300,-1300 *0.12
-unit g_p b plane 550 plane 200,-5200,0,900,400 German aircraft :: 
+unit g_p b plane;bombs=800 550 plane 200,-5200,0,900,400 German aircraft :: 
 !600,-3500 | !300,-1700 *0.8 | . *0.7 | !100,-1200 *0.6 | *0.5 | ~300,-3500 *0.4
 view 1 700,-3800,3400,-20,30
 doubt disputed General Winter? :: Mud and frost hurt the Germans badly. But they hit both sides, and the German army was already short of men, fuel and trucks before the first snow.

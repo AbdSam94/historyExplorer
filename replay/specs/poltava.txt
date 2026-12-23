@@ -8,7 +8,7 @@ level outline
 where Poltava, central Ukraine :: Fields and woods north of the town, on the high bank of the Vorskla river. :: The field is a protected site today. The redoubts have been rebuilt there. Their line in this replay is approximate.
 city Kyiv 50.450 30.524 
 city Bender 46.831 29.483 The Ottoman town where Charles XII found refuge
-place camp 350 -1250 Russian camp :: A square of earth walls with its back to the river.
+place camp 500 -1950 Russian camp :: A square of earth walls with its back to the river.
 place town -3600 -1100 Poltava :: Besieged by the Swedes since the spring.
 trench 6 -1000,-300 -1000,-120 -1000,-120 Redoubt 1 :: A small square earth fort.
 trench 6 -1000,20 -1000,200 -1000,200 Redoubt 2 :: A small square earth fort.

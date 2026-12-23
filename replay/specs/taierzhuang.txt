@@ -15,6 +15,7 @@ city Wuhan 30.593 114.305 Where the Chinese government had gone
 place town;size=800;style=asia 0 -170 Taierzhuang :: Stone houses, narrow lanes and many temples.
 wall 16 -520,-420 -560,-150 -420,140 60,190 520,120 620,-150 560,-440 100,-540 -520,-420 Town wall :: A low wall of brick and earth.
 place town;count=1 -950 800 North station :: On a small branch railway.
+ruin Taierzhuang :: 1.5=0 3=.35 5=.7
 side a #3f6fae
 side b #c23a2f
 view 1 100,1200,3000,-35,28
@@ -45,7 +46,7 @@ unit c_55 a foot 13000 chinese-1944 -4700,600,60,1000,200 55th Corps :: They cro
 . | . | -4200,1500,70 | !-3000,2300,80 *0.96 | !-1500,2300,90 *0.9 | !-1700,3300,40 *0.88
 unit c_a a gun 40 field-gun 0,-1700,0,1400,20 Chinese guns :: Some were new anti-tank guns from Germany.
 . | !. | !. | !. | !. | 0,-1200
-unit c_p a plane 24 fighter -4500,-4500,45,700,200 Chinese aircraft :: Mostly Soviet machines.
+unit c_p a plane;bombs=500 24 fighter -4500,-4500,45,700,200 Chinese aircraft :: Mostly Soviet machines.
 - | - | - | - | !1500,3500,45 @0-1 | -
 unit j_s1 b foot 8000 japanese-1944 -300,3700,180,800,200 Seya force, first regiment :: Part of the 10th Division under Rensuke Isogai.
 -100,1700 | !250,320,200,500,120 *0.88 | !250,60,205,650,200 *0.65 | !150,-150,205,700,200 *0.5 | !200,0,200 *0.35 | ~100,3300,0 *0.28 @0-0.95

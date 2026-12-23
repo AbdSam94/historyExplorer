@@ -22,6 +22,9 @@ trench 3 -5100,-300 -3525,-250 -3000,-800 -1900,-800 -850,-1150 100,-1250 750,10
 trench 2 -2800,500 -1500,300 -600,600 300,900 1500,1300 2700,1600 German second line :: 
 wood 380,1250 780,1250 800,1650 400,1650
 wood -250,300 150,350 100,750 -300,700
+ruin Pozières :: 1=.6 3=.95
+ruin Beaumont-Hamel :: 1=.6 2=.8
+ruin Flers :: 1=.1 4=.4 5=.85
 side a #1668a8
 side b #4d5a52
 phase 150 04:00 1 July 1916 :: For a week guns have fired at the German trenches. At half past seven the whistles blow. The shelters are deep, and the machine guns are still there. On this one day the British lose 57,000 men, more than 19,000 of them killed. :: attested=The attack and the British losses.

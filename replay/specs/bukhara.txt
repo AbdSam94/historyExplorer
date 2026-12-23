@@ -11,9 +11,11 @@ city Otrar 42.852 68.303 Two of his sons still besieged it
 city Merv 37.660 62.190 The next great city across the Oxus
 wall 9 -381,-987 -1031,-297 -825,547 12,1079 840,602 1043,-222 504,-931 -381,-987 Town wall :: Mud brick, with several gates.
 wall 18 275,-564 65,-388 222,-201 432,-377 275,-564 The Ark :: The citadel, on a mound as high as a house of six floors.
+breach 144,-294,90 6 6.5
 place town 248 -383 The Ark :: Citadel and palace. It has been rebuilt many times.
 place town 116 5 Kalyan Minaret :: Built in 1127, 46 m high. It survived the fire.
 place city 51 393 Bukhara :: A city of scholars and one of the richest in Asia.
+ruin Bukhara :: 5=0 6=.75
 phase 90 06:00 7 February 1220: out of the desert :: The shah expects the enemy in the east. But Genghis Khan has crossed the Kyzylkum, a desert that no army was thought to cross in this way. Suddenly he stands before Bukhara, far behind the shah's lines. :: attested=The march through the desert and the date. ; approximate=The route, about 480 km.
 phase 90 The garrison rides out :: After two or three days most of the garrison breaks out of the city and rides for the river Oxus. The Mongols let them pass, follow them and destroy them on the bank. :: attested=The sortie and its end at the Oxus. ; disputed=Whether it was an attack or a flight.
 phase 90 10 February: the gates open :: The elders of the city surrender. Genghis Khan rides to the great mosque. He tells the rich that he is the punishment of God for their sins, and asks where their gold is. :: attested=The surrender and the visit to the mosque. ; disputed=The famous speech, told by Juvayni.

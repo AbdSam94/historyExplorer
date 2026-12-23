@@ -3807,14 +3807,14 @@
    "name": "Brazilian camp",
    "kind": "camp",
    "r": -500.0,
-   "f": -1700.0,
+   "f": -1850.0,
    "note": "",
    "open": true
   },
   {
    "name": "Argentine camp",
    "kind": "camp",
-   "r": 1300.0,
+   "r": 1200.0,
    "f": -1700.0,
    "note": "",
    "open": true

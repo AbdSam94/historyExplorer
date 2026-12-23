@@ -2996,7 +2996,11 @@
      0.05
     ]
    ],
-   "altitude": 130
+   "altitude": 130,
+   "sortie": {
+    "radius": 700.0,
+    "bombs": true
+   }
   }
  ],
  "places": [

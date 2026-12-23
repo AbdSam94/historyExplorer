@@ -3305,15 +3305,15 @@
    "name": "Moroccan camp",
    "kind": "camp",
    "r": 200.0,
-   "f": 3300.0,
+   "f": 3500.0,
    "note": "",
    "open": true
   },
   {
    "name": "Portuguese baggage",
    "kind": "camp",
-   "r": 0.0,
-   "f": -1150.0,
+   "r": 100.0,
+   "f": -1100.0,
    "note": "",
    "open": true
   }

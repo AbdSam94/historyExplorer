@@ -3473,7 +3473,17 @@
    "kind": "town",
    "r": 803.0,
    "f": 808.0,
-   "note": "A walled farm and orchard in front of Wellington's right. It held out all day."
+   "note": "A walled farm and orchard in front of Wellington's right. It held out all day.",
+   "ruin": [
+    [
+     "14:59",
+     0.0
+    ],
+    [
+     "16:30",
+     0.5
+    ]
+   ]
   },
   {
    "name": "La Haye Sainte",
@@ -3520,6 +3530,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 2.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

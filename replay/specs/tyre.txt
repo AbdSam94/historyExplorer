@@ -13,6 +13,7 @@ flood -2600,-560 2600,-560 2600,420 700,420 -700,420 -2600,420
 island -75,-640 95,-640 90,460 -70,460
 island -640,440 -330,400 -40,400 260,400 600,440 640,900 420,1250 -420,1250 -660,900
 wall 14 520,520 260,430 -40,430 -330,480 -560,620 Walls of Tyre :: Up to 45 m high on the side facing the land, says Arrian.
+breach -340,486,100 5 6.2
 place town 0 850 Tyre :: The island city.
 place water 620 560 Sidonian harbour :: The northern harbour.
 place water -700 560 Egyptian harbour :: The southern harbour.
@@ -26,7 +27,7 @@ phase 90 July: the wall falls :: After six months the wall cracks on the south s
 phase 90 The end of Tyre :: Thousands are killed, 2,000 men are executed on the beach and up to 30,000 people sold as slaves. The king, who had fled to the temple of Melqart, is spared. :: disputed=The numbers differ between Arrian, Diodorus and Curtius.
 unit m_hyp a foot 3000 hypaspist -100,-1250,0,240,50 Hypaspists :: The guards who went in first.
 . | . | . | . | -500,-650 | !-350,470,0,120,50 @0.1-0.8 *0.9736 | !-60,800,0,240,60 *0.9649
-unit m_ph a foot 9000 phalangite 250,-1450,0,520,80 Phalanx infantry :: Soldiers who also dug and carried stone.
+unit m_ph a foot 9000 phalangite 250,-1700,0,520,80 Phalanx infantry :: Soldiers who also dug and carried stone.
 150,-900,0,160,220 | 20,-330,0,60,420 | . *0.9956 | 20,-250 | 20,-60 | !0,300,0,60,420 *0.9868 | !150,720,0,300,120 *0.9824
 unit m_wk a foot 6000 levy -250,-1000,0,300,120 Builders :: Local men pressed into the work.
 0,-420,0,70,380 | 0,-120 | !0,-240 *0.9824 | 0,-60,0,110,420 | 0,150 | . | .

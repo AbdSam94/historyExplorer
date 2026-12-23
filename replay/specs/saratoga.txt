@@ -46,7 +46,7 @@ unit k_r b foot 1800 prussian-1700 1700,2700,180,150,500 Riedesel's Germans :: M
 1750,1300 | !300,850,240,400,60 *0.97 @0.5-1 | 1500,1300,180 | !250,850,190 *0.9 | 700,1500 | ~1300,3300,20
 unit k_b b foot 500 prussian-1700 -700,3000,170,120,250 Breymann's men :: 
 -700,1900 | . | -780,1500,200,260,40 | . | !*0.5 | *0.4
-unit k_n b light 1600 native-american,levy -1300,2900,170,400,120 Loyalists and Native allies :: Most of the Native warriors went home after the first battle.
+unit k_n b light 1600 native-musket,militia -1300,2900,170,400,120 Loyalists and Native allies :: Most of the Native warriors went home after the first battle.
 -1100,1700 | !-1000,1150 *0.97 | ~-700,2300,0 *0.96 | . | . | ~600,3700,20
 unit k_g b gun 40 field-gun 100,2900,180,300,100 British guns :: 
 100,1700 | !0,1000,180,250,30 | 0,1300 | !100,880 *0.8 | *0.6 | 1100,3200,20

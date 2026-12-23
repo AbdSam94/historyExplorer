@@ -34,7 +34,7 @@ unit s_m a foot 2700 scots-spear,levy:.35 -700,-2650,5,750,130 Moray's men :: An
 -100,-2650 | . | !350,-650,10,600,130 *0.99 @0-0.95 | !480,-120,5,550,130 *0.96 | !500,250,5 *0.92 | 500,400
 unit s_b a foot 600 scots-spear 950,-2500,0,250,100 Men who took the bridge end :: They cut the English army in two.
 . | . | !1550,300,-20 *0.99 @0-0.95 | !380,850,-100 *0.93 @0-0.8 | !. *0.88 | 330,750,0
-unit s_h a horse 300 rider 700,-3100,0,250,60 Scottish riders :: Only a few hundred.
+unit s_h a horse 300 light-spear-rider 700,-3100,0,250,60 Scottish riders :: Only a few hundred.
 . | . | 1600,-700 | . | 1500,300 | 1300,700
 unit s_l a light 900 scots-spear,levy -3500,3900,-60,300,120 Stewart and Lennox :: James Stewart and the Earl of Lennox had come with the English. They changed sides when they saw the result. Not counted in the 6,000.
 - | - | - | - | -3500,3900 | !-2700,4900,-60 *0.99

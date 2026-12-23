@@ -11,6 +11,7 @@ river 70 -5000,1300 -2000,1500 -600,1750 700,2100 2200,2700 5000,3600 Assunpink 
 place town -500 -300 King and Queen Streets :: The upper town.
 place town -450 500 Lower town :: 
 place water 2600 1500 Delaware River :: Crossed by night about 14 km further up. The river itself is not drawn here.
+place bridge -600 1682 Assunpink bridge :: The way out of the town to the south.
 wood -2300,-900 -1500,-900 -1500,300 -2300,200
 view 1 -300,-900,2600,-30,30
 side a #1668a8

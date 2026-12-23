@@ -14,7 +14,7 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
   const cell = (() => { const t = mins(B.phases[Math.min(1, B.phases.length - 1)].end), a = units.map(u => { const s = stateAt(u.track, t); return Math.sqrt(s[4] * s[5] / blocks(u) / 0.7); }).sort((x, y) => x - y); return clamp(a[a.length >> 1], 25, 260); })(); // metres of front for one block
 
   function paintGround() {               // the terrain once, seen from above with light from the north-west
-    const N = 1024, c = Object.assign(document.createElement('canvas'), { width: N, height: N }), g = c.getContext('2d'), im = g.createImageData(N, N), d = im.data, step = 2 * T.half / N;
+    const N = 1400, c = Object.assign(document.createElement('canvas'), { width: N, height: N }), g = c.getContext('2d'), im = g.createImageData(N, N), d = im.data, step = 2 * T.half / N;
     const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k), soil = pale(L.soil), scrub = pale(L.scrub), sea = pale(L.waterColor || '#567f78'), hills = L.cover?.hills ?? 26;
     for (let j = 0, o = 0; j < N; j++) for (let i = 0; i < N; i++, o += 4) {
       const x = (i + 0.5) * step - T.half, z = (j + 0.5) * step - T.half, y = T.at(x, z); let k = sea;
@@ -114,11 +114,25 @@ window.makePlan = ({ B, T, units, mins, stateAt }) => {
     if (air) { wash(g, W, H, '#8b7a66', air.wet * 0.28 + air.mud * 0.14); wash(g, W, H, '#e6edf3', air.white * 0.72, 'source-over'); }
     g.lineJoin = g.lineCap = 'round';
     for (const w of L.woods || []) { line(g, w.map(P), true); g.fillStyle = '#5f7a4870'; g.fill(); }
-    if (T.river?.length) { line(g, T.river.map(p => P(frame(...p)))); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#4d8ea6'; g.lineWidth = Math.max(small ? 1.5 : 3, B.river.width * k); g.stroke(); }
+    if (T.flow?.length) { line(g, T.flow.map(p => P(frame(...p)))); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#4d8ea6'; g.lineWidth = Math.max(small ? 1.5 : 3, B.river.width * k); g.stroke(); }
+    // 0: the wall stands, up to 1: it is down
+    const broken = (p, r, f) => Math.max(0, ...(p.breaches || []).map(b => { const from = mins(b.from), end = b.open || b.until ? mins(b.open || b.until) : from + 2; return Math.hypot(b.r - r, b.f - f) < (b.width || 80) / 2 ? clamp((t - from) / (end - from), 0, 1) : 0; }));
     for (const p of B.places) {
-      if (p.line && (p.kind === 'wall' || p.kind === 'trench' || p.kind === 'fort')) { line(g, p.line.map(P)); g.strokeStyle = p.kind !== 'trench' ? '#4a4034' : '#7d6846'; g.lineWidth = small ? 1.5 : 4; if (p.kind === 'trench') g.setLineDash([6, 5]); g.stroke(); g.setLineDash([]); }
-      if (p.kind === 'camp') { const s = (p.size || 320) * k; g.strokeStyle = B.sides[p.side]?.color || '#7a5a36'; g.lineWidth = small ? 1 : 2; g.setLineDash(small ? [] : [5, 4]); g.strokeRect(X(p.r) - s / 2, Y(p.f) - s / 2, s, s); g.setLineDash([]); }
-if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.strokeStyle = '#4a4034'; g.lineWidth = 1; line(g, quad(x, z, a, Math.max(b, 5 / k), turn, P), true); g.fill(); g.stroke(); }
+      const gone = p.until && t >= mins(p.until); if (p.from && t < mins(p.from) || gone && !p.ruin) continue;
+      if (p.line && p.kind === 'logroad') { line(g, p.line.map(P)); g.strokeStyle = '#8a6238'; g.lineWidth = small ? 1.5 : Math.max(7, (p.width || 30) * k); g.lineCap = 'butt'; if (!small) g.setLineDash([2.5, 2.5]); g.stroke(); g.setLineDash([]); g.lineCap = 'round'; }
+      if (p.line && (p.kind === 'wall' || p.kind === 'trench' || p.kind === 'fort')) {
+        const w = small ? 1.5 : 4; g.strokeStyle = p.kind !== 'trench' ? '#4a4034' : '#7d6846'; g.lineWidth = w; if (p.kind === 'trench') g.setLineDash([6, 5]);
+        if (!p.breaches) { line(g, p.line.map(P)); g.stroke(); } else { // a wall with gaps where it has come down
+          g.beginPath(); let on = false; const stones = []; for (let q = 1; q < p.line.length; q++) { const [a, b] = [p.line[q - 1], p.line[q]], n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 6)); for (let i = 0; i <= n; i++) { const r = a[0] + (b[0] - a[0]) * i / n, f = a[1] + (b[1] - a[1]) * i / n; const down = broken(p, r, f); if (down > 0.15) { stones.push([X(r), Y(f), r]); if (down >= 1 || (i % 4) / 4 < down) { on = false; continue; } } if (on) g.lineTo(X(r), Y(f)); else g.moveTo(X(r), Y(f)); on = true; } }
+          g.stroke(); g.fillStyle = '#6b5a45'; g.strokeStyle = '#fff3d6'; g.lineWidth = 0.7; for (const [x, y, r] of small ? [] : stones) for (let i = 0; i < 2; i++) { const e = 1.3 + 1.6 * chance(r + i * 3), dx = (chance(r * 1.7 + i) - 0.5) * 13, dy = (chance(r * 2.3 + i) - 0.5) * 13; g.beginPath(); g.rect(x + dx - e, y + dy - e, 2 * e, 2 * e); g.fill(); g.stroke(); }
+        }
+        g.setLineDash([]);
+      }
+      if (p.line && p.kind === 'chain') { line(g, p.line.map(P)); g.strokeStyle = '#fff'; g.lineWidth = small ? 2 : 5; g.stroke(); g.setLineDash(small ? [2, 2] : [5, 3]); g.lineCap = 'butt'; g.strokeStyle = '#2f3236'; g.lineWidth = small ? 1.2 : 3; g.stroke(); g.setLineDash([]); g.lineCap = 'round'; }
+      if (p.kind === 'camp') { const s = (p.size || 320) * k; g.strokeStyle = B.sides[p.side]?.color || '#7a5a36'; g.lineWidth = small ? 1 : 2; g.setLineDash(small ? [] : [5, 4]); g.strokeRect(X(p.r) - s / 2, Y(p.f) - s / 2, s, s); g.setLineDash([]);
+        const all = p.tents || [], w = clamp(26 * k, small ? 2.4 : 6, 14), few = s < w * 3 ? 1 : s < w * 7 ? 5 : 18, every = Math.ceil(all.length / few); if (!small) { g.fillStyle = '#fff6dc80'; g.fillRect(X(p.r) - s / 2, Y(p.f) - s / 2, s, s); }
+        for (const [x, z] of few === 1 ? [T.world(p.r, p.f)] : all.filter((_, i) => i % every === 0)) { const [a, b] = P(frame(x, z)); line(g, [[a - w * 0.55, b + w * 0.4], [a, b - w * 0.5], [a + w * 0.55, b + w * 0.4]], true); g.fillStyle = '#fffaf0'; g.fill(); g.strokeStyle = '#5a4226'; g.lineWidth = small ? 0.6 : 1.1; g.stroke(); if (!small) { line(g, [[a - w * 0.12, b + w * 0.4], [a, b], [a + w * 0.12, b + w * 0.4]], true); g.fillStyle = '#5a4226'; g.fill(); } } }
+if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.strokeStyle = '#4a4034'; g.lineWidth = 1; for (const [m, l] of gone ? [[-0.42, 0.16], [0.42, 0.16]] : p.boats ? [...Array(Math.min(p.boats, small ? 3 : 9))].map((_, i, q) => [(i + 0.5) / q.length - 0.5, 0.75 / q.length]) : [[0, 1]]) { line(g, quad(x + Math.cos(turn) * a * m, z - Math.sin(turn) * a * m, a * l, Math.max(b, 5 / k), turn, P), true); g.fill(); g.stroke(); } }
       if (p.homes?.length) { // the houses themselves, spread a little when they would be too small to see
         const [cx, cz] = p.stand, grow = Math.max(1, (small ? 7 : 30) / (k * (p.size || (p.kind === 'city' ? 840 : 230)))), least = Math.max(1, (small ? 1.6 : 4.5) / (k * 28)); g.fillStyle = p.roof; g.strokeStyle = '#3b3128'; g.lineWidth = 0.6;
         for (const [x, z, w, d, turn, mark] of small || grow > 1.5 ? p.homes.filter((_, i, l) => i % Math.ceil(l.length / (small ? 12 : 16)) === 0 || l[i][5]) : p.homes) { line(g, quad(cx + (x - cx) * grow, cz + (z - cz) * grow, w * least * (mark ? 1.3 : 1), d * least * (mark ? 1.3 : 1), turn, P), true); g.fillStyle = mark ? '#4a4034' : p.roof; g.fill(); if (!small && w * least * k > 7) g.stroke(); }
@@ -131,7 +145,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
     const here = [], end = mins(B.phases[view.phase || 0].end);
     for (const u of units) if (!u.gone && u.shown !== false) {
       const s = stateAt(u.track, t), a = s[3] * RAD, c = Math.cos(a), q = Math.sin(a), at = (x, y) => P([s[1] + x * c + y * q, s[2] - x * q + y * c]);
-      if (s[8] < 0.03) continue;
+      if (s[8] < 0.03 && !u.d.duel && !u.d.marker) continue;
       // never so thin that it disappears; extra depth goes to the rear, so fronts that touch still touch
       const wide0 = Math.max(s[4], 5 / k), size = Math.max(cell, 9 / k), n = blocks(u), files = clamp(Math.round(s[4] / size), Math.ceil(Math.sqrt(n / 8)), n), ranks = Math.ceil(n / files), deep = small ? Math.max(s[5], 3 / k) : ranks * size * 0.7, wide = small ? wide0 : Math.max(s[4], files * size), bend = (x, y) => (1 - x * x) * (s[6] + (s[7] - s[6]) * y) - y * deep;
       const edge = y => Array.from({ length: 13 }, (_, i) => { const x = i / 6 - 1; return at(x * wide / 2, bend(x, y)); }), body = [...edge(0), ...edge(1).reverse()], color = B.sides[u.d.side].color;
@@ -143,7 +157,14 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
       const n = Math.atan2(b[1] - a[1], b[0] - a[0]); g.strokeStyle = g.fillStyle = color; g.globalAlpha = 0.75; g.lineWidth = 2.5; g.setLineDash([7, 6]); line(g, way); g.stroke(); g.setLineDash([]);
       line(g, [[b[0] + 5 * Math.cos(n), b[1] + 5 * Math.sin(n)], ...[2.5, -2.5].map(e => [b[0] + 11 * Math.cos(n + e), b[1] + 11 * Math.sin(n + e)])], true); g.fill(); g.globalAlpha = 1;
     }
+    for (const { u, s, color } of here) if (u.d.duel || u.d.marker) { // single fighters: a ring in the colour of the side
+      const [x, y] = P([s[1], s[2]]), r = small ? 2 : 8, there = here.find(h => h.u.d.id === u.d.duel); if (small) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = color; g.fill(); continue; }
+      if (there && u.d.id < there.u.d.id) { line(g, [[x, y], P([there.s[1], there.s[2]])]); g.strokeStyle = '#14272e99'; g.lineWidth = 1.5; g.setLineDash([3, 4]); g.stroke(); g.setLineDash([]); }
+      const down = s[8] < 0.5; g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = down ? '#ffffff80' : '#fff'; g.fill(); g.strokeStyle = color; g.lineWidth = 4.5; g.globalAlpha = down ? 0.5 : 1; g.stroke(); if (down) { line(g, [[x - 5, y - 5], [x + 5, y + 5]]); g.stroke(); line(g, [[x + 5, y - 5], [x - 5, y + 5]]); g.stroke(); } g.globalAlpha = 1;
+      const e = r + 3; shapes.push({ u, body: [[x - e, y - e], [x + e, y - e], [x + e, y + e], [x - e, y + e]], box: [x - e, y - e, x + e, y + e], top: [0, 0], alive: 1 });
+    }
     for (const h of here) {
+      if (h.u.d.duel || h.u.d.marker) continue;
       const { u, s, at, bend, wide, deep, body, color, n, files, ranks, size } = h, left = clamp(s[8], 0, 1);
       if (small) { line(g, body, true); g.fillStyle = color; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 0.7; g.stroke(); continue; }
       const gap = Math.min(size * 0.13, 2.2 / k), step = wide / files, bw = (Math.min(step, size) - gap) / 2, bh = size * 0.7 - gap, up = left * n; // blocks still standing; the last one can be part full
@@ -171,13 +192,15 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
   // the smallest view that holds every unit now on the field, and where each one is going
   function fit(W, H, from, to, pad = 0, busy = false) { // busy: leave out units that neither move nor fight in this part, and broken ones
     const doing = u => { const a = stateAt(u.track, from), b = stateAt(u.track, to); return b[8] > 0.45 && (Math.hypot(a[1] - b[1], a[2] - b[2]) > 60 || a[8] - b[8] > 0.004 || u.fights.some(q => q[0] < to && q[1] > from)); };
-    let who = busy ? units.filter(doing) : units; if (new Set(who.map(u => u.d.side)).size < 2) who = units;
+    // while single fighters are out between the armies, look at them
+    const pairs = busy ? units.filter(u => (u.d.duel || u.d.marker) && u.from < to - 0.01 && u.until > from + 0.01) : [];
+    let who = pairs.length ? pairs : busy ? units.filter(doing) : units; if (!pairs.length && new Set(who.map(u => u.d.side)).size < 2) who = units;
     // runaways far from the main bodies do not pull the view out
     const heart = [0, 0]; let men = 0; if (busy) { for (const u of who) if (from >= u.from && from < u.until) { const q = stateAt(u.track, from), n = u.d.men * q[8]; heart[0] += q[1] * n; heart[1] += q[2] * n; men += n; } } const near = (v, i) => busy && men ? clamp(v, heart[i] / men - 3000, heart[i] / men + 3000) : v;
     let a = 1e9, b = -1e9, c = 1e9, d = -1e9; const s = [];
-    for (const u of who) for (const t of [from, (from + to) / 2, to]) { if (t < u.from || t >= u.until) continue; stateAt(u.track, t, s); if (s[8] < 0.06) continue; const m = Math.max(s[4], s[5]) / 2, r = near(s[1], 0), f = near(s[2], 1); a = Math.min(a, r - m); b = Math.max(b, r + m); c = Math.min(c, f - m); d = Math.max(d, f + m); }
+    for (const u of who) for (const t of [from, (from + to) / 2, to]) { if (t < u.from || t >= u.until) continue; stateAt(u.track, t, s); if (s[8] < 0.06 && !pairs.length) continue; const m = pairs.length ? 70 : Math.max(s[4], s[5]) / 2, r = near(s[1], 0), f = near(s[2], 1); a = Math.min(a, r - m); b = Math.max(b, r + m); c = Math.min(c, f - m); d = Math.max(d, f + m); }
     if (a > b) { a = c = -1500; b = d = 1500; }
-    return { r: (a + b) / 2, f: (c + d) / 2, k: Math.min((W - pad) / (b - a), (H - pad) / (d - c), 0.6) };
+    return { r: (a + b) / 2, f: (c + d) / 2, k: Math.min((W - pad) / (b - a), (H - pad) / (d - c), pairs.length ? 1.5 : 0.6) };
   }
   return { draw, fit, frame, worth, world: (r, f) => T.world(r, f) };
 };

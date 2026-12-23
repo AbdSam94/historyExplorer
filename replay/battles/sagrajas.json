@@ -2824,8 +2824,8 @@
   {
    "name": "Andalusian camp",
    "kind": "camp",
-   "r": -200.0,
-   "f": -1000.0,
+   "r": 350.0,
+   "f": -1150.0,
    "note": "",
    "open": true,
    "size": 420
@@ -2833,7 +2833,7 @@
   {
    "name": "Almoravid camp",
    "kind": "camp",
-   "r": -900.0,
+   "r": -1000.0,
    "f": -2500.0,
    "note": "Tents with a ditch around them.",
    "size": 460
@@ -2842,7 +2842,7 @@
    "name": "Castilian camp",
    "kind": "camp",
    "r": -300.0,
-   "f": 3300.0,
+   "f": 3600.0,
    "note": "",
    "open": true,
    "size": 420

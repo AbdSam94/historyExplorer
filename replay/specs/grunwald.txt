@@ -11,7 +11,7 @@ city Vilnius 54.687 25.280 Capital of Lithuania
 place town -285 1215 Grunwald :: Grünfelde in German.
 place town 2139 15 Stębark :: Tannenberg in German.
 place town -1228 -186 Łodwigowo :: Ludwigsdorf in German.
-place camp -488 1343 Wagon camp :: Where the last knights were caught.
+place camp -788 1493 Wagon camp :: Where the last knights were caught.
 phase 90 09:00 15 July 1410: two swords :: The Teutonic knights wait in the sun for hours. King Jagiełło of Poland will not come out of the wood. The Grand Master sends him two swords, so that he may find the courage to fight. :: attested=The long wait and the two swords. ; disputed=Army sizes, from 27,000 to 66,000 in total.
 phase 60 Two shots and rain :: Lithuanian light horsemen under Vytautas ride at the Teutonic guns. The guns fire only twice, because a shower has made the powder wet. :: attested=The two shots, the rain and the Lithuanian attack.
 phase 90 The Lithuanians turn away :: After an hour of hard fighting the Lithuanians flee. Many knights chase them and start to plunder. The Poles fight on against the main line. :: attested=The retreat after more than an hour. ; disputed=Whether it was a trick.
@@ -20,7 +20,7 @@ phase 60 The Grand Master attacks :: Ulrich von Jungingen leads his last 16 bann
 phase 60 The end of an army :: The Grand Master is killed with most of the leaders of the Order. The rest run to the wagons and are caught there. The Order never gets its old power back. :: attested=The death of von Jungingen and more than 200 of the 270 brothers. ; disputed=The total of dead, 8,000 to 18,000.
 unit p_1 a horse 7000 plate-rider,knight -750,-750,0,1100,130 Polish knights, first line :: 50 banners, each from one town or family.
 -700,-500 | -700,-250 | !-650,80 *0.947 | !-600,20 *0.8676 | !-600,60 *0.8279 | !-500,700 *0.808
-unit p_2 a horse 5500 plate-rider,rider -750,-1050,0,1100,130 Polish knights, second line :: They fought in turns, says the chronicler Długosz.
+unit p_2 a horse 5500 plate-rider,light-spear-rider -750,-1050,0,1100,130 Polish knights, second line :: They fought in turns, says the chronicler Długosz.
 -700,-850 | . | -700,-350 | !-700,-150 *0.9338 | !-300,-50 *0.8808 | !-200,600 *0.861
 unit p_r a horse 2500 plate-rider 0,-1350,0,500,120 The king's reserve :: Jagiełło watched from a hill.
 . | . | . | !0,-350 *0.9669 | !250,-300,60 *0.9007 | !200,500,0 *0.8808

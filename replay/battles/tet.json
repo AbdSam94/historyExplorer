@@ -1650,7 +1650,11 @@
      0.05
     ]
    ],
-   "altitude": 130
+   "altitude": 130,
+   "sortie": {
+    "radius": 600.0,
+    "bombs": true
+   }
   },
   {
    "id": "n_k",
@@ -2777,7 +2781,17 @@
    "kind": "city",
    "r": -365.0,
    "f": 4059.0,
-   "note": "The old imperial city."
+   "note": "The old imperial city.",
+   "ruin": [
+    [
+     "10:00",
+     0.0
+    ],
+    [
+     "12:30",
+     0.7
+    ]
+   ]
   },
   {
    "name": "Da Nang",
@@ -2833,7 +2847,17 @@
    "kind": "town",
    "r": -1735.0,
    "f": -3229.0,
-   "note": ""
+   "note": "",
+   "ruin": [
+    [
+     "06:00",
+     0.0
+    ],
+    [
+     "08:00",
+     0.4
+    ]
+   ]
   }
  ],
  "alternatives": [],
@@ -2852,6 +2876,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 95 to 1 so the whole area fits, drawn 2.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

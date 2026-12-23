@@ -147,7 +147,7 @@
   {
    "start": "07:00",
    "end": "07:40",
-   "play": 25,
+   "play": 33,
    "title": "An exile comes home",
    "text": "The old empire of Ghana has fallen, and Sumanguru, king of the Sosso, rules the land. Sundiata, a prince of the Mandinka, has lived far away in exile. Now he comes back with an army from many small kingdoms.",
    "sure": [
@@ -1676,7 +1676,7 @@
     [
      "07:00",
      0.0,
-     3114.0,
+     3614.0,
      180.0,
      1300.0,
      220.0,
@@ -1688,7 +1688,7 @@
     [
      "07:02",
      0.0,
-     3114.0,
+     3614.0,
      180.0,
      1300.0,
      220.0,

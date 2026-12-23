@@ -12,6 +12,7 @@ river 170 -4500,2700 -1500,1900 0,1650 1200,1500 2300,700 4500,300 Narva :: The 
 place town -150 1330 Narva :: The besieged Swedish fortress.
 wall 6 1900,250 1300,0 600,-60 0,-40 -700,40 -1300,300 -1750,900 Outer rampart :: About 6 km of earth walls and ditches. The line is approximate.
 place hill 0 60 Goldenhof hill :: The strongest point of the Russian line.
+place bridge;style=wood;until=4.6 -1208 1801 The bridge :: The only bridge behind the Russian lines. It broke under the crowd. Position approximate.
 side a #1668a8
 side b #2f7d4f
 phase 240 10:00 Ten thousand against a camp :: King Charles XII is 18. He has marched for a week through burnt country to save Narva. About 10,500 tired men stand in front of a fortified camp with more than three times as many Russians. Tsar Peter left the day before. :: attested=The numbers, the ramparts and Peter's departure.

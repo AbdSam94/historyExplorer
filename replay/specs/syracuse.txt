@@ -15,7 +15,7 @@ place town -600 350 Achradina :: The richest quarter, by the sea.
 place hill 1200 -500 Epipolae :: The high plateau inside the walls.
 place fort 2650 -650 Euryalus fort :: The strongest point of the wall, at the western tip.
 place water -300 2000 Great Harbour :: Wide and sheltered.
-place camp 1250 -2150 Roman camp :: Position approximate.
+place camp 1700 -2250 Roman camp :: Position approximate.
 phase 120 06:00 Spring 213 BC: by land and sea :: Syracuse has left Rome for Carthage. Marcellus brings 60 ships against the sea wall while Appius Claudius attacks by land. They expect to be inside within days. :: attested=The attack from both sides. ; disputed=The sizes of both armies.
 phase 120 The machines of Archimedes :: Stones and bolts hit the Romans at every distance. Iron claws on beams lift the bows of ships and drop them. After a while the soldiers run whenever a rope appears on the wall. :: attested=The machines, described by Polybius, Livy and Plutarch. ; disputed=The burning mirrors are a later legend.
 phase 150 The long blockade :: Marcellus stops attacking and tries to starve the city. Carthaginian ships still slip in with food, and an army under Himilco marches about Sicily. :: attested=The blockade and Himilco's army.

@@ -20,6 +20,7 @@ trench 6 -330,75 -335,-50 -180,-65 South wall :: Bags of maize and two wagons.
 trench 6 -160,-65 100,-70 South wall by the store ::
 trench 5 60,75 60,-65 Biscuit boxes :: The second line, built in a hurry.
 wall 7 330,60 440,50 450,-50 330,-60 330,60 Cattle kraal :: A stone pen.
+ruin Hospital :: 3=0 4=.9
 side a #b8322c
 side b #3a5f8a
 view 1 200,0,1700,100,20
@@ -44,7 +45,7 @@ unit g_k a foot 15 british-colonial,natal-native:.3 385,0,90,80,20 Men in the kr
 . | !. | !*0.93 | !250,10,90,70,20 *0.87 @0.4-0.8 | !. | .
 unit g_c a foot 250 natal-native 390,20,0,110,90 Stevenson's African company :: They had few rifles and little reason to die there. Not counted in the 150.
 . | ~-2000,1300,-60 @0-0.9 | - | - | - | -
-unit g_r a horse 100 boer:.3,cossack:.7 700,-300,150,160,50 Natal Native Horse :: African riders who had already fought at Isandlwana that day. Not counted in the 150.
+unit g_r a horse 100 boer:.3,natal-carbine-rider:.7 700,-300,150,160,50 Natal Native Horse :: African riders who had already fought at Isandlwana that day. Not counted in the 150.
 1000,-1500 | ~-1700,1500,-50 @0-1 | - | - | - | -
 unit g_v a horse 200 lancer-khaki,boer:.5 2400,1900,-120,250,60 Relief :: The first men of Lord Chelmsford's column. Not counted in the 150.
 - | - | - | - | - | 700,500 @0.3-1
@@ -56,7 +57,7 @@ unit z_d b foot 1000 zulu-veteran 1500,-4200,-10,420,150 uDloko ::
 1200,-3000 | !150,300,185,420,90 *0.96 @0-1 | !-330,150,120,300,100 *0.85 | !-60,20,90,150,120 *0.77 | !0,20 *0.72 | ~200,-2800,175 *0.71 @0-1
 unit z_n b foot 850 zulu-veteran 1700,-4500,-10,400,140 iNdlondlo ::
 1400,-3300 | 750,400,200 @0-1 | !520,120,-110,220,110 *0.93 | !400,10,-90,130,120 *0.8 | !*0.76 | ~600,-3000,170 *0.75 @0-1
-unit z_g b light 200 zulu 900,-3300,-10,250,80 Marksmen on the hill :: With old guns and some rifles taken at Isandlwana.
+unit z_g b light 200 zulu-gunner 900,-3300,-10,250,80 Marksmen on the hill :: With old guns and some rifles taken at Isandlwana.
 700,-2100 | !1150,-650,-60,260,80 @0-0.7 | !. | !. *0.97 | . | ~900,-2700,170 @0-1
 doubt approximate Who was there :: The 154 to 156 defenders were British soldiers with some colonial troops and civilians. The Zulu regiments are known by name, but not how many men each one had.
 doubt disputed Zulu losses :: The British counted 351 dead at the station. Many more died of wounds or were killed when they were found. The replay counts 351 dead and 500 wounded together.

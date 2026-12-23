@@ -8,7 +8,7 @@ A world map of history you can watch. Pick a century, a war or a campaign, press
 ## What is in it
 
 - **World map** with 201 major battles from 1457 BC to 1973, linked to 125 wars, plus 1137 smaller battles and sieges. Each major battle shows leaders, forces and losses for both sides, and what to read and watch about it.
-- **3D replays** of 201 battles so far, on real terrain, with a timeline, a flat 2D plan, weather and light, a caption for each phase, battle sounds, and spoken narration for 201 of them.
+- **3D replays** of 201 battles, on real terrain, with a timeline, a flat 2D plan, weather and light, a caption for each phase, battle sounds, and spoken narration.
 - **Borders over time**: 40 maps of who ruled where, from 1500 BC to 1994.
 - **Events**: 277 moments beside the battles, such as Everest, Columbus and the typewriter, in layers you can switch on and off.
 - **Campaigns**: 11 routes to follow stop by stop, such as those of Hannibal, Alexander, Saladin and Napoleon.

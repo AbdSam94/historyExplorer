@@ -13,15 +13,16 @@ city Reims 49.258 4.032 Where the king was crowned in July
 wall 12 663,-62 663,-741 -539,-803 -539,-161 City walls :: Closed on the river side too.
 place town 41 -432 Orléans :: The last big city loyal to the Dauphin on this river.
 place hill 456 556 Les Tourelles :: The fort at the end of the bridge.
-place camp 456 927 The Augustins :: A ruined monastery, turned into a fort.
-place camp -2488 -680 Saint-Loup :: The English fort in the east.
+place fort;size=260 456 927 The Augustins :: A ruined monastery, turned into a fort.
+place fort;size=240 -2488 -680 Saint-Loup :: The English fort in the east.
+place bridge;length=400 409 214 The bridge :: A stone bridge with the fort of the Tourelles at its southern end.
 phase 120 07:00 October 1428: the bridge is lost :: The English want the city that opens the way to southern France. On 24 October they storm the fort at the end of the bridge. Their leader Salisbury is killed soon after by a cannon shot. :: attested=The capture of the Tourelles on 24 October and Salisbury's death.
 phase 150 Winter: a ring with gaps :: There are too few English to close the whole circle. They build forts and wait for hunger. In February a French attack on a supply train fails. The city loses hope. :: attested=The forts and the lost Battle of the Herrings, 12 February 1429.
 phase 90 29 April 1429: Joan :: Joan of Arc is about 17, a farmer's daughter who says that God has sent her. She rides into the city with food and soldiers. People crowd round to touch her. :: attested=Her arrival on 29 April. ; approximate=The crowds.
 phase 60 4 May: the first fort :: The French storm Saint-Loup, the lonely fort in the east. It is their first success for months. :: attested=The fall of Saint-Loup, with about 140 English killed and 40 captured.
 phase 120 6 and 7 May: the bridge :: They cross the river and take the Augustins. The next day they attack the Tourelles. An arrow hits Joan, but she comes back in the evening, and the fort falls. The drawbridge breaks, and the captain Glasdale drowns. :: attested=The two attacks, Joan's wound and Glasdale's death. ; disputed=The hour when she was hit.
 phase 60 8 May: the English leave :: The English line up for battle, wait and then march away. In July the Dauphin is crowned king. Two years later Joan is burned, 19 years old. :: attested=The withdrawal on 8 May.
-unit f_g a foot 2400 crossbow,plate-man 332,-371,0,440,160 Garrison, Dunois :: Dunois was a cousin of the Dauphin.
+unit f_g a foot;dry 2400 crossbow,plate-man 332,-371,0,440,160 Garrison, Dunois :: Dunois was a cousin of the Dauphin.
 !456,371 @0-0.4 *0.9176 | 332,-371 *0.8351 | . | !-1161,-618,270 @0-1 *0.8186 | !290,803 @0-0.6 *0.7362 | 663,-927,150,440,110 *0.728
 unit f_m a foot 3000 levy -166,-494,0,440,160 Citizens :: Every tower had its own street to defend it.
 . *0.9835 | . *0.9423 | . | . | !431,62,0,200,240 @0.3-0.9 *0.9011 | 249,-964,180,440,110

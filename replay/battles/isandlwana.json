@@ -1379,7 +1379,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "zulu",
+     "natal-native",
      1.0
     ]
    ],
@@ -1601,7 +1601,7 @@
      0.4
     ],
     [
-     "cossack",
+     "natal-carbine-rider",
      0.6
     ]
    ],
@@ -2190,8 +2190,8 @@
   {
    "name": "British camp",
    "kind": "camp",
-   "r": 260.0,
-   "f": 30.0,
+   "r": 860.0,
+   "f": -20.0,
    "note": "Rows of tents, without a wall or a ditch.",
    "open": true
   },

@@ -8,7 +8,7 @@ where Thessaly, central Greece :: The wide plain of the Enipeus river, north-wes
 city Dyrrhachium 41.320 19.450 Where Pompey had beaten Caesar weeks before
 city Larissa 39.640 22.420 Pompey fled this way
 river 30 -1700,-2500 -1700,200 -1700,2500 Enipeus river :: It covered one end of both lines.
-place camp 300 2700 Pompey's camp :: Position approximate.
+place camp 300 2600 Pompey's camp :: Position approximate.
 place camp 200 -2700 Caesar's camp :: Position approximate.
 phase 90 08:00 Two Roman armies :: Pompey has twice as many foot soldiers and seven times as many horsemen. He would rather wait, but the senators in his camp want a battle. Caesar, short of food, is glad to give it. :: attested=The pressure on Pompey to fight. ; disputed=Pompey's infantry: 45,000 in Caesar's own book, 36,000 to 38,000 in modern estimates.
 phase 60 A hidden fourth line :: Pompey masses his horsemen on his left to ride round Caesar's flank. Caesar sees it. He takes cohorts from his third line and hides them behind his own few riders. :: attested=The hidden fourth line (Caesar, Civil War 3).

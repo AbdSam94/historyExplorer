@@ -12,8 +12,8 @@
 "The last emperor": "Son imparator",
 "On 13 August Cuauhtémoc is caught in a canoe on the lake. The city that ruled Mexico is a ruin, and Mexico City is built on top of it.": "13 Ağustos'ta Cuauhtémoc gölde bir kanoda yakalanır. Meksika'yı yöneten kent yıkıntıdır, üstüne Meksiko kurulur.",
 "Fall of Tenochtitlan": "Tenochtitlan'ın düşüşü",
-"Tenochtitlan": "Tenochtitlan",
 "today the centre of Mexico City": "bugün Meksiko'nun merkezi",
+"Tenochtitlan": "Tenochtitlan",
 "Where it happened": "Nerede oldu",
 "Spain and Tlaxcala": "İspanya ve Tlaxcala",
 "Hernán Cortés": "Hernán Cortés",
@@ -28,8 +28,8 @@
 "Allies in the north": "Kuzeydeki müttefikler",
 "Brigantines": "Brigantinler",
 "Canoes": "Kanolar",
-"Warriors": "Savaşçılar",
 "west": "batı",
+"Warriors": "Savaşçılar",
 "south": "güney",
 "Warriors of Tlatelolco": "Tlatelolco savaşçıları",
 "Young men and reserves": "Gençler ve yedekler",
@@ -86,6 +86,8 @@
 "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.": "Bu bir taslaktır. Ana olaylar aşağıdaki kaynaklardan gelir; birlik büyüklükleri, konumlar, yollar ve saatler ise ölçülmemiş, savaşın nasıl gittiğini göstermek için canlandırılmıştır.",
 "The ground": "Arazi",
 "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate.": "Tepeler modern yükseklik verisidir, bütün alan sığsın diye 2:1 oranında küçültüldü, gerçek yüksekliğinin 1 katı çizildi. Nehirler, kıyılar, ormanlar ve yapılar o zamandan beri değişti. Ağaçlar süstür. Eski kıyı çizgisi burada elle yeniden çizildi ve yaklaşıktır.",
+"Damage to the houses": "Evlerdeki hasar",
+"The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.": "Bombardımanın, top ateşinin ya da yangının zamanı anlatılara dayanır. Her an kaç evin yıkıldığı tahmindir, hangileri olduğu ise bilinmiyor.",
 "Numbers, commanders and course": "Sayılar, komutanlar ve savaşın gidişi",
 "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data": "Yükseklik SRTM, GMTED2010, ETOPO1, EU-DEM ve başka açık verilerden"
 }

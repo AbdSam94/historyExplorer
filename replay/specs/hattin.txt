@@ -15,7 +15,7 @@ city Jerusalem 31.778 35.235 It surrendered three months later
 place hill -281 -1342 Horns of Hattin :: What is left of an old volcano.
 place water 207 -1220 Spring of Hattin :: Held by Saladin's men.
 place water 169 2577 Turan spring :: The last water on the road.
-place camp -121 642 Meskenah :: The night camp without water.
+place pass -121 642 Meskenah :: The night camp without water.
 phase 120 06:00 3 July 1187: leaving the water :: Saladin attacks Tiberias to draw the crusaders out, and it works. King Guy marches with almost every soldier of his kingdom, about 1,200 knights and 15,000 foot, into the July heat. :: attested=The siege as bait, and the march from Saffuriya. ; approximate=The numbers.
 phase 150 Arrows all day :: The army passes the spring at Turan and goes on. Saladin's men close in behind it. Mounted archers shoot at the rear until it cannot move. :: attested=The attacks on the rearguard and the loss of the road back to the spring.
 phase 120 A night without water :: Guy camps at Meskenah. Men and horses have nothing to drink. All night they hear drums and prayers from the other side, where water has come up by camel. :: attested=The waterless camp. ; approximate=The details of the night.

@@ -19,6 +19,7 @@ place hill -392 -885 Railroad Redoubt ::
 place hill 1667 664 Fort Hill :: 
 wood 2300,-600 3300,-800 3400,900 2400,900
 wood -3400,-900 -2400,-900 -2300,500 -3300,600
+ruin Vicksburg :: 3=0 6=.12
 side a #2b4f9a
 side b #8a7a4a
 phase 120 06:00 18 May 1863: the ring :: Ulysses S. Grant has crossed the Mississippi, won five battles in three weeks and driven General Pemberton back into Vicksburg. It is the last great fortress on the river. :: attested=The campaign and the arrival on 18 May.
@@ -37,7 +38,7 @@ unit u_he a foot 16000 union -3600,-1800,300,900,200 Later arrivals :: Troops un
 - | - | -1900,-650,300 | . | . | -1500,800
 unit u_g a gun 60 siege-gun 600,-2000,270,3400,30 Siege guns :: 
 600,-1500 | !500,-1300 | !500,-1200 | !. | !. | .
-unit u_n a ship 9 ironclad -1700,3100,20,900,300 Porter's gunboats :: David Porter's fleet had run past the guns of the town by night in April.
+unit u_n a ship;wet 9 ironclad -1700,3100,20,900,300 Porter's gunboats :: David Porter's fleet had run past the guns of the town by night in April.
 !. | !-1300,2350,20 | !. *0.99 | !. | !. | .
 unit c_sm b foot 6000 confederate 1550,150,80,900,70 Smith's division :: 
 . | !. *0.96 | !. *0.93 | . *0.92 | *0.88 | *0

@@ -23,7 +23,7 @@ phase 120 Over the stream :: In the middle Marlborough's men cross the marsh, fo
 phase 60 The centre breaks :: At about five some 80 squadrons go forward together. Behind Tallard's tired cavalry there are only nine young battalions. They are cut down in their ranks. :: attested=The general attack at about five and the nine battalions.
 phase 120 Into the Danube :: Tallard is captured. Many of his riders drown in the river. On the other wing Eugene takes Lutzingen at the third attempt. :: attested=Tallard's capture and Eugene's third attack. ; disputed=How many drowned.
 phase 120 The village gives up :: Blenheim is surrounded, and 10,000 men who have hardly fired a shot surrender. Marlborough writes a note to his wife on the back of a tavern bill. :: attested=The surrender at about nine in the evening. ; approximate=The number of prisoners in the village.
-unit a_b a foot 9000 redcoat-1700 -1350,-1000,0,600,160 Cutts's column :: British and Hessian infantry.
+unit a_b a foot;dry 9000 redcoat-1700 -1350,-1000,0,600,160 Cutts's column :: British and Hessian infantry.
 !-1380,-300 | !-1385,40 *0.82 | !-1385,-40 *0.78 | !-1385,20 | !-1385,60 *0.76 | !-1385,80,0,800,120
 unit a_c1 a foot 12000 redcoat-1700,dutch-1700 -350,-1100,0,1100,120 Churchill's infantry :: Marlborough's brother led the centre.
 -350,-450 | -350,-130 | !-350,150 *0.93 | !-350,450 *0.9 | -500,750 | -900,650,-90
@@ -31,9 +31,9 @@ unit a_c2 a horse 9500 horse-1700,dutch-horse-1700 -350,-1400,0,1300,130 Marlbor
 -350,-750 | -350,-420 | !-400,250 *0.96 | !-450,900 *0.92 | !-900,1500,-50 *0.91 | -1300,1400,-60
 unit a_h a foot 5500 dutch-1700 350,-1100,0,450,110 Holstein-Beck's men :: Dutch and Hanoverian infantry against Oberglauheim.
 350,-400 | !300,-150 *0.95 | !220,-60 *0.72 | !220,0 *0.7 | 300,400 | 300,900
-unit a_e1 a foot 9500 prussian-1700,imperial-guard 1900,-1500,0,900,120 Eugene's infantry :: Prussians and Danes.
+unit a_e1 a foot;dry 9500 prussian-1700,imperial-guard 1900,-1500,0,900,120 Eugene's infantry :: Prussians and Danes.
 2000,-200 | !2100,420 *0.93 | !2050,250 *0.85 | !2150,520 *0.8 | !2250,800 *0.75 | 2000,1700
-unit a_e2 a horse 6500 austrian-horse-1700 1100,-1500,0,900,120 Eugene's cavalry :: 
+unit a_e2 a horse;dry 6500 austrian-horse-1700 1100,-1500,0,900,120 Eugene's cavalry :: 
 1150,-250 | !1200,250 *0.92 | !850,120,-30 *0.87 | !1200,350,0 *0.83 | 1250,900 | 1200,1800
 unit a_g a gun 66 field-gun -200,-900,0,2600,20 Allied guns :: 
 !-200,-350 | !. | !-200,-250 | !. | . | .

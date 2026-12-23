@@ -2344,10 +2344,11 @@
   },
   {
    "name": "Bridge of Boyacá",
-   "kind": "pass",
+   "kind": "bridge",
    "r": 0.0,
-   "f": 0.0,
-   "note": ""
+   "f": -52.0,
+   "note": "",
+   "length": 70
   }
  ],
  "alternatives": [],

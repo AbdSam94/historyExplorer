@@ -25,21 +25,21 @@ phase 120 Stuck in the mines :: The tanks jam in the narrow lanes. Rommel, who w
 phase 120 The Australians in the north :: By the coast the Australians attack night after night. Rommel sends his best men against them. That is what Montgomery needs. :: attested=The attacks of the Australian 9th Division and Rommel's answer.
 phase 120 2 November: Supercharge :: The last blow falls a little further south. A British tank brigade drives straight at the anti-tank guns and loses most of its tanks, but the line cracks. By evening Rommel has about 35 tanks left. :: attested=The charge of the 9th Armoured Brigade. ; estimated=The number of tanks left.
 phase 120 The bells :: Hitler forbids a retreat, and loses a day by it. On 4 November the line breaks. Italian foot soldiers without trucks are left behind. In Britain church bells ring for the first time in years. :: attested=Hitler's order, the breakthrough and the bells on 15 November.
-unit a_au a foot 40000 desert-british,anzac 3100,-900,0,800,170 Australians :: 
+unit a_au a foot;dry 40000 desert-british,anzac 3100,-900,0,800,170 Australians :: 
 . | !3000,1150 *0.95 | !3100,1500 *0.92 | !3500,1800,15 *0.85 | . | 3700,3200
-unit a_hi a foot 45000 desert-british 2000,-1100,0,900,170 Highlanders :: They went forward to the sound of bagpipes.
+unit a_hi a foot;dry 45000 desert-british 2000,-1100,0,900,170 Highlanders :: They went forward to the sound of bagpipes.
 . | !2000,1150 *0.94 | !2000,1500 *0.91 | . | !2100,2100 *0.89 | 2100,3600
 unit a_nz a foot 45000 desert-british,anzac:.6 700,-1000,0,1200,170 New Zealanders and South Africans :: 
 . | !600,1200 *0.94 | !500,1300 *0.92 | 1500,300 | !2300,2500 *0.88 | 2300,4300
 unit a_s a foot 50000 desert-british -3000,-900,0,2000,170 Southern corps :: 
 . | !-3000,150 *0.97 | !. *0.95 | . | . | -2900,1500
-unit a_t a tank 700 tank-sand 1700,-2500,0,1300,250 British armour :: With 250 new American Shermans.
+unit a_t a tank;dry 700 tank-sand 1700,-2500,0,1300,250 British armour :: With 250 new American Shermans.
 . | 1600,-600 | !1700,1200 *0.8 | 1700,400 | !2100,2700 *0.55 @0-0.8 | 2200,4700
 unit a_7 a tank 320 tank-sand -3200,-1900,0,900,200 7th Armoured Division :: The Desert Rats. First they feinted in the south, later they came north.
 . | !-3000,-300 *0.95 | *0.9 | -300,-700,20 | 1100,1000,0 | !1100,4300 @0-1
-unit a_g a gun 90 field-gun 1300,-1500,0,3600,40 British guns :: 
+unit a_g a gun;dry 90 field-gun 1300,-1500,0,3600,40 British guns :: 
 . | !. | !1300,-300 | !. | !1300,600 | .
-unit a_p a plane 500 plane-blue 1400,-4500,0,900,500 Desert Air Force :: 
+unit a_p a plane;bombs=800 500 plane-blue 1400,-4500,0,900,500 Desert Air Force :: 
 - | !1300,-1500 | !1900,2600 | !2900,2500 | !2300,3300 | !2000,5000
 unit x_n b foot 32000 german-1944 2700,1900,180,1800,150 German infantry :: 
 . | !2700,1700 *0.93 | !2700,2000 *0.85 | !3100,2350,185 *0.72 | !2700,2900 *0.55 | ~2900,5000 *0.45

@@ -2096,7 +2096,16 @@
    ],
    "r": 865.0,
    "f": 397.0,
-   "note": "Built in a hurry against the Romans."
+   "note": "Built in a hurry against the Romans.",
+   "breaches": [
+    {
+     "r": 307.0,
+     "f": -797.0,
+     "width": 120.0,
+     "from": "08:30",
+     "open": "10:30"
+    }
+   ]
   },
   {
    "name": "Second Wall",
@@ -2118,7 +2127,16 @@
    ],
    "r": 744.0,
    "f": 397.0,
-   "note": "Its exact line is not known."
+   "note": "Its exact line is not known.",
+   "breaches": [
+    {
+     "r": 200.0,
+     "f": -165.0,
+     "width": 110.0,
+     "from": "11:00",
+     "open": "12:30"
+    }
+   ]
   },
   {
    "name": "Temple Mount",
@@ -2148,7 +2166,16 @@
    ],
    "r": 27.0,
    "f": -254.0,
-   "note": "Herod's great platform."
+   "note": "Herod's great platform.",
+   "breaches": [
+    {
+     "r": -62.0,
+     "f": -270.0,
+     "width": 100.0,
+     "from": "14:30",
+     "open": "16:42"
+    }
+   ]
   },
   {
    "name": "The Temple",
@@ -2156,7 +2183,17 @@
    "r": -189.0,
    "f": 159.0,
    "note": "Rebuilt by Herod and still new.",
-   "landmark": "temple"
+   "landmark": "temple",
+   "ruin": [
+    [
+     "15:30",
+     0.0
+    ],
+    [
+     "17:30",
+     0.9
+    ]
+   ]
   },
   {
    "name": "Antonia fortress",
@@ -2191,6 +2228,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.3 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

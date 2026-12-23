@@ -2645,42 +2645,66 @@
    "kind": "town",
    "r": -256.0,
    "f": 56.0,
-   "note": "Home of the Jin emperors, burned in 1215."
+   "note": "Home of the Jin emperors, burned in 1215.",
+   "ruin": [
+    [
+     "14:00",
+     0.0
+    ],
+    [
+     "16:00",
+     0.8
+    ]
+   ]
   },
   {
    "name": "Zhongdu",
    "kind": "town",
    "r": 555.0,
    "f": -389.0,
-   "note": "The capital of northern China, with several hundred thousand people."
+   "note": "The capital of northern China, with several hundred thousand people.",
+   "ruin": [
+    [
+     "14:00",
+     0.0
+    ],
+    [
+     "16:00",
+     0.6
+    ]
+   ]
   },
   {
    "name": "Northern fort village",
-   "kind": "camp",
+   "kind": "fort",
    "r": 0.0,
    "f": 1835.0,
-   "note": "One of four outside the walls, each with 4,000 men."
+   "note": "One of four outside the walls, each with 4,000 men.",
+   "size": 320
   },
   {
    "name": "Southern fort village",
-   "kind": "camp",
+   "kind": "fort",
    "r": 0.0,
    "f": -1890.0,
-   "note": "Joined to the city by a tunnel."
+   "note": "Joined to the city by a tunnel.",
+   "size": 320
   },
   {
    "name": "Eastern fort village",
-   "kind": "camp",
+   "kind": "fort",
    "r": 1965.0,
    "f": -56.0,
-   "note": "With its own stores."
+   "note": "With its own stores.",
+   "size": 320
   },
   {
    "name": "Western fort village",
-   "kind": "camp",
+   "kind": "fort",
    "r": -2007.0,
    "f": -56.0,
-   "note": "On the road to the mountains."
+   "note": "On the road to the mountains.",
+   "size": 320
   }
  ],
  "alternatives": [],
@@ -2704,6 +2728,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

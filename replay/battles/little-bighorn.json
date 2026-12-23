@@ -1501,7 +1501,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "cavalry-carbine-1876",
      1.0
     ]
    ],
@@ -1693,7 +1693,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "cavalry-carbine-1876",
      1.0
     ]
    ],
@@ -1917,7 +1917,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "cavalry-carbine-1876",
      1.0
     ]
    ],
@@ -2141,7 +2141,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "cavalry-carbine-1876",
      1.0
     ]
    ],
@@ -2167,8 +2167,8 @@
     ],
     [
      "13:58",
-     5300.0,
-     -2600.0,
+     5097.4,
+     -2397.4,
      -130.0,
      40.0,
      120.0,
@@ -2179,8 +2179,8 @@
     ],
     [
      "15:10",
-     5300.0,
-     -2600.0,
+     5097.4,
+     -2397.4,
      -130.0,
      40.0,
      120.0,
@@ -2191,8 +2191,8 @@
     ],
     [
      "15:12",
-     5300.0,
-     -2600.0,
+     5097.4,
+     -2397.4,
      -130.0,
      40.0,
      120.0,
@@ -2371,7 +2371,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "union-cavalry",
+     "cavalry-carbine-1876",
      1.0
     ]
    ],
@@ -2570,16 +2570,16 @@
   {
    "name": "Hunkpapa camp",
    "kind": "camp",
-   "r": 1000.0,
-   "f": -1300.0,
+   "r": 800.0,
+   "f": -1650.0,
    "note": "Sitting Bull's people, at the southern end.",
    "open": true
   },
   {
    "name": "Lakota camps",
    "kind": "camp",
-   "r": 200.0,
-   "f": -900.0,
+   "r": 600.0,
+   "f": -800.0,
    "note": "Perhaps 7,000 people lived in tents along the river. The number is an estimate.",
    "open": true
   },
@@ -2587,7 +2587,7 @@
    "name": "Cheyenne camp",
    "kind": "camp",
    "r": -900.0,
-   "f": -750.0,
+   "f": -1050.0,
    "note": "At the northern end.",
    "open": true
   },

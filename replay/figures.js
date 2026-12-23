@@ -321,7 +321,7 @@ window.Figures = {
     for (const name of Object.keys(outfits)) {
       const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
-      const fires = /musket|rifle|smg/.test(o.weapon); smoke[name] = fires && !mount ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
+      const fires = /musket|rifle|smg/.test(o.weapon); smoke[name] = fires ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
       throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
       style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }

@@ -10,7 +10,7 @@ city Pataliputra 25.611 85.144 Capital of the Maurya Empire, today Patna
 city Ujjain 23.182 75.777 A great city of the empire in the west
 place hill -945 575 Dhauli hill :: Ashoka had some of his edicts carved here.
 place opencamp 0 -2612 Maurya camp :: The place is a guess.
-place opencamp 222 2403 Kalinga camp :: The place is a guess.
+place opencamp 222 2753 Kalinga camp :: The place is a guess.
 phase 40 07:00 261 BC: the last free kingdom :: Ashoka has been king of the Maurya Empire for eight years. It covers almost all of India. Only Kalinga on the east coast is still free. Ashoka comes to take it. :: attested=The eighth year of his reign and the conquest, from his own edict. ; guess=Every position in this replay.
 phase 40 At the river Daya :: Tradition says that the armies met by the river Daya, below the hill of Dhauli. Nobody knows the name of Kalinga's leader. :: disputed=The place, which comes from tradition.
 phase 60 Elephants in the water :: Kalinga is no weak enemy. A Greek ambassador once wrote of its strong army of foot soldiers, riders and elephants. The Mauryas push across the river under a rain of arrows. :: attested=The parts of the Kalinga army, from Megasthenes. ; guess=The crossing.
@@ -23,13 +23,13 @@ unit m_e a elephant 240 war-elephant 0,-1700,0,1500,120 War elephants :: The num
 0,-1000 | 0,-600 | !0,150 *0.9322 | !100,650 *0.8547 | . | .
 unit m_c a chariot 200 indian-chariot 1900,-1800,0,500,160 Chariots :: Indian armies still used them in this time.
 1700,-1200 | 1600,-800 | . | 1500,-200 @0.4-1 | . | .
-unit m_b a light 12000 indian-foot 0,-1500,0,2200,100 Archers :: Long bows as tall as a man, shot from the ground.
+unit m_b a light;dry 12000 indian-foot 0,-1500,0,2200,100 Archers :: Long bows as tall as a man, shot from the ground.
 0,-800 | 0,-400 | !0,-250 *0.9516 | 0,0 *0.9419 | . | .
-unit m_f a foot 15000 maurya-foot -900,-1850,0,1200,240 Foot soldiers, left :: With long shields and spears.
+unit m_f a foot;dry 15000 maurya-foot -900,-1850,0,1200,240 Foot soldiers, left :: With long shields and spears.
 -850,-1150 | -850,-750 | !-800,200 *0.8837 | !-700,750 *0.7868 | -700,900 | .
 unit m_g a foot 15000 maurya-foot 900,-1850,0,1200,240 Foot soldiers, right :: From every part of a very large empire.
 850,-1150 | 850,-750 | !850,150 *0.8837 | !850,700 *0.7868 | 850,850 | .
-unit m_r a horse 7500 indian-rider 2700,-1700,0,700,200 Riders :: They closed the way to the coast.
+unit m_r a horse;dry 7500 indian-rider 2700,-1700,0,700,200 Riders :: They closed the way to the coast.
 2600,-1000 | 2500,-600 | !2300,300 *0.9419 | !2000,1300,330 *0.8837 | 1700,1900,300 | .
 unit k_e b elephant 120 war-elephant 0,1700,180,900,120 Elephants of Kalinga :: The land was famous for its elephants.
 0,1300 | 0,1000 | !0,520 *0.7419 | !~200,1100 *0.3805 | - | -

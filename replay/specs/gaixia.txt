@@ -8,7 +8,7 @@ clock days
 where Northern Anhui, China :: Flat farmland north of the Huai River. :: The exact site is argued over. Lingbi, Guzhen and even Luyi further west have been proposed.
 city Pengcheng 34.260 117.190 Xiang Yu's capital, modern Xuzhou
 city Wu River crossing 31.880 118.470 Where Xiang Yu died, position approximate
-place camp 0 900 Chu camp :: Position guessed.
+place camp -150 1450 Chu camp :: Position guessed.
 place camp 0 -2600 Han camp :: Position guessed.
 phase 150 07:00 Han Xin goes forward :: Two former allies fight over the fallen Qin empire. Han Xin leads the Han centre against Xiang Yu, the best fighter of the age. He is pushed back. :: attested=Han Xin led the centre, advanced and fell back (Sima Qian). ; disputed=Army sizes. The histories say 300,000 against 100,000.
 phase 120 The wings close :: While Xiang Yu follows, the Han wings under Generals Kong and Pi strike from both sides. Han Xin turns round, and the Chu army is beaten back to its camp. :: attested=The attack by both flanks and the return of the centre.
@@ -21,7 +21,7 @@ unit h_l a foot 60000 han-foot -1300,-1700,10,800,150 Han left wing :: Under Gen
 -1200,-900 | !-800,350,80,800,120 *0.9481 | -950,900,95 | !-500,950,100 *0.9406 | -400,1300
 unit h_r a foot 60000 han-foot 1300,-1700,-10,800,150 Han right wing :: Under General Pi.
 1200,-900 | !800,350,-80,800,120 *0.9481 | 950,900,-95 | !500,950,-100 *0.9406 | 400,1300
-unit h_res a foot 70000 han-foot 0,-2300,0,1500,200 Liu Bang's reserve :: The king of Han with the last lines.
+unit h_res a foot 70000 han-foot 0,-2200,0,1500,200 Liu Bang's reserve :: The king of Han with the last lines.
 0,-1700 | 0,-1200 | -100,2100,180,1500,120 @0-1 | . | .
 unit h_cv a horse 5000 han-rider 1900,-2100,0,300,120 Guan Ying's cavalry :: They chased Xiang Yu to the river.
 1900,-1300 | 1700,300 | 1700,1200 | !1700,2300,10 *0.9777 | !1700,4000,20 @0-0.8 *0.9481

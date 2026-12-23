@@ -40,6 +40,7 @@
 "Hitler's bunker": "Hitler'in sığınağı",
 "Spandau": "Spandau",
 "Zoo tower": "Hayvanat bahçesi kulesi",
+"Moltke Bridge": "Moltke Köprüsü",
 "Region": "Bölge",
 "Battlefield": "Savaş alanı",
 "Seelow": "Seelow",
@@ -62,6 +63,7 @@
 "The old parliament, burned out since 1933.": "1933'ten beri yanık duran eski parlamento.",
 "Under the garden of the chancellery.": "Başbakanlık bahçesinin altında.",
 "A concrete tower with heavy guns.": "Ağır toplu beton bir kule.",
+"The way over the Spree to the Reichstag.": "Spree üzerinden Reichstag'a giden yol.",
 "The last ridge before Berlin": "Berlin'den önceki son sırt",
 "Where the winners met in July": "Kazananların temmuzda buluştuğu yer",
 "A huge city in ruins, cut by the River Spree and canals.": "Spree Nehri'nin ve kanalların kestiği, yıkıntı halinde dev bir kent.",
@@ -84,6 +86,8 @@
 "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.": "Bu bir taslaktır. Ana olaylar aşağıdaki kaynaklardan gelir; birlik büyüklükleri, konumlar, yollar ve saatler ise ölçülmemiş, savaşın nasıl gittiğini göstermek için canlandırılmıştır.",
 "The ground": "Arazi",
 "Hills are modern elevation data, shrunk 4.5 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration.": "Tepeler modern yükseklik verisidir, bütün alan sığsın diye 4,5:1 oranında küçültüldü, gerçek yüksekliğinin 1,2 katı çizildi. Nehirler, kıyılar, ormanlar ve yapılar o zamandan beri değişti. Ağaçlar süstür.",
+"Damage to the houses": "Evlerdeki hasar",
+"The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.": "Bombardımanın, top ateşinin ya da yangının zamanı anlatılara dayanır. Her an kaç evin yıkıldığı tahmindir, hangileri olduğu ise bilinmiyor.",
 "Numbers, commanders and course": "Sayılar, komutanlar ve savaşın gidişi",
 "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data": "Yükseklik SRTM, GMTED2010, ETOPO1, EU-DEM ve başka açık verilerden"
 }

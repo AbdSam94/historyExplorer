@@ -11,7 +11,7 @@ city Ulundi -28.335 31.417 King Cetshwayo's capital
 place hill 571 0 Isandlwana :: 
 place hill -1633 0 Conical Hill :: 
 place hill -327 -2223 Nyoni ridge :: The heights that hid the Zulu army.
-place opencamp 260 30 British camp :: Rows of tents, without a wall or a ditch.
+place opencamp 860 -20 British camp :: Rows of tents, without a wall or a ditch.
 place pass 653 556 The saddle :: The road back to Natal.
 side a #1f7a6a
 side b #b8322c
@@ -31,9 +31,9 @@ unit z_re a foot 3500 zulu 200,-4700,0,800,180 The reserve :: The older men. The
 . | 700,-3300 | 1700,-1700 | 2100,-200 | 2400,1100,30 | 3600,2700,40
 unit b_24 b foot 580 british-colonial 250,-60,180,350,40 24th Regiment :: Five companies and one more, under Henry Pulleine.
 . | 100,-250 | !100,-560,175,1200,20 *0.95 | !100,-250,175,900,30 *0.6 | !400,120,175,300,120 *0.05 | *0
-unit b_n b foot 700 zulu 100,100,180,400,60 Natal Native Contingent :: African soldiers on the British side. Only one man in ten had a gun.
+unit b_n b foot 700 natal-native 100,100,180,400,60 Natal Native Contingent :: African soldiers on the British side. Only one man in ten had a gun.
 . | -200,-300 | !-350,-480,170,300,40 *0.9 | ~250,100,40 *0.6 | ~800,700,45 *0.35 | *0.3
-unit b_d b horse 450 boer:.4,cossack:.6 900,1000,-60,120,100 Durnford's riders :: Mostly African horsemen from Natal, who fought very well.
+unit b_d b horse 450 boer:.4,natal-carbine-rider:.6 900,1000,-60,120,100 Durnford's riders :: Mostly African horsemen from Natal, who fought very well.
 400,300 @0.5-0.95 | -1500,-300,-60 | !-1300,600,-90,400,40 *0.92 | ~0,350,80 *0.7 | ~!900,900,50 *0.45 | *0.3
 unit b_m b foot 70 british-colonial 200,60,180,120,60 Men of the camp :: Cooks, clerks, drivers and medical staff.
 . | . | . | . | !*0.1 | *0

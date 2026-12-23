@@ -2327,6 +2327,10 @@
     ]
    ],
    "altitude": 130,
+   "sortie": {
+    "radius": 1200.0,
+    "bombs": true
+   },
    "from": "05:10",
    "until": "08:40"
   },
@@ -3411,7 +3415,21 @@
    "kind": "town",
    "r": -3359.0,
    "f": 1414.0,
-   "note": ""
+   "note": "",
+   "ruin": [
+    [
+     "05:10",
+     0.0
+    ],
+    [
+     "06:40",
+     0.1
+    ],
+    [
+     "16:40",
+     0.35
+    ]
+   ]
   },
   {
    "name": "Bayeux",
@@ -3451,6 +3469,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 9 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

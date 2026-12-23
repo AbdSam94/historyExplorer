@@ -65,5 +65,12 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
   - `kind: "fort"` with `size` draws a small walled square. `kind: "bridge"` crosses the river at the nearest point (`style: "wood"`, `length` and `turn` are optional).
   - Nothing is built in water. A village moves up to 200 m to dry ground, or up to 500 m when all of it was in water.
 
+  - A camp gets tents that fit the time and place (tipi, yurt, ridge, desert, pavilion, bell, wagon, huts). `style` on the camp chooses another. Men walk round tents and houses.
+  - `kind: "chain"` with `line`: a chain on floats across a harbour. `kind: "logroad"` with `line` and optional `width`: a road of logs for ships. A ship unit with `"hauled": true` loses its sail and oars and stands on rollers wherever the ground is dry.
+  - Walls and forts can break: `"breaches": [{ "r", "f", "width": 140, "from": "08:00", "open": "15:00" }]`. The guns start to hurt the wall at `from`; at `open` it is down and a low heap of rubble stays.
+  - `from` and `until` (clock times) on a bridge, wall, trench, fort, chain or log road: it is only there between them. A bridge leaves its stumps. `"pontoon": true` makes a bridge of boats. Towns, houses and tents do not come and go.
+- Ground beyond the measured square (1.5 to 4.5 km) is invented: the hills are mirrored and run out into a plain, rivers flow on, narrow arms of the sea end in a cove. Keep land units inside the square all the same.
+- Single fighters: a unit with `"men": 1` and `"duel": "<id of the opponent>"` is drawn three times as large, always with its name, and as a ring in 2D. Give it `from` and `until`, `"fight": [[from, until, "all"]]`, and put the pair about 2.8 times `figure.height` apart (28 m at 10). While such units are out, the 2D view looks at them. `"marker": "light"` draws a column of light and no person.
+
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.

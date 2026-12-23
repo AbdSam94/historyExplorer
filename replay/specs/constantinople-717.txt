@@ -11,10 +11,13 @@ where Constantinople, today Istanbul :: A city on a point of land, with sea on t
 city Chalcedon 40.985 29.025 On the Asian shore
 city Amorium 39.020 31.289 Where Leo first tricked Maslama
 city Pliska 43.387 27.131 Capital of the Bulgars
-wall 14 1134,151 712,403 267,605 -222,756 -845,790 Theodosian Walls :: Three hundred years old and never broken.
+wall 14 1133,60 1191,107 1177,124 1120,164 1062,194 995,194 920,167 844,251 782,315 697,369 524,510 386,628 191,732 48,769 -168,755 -315,782 -577,823 -835,769 -920,752 -1049,826 -1084,809 Theodosian Walls :: Three hundred years old and never broken.
+wall 10 142,-1327 131,-1217 120,-1108 177,-923 231,-739 327,-641 444,-544 586,-460 637,-372 689,-285 822,-184 977,-63 1055,-11 1133,60 Sea walls on the Golden Horn :: The line between the parts that are left is approximate.
+wall 10 -1084,809 -986,661 -897,584 -791,487 -662,419 -571,345 -510,261 -471,191 -435,62 -400,-67 -393,-201 -386,-335 -411,-487 -435,-638 -444,-755 -453,-873 -462,-971 -471,-1068 -448,-1199 -400,-1246 -283,-1360 -173,-1404 -4,-1407 80,-1407 142,-1327 Sea walls on the Sea of Marmara :: The line between the parts that are left is approximate.
+chain;from=2.8 168,-1125 391,-1095 The harbour chain :: Closed on the night after the fight at sea.
 wall 5 1557,1243 756,1747 -44,2016 -1156,2184 Arab siege wall :: A double wall of stones, one face to the city and one to the open country.
 place town -196 -1176 Hagia Sophia :: The great church near the tip of the city.
-place camp 0 2520 Maslama's camp :: Between the two siege walls.
+place camp 0 2470 Maslama's camp :: Between the two siege walls.
 place water 445 -773 The Golden Horn :: Closed with a chain.
 phase 150 06:00 August 717: the city is closed in :: Maslama, brother of the caliph, brings a huge army over the Hellespont and builds a wall right across the land side. Inside is Leo, emperor for only a few months. :: attested=The siege wall and the start in the summer of 717. ; disputed=Arab numbers. Al-Mas'udi gives 120,000 men, and Theophanes gives 1,800 ships.
 phase 120 3 September: fire on the sea :: The fleet arrives and sails for the Bosphorus. The wind drops, and Leo's ships come out with Greek fire, a burning liquid blown from pipes. That night a chain closes the harbour. :: attested=The attack with Greek fire on the rearguard and the chain.
@@ -22,6 +25,7 @@ phase 150 The winter :: Snow lies on the ground for weeks. The army outside runs
 phase 120 Spring 718: crews change sides :: New fleets come from Egypt and Africa. Many of their sailors are Christians. They row over to the city by night and tell Leo where the ships are hidden. He burns them. :: attested=The desertion of the Christian crews and the destruction of the fleets.
 phase 120 The Bulgars :: Leo's ally Tervel, khan of the Bulgars, falls on the camp from the north-west. The army that besieges the city is now besieged itself. :: attested=The Bulgar attacks and a heavy Arab defeat. ; approximate=When the main attack came.
 phase 120 15 August 718: they leave :: After a year the caliph calls the army home. Storms wreck most of the ships on the way. Constantinople stays Christian for seven more centuries. :: attested=The withdrawal on 15 August 718 and the losses at sea. ; disputed=The dead: 150,000 to 300,000 in old books.
+flood 150,-1750 420,-1750 520,-1200 400,-1000 150,-1000
 unit b_w a foot 9000 byzantine 0,605,0,1700,40 Men on the walls :: Soldiers and townspeople.
 . | . | *0.9611 | . | !. *0.9351 | .
 unit b_r a foot 5900 byzantine 44,101,0,700,70 Reserve :: Inside the city, with grain for a year in store.
@@ -37,6 +41,6 @@ unit a_2 b foot 34000 saracen -623,2016,180,1000,200 Maslama's army, south :: Cl
 unit a_c b horse 10000 saracen-rider -133,2688,180,1000,120 Arab cavalry :: Most of the horses were eaten in the winter.
 . | . | . *0.433 | . *0.3764 | !445,2789,40 *0.2063 | ~-667,4368,350 *0.1723
 unit a_f b ship 700 galley -2180,1512,190,900,500 The Arab fleet :: Large transports and warships.
-. | !-890,-1915,110,320,700 *0.9093 | 1646,-3091,124,180,560 *0.8299 | . *0.7732 | . *0.7165 | ~-890,-1915,290,300,800 *0.3197
-unit a_n b ship 300 galley -4359,-3192,120,600,300 New fleets from Egypt and Africa :: Anchored on the Asian side.
+. | !-890,-1915,110,320,700 *0.9093 | 1646,-3091,124,180,560 *0.8299 | . *0.7732 | . *0.7165 | ~-890,-1915,290,300,400 *0.3197
+unit a_n b ship;wet 300 galley -4359,-3192,120,600,300 New fleets from Egypt and Africa :: Anchored on the Asian side.
 . | . | . | !-3158,-3259,120 @0-0.5 *0.02 | *0.02 | .

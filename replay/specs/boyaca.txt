@@ -11,7 +11,7 @@ city Bogotá 4.711 -74.072 Capital of the viceroyalty, 110 km away
 city Tunja 5.535 -73.367 Held by Bolívar since 5 August
 river 25 -5000,300 -2000,150 -600,60 0,0 700,-60 2000,100 5000,0 Teatinos stream :: Small, but the banks are steep.
 place town -200 -750 Casa de Teja :: The tiled house where the vanguard stopped to eat.
-place pass 0 0 Bridge of Boyacá :: 
+place bridge;length=70 0 -52 Bridge of Boyacá :: 
 side a #b88a1e
 side b #b8322c
 phase 75 12:30 A race for the bridge :: In the rainy season Simón Bolívar has led his army over the freezing Andes. Now a Spanish army under Barreiro hurries to Bogotá to defend it. Both must pass this bridge. :: attested=The crossing of the Andes and the race. ; estimated=About 2,850 patriots and 2,670 royalists.

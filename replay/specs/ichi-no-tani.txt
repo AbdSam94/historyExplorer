@@ -9,8 +9,8 @@ flood 801,-2234 667,-1758 222,-1502 -89,-1428 -489,-916 -712,-293 -1423,-293 -14
 where The shore of Kobe, Japan :: A strip of beach between steep hills and the sea, about 10 km long. :: The two ends of the camp are known. The slope that Yoshitsune came down is still argued about.
 city Kyoto 35.012 135.768 The capital, held by the Minamoto
 city Yashima 34.360 134.100 Where the Taira went next
-place camp 1290 -1831 Ikuta Shrine :: The eastern gate of the camp, in the woods.
-place camp -979 1538 Ichi-no-Tani :: The western gate, under the cliffs.
+place pass 1290 -1831 Ikuta Shrine :: The eastern gate of the camp, in the woods.
+place pass -979 1538 Ichi-no-Tani :: The western gate, under the cliffs.
 place hill -178 1282 The steep slope :: Horses could hardly stand on it, says the old story.
 place water -712 366 Taira ships :: Anchored close to the beach.
 phase 60 05:30 Between hills and sea :: The Taira clan once ruled Japan. Driven from Kyoto, it has closed off this beach with walls at both ends. The child emperor waits on a ship. The Minamoto want him and the holy treasures back. :: attested=The fortified camp between the mountains and the sea. ; approximate=The numbers.

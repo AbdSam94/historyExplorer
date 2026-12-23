@@ -53,6 +53,6 @@ unit u_t b tank 60 tank 500,350,0,120,200 Tanks ::
 . | !. | !*0.9 | !. | 960,-800,170 *0.75 @0-1 | 1240,-3100
 unit u_3 b foot 8000 american-1944 1300,-3300,0,500,250 3rd Division :: It came up from the coast to keep the pass open.
 . | . | . | 1230,-2700 | !1150,-2000,-10 *0.95 | 1300,-3600,180
-unit u_p b plane 200 plane-blue 2300,-4800,-20,700,400 Aircraft :: Without them, all agreed, nobody would have got out.
+unit u_p b plane;bombs=700 200 plane-blue 2300,-4800,-20,700,400 Aircraft :: Without them, all agreed, nobody would have got out.
 - | - | !700,1600 | !-500,1400,-20 | !900,-900 | 2000,-3700
 doubt disputed Victory or defeat? :: Both sides are proud of it. China drove the UN out of the north. The Marines broke seven divisions and brought out their wounded and their equipment.

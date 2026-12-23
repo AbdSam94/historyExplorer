@@ -8,8 +8,10 @@ where Near Clermont-Ferrand, central France :: A steep flat-topped hill about 36
 city Alesia 47.537 4.500 Where the war was decided later that year
 city Avaricum 47.081 2.399 Stormed by Caesar a few weeks before
 place town 0 -500 Gergovia :: The town of the Arverni, 1,500 m long.
-place camp -2800 300 Main Roman camp :: In the plain to the east.
-place camp -250 1500 Small Roman camp :: On a hill taken by night, linked to the main camp by a double ditch.
+place camp -3050 200 Main Roman camp :: In the plain to the east.
+place camp -150 1400 Small Roman camp :: On a hill taken by night, linked to the main camp by a double ditch.
+wall 12 -680,-350 680,-350 620,-760 -620,-760 -680,-350 Town wall :: The exact line is approximate.
+trench 3 -950,330 -300,300 300,300 900,330 Stone wall :: Six feet high, half way up the slope, says Caesar.
 phase 90 08:00 A stronghold on a hill :: Caesar follows Vercingetorix to his home town. The Gauls camp all over the upper slope behind a stone wall. An assault looks hopeless, so Caesar takes a small hill to cut off water. :: attested=The two camps and the double ditch (Caesar).
 phase 60 The trick :: Caesar sends mule drivers with helmets round the west side to look like cavalry. The Gauls rush to fortify that end, and the slope facing the small camp is left almost empty. :: attested=The false cavalry and the empty camps.
 phase 40 Too good to stop :: Three legions climb the slope, jump the wall and take three camps. Caesar has the trumpets blown to call them back. Most do not hear, or do not want to. :: attested=The ignored recall. ; disputed=Some historians think Caesar invented the recall to excuse a failed assault.

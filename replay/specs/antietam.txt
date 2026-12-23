@@ -13,7 +13,7 @@ river 30 5000,-2200 3000,-1500 1500,-1250 445,-1100 -500,-850 -1489,-590 -2600,1
 place town 830 344 The Cornfield :: David Miller's field. It changed hands many times in the morning.
 place town;landmark=church;count=1 356 269 Dunker Church :: A small white church of a peaceful sect.
 place pass -22 -86 Sunken Road :: Called Bloody Lane since that day.
-place pass -1489 -590 Burnside Bridge :: 
+place bridge -1479 -574 Burnside Bridge :: 
 place town -926 372 Sharpsburg :: 
 place hill 445 -1661 Pry house :: McClellan watched the battle from here.
 wood 850,-150 1250,-100 1250,220 800,180
@@ -40,7 +40,7 @@ unit u_9 a foot 12500 union -1500,-1500,275,900,250 Burnside's corps ::
 . | !-1450,-900 | !. *0.97 | !-1450,-450 *0.95 | !-1150,120,290,1000,150 *0.82 | -1350,-400 *0.81
 unit u_r a foot 33000 union 100,-2200,270,1700,300 Two corps and other troops in reserve :: Porter's and Franklin's men. Most of them never fired a shot.
 . | . | . | . | . | .
-unit u_c a horse 3500 union -200,-1700,270,500,120 Pleasonton's cavalry :: 
+unit u_c a horse;dry 3500 union -200,-1700,270,500,120 Pleasonton's cavalry :: 
 . | . | -200,-900 | . | . | .
 unit u_g a gun 50 field-gun 200,-1350,270,2200,30 Union guns :: The heavy guns fired across the creek.
 !. | !. | !. | !. | !. | .
@@ -54,7 +54,7 @@ unit c_d b foot 6500 confederate 0,60,90,650,90 D. H. Hill's and Anderson's men 
 . | !-20,-40 | !-20,-40 *0.62 @0-0.1 | -100,300 | . | .
 unit c_l b foot 6000 confederate -1000,60,95,900,100 Longstreet's right :: 
 . | . | . | !-1050,80 | !-1000,230 *0.8 | -1000,100 *0.79
-unit c_t b foot 450 confederate -1480,-480,90,200,50 Toombs's Georgians :: 
+unit c_t b foot;dry 450 confederate -1480,-480,90,200,50 Toombs's Georgians :: 
 . | !. *0.93 | !. *0.75 | ~-1300,150,280 *0.7 | . | .
 unit c_ap b foot 3300 confederate -3200,2700,60,250,300 A. P. Hill's division :: They marched from Harpers Ferry in seven hours.
 - | - | - | -2300,1500 | !-1500,300,70,600,120 *0.87 | !-1500,0

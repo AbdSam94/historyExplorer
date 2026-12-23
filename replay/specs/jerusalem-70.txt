@@ -10,12 +10,16 @@ city Caesarea 32.500 34.892 Titus's base on the coast
 city Masada 31.315 35.354 The last fortress to fall, three years later
 wall 13 865,397 784,1239 270,1541 -203,1350 -419,508 First Wall :: The oldest line, round the Upper and Lower City.
 wall 13 865,397 1027,-79 649,-842 -68,-747 -351,-349 Third Wall :: Built in a hurry against the Romans.
+breach 307,-797,120 2 2.8
 wall 11 744,397 379,-79 27,-254 Second Wall :: Its exact line is not known.
+breach 200,-165,110 3 3.6
 wall 16 27,-254 -324,-318 -419,508 -135,508 27,-254 Temple Mount :: Herod's great platform.
+breach -62,-270,100 4.5 5.6
 place town;landmark=temple -189 159 The Temple :: Rebuilt by Herod and still new.
 place town -27 -286 Antonia fortress :: It looked down into the Temple courts.
 place hill -1487 127 Mount of Olives :: Camp of the Tenth Legion.
 place water -703 -159 Kidron valley :: Too steep for siege machines.
+ruin The Temple :: 5=0 6=.9
 phase 150 06:00 A crowded city :: Titus arrives in April with four legions, while the city is full of people for Passover. Inside, three rebel groups have been fighting each other. The attack makes them work together. :: attested=The three groups under Simon bar Giora, John of Gischala and Eleazar ben Simon. ; disputed=Josephus says over a million people were inside. Historians think far fewer.
 phase 150 The Third Wall falls :: Rams and towers work on the northern wall. After 15 days the Romans break through. The next wall follows within days. :: attested=The Third Wall was breached after 15 days.
 phase 150 Ramps and hunger :: The Romans raise ramps against the Antonia fortress, and the defenders dig under them. A wall is built round the whole city, and people inside starve. :: attested=The ramps against the Antonia took 17 days. ; approximate=The wall round the city is told by Josephus and is not drawn here.

@@ -10,9 +10,10 @@ city Jerusalem 31.778 35.235 Fell to Titus three years earlier
 city En Gedi 31.461 35.392 Town raided by the rebels for food
 wall 4 -1520,-174 -1334,856 -500,1411 797,1331 1631,618 1446,-412 890,-1014 -222,-919 -964,-729 -1520,-174 Siege wall :: A stone wall right round the rock, so that nobody could slip away.
 wall 5 -556,-95 -315,254 241,254 649,-16 426,-222 -130,-222 -556,-95 Herod's wall :: The wall round the edge of the summit.
+breach -19,-222,80 4 4.9
 place town -463 -63 Northern palace :: Built by Herod on three ledges.
 place hill -19 -412 The ramp :: On a spur of rock on the western side.
-place camp -463 -1014 Silva's camp :: The main legion camp.
+place camp -463 -1214 Silva's camp :: The main legion camp.
 phase 150 06:00 The last fortress :: Jerusalem has fallen, but a group of rebels called the Sicarii still lives on this rock with their families. Silva arrives with the Tenth Legion and builds eight camps. :: attested=The Tenth Legion under Silva, and about 960 people on the rock.
 phase 150 A wall in the desert :: The Romans close the rock in with a stone wall. Water and food have to be carried in from far away. The people above have full cisterns and stores. :: attested=The wall round the rock.
 phase 180 Building the ramp :: On the western side, the Romans pile earth and stones on a natural spur until it reaches the wall. Thousands of labourers carry the loads. :: attested=The ramp on the western side. ; approximate=The number of labourers.

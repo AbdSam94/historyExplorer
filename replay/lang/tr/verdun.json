@@ -12,8 +12,8 @@
 "The forts come back": "Kaleler geri alınıyor",
 "In October the French take Douaumont again, in one day. In December the front is almost back where it began. Some 700,000 men are dead, wounded or missing. In 1984 a French and a German leader stand here hand in hand.": "Ekimde Fransızlar Douaumont'u bir günde geri alır. Aralıkta cephe neredeyse başladığı yerdedir. 700.000 kadar kişi ölü, yaralı ya da kayıptır. 1984'te bir Fransız ve bir Alman lider burada el ele durur.",
 "Verdun": "Verdun",
-"The hills north of Verdun": "Verdun'ün kuzeyindeki tepeler",
 "France": "Fransa",
+"The hills north of Verdun": "Verdun'ün kuzeyindeki tepeler",
 "Where it happened": "Nerede oldu",
 "Philippe Pétain": "Philippe Pétain",
 "Robert Nivelle": "Robert Nivelle",
@@ -80,6 +80,8 @@
 "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.": "Bu bir taslaktır. Ana olaylar aşağıdaki kaynaklardan gelir; birlik büyüklükleri, konumlar, yollar ve saatler ise ölçülmemiş, savaşın nasıl gittiğini göstermek için canlandırılmıştır.",
 "The ground": "Arazi",
 "Hills are modern elevation data, shrunk 3 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration.": "Tepeler modern yükseklik verisidir, bütün alan sığsın diye 3:1 oranında küçültüldü, gerçek yüksekliğinin 1,5 katı çizildi. Nehirler, kıyılar, ormanlar ve yapılar o zamandan beri değişti. Ağaçlar süstür.",
+"Damage to the houses": "Evlerdeki hasar",
+"The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.": "Bombardımanın, top ateşinin ya da yangının zamanı anlatılara dayanır. Her an kaç evin yıkıldığı tahmindir, hangileri olduğu ise bilinmiyor.",
 "Numbers, commanders and course": "Sayılar, komutanlar ve savaşın gidişi",
 "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data": "Yükseklik SRTM, GMTED2010, ETOPO1, EU-DEM ve başka açık verilerden"
 }

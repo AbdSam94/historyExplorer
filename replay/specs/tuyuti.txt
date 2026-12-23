@@ -13,8 +13,8 @@ city Corrientes -27.480 -58.834 In Argentina, across the river
 city Humaitá -27.067 -58.500 The fortress that closed the river
 wood -4600,-1700 -2300,-1500 -1900,-200 -2200,700 -4500,900
 wood 2600,-200 4600,-600 4800,900 2900,800
-place opencamp -500 -1700 Brazilian camp ::
-place opencamp 1300 -1700 Argentine camp ::
+place opencamp -500 -1850 Brazilian camp ::
+place opencamp 1200 -1700 Argentine camp ::
 place opencamp 300 2600 Paraguayan camp ::
 trench 6 -520,-330 -200,-290 200,-290 520,-330 Mallet's ditch :: Hidden in the grass in front of the guns.
 side a #3f9a4f

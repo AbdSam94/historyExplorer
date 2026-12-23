@@ -1772,7 +1772,16 @@
    ],
    "r": 275.0,
    "f": -564.0,
-   "note": "The citadel, on a mound as high as a house of six floors."
+   "note": "The citadel, on a mound as high as a house of six floors.",
+   "breaches": [
+    {
+     "r": 144.0,
+     "f": -294.0,
+     "width": 90.0,
+     "from": "13:30",
+     "open": "14:15"
+    }
+   ]
   },
   {
    "name": "The Ark",
@@ -1793,7 +1802,17 @@
    "kind": "city",
    "r": 51.0,
    "f": 393.0,
-   "note": "A city of scholars and one of the richest in Asia."
+   "note": "A city of scholars and one of the richest in Asia.",
+   "ruin": [
+    [
+     "12:30",
+     0.0
+    ],
+    [
+     "13:30",
+     0.75
+    ]
+   ]
   }
  ],
  "alternatives": [],
@@ -1817,6 +1836,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

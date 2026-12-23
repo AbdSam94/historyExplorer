@@ -12,10 +12,12 @@ city Shanghai 31.230 121.473 For comparison on the map
 wall 13 -1281,1029 1239,1029 1239,-1112 -1281,-1112 -1281,1029 Walls of Zhongdu :: 12 m high and almost 15 m thick at the foot, with 13 gates and more than 900 towers.
 place town -256 56 Imperial palace :: Home of the Jin emperors, burned in 1215.
 place town 555 -389 Zhongdu :: The capital of northern China, with several hundred thousand people.
-place camp 0 1835 Northern fort village :: One of four outside the walls, each with 4,000 men.
-place camp 0 -1890 Southern fort village :: Joined to the city by a tunnel.
-place camp 1965 -56 Eastern fort village :: With its own stores.
-place camp -2007 -56 Western fort village :: On the road to the mountains.
+place fort;size=320 0 1835 Northern fort village :: One of four outside the walls, each with 4,000 men.
+place fort;size=320 0 -1890 Southern fort village :: Joined to the city by a tunnel.
+place fort;size=320 1965 -56 Eastern fort village :: With its own stores.
+place fort;size=320 -2007 -56 Western fort village :: On the road to the mountains.
+ruin Zhongdu :: 6=0 7=.6
+ruin Imperial palace :: 6=0 7=.8
 phase 90 06:00 Early 1214: at the walls of the emperor :: In three years the Mongols have beaten every Jin army in the field. Now Genghis Khan camps outside the capital. His men attack the walls and fail. Shots from the towers and the four forts catch them from both sides. :: attested=The walls, the four forts and the failed attacks.
 phase 90 Spring 1214: peace for a princess :: Sickness spreads in the Mongol camp, and there is little to eat. The new emperor offers gold, silk, horses and a princess. Genghis Khan takes them and rides away. :: attested=The epidemic, the tribute and the princess.
 phase 90 Summer 1214: the emperor leaves :: The emperor no longer feels safe here. He moves his court to Kaifeng, far in the south. Genghis Khan calls it a broken promise and sends his men back. :: attested=The move to Kaifeng and the return of the Mongols.

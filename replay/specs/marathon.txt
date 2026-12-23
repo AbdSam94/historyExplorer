@@ -9,7 +9,7 @@ where Marathon, north-east of Athens :: A flat plain between the hills and the s
 city Athens 37.975 23.734 Home of most of the army
 city Eretria 38.398 23.790 Burned by the Persians a few days earlier
 place hill 0 0 Burial mound :: The Soros, about 9 m high, raised over the 192 Athenian dead.
-place camp -650 -1100 Athenian camp :: On a spur of Mount Agrieliki, by a shrine of Heracles. Position approximate.
+place camp -650 -900 Athenian camp :: On a spur of Mount Agrieliki, by a shrine of Heracles. Position approximate.
 place water -150 3300 Great marsh :: Drained today. Many Persians died in it.
 phase 120 05:30 Five days of waiting :: The Persians have landed 25,000 men on the beach. About 10,000 Athenians and 1,000 Plataeans block the roads out. Sparta will not march until its festival ends. Miltiades persuades the other generals to fight now. :: attested=The wait and the debate among the generals (Herodotus). ; disputed=Why they fought that day. One theory is that the Persian cavalry had left.
 phase 40 The long line :: To match the Persian front, the Greeks thin their centre to four ranks and keep eight on the wings. The gap between the armies is about 1,500 m. :: attested=A weak centre and strong wings. The distance is the eight stadia of Herodotus.
@@ -37,5 +37,5 @@ unit p_ar b light 2000 persian-archer -150,440,180,1300,30 Archers :: They had o
 -150,340 | . | !-150,120 *0.9852 | ~-150,700 *0.926 | ~200,1900 *0.889 | ~600,3300 *0.8151
 unit p_cv b horse 800 persian-rider 560,2700,200,300,60 Horsemen :: Whether they were still ashore is one of the puzzles of the battle.
 . | 640,3300 | . | . | . | .
-unit p_sh b ship 120 galley 900,3300,130,1500,150 Persian ships :: Drawn up along the northern beach. Herodotus counts 600 in all.
+unit p_sh b ship;wet 120 galley 900,3300,130,1500,150 Persian ships :: Drawn up along the northern beach. Herodotus counts 600 in all.
 . | . | . | . | . | !1250,3150 *0.9926

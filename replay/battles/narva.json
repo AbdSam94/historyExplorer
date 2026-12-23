@@ -2255,6 +2255,15 @@
    "r": 0.0,
    "f": 60.0,
    "note": "The strongest point of the Russian line."
+  },
+  {
+   "name": "The bridge",
+   "kind": "bridge",
+   "r": -1208.0,
+   "f": 1801.0,
+   "note": "The only bridge behind the Russian lines. It broke under the crowd. Position approximate.",
+   "style": "wood",
+   "until": "16:21"
   }
  ],
  "alternatives": [],

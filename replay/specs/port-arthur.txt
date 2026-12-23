@@ -52,7 +52,7 @@ unit r_r b foot 11000 russian-1914 -200,1100,180,900,200 Reserve and sailors ::
 . | *0.95 | !1500,1050 *0.72 | 0,1100 | *0.66 | .
 unit r_g b gun 60 siege-gun -300,0,180,2700,30 Russian guns :: 
 !. *0.95 | !. *0.9 | !. *0.85 | . *0.8 | !*0.6 | .
-unit r_s b ship 5 battleship -480,1800,60,500,250 Russian battleships :: The Sevastopol went out to sea and was sunk by her own captain.
+unit r_s b ship;wet 5 battleship -480,1800,60,500,250 Russian battleships :: The Sevastopol went out to sea and was sunk by her own captain.
 . | . | . | !*0.2 | . | .
 view 1 0,-300,4300,-20,28
 view 4 200,1300,2600,20,28

@@ -11,7 +11,7 @@ city Kyoto 35.012 135.768 The imperial capital
 place hill 970 820 Sasao :: Ishida Mitsunari's post.
 place hill -1720 950 Mount Matsuo :: Kobayakawa Hideaki watched from here.
 place hill -1900 -4600 Mount Nangū :: The Mōri army stood here and never came down.
-place camp -200 -1500 Momokubari :: Ieyasu's first post.
+place hill -200 -1500 Momokubari :: Ieyasu's first post.
 side a #c79a18
 side b #4b3a8a
 phase 90 07:00 Fog in the valley :: Two halves of Japan meet to decide who will rule in place of a seven-year-old boy. Ishida Mitsunari's army holds the slopes in the west. Tokugawa Ieyasu comes up the road from the east. Nobody can see anything. :: attested=The dense fog and the first accidental contact of the two armies.

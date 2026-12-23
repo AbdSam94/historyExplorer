@@ -10,6 +10,7 @@ city Halle 51.483 11.970 Where Pappenheim had been sent, and from where he raced
 place town -1140 260 Lützen :: Set on fire by Wallenstein's men, so that smoke blew over the field.
 place hill -700 420 Windmill Hill :: Three windmills and the main imperial battery stood here.
 trench 5 -800,30 0,20 900,10 1500,0 Road ditch :: The ditches along the Leipzig road, dug deeper and filled with musketeers.
+ruin Lützen :: 1.5=0 3=.5 5=.6
 side a #1668a8
 side b #b8232f
 phase 90 09:30 Fog :: Winter is coming and Wallenstein has sent part of his army away. Gustavus Adolphus sees his chance, but a stream and thick fog cost him the morning. Couriers ride to call Pappenheim back. :: attested=The delay at the canal, the mist and the recall of Pappenheim.

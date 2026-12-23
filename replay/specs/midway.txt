@@ -20,6 +20,7 @@ view 4 -1750,1300,900,35,18
 view 5 2950,2750,1000,-40,20
 view 6 -1500,1800,1000,30,18
 view 7 3050,2600,1500,-20,26
+ruin Midway Atoll :: 1.6=0 1.95=.35
 side a #1668a8
 side b #b8232f
 phase 120 04:30 Midway is bombed :: Admiral Nagumo's four carriers send 108 aircraft against the island. He does not know that the Americans have read Japanese codes and that three American carriers are waiting to the north-east. :: attested=The launch at 04:30, about 108 aircraft, and the broken codes.

@@ -15,6 +15,7 @@ city Portobelo 9.554 -79.655 Vernon had taken it in 1739 with six ships
 place city;landmark=church -480 2650 Cartagena :: The richest port of Spanish South America.
 place fort;size=170 48 2556 San Lázaro :: Also called San Felipe de Barajas. A steep fort on a hill.
 place fort;size=150 -1850 -1960 San Luis :: The fort that guarded the entrance, with 300 men and 49 guns.
+breach -1925,-1885,90 2 2.8
 place fort;size=90 -1640 -2170 San José ::
 place hill 657 2423 La Popa :: The hill with a monastery.
 side a #d9a51c
@@ -31,7 +32,7 @@ phase 110 Victory, almost :: The fleet sails into the great bay. The Spanish giv
 phase 100 20 April, before dawn :: The British attack San Lázaro at four in the morning, without having shot a hole in its walls. The ladders are ten feet too short. When the sun comes up, hundreds of men stand below the wall under fire. When Spanish soldiers march out of the city to cut them off from their ships, they run. :: attested=The hour, the missing breach, the short ladders and the column from the city.
 phase 130 Yellow fever :: The admiral and the general blame each other. In the wet heat yellow fever goes through the camps and ships. In a few days half of the soldiers on land cannot stand up any more. :: attested=The quarrel and the fall from 6,500 fit men to 3,200.
 phase 100 20 May: the fleet leaves :: After 67 days the British sail away. Some 18,000 of them are dead or too sick to serve. Of 3,600 men from the American colonies only 300 come home. Lezo dies less than four months later. Spain keeps its empire in America for 80 more years. :: attested=The 67 days, the losses and the death of Lezo. ; approximate=80 years.
-unit s_c a foot 1300 spanish-1700 -450,2560,170,700,120 Garrison of the city :: Under the viceroy Sebastián de Eslava.
+unit s_c a foot;dry 1300 spanish-1700 -450,2560,170,700,120 Garrison of the city :: Under the viceroy Sebastián de Eslava.
 . | . | . | -200,2540,120,300,100 | . | .
 unit s_l a foot 900 spanish-1700 30,2480,180,200,80 San Lázaro, Colonel Desnaux :: Carlos Desnaux was an engineer. He had defended San Luis too.
 . | . | . | !90,2430,150,250,70 *0.93 | . | .
@@ -41,13 +42,13 @@ unit s_i a foot 600 native-bow 250,2750,150,300,80 Archers :: Six hundred Indian
 . | . | . | !260,2550,150 *0.95 | . | .
 unit s_n a ship 6 sail -1300,-2150,250,300,60 Lezo's ships :: Six ships against twenty-nine.
 . | !*0.3 | *0 | - | - | -
-unit s_m a foot 700 militia -350,2750,60,400,80 Citizens and sailors :: Free Black men served here too.
+unit s_m a foot;dry 700 militia -350,2750,60,400,80 Citizens and sailors :: Free Black men served here too.
 . | . | . | . | . | .
-unit b_f b ship 29 frigate -2700,1900,90,2200,250 Ships of the line under Vernon :: The transports and small ships are not drawn.
+unit b_f b ship;wet 29 frigate -2700,1900,90,2200,250 Ships of the line under Vernon :: The transports and small ships are not drawn.
 -2600,500,110,2000,250 | !-2300,-2150,60,1300,250 *0.9 | -500,600,20,900,900 @0.1-0.95 | . | . | -2900,-3300,250,1500,400 @0.1-1
 unit b_a b foot 2500 redcoat-1700 -2020,-700,190,350,200 The men who took San Luis :: British soldiers. Afterwards the ships carried them across the bay.
 - | !-2050,-1480,180,380,130 *0.93 | - | - | - | -
-unit b_r b foot 2000 redcoat-1700 550,1150,0,300,150 British regiments :: Under Thomas Wentworth, who had never commanded a battle. They came ashore at a place called Texar de Gracias.
+unit b_r b foot;dry 2000 redcoat-1700 550,1150,0,300,150 British regiments :: Under Thomas Wentworth, who had never commanded a battle. They came ashore at a place called Texar de Gracias.
 - | - | 600,1750,-10,450,120 | 450,1950,-20 *0.9 | *0.45 | ~480,1150,180 *0.4
 unit b_g b foot 1500 redcoat-1700 450,1100,0,250,150 Grenadiers and Grant's column :: Chosen men for the attack on San Lázaro.
 - | - | 350,1900,-20,300,120 | !170,2330,-30,250,120 *0.55 @0-0.4 | ~450,1800,150 *0.3 | ~450,1150,180 *0.28

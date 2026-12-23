@@ -23,7 +23,7 @@ unit g_ce a ship 90 trireme 80,-900,0,340,160 Allied centre :: Ships of Corinth,
 . | 80,-650 | !80,-560 *0.9899 | !80,-20 *0.9296 | !150,550,15 *0.8794 | 600,1150,20 *0.8694
 unit g_sp a ship 60 trireme 420,-800,0,260,160 Spartans and Peloponnesians :: On the right, with Eurybiades, the official commander.
 . | 420,-600 | !420,-520 *0.9899 | !400,-20 *0.9296 | !480,520,15 *0.8794 | 880,1300,25 *0.8694
-unit g_ae a ship 41 trireme 700,-600,20,180,120 Aeginetans :: The best crews of the day by the prize given afterwards.
+unit g_ae a ship;wet 41 trireme 700,-600,20,180,120 Aeginetans :: The best crews of the day by the prize given afterwards.
 . | . | !. *0.9899 | !650,150,20 *0.9497 | 900,1200,35 | !1900,1900,40 *0.8995
 unit p_ph b ship 200 trireme 950,2300,200,400,300 Phoenicians :: The finest sailors in the king's fleet, on the right.
 . | -430,250,180,560,260 | !-430,-120 *0.9863 | !-700,250,180,520,300 *0.8627 | ~-500,1300 *0.7711 | ~1300,2500 *0.7528

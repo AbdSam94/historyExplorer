@@ -35,11 +35,11 @@ unit u_7 a foot 16000 american-1944 1200,-1500,0,500,200 7th Infantry Division :
 - | - | - | - | 600,1200 @0-1 | !200,4100 *0.98 @0-1
 unit u_t a tank 60 tank -100,-1900,0,250,100 Marine tanks :: 
 - | !-90,-1330,10,100,50 @0-0.6 | !-100,-700 | !-1300,2100 @0-1 *0.95 | !-1600,3800 *0.9 | !-1700,5000 *0.85
-unit u_s a ship 60 steam -300,-4300,0,1800,900 Fleet :: 230 ships and more in all.
--300,-3300 | . | -300,-2700 | . | . | .
-unit u_c a ship 6 steam -100,-2500,0,400,200 Destroyers :: They went in close, to make the guns on the island give themselves away.
+unit u_s a ship;wet 60 steam 2200,-3900,-20,900,450 Fleet :: 230 ships and more in all.
+1700,-3300 | . | 1300,-2600 | . | . | .
+unit u_c a ship;wet 6 steam -100,-2500,0,400,200 Destroyers :: They went in close, to make the guns on the island give themselves away.
 !. | !. | !. | . | . | .
-unit u_p a plane 120 plane-blue -500,-5000,0,900,400 Corsairs :: 
+unit u_p a plane;bombs=700 120 plane-blue -500,-5000,0,900,400 Corsairs :: 
 !0,-1300 | !0,-600 | !0,300 | !-1000,3400 | !-1200,4700 | .
 unit n_w b foot 500 chinese-1950 -80,-1330,180,130,60 Garrison of Wolmido :: 
 !*0.9 | !*0.05 | - | - | - | -

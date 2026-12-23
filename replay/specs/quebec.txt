@@ -33,11 +33,11 @@ unit b_v a light 240 redcoat-1700 700,-1500,-20,60,60 Light infantry ::
 500,-700 | 400,-500,180,300,30 | . | . | . | !400,-900,180
 unit f_r b foot 2000 french-1700 0,2100,180,800,80 French regulars :: The white-coated regiments of the line.
 . | 100,900 | !100,180 *0.95 @0-1 | !~100,300 *0.62 | ~100,1500,0 *0.52 | ~0,2300
-unit f_m b light 1000 levy,native-american -900,1900,180,400,80 Militia and Indigenous warriors :: They covered the retreat from the bushes.
+unit f_m b light 1000 militia,native-musket -900,1900,180,400,80 Militia and Indigenous warriors :: They covered the retreat from the bushes.
 !-900,400,120,300,200 *0.98 | !-900,250 *0.95 | !. *0.93 | !. *0.9 | !-800,700 *0.82 | -700,1700
-unit f_l b foot 400 french-1700,levy 700,2100,180,250,60 Troops by the river cliff :: 
+unit f_l b foot 400 french-1700,militia 700,2100,180,250,60 Troops by the river cliff :: 
 . | 750,900 | !720,230 | !~700,500 *0.75 | ~600,1500,0 *0.7 | .
-unit f_b b foot 1500 french-1700,levy 300,-5200,0,250,200 Bougainville's force :: On the march from Cap-Rouge. Not counted in the 3,400.
+unit f_b b foot 1500 french-1700,militia 300,-5200,0,250,200 Bougainville's force :: On the march from Cap-Rouge. Not counted in the 3,400.
 - | - | . | . | 300,-2900 | !300,-1700 *0.99
 unit f_g b gun 4 field-gun 100,1000,180,300,20 French guns :: Only a handful reached the field.
 . | !100,850 | !. | !. | *0.2 | .

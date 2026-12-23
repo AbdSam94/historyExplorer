@@ -21,6 +21,8 @@ place town -882 1204 Biggin Hill :: One of the most bombed airfields.
 place town 1129 4107 Duxford :: Base of the northern squadrons.
 place town -3856 355 Tangmere :: 
 place hill 1900 -1200 Radar towers :: They saw aircraft over France, 100 km away and more.
+ruin Biggin Hill :: 2=0 4=.4
+ruin London :: 4=0 5=.08 7=.2
 side a #1668a8
 side b #4d5a52
 phase 100 05:00 July 1940: the Channel :: France has fallen. Britain and its empire stand alone against Hitler. German aircraft attack ships in the Channel to draw out the British fighters. :: attested=The attacks on ships from early July.
@@ -37,13 +39,13 @@ unit r_10 a plane 450 plane-blue -4300,1500,150,900,300 10 Group, Brand ::
 . | !-3900,-300,160 *0.8 | !-3500,300 *0.6 | -3300,900 | !-3500,-200 *0.45 | -4000,1200 *0.42
 unit r_13 a plane 413 plane-blue 3400,4800,150,900,300 Squadrons from the north :: Tired squadrons went north to rest, and fresh ones came south.
 . | 3000,4300 *0.85 | 1900,2600 *0.6 | . *0.45 | !1500,900 *0.3 | 2500,3500 *0.28
-unit l_2b b plane 900 bomber 3000,-3700,-25,1100,500 Bombers of Air Fleet 2 :: Heinkels, Dorniers and Junkers under Albert Kesselring.
+unit l_2b b plane;bombs=700 900 bomber 3000,-3700,-25,1100,500 Bombers of Air Fleet 2 :: Heinkels, Dorniers and Junkers under Albert Kesselring.
 !2000,-1700 *0.93 | !1500,-300 *0.78 | !-500,1000 *0.55 | !-700,1900 *0.42 | !-600,1900 *0.24 | ~2600,-3500,150 *0.2
 unit l_2f b plane 700 plane 2300,-3300,-25,1200,300 Fighters, Messerschmitt 109 :: Over London they had fuel for only about ten minutes.
 !1600,-1300 *0.92 | !1200,-100 *0.76 | !0,1100 *0.52 | !-300,1700 *0.4 | !200,1100 *0.24 | ~2500,-3200,150 *0.2
-unit l_3b b plane 700 bomber -3300,-4600,-10,1000,500 Air Fleet 3, Sperrle :: It flew from Normandy.
+unit l_3b b plane;bombs=700 700 bomber -3300,-4600,-10,1000,500 Air Fleet 3, Sperrle :: It flew from Normandy.
 !-3300,-2600 *0.93 | !-3700,-500 *0.75 | !-3200,0 *0.55 | -3000,-3000,-5 *0.5 | !-3600,-900 *0.3 | ~-3300,-4600,175 *0.26
-unit l_s b plane 250 plane 900,-3600,-15,700,250 Stukas and heavy fighters :: They were so slow that they were taken out of the battle in August.
+unit l_s b plane;bombs=500 250 plane 900,-3600,-15,700,250 Stukas and heavy fighters :: They were so slow that they were taken out of the battle in August.
 !700,-2000 *0.85 | !500,-900 *0.4 | ~700,-3600,170 *0.35 | . | . | .
 doubt approximate Strength :: The bars count down from the aircraft that each side had at the start. In truth factories sent new ones all the time, and the British ended the battle with more fighters than before.
 doubt disputed How close was it? :: The old story says that the RAF was nearly beaten when the bombers turned to London. Newer studies show that British factories built more fighters than the German ones and that the Luftwaffe was wearing out faster.

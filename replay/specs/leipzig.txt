@@ -19,6 +19,7 @@ place town -132 -701 Probstheida :: The village that held on the third day.
 place town 1132 534 Paunsdorf :: 
 place town -1931 1136 Lindenau :: On the only road to the west.
 place town 360 1328 Schönefeld :: 
+place bridge;until=6.4 -1213 998 The Elster bridge :: The only way out to the west. It was blown up while thousands were still in the city.
 river 60 -1300,-5500 -1500,-2500 -1650,-1300 -1350,200 -1150,900 -1700,2200 -2700,3000 White Elster and Pleisse :: Two rivers and many ditches. One bridge led out.
 side a #8a5a1f
 side b #1668a8
@@ -46,13 +47,13 @@ unit c_bn a foot 50000 russian,austrian 4300,-1200,280,1500,200 Bennigsen's army
 - | - | - | 2800,-700 | !1350,200,275 *0.92 | !-200,700,280 *0.9
 unit c_gun a gun 60 field-gun 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.
 !0,-2500 | !. | . | . | !100,-1450 | 0,-600
-unit f_v b foot 40000 french-line -500,-1750,175,1800,200 Victor's, Poniatowski's and Lauriston's corps :: The Poles of Poniatowski held the river bank.
+unit f_v b foot;dry 40000 french-line -500,-1750,175,1800,200 Victor's, Poniatowski's and Lauriston's corps :: The Poles of Poniatowski held the river bank.
 !. *0.88 | !-500,-1850 *0.82 | . | . | !-450,-750 *0.66 | ~-1300,900,300,700,300 *0.45
 unit f_m b foot 25000 french-line 500,-1500,175,1000,200 Macdonald's corps :: 
 !700,-1750 *0.93 | !. *0.9 | . | . | !850,-150,120 *0.76 | ~-1200,1000,280,700,250 *0.5
 unit f_c b horse 10000 cuirassier,hussar -100,-900,180,1000,150 Murat's cavalry :: 
 . | !-150,-2300 *0.8 | -200,-1000 | . | . *0.75 | -2900,1200,275
-unit f_ma b foot 20000 french-line -1150,2150,-10,900,180 Marmont's corps :: 
+unit f_ma b foot;dry 20000 french-line -1150,2150,-10,900,180 Marmont's corps :: 
 . | . | !-1100,2250 *0.7 | -500,1500,0 | !0,1350,40 *0.58 | ~-1300,1000,250 *0.45
 unit f_n b foot 30000 french-line 300,1800,0,1100,200 Ney's men :: 
 . | . | !-100,1900 *0.96 | 500,900,50 | !550,900,60 *0.8 | ~-1250,1000,260,700,250 *0.55

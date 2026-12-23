@@ -9,16 +9,24 @@ clock days
 where Istanbul, Turkey :: The land walls of Constantinople, which ran about 5.5 km from the Golden Horn to the Sea of Marmara, and the harbour behind them. :: The walls still stand, so their line is well known. The shore has been widened since.
 city Edirne 41.677 26.556 Adrianople, the Ottoman capital until then
 city Gallipoli 40.410 26.671 Base of the Ottoman fleet
-wall 26 -1188,355 -592,211 0,0 89,-54 1005,-208 1498,206 The Theodosian walls :: A moat, an outer wall and an inner wall with towers, built about 1,000 years earlier.
+flood -400,2130 -375,1990 -385,1870 -385,1750 -390,1640 -450,1535 -520,1430 -590,1330 -660,1250 -730,1180 -760,1060 -800,930 -860,840 -1080,760 -1010,850 -1020,1000 -1000,1250 -980,1350 -930,1430 -740,1500 -650,1580 -580,1700 -575,1880 -650,1990 -725,2100
+wall 26 -1163,370 -1218,295 -1196,279 -1113,249 -1034,231 -953,253 -871,310 -752,233 -656,176 -537,138 -282,24 -78,-73 191,-135 375,-134 634,-47 819,-32 1149,3 1443,152 1539,199 1719,152 1757,183 The Theodosian walls :: A moat, an outer wall and an inner wall with towers, built about 1,000 years earlier. The line follows the walls that still stand.
+breach -185,-22,150 2 4.6
+wall 16 -405,2370 -345,2238 -318,2110 -323,1989 -328,1868 -330,1748 -332,1628 -397,1526 -462,1425 -527,1323 -599,1250 -671,1176 -705,1054 -738,932 -803,839 -867,767 -944,671 -1002,575 -1093,483 -1163,370 The sea walls on the Golden Horn :: One wall about 10 m high, 5.6 km long. The line between the parts that are left is approximate.
+wall 18 1757,183 1674,257 1591,330 1458,395 1298,478 1121,517 998,586 874,664 816,731 759,828 703,924 646,1021 612,1127 578,1234 543,1341 530,1468 517,1595 504,1722 477,1867 450,2011 429,2132 408,2252 339,2403 265,2444 182,2496 89,2548 -59,2562 -165,2549 -271,2525 -366,2484 -415,2366 The sea walls on the Sea of Marmara :: They stood almost at the water, 12 to 15 m high. The line between the parts that are left is approximate.
+wall 16 -690,1582 -794,1634 -824,1809 -876,1939 -855,2075 -736,2043 -681,1996 -607,1880 -617,1703 -690,1582 The walls of Galata :: The Genoese town had its own walls, enlarged several times up to the 1400s. Most were pulled down after 1864, so the course is approximate.
+chain -400,2125 -528,2065 -655,2000 The harbour chain :: An iron chain on floats, from the Tower of Eugenius to the Kastellion, a fort on the Galata side.
+logroad -1373,2430 -1150,1920 -940,1440 The log road :: Greased logs, over which the ships were pulled. The exact route is not known.
 place city 250 1300 Constantinople :: Once the largest city in Europe, by 1453 it held perhaps 50,000 people, with fields and ruins between the houses.
-place town 39 2250 Hagia Sophia :: The great church, where people gathered on the last night.
-place hill -180 -60 The breach :: The Lycus valley, the lowest and weakest part of the wall. Constantine stood here.
-place town -1500 1750 Galata :: A Genoese town across the harbour that stayed neutral.
+place town 41 2293 Hagia Sophia :: The great church, where people gathered on the last night.
+place pass -185 -22 The breach :: The Lycus valley, the lowest and weakest part of the wall. Constantine stood here.
+place town;size=190 -725 1810 Galata :: A walled Genoese town across the harbour that stayed neutral.
+place fort;size=24;height=44 -815 1815 Galata Tower :: Built in 1348, the highest point of the Genoese walls.
 place water -900 1200 The Golden Horn :: The harbour, closed at its mouth by a chain on floats.
-place camp 0 -900 Sultan's camp :: Mehmed's tent stood opposite the weak middle of the wall.
-view 3 -1500,1250,1500,150,28
-view 4 -120,-50,950,-30,20
-view 5 -100,-20,800,35,18
+place camp 0 -1100 Sultan's camp :: Mehmed's tent stood opposite the weak middle of the wall.
+view 3 -1100,1900,1500,-110,28
+view 4 -170,-40,700,-30,22
+view 5 -180,-20,520,25,22
 view 6 -50,600,1100,-20,24
 side a #2f7d4f
 side b #7a2f8a
@@ -30,29 +38,36 @@ phase 60 Before dawn: the Janissaries :: Mehmed sends in his Janissaries. The Ge
 phase 90 The city falls :: Constantine XI dies in the fighting near the breach, and nobody is sure how. Ottoman troops pour through the streets to Hagia Sophia. Some of the ships in the harbour escape. :: attested=The death of Constantine and the escape of Italian ships. ; disputed=How the emperor died.
 phase 60 The end of an empire :: About 4,500 of the defenders and citizens are dead and 30,000 to 50,000 are enslaved. Mehmed makes the city his capital. :: approximate=The dead follow one modern estimate by David Nicolle. The number enslaved comes from the time.
 unit o_jan a foot 8000 janissary 0,-800,0,500,90 Janissaries :: The sultan's own infantry, kept for the last blow.
-. | . | . | -60,-500 | !-100,-60,0,350,90 *.92 | ~-60,1000,0,700,300 *.91 @0.1-0.9 | 0,2000,0
+. | . | . | -160,-420,18,400,90 | !-195,-60,18,150,150 *.92 @0.1-0.6 | ~-60,1000,8,130,500 *.91 @0.02-0.7 | 0,1950,0,450,200
 unit o_irr a foot 14000 azap -150,-560,0,900,110 Irregulars :: Volunteers and Christian subject troops, sent in first.
-. | !-120,-330 *.98 | . | !-120,-70,0,600,150 *.78 @0-0.4 | -200,-500 | -300,600,0,700,200 | .
+. | !-170,-330,18 *.98 | . | !-130,-130,18,600,130 *.78 @0-0.4 | -500,-420,18,500,130 @0-0.3 | -220,450,10,130,500 @0.45-0.95 | -200,900,0,500,200
 unit o_ana a foot 22000 azap 850,-620,0,1000,130 Anatolian army :: Ishak Pasha's troops, from the Lycus down to the Sea of Marmara.
-. | 800,-520 | . | !700,-270 *.93 | !. *.9 | 800,500,0 | .
+. | 850,-420,-12 | . | !850,-210,-12 *.93 | !. *.9 | 800,450,0,200,500 @0.3-0.95 | .
 unit o_rum a foot 16000 azap -850,-250,0,700,130 European army :: Karadja Pasha's troops, facing the Blachernae walls.
-. | !-830,-60 *.98 | . | !-850,170 *.92 | !. *.88 | -650,900,0 | .
+. | !-830,-80 *.98 | . | !-850,90,0,560,120 *.92 | !. *.88 | -560,850,15,200,450 @0.3-0.95 | .
 unit o_zag a foot 7000 azap -2100,900,75,400,120 Zagan Pasha's men :: Posted across the Golden Horn.
 . | . | -1950,1200 | . | . | . | .
 unit o_gun a gun 70 bombard -60,-420,0,1100,20 Ottoman guns :: About 70 cannon, among them Orban's great bombard.
 . | !. | !. | !. | !. | . | .
 unit o_flt a ship 100 galley -1250,2750,200,500,250 Ottoman fleet :: Galleys and smaller boats in the Bosporus.
-. | !-700,2650,200 *.97 | . | . | . | -650,2500 | .
-unit o_drg a ship 70 galley -2050,2400,270,200,200 Ships dragged overland :: Smaller galleys hauled over the hill on greased logs.
-. | . | -1330,1120,130,250,120 @0.05-0.95 | . | !-1200,1100,150 | . | .
-unit b_mid b foot 2500 byzantine,italian-armour -120,40,180,500,30 Constantine and Giustiniani :: The best troops, at the weakest place. Giustiniani brought about 700 men from Genoa and Chios.
-. | !*.95 | . | !*.85 | !*.45 | !~100,700 *.12 | *.1
-unit b_nor b foot 1500 italian-armour,byzantine -880,320,180,600,25 Venetians at Blachernae :: Minotto's men at the emperor's palace.
-. | !*.97 | . | !*.88 | !*.75 | ~-900,1050 *.5 | .
-unit b_sou b foot 2000 byzantine 850,-140,180,1200,20 Southern wall :: Thinly held as far as the Golden Gate.
-. | !*.98 | . | !*.93 | !*.85 | ~700,1100 *.5 | *.45
-unit b_sea b foot 1000 byzantine -450,1750,240,900,20 Sea walls :: A handful of men for miles of shore.
+. | !-800,2330,215,300,250 *.97 | -1250,2750,200,500,250 | . | . | -850,2500,200,400,250 | .
+unit o_drg a ship;hauled 70 galley -1500,2720,156,160,200 Ships dragged overland :: Smaller galleys hauled over the hill on greased logs.
+. | . | -760,1330,156,150,110 @0.1-0.9 | . | !-740,1300,205,120,100 | . | .
+unit o_hau a foot 1500 azap -1270,1995,156,60,400 Men hauling the ships :: Teams with ropes on both sides of the log road.
+- | - | -1022,1427 @0.2-0.85 | - | - | - | -
+unit o_oxe a cattle 200 cattle -1124,2059,156,60,380 Oxen :: Teams of oxen pulled with the men.
+- | - | -876,1491 @0.2-0.85 | - | - | - | -
+unit b_mid b foot 2500 byzantine,italian-armour -85,-20,198,480,30 Constantine and Giustiniani :: The best troops, at the weakest place. Giustiniani brought about 700 men from Genoa and Chios.
+. | !*.95 | . | !*.85 | !*.45 | ~100,700 *.12 | *.1
+unit b_nor b foot 1500 italian-armour,byzantine -820,350,180,460,25 Venetians at Blachernae :: Minotto's men at the emperor's palace.
+. | !*.97 | . | !*.88 | !*.75 | ~-460,850 *.5 | .
+unit b_sou b foot 2000 byzantine 895,45,165,1100,20 Southern wall :: Thinly held as far as the Golden Gate.
+. | !*.98 | . | !*.93 | !*.85 | ~330,800,165,600,40 *.5 | *.45
+unit b_sea b foot 1000 byzantine -467,1306,296,840,20 Sea walls :: A handful of men for miles of shore.
 . | . | . | . | . | *.6 | .
-unit b_flt b ship 26 round-ship -560,2120,330,300,60 Christian ships :: 26 fighting ships behind the harbour chain.
-. | . | . | . | . | -300,2900,80 *.6 | .
+unit b_flt b ship 26 round-ship -480,1930,0,130,240 Christian ships :: 26 fighting ships behind the harbour chain.
+. | . | . | . | . | -880,2480,-40,130,150 *.6 @0.3-0.9 | -100,2900,80
 doubt approximate Seven weeks in one clock :: The clock is squeezed. The siege ran from 6 April to 29 May 1453, and the captions give the real dates.
+source Walls of Constantinople, Wikipedia :: The walls, the chain and the walls of Galata :: https://en.wikipedia.org/wiki/Walls_of_Constantinople
+source Galata, The Byzantine Legacy :: The Genoese walls and the tower :: https://thebyzantinelegacy.com/galata
+source OpenStreetMap contributors, by way of Overture Maps :: The line of the walls that still stand :: https://www.openstreetmap.org/copyright

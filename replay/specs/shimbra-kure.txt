@@ -10,7 +10,7 @@ city Harar 9.312 42.124 The heart of the imam's power
 city Zeila 11.354 43.474 Port of Adal on the Red Sea coast
 city Aksum 14.130 38.720 The holy city of the Ethiopian kings
 place opencamp 0 -2110 Camp of the imam :: The place is a guess.
-place opencamp 93 3027 Camp of the emperor :: The place is a guess.
+place opencamp 93 3127 Camp of the emperor :: The place is a guess.
 phase 40 07:00 9 March 1529: a white mark on a black bull :: Imam Ahmad ibn Ibrahim of Adal has marched into the highlands. Emperor Dawit II comes with a far larger army. A chronicler says the Muslims looked like the white mark on the hide of a black bull. :: attested=The two leaders, the date and the chronicler's words.
 phase 40 Do not move your feet :: Ahmad forms three groups: Harla on the right, Somalis on the left, his best men in the centre. They want to attack. He holds them back: do not fight until they have begun to fight you. :: attested=The three groups and the order to wait.
 phase 60 The emperor strikes the right :: The Ethiopians charge the right wing in three lines, one behind the other. The Harla hold. The fight turns round and round like a millstone. :: attested=The charge on the right and the stand of the Harla.

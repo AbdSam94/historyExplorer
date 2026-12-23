@@ -58,6 +58,6 @@ unit f_gu b gun 28 howitzer 100,350,180,700,150 French guns ::
 . | !. | !*0.9 | !*0.6 | !*0.3 | *0
 unit f_t b tank 10 tank 200,250,180,200,100 Tanks :: Flown in as parts and put together in the valley.
 . | !700,-300 | . | !-100,150 *0.7 | !*0.3 | *0
-unit f_p b plane 60 plane-blue,bomber:.4 -1000,4800,170,700,400 Aircraft :: 
+unit f_p b plane;bombs=700 60 plane-blue,bomber:.4 -1000,4800,170,700,400 Aircraft :: 
 500,1500 | !1500,-300 | !300,600 | !300,300 | !0,-300 | 0,3500,0
 doubt approximate Viet Minh losses :: The Vietnamese give about 4,000 dead and 9,000 wounded, the French estimate twice as many. The replay uses a number in between, with the wounded.

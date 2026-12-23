@@ -2494,7 +2494,17 @@
    "kind": "city",
    "r": -448.0,
    "f": 2521.0,
-   "note": "An old fortress town."
+   "note": "An old fortress town.",
+   "ruin": [
+    [
+     "04:00",
+     0.0
+    ],
+    [
+     "15:00",
+     0.25
+    ]
+   ]
   },
   {
    "name": "Fort Douaumont",
@@ -2529,7 +2539,21 @@
    "kind": "town",
    "r": -687.0,
    "f": 801.0,
-   "note": "A village that changed hands 16 times."
+   "note": "A village that changed hands 16 times.",
+   "ruin": [
+    [
+     "04:00",
+     0.0
+    ],
+    [
+     "08:30",
+     0.6
+    ],
+    [
+     "13:00",
+     0.97
+    ]
+   ]
   },
   {
    "name": "French line",
@@ -2587,6 +2611,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 3 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

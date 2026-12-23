@@ -11,9 +11,15 @@ city Hamadan 34.799 48.515 Hulegu's army set out from here
 city Mosul 36.340 43.130 Its ruler helped the Mongols
 city Karakorum 47.197 102.824 Capital of the Mongol Empire
 wall 13 1186,930 1260,-186 593,-1054 -222,-1612 -1186,-1302 Eastern wall :: Brick, with a ditch and many towers.
+breach -272,-1596,150 3 4
 place city 0 -434 Palace of the caliphs :: Home of the Abbasids for five centuries.
 place city 0 1550 Karkh :: The western quarter. The old round city stood close by.
 place hill -222 -1612 Ajami Tower :: The first to fall.
+trench;from=2.6 5 1700,1000 1700,-60 860,-1480 -300,-2060 -1700,-1560 The Mongol siege wall :: Dug and built of wood in a day and a night. The line is approximate.
+place bridge;style=wood;pontoon=1;from=2.5 987 1182 Upper bridge of boats :: It closed the river above the city. Position approximate.
+place bridge;style=wood;pontoon=1;from=2.5 -1631 -1306 Lower bridge of boats :: It closed the river below the city. Position approximate.
+ruin Palace of the caliphs :: 6=0 7=.6
+ruin Karkh :: 6=0 7=.4
 phase 120 06:00 January 1258: the broken dykes :: Hulegu, grandson of Genghis Khan, orders Caliph al-Musta'sim to submit. He refuses. His army rides out on the west bank. In the night the Mongols break the canal dykes behind it, and thousands drown. :: attested=The sortie and the flooding of the caliph's army. ; approximate=The place.
 phase 120 The ring :: By 22 January the city is closed in. In a day and a night the Mongols dig a ditch and build a wall of wood all the way round. Bridges of boats close the river above and below. :: attested=The ditch, the palisade and the bridges of boats.
 phase 120 Stones against bricks :: From 30 January machines worked by Chinese engineers break the eastern wall. There are few stones here, so stones are brought from far away and palm trunks are cut up. The Ajami Tower falls. :: attested=The bombardment and the breach at the Ajami Tower. ; approximate=The palm trunks, from a Persian writer.

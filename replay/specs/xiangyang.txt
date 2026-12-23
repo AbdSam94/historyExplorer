@@ -14,6 +14,9 @@ wall 14 94,250 -755,334 -849,1056 -283,1279 142,890 94,250 Walls of Xiangyang ::
 place town -378 723 Xiangyang :: Key to the road into southern China.
 place town 94 -945 Fancheng :: Tied to Xiangyang by a floating bridge.
 place hill 566 2391 Southern hills :: The Yuan built forts here too.
+place bridge;style=wood;pontoon=1;length=360;until=4.9 -20 -240 The floating bridge :: It joined the two cities until the Yuan army destroyed it.
+wall 12 -190,-560 -190,-1060 390,-1060 390,-560 -190,-560 Walls of Fancheng :: The smaller city, north of the river. The exact line is not known.
+breach 100,-1060,130 4.5 5.4
 phase 120 07:00 1268: a ring of forts :: Kublai Khan wants the south of China. Two cities block the river that leads there. His generals Aju and Liu Zheng do not storm them. They build forts all around and wait. :: attested=The forts and the start of the siege in 1268.
 phase 150 1269 to 1271: ships against ships :: Mongols are not sailors, so they build a fleet of 5,000 boats and train men for it. Every time the Song send help up the river, they lose thousands of men. :: attested=The Yuan fleet and the failed relief attempts of 1270 and 1271.
 phase 120 1272: three thousand volunteers :: About 100 paddle boats with 3,000 men break through by night with salt and clothes. The city cheers. But none of them gets out again. :: attested=The 3,000 men and 100 boats that broke in and were cut off. ; approximate=The cargo.
@@ -28,7 +31,7 @@ unit y_s a horse 18000 mongol -378,4337,180,1000,220 Forts in the south :: On th
 -378,2391 | !*0.9622 | . *0.9496 | . | . | -378,1835
 unit y_e a foot 26960 korean,chinese-crossbow -4153,723,90,900,220 Forts in the east :: Built on both sides of the river.
 -2737,778 | !*0.9496 | !*0.9243 | . | . | .
-unit y_f a ship 5000 junk -1840,1557,150,300,900 The river fleet :: Built in a few years, with chains across the stream.
+unit y_f a ship;wet 5000 junk -1840,1557,150,300,900 The river fleet :: Built in a few years, with chains across the stream.
 . | !*0.937 | !*0.8991 | . | . | .
 unit y_t a gun 40 trebuchet 566,-1779,0,500,60 Counterweight machines :: Later called Muslim trebuchets in Chinese.
 - | - | - | !330,-1473 @0-0.4 | !. | !0,-1112 @0-0.5

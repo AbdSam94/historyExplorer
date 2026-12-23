@@ -2683,7 +2683,17 @@
    "note": "The seat of King Decebalus.",
    "size": 300,
    "style": "thatch",
-   "landmark": "hall"
+   "landmark": "hall",
+   "ruin": [
+    [
+     "12:30",
+     0.0
+    ],
+    [
+     "14:00",
+     0.8
+    ]
+   ]
   },
   {
    "name": "Sacred terraces",
@@ -2695,8 +2705,8 @@
   {
    "name": "Roman camp",
    "kind": "camp",
-   "r": -1050.0,
-   "f": -560.0,
+   "r": -1200.0,
+   "f": -360.0,
    "note": "Position approximate."
   }
  ],
@@ -2721,6 +2731,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

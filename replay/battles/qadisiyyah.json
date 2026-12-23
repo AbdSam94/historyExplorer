@@ -133,7 +133,7 @@
    "bush": 0.12,
    "stone": 0.7,
    "groves": 0,
-   "open": 1198,
+   "open": 1196,
    "hills": 24
   }
  },
@@ -1632,7 +1632,7 @@
    "side": "a",
    "kind": "horse",
    "label": "Al-Qa'qa's riders from Syria",
-   "men": 1000,
+   "men": 999,
    "led": "Sa'd ibn Abi Waqqas",
    "about": "More kept coming over the next days.",
    "sure": "approximate",
@@ -3095,7 +3095,7 @@
    "side": "b",
    "kind": "horse",
    "label": "Persian cavalry",
-   "men": 11000,
+   "men": 10999,
    "led": "Rostam Farrokhzad",
    "about": "Heavy horsemen in armour, from noble families.",
    "sure": "approximate",
@@ -3341,6 +3341,184 @@
      0.85
     ]
    ]
+  },
+  {
+   "id": "d_qa",
+   "side": "a",
+   "kind": "foot",
+   "label": "Al-Qa'qa ibn Amr",
+   "men": 1,
+   "led": "Sa'd ibn Abi Waqqas",
+   "about": "Al-Qa'qa is said to have killed the Persian commander Bahman in a duel on the second day.",
+   "sure": "approximate",
+   "source": "The accounts name the fighters. The place on the field is a reconstruction.",
+   "look": [
+    [
+     "saracen",
+     1.0
+    ]
+   ],
+   "duel": "d_ba",
+   "fight": [
+    [
+     "11:16",
+     "11:48",
+     "all"
+    ]
+   ],
+   "track": [
+    [
+     "11:06",
+     -120.0,
+     16.0,
+     0.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:16",
+     -120.0,
+     76.0,
+     0.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:47",
+     -120.0,
+     76.0,
+     0.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:48",
+     -120.0,
+     76.0,
+     0.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "12:59",
+     -120.0,
+     76.0,
+     0.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ]
+   ],
+   "from": "11:06",
+   "until": "13:00"
+  },
+  {
+   "id": "d_ba",
+   "side": "b",
+   "kind": "foot",
+   "label": "Bahman Jaduya",
+   "men": 1,
+   "led": "Rostam Farrokhzad",
+   "about": "Al-Qa'qa is said to have killed the Persian commander Bahman in a duel on the second day.",
+   "sure": "approximate",
+   "source": "The accounts name the fighters. The place on the field is a reconstruction.",
+   "look": [
+    [
+     "persian-cataphract",
+     1.0
+    ]
+   ],
+   "duel": "d_qa",
+   "fight": [
+    [
+     "11:16",
+     "11:48",
+     "all"
+    ]
+   ],
+   "track": [
+    [
+     "11:06",
+     -120.0,
+     164.0,
+     180.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:16",
+     -120.0,
+     104.0,
+     180.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:47",
+     -120.0,
+     104.0,
+     180.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "11:48",
+     -120.0,
+     104.0,
+     180.0,
+     4,
+     4,
+     0,
+     0,
+     0,
+     0.1
+    ],
+    [
+     "12:59",
+     -120.0,
+     104.0,
+     180.0,
+     4,
+     4,
+     0,
+     0,
+     0,
+     0.1
+    ]
+   ],
+   "from": "11:06",
+   "until": "13:00"
   }
  ],
  "places": [

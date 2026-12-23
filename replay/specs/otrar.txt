@@ -14,6 +14,8 @@ wall 14 -245,300 212,300 343,-56 147,-278 -261,-245 -245,300 Citadel :: On the m
 place town 0 22 Citadel :: The seat of the governor.
 place town -82 500 Outer town :: Markets, workshops and baths on the road to China.
 place opencamp -1143 1835 Camp of the brothers :: Chagatai and Ogedei. The place is a guess.
+ruin Outer town :: 4=0 5=.3 7=.7
+ruin Citadel :: 5=0 7=.7
 phase 90 06:00 December 1219: the price of a caravan :: Governor Inalchuq had 450 merchants from Mongolia killed as spies and kept their goods. The shah refused to punish him and killed an envoy. Now Genghis Khan stands at the gates of Otrar. :: attested=The murdered merchants and the insulted envoys. ; disputed=Whether the shah gave the order.
 phase 90 The army divides :: Genghis Khan does not stay. He sends one army down the river, one into the mountains, and rides with a third towards the desert. His sons Chagatai and Ogedei keep Otrar. :: attested=The division of the army and the sons' command.
 phase 120 A winter at the walls :: The city is well armed, and the shah has sent more men. Week after week the Mongols attack the walls, and week after week they are thrown back. :: attested=The long resistance. ; approximate=The course of the fighting.

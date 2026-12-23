@@ -9,7 +9,7 @@ city Homs 34.731 36.713 Modern city north of the field
 city Shabtuna 34.470 36.500 Where the Re division forded the river, position approximate
 river 35 560,-3000 620,0 600,2500 River Orontes :: Fords south of the city let the Hittite chariots across.
 place town 150 0 Kadesh :: The walled city, with the Hittite army hidden behind it.
-place camp -700 1300 Camp of Amun :: Ramesses camped north-west of the city. Position approximate.
+place camp -650 1600 Camp of Amun :: Ramesses camped north-west of the city. Position approximate.
 phase 90 09:00 Fooled by false deserters :: Ramesses II hurries north with the Amun division and camps beside Kadesh. Two nomads have told him the Hittites are far away. In truth Muwatalli's whole army is hidden behind the city. :: attested=The false report, and the two scouts who were later beaten into telling the truth (Egyptian inscriptions). ; guess=The hours of the day.
 phase 45 The Re division is ambushed :: Hittite chariots cross the river south of the city and crash into the Re division while it is still marching. It breaks apart, and the survivors run for the camp. :: attested=The attack on the column. ; approximate=About 2,500 Hittite chariots, the Egyptian figure.
 phase 40 Chariots in the camp :: The Hittites break through the shield wall of the camp. Ramesses is nearly cut off with his guard. Many Hittites stop to plunder. :: attested=The camp was broken into and plundered. ; disputed=How alone Ramesses really was. The inscriptions were made to praise him.

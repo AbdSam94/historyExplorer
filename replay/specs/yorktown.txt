@@ -16,6 +16,7 @@ wall 7 560,30 690,30 690,140 560,140 560,30 Redoubt 9 :: Taken by the French.
 wall 7 900,150 1030,150 1030,260 900,260 900,150 Redoubt 10 :: Taken by the Americans, on the edge of the bluff.
 trench 6 -500,-560 0,-520 600,-560 1150,-450 First parallel :: Dug in one night, about 550 m from the British works.
 trench 6 -500,-120 0,-90 500,-130 Second parallel :: 400 yards closer.
+ruin Yorktown :: 2.4=0 5=.35
 side a #1668a8
 side b #b8322c
 phase 90 07:00 28 September: the trap :: Lord Cornwallis has moved to the coast and waits for ships. The French fleet gets there first. Washington and Rochambeau have marched 700 km from New York and close the land side. :: attested=The arrival on 28 September and the French control of the bay. ; approximate=The 700 km.
@@ -44,7 +45,7 @@ unit f_s a ship 6 sail 4200,500,-60,300,700 French warships :: The main fleet st
 3600,700 | . | . | . | . | .
 unit k_1 b foot 4200 redcoat -150,560,180,1100,90 British regiments :: 
 !. *0.98 | !. *0.95 | !. *0.93 | !. *0.9 | !*0.86 | 380,-200,180,50,1000
-unit k_2 b foot 2600 prussian-1700 500,650,180,600,90 German regiments :: From Hesse and Ansbach.
+unit k_2 b foot;dry 2600 prussian-1700 500,650,180,600,90 German regiments :: From Hesse and Ansbach.
 . | !. *0.97 | !. *0.95 | . | !*0.9 | 420,900,180,50,900
 unit k_9 b foot 130 prussian-1700,redcoat 625,85,180,100,60 Garrison of redoubt 9 :: 
 . | !. *0.95 | !*0.4 | *0.35 | . | .

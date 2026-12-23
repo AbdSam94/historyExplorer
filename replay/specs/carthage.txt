@@ -10,9 +10,13 @@ where Near Tunis, Tunisia :: A great port on a headland, joined to Africa by a n
 city Utica 37.057 10.062 Roman base for the war
 city Nepheris 36.600 10.370 Camp of the Carthaginian field army, position approximate
 wall 14 -2200,-1500 -900,-1600 700,-1500 1250,-900 Land wall :: Up to 20 m high and 9 m thick, with a ditch in front.
+place city;style=ancient;size=700 420 330 Streets below the Byrsa :: Three streets of tall houses led from the harbour up to the citadel.
+place city;style=ancient;size=700 -650 250 Houses of Carthage :: Several hundred thousand people may have lived here.
+ruin Streets below the Byrsa :: 5=0 6=.55 7=.9
+ruin Houses of Carthage :: 5.5=0 7=.85
 place hill 0 520 Byrsa :: The citadel hill, the last quarter to fall.
 place water 850 680 The two harbours :: One for trading ships, and a round one for warships.
-place camp -300 -2800 Roman camp :: Position approximate.
+place camp -300 -2750 Roman camp :: Position approximate.
 phase 150 06:00 149 BC: give us everything :: Rome lands an army and demands weapons and hostages. Carthage hands them over. Then Rome orders the people to leave their city. They shut the gates and make new weapons day and night. Two assaults fail. :: attested=The demands, the refusal and the failed assaults (Appian).
 phase 120 148 BC: a year of failure :: New commanders do no better. The Carthaginian general Hasdrubal raids from the south and then takes over the city. :: attested=The weak campaign of 148 BC and Hasdrubal's rise.
 phase 150 147 BC: Scipio shuts the city in :: Scipio Aemilianus, a grandson of the family that beat Hannibal, builds a wall across the land side and a stone dam across the harbour mouth. :: attested=The siege wall and the dam.
@@ -21,7 +25,7 @@ phase 150 Spring 146 BC: street by street :: The last attack begins from the har
 phase 120 The end :: 50,000 people come out and are sold as slaves. Hasdrubal surrenders. By tradition his wife throws herself and her children into the burning temple. Scipio weeps and thinks of Rome's own future. :: attested=The 50,000 captives. ; disputed=That the fields were sown with salt is a modern invention.
 unit r_l1 a foot 14000 legionaryMail -900,-2500,0,1000,90 Roman legions, north :: Against the land wall.
 !-900,-1750 *0.9331 | -900,-2200 *0.9064 | -900,-2000,0,1300,60 | . | !-700,-1400 *0.8663 | -400,-300 *0.8395
-unit r_l2 a foot 14000 legionaryMail 100,-2500,0,900,90 Roman legions, south :: Later moved to the harbour side.
+unit r_l2 a foot;dry 14000 legionaryMail 100,-2500,0,900,90 Roman legions, south :: Later moved to the harbour side.
 !100,-1750 *0.9331 | 100,-2200 *0.9064 | 150,-2000,0,900,60 | !1150,-100,-20,350,150 @0-0.95 *0.8663 | !560,300,-50,350,150 *0.7325 | !250,450,-80 *0.679
 unit r_l3 a foot 12000 legionaryMail -200,-3000,0,1100,90 Scipio's reserve :: Fresh men sent in by turns during the street fighting.
 . | . | . | . | !900,250,-50,300,200 @0-0.9 *0.8663 | !80,250,-20,400,120 *0.8261
@@ -33,7 +37,7 @@ unit c_wl b foot 18000 libyan,carthaginian -600,-1400,180,2200,40 Men on the wal
 !. *0.9727 | . | . *0.9454 | *0.909 | !~-300,-300,180,1200,100 *0.6359 | !~0,480,180,300,150 *0.2262
 unit c_ci b foot 50000 citizen,carthaginian 100,200,180,900,300 Armed citizens :: Men and women made weapons, and women cut their hair for catapult ropes.
 . | . | . *0.9818 | *0.9545 | !200,350 *0.6814 | !50,560,180,300,200 *0.2717
-unit c_ha b foot 12000 libyan,spaniard -1200,-4300,0,700,120 Hasdrubal's field army :: Based at Nepheris to the south.
+unit c_ha b foot;dry 12000 libyan,spaniard -1200,-4300,0,700,120 Hasdrubal's field army :: Based at Nepheris to the south.
 . | !-1000,-3900 *0.9545 | 600,900,180,400,150 @0-1 *0.7269 | !800,700 *0.6359 | !400,500 *0.3627 | *0.1989
-unit c_fl b ship 50 quinquereme 850,700,60,120,140 New Carthaginian ships :: Built in secret from old timber.
+unit c_fl b ship;wet 50 quinquereme 850,700,60,120,140 New Carthaginian ships :: Built in secret from old timber.
 . | . | . | !1000,1300,120,250,150 *0.4538 | 880,750 *0.3627 | *0.1352

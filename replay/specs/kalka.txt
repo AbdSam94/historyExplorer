@@ -11,7 +11,7 @@ city Kyiv 50.450 30.524 Seat of the senior prince
 city Halych 49.120 24.730 Home of Mstislav the Bold
 city Chernihiv 51.498 31.289 Its prince died in the battle
 city Sudak 44.850 34.975 The Mongols had raided it a few months earlier
-place camp -900 3300 Camp of Mstislav of Kiev :: A fence of stakes on a hill above the river. The hill is a guess.
+place camp -1000 3100 Camp of Mstislav of Kiev :: A fence of stakes on a hill above the river. The hill is a guess.
 view 6 -900,3200,900,-35,28
 phase 90 07:00 Nine days of running :: Jebe and Subutai have ridden round the Caspian Sea with some 20,000 men. The princes of Rus kill their envoys and march against them. The Mongols give up a rearguard and ride away for nine days, into the steppe. :: attested=The killed envoys, the lost rearguard and the long retreat. ; disputed=Nine days or only several.
 phase 60 Not a word to Kiev :: The Mongols stop behind the Kalka. Mstislav the Bold crosses with the Cumans and young Daniel of Volhynia, and tells nobody. The others are still on the road. :: attested=The attack before the rest had come up. ; guess=The order in which the princes crossed.
@@ -31,7 +31,7 @@ unit r_c b horse 5000 horse-archer 700,900,180,900,160 Cumans, Khan Köten :: No
 600,200 | !500,-900 | !450,-650 *0.9 | !~700,1300,0 *0.75 | ~1300,5200,0 *0.65 | -
 unit r_b b horse 3000 norman-knight 0,1200,180,600,130 Mstislav the Bold :: Prince of Galich, the best known soldier among them.
 0,500 | !-100,-800 | !-150,-550 *0.85 | !~-200,700,0 *0.6 | ~300,4900,0 *0.4 | -
-unit r_d b horse 2000 norman-knight 1300,1500,180,450,120 Daniel of Volhynia :: Eighteen or a little older. He did not notice his wound until he stopped to drink.
+unit r_d b horse;dry 2000 norman-knight 1300,1500,180,450,120 Daniel of Volhynia :: Eighteen or a little older. He did not notice his wound until he stopped to drink.
 1200,800 | !1050,-650 | !1000,-450 *0.85 | !~1200,900,0 *0.65 | ~1700,5000,0 *0.45 | -
 unit r_k b foot 2000 fyrd -900,1600,180,450,110 Kursk :: Townsmen and the prince's own men.
 -800,900 | -750,300 | !-700,100 *0.85 | !~-900,800,0 *0.5 | ~-500,3100,0 *0.25 | -

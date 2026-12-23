@@ -11,7 +11,7 @@ city Constantinople 41.009 28.980 Months of marching away
 city Aleppo 36.202 37.134 Alp Arslan turned back from here
 place town 730 3988 Manzikert :: Retaken by the Byzantines three days before.
 place camp 590 2870 Byzantine camp :: Near the town.
-place camp 46 -1828 Seljuk camp :: Found empty in the afternoon.
+place camp 696 -2078 Seljuk camp :: Found empty in the afternoon.
 phase 90 11:00 A divided army :: Emperor Romanos wants to drive the Turks out of Armenia. He has sent about half of his army off to Ahlat, and it never returns. Turkish riders in his pay have changed sides. He attacks all the same. :: attested=The missing half of the army and the riders who went over. ; disputed=Army sizes.
 phase 120 The crescent gives way :: The Byzantines advance in one long line. Alp Arslan's horsemen form a half moon about 4 km away. The middle slowly falls back, while the tips shoot arrows into both ends of the line. :: attested=The crescent, the slow retreat in the centre and the arrows on the wings.
 phase 90 An empty camp :: Late in the afternoon the emperor reaches the Seljuk camp, but there is nobody to fight. The wings have suffered badly. :: attested=The capture of the camp.

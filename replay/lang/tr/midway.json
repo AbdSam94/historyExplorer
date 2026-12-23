@@ -14,8 +14,8 @@
 "The days after": "Sonraki günler",
 "Yamamoto calls off the invasion. A Japanese submarine sinks the damaged Yorktown and the destroyer beside her, and American aircraft sink a heavy cruiser. Japan has lost four of the six carriers that attacked Pearl Harbor.": "Yamamoto istilayı iptal eder. Bir Japon denizaltısı hasarlı Yorktown'ı ve yanındaki muhribi, Amerikan uçakları da bir ağır kruvazörü batırır. Japonya, Pearl Harbor'a saldıran altı uçak gemisinden dördünü yitirmiştir.",
 "Midway": "Midway",
-"north-west of Hawaii": "Hawaii'nin kuzeybatısı",
 "Pacific Ocean": "Büyük Okyanus",
+"north-west of Hawaii": "Hawaii'nin kuzeybatısı",
 "Where it happened": "Nerede oldu",
 "United States": "Amerika Birleşik Devletleri",
 "Chester Nimitz": "Chester Nimitz",
@@ -33,8 +33,8 @@
 "Akagi": "Akagi",
 "Kaga and Sōryū": "Kaga ve Sōryū",
 "Hiryū": "Hiryū",
-"cruisers and destroyers": "kruvazörler ve muhripler",
 "Japanese battleships": "Japon zırhlıları",
+"cruisers and destroyers": "kruvazörler ve muhripler",
 "First strike on Midway": "Midway'e ilk saldırı",
 "Hiryū's dive bombers": "Hiryū'nun pike bombardıman uçakları",
 "Hiryū's torpedo aircraft": "Hiryū'nun torpido uçakları",
@@ -84,6 +84,8 @@
 "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.": "Bu bir taslaktır. Ana olaylar aşağıdaki kaynaklardan gelir; birlik büyüklükleri, konumlar, yollar ve saatler ise ölçülmemiş, savaşın nasıl gittiğini göstermek için canlandırılmıştır.",
 "The ground": "Arazi",
 "Hills are modern elevation data, shrunk 45 to 1 so the whole area fits, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate.": "Tepeler modern yükseklik verisidir, bütün alan sığsın diye 45:1 oranında küçültüldü, gerçek yüksekliğinin 1 katı çizildi. Nehirler, kıyılar, ormanlar ve yapılar o zamandan beri değişti. Ağaçlar süstür. Eski kıyı çizgisi burada elle yeniden çizildi ve yaklaşıktır.",
+"Damage to the houses": "Evlerdeki hasar",
+"The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.": "Bombardımanın, top ateşinin ya da yangının zamanı anlatılara dayanır. Her an kaç evin yıkıldığı tahmindir, hangileri olduğu ise bilinmiyor.",
 "Numbers, commanders and course": "Sayılar, komutanlar ve savaşın gidişi",
 "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data": "Yükseklik SRTM, GMTED2010, ETOPO1, EU-DEM ve başka açık verilerden"
 }

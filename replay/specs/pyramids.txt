@@ -57,7 +57,7 @@ unit f_c a horse 2600 hussar,cuirassier:.1 2100,-4400,0,200,90 French horsemen :
 . | 350,-650 @0-0.95 | . | . | . | 50,650 @0-0.95
 unit f_v a foot 3800 french-line 1500,-4600,0,330,130 Vial :: Honoré Vial's division.
 . | -550,-800 @0-0.95 | !. *0.997 | . | !-1350,900,-30 *0.985 | -1500,2300,-20
-unit f_b a foot 4500 french-line 1000,-4950,0,330,130 Bon :: Louis André Bon's division, next to the river.
+unit f_b a foot;dry 4500 french-line 1000,-4950,0,330,130 Bon :: Louis André Bon's division, next to the river.
 . | -1500,-900 @0-0.95 | . | !. *0.99 | !-2250,1450,0,420,130 *0.965 @0.05-0.6 | -2350,2700
 unit f_t a foot 500 french-line 2500,-3700,20,150,50 Men sent to Biktil :: A small group from Desaix's division.
 . | 2050,750 @0-0.95 | !. *0.98 | !*0.97 | . | .

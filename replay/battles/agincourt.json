@@ -2396,7 +2396,7 @@
   {
    "name": "English baggage",
    "kind": "camp",
-   "r": 100.0,
+   "r": 0.0,
    "f": -1500.0,
    "note": "Left at Maisoncelle, behind the English line. It was raided during the battle."
   }

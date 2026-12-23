@@ -1514,7 +1514,11 @@
      0.85
     ]
    ],
-   "altitude": 130
+   "altitude": 130,
+   "sortie": {
+    "radius": 700.0,
+    "bombs": true
+   }
   },
   {
    "id": "l_2f",
@@ -2083,7 +2087,11 @@
      0.85
     ]
    ],
-   "altitude": 130
+   "altitude": 130,
+   "sortie": {
+    "radius": 700.0,
+    "bombs": true
+   }
   },
   {
    "id": "l_s",
@@ -2283,7 +2291,11 @@
      0.05
     ]
    ],
-   "altitude": 130
+   "altitude": 130,
+   "sortie": {
+    "radius": 500.0,
+    "bombs": true
+   }
   }
  ],
  "places": [
@@ -2292,7 +2304,21 @@
    "kind": "city",
    "r": -799.0,
    "f": 2103.0,
-   "note": ""
+   "note": "",
+   "ruin": [
+    [
+     "10:30",
+     0.0
+    ],
+    [
+     "12:10",
+     0.08
+    ],
+    [
+     "15:40",
+     0.2
+    ]
+   ]
   },
   {
    "name": "Dover",
@@ -2320,7 +2346,17 @@
    "kind": "town",
    "r": -882.0,
    "f": 1204.0,
-   "note": "One of the most bombed airfields."
+   "note": "One of the most bombed airfields.",
+   "ruin": [
+    [
+     "06:40",
+     0.0
+    ],
+    [
+     "10:30",
+     0.4
+    ]
+   ]
   },
   {
    "name": "Duxford",
@@ -2365,6 +2401,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 24 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

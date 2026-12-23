@@ -11,9 +11,9 @@ city Badajoz 38.879 -6.970 Base of the Muslim army
 city Toledo 39.863 -4.027 Taken by Alfonso in 1085
 city Seville 37.389 -5.984 Al-Mu'tamid's capital
 city Marrakesh 31.629 -7.981 The Almoravid capital
-place opencamp;size=420 -200 -1000 Andalusian camp ::
-place camp;size=460 -900 -2500 Almoravid camp :: Tents with a ditch around them.
-place opencamp;size=420 -300 3300 Castilian camp ::
+place opencamp;size=420 350 -1150 Andalusian camp ::
+place camp;size=460 -1000 -2500 Almoravid camp :: Tents with a ditch around them.
+place opencamp;size=420 -300 3600 Castilian camp ::
 place hill -2300 -2600 Yusuf's hiding place :: A high mound that hid the reserve.
 side a #2f6f5a
 side b #a8322c

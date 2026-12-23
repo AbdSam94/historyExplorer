@@ -5,6 +5,7 @@ scale 0.5
 exag 1.6
 cover mediterranean
 clock days
+ruin Lachish :: 5=0 6=.7
 side a #7d3f9a
 side b #d08a1e
 where Tel Lachish, in the hills south-west of Jerusalem :: A steep hill with a walled city on top. Only on the south-west side does a low saddle join it to the next hill. :: The hill, the walls, the gate and the remains of the ramp are known. The lines are an estimate.
@@ -12,9 +13,10 @@ city Jerusalem 31.778 35.235 Capital of Judah and the king's real goal
 city Ekron 31.779 34.850 A rebel city that had just been taken
 city Ashkelon 31.669 34.571 City on the coast that had joined the revolt
 wall 6 -330,40 -300,230 -190,330 0,340 160,270 230,100 230,-120 110,-300 -80,-340 -240,-230 -330,40 City walls of Lachish :: Two rings of wall ran round the hill. The replay shows the upper one.
+breach -100,-326,90 4 5
 place town;size=420;style=ancient;landmark=hall 0 30 Lachish :: The second city of Judah, with a large palace in the middle.
 place hill -130 -400 The ramp :: Stones piled up at the south-west corner. Its remains are still there.
-place camp -620 -880 Assyrian camp :: On the hill facing the gate. The king sat here on his throne.
+place camp -970 -880 Assyrian camp :: On the hill facing the gate. The king sat here on his throne.
 phase 90 06:00 701 BC: the army reaches Lachish :: King Hezekiah of Judah and his neighbours have stopped paying tribute to Assyria. King Sennacherib comes with his army to punish them. On his way to Jerusalem he stops at Lachish, the second city of the land. :: attested=The unpaid tribute and the campaign against Judah. ; approximate=The place of the camp.
 phase 150 Three million stones :: The hill is too steep on the north side. On the south-west, long lines of workers pass stones from hand to hand and pile up a ramp against the hill. Researchers count about three million stones and think that 25 days were enough. :: attested=The ramp, which can still be seen. ; approximate=The working time, a modern calculation. ; guess=The workers were probably prisoners.
 phase 90 Arrows and torches :: Archers and slingers shoot at the top of the wall from behind large wicker shields. The defenders throw stones and burning torches down on them. :: attested=The arrows, slings, stones and torches, shown on the king's own stone pictures.

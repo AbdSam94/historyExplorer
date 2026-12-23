@@ -18,6 +18,7 @@ wall 5 170,-60 480,30 Breastwork :: A bank of earth beside the fort.
 wall 4 560,330 900,330 1330,360 Rail fence :: A fence stuffed with hay, down to the beach.
 place water 1700 -1500 Mystic River :: 
 view 1 200,-600,3000,-35,32
+ruin Charlestown :: 4=0 5=.9
 side a #b8322c
 side b #1668a8
 phase 180 11:00 A fort that was not there yesterday :: At sunrise the British in Boston see a new earth fort on the hill across the water. Colonists have dug all night. General Howe is sent over with his best troops. :: attested=The night's work and the first shots from a ship at about four in the morning.
@@ -26,7 +27,7 @@ phase 40 The first attack :: The redcoats climb in long lines through high grass
 phase 40 The second attack :: Howe tries again over the bodies of the first line. Charlestown burns. The attack breaks a second time. :: attested=The second failure and the fire in Charlestown.
 phase 40 Out of powder :: The third time the Americans have almost no powder left. The British get into the fort with the bayonet. Doctor Joseph Warren is among the last to leave and is killed. :: attested=The third attack, the missing powder and Warren's death.
 phase 60 "A few more such victories" :: The Americans escape over the narrow neck. The British have the hill but have lost more than a thousand men. Nobody calls the colonists a mob again. :: attested=226 British dead and 828 wounded.
-unit k_l a foot 350 redcoat 1200,-1700,20,120,250 Light infantry :: Sent along the narrow beach in a column.
+unit k_l a foot;dry 350 redcoat 1200,-1700,20,120,250 Light infantry :: Sent along the narrow beach in a column.
 1180,-1150 | 1290,-500,5,60,300 | !1280,230 *0.72 | !1180,-150,0,250,40 *0.7 | !1100,150 *0.66 | 900,800
 unit k_g a foot 700 redcoat 700,-2100,0,350,80 Grenadiers and 52nd :: Howe led this wing himself.
 800,-1250 | . | !820,150,0,500,30 *0.75 | !800,-250 *0.7 @0-0.2 | !450,-60,-10,350,40 *0.52 | 500,900,0
@@ -38,7 +39,7 @@ unit k_r a foot 400 redcoat 300,-3400,0,300,80 Reserves with Clinton :: He cross
 - | - | - | 200,-1700 | !-200,-250 | 100,700
 unit k_a a gun 12 field-gun 300,-2000,0,400,20 British guns :: Some of them had been sent the wrong size of shot.
 250,-1300 | !. | !. | !500,-600 | !600,-150 | .
-unit k_s a ship 5 frigate -1900,-1500,20,500,150 Warships :: They fired at the hill and at Charlestown.
+unit k_s a ship;wet 5 frigate -1900,-1500,20,500,150 Warships :: They fired at the hill and at Charlestown.
 !. | !. | !. | !. | !. | .
 unit u_f b foot 500 militia,continental 10,120,180,270,150 Prescott's men in the fort :: Farmers from Massachusetts, tired from digging.
 !. *0.99 | . | !. *0.97 | !. *0.94 | !*0.62 | ~300,2300,0,150,400 *0.6
@@ -46,7 +47,7 @@ unit u_b b foot 400 militia 330,60,190,280,40 Men at the breastwork ::
 . | . | !. *0.97 | !. *0.95 | !~400,600 *0.8 | ~380,2800,0,120,300 *0.77
 unit u_k b foot 450 militia 730,370,180,320,30 Knowlton's men at the fence :: From Connecticut.
 . | . | !. *0.97 | !. *0.95 | !700,700 *0.92 | 420,3300,0,120,300
-unit u_s b foot 550 militia 1500,3500,200,200,200 Stark's men :: From New Hampshire. They were good shots.
+unit u_s b foot;dry 550 militia 1500,3500,200,200,200 Stark's men :: From New Hampshire. They were good shots.
 . | 1110,390,180,380,30 | !. *0.97 | !. *0.94 | !1050,800 *0.92 | 430,3700,0,120,300
 unit u_p b foot 600 militia 390,1650,180,400,80 Putnam's men on Bunker Hill :: He could not get many of them to go forward.
 . | . | . | . | !350,1300 *0.97 | 450,4200,0,150,300

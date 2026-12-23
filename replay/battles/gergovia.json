@@ -2006,16 +2006,72 @@
   {
    "name": "Main Roman camp",
    "kind": "camp",
-   "r": -2800.0,
-   "f": 300.0,
+   "r": -3050.0,
+   "f": 200.0,
    "note": "In the plain to the east."
   },
   {
    "name": "Small Roman camp",
    "kind": "camp",
-   "r": -250.0,
-   "f": 1500.0,
+   "r": -150.0,
+   "f": 1400.0,
    "note": "On a hill taken by night, linked to the main camp by a double ditch."
+  },
+  {
+   "name": "Town wall",
+   "kind": "wall",
+   "height": 12,
+   "line": [
+    [
+     -680.0,
+     -350.0
+    ],
+    [
+     680.0,
+     -350.0
+    ],
+    [
+     620.0,
+     -760.0
+    ],
+    [
+     -620.0,
+     -760.0
+    ],
+    [
+     -680.0,
+     -350.0
+    ]
+   ],
+   "r": -680.0,
+   "f": -350.0,
+   "note": "The exact line is approximate."
+  },
+  {
+   "name": "Stone wall",
+   "kind": "trench",
+   "height": 3,
+   "line": [
+    [
+     -950.0,
+     330.0
+    ],
+    [
+     -300.0,
+     300.0
+    ],
+    [
+     300.0,
+     300.0
+    ],
+    [
+     900.0,
+     330.0
+    ]
+   ],
+   "r": -950.0,
+   "f": 330.0,
+   "note": "Six feet high, half way up the slope, says Caesar."
   }
  ],
  "alternatives": [],

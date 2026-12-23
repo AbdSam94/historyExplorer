@@ -2093,10 +2093,11 @@
  "places": [
   {
    "name": "The bridge",
-   "kind": "pass",
+   "kind": "bridge",
    "r": -278.0,
-   "f": -426.0,
-   "note": "Narrow and made of wood."
+   "f": -392.0,
+   "note": "Narrow and made of wood.",
+   "style": "wood"
   },
   {
    "name": "The higher ground",

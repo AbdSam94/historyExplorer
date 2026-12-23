@@ -2111,22 +2111,22 @@
   {
    "name": "Cao Cao's camp",
    "kind": "camp",
-   "r": 0.0,
+   "r": 50.0,
    "f": -850.0,
    "note": "Behind walls and ditches at Guandu."
   },
   {
    "name": "Yuan Shao's camp",
    "kind": "camp",
-   "r": 0.0,
-   "f": 1500.0,
+   "r": -400.0,
+   "f": 1650.0,
    "note": "Position approximate."
   },
   {
    "name": "Wuchao",
    "kind": "camp",
-   "r": 3100.0,
-   "f": 2300.0,
+   "r": 3550.0,
+   "f": 2200.0,
    "note": "Where Yuan Shao kept his grain."
   }
  ],

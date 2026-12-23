@@ -2359,6 +2359,13 @@
    "r": 2600.0,
    "f": 1500.0,
    "note": "Crossed by night about 14 km further up. The river itself is not drawn here."
+  },
+  {
+   "name": "Assunpink bridge",
+   "kind": "bridge",
+   "r": -600.0,
+   "f": 1682.0,
+   "note": "The way out of the town to the south."
   }
  ],
  "alternatives": [],

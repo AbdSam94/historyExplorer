@@ -19,6 +19,8 @@ place hill 3660 1899 Mort-Homme :: The hill called Dead Man.
 place town -687 801 Fleury :: A village that changed hands 16 times.
 trench 2 -2100,300 -1300,350 -700,250 0,500 700,700 1500,900 French line :: 
 wood 700,-1500 1900,-1600 1800,-2300 900,-2300
+ruin Fleury :: 1=0 3=.6 5=.97
+ruin Verdun :: 1=0 6=.25
 side a #1668a8
 side b #4d5a52
 phase 150 04:00 21 February 1916 :: At a quarter past seven more than 800 German guns open fire. In ten hours a million shells fall on a few kilometres of wood. In the Bois des Caures Colonel Driant and his 1,200 men hold on for a day against a whole corps. :: attested=The shelling, the wood and Driant's stand.

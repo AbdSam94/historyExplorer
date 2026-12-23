@@ -17,7 +17,15 @@ place town -794 -1050 Ismailia ::
 place town -2818 -600 El Qantara :: 
 place town 4207 850 Suez :: 
 wall 9 -5400,-690 -2818,-560 -1469,-480 -700,-560 700,-350 Bar-Lev Line, north :: A sand wall up to 25 metres high, with small forts.
+breach -2795,-559,200 3 3.5
+breach -1305,-497,200 3 3.4
 wall 9 2650,850 3175,1020 4150,1060 Bar-Lev Line, south :: 
+breach 4058,1056,200 3 3.6
+place bridge;style=wood;pontoon=1;from=3.7 -2830 -762 Pontoon bridge 1 :: Laid during the first night.
+place bridge;style=wood;pontoon=1;from=3.7 -1512 -679 Pontoon bridge 2 :: Laid during the first night.
+place bridge;style=wood;pontoon=1;from=3.7 -55 -651 Pontoon bridge 3 :: Laid during the first night.
+place bridge;style=wood;pontoon=1;from=3.7 2942 910 Pontoon bridge 4 :: Laid during the first night.
+place bridge;style=wood;pontoon=1;from=3.7 4050 1007 Pontoon bridge 5 :: Laid during the first night.
 side a #b8322c
 side b #1668a8
 phase 90 13:00 6 October 1973 :: Since the war of 1967 Israel has held the Sinai, up to the canal. It is Yom Kippur, the quietest day of the Jewish year, and also Ramadan. At two in the afternoon 200 Egyptian aircraft fly over, and 2,000 guns open fire. :: attested=The date, the air attack and the guns.
@@ -32,9 +40,9 @@ unit e_2 a foot 14000 egyptian-1973 -1550,-1250,0,700,200 2nd Division ::
 -1550,-850 | !-1450,-400 *0.99 @0-0.8 | !-1450,-200 | !-1400,0 *0.98 | !-1300,300 *0.97 | .
 unit e_16 a foot 14000 egyptian-1973 -100,-1200,0,700,200 16th Division :: 
 -100,-900 | !0,-350 *0.99 @0-0.8 | !50,-200 | !100,0 *0.98 | !150,350 *0.97 | .
-unit e_7 a foot 14000 egyptian-1973 2750,200,20,600,200 7th Division :: 
+unit e_7 a foot;dry 14000 egyptian-1973 2750,200,20,600,200 7th Division :: 
 2750,500 | !2900,950,15 *0.99 @0-0.8 | !2950,1080 | !3000,1250 *0.98 | !3050,1500 *0.97 | .
-unit e_19 a foot 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
+unit e_19 a foot;dry 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
 4050,650 | !4050,1150 *0.99 @0-0.8 | . | !4050,1300 *0.98 | !4000,1550 *0.97 | .
 unit e_t a tank 500 tank -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
 -1300,-1800 | -1300,-1100 | !-1300,-450 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
@@ -56,7 +64,7 @@ unit i_s b tank 200 tank-sand 900,5400,185,1300,200 Sharon's division ::
 - | - | - | 900,3700 | !500,1500 *0.93 | 600,1900
 unit i_x b foot 18000 israeli 500,4700,180,5600,250 Israeli soldiers in the Sinai :: Behind the forts, and called up in a hurry.
 . | 500,3700 | !500,1900 *0.96 | !500,1400 *0.92 | !500,1200 *0.86 | 500,2000 *0.85
-unit i_p b plane 120 jet 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.
+unit i_p b plane;bombs=600 120 jet 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.
 - | !300,300 *0.96 @0.1-0.9 | - | - | - | -
 view 2 -1300,-450,1700,-25,22
 view 3 -1350,-450,1100,30,20

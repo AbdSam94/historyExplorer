@@ -19,6 +19,7 @@ place town 1368 389 Givonne ::
 place hill -1188 -1278 Frénois :: King Wilhelm of Prussia, Bismarck and Moltke watched from here.
 wood -60,480 400,450 480,850 0,900
 wood 1700,-300 2600,-400 2700,1000 1800,1000
+ruin Bazeilles :: 1.5=0 3=.4 5.333=.9
 side a #27395c
 side b #c2452d
 phase 120 04:00 Bazeilles :: On 1 September 1870 the French army of Châlons and its emperor, Napoleon III, are resting at Sedan. Before sunrise Bavarian troops cross the Meuse and fight for every house of Bazeilles. Civilians shoot too. :: attested=The attack at four and the fight with French marines. ; disputed=How many civilians fought, and how many were killed for it.

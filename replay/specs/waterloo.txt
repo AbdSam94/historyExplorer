@@ -15,6 +15,7 @@ place town -800 1450 Plancenoit :: The village behind Napoleon's right, fought o
 place town 280 1110 La Belle Alliance :: An inn on the French ridge, near Napoleon's position.
 view 3 -250,550,1000,-30,22
 view 6 330,0,900,35,20
+ruin Hougoumont :: 4.18=0 5=.5
 side a #b8232f
 side b #1668a8
 phase 100 11:20 The fight for Hougoumont :: Rain has left the ground soaked. Reille's men attack the walled farm in front of Wellington's right, perhaps only to draw off his reserves. It turns into a battle of its own that lasts all day. :: disputed=The starting time. Witnesses say anything from 10:00 to 11:50. ; disputed=Whether the attack was a feint.

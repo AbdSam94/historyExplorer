@@ -30,7 +30,7 @@ unit m_r a foot 1000 mande-spear 1142,-2558,0,450,180 Allied kingdoms, right :: 
 1088,-1501 | 1088,-1056 | !1033,-334 *0.9221 | !. *0.8909 | !1196,1557,350 *0.8597 | 979,2002
 unit s_k b horse 1500 sosso-rider 109,3447,180,650,150 Sumanguru Kanté :: King of the Sosso. In the epic, a sorcerer.
 0,2558 | 0,2113 | !0,890,180 @0.3-0.8 *0.9676 | !. *0.8786 | ~761,3781 *0.7573 @0-1 | -
-unit s_c b foot 5500 sosso-spear 0,3114,180,1300,220 Sosso spearmen :: They had conquered the Mandinka years before.
+unit s_c b foot 5500 sosso-spear 0,3614,180,1300,220 Sosso spearmen :: They had conquered the Mandinka years before.
 0,2113 | 0,1112 | !0,222 *0.9434 | !0,278 *0.8382 | !~326,2113 *0.5955 @0-1 | ~761,4003 *0.555 @0-1 
 unit s_b b light 2500 sosso-bow 0,2780,180,1300,100 Sosso archers :: They stand in front and shoot first.
 0,1724 | 0,778 | !109,945 *0.9676 | !. *0.9191 | ~544,2891 *0.7168 @0-1 | ~1196,4670 *0.6764 @0-1 

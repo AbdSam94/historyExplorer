@@ -8,8 +8,8 @@ where Near Santa Elena, on the southern side of the Sierra Morena, Spain :: Roug
 city Toledo 39.857 -4.024 Where the crusade gathered
 city Baeza 37.993 -3.471 Taken days later
 city Seville 37.389 -5.984 The caliph fled in this direction
-place camp 0 -2000 Christian camp :: On a flat hilltop, today called the king's table.
-place camp 0 1500 The caliph's red tent :: On a hill, inside a ring of guards.
+place camp 0 -2400 Christian camp :: On a flat hilltop, today called the king's table.
+place camp 700 1300 The caliph's red tent :: On a hill, inside a ring of guards.
 phase 90 07:00 A shepherd shows the way :: Three kings, of Castile, Aragon and Navarre, march south together. The Almohads block the pass, but a local shepherd knows another path over the mountains. On 16 July 1212 the two armies stand face to face. :: attested=The hidden path and the three kings. ; approximate=The numbers. Old writers give several hundred thousand.
 phase 60 The first charge :: The knights of Castile ride through the light troops in front and up the slope. There the main Almohad line stops them. :: attested=The attack and the hard fight at close quarters.
 phase 90 The line bends :: Riders with bows come round the sides. The first and second lines of the Christians are close to breaking. :: attested=The crisis before the last charge. ; guess=How far each line moved.

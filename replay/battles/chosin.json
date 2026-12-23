@@ -3208,6 +3208,10 @@
     ]
    ],
    "altitude": 130,
+   "sortie": {
+    "radius": 700.0,
+    "bombs": true
+   },
    "from": "08:10"
   }
  ],

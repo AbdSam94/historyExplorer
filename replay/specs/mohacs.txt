@@ -10,7 +10,7 @@ city Buda 47.496 19.040 The Hungarian capital, entered by Suleiman in September
 city Belgrade 44.820 20.460 Taken by Suleiman five years earlier
 river 260 2500,-3000 2300,0 1700,3000 Danube :: The great river on the eastern side of the plain. Side arms and marshes lay along it.
 place town 1100 3300 Mohács :: The town behind the Hungarian army.
-place camp 0 1900 Hungarian camp :: Position approximate.
+place camp 250 1950 Hungarian camp :: Position approximate.
 place water 1300 2100 Csele stream :: The king drowned here on the way back. Position approximate.
 side a #2f7d4f
 side b #a8322c

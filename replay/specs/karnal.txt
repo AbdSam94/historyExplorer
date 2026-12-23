@@ -12,7 +12,7 @@ city Delhi 28.656 77.241 Capital of the Mughal emperor
 city Kabul 34.528 69.172 Taken by Nader Shah in 1738
 city Isfahan 32.655 51.668 The old capital of Persia
 place town 1000 -2550 Karnal ::
-place camp -200 -2800 Mughal camp :: Huge, with a wall of earth and hundreds of thousands of people in it.
+place camp -500 -2800 Mughal camp :: Huge, with a wall of earth and hundreds of thousands of people in it.
 place town;count=1 -270 1250 Kunjpura :: A fortified village. Nader Shah had taken it on the way.
 wood -4800,-3600 -2600,-3600 -2600,-1500 -4800,-1300
 side a #7a3fa0

@@ -13,7 +13,7 @@ city Zhongdu 39.889 116.345 Capital of the Jin, who sent no help
 wall 12 -482,-349 -482,1336 667,1336 667,-349 -482,-349 Walls of Zhongxing :: Too high for an army without siege machines.
 wall 4 -1631,-1104 -1260,-116 -815,639 Mongol dike :: Built to turn the water against the city. The place is a guess.
 place city 89 813 Zhongxing :: Capital of the Western Xia, a kingdom of the Tangut people.
-place camp 297 -2034 Mongol camp :: On low ground near the canal. The place is a guess.
+place camp 147 -2384 Mongol camp :: On low ground near the canal. The place is a guess.
 place town 89 232 Palace :: Home of Emperor Xiangzong.
 phase 90 06:00 May 1209: out of the desert :: Genghis Khan has crossed the Gobi. A fort in the Helan Mountains stopped him for two months. Then he pretended to leave, the garrison came out, and he crushed it. Now the last riders flee to the capital. :: attested=The false retreat at the mountain fort and the defeat of General Weiming Linggong.
 phase 90 The ring closes :: The Mongols surround the city. But they are riders from the steppe. They have never taken a great walled city, and they have hardly any siege machines. :: attested=The siege from May 1209 and the lack of siege skill.
@@ -39,7 +39,7 @@ unit x_s b foot 9000 chinese-crossbow 593,494,90,1300,60 Southern wall :: Soldie
 . | . | !*0.9187 | . | . | .
 unit x_g b foot 5000 chinese-ancient 89,668,180,500,160 Palace guard :: They stayed with the emperor.
 . | . | . | . | . | .
-unit x_t b horse 300 camel 89,-116,180,300,60 The tribute :: Camels, falcons and bales of cloth.
+unit x_t b horse;dry 300 camel 89,-116,180,300,60 The tribute :: Camels, falcons and bales of cloth.
 - | - | - | - | - | 148,-1162,180
 doubt approximate How many fought :: No reliable count survives. The Mongols may have had about 75,000 men. Reports give the Western Xia up to 150,000, which is probably far too many. This replay shows 40,000.
 doubt guess The losses :: No source gives them. The numbers here only show that the siege was slow and the fighting small.

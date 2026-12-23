@@ -32,9 +32,10 @@ async function getJSON(url, label) {
 // ---------- ground ----------
 function makeGround(t) {
   const bytes = Uint8Array.from(atob(t.heights), c => c.charCodeAt(0));
-  const base = B.land.base || 0, water = B.land.water ?? -1e4, h = new Int16Array(bytes.buffer), n = t.size, half = (n - 1) / 2, bearing = B.frame.bearing * RAD;
+  const base = B.land.base || 0, water = B.land.water ?? -1e4, bearing = B.frame.bearing * RAD, world = (r, f) => [f * Math.sin(bearing) + r * Math.cos(bearing), -(f * Math.cos(bearing) - r * Math.sin(bearing))];
+  const { h, n, core, level, rim } = widen(new Int16Array(bytes.buffer), t.size, t.spacing, (water + base) * 10, world), half = (n - 1) / 2;
   return {
-    n, half: half * t.spacing, spacing: t.spacing, water,
+    n, half: half * t.spacing, core, level: level / 10 - base, rim, spacing: t.spacing, water,
     raw: (i, j) => h[j * n + i] / 10 - base,
     // metres above sea level at x (east), z (south) of the origin
     at(x, z) {
@@ -43,8 +44,40 @@ function makeGround(t) {
       return ((h[j * n + i] * (1 - a) + h[j * n + i + 1] * a) * (1 - b) + (h[(j + 1) * n + i] * (1 - a) + h[(j + 1) * n + i + 1] * a) * b) / 10 - base;
     },
     // battle frame (right, forward) to world (x east, z south)
-    world: (r, f) => [f * Math.sin(bearing) + r * Math.cos(bearing), -(f * Math.cos(bearing) - r * Math.sin(bearing))]
+    world
   };
+}
+// The measured square goes on for some kilometres, so that no army ever walks off the ground: hills are mirrored at the edge and sink to an even level, sea stays sea.
+// The new margin is as wide as the marches in the battle file need.
+function widen(from, n, spacing, water, world) {
+  const core = (n - 1) / 2 * spacing; let far = 0;
+  for (const u of B.units) for (const q of u.track) { const [x, z] = world(q[1], q[2]); far = Math.max(far, Math.abs(x) + Math.max(q[4] / 2, q[5]), Math.abs(z) + Math.max(q[4] / 2, q[5])); }
+  const M = Math.ceil(clamp(far - core + 700, 1500, 4500) / spacing), N = n + 2 * M, h = new Int16Array(N * N), at = (i, j) => from[j * n + i], edge = []; for (let i = 0; i < n; i++) edge.push(at(i, 0), at(i, n - 1), at(0, i), at(n - 1, i));
+  const land = edge.filter(v => v > water).sort((a, b) => a - b), sea = land.length < edge.length / 2, level = sea ? water - 20 : land[land.length >> 1], back = i => i < 0 ? Math.min(n - 1, -i) : i >= n ? Math.max(0, 2 * (n - 1) - i) : i;
+  // along each edge: the clusters of narrow sea arms and spits, as [middle, half width, is it sea or land that takes over behind them]
+  const runs = [i => at(i, 0) <= water, i => at(i, n - 1) <= water, j => at(0, j) <= water, j => at(n - 1, j) <= water].map(ask => {
+    const out = Array(n).fill(null), parts = []; for (let i = 1, start = 0; i <= n; i++) if (i === n || ask(i) !== ask(start)) { parts.push([start, i, start > 0 && i < n && (i - start) * spacing < 900]); start = i; }
+    for (let q = 0; q < parts.length; q++) if (parts[q][2]) { let e = q; while (parts[e + 1]?.[2]) e++; const from = parts[q][0], to = parts[e][1], a = parts[q - 1], b = parts[e + 1], wins = a[1] - a[0] > b[1] - b[0] ? a : b; if ((to - from) * spacing < 2000) out.fill([(from + to - 1) / 2, (to - from) / 2, ask(wins[0])], from, to); q = e; }
+    return out;
+  });
+  const arm = (a, b, u, v) => { if (a !== u && b !== v) return null; const run = a === u ? runs[b < 0 ? 0 : 1][a] : runs[a < 0 ? 2 : 3][b]; if (!run) return null; const past = a === u ? Math.abs(b - v) : Math.abs(a - u), off = ((a === u ? a : b) - run[0]) / run[1]; return (past / Math.min(M * 0.8, run[1] * 1.8)) ** 2 + off * off > 1 ? run[2] : null; };
+  for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+    const a = i - M, b = j - M, u = clamp(a, 0, n - 1), v = clamp(b, 0, n - 1), out = Math.hypot(a - u, b - v) / M, side = at(u, v);
+    if (!out) { h[j * N + i] = side; continue; }
+    const cut = arm(a, b, u, v); // a narrow arm of the sea, or a narrow spit, comes to a round end instead of running on for ever
+    if (cut ?? side <= water) { h[j * N + i] = Math.min(side, water - 20); continue; }
+    let y = at(back(a), back(b)); if (y <= water) y = Math.max(side, water + 30); const k = clamp(out * 1.05, 0, 1); h[j * N + i] = lerp(y, level, k * k * (3 - 2 * k));
+  }
+  // a river that reaches the edge flows on
+  if (B.river && !B.river.long) for (const [last, before, put] of [[B.river.line.at(-1), B.river.line.at(-3) || B.river.line[0], q => B.river.line.push(q)], [B.river.line[0], B.river.line[2] || B.river.line.at(-1), q => B.river.line.unshift(q)]]) {
+    const [x, z] = world(...last); if (Math.max(Math.abs(x), Math.abs(z)) < core - 500) continue; const d = Math.hypot(last[0] - before[0], last[1] - before[1]) || 1;
+    for (let k = 1, a = last; k <= 5; k++) put(a = [a[0] + (last[0] - before[0]) / d * M * spacing * 0.32, a[1] + (last[1] - before[1]) / d * M * spacing * 0.32]);
+  }
+  // what the outermost edge is, side by side and corner by corner: runs of [from, to, sea]
+  const wet = (i, j) => h[clamp(j, 0, N - 1) * N + clamp(i, 0, N - 1)] <= water, R = (N - 1) / 2 * spacing, rim = [];
+  for (const [side, ask] of [['n', i => wet(i, 0)], ['s', i => wet(i, N - 1)], ['w', i => wet(0, i)], ['e', i => wet(N - 1, i)]]) for (let i = 1, start = 0; i <= N; i++) if (i === N || ask(i) !== ask(start)) { rim.push([side, start ? start * spacing - R : -R, i === N ? R : i * spacing - R, ask(start)]); start = i; }
+  for (const [x, z] of [[0, 0], [N - 1, 0], [0, N - 1], [N - 1, N - 1]]) rim.push(['corner', x ? 1 : -1, z ? 1 : -1, wet(x, z)]);
+  return { h, n: N, core, level, rim };
 }
 const groundY = (x, z) => Math.max(T.water, T.at(x, z)) * EXAG;
 const field = (r, f) => { const [x, z] = T.world(r, f); return new THREE.Vector3(x, groundY(x, z), z); };
@@ -53,13 +86,18 @@ function buildLand() {
   const n = T.n, geo = new THREE.PlaneGeometry(2 * T.half, 2 * T.half, n - 1, n - 1).rotateX(-Math.PI / 2);
   const p = geo.attributes.position, col = new Float32Array(p.count * 3), plots = new Float32Array(p.count), c = new THREE.Color();
   const L = B.land, straw = new THREE.Color(L.soil), olive = new THREE.Color(L.scrub), lime = new THREE.Color(L.rock), damp = new THREE.Color(L.damp);
-  const RW = B.river ? B.river.width : 0, river = !B.river ? [] : new THREE.CatmullRomCurve3(B.river.line.map(q => { const [x, z] = T.world(...q); return new THREE.Vector3(x, 0, z); })).getPoints(110).map(v => [v.x, v.z]);
+  const RW = B.river ? B.river.width : 0, river = !B.river ? [] : new THREE.CatmullRomCurve3(B.river.line.map(q => { const [x, z] = T.world(...q); return new THREE.Vector3(x, 0, z); })).getPoints(150).map(v => [v.x, v.z]);
   T.river = river;
+  // the same line as it is drawn, flowing on to the horizon where it leaves the square
+  const onward = (end, before) => { const d = Math.hypot(end[0] - before[0], end[1] - before[1]) || 1, ux = (end[0] - before[0]) / d, uz = (end[1] - before[1]) / d; return Math.max(Math.abs(end[0]), Math.abs(end[1])) < T.half * 0.9 ? [] : [...Array(12)].map((_, k) => { const s = 500 * (k + 1) ** 1.8, sway = Math.min(s * 0.12, 900) * Math.sin(k * 0.9 + end[0]); return [end[0] + ux * s - uz * sway, end[1] + uz * s + ux * sway]; }); };
+  T.flow = river.length ? [...onward(river[0], river[4]).reverse(), ...river, ...onward(river.at(-1), river.at(-5))] : [];
+  let rough = 0; for (let i = 0; i < 200; i++) { const v = (i % 50 / 25 - 1) * T.core, e = T.core - 200, [x, z] = [[v, e], [v, -e], [e, v], [-e, v]][(i / 50) | 0]; rough += Math.hypot(T.at(x + 100, z) - T.at(x - 100, z), T.at(x, z + 100) - T.at(x, z - 100)) / 200 / 200; } // mean slope along the edge
   const toRiver = (x, z) => { let d = 1e9; for (let q = 1; q < river.length; q++) if (Math.abs(x - river[q][0]) < 700 && Math.abs(z - river[q][1]) < 700) d = Math.min(d, segDist(x, z, river[q - 1], river[q])); return d; };
   for (let k = 0; k < p.count; k++) {
     const i = k % n, j = (k / n) | 0, x = p.getX(k), z = p.getZ(k), y = T.raw(i, j);
     p.setY(k, y <= T.water ? T.water * EXAG - 10 : y * EXAG + (hash(k * 1.31) - 0.5) * 0.8);
-    const slope = Math.hypot(T.raw(Math.min(n - 1, i + 1), j) - T.raw(Math.max(0, i - 1), j), T.raw(i, Math.min(n - 1, j + 1)) - T.raw(i, Math.max(0, j - 1))) / (2 * T.spacing);
+    let slope = Math.hypot(T.raw(Math.min(n - 1, i + 1), j) - T.raw(Math.max(0, i - 1), j), T.raw(i, Math.min(n - 1, j + 1)) - T.raw(i, Math.max(0, j - 1))) / (2 * T.spacing);
+    const past = (Math.max(Math.abs(x), Math.abs(z)) - T.core) / (T.half - T.core || 1); if (past > 0) slope = lerp(slope, rough, clamp(past, 0, 1)); // the plain beyond keeps the look of the land at the edge
     c.copy(straw).lerp(olive, clamp((y - (L.cover?.hills ?? 26) + 4) / 60, 0, 0.55)).lerp(lime, clamp(slope * 8 - 0.3, 0, 0.75));
     const d = toRiver(x, z), bed = RW && clamp((RW * 0.85 - d) / (RW * 0.45), 0, 1);
     if (bed && y >= T.water) p.setY(k, y * EXAG - 10 * bed * bed * (3 - 2 * bed)); // cut the river bed into the plain
@@ -72,26 +110,30 @@ function buildLand() {
   const land = new THREE.Mesh(geo, farmland()); land.receiveShadow = true; scene.add(land);
 
   // beyond the measured ground: plain land and open sea, fading into haze
-  const far = 60000, wide = new THREE.Mesh(new THREE.PlaneGeometry(2 * far, 2 * far).rotateX(-Math.PI / 2), new THREE.MeshLambertMaterial({ color: L.soil })); wide.position.y = (L.surround || 0) * EXAG - 14; scene.add(wide);
   const water = ripples(new THREE.MeshPhongMaterial({ color: L.waterColor || '#5f8f99', specular: '#b9c9c4', shininess: 90 }));
+  const wide = straw.clone().lerp(olive, clamp((T.level - (L.cover?.hills ?? 26) + 4) / 60, 0, 0.55)).lerp(lime, clamp(rough * 8 - 0.3, 0, 0.75)), far = 60000, R = T.half, plain = land.material, outside = (x0, z0, x1, z1, sea) => {
+    const g = new THREE.PlaneGeometry(x1 - x0, z1 - z0).rotateX(-Math.PI / 2).translate((x0 + x1) / 2, 0, (z0 + z1) / 2), m = new THREE.Mesh(g, sea ? water : plain); m.position.y = sea ? T.water * EXAG - 0.5 : T.level * EXAG;
+    g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(Array(4).fill([wide.r, wide.g, wide.b]).flat()), 3)); g.setAttribute('plots', new THREE.BufferAttribute(new Float32Array(4), 1)); scene.add(m);
+  };
+  for (const [side, a, b, sea] of T.rim) if (side === 'corner') outside(a < 0 ? -far : R, b < 0 ? -far : R, a < 0 ? -R : far, b < 0 ? -R : far, sea); else if (side === 'n') outside(a, -far, b, -R, sea); else if (side === 's') outside(a, R, b, far, sea); else if (side === 'w') outside(-far, a, -R, b, sea); else outside(R, a, far, b, sea);
   if (L.water != null) { const sheet = new THREE.Mesh(new THREE.PlaneGeometry(2 * T.half, 2 * T.half).rotateX(-Math.PI / 2), water); sheet.position.y = T.water * EXAG - 0.5; scene.add(sheet); }
   if (Array.isArray(L.sea)) {           // water past the measured square, as a polygon of [east, north] metres
-    const g = new THREE.ShapeGeometry(new THREE.Shape(L.sea.map(([e, n]) => new THREE.Vector2(e, n)))).rotateX(-Math.PI / 2), m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide })); m.position.y = T.water * EXAG - 6; scene.add(m);
+    const g = new THREE.ShapeGeometry(new THREE.Shape(L.sea.map(([e, n]) => new THREE.Vector2(e, n)))).rotateX(-Math.PI / 2), m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide })); m.position.y = Math.max(T.water, T.level) * EXAG + 1; scene.add(m);
   } else if (L.sea) {                          // carry the sea on past the edge of the measured ground, beyond the line where the coast leaves it on the north and east sides
     let west = n - 1, south = 0; while (west > 0 && T.raw(west - 1, 0) < T.water) west--; while (south < n - 1 && T.raw(n - 1, south + 1) < T.water) south++;
-    const far = 60000, A = [(west - (n - 1) / 2) * T.spacing, -T.half], C = [T.half, (south - (n - 1) / 2) * T.spacing], ux = C[0] - A[0], uz = C[1] - A[1], ul = Math.hypot(ux, uz), P = (a, o) => [A[0] + ux / ul * a + uz / ul * o, A[1] + uz / ul * a - ux / ul * o];
+    const A = [(west - (n - 1) / 2) * T.spacing, -T.half], C = [T.half, (south - (n - 1) / 2) * T.spacing], ux = C[0] - A[0], uz = C[1] - A[1], ul = Math.hypot(ux, uz), P = (a, o) => [A[0] + ux / ul * a + uz / ul * o, A[1] + uz / ul * a - ux / ul * o];
     const open = new THREE.BufferGeometry(), pts = [A, P(-far, 0), P(-far, far), P(far, far), P(far, 0), C, [T.half, -T.half]];
-    open.setAttribute('position', new THREE.Float32BufferAttribute(pts.flatMap(([x, z]) => [x, -8, z]), 3)); open.setIndex([6, 0, 1, 6, 1, 2, 6, 2, 3, 6, 3, 4, 6, 4, 5]);
+    open.setAttribute('position', new THREE.Float32BufferAttribute(pts.flatMap(([x, z]) => [x, Math.max(T.water, T.level) * EXAG + 1, z]), 3)); open.setIndex([6, 0, 1, 6, 1, 2, 6, 2, 3, 6, 3, 4, 6, 4, 5]);
     scene.add(new THREE.Mesh(open, new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide })));
   }
 
   // river ribbon, laid over the ground
   if (B.river) {
-  const curve = new THREE.CatmullRomCurve3(river.map(([x, z]) => new THREE.Vector3(x, 0, z))), N = 900, rp = [], ri = [];
+  const curve = new THREE.CatmullRomCurve3(T.flow.map(([x, z]) => new THREE.Vector3(x, 0, z))), N = 6 * T.flow.length, rp = [], ri = [];
   for (let k = 0; k <= N; k++) {
-    const a = curve.getPoint(k / N), t = curve.getTangent(k / N), w = RW * 0.72, level = groundY(a.x, a.z) - 2.5;
-    const out = Math.abs(a.x) > T.half - 40 || Math.abs(a.z) > T.half - 40;
-    for (const s of [-1, 1]) { const x = clamp(a.x - t.z * w * s, -T.half, T.half), z = clamp(a.z + t.x * w * s, -T.half, T.half); rp.push(x, level, z); }
+    const a = curve.getPoint(k / N), t = curve.getTangent(k / N), w = RW * 0.72, past = Math.max(Math.abs(a.x), Math.abs(a.z)) - T.half, level = groundY(a.x, a.z) + (past < 0 ? -2.5 : 4 + past / 1500);
+    const out = past > 0 && T.at(a.x, a.z) <= T.water;
+    for (const s of [-1, 1]) { rp.push(a.x - t.z * w * s, level, a.z + t.x * w * s); }
     if (k && !out) { const q = k * 2; ri.push(q - 2, q - 1, q, q, q - 1, q + 1); }
   }
   const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(rp, 3)); rg.setIndex(ri); rg.computeVertexNormals();
@@ -110,7 +152,7 @@ function buildLand() {
     bush: lump([['leaf', 0.8, 0.45, 0.7, 0, 0.15, 0, '#7b7d4c'], ['leaf', 0.5, 0.38, 0.55, 0.32, 0.12, 0.15, '#6d7344']]),
     stone: lump([['stone', 0.9, 0.5, 0.7, 0, 0.1, 0, L.rock], ['stone', 0.4, 0.3, 0.45, 0.5, 0.05, 0.2, L.rock]])
   }, C = { olive: 1, oak: 0, poplar: 1, bush: 1, stone: 1, groves: 90, hills: 26, open: 1500, ...L.cover }, spots = { olive: [], oak: [], poplar: [], bush: [], stone: [] };
-  for (let k = 0; k < 15000; k++) {
+  for (let k = 0; k < 15000 * Math.min(2, (T.half / T.core) ** 2); k++) {
     const x = (hash(k * 3 + 1) - 0.5) * 2 * T.half * 0.98, z = (hash(k * 3 + 2) - 0.5) * 2 * T.half * 0.98, y = T.at(x, z), d = toRiver(x, z), a = hash(k + 0.7), steep = Math.hypot(T.at(x + 30, z) - T.at(x - 30, z), T.at(x, z + 30) - T.at(x, z - 30)) / 60;
     if (y < T.water + 1.5 || d < RW * 0.85) continue; const calmGround = Math.hypot(x, z) < C.open && y < C.hills;
     if (d < 130) { if (a < 0.4) spots.poplar.push([x, z, 24 + 16 * hash(k)]); else spots.bush.push([x, z, 9 + 8 * hash(k)]); }
@@ -233,6 +275,44 @@ function stateAt(track, t, out = []) {
   out[10] = track.lanes ? clamp((track.lanes.until + 3 - t) / 3, 0, 1) : 0; // 1 while the unit still stands in blocks with lanes between
   return out;
 }
+// Men walk round houses and tents. Each one pushes whoever would stand inside it out to its edge, and those close by a little farther, so nobody jumps.
+const solids = new Map(), CELL = 40; let solidCount = 0;
+function addSolids(list) {
+  for (const [x, z, w, d, turn] of list) { const o = { x, z, a: w / 2 + 5, b: d / 2 + 5, c: Math.cos(turn), s: Math.sin(turn) }, r = Math.hypot(o.a, o.b) * 1.5; solidCount++;
+    for (let i = Math.floor((x - r) / CELL); i <= Math.floor((x + r) / CELL); i++) for (let j = Math.floor((z - r) / CELL); j <= Math.floor((z + r) / CELL); j++) { const key = i * 8192 + j; (solids.get(key) || solids.set(key, []).get(key)).push(o); } }
+}
+// Troops on land keep out of the water: whoever would stand in the sea or in a river steps towards the middle of his unit until his feet are dry.
+// In a river only units that stand still do so, because marching units have to cross. hold: 0 to 1, how much of that step is taken
+let bed = null, bedN = 0; const BED = 12;
+function buildBed() {
+  if (!B.river) return; bedN = Math.ceil(2 * T.half / BED); bed = new Uint8Array(bedN * bedN); const w = B.river.width * 0.78, stamp = (x, z, r, v) => { for (let i = Math.floor((x - r + T.half) / BED); i <= (x + r + T.half) / BED; i++) for (let j = Math.floor((z - r + T.half) / BED); j <= (z + r + T.half) / BED; j++) if (i >= 0 && j >= 0 && i < bedN && j < bedN && Math.hypot((i + 0.5) * BED - T.half - x, (j + 0.5) * BED - T.half - z) <= r) bed[j * bedN + i] = v; };
+  for (let q = 1; q < T.river.length; q++) { const [ax, az] = T.river[q - 1], [bx, bz] = T.river[q], n = Math.ceil(Math.hypot(bx - ax, bz - az) / 10) || 1; for (let k = 0; k <= n; k++) stamp(lerp(ax, bx, k / n), lerp(az, bz, k / n), w, 1); }
+  for (const p of B.places) if (p.deck) { const [x, z, len, , a] = p.deck; for (let k = -len / 2; k <= len / 2; k += 8) stamp(x + Math.cos(a) * k, z - Math.sin(a) * k, 22, 0); }
+}
+const inSea = (x, z) => T.at(x, z) <= T.water + 0.45, inRiver = (x, z) => { if (!bed) return false; const i = Math.floor((x + T.half) / BED), j = Math.floor((z + T.half) / BED); return i >= 0 && j >= 0 && i < bedN && j < bedN && bed[j * bedN + i] === 1; };
+function dryFeet(p, u) {
+  const { mid, hold } = u.shore, wet = (x, z) => u.shore.sea && inSea(x, z) || u.shore.river && inRiver(x, z); if (!hold || !wet(p[0], p[1])) return p;
+  let a = 0, b = 1; for (let k = 0; k < 7; k++) { const m = (a + b) / 2; if (wet(lerp(p[0], mid[0], m), lerp(p[1], mid[1], m))) a = m; else b = m; }
+  b = Math.min(1, b * 1.04 + 0.01) * hold; p[0] = lerp(p[0], mid[0], b); p[1] = lerp(p[1], mid[1], b); return p;
+}
+function shoreOf(u, t, pace) {           // once per unit and moment: where its middle is, and what it has to keep out of
+  if (u.up || u.how.machine === 'sink') return { hold: 0 }; const s = stateAt(u.track, t, shoreA), e = stateAt(u.track, t + pace * 0.5, shoreB), y = -s[5] / 2, a = s[3] * RAD, mid = T.world(s[1] + y * Math.sin(a), s[2] + y * Math.cos(a));
+  if (sky3?.ice > 0.5) return { hold: 0 }; const still = 1 - clamp((Math.hypot(e[1] - s[1], e[2] - s[2]) * 2 - 4) / 25, 0, 1), sea = !inSea(...mid), river = still > 0 && !inRiver(...mid);
+  u.lands ??= u.track.some(q => inSea(...T.world(q[1], q[2]))); return { mid, sea, river, hold: u.lands || river && !(T.water > -1e3) ? still : 1 };
+}
+const shoreA = [], shoreB = [];
+function clearOf(p, odd) {              // p: [x, z], changed in place. odd: a number between 0 and 1 of this man's own
+  for (let round = 0; round < 3; round++) {
+    const near = solids.get(Math.floor(p[0] / CELL) * 8192 + Math.floor(p[1] / CELL)); if (!near) return p; let moved = false;
+    for (const o of near) {
+      const dx = p[0] - o.x, dz = p[1] - o.z; let u = (dx * o.c - dz * o.s) / o.a, v = (dx * o.s + dz * o.c) / o.b, m = Math.max(Math.abs(u), Math.abs(v)); const reach = round ? 1 : 1.45; if (m >= reach) continue;
+      if (m < 0.02) { u = Math.cos(odd * 6.28) * 0.02; v = Math.sin(odd * 6.28) * 0.02; m = 0.02; }
+      const k = (1 + m * (reach - 1) / reach + 0.01) / m; u *= k * o.a; v *= k * o.b; p[0] = o.x + u * o.c + v * o.s; p[1] = o.z - u * o.s + v * o.c; moved = true;
+    }
+    if (!moved) return p;
+  }
+  return p;
+}
 function spotOf(u, i, s, out) {         // where figure i of unit u stands, in the battle frame
   const o = i * 6, q = u.seat, back = q[o + 1], loose = s[9]; let across = q[o];
   if (s[10]) { const L = u.track.lanes, a = (across + 1) / 2 * L.count, b = Math.min(L.count - 1, Math.floor(a)); across = lerp(across, (b + 0.5 + (a - b - 0.5) * (1 - L.share)) / L.count * 2 - 1, s[10]); }
@@ -244,6 +324,7 @@ function spotOf(u, i, s, out) {         // where figure i of unit u stands, in t
 // how each kind of unit behaves: horse = strides like one; ratio = length over width of its space; machines never fall over like men
 const KINDS = { foot: {}, light: {}, horse: { horse: true, ratio: 1.7 }, elephant: { horse: true, ratio: 6 }, cattle: { horse: true, ratio: 1.7, few: 250, loose: 3 }, chariot: { horse: true, ratio: 2, few: 40 }, gun: { machine: 'wreck', ratio: 1.5, few: 24 }, tank: { machine: 'wreck', ratio: 2, few: 40, dust: true }, ship: { machine: 'sink', ratio: 2.5, few: 36 }, plane: { machine: 'crash', ratio: 1, few: 24, up: 260 } };
 function buildUnit(d) {
+  if (d.duel || d.marker) d.size ??= 3; // single fighters are drawn three times as large as the men round them
   const how = KINDS[d.kind] || KINDS.foot;
   const track = smoothTrack(d.track); if (d.lanes) track.lanes = { ...d.lanes, until: mins(d.lanes.until) }; const each = d.each || (how.few ? Math.max(1, Math.ceil(d.men / how.few)) : B.figure.men), n = Math.max(1, Math.round(d.men / each)), form = stateAt(track, mins(B.phases[1].end));
   const files = Math.max(1, Math.round(Math.sqrt(n * form[4] / form[5] * (how.ratio || 1)))), ranks = Math.ceil(n / files);
@@ -261,31 +342,32 @@ function buildUnit(d) {
   const stay = new Float32Array(n); for (let i = 0; i < n; i++) { const a = i % files, b = (i / files) | 0, h = hash(i * 9.7 + seed); stay[i] = a % 4 === 1 % files && b % 4 === 0 ? h / 16 : a % 2 === 1 % files && b % 2 === 0 ? 1 / 16 + h * 3 / 16 : 1 / 4 + h * 3 / 4; }
   const order = [...stay.keys()].sort((a, b) => stay[a] - stay[b]); order.forEach((i, q) => { stay[i] = (q + 0.5) / n; });
   const meshes = d.look.map(([name], l) => Figures.make(name, look.reduce((a, v) => a + (v === l), 0)));
+  const hauled = d.kind === 'ship' && d.hauled ? meshes.push(Figures.make('hauled-ship', n)) - 1 : 0; // the same ships without sail and oars, for the way over land
   meshes.flat().forEach(m => scene.add(m));
-  const u = { d, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
+  const u = { d, hauled, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
     down: new Float32Array(n), pos: new Float32Array(n * 3), yaw: new Float32Array(n).fill(NaN), move: new Float32Array(n * 4), size: new Float32Array(n), fell: 0, mid: new THREE.Vector3() };
   for (let i = 0; i < n; i++) { u.move[i * 4] = seat[i * 6 + 4] * 6.28; u.move[i * 4 + 3] = seat[i * 6 + 4]; u.size[i] = B.figure.height * (d.size || 1) * (how.machine ? 1 : 0.94 + 0.13 * hash(i * 7.7 + seed)); }
   units.push(u); return u;
 }
-const states = Array.from({ length: LAGS }, () => []), spot = [0, 0];
+const states = Array.from({ length: LAGS }, () => []), spot = [0, 0], standAt = (u, i, st) => { const p = dryFeet(T.world(...spotOf(u, i, st, spot)), u); return solidCount && !u.up && u.how.machine !== 'sink' ? clearOf(p, u.seat[i * 6 + 4]) : p; };
 // Places every figure at playback second s. dt is the time since the last call, or 0 after a jump on the timeline.
 function poseUnits(s, dt) {
   const t = clockAt(s), pace = (clockAt(s + 0.05) - clockAt(s - 0.05)) / (Math.min(total, s + 0.05) - Math.max(0, s - 0.05) || 1); // battle minutes per second
   const lagT = Array.from({ length: LAGS }, (_, k) => clockAt(Math.max(0, s - k * 0.13))), ease = dt ? 1 - Math.exp(-dt * 7) : 1;
   for (const u of units) {
-    lagT.forEach((q, k) => stateAt(u.track, q, states[k]));
+    lagT.forEach((q, k) => stateAt(u.track, q, states[k])); u.shore = shoreOf(u, t, pace);
     const horse = u.how.horse, { pos, yaw, move, seat } = u; let sx = 0, sz = 0, live = 0, fell = 0;
     let front = 0, edges = 0, rear = 0, all = 0; for (const [a, b, who] of u.fights) { const w = clamp(Math.min(t - a, b - t) / 2 + 0.5, 0, 1); if (who === 'front') front = Math.max(front, w); if (who === 'edges') edges = Math.max(edges, w); if (who === 'rear') rear = Math.max(rear, w); if (who === 'all') all = Math.max(all, w); }
     for (let i = 0; i < u.n; i++) {
       const o = i * 6, p = i * 3, m = i * 4, dead = u.died[i] <= t;
       if (dead) {
         fell++; const k = clamp((t - u.died[i]) / (pace * 0.75), 0, 1); if (u.down[i] === 1 && k === 1) continue;
-        if (!(u.down[i] > 0) || !dt) { const st = stateAt(u.track, u.died[i]), w = T.world(...spotOf(u, i, st, spot)); if (!(u.down[i] > 0) && dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); }
+        if (!(u.down[i] > 0) || !dt) { const st = stateAt(u.track, u.died[i]), w = standAt(u, i, st); if (!(u.down[i] > 0) && dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); }
         u.down[i] = Math.max(k, 0.001); move[m + 1] *= 0.8; move[m + 2] = k > 0.25 && !u.how.machine ? -1 : 0; continue;
       }
       u.down[i] = 0; live++;
-      const st = states[Math.min(LAGS - 1, (seat[o + 1] * 3 + seat[o + 4] * 4.9) | 0)], [x, z] = T.world(...spotOf(u, i, st, spot)), face = B.frame.bearing + st[3] + seat[o + 2] * (4 + st[9] * 22);
-      const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (seat[o + 1] < 0.12), edges * (a > 0.86), rear * (seat[o + 1] > 0.86), all) - (seat[o + 4] > 0.88 ? 0.7 : 0), 0, 1);
+      const st = states[Math.min(LAGS - 1, (seat[o + 1] * 3 + seat[o + 4] * 4.9) | 0)], [x, z] = standAt(u, i, st), face = B.frame.bearing + st[3] + seat[o + 2] * (4 + st[9] * 22);
+      const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (seat[o + 1] < 0.12), edges * (a > 0.86), rear * (seat[o + 1] > 0.86), all) - (seat[o + 4] > 0.88 && u.n > 1 ? 0.7 : 0), 0, 1);
       // speed over the ground drives the stride, so feet push off instead of sliding
       let dx = 0, dz = 0; if (dt) { dx = (x - pos[p]) / dt; dz = (z - pos[p + 2]) / dt; }
       const v = Math.hypot(dx, dz), unit = horse ? 95 : 48, want = v < 1.5 ? 0 : clamp(Math.sqrt(v / unit) * 1.08, 0.22, 1.45);
@@ -298,9 +380,18 @@ function poseUnits(s, dt) {
       move[m + 2] += (fight - move[m + 2]) * ease; if (move[m + 2] < 0) move[m + 2] = 0;
       pos[p] = x; pos[p + 1] = groundY(x, z); pos[p + 2] = z; sx += x; sz += z;
     }
-    if (live) { sx /= live; sz /= live; } u.fell = fell; u.mid.set(sx, groundY(sx, sz) + u.up + B.figure.height * (u.how.machine === 'sink' ? 4 : 2.3), sz);
-    u.gone = t < u.from || t >= u.until; u.shown = !u.gone && live > u.n * 0.06 && Math.abs(sx) < T.half && Math.abs(sz) < T.half && !(u.d.labelFrom && t < mins(u.d.labelFrom));
+    if (live) { sx /= live; sz /= live; } else if (u.n === 1) { sx = pos[0]; sz = pos[2]; } u.fell = fell; u.mid.set(sx, groundY(sx, sz) + u.up + B.figure.height * (u.how.machine === 'sink' ? 4 : u.d.duel || u.d.marker ? 1.35 * u.d.size : 2.3), sz); if (u.d.marker) shine(u, t);
+    u.gone = t < u.from || t >= u.until; u.shown = !u.gone && (live > u.n * 0.06 || !!(u.d.duel || u.d.marker)) && Math.abs(sx) < T.half && Math.abs(sz) < T.half && !(u.d.labelFrom && t < mins(u.d.labelFrom));
   }
+}
+// "marker": "light" stands for a person who is not shown: a soft column of light on the ground, and the name
+function shine(u, t) {
+  const H = B.figure.height * u.d.size; if (!u.beam) {
+    u.beam = new THREE.Group(); const glow = (geo, shade) => { const n = geo.attributes.position, c = new Float32Array(n.count * 3); for (let i = 0; i < n.count; i++) { const v = shade(n.getX(i), n.getY(i), n.getZ(i)); c.set([v, v * 0.93, v * 0.74], i * 3); } geo.setAttribute('color', new THREE.BufferAttribute(c, 3)); const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); m.renderOrder = 5; u.beam.add(m); };
+    for (const [r, v] of [[0.34, 0.1], [0.25, 0.1], [0.16, 0.12]]) glow(new THREE.CylinderGeometry(r * 0.8, r, 1.9, 28, 8, true).translate(0, 0.95, 0), (x, y) => v * Math.max(0, 1 - y / 1.9) ** 1.5);
+    glow(new THREE.RingGeometry(0.01, 0.75, 36, 6).rotateX(-Math.PI / 2).translate(0, 0.03, 0), (x, y, z) => 0.5 * Math.max(0, 1 - Math.hypot(x, z) / 0.75) ** 1.4); scene.add(u.beam);
+  }
+  u.beam.visible = !u.gone; u.beam.position.set(u.pos[0], u.pos[1], u.pos[2]); u.beam.scale.setScalar(H * (u.died[0] <= t ? 0.55 : 1));
 }
 const SEEN = 15;                         // how tall, in pixels, a figure should at least look
 function fillMeshes() {                 // write the figures into the detailed or the plain mesh, by distance from the camera
@@ -308,8 +399,8 @@ function fillMeshes() {                 // write the figures into the detailed o
   for (const u of units) {
     const fill = u.meshes.map(() => [0, 0]), H = B.figure.height * (u.d.size || 1), most = u.how.machine ? 2.2 : 4.5, few = Math.min(1, 6 / u.n);
     const grow = q => clamp(q * least / H, 1, most); u.big = grow(u.mid.distanceTo(camera.position));
-    for (let i = 0; i < u.n && !u.gone; i++) {
-      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = grow(away), keep = Math.max(few, 1 / (big * big)), show = big > 1 ? clamp((keep * 1.12 - u.stay[i]) / (keep * 0.12), 0, 1) : 1;
+    for (let i = 0; i < u.n && !u.gone && !u.d.marker; i++) {
+      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = grow(away), keep = Math.max(few, 1 / (big * big)), show = big > 1 ? clamp((keep * 1.12 - u.stay[i]) / (keep * 0.12), 0, 1) : 1;
       if (!show) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible
       const M = mesh.instanceMatrix.array, o = k * 16, h = u.size[i] * big * show, a = -u.yaw[i] * RAD, sn = Math.sin(a), cs = Math.cos(a), d = u.down[i];
@@ -327,12 +418,11 @@ function fillMeshes() {                 // write the figures into the detailed o
 function buildPlaces() {
   const { dry } = window.buildTowns({ B, T, scene, groundY, clamp }), dryAt = v => dry(v.x, v.z, 0); // towns.js
   for (const p of B.places) {
+    const had = scene.children.length;
+    if (p.homes) addSolids(p.homes); if (p.solid) addSolids(p.solid);
     if (p.kind === 'camp') {
       const s = (p.size || 320) / 2, color = B.sides[p.side]?.color || '#7a5a36';
-      const m = new THREE.Matrix4(), tents = new THREE.InstancedMesh(new THREE.ConeGeometry(11, 13, 4), new THREE.MeshLambertMaterial({ color: '#f0e8d6', flatShading: true }), 49);
-      let up = 0; for (let i = 0; i < 49; i++) { const v = field(p.r + ((i % 7) - 3) * s * 0.26, p.f + (((i / 7) | 0) - 3) * s * 0.26); if (dryAt(v)) tents.setMatrixAt(up++, m.makeTranslation(v.x, v.y + 6, v.z)); } tents.count = up;
-      tents.castShadow = true; scene.add(tents);
-      if (p.open) continue; // tents only, no bank round them
+      if (p.open || ['tipi', 'yurt', 'wagon', 'huts'].includes(p.tent)) continue; // tents only, no bank round them (towns.js puts up the tents)
       const bank = new THREE.MeshLambertMaterial({ color });
       for (const [a, b, c, d] of [[-1, -1, 1, -1], [1, -1, 1, 1], [1, 1, -1, 1], [-1, 1, -1, -1]]) for (let k = 0; k < 10; k++) {
         const v = field(p.r + lerp(a, c, (k + 0.5) / 10) * s, p.f + lerp(b, d, (k + 0.5) / 10) * s), w = field(p.r + lerp(a, c, (k + 1) / 10) * s, p.f + lerp(b, d, (k + 1) / 10) * s);
@@ -340,27 +430,63 @@ function buildPlaces() {
       }
     }
     if (p.kind === 'fort' && !p.line) { const s = (p.size || 180) / 2; p.line = [[p.r - s, p.f - s], [p.r + s, p.f - s], [p.r + s, p.f + s], [p.r - s, p.f + s], [p.r - s, p.f - s]]; }
-    if ((p.kind === 'wall' || p.kind === 'fort') && p.line || p.kind === 'trench' && p.line) buildLine(p, dryAt);
+    if ((p.kind === 'wall' || p.kind === 'fort') && p.line || p.kind === 'trench' && p.line) buildLine(p, dryAt); if (p.kind === 'chain' && p.line) buildChain(p); if (p.kind === 'logroad' && p.line) buildLogs(p);
+    if (p.from || p.until) p.things = [...(p.things || []), ...scene.children.slice(had)];
   }
+  buildBed();
 }
 // a wall with towers and battlements, or a trench with its bank of earth, along a line of [r, f] points
 function buildLine(p, dryAt) {
-  const trench = p.kind === 'trench', high = p.height || (trench ? 5 : 24), step = trench ? 14 : 20, spots = [], towers = [];
+  const trench = p.kind === 'trench', high = p.height || (trench ? 5 : 24), breaches = trench ? [] : (p.breaches || []).map(b => ({ ...b, at: field(b.r, b.f), t0: mins(b.from), t1: b.open || b.until ? mins(b.open || b.until) : mins(b.from) + 2, half: (b.width || 80) / 2 })), step = trench ? 14 : breaches.length ? 9 : 20, spots = [], towers = [];
   for (let k = 1; k < p.line.length; k++) {
     const [a, b] = [p.line[k - 1], p.line[k]], len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(len / step));
-    for (let i = 0; i < n; i++) { const at = q => field(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), v = at(i), w = at(i + 1); if (T.at(v.x, v.z) <= T.water - 1 || (B.river && !dryAt(v) && T.at(v.x, v.z) > T.water)) continue; spots.push([v, w]); if (i % 7 === 0) towers.push([v, w]); }
+    for (let i = 0; i < n; i++) { const at = q => field(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), v = at(i), w = at(i + 1); if (T.at(v.x, v.z) <= T.water - 1 || (B.river && !dryAt(v) && T.at(v.x, v.z) > T.water)) continue; spots.push([v, w]); if (i % (step === 9 ? 15 : 7) === 0) towers.push([v, w]); }
     if (k === p.line.length - 1) towers.push([field(...b), field(...a)]);
   }
   const stone = new THREE.MeshLambertMaterial({ color: p.color || (trench ? '#7d6846' : '#c3b08c') }), o = new THREE.Object3D();
-  const lay = (list, geo, size, up, side = 0) => { const m = new THREE.InstancedMesh(geo, stone, list.length); m.castShadow = m.receiveShadow = true; list.forEach(([v, w], i) => { const len = Math.hypot(w.x - v.x, w.z - v.z), dx = (w.z - v.z) / (len || 1), dz = -(w.x - v.x) / (len || 1); o.position.set((v.x + w.x) / 2 + dx * side, (v.y + w.y) / 2 + up, (v.z + w.z) / 2 + dz * side); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(size[0], size[1], size[2] || len * 1.04); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); scene.add(m); };
+  const lay = (list, geo, size, up, side = 0) => { const m = new THREE.InstancedMesh(geo, stone, list.length); m.castShadow = m.receiveShadow = true; list.forEach(([v, w], i) => { const len = Math.hypot(w.x - v.x, w.z - v.z), dx = (w.z - v.z) / (len || 1), dz = -(w.x - v.x) / (len || 1); o.position.set((v.x + w.x) / 2 + dx * side, (v.y + w.y) / 2 + up, (v.z + w.z) / 2 + dz * side); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(size[0], size[1], size[2] || len * 1.04); o.updateMatrix(); m.setMatrixAt(i, o.matrix); if (breaches.length) { const b = breaches.find(b => Math.hypot(o.position.x - b.at.x, o.position.z - b.at.z) < b.half + 7); if (b) falls3.push({ m, i, b, pos: o.position.clone(), turn: o.rotation.y, size: o.scale.clone(), base: (v.y + w.y) / 2 - 7, off: Math.hypot(o.position.x - b.at.x, o.position.z - b.at.z) / b.half, was: -1 }); } }); m.frustumCulled = false; scene.add(m); };
+  for (const b of breaches) buildRubble(b, stone, p.line);
   const box = new THREE.BoxGeometry(1, 1, 1);
   if (trench) { const bank = new THREE.CylinderGeometry(0.5, 0.5, 1, 6).rotateX(Math.PI / 2); lay(spots, bank, [13, high * 1.5], 0, 7); lay(spots, bank, [9, high], 0, -7); const floor = new THREE.InstancedMesh(box, new THREE.MeshLambertMaterial({ color: '#3d3222' }), spots.length); spots.forEach(([v, w], i) => { o.position.set((v.x + w.x) / 2, (v.y + w.y) / 2, (v.z + w.z) / 2); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(8, 1.6, v.distanceTo(w) * 1.04); o.updateMatrix(); floor.setMatrixAt(i, o.matrix); }); scene.add(floor); return; }
   lay(spots, box, [9, high + 14], high / 2 - 7); lay(spots, box, [2.4, 4, 9], high + 2, 3.4); lay(towers, box, [22, high * 1.35 + 14, 22], high * 0.675 - 7); lay(towers, box, [26, 5, 26], high * 1.35 + 1);
 }
+// an iron chain on wooden floats across a harbour
+function buildChain(p) {
+  const pts = []; for (let k = 1; k < p.line.length; k++) { const a = T.world(...p.line[k - 1]), b = T.world(...p.line[k]), n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 26)); for (let i = k > 1 ? 1 : 0; i <= n; i++) pts.push([lerp(a[0], b[0], i / n), lerp(a[1], b[1], i / n)]); }
+  const y = T.water * EXAG, o = new THREE.Object3D(), log = new THREE.InstancedMesh(new THREE.CylinderGeometry(3.4, 3.4, 20, 8).rotateX(Math.PI / 2), new THREE.MeshLambertMaterial({ color: '#7a5637' }), pts.length), iron = new THREE.InstancedMesh(new THREE.BoxGeometry(2.6, 1.6, 1), new THREE.MeshLambertMaterial({ color: '#2f3236' }), pts.length - 1);
+  pts.forEach(([x, z], i) => { const q = pts[Math.min(i + 1, pts.length - 1)], r = pts[Math.max(0, i - 1)], turn = Math.atan2(q[0] - r[0], q[1] - r[1]); o.position.set(x, y + 0.8, z); o.rotation.set(0, turn + Math.PI / 2, 0); o.scale.setScalar(1); o.updateMatrix(); log.setMatrixAt(i, o.matrix); if (q !== pts[i]) { o.position.set((x + q[0]) / 2, y + 4, (z + q[1]) / 2); o.rotation.set(0, Math.atan2(q[0] - x, q[1] - z), 0); o.scale.set(1, 1, Math.hypot(q[0] - x, q[1] - z) + 2); o.updateMatrix(); iron.setMatrixAt(i, o.matrix); } });
+  log.castShadow = iron.castShadow = true; log.frustumCulled = iron.frustumCulled = false; scene.add(log, iron);
+}
+// ---- walls that fall: the pieces of a wall inside a breach, and the rubble that grows as they come down
+const falls3 = [], rubble = [];
+function buildRubble(b, stone, line) {
+  let best = 1e9, dir = [1, 0]; for (let k = 1; k < line.length; k++) { const d = segDist(b.r, b.f, line[k - 1], line[k]); if (d < best) { best = d; const [x0, z0] = T.world(...line[k - 1]), [x1, z1] = T.world(...line[k]), l = Math.hypot(x1 - x0, z1 - z0) || 1; dir = [(x1 - x0) / l, (z1 - z0) / l]; } }
+  const n = Math.round(b.half * 6), m = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1, 0), stone, n), at = []; m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m);
+  for (let i = 0; i < n; i++) { const u = (hash(i * 3.1 + b.r) * 2 - 1) * b.half * 1.05, v = (hash(i * 5.7 + b.f) + hash(i * 7.9) - 1) * 30, x = b.at.x + dir[0] * u - dir[1] * v, z = b.at.z + dir[1] * u + dir[0] * v, near = 1 - Math.abs(v) / 32; at.push([x, groundY(x, z) + 3 * near * hash(i + 2), z, (1.4 + 3 * hash(i * 2.3)) * (0.5 + 0.6 * near), hash(i * 9.1)]); }
+  b.dir = dir; rubble.push({ b, m, at, was: -1 });
+}
+const fallen = (b, t) => clamp((t - b.t0) / (b.t1 - b.t0), 0, 1);
+// places that are only there for a while: "from" and "until" are clock times. A bridge leaves its stumps behind
+const standing = (p, t) => (!p.from || t >= mins(p.from)) && (!p.until || t < mins(p.until));
+function comeAndGo(t) { for (const p of B.places) if (p.from || p.until) { const on = standing(p, t), was = p.until && t >= mins(p.until); p.there = on || was && !!p.ruin; for (const m of p.things || []) m.visible = on; if (p.ruin) p.ruin.visible = was; } }
+function crumble(t) {
+  if (!rubble.length) return; const o = new THREE.Object3D();
+  for (const f of falls3) {
+    const k = fallen(f.b, t); if (k === f.was) continue; f.was = k; const h = hash(f.i * 4.3 + f.b.r), part = clamp((k - 0.55 * h * (0.4 + f.off * 0.6)) / 0.4, 0, 1), left = f.off > 1 ? 0.45 + 0.3 * h : 0.04 + 0.16 * h + 0.3 * Math.max(0, f.off - 0.7), s = lerp(1, left, part * part);
+    o.position.set(f.pos.x, f.base + (f.pos.y - f.base) * s, f.pos.z); o.rotation.set((h - 0.5) * 0.5 * part, f.turn, (hash(f.i + 0.4) - 0.5) * 0.5 * part); o.scale.set(f.size.x * (1 + 0.3 * part), f.size.y * s, f.size.z); o.updateMatrix(); f.m.setMatrixAt(f.i, o.matrix); f.m.instanceMatrix.needsUpdate = true;
+  }
+  for (const q of rubble) { const k = fallen(q.b, t); if (k === q.was) continue; q.was = k; q.m.visible = k > 0.02; q.at.forEach(([x, y, z, s, h], i) => { const g = clamp((k - h * 0.7) / 0.3, 0, 1); o.position.set(x, y + (1 - g) * 14 * g, z); o.rotation.set(h * 6, h * 17, h * 11); o.scale.setScalar(Math.max(0.001, s * g)); o.updateMatrix(); q.m.setMatrixAt(i, o.matrix); }); q.m.instanceMatrix.needsUpdate = true; }
+}
+// a road of logs laid across the way, to drag ships over land
+function buildLogs(p) {
+  const pts = []; for (let k = 1; k < p.line.length; k++) { const a = T.world(...p.line[k - 1]), b = T.world(...p.line[k]), n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 9)); for (let i = 0; i < n; i++) pts.push([lerp(a[0], b[0], i / n), lerp(a[1], b[1], i / n), Math.atan2(b[0] - a[0], b[1] - a[1])]); }
+  const o = new THREE.Object3D(), m = new THREE.InstancedMesh(new THREE.CylinderGeometry(1.7, 1.7, 1, 7).rotateZ(Math.PI / 2), new THREE.MeshLambertMaterial({ color: '#8a6238' }), pts.length), c = new THREE.Color(); m.castShadow = m.receiveShadow = true; m.frustumCulled = false;
+  pts.forEach(([x, z, turn], i) => { o.position.set(x, groundY(x, z) + 0.7, z); o.rotation.set(0, turn + (hash(i) - 0.5) * 0.12, 0); o.scale.set((p.width || 30) * (0.9 + 0.2 * hash(i + 0.5)), 1, 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.setScalar(0.8 + 0.4 * hash(i * 1.7))); }); scene.add(m);
+}
 function buildTags() {
   const add = (text, cls, rank, pos, show, open) => { const b = el('button', cls, text); b.style.visibility = 'hidden'; b.onclick = open; $('tags').append(b); const t = { b, rank, pos, show, w: 0 }; tags.push(t); return t; };
-  units.forEach((u, i) => { const t = add(u.d.label, u.d.side, 10 - i * 0.1, () => u.mid, () => u.shown, () => info(u.d.label, [`${B.sides[u.d.side].name}. About ${u.d.men.toLocaleString('en')} ${{ horse: 'riders', elephant: 'elephants', cattle: 'cattle', chariot: 'chariots', gun: 'guns', ship: 'ships', tank: 'tanks', plane: 'aircraft' }[u.d.kind] || 'men'}.`, `Led by: ${u.d.led}.`, u.d.about], `${u.d.sure[0].toUpperCase() + u.d.sure.slice(1)}. ${u.d.source}`)); t.u = u; t.b.append(t.num = el('em')); });
-  for (const p of B.places) { const v = field(p.r, p.f); if (p.stand) v.set(p.stand[0], groundY(...p.stand), p.stand[1]); v.y += p.kind === 'water' ? 20 : 70; add(p.name, 'place', p.kind === 'town' || p.kind === 'city' ? 5 : 3, () => v, () => true, () => info(p.name, [p.note])).spot = p.stand ? plan.frame(...p.stand) : [p.r, p.f]; }
+  units.forEach((u, i) => { const t = add(u.d.label, u.d.side, (u.d.duel || u.d.marker ? 30 : 10) - i * 0.1, () => u.mid, () => u.shown, () => info(u.d.label, [`${B.sides[u.d.side].name}. About ${u.d.men.toLocaleString('en')} ${{ horse: 'riders', elephant: 'elephants', cattle: 'cattle', chariot: 'chariots', gun: 'guns', ship: 'ships', tank: 'tanks', plane: 'aircraft' }[u.d.kind] || 'men'}.`, `Led by: ${u.d.led}.`, u.d.about], `${u.d.sure[0].toUpperCase() + u.d.sure.slice(1)}. ${u.d.source}`)); t.u = u; t.b.append(t.num = el('em')); if (u.d.duel || u.d.marker) t.num.hidden = true; });
+  for (const p of B.places) { const v = field(p.r, p.f); if (p.stand) v.set(p.stand[0], groundY(...p.stand), p.stand[1]); v.y += p.kind === 'water' ? 20 : 70; add(p.name, 'place', p.kind === 'town' || p.kind === 'city' ? 5 : 3, () => v, () => p.there !== false, () => info(p.name, [p.note])).spot = p.stand ? plan.frame(...p.stand) : [p.r, p.f]; }
 }
 function info(title, lines, small) {
   const box = $('info'), x = el('button', '', '✕'); x.setAttribute('aria-label', 'Close'); x.onclick = () => { box.hidden = true; };
@@ -418,7 +544,7 @@ function setTime(s, dt = 0) {
   const five = Math.round(t / 5) * 5; $('clock').textContent = B.clock === 'days' ? 'Time shortened' : `About ${(five / 60) | 0}:${String(five % 60).padStart(2, '0')}, estimated`;
   $('scrub').value = sec; $('scrub').setAttribute('aria-valuetext', `${$('clock').textContent}. ${p.title}`);
   if (!dt) { poseUnits(Math.max(0, sec - 0.05), 0); poseUnits(sec, 0.05); poseUnits(sec, 0); settleGait(); } else poseUnits(sec, dt);
-  light(t); $('air').textContent = sky3.entry ? WEATHER.words[sky3.entry.weather] : ''; if (tally) tally(); renderer.shadowMap.needsUpdate = true; dirty = true;
+  crumble(t); comeAndGo(t); light(t); $('air').textContent = sky3.entry ? WEATHER.words[sky3.entry.weather] : ''; if (tally) tally(); renderer.shadowMap.needsUpdate = true; dirty = true;
 }
 // after a jump on the timeline, show each figure in the stride it would be in
 function settleGait() { const s = Math.max(0, sec - 0.04); poseUnits(s, 0); poseUnits(Math.min(total, s + 0.04), 0.04); for (const u of units) for (let i = 0; i < u.n; i++) { const m = i * 4; if (u.down[i]) continue; u.move[m + 1] = clamp(u.move[m + 1] * 4.1, 0, 1.45); u.move[m] = u.seat[i * 6 + 4] * 6.28; u.move[m + 2] = Math.min(1, u.move[m + 2] * 4.1); } }
@@ -628,6 +754,7 @@ function blowDust(dt) {
     const p = puffs[puffNext = (puffNext + 1) % puffs.length]; made++;
     Object.assign(p, { age: 0, smoke: 0, life: 1 + Math.random(), x: u.pos[i * 3], y: u.pos[i * 3 + 1] + 3, z: u.pos[i * 3 + 2], size: (u.how.horse ? 30 : 18) * (0.6 + g * 0.5) });
   }
+  for (const { b } of rubble) { const k = fallen(b, clockAt(sec)); if (k > 0 && k < 1) for (let q = 0; q < 2; q++) { const p = puffs[puffNext = (puffNext + 1) % puffs.length], a = (Math.random() * 2 - 1) * b.half; Object.assign(p, { age: 0, smoke: 0.4, life: 1.5 + Math.random() * 1.5, x: b.at.x + b.dir[0] * a, y: b.at.y + 6 + Math.random() * 10, z: b.at.z + b.dir[1] * a, size: 40 + Math.random() * 30 }); } } // dust of a falling wall
   // powder smoke, from the muzzles of whoever is firing
   for (let k = 0, made = 0; k < 60 && made < 5; k++) {
     const u = units[(Math.random() * units.length) | 0], i = (Math.random() * u.n) | 0, big = u.smoke[u.look[i]]; if (!big || u.gone || u.down[i] || u.move[i * 4 + 2] < 0.5) continue;

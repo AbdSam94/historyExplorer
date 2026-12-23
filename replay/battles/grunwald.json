@@ -584,7 +584,7 @@
      1.0
     ],
     [
-     "rider",
+     "light-spear-rider",
      1.0
     ]
    ],
@@ -3073,8 +3073,8 @@
   {
    "name": "Wagon camp",
    "kind": "camp",
-   "r": -488.0,
-   "f": 1343.0,
+   "r": -788.0,
+   "f": 1493.0,
    "note": "Where the last knights were caught."
   }
  ],

@@ -1311,7 +1311,16 @@
    ],
    "r": -556.0,
    "f": -95.0,
-   "note": "The wall round the edge of the summit."
+   "note": "The wall round the edge of the summit.",
+   "breaches": [
+    {
+     "r": -19.0,
+     "f": -222.0,
+     "width": 80.0,
+     "from": "14:00",
+     "open": "15:48"
+    }
+   ]
   },
   {
    "name": "Northern palace",
@@ -1331,7 +1340,7 @@
    "name": "Silva's camp",
    "kind": "camp",
    "r": -463.0,
-   "f": -1014.0,
+   "f": -1214.0,
    "note": "The main legion camp."
   }
  ],

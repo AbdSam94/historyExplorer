@@ -1059,7 +1059,7 @@
      0.3
     ],
     [
-     "cossack",
+     "natal-carbine-rider",
      0.7
     ]
    ],
@@ -2236,7 +2236,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "zulu",
+     "zulu-gunner",
      1.0
     ]
    ],
@@ -2402,7 +2402,17 @@
    "note": "A stone house with a thatched roof and sick men inside.",
    "count": 2,
    "style": "thatch",
-   "landmark": null
+   "landmark": null,
+   "ruin": [
+    [
+     "09:00",
+     0.0
+    ],
+    [
+     "11:00",
+     0.9
+    ]
+   ]
   },
   {
    "name": "Storehouse",
@@ -2557,6 +2567,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

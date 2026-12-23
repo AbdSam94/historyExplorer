@@ -21,6 +21,8 @@ place town 160 -374 Ban Me Thuot :: Today Buôn Ma Thuột.
 place town 1473 -877 Nha Trang :: 
 place town -2421 -3474 Can Tho :: 
 place town -1735 -3229 Ben Tre :: 
+ruin Hue :: 4=0 5=.7
+ruin Ben Tre :: 2=0 3=.4
 side a #1668a8
 side b #b8322c
 phase 120 04:00 January 1968: eyes on Khe Sanh :: Half a million Americans are fighting in Vietnam, and their general says that the end comes into view. On 21 January a siege begins at Khe Sanh, far in the north. That is where everybody looks. :: attested=The optimism of General Westmoreland and the siege. ; disputed=Whether Khe Sanh was only a trick.
@@ -45,7 +47,7 @@ unit s_v3 a foot 280000 viet-minh 150,2300,-70,2500,250 South Vietnamese in the 
 . | !*0.985 | !*0.975 | !*0.97 | . | .
 unit s_t a tank 300 tank -900,-1900,200,500,150 Tanks :: 
 . | . | !-1200,-2450 *0.97 | . | . | .
-unit s_p a plane 400 jet,plane 600,3000,0,900,400 Aircraft and helicopters :: 
+unit s_p a plane;bombs=600 400 jet,plane 600,3000,0,900,400 Aircraft and helicopters :: 
 !-1200,4100 | !-300,3900 | !-1300,-2400,200 | !-400,3900,0 | !-1000,4100 | 600,3000
 unit n_k b foot 20000 viet-minh -1600,4550,160,500,200 North Vietnamese at Khe Sanh :: 
 !-1450,4400 *0.95 | !*0.85 | !*0.75 | !*0.65 | !*0.55 | ~-1700,4600 *0.5

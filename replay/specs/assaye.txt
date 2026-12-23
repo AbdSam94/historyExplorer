@@ -13,7 +13,7 @@ city Aurangabad 19.876 75.343 The nearest large city today
 place town 780 1080 Assaye :: A village with a mud wall, full of guns and soldiers.
 place town;count=1 -1000 -1420 Waroor :: Two villages face each other here, so there had to be a ford.
 place town;count=1 -1560 -1250 Peepulgaon ::
-place opencamp 150 2500 Maratha camp ::
+place opencamp 250 2500 Maratha camp ::
 trench 5 3867,2778 2767,3081 1645,2277 1150,1300 945,1013 611,-209 0,-836 -256,-1431 -633,-2204 -1100,-2700 Juah :: The northern stream, in a deep bed.
 side a #b8322c
 side b #c98a1a

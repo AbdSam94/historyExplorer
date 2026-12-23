@@ -18,6 +18,11 @@ place town;landmark=hall 212 361 Reichstag :: The old parliament, burned out sin
 place town 37 286 Hitler's bunker :: Under the garden of the chancellery.
 place town 617 3011 Spandau :: 
 place hill -74 949 Zoo tower :: A concrete tower with heavy guns.
+place bridge 326 329 Moltke Bridge :: The way over the Spree to the Reichstag.
+ruin Alexanderplatz :: 1=.35 3=.45 5=.75
+ruin Tempelhof :: 1=.3 3=.5
+ruin Centre and Tiergarten :: 1=.4 3=.5 5=.8
+ruin Reichstag :: 1=.2 3=.25 4=.6
 side a #b8322c
 side b #4d5a52
 phase 130 04:00 16 April 1945: the heights :: Two and a half million soldiers stand 60 km from Berlin. Zhukov attacks the heights of Seelow with searchlights and a storm of shells. It takes four days and tens of thousands of lives to break through. Stalin lets Zhukov and Konev race for the city. :: attested=The four days at Seelow and the two fronts. ; estimated=The strengths.
@@ -26,7 +31,7 @@ phase 120 Street by street :: Old men and boys of sixteen are sent against tanks
 phase 110 30 April: the bunker :: The Red Army is a few hundred metres away. In the afternoon Hitler shoots himself in his bunker. His body is burned in the garden. :: attested=The suicide on 30 April.
 phase 110 The red flag :: From the Moltke bridge soldiers storm the Reichstag, room by room. Late in the evening a flag is put on the roof. The famous photo is taken two days later. :: attested=The attack on the building and the later photo.
 phase 100 2 May :: General Weidling surrenders the city. Six days later the war in Europe is over. Berlin will be divided for 45 years. :: attested=The surrender on 2 May and the end of the war on 8 May.
-unit s_3 a foot 388000 soviet 1500,-5200,0,1100,250 3rd Shock Army :: From the north.
+unit s_3 a foot;dry 388000 soviet 1500,-5200,0,1100,250 3rd Shock Army :: From the north.
 1600,-3300 | 1500,-500,-60 | !1000,300,-100 *0.92 | !500,480,-120 *0.88 | !300,400,-130,500,120 *0.86 | .
 unit s_5 a foot 403000 soviet 300,-5300,0,1000,250 5th Shock Army :: From the east.
 400,-3300 | !450,-1500 *0.93 | !350,-500 *0.88 | !150,-50 *0.84 | !80,150 *0.83 | .

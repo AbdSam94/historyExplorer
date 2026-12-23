@@ -26,8 +26,8 @@
 "10 Group, Brand": "المجموعة 10، براند",
 "Squadrons from the north": "أسراب من الشمال",
 "Bombers of Air Fleet 2": "قاذفات الأسطول الجوي 2",
-"Messerschmitt 109": "مسرشميت 109",
 "Fighters": "المقاتلات",
+"Messerschmitt 109": "مسرشميت 109",
 "Sperrle": "شبيرله",
 "Air Fleet 3": "الأسطول الجوي 3",
 "Stukas and heavy fighters": "شتوكا والمقاتلات الثقيلة",
@@ -78,6 +78,8 @@
 "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.": "هذا مخطط عام. تأتي الأحداث الرئيسية من المصادر أدناه، لكن أحجام الوحدات والمواقع والطرق والأوقات أُعيد بناؤها لبيان سير المعركة ولم تُقَس.",
 "The ground": "الأرض",
 "Hills are modern elevation data, shrunk 24 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration.": "التلال من بيانات ارتفاع حديثة، مصغرة بنسبة 24 إلى 1 لتتسع المنطقة كلها، وارتفاعها هنا مضروب في 1.5. تغيرت الأنهار والسواحل والغابات والمباني منذ ذلك الحين. الأشجار زينة.",
+"Damage to the houses": "الأضرار في البيوت",
+"The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.": "يتبع وقت القصف أو الحريق الروايات. عدد البيوت المدمرة في كل لحظة تقدير، ولا يُعرف أي البيوت هي.",
 "Numbers, commanders and course": "الأعداد والقادة وسير المعركة",
 "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data": "الارتفاعات من SRTM وGMTED2010 وETOPO1 وEU-DEM وبيانات عامة أخرى"
 }

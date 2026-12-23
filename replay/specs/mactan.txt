@@ -5,6 +5,7 @@ scale 0.3
 exag 1.2
 cover tropical
 sea
+ruin Bulaia :: 4=0 5=.6
 side a #c2701e
 side b #2b4a8c
 count b men and boats

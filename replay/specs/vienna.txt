@@ -11,7 +11,8 @@ city Linz 48.306 14.286 Where the emperor had fled up the Danube
 river 170 -1450,-3500 -1690,-860 -2070,1344 -2700,4500 Danube :: The river ran in several arms then. One is drawn here.
 place city -800 2150 Vienna :: Walled and moated. About 15,000 soldiers and thousands of citizens held it for two months.
 wall 26 -900,1750 -560,1850 -470,2150 -560,2450 -850,2560 -1120,2430 -1200,2150 -1120,1880 -900,1750 City walls :: Ottoman mines had already broken them near the palace.
-place camp 500 2100 Ottoman camp :: A town of tents west of the walls.
+breach -600,1838,120 1 3
+place camp 500 2300 Ottoman camp :: A town of tents west of the walls.
 place hill -800 -2300 Kahlenberg :: The hill from which the relief army came down.
 place hill 100 350 Türkenschanze :: The last Ottoman strongpoint on the slope.
 wood -1300,-3300 2300,-3300 2400,-1850 1200,-1950 -400,-2100 -1300,-1900

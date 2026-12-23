@@ -2558,7 +2558,17 @@
    "note": "The old capital of the Inca Empire.",
    "size": 500,
    "style": "thatch",
-   "landmark": null
+   "landmark": null,
+   "ruin": [
+    [
+     "07:30",
+     0.0
+    ],
+    [
+     "09:00",
+     0.8
+    ]
+   ]
   },
   {
    "name": "Sacsayhuamán",
@@ -2589,6 +2599,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ],
   [
    "guess",

@@ -3171,7 +3171,21 @@
    "kind": "town",
    "r": 1080.0,
    "f": -1834.0,
-   "note": ""
+   "note": "",
+   "ruin": [
+    [
+     "05:00",
+     0.0
+    ],
+    [
+     "08:00",
+     0.4
+    ],
+    [
+     "11:59",
+     0.9
+    ]
+   ]
   },
   {
    "name": "Floing",
@@ -3225,6 +3239,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 2 to 1 so the whole area fits, drawn 1.5 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

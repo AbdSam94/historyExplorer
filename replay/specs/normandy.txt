@@ -20,6 +20,7 @@ place town -3359 1414 Caen ::
 place town -534 708 Bayeux :: The first town to be freed, on 7 June.
 place town 4650 -58 Sainte-Mère-Église :: 
 place pass -3988 526 Pegasus Bridge :: 
+ruin Caen :: 2=0 3=.1 6=.35
 side a #1668a8
 side b #4d5a52
 phase 300 00:10 6 June 1944: from the sky :: Shortly after midnight gliders land beside a bridge near Caen, and the British take it in ten minutes. Some 13,000 American paratroopers jump in the west. Wind and clouds scatter them over half the country. :: attested=The bridge and the scattered jump. ; approximate=The ten minutes.
@@ -50,7 +51,7 @@ unit a_f a ship 200 steam 0,-3900,0,7600,900 Landing fleet :: Nearly 7,000 ships
 . | 0,-2000 | 0,-1250 | . | . | .
 unit a_w a ship 7 battleship 500,-3300,0,5200,200 Battleships :: With cruisers and destroyers they fired at the coast.
 . | !500,-1700 | !500,-1300 | !. | !. | .
-unit a_p a plane 400 bomber,plane 0,-5000,0,5000,700 Allied aircraft :: They flew 14,000 times that day.
+unit a_p a plane;bombs=1200 400 bomber,plane 0,-5000,0,5000,700 Allied aircraft :: They flew 14,000 times that day.
 - | !0,700 | !0,2500 @0-0.6 | - | - | -
 unit g_716 b foot 9000 german-1944 -2700,-200,180,3000,60 716th Division :: Older men and soldiers from the occupied east.
 . | !*0.95 | . | !-2700,-50 *0.55 | ~-2700,900 *0.35 | *0.3

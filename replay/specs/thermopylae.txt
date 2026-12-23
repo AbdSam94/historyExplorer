@@ -11,7 +11,7 @@ city Sparta 37.074 22.430 Home of Leonidas
 flood 330,-6500 270,-1500 240,-300 205,0 260,350 430,1200 800,2200 900,6500 6500,6500 6500,-6500
 place hill 40 -330 Kolonos hill :: The small hill of the last stand, full of Persian arrowheads.
 place water 330 600 Malian Gulf :: The sea once came almost to the road. It is dry land today.
-place camp 100 3300 Persian camp :: On the plain near Trachis. Position approximate.
+place camp 600 3300 Persian camp :: On the plain near Trachis. Position approximate.
 wall 6 -160,0 170,30 Phocian wall :: An old wall across the pass, repaired by the Greeks.
 phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 120,000 to 300,000.
 phase 120 Day one: the Medes attack :: Medes and men of Cissia attack in waves of about 10,000. Their spears are short and their shields light. In the narrow pass numbers do not help them. :: attested=The attacks by Medes and Cissians and their failure. ; disputed=Persian losses.

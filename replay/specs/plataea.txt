@@ -10,7 +10,7 @@ city Athens 37.975 23.734 Burned twice by the Persians in ten months
 city Thebes 38.320 23.317 Fought on the Persian side
 place town -1500 -1500 Plataea :: The town the battle is named after.
 river 25 -2500,500 0,500 2500,500 Asopos river :: The line between the two armies for more than a week.
-place camp 300 2700 Persian fort :: A wooden stockade north of the river. Position approximate.
+place camp 550 3000 Persian fort :: A wooden stockade north of the river. Position approximate.
 place hill 700 -1700 Slopes of Cithaeron :: The Greeks' first, safer position.
 phase 200 06:00 Masistius falls :: The Greeks stay on the rough lower slopes. Persian horsemen ride up in waves and throw javelins until their leader, Masistius, is thrown from his horse and killed by Athenians. :: attested=The cavalry raids and the death of Masistius (Herodotus). ; disputed=Army sizes. About 80,000 Greeks and up to 100,000 on the Persian side are used here.
 phase 200 Eight days across the river :: The Greeks move down towards the Asopos for water. Neither side wants to cross. Then Persian horsemen cut the supply road and spoil the spring the army drinks from. :: attested=The long wait and the loss of the spring. ; disputed=Whether it lasted eight, eleven or twelve days.

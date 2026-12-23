@@ -3095,8 +3095,8 @@
     ],
     [
      "20:12",
-     2200.0,
-     4800.0,
+     2192.2,
+     4778.7,
      2.6,
      600.0,
      150.0,
@@ -3107,8 +3107,8 @@
     ],
     [
      "20:30",
-     2200.0,
-     4800.0,
+     2192.2,
+     4778.7,
      2.6,
      600.0,
      150.0,
@@ -3343,13 +3343,22 @@
    ],
    "r": -900.0,
    "f": 1750.0,
-   "note": "Ottoman mines had already broken them near the palace."
+   "note": "Ottoman mines had already broken them near the palace.",
+   "breaches": [
+    {
+     "r": -600.0,
+     "f": 1838.0,
+     "width": 120.0,
+     "from": "05:00",
+     "open": "12:00"
+    }
+   ]
   },
   {
    "name": "Ottoman camp",
    "kind": "camp",
    "r": 500.0,
-   "f": 2100.0,
+   "f": 2300.0,
    "note": "A town of tents west of the walls."
   },
   {

@@ -23,6 +23,7 @@ trench 7 480,-2130 560,-2230 640,-2130 Shevardino redoubt :: Taken by the French
 wood 1000,-1500 1900,-1500 1900,-350 1350,150 950,-300
 wood 1250,300 1900,150 1900,1500 1250,1500
 wood 2450,-1300 3400,-1300 3400,800 2450,800
+ruin Semyonovskaya :: 2=.2 4=.9
 side a #2f5fa8
 side b #3f7a45
 view 1 -100,-900,3300,-35,30
@@ -37,7 +38,7 @@ phase 150 Prince Bagration falls :: Ney, Murat and Davout attack seven times in 
 phase 150 Cossacks in the rear :: Far in the north Platov's Cossacks and Uvarov's riders cross the river and appear behind the French. They win no fight. But Eugène stops his next attack for two hours, and the Russians can fill the holes in their line. :: attested=The raid of about 8,000 riders and the delay of two hours.
 phase 90 The great redoubt :: At two o'clock Eugène's foot soldiers attack from the front, and heavy horsemen ride in from the back. General Caulaincourt is killed at the entrance. Saxon and Polish riders force their horses in through the gaps for the guns. The redoubt falls. :: attested=The hour, Caulaincourt's death and the ride through the gaps. ; approximate=The end came at about half past three.
 phase 150 Napoleon keeps his Guard :: His marshals beg for the last reserve. Napoleon, who is ill with a cold, says no. The Russians go back in the night. At least 68,000 men are dead or wounded in one day. A week later Napoleon is in Moscow, and nobody offers him peace. :: attested=The refusal, the retreat and the enormous losses. ; disputed=The exact number of dead and wounded.
-unit f_e a foot 14000 french-line,italian-1812:.3 -1500,-2400,0,1100,220 Eugène's divisions :: Eugène de Beauharnais, Napoleon's stepson, with Frenchmen and Italians.
+unit f_e a foot;dry 14000 french-line,italian-1812:.3 -1500,-2400,0,1100,220 Eugène's divisions :: Eugène de Beauharnais, Napoleon's stepson, with Frenchmen and Italians.
 . | !-1550,-1250 *0.96 | !-1250,-900,20 *0.88 | -1300,-1150,-40 | !-950,-560,0 *0.72 | -850,-100
 unit f_m a foot 11000 french-line 0,-1900,0,600,200 Morand and Gérard :: Their brigade under Bonnamy took the redoubt in the morning and was thrown out again.
 . | -500,-1200 | !-850,-600,-25 *0.8 | !-600,-850 *0.76 | !-700,-450,-20 *0.66 | -550,50

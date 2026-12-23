@@ -13,7 +13,7 @@ city Xuanhua 40.610 115.040 Then Xuanfu, the last strong place behind him
 city Yu 39.840 114.570 Home of Wang Zhen
 place town 0 2363 Tumu :: A post station with a low wall.
 place town 3711 -903 Huailai :: The walled town, about 10 km away. The place is approximate.
-place opencamp -106 1737 Camp of the emperor :: Without a well or a stream.
+place opencamp -456 2337 Camp of the emperor :: Without a well or a stream.
 phase 90 06:00 August 1449: an emperor in the rain :: Esen, leader of the Oirat Mongols, has attacked the border. The young emperor Yingzong wants to lead the army himself. His favourite, the eunuch Wang Zhen, agrees. For days the men march in heavy rain, with little food. At Datong they turn back. :: attested=The march, the rain and the hunger.
 phase 90 31 August: a camp without water :: The Mongols have already destroyed the rearguard. The army stops at Tumu. The walls of Huailai are only 10 km away, and the ministers beg to go on. Wang Zhen says no. He is waiting for his baggage. :: attested=The refusal and the lost rearguard.
 phase 90 The river is closed :: There is no water at Tumu. The river lies to the south, and Esen sends riders to stand between it and the thirsty army. By morning the camp is surrounded. :: attested=The blocked river and the circle round the camp.

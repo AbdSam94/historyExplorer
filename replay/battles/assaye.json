@@ -3083,7 +3083,7 @@
   {
    "name": "Maratha camp",
    "kind": "camp",
-   "r": 150.0,
+   "r": 250.0,
    "f": 2500.0,
    "note": "",
    "open": true

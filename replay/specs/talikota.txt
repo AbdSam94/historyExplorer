@@ -11,7 +11,7 @@ city Bijapur 16.830 75.710 City of Ali Adil Shah
 city Ahmadnagar 19.095 74.750 City of Hussain Nizam Shah
 city Golconda 17.383 78.401 Fort of Ibrahim Qutb Shah
 city Talikota 16.473 76.310 A town north of the river
-place opencamp -200 -3500 Camp of the sultans :: North of the river.
+place opencamp -200 -4000 Camp of the sultans :: North of the river.
 place opencamp 0 3000 Camp of Rama Raya :: The place is a guess.
 phase 45 07:00 January 1565: one river, six armies :: Five sultans of the Deccan have ended their quarrels. Together they march against the rich empire of Vijayanagara. Rama Raya, its old regent, guards the crossings of the river Krishna with a far larger army. :: attested=The alliance and the guarded river.
 phase 45 The trick at the ford :: For three days the sultans walk along the river, as if they were looking for a crossing. Rama Raya follows on the other side. In the third night they hurry back to the best ford and cross in the dark. :: approximate=The trick, from Portuguese reports.

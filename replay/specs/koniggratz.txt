@@ -25,7 +25,7 @@ phase 90 Stuck :: But the Austrian guns are better. In the middle the Prussians 
 phase 90 The second army :: The Crown Prince has marched since morning with 100,000 more men, called by telegraph and by a rider. At about half past two they hit the open Austrian flank. The Guard takes Chlum. :: attested=The time, the direction and the fall of Chlum.
 phase 90 The counterattack :: Benedek, the Austrian commander, sends his last reserves uphill to win Chlum back. They lose thousands of men in twenty minutes. On the other side the Saxons give up Problus. :: attested=The failed counterattack and the retreat of the Saxons. ; estimated=About 10,000 losses in the counterattack.
 phase 90 To the Elbe :: Austrian horsemen and gunners stay behind and let the army escape over the river. Seven weeks after it began, the war is over. Prussia now leads Germany. :: attested=The cavalry and guns that covered the retreat.
-unit p_f1 a foot 55000 prussian-1870 50,-2000,0,1700,220 First Army :: Under Prince Friedrich Karl. The king, Bismarck and Moltke watched from a hill behind it.
+unit p_f1 a foot;dry 55000 prussian-1870 50,-2000,0,1700,220 First Army :: Under Prince Friedrich Karl. The king, Bismarck and Moltke watched from a hill behind it.
 !50,-850 *0.98 | !80,-560 *0.95 | !. *0.93 | !. *0.92 | !-50,100 *0.91 | 200,1700
 unit p_7 a foot 14000 prussian-1870 -1200,-1700,20,700,150 Fransecky's division :: 
 !-850,-750,30 *0.96 | !-750,-480,40 *0.86 | !. *0.82 | . | -500,100 | .

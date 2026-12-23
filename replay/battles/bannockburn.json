@@ -172,7 +172,7 @@
   {
    "start": "14:00",
    "end": "15:00",
-   "play": 30,
+   "play": 32,
    "title": "23 June 1314: an axe",
    "text": "Edward II comes to save Stirling Castle with the largest English army in years. A young knight, Henry de Bohun, sees King Robert Bruce alone on a small horse and charges. Bruce splits his head with an axe.",
    "sure": [
@@ -186,11 +186,11 @@
     ]
    ],
    "camera": {
-    "r": 2734,
-    "f": -1030,
-    "dist": 1331,
-    "turn": -35,
-    "tilt": 24
+    "r": 340,
+    "f": -1290,
+    "dist": 260,
+    "turn": -40,
+    "tilt": 16
    }
   },
   {
@@ -985,7 +985,7 @@
    "side": "a",
    "kind": "foot",
    "label": "King Robert's division",
-   "men": 1700,
+   "men": 1699,
    "led": "Robert the Bruce",
    "about": "With Angus Og's men from the western islands.",
    "sure": "approximate",
@@ -996,7 +996,7 @@
      1.0
     ],
     [
-     "highlander",
+     "pikeman",
      1.0
     ]
    ],
@@ -1255,7 +1255,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rider",
+     "light-spear-rider",
      1.0
     ]
    ],
@@ -1614,128 +1614,6 @@
      0,
      0.3234,
      0.25
-    ]
-   ]
-  },
-  {
-   "id": "e_c",
-   "side": "b",
-   "kind": "horse",
-   "label": "Henry de Bohun",
-   "men": 1,
-   "led": "Edward II",
-   "about": "Hereford's nephew, in full armour.",
-   "sure": "approximate",
-   "source": "Unit sizes split a modern total; positions are a reconstruction.",
-   "look": [
-    [
-     "knight",
-     1.0
-    ]
-   ],
-   "fight": [
-    [
-     "14:34",
-     "14:59",
-     "front"
-    ]
-   ],
-   "track": [
-    [
-     "14:00",
-     813.0,
-     -1152.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     1,
-     0.05
-    ],
-    [
-     "14:36",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.7463,
-     0.25
-    ],
-    [
-     "15:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.25
-    ],
-    [
-     "16:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.05
-    ],
-    [
-     "17:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.05
-    ],
-    [
-     "18:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.05
-    ],
-    [
-     "19:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.05
-    ],
-    [
-     "20:00",
-     392.0,
-     -1299.0,
-     240.0,
-     8.0,
-     8.0,
-     0,
-     0,
-     0.1543,
-     0.05
     ]
    ]
   },
@@ -2964,6 +2842,184 @@
      0.85
     ]
    ]
+  },
+  {
+   "id": "d_br",
+   "side": "a",
+   "kind": "horse",
+   "label": "Robert Bruce",
+   "men": 1,
+   "led": "Robert the Bruce",
+   "about": "De Bohun, Hereford's nephew, charged in full armour. Bruce on his small horse turned aside and struck with an axe.",
+   "sure": "approximate",
+   "source": "The accounts name the fighters. The place on the field is a reconstruction.",
+   "look": [
+    [
+     "norman-knight",
+     1.0
+    ]
+   ],
+   "duel": "d_bo",
+   "fight": [
+    [
+     "14:20",
+     "14:45",
+     "all"
+    ]
+   ],
+   "track": [
+    [
+     "14:12",
+     287.8,
+     -1304.0,
+     75.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:20",
+     326.5,
+     -1293.6,
+     75.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:44",
+     326.5,
+     -1293.6,
+     75.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:45",
+     326.5,
+     -1293.6,
+     75.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:59",
+     326.5,
+     -1293.6,
+     75.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ]
+   ],
+   "from": "14:12",
+   "until": "15:00"
+  },
+  {
+   "id": "d_bo",
+   "side": "b",
+   "kind": "horse",
+   "label": "Henry de Bohun",
+   "men": 1,
+   "led": "Edward II",
+   "about": "De Bohun, Hereford's nephew, charged in full armour. Bruce on his small horse turned aside and struck with an axe.",
+   "sure": "approximate",
+   "source": "The accounts name the fighters. The place on the field is a reconstruction.",
+   "look": [
+    [
+     "knight",
+     1.0
+    ]
+   ],
+   "duel": "d_br",
+   "fight": [
+    [
+     "14:20",
+     "14:45",
+     "all"
+    ]
+   ],
+   "track": [
+    [
+     "14:12",
+     759.2,
+     -1177.7,
+     255.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:20",
+     353.5,
+     -1286.4,
+     255.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:44",
+     353.5,
+     -1286.4,
+     255.0,
+     4,
+     4,
+     0,
+     0,
+     1,
+     0.1
+    ],
+    [
+     "14:45",
+     353.5,
+     -1286.4,
+     255.0,
+     4,
+     4,
+     0,
+     0,
+     0,
+     0.1
+    ],
+    [
+     "14:59",
+     353.5,
+     -1286.4,
+     255.0,
+     4,
+     4,
+     0,
+     0,
+     0,
+     0.1
+    ]
+   ],
+   "from": "14:12",
+   "until": "15:00"
   }
  ],
  "places": [

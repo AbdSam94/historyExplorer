@@ -1756,14 +1756,14 @@
  "places": [
   {
    "name": "Ikuta Shrine",
-   "kind": "camp",
+   "kind": "pass",
    "r": 1290.0,
    "f": -1831.0,
    "note": "The eastern gate of the camp, in the woods."
   },
   {
    "name": "Ichi-no-Tani",
-   "kind": "camp",
+   "kind": "pass",
    "r": -979.0,
    "f": 1538.0,
    "note": "The western gate, under the cliffs."

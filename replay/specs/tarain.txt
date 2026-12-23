@@ -8,7 +8,7 @@ where Tarain, today Taraori, north of Delhi, India :: Flat farmland on the road 
 city Delhi 28.610 77.230 Held by Prithviraj's vassal
 city Ajmer 26.450 74.640 Prithviraj's capital
 city Ghazni 33.553 68.421 Muhammad of Ghor started here
-place camp 0 2300 Rajput camp :: By the river, with a huge crowd of servants.
+place camp 0 2950 Rajput camp :: By the river, with a huge crowd of servants.
 place camp 0 -2600 Ghurid camp :: Fires were left burning there as a trick.
 phase 90 05:00 The second meeting :: A year before, Prithviraj of Ajmer beat Muhammad of Ghor on this same field. Now Muhammad is back. During talks about a truce he lets his camp fires burn, and moves up in the dark. :: attested=The earlier defeat and the trick with the truce. ; disputed=Old writers give 120,000 Ghurids and 300,000 Rajputs. That is thought to be far too high, and the replay shows fewer.
 phase 90 Before sunrise :: The Ghurids strike while many Rajputs are still washing and eating. But the Rajput army is large and forms its lines in time. :: attested=The surprise attack at dawn.
@@ -24,7 +24,7 @@ unit g_3 a horse 2500 horse-archer 560,-1500,0,1000,180 Third division :: Orders
 560,-700 | !560,300 *0.9804 | !600,-500 *0.9476 | !560,120 *0.9214 | !700,560 *0.8821 | 350,2400
 unit g_4 a horse 2500 horse-archer 1700,-1500,0,1000,180 Fourth division :: Sent round to strike the rear.
 1700,-700 | !1600,350 *0.9804 | !1900,-350 *0.9476 | !1550,250,340 *0.9214 | !1250,650,320 *0.8821 | 900,2300
-unit g_r a horse 12000 cataphract 0,-2500,0,1100,220 Muhammad of Ghor and the reserve :: Men and horses in armour.
+unit g_r a horse 12000 cataphract 0,-2800,0,1100,220 Muhammad of Ghor and the reserve :: Men and horses in armour.
 0,-2100 | 0,-1700 | . | 0,-1300 | !0,520 *0.9345 | 0,2000
 unit g_m a foot 18000 saracen 300,-4300,0,1400,220 Main body with the baggage :: It stayed behind and did not fight. The number is a guess.
 . | . | . | . | . | .

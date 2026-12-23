@@ -13,9 +13,15 @@ city Rostov 47.235 39.700 The way out for the armies in the Caucasus
 river 330 -5000,2300 -3400,2200 -2223,1950 -1667,1560 -1250,1300 -611,820 100,620 900,150 1900,-50 3300,300 5000,200 River Volga :: More than a kilometre wide. Everything the defenders needed came over it at night.
 place city 194 -92 City centre :: 
 place city;landmark=works -1300 780 Factories :: The tractor works, Barrikady and Red October.
+place city 1500 -520 Southern districts :: The city lay in a narrow band along the river.
 place hill -611 312 Mamayev Kurgan :: The hill over the city. Today a giant statue stands on it.
 place town;landmark=hall;count=1 917 -643 Grain elevator :: Fifty men held it for days.
 place town;count=1 111 202 Pavlov's House :: Held for about two months.
+ruin Southern districts :: 1=0 1.3=.1 1.8=.5 2=.65 3=.85 4=.88
+ruin City centre :: 1=0 1.3=.1 1.8=.6 2=.75 3=.88 4=.92
+ruin Factories :: 1.6=0 2=.25 3=.45 3.6=.85 4=.92
+ruin Grain elevator :: 2=0 3=.4
+ruin Pavlov's House :: 2=0 3=.35 4=.5
 side a #b8322c
 side b #4d5a52
 phase 130 04:00 23 August 1942 :: Hitler wants the oil in the south, and the city that has Stalin's name. On 23 August his aircraft turn Stalingrad into ruins in one day. Thousands of people are still inside. That evening the first tanks reach the Volga in the north. :: attested=The bombing and the arrival at the river. ; disputed=The number of dead, from 955 to 40,000.
@@ -28,9 +34,9 @@ unit s_62 a foot 81000 soviet 0,350,180,2600,100 62nd Army, Chuikov ::
 !*0.8 | !-300,420 *0.45 | !-500,560 *0.2 | . | !*0.15 | -300,200 *0.14
 unit s_64 a foot 122000 soviet 2700,-700,190,1600,160 64th Army, Shumilov :: 
 !*0.85 | !2600,-600 *0.7 | !*0.6 | . | !2300,-700,-60 *0.5 | !900,-700,-20 *0.4
-unit s_13 a foot 14000 soviet 350,1500,180,500,120 13th Guards, Rodimtsev :: 
+unit s_13 a foot;dry 14000 soviet 350,1500,180,500,120 13th Guards, Rodimtsev :: 
 - | !100,330 *0.15 @0-0.5 | *0.08 | . | . | .
-unit s_r a foot 243000 soviet -1300,3300,180,2200,200 Fresh divisions from the east bank :: They were sent over the river one after the other.
+unit s_r a foot;dry 243000 soviet -1300,3300,180,2200,200 Fresh divisions from the east bank :: They were sent over the river one after the other.
 . | -700,1800 *0.85 | !-900,900,180,1900,100 *0.35 @0-0.6 | *0.33 | !*0.3 | !-900,400 *0.27
 unit s_n a foot 446000 soviet -4300,-900,120,1700,250 Don Front, Rokossovsky :: 
 . | !-3900,-300,100 *0.8 | !*0.7 | !-3700,-1500,80 *0.62 | !-3300,-1500,80 *0.55 | !-1500,-500,60 *0.42
@@ -48,14 +54,21 @@ unit g_4 b foot 180000 german-1944 1700,-3500,10,1300,220 4th Panzer Army ::
 !1500,-1500 *0.95 | !900,-300 *0.82 | !700,-100 *0.72 | !900,-900,180 *0.6 | *0.45 | !500,-300 *0.08
 unit g_t b tank 350 tank-grey -2500,-3600,30,700,200 German tanks :: 
 !-2300,900 *0.9 @0-1 | !-1500,300 *0.6 | !-1900,1000 *0.35 | -900,-1500,200 *0.25 | *0.1 | *0
-unit g_p b plane 600 bomber,plane -800,-5000,10,900,600 Luftwaffe :: Under Wolfram von Richthofen.
-!-300,300 @0-0.6 | !0,0 *0.9 | !-1200,600 *0.8 | - | - | -
+unit g_p b plane;bombs=800 300 bomber -800,-5000,10,900,600 Luftwaffe, bombers :: Air Fleet 4 under Wolfram von Richthofen. It dropped about 1,000 tonnes on the first day.
+!-100,0 @0-0.45 | !100,-100 *0.9 | !-1200,600 *0.8 | - | - | -
+unit g_st b plane;bombs=500 180 plane -300,-5200,10,700,400 Stukas :: Dive bombers. On 14 October they flew against the three factories.
+!300,300 @0-0.5 | !0,250 *0.9 | !-1350,800 *0.8 | - | - | -
+unit g_tr b plane 120 bomber -200,-5300,0,600,500 Transport aircraft :: They were to feed the army in the ring, and brought less than a quarter of what it needed.
+- | - | - | -100,-900 *0.85 | -200,-3000,180 *0.5 | -100,-900,0 *0.35
 unit g_ro b foot 390000 german-1944 -3000,-4700,-20,1500,220 Romanian and other allied armies :: Romanians, Italians and Hungarians guarded the long flanks.
 . | . | . | !~-2700,-5000 *0.5 | *0.3 | .
 unit g_ro2 b foot 150000 german-1944 3900,-3900,20,1200,200 Romanians in the south :: 
 . | . | . | !~3300,-4700,200 *0.5 | *0.4 | .
 unit g_m b tank 230 tank-grey 5000,-5300,-10,600,200 Manstein's relief force :: 
 - | - | - | - | !3900,-4600,-10 *0.6 | ~5200,-5300,150 *0.4
+view 1 300,-50,1500,-30,24
+view 2 250,0,1200,35,22
+view 3 -1200,650,1300,-40,24
 view 4 -200,-3500,4600,-15,30
 doubt approximate Strength :: The bars count everybody who fought there from August to February, not the men present on one day.
 doubt approximate Two battles in one :: The ring was drawn far outside the city. The positions of the armies that closed it are pulled in, so that everything fits on one field.

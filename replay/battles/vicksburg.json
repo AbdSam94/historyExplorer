@@ -1352,11 +1352,11 @@
    "track": [
     [
      "06:00",
-     -1700.0,
-     3100.0,
+     -1900.0,
+     2700.0,
      20.0,
-     900.0,
-     300.0,
+     630.0,
+     210.0,
      0,
      0,
      1.0,
@@ -1364,11 +1364,11 @@
     ],
     [
      "08:00",
-     -1700.0,
-     3100.0,
+     -1900.0,
+     2700.0,
      20.0,
-     900.0,
-     300.0,
+     630.0,
+     210.0,
      0,
      0,
      1.0,
@@ -1376,11 +1376,11 @@
     ],
     [
      "08:04",
-     -1700.0,
-     3100.0,
+     -1900.0,
+     2700.0,
      20.0,
-     900.0,
-     300.0,
+     630.0,
+     210.0,
      0,
      0,
      1.0,
@@ -2239,7 +2239,17 @@
    "kind": "city",
    "r": 458.0,
    "f": 1106.0,
-   "note": "Its people lived in caves during the siege."
+   "note": "Its people lived in caves during the siege.",
+   "ruin": [
+    [
+     "09:30",
+     0.0
+    ],
+    [
+     "15:30",
+     0.12
+    ]
+   ]
   },
   {
    "name": "Confederate lines",
@@ -2348,6 +2358,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, shrunk 1.7 to 1 so the whole area fits, drawn 1.6 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

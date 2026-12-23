@@ -7,9 +7,17 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  where SHORT :: TEXT :: NOTE
  city NAME LAT LON note
  place KIND R F NAME :: NOTE            (kinds: town, city, camp, opencamp (tents without a bank), fort, bridge, hill, pass, water)
-   options follow the kind without spaces, see README: town;landmark=church;count=1   fort;size=200   bridge;length=80;turn=30
+   options follow the kind without spaces, see README: town;landmark=church;count=1   fort;size=200   bridge;length=80;turn=30   any place;from=3.5;until=6 (there from the middle of phase 3 to the start of phase 6)
  wall HEIGHT R,F R,F ... NAME :: NOTE   (a line of wall or trench)
  trench DEPTH R,F R,F ... NAME :: NOTE (the same, drawn as a ditch with its bank)
+ chain R,F R,F ... NAME :: NOTE           (a harbour chain on floats)
+ logroad R,F R,F ... NAME :: NOTE         (a road of logs)
+ breach R,F,WIDTH FROM OPEN               (in the wall named just before: damaged from phase FROM on, open from phase OPEN on; 4.5 is the middle of phase 4)
+ ruin NAME :: PHASE=SHARE PHASE=SHARE ... (share of the houses of this town that are destroyed at that time, even steps in between; the end of the last phase is its number + 1)
+ duel K A-B R,F,H :: SIDE ID LOOK NAME dies|lives :: SIDE ID LOOK NAME dies|lives :: ABOUT
+   two single fighters in the part A-B (0 to 1) of phase K; the first faces H, the second faces him. LOOK;light shows only a light with the name,
+   LOOK;horse a rider, LOOK;from=300 where he starts his run. Take the men out of a unit nearby, so that the totals stay right
+ play PHASE_NUMBER SECONDS               (shortest playing time of the phase)
  side a|b COLOR
  river WIDTH R,F R,F ... NAME :: NOTE    (WIDTH in viewer metres; two or more points where it matters; it is carried on to the edges and settles into the lowest ground within 200 m)
  flood R,F R,F R,F ...                   (outline that was water then and is land today)
@@ -21,7 +29,8 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
 dead A B                               (optional; total losses of both sides; the shares below are stretched to fit)
 lossword WORD                          (optional; killed or lost, when the usual choice misleads)
  phase MINUTES CLOCKSTART? TITLE :: TEXT :: kind=claim ; kind=claim
- unit ID SIDE KIND MEN LOOK R,F,H,W,D LABEL :: ABOUT
+ unit ID SIDE KIND MEN LOOK R,F,H,W,D LABEL :: ABOUT        (KIND ship;hauled for ships that are dragged over land,
+   foot;dry for a unit that must not wait in water, ship;wet for ships that must not lie on land, plane;bombs=RADIUS for aircraft that circle over the place and bomb while they fight: the compiler moves the places where they wait)
    then one cell per phase, separated by |, on the next line:
    .            stay            r,f[,h[,w,d]]  be there at the end of the phase
    *0.8         share of the unit still alive at the end   !  fights in this phase   ~  loose, routing (faces the way it runs)
@@ -56,13 +65,23 @@ def parse(id):
         elif k=='place':
             a=c[0].split(None,3);kind,*more=a[0].split(';');more=[x.split('=') for x in more]
             S['places'].append(dict(name=a[3],kind=kind.replace('opencamp','camp'),r=float(a[1]),f=float(a[2]),note=c[1],**({'open':True} if kind=='opencamp' else {}),**{k:json.loads(x) if re.fullmatch(r'-?[\d.]+|null',x) else x for k,x in more}))
-        elif k in('wall','trench'):
-            m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['places'].append(dict(name=m[3],kind=k,height=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()],r=float(m[2].split()[0].split(',')[0]),f=float(m[2].split()[0].split(',')[1]),note=c[1]))
+        elif k.split(';')[0] in('wall','trench'):
+            m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['places'].append(dict(name=m[3],kind=k.split(';')[0],**{y.split('=')[0]:float(y.split('=')[1]) for y in k.split(';')[1:]},height=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()],r=float(m[2].split()[0].split(',')[0]),f=float(m[2].split()[0].split(',')[1]),note=c[1]))
+        elif k.split(';')[0] in('chain','logroad'):
+            m=re.match(r'(\S+(?: [-\d.,]+)*) (.+)',c[0]);q=[[float(y) for y in x.split(',')] for x in m[1].split()];S['places'].append(dict(name=m[2],kind=k.split(';')[0],**{y.split('=')[0]:float(y.split('=')[1]) for y in k.split(';')[1:]},line=q,r=q[0][0],f=q[0][1],note=c[1]))
+        elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
         elif k=='calm':S['calm'].append([float(x) for x in v.split(',')])
         elif k in('flood','island'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='river':
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['river']=dict(name=m[3],note=c[1] if len(c)>1 else '',width=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()])
+        elif k=='ruin':S.setdefault('ruin',[]).append([c[0],[[float(y) for y in x.split('=')] for x in c[1].split()]])
+        elif k=='play':a=v.split();S.setdefault('play',{})[int(a[0])-1]=float(a[1])
+        elif k=='duel':
+            a=c[0].split();q=[]
+            for x in c[1:3]:
+                m=re.match(r'([ab]) (\S+) (\S+) (.+) (dies|lives)$',x);o=dict((y.split('=')+['1'])[:2] for y in m[3].split(';')[1:]);q.append(dict(side=m[1],id=m[2],look=m[3].split(';')[0],o=o,label=m[4],dies=m[5]=='dies'))
+            S.setdefault('duels',[]).append(dict(k=int(a[0])-1,span=[float(x) for x in a[1].split('-')],pos=[float(x) for x in a[2].split(',')],who=q,about=c[3]))
         elif k=='count':a=v.split(None,1);S.setdefault('count',{})[a[0]]=a[1]
         elif k=='dead':S['dead']=[float(x) for x in v.split()]
         elif k=='lossword':S['lossword']=v.strip()
@@ -74,7 +93,7 @@ def parse(id):
             S['phases'].append(dict(min=int(m[1]),title=m[3],text=c[1],sure=[[y.strip() for y in x.split('=',1)] for x in (c[2].split(' ; ') if len(c)>2 and c[2] else [])]))
         elif k=='unit':
             a=c[0].split(None,6);i+=1
-            S['units'].append(dict(id=a[0],side=a[1],kind=a[2],men=int(a[3]),look=[[y.split(':')[0],float((y.split(':')+['1'])[1])] for y in a[4].split(',')],pos=[float(x) for x in a[5].split(',')],label=a[6],about=c[1] if len(c)>1 else '',cells=[x.strip() for x in L[i].split('|')]))
+            S['units'].append(dict(id=a[0],side=a[1],kind=a[2].split(';')[0],hauled=';hauled' in a[2],bombs=float((re.findall(r';bombs=(\d+)',a[2])+[0])[0]),shore='dry' if ';dry' in a[2] else 'wet' if ';wet' in a[2] else None,men=int(a[3]),look=[[y.split(':')[0],float((y.split(':')+['1'])[1])] for y in a[4].split(',')],pos=[float(x) for x in a[5].split(',')],label=a[6],about=c[1] if len(c)>1 else '',cells=[x.strip() for x in L[i].split('|')]))
         elif k=='doubt':a=c[0].split(None,1);S['doubts'].append([a[0],a[1],c[1]])
         elif k=='source':S['sources'].append(c)
         else:raise SystemExit(f'{id}: line {L[i]}')
@@ -84,7 +103,15 @@ def build(id,ground=True):
     S=parse(id);F=D[id];n=len(S['phases']);ph=S['phases'];t=[S['t0']]
     for p in ph:t.append(t[-1]+p['min'])
     assert t[-1]<24*60,(id,'clock runs past midnight; compress it')
-    need=[8+len(p['text'])/17 for p in ph];units=[];act=[[] for _ in ph]
+    for p in S['places']:
+        for q in p.get('breaches',[]):
+            for k in('from','open'):i=int(q[k]);q[k]=hm(t[i-1]+(q[k]-i)*ph[i-1]['min'])
+        for k in('from','until'):
+            if k in p:i=int(p[k]);p[k]=hm(t[i-1]+(p[k]-i)*ph[i-1]['min'])
+    at=lambda x:(lambda i:hm(t[i-1]+(x-i)*ph[i-1]['min']) if i<=n else hm(t[n]))(int(x))
+    for name,q in S.get('ruin',[]):
+        P_=[p for p in S['places'] if p['name']==name and p['kind'] in('town','city')];assert P_,(id,'no town for ruin',name);P_[0]['ruin']=[[at(x),y] for x,y in q]
+    need=[8+len(p['text'])/17 for p in ph];units=[];shore=[];act=[[] for _ in ph]
     for u in S['units']:
         assert len(u['cells'])==n,(id,u['id'],len(u['cells']),n)
         bad=[l[0] for l in u['look'] if l[0] not in KNOWN];assert not bad,(id,u['id'],'unknown outfit',bad)
@@ -123,17 +150,33 @@ def build(id,ground=True):
         for q in range(1,len(out)):out[q][8]=min(out[q][8],out[q-1][8])
         e=dict(id=u['id'],side=u['side'],kind=u['kind'],label=u['label'],men=u['men'],led=F[u['side']]['led'],about=u['about'],sure='approximate',source='Unit sizes split a modern total; positions are a reconstruction.',look=u['look'],fight=fight,track=[[hm(q[0])]+q[1:] for q in out])
         if u['kind']=='plane':e['altitude']=130
+        if u.get('hauled'):e['hauled']=True
+        if u.get('bombs'):e['sortie']={'radius':u['bombs'],'bombs':True}
+        if u.get('shore') or u['kind']=='ship' and not u.get('hauled'):shore.append((e,u.get('shore') or 'sea'))
         if on[0]:e['from']=hm(t[on[0]])
         if on[-1]<n-1:e['until']=hm(t[on[-1]+1])
         units.append(e)
+    for u in units:
+        if u['kind'] not in('plane','ship'):keep_in(u['track'],math.radians(S.get('bearing',0)))
     if S.get('dead'): # stretch or shrink all losses of a side, so that the total comes out right
         for x,want in zip('ab',S['dead']):
+            want-=sum(w['side']==x and w['dies'] for d in S.get('duels',[]) for w in d['who'])
             U=[u for u in units if u['side']==x];g=1
             tot=lambda g:sum(u['men']*min(.98,(1-u['track'][-1][8])*g) for u in U)
             if tot(1):
                 for _ in range(40):g*=want/tot(g) if tot(g) else 1
             for u in U:
                 for q in u['track']:q[8]=round(1-min(.98,(1-q[8])*g),4)
+    for d in S.get('duels',[]):
+        k=d['k'];A,Z=[t[k]+x*ph[k]['min'] for x in d['span']];R_,F_,h=d['pos'];Z=round(Z);A=round(A);M=A+max(1,round((Z-A)*.25));last=t[k+1]
+        for i,w in enumerate(d['who']):
+            g=(-14,14)[i];go=float(w['o'].get('from',60));hh=(h+180*i)%360;v=lambda x:[round(R_+x*math.sin(math.radians(h)),1),round(F_+x*math.cos(math.radians(h)),1)]
+            tr=[[hm(A)]+v(g*(1+go/14))+[hh,4,4,0,0,1,.1],[hm(M)]+v(g)+[hh,4,4,0,0,1,.1],[hm(Z-1)]+v(g)+[hh,4,4,0,0,1,.1],[hm(Z)]+v(g)+[hh,4,4,0,0,0 if w['dies'] else 1,.1]]
+            if last-1>Z:tr.append([hm(last-1)]+tr[-1][1:])
+            e=dict(id=w['id'],side=w['side'],kind='horse' if 'horse' in w['o'] else 'foot',label=w['label'],men=1,led=F[w['side']]['led'],about=d['about'],sure='approximate',source='The accounts name the fighters. The place on the field is a reconstruction.',look=[[w['look'],1.0]],duel=d['who'][1-i]['id'],fight=[[hm(M),hm(Z),'all']],track=tr)
+            if 'light' in w['o']:e['marker']='light'
+            e['from']=hm(A);e['until']=hm(last);units.append(e)
+    for k,x in S.get('play',{}).items():need[k]=max(need[k],x)
     la,lo=S['at'];K=S['scale'];N=221;SP=50
     span=max(2.5,K*.25)
     if ground:
@@ -160,6 +203,7 @@ def build(id,ground=True):
     if S['woods']:land['woods']=S['woods']
     if S.get('lake') is not None or S['flood']:land.update(water=0,waterColor='#3f7f92')
     d0=[["approximate" if lv=='detailed' else "guess","How exact this replay is",("The main moves follow the written accounts. Unit sizes, distances and times are estimates." if lv=='detailed' else "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured.")],["approximate","The ground","Hills are modern elevation data"+(f", shrunk {K:g} to 1 so the whole area fits" if K>1.5 else "")+f", drawn {S['exag']:g} times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."+(" The old shoreline is redrawn by hand here and is approximate." if S['flood'] or S['island'] else '')]]
+    if S.get('ruin'):d0.append(['approximate','Damage to the houses','The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known.'])
     for x in 'ab':
         if 'Losses of '+F[x]['name'] not in [q[1] for q in S['doubts']] and not re.search(r'\d',F[x]['losses']) and not re.search('light|none',F[x]['losses'],re.I):d0.append(['guess','Losses of '+F[x]['name'],'The sources give no usable figure. The count in the replay is a guess, so that the fighting can be shown.'])
     B=dict(id=id,title=f"{F['name']}, {abs(F['year'])}{' BC' if F['year']<0 else ''}",summary=F['what'],date=F['date'],level=lv,
@@ -175,9 +219,104 @@ def build(id,ground=True):
         if kinds=={'ship'}:B['sides'][x]['countWord']='ships'
         elif kinds=={'plane'}:B['sides'][x]['countWord']='aircraft'
     if S['river']:B['river']=dict(S['river'],width=max(60,S['river']['width']),line=course(id,S['river'],math.radians(S.get('bearing',0))),note=(S['river']['note']+' Its old course is approximate'+(', and it is drawn wider than life.' if S['river']['width']<60 else '.')).strip())
+    for e,w in shore:settle(id,B,e,w)
+    for e,w in shore:
+        if e['kind']=='ship':sail(id,B,e)
     if id in sky.table():sky.add(B,F['date'])
     else:print(id,'has no line in sky.txt')
     json.dump(B,open(f'battles/{id}.json','w'),ensure_ascii=False,indent=1);print(id,lv,tot,'seconds',sum(p['play'] for p in phases),'figures',sum(round(u['men']/fig) for u in units))
+def keep_in(track,b,edge=5330):
+    # nobody stands past the edge of the measured ground: a block that would is pushed straight back in
+    c,s=math.cos(b),math.sin(b)
+    for q in track:
+        r,f_,h,w,d,b0,b1=q[1:8];a=math.radians(h);P=[]
+        for x in(-1,-.5,0,.5,1):
+            for y in(0,1):
+                yy=-y*d+(1-x*x)*(b0+(b1-b0)*y);R=r+x*w/2*math.cos(a)+yy*math.sin(a);F=f_-x*w/2*math.sin(a)+yy*math.cos(a);P.append((R*c+F*s,-R*s+F*c))
+        go=[max(0,-edge-min(p[k] for p in P))-max(0,max(p[k] for p in P)-edge) for k in(0,1)]
+        if go[0] or go[1]:q[1]=round(r+go[0]*c-go[1]*s,1);q[2]=round(f_+go[0]*s+go[1]*c,1)
+def sail(id,B,u):
+    # a ship whose straight way would cross land goes round it by water
+    import base64,heapq
+    T=json.load(open(f'battles/{id}-terrain.json'));n=T['size'];H=np.frombuffer(base64.b64decode(T['heights']),'<i2').reshape(n,n)/10;b=math.radians(B['frame']['bearing']);wl=B['land'].get('water');R=B.get('river')
+    W=np.zeros((n,n),bool) if wl is None else H<=wl
+    g=(np.arange(n)-(n-1)/2)*50;E,O=np.meshgrid(g,-g)
+    if R:
+        c,s_=math.cos(b),math.sin(b);P=[(r*c+f_*s_,-r*s_+f_*c) for r,f_ in R['line']]
+        for p,q in zip(P,P[1:]):
+            vx,vy=q[0]-p[0],q[1]-p[1];t=np.clip(((E-p[0])*vx+(O-p[1])*vy)/(vx*vx+vy*vy or 1),0,1);W|=np.hypot(E-p[0]-vx*t,O-p[1]-vy*t)<max(R['width']/2,40)
+    if not W.any():return
+    near=np.zeros((n,n))
+    M=~W
+    for d in(1,2,3):
+        Q=M.copy()
+        for i in range(-d,d+1):
+            for j in range(-d,d+1):Q|=np.roll(np.roll(M,i,0),j,1)
+        near+=Q
+    ij=lambda r,f_:(int(np.clip(round((n-1)/2-(f_*math.cos(b)-r*math.sin(b))/50),0,n-1)),int(np.clip(round((n-1)/2+(f_*math.sin(b)+r*math.cos(b))/50),0,n-1)))
+    def rf(i,j):e=(j-(n-1)/2)*50;o=((n-1)/2-i)*50;return e*math.cos(b)-o*math.sin(b),e*math.sin(b)+o*math.cos(b)
+    dry=lambda p,q:any(M[ij(p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t)] for t in np.linspace(0,1,max(2,int(math.dist(p,q)/25))))
+    mn=lambda s:int(s[:2])*60+int(s[3:]);K=u['track'];out=[K[0]]
+    for p,q in zip(K,K[1:]):
+        A,Z=p[1:3],q[1:3]
+        if math.dist(A,Z)>60 and not M[ij(*A)] and not M[ij(*Z)] and dry(A,Z) and mn(q[0])-mn(p[0])>3:
+            a,z=ij(*A),ij(*Z);best={a:0};came={};h=[(0,a)]
+            while h:
+                d,x=heapq.heappop(h)
+                if x==z:break
+                if d>best[x]:continue
+                for di in(-1,0,1):
+                    for dj in(-1,0,1):
+                        y=(x[0]+di,x[1]+dj)
+                        if (di or dj) and 0<=y[0]<n and 0<=y[1]<n and W[y]:
+                            c=d+math.hypot(di,dj)*(1+.6*near[y])
+                            if c<best.get(y,1e9):best[y]=c;came[y]=x;heapq.heappush(h,(c,y))
+            if z in came:
+                w=[z]
+                while w[-1]!=a:w.append(came[w[-1]])
+                w=[tuple(A)]+[rf(*x) for x in w[::-1][1:-1]]+[tuple(Z)];k=[w[0]];i=0
+                while i<len(w)-1:
+                    j=len(w)-1
+                    while j>i+1 and dry(w[i],w[j]):j-=1
+                    k.append(w[j]);i=j
+                L=sum(math.dist(x,y) for x,y in zip(k,k[1:]));t0,t1=mn(p[0]),mn(q[0]);l=0;last=t0
+                for x,y in zip(k,k[1:-1]):
+                    l+=math.dist(x,y);v=l/L;t=round(t0+(t1-t0)*v)
+                    if t<=last or t>=t1:continue
+                    last=t;dh=(q[3]-p[3]+540)%360-180;out.append([hm(t),round(y[0],1),round(y[1],1),round(p[3]+dh*v,1)]+[round(p[m]+(q[m]-p[m])*v,4) for m in range(4,10)])
+                print('sail',id,u['id'],p[0],len(k)-2,'turns')
+        out.append(q)
+    u['track']=out
+def settle(id,B,u,want,far=1000):
+    least=.04
+    if want=='sea':want='wet';least=.15
+    # the places where a unit waits go to the nearest spot that is dry (or, for ships, all water)
+    import base64
+    T=json.load(open(f'battles/{id}-terrain.json'));n=T['size'];H=np.frombuffer(base64.b64decode(T['heights']),'<i2').reshape(n,n)/10;b=math.radians(B['frame']['bearing']);wl=B['land'].get('water');R=B.get('river');X,Y=np.meshgrid(np.linspace(-1,1,9),np.linspace(0,1,5));X=X.ravel();Y=Y.ravel()
+    def bad(r0,f0,h,w,d):
+        a=math.radians(h);x=X*w/2;y=-Y*d;r=r0+x*math.cos(a)+y*math.sin(a);f_=f0-x*math.sin(a)+y*math.cos(a);e=f_*math.sin(b)+r*math.cos(b);o=f_*math.cos(b)-r*math.sin(b);I=np.round((5500-o)/50).astype(int);J=np.round((e+5500)/50).astype(int)
+        if want=='dry' and (min(I.min(),J.min())<2 or max(I.max(),J.max())>218):return 1
+        z=np.zeros(len(r),bool) if wl is None else H[np.clip(I,0,220),np.clip(J,0,220)]<=wl
+        if R:
+            for p,q in zip(R['line'],R['line'][1:]):
+                vx,vy=q[0]-p[0],q[1]-p[1];t=np.clip(((r-p[0])*vx+(f_-p[1])*vy)/(vx*vx+vy*vy or 1),0,1);z=z|(np.hypot(r-p[0]-vx*t,f_-p[1]-vy*t)<R['width']/2+5)
+        return z.mean() if want=='dry' else 1-z.mean()
+    K=u['track'];done={}
+    for i,q in enumerate(K):
+        still=any(math.hypot(K[j][1]-q[1],K[j][2]-q[2])<30 for j in(i-1,i+1) if 0<=j<len(K))
+        k=tuple(q[1:6])
+        if k not in done:
+            done[k]=None
+            if still and bad(*k)>least:
+                best=None
+                for z in(1,.7,.5,.35):
+                    for dr in range(-far,far+1,25):
+                        for df in range(-far,far+1,25):
+                            m=math.hypot(dr,df)
+                            if m<=far and (best is None or m<best[0]) and bad(k[0]+dr,k[1]+df,k[2],k[3]*z,k[4]*z)<=.03:best=(m,round(k[0]+dr,1),round(k[1]+df,1),k[2],round(k[3]*z,1),round(k[4]*z,1))
+                    if best and best[0]<=(240 if z==1 else 420):break
+                print('settle',id,u['id'],q[0],k,'->',best);done[k]=best and best[1:]
+        if done[k]:q[1:6]=done[k]
 _G={}
 def clear_view(id,S,cam):
     # turn or lift the camera until no hill stands between it and what it looks at

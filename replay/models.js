@@ -7,6 +7,7 @@ const moved = (k, dx, dy, dz, fixed) => {
   const m = p => V(p.x + dx, p.y + dy, p.z + dz), t = { hi: k.hi };
   t.at = (type, y = 0, z = 0, knee = 0) => { k.at(fixed ?? type, y + dy, z + dz, knee + dy); return t; };
   for (const n of ['ball', 'dome', 'box', 'shell', 'fan']) t[n] = (p, ...r) => { k[n](m(p), ...r); return t; };
+  t.quad = (...r) => { k.quad(...r.map(q => Array.isArray(q) ? [q[0] + dx, q[1] + dy, q[2] + dz] : q)); return t; };
   t.limb = (a, b, ...r) => { k.limb(m(a), m(b), ...r); return t; };
   return t;
 };
@@ -76,6 +77,12 @@ const sail = (k, z, y, w, h, color) => k.box(V(0, y + h * 0.25, z - 0.07), [w * 
 const mast = (k, z, h, r = 0.05) => k.limb(V(0, 0, z), V(0, h, z), r, r * 0.6, wood, 1, 5);
 Figures.model('galley', 3, k => { hull(k, 5.6, 0.5, 0.42, '#7a4a2a'); mast(k, -0.3, 2.2); sail(k, -0.4, 1.5, 1.5, 1.1, '#e6dcc0'); k.limb(V(0, 0.05, -2.7), V(0, 0.02, -3.2), 0.08, 0.02, '#a08040', 1, 4).box(V(0, 0.75, 2.3), [0.5, 0.35, 0.5], '#8e2430');
   k.at(oar); const n = k.hi ? 9 : 5; for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const z = -1.8 + i * 3.4 / (n - 1); k.limb(V(s * 0.42, 0.36, z), V(s * 1.15, -0.05, z + 0.1), 0.02, 0.03, wood, 1, 3); } });
+// a galley dragged over land: bare hull in a cradle on rollers, mast laid down, ropes to the front
+Figures.model('hauled-ship', 2, k => {
+  hull(moved(k, 0, 0.42, 0), 5.6, 0.5, 0.42, '#7a4a2a'); k.at(still).limb(V(0.1, 0.86, -1.9), V(0.1, 0.92, 2.2), 0.05, 0.04, wood, 1, 5).box(V(0, 1.17, 2.3), [0.5, 0.35, 0.5], '#8e2430');
+  for (const s of [-1, 1]) { k.box(V(s * 0.32, 0.24, 0), [0.1, 0.1, 5], '#5f4326').limb(V(s * 0.34, 0.5, -2.3), V(s * 0.75, 0.28, -5.4), 0.022, 0.022, '#cdb98c', 1, 3); for (const z of [-1.5, 0, 1.5]) k.limb(V(s * 0.75, 0.2, z), V(s * 0.45, 0.8, z), 0.045, 0.04, '#6b4c2c', 1, 4); }
+  for (let i = 0; i < 7; i++) k.limb(V(-0.85, 0.1, -2.4 + i * 0.8), V(0.85, 0.1, -2.4 + i * 0.8), 0.1, 0.1, '#8a6238', 1, 6);
+}, 0);
 Figures.model('canoe', 3, k => { // a dugout with four men kneeling, paddles on alternate sides
   hull(k, 2.3, 0.2, 0.17, '#7a5232', '#5f3f26', 0.9);
   [-0.68, -0.24, 0.2, 0.64].forEach((z, i) => { const s = i % 2 ? 1 : -1, skin = '#9a5f3c', wear = i === 3 ? '#a8322c' : '#efe8d6';

@@ -2845,8 +2845,8 @@
   {
    "name": "Hungarian camp",
    "kind": "camp",
-   "r": 0.0,
-   "f": 1900.0,
+   "r": 250.0,
+   "f": 1950.0,
    "note": "Position approximate."
   },
   {

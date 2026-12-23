@@ -15,6 +15,6 @@ Battle sounds are on by default and start with Play. Narration is off until its 
 3. Write `audio/scripts/<id>-voice.json`. Then, in the `replay` folder: `python3 tools/audio/narrate.py audio/scripts/<id>-voice.json rec/<id> bm_george 0.97` gives one WAV file per line. The folder `rec/<id>` must exist.
 4. `python3 tools/audio/join-narration.py . rec <id>` joins them and writes the voice file. To change one line later, record the whole battle again.
 
-`battle-loops.py`, `gun-loops.py` and `machine-loops.py` in `tools/audio/` rebuild the loops into the folder you name. The first and the last also need the sfxbrew npm package unpacked in `npm/x/brew/package/`, and the first needs the voice model.
+`battle-loops.py`, `gun-loops.py`, `machine-loops.py` and `weapon-loops.py` in `tools/audio/` rebuild the loops into the folder you name. The first and the last also need the sfxbrew npm package unpacked in `npm/x/brew/package/`, and the first needs the voice model.
 
 Credits are in [CREDITS.md](../../CREDITS.md).

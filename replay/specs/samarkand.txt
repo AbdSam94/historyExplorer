@@ -14,7 +14,7 @@ wall 11 -71,853 678,649 964,0 500,-602 -71,-788 -714,-463 -750,278 -71,853 City 
 wall 15 -179,723 179,686 179,445 -179,445 -179,723 Citadel :: On the northern edge of the hill.
 place town 0 575 Citadel :: The last place to fall.
 place city 71 -93 Samarkand :: Capital of the shah, famous for its paper and its gardens.
-place opencamp -2142 -1205 Camp of Genghis Khan :: In the suburbs, west of the walls. The place is approximate.
+place opencamp -2542 -1405 Camp of Genghis Khan :: In the suburbs, west of the walls. The place is approximate.
 phase 90 06:00 March 1220: more banners than men :: Genghis Khan comes from Bukhara, and his sons come from Otrar. Among their men walk thousands of prisoners. Every group of ten carries a banner, so that the army looks far larger than it is. :: attested=The meeting of the armies and the prisoners. ; approximate=The banners, from Juvayni.
 phase 90 The elephants come out :: The garrison opens the gates and attacks with 20 war elephants in front. For a while the Mongols give ground. :: attested=The sortie with elephants. ; disputed=The size of the garrison, from 40,000 to more than 100,000.
 phase 90 Back through the gate :: The Mongols close in from the sides. About 1,000 defenders are cut down. The elephants turn and trample their own men. :: attested=The failed sortie and about 1,000 dead. ; approximate=The panic of the elephants.

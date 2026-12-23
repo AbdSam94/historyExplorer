@@ -12,8 +12,8 @@ city Lisbon 38.722 -9.139 Sebastian sailed from here
 city Fez 34.033 -5.000 One of the two capitals of the sultans
 city Marrakesh 31.630 -7.990 The other one
 place town 300 4800 Ksar el-Kebir :: The Portuguese wrote Alcácer Quibir. The town lies further south.
-place opencamp 200 3300 Moroccan camp ::
-place opencamp 0 -1150 Portuguese baggage ::
+place opencamp 200 3500 Moroccan camp ::
+place opencamp 100 -1100 Portuguese baggage ::
 side a #b8322c
 side b #2f6fae
 view 1 0,700,3000,-35,26

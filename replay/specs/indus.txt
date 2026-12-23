@@ -11,7 +11,7 @@ city Ghazni 33.553 68.423 The prince gathered his army here
 city Peshawar 34.015 71.580 On the road the Mongols came down
 city Delhi 28.650 77.230 The prince asked its sultan for shelter
 place hill 1350 1500 Ridge on the left :: It runs down to the river. The prince trusted it to guard his flank.
-place camp -900 1900 Camp and families :: The boats to take them over the river had not come in time.
+place camp -800 1900 Camp and families :: The boats to take them over the river had not come in time.
 view 6 -200,2900,900,35,22
 phase 90 06:00 Too late for the boats :: After his victory at Parwan half of the army has left Prince Jalal al-Din. He wants to cross into India. But Genghis Khan has ridden day and night, and at dawn on 24 November 1221 he stands between the prince and the hills. :: attested=The forced march and the trap on the river bank. ; approximate=The place.
 phase 75 The prince holds :: The Khwarazmians have the river on their right and a ridge on their left. Nobody can ride round them. Ogedei's wing is thrown back. :: attested=The two protected flanks and the setback of Ogedei's wing.
@@ -29,7 +29,7 @@ unit m_b a horse 8000 mongol-lancer 2300,-2600,0,700,200 Bela Noyan's picked men
 2200,-1800 | 2100,-700 | 2100,1000,330 *0.85 | !1250,1700,280 *0.82 | !350,1900,280 *0.81 | .
 unit k_s b horse 5000 saracen-rider -600,1500,180,900,140 Jalal al-Din and the centre :: The last prince of Khwarazm, about 22 years old.
 -600,1000 | !-600,600 *0.92 | !-600,20 @0.1-0.5 *0.75 | !-500,850 *0.5 | !-400,1250 *0.2 | ~-300,2700,0,400,120 *0.12
-unit k_u b horse 700 mamluk -600,1900,180,300,70 The prince's guard :: Seven hundred men on the best horses.
+unit k_u b horse 700 mamluk -450,1900,180,300,70 The prince's guard :: Seven hundred men on the best horses.
 -600,1350 | . | -600,400 | !-450,1250 *0.9 | !-350,1200 *0.6 | !-100,3700,0 @0.1-0.9 *0.45
 unit k_r b horse 12000 horse-archer -2400,1500,180,1300,180 Right wing, Amin Malik :: Turks from the shah's army.
 -2300,1000 | !-2250,650 *0.92 | !-2300,250 *0.8 | !~-2700,1500 *0.45 | !~-1700,1950,0 *0.2 | *0.1

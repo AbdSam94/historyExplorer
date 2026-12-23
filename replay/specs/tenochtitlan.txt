@@ -22,9 +22,15 @@ view 1 0,-200,3200,-30,32
 view 2 1300,0,1300,40,24
 view 3 -300,-300,2200,-50,28
 place city -60 800 Tlatelolco :: The sister city with the great market, where the last fight took place.
-place camp -3100 260 Alvarado's camp at Tlacopan :: 
-place camp 100 3300 Sandoval's camp at Tepeyac :: 
-place camp 420 -5100 Olid's camp :: On the southern shore.
+place camp -3100 560 Alvarado's camp at Tlacopan :: 
+place camp -200 3300 Sandoval's camp at Tepeyac :: 
+place camp 70 -5100 Olid's camp :: On the southern shore.
+ruin Moyotlan :: 3=0 6=.85
+ruin Teopan :: 3=0 6=.85
+ruin Atzacoalco :: 3=.0 6=.85
+ruin Cuepopan :: 3=0 6=.85
+ruin Tlatelolco :: 5=0 7=.6
+ruin Sacred square :: 3=0 6=.6
 side a #a8322c
 side b #2f8f6a
 phase 60 06:00 Cutting the water :: A year after his flight Cortés is back, with some 900 Spaniards and tens of thousands of allies who want to be free of the Mexica. Smallpox has already killed much of the city. The first act is to break the pipe that brings fresh water. :: attested=The three Spanish camps and the cut water supply. ; disputed=The number of allies, from 50,000 to 200,000.

@@ -2187,6 +2187,10 @@
     ]
    ],
    "altitude": 130,
+   "sortie": {
+    "radius": 500.0,
+    "bombs": true
+   },
    "from": "14:50",
    "until": "16:40"
   },
@@ -3350,7 +3354,21 @@
    "f": -170.0,
    "note": "Stone houses, narrow lanes and many temples.",
    "size": 800,
-   "style": "asia"
+   "style": "asia",
+   "ruin": [
+    [
+     "07:55",
+     0.0
+    ],
+    [
+     "10:40",
+     0.35
+    ],
+    [
+     "14:50",
+     0.7
+    ]
+   ]
   },
   {
    "name": "Town wall",
@@ -3428,6 +3446,11 @@
    "approximate",
    "The ground",
    "Hills are modern elevation data, drawn 1 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+  ],
+  [
+   "approximate",
+   "Damage to the houses",
+   "The time of the bombing, shelling or fire follows the accounts. How many houses are destroyed at each moment is an estimate, and which ones is not known."
   ]
  ],
  "sources": [

@@ -13,15 +13,19 @@ city Mdina 35.886 14.403 The old capital in the middle of the island
 city Istanbul 41.01 28.98
 city Syracuse 37.075 15.287 The relief army came from Sicily
 place fort;size=230 60 -2380 Fort St Elmo :: A small star-shaped fort at the mouth of the harbour.
+breach 175,-2265,100 2 3.7
 place fort;size=170 -200 -620 Fort St Angelo :: The seat of Grand Master de Valette.
 place town;size=460;style=desert;landmark=church -600 -80 Birgu :: The town of the Knights.
 place town;size=300;style=desert;landmark=null 210 -20 Senglea ::
 place fort;size=110 20 430 Fort St Michael ::
 wall 12 -1150,350 -900,520 -600,560 -440,480 Walls of Birgu ::
+breach -808,532,110 3.5 5.3
 wall 12 -260,560 20,610 240,520 Walls of Senglea ::
 place opencamp;size=700 3200 2300 Ottoman camp at Marsa ::
 place hill -601 1500 Santa Margherita :: Ottoman guns stood here.
 place hill 1203 -1500 Mount Sciberras :: Bare rock in 1565. Valletta stands on it today.
+ruin Birgu :: 3=0 6=.4
+ruin Senglea :: 3=0 6=.4
 side a #b8322c
 side b #2f7d4f
 view 1 400,400,3300,150,30
@@ -42,15 +46,15 @@ unit k_b a foot 2400 arquebusier:.4,maltese:.4,malta-knight:.2 -780,330,0,560,60
 . | . | . | !*0.95 | !-780,430 *0.72 | -780,280
 unit k_s a foot 1500 arquebusier:.45,maltese:.4,malta-knight:.15 0,500,0,380,50 Senglea and St Michael :: Melchor de Robles came in July with 600 more men.
 . | . | . | !*0.88 | !*0.6 | .
-unit k_g a gun 5 cannon -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
+unit k_g a gun;dry 5 cannon -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
 . | . | . | !. | . | .
-unit k_m a horse 150 rider 5200,400,-90,120,60 Riders from Mdina :: Captain Vincenzo Anastagi's horsemen.
+unit k_m a horse 150 light-spear-rider 5200,400,-90,120,60 Riders from Mdina :: Captain Vincenzo Anastagi's horsemen.
 . | . | . | . | !3500,1700,120 @0-0.7 | 4800,600
 unit k_r a foot 8000 arquebusier,pikeman-tercio:.5,malta-knight:.05 5400,-2400,150,700,260 Relief from Sicily :: Sent by García de Toledo. Not counted in the 6,100 defenders.
 - | - | - | - | - | !4300,900,120 *0.985 @0-0.7
 unit o_j b foot 6000 janissary 3000,1700,180,650,160 Janissaries :: The sultan's best soldiers.
 2100,-600,160 | !600,-1950,115,420,140 *0.7 | !260,-2230,115,320,140 *0.48 | 1000,1400,180 | !0,820,180,380,140 *0.4 | ~3600,3600,120 *0.38
-unit o_1 b foot 9000 azap,janissary-bow:.3 3500,2100,180,900,200 Siege troops on Sciberras ::
+unit o_1 b foot 9000 azap,janissary-bow:.3 3800,1700,180,900,200 Siege troops on Sciberras ::
 1900,-900,120 | !750,-1700,110,700,200 *0.85 | !600,-2000,110,500,200 *0.75 | 1700,900,200 | !-650,1050,185,800,180 *0.5 | ~2700,3300,120 *0.38 @0-1
 unit o_2 b foot 9000 azap,janissary-bow:.3 2800,2700,180,900,200 Troops on Santa Margherita ::
 600,1600,190 | -300,1300,180 | . *0.97 | !-600,1000 *0.85 | !-850,850 *0.45 | ~1700,3900,110 *0.36 @0-1
@@ -58,11 +62,11 @@ unit o_s b foot 7000 azap 3700,2700,180,800,200 Sick and reserve in the camp ::
 . | . *0.93 | . *0.85 | . *0.75 | !*0.5 | !~3900,3300,120 *0.35
 unit o_c b foot 1500 azap,saracen:.5 4200,1500,170,350,120 Corsairs from Algiers and Tripoli :: Dragut, the most feared captain of his time, brought some of them.
 . | !1900,-1300,90 *0.9 @0-0.95 | . *0.85 | !30,850,180 *0.6 | 900,1300 *0.45 | ~3700,3600 *0.4 @0-1
-unit o_b b ship 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissaries :: Pulled over the hill to get past the guns of St Angelo.
+unit o_b b ship;hauled 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissaries :: Pulled over the hill to get past the guns of St Angelo.
 - | - | - | !700,-80,-90 *0.05 @0-0.6 | - | -
-unit o_g b gun 65 siege-gun 3300,2000,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
+unit o_g b gun 65 siege-gun 3300,1650,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
 2200,-700 | !900,-1700,90,500,40 | !. | !0,1500,180,1200,40 @0-1 | !. | ~2700,3200,120 @0-1
-unit o_f b ship 130 galley 4900,-5000,180,900,500 Ottoman fleet :: It lay in a southern bay first and came to the harbour north of Sciberras when St Elmo had fallen.
-. | . | . | 2300,-3500,180,300,900 | . | .
+unit o_f b ship;wet 130 galley -1000,-4200,120,500,400 Ottoman fleet :: It lay in a southern bay first and came to the harbour north of Sciberras when St Elmo had fallen.
+- | - | - | 2300,-3500,180,300,500 | . | .
 doubt disputed The size of the Ottoman army :: De Valette himself once wrote 15,000 and later 40,000. The official historian of the order counts about 30,000. The replay shows 33,000.
 doubt approximate The defenders :: The first garrison was about 6,100 people with servants and galley slaves. The 8,000 men of the relief army came only at the end and are counted on top.

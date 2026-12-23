@@ -3202,14 +3202,14 @@
    "name": "Christian camp",
    "kind": "camp",
    "r": 0.0,
-   "f": -2000.0,
+   "f": -2400.0,
    "note": "On a flat hilltop, today called the king's table."
   },
   {
    "name": "The caliph's red tent",
    "kind": "camp",
-   "r": 0.0,
-   "f": 1500.0,
+   "r": 700.0,
+   "f": 1300.0,
    "note": "On a hill, inside a ring of guards."
   }
  ],

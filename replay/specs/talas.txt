@@ -9,7 +9,7 @@ where On the border of Kazakhstan and Kyrgyzstan :: A wide river valley on the S
 city Tashkent 41.311 69.280 Its ruler's death at Chinese hands started the war
 city Samarkand 39.654 66.960 Base of the Abbasid governor
 city Kucha 41.717 82.950 Chinese headquarters in the west
-place camp -200 2500 Tang camp :: Position approximate.
+place camp -200 2550 Tang camp :: Position approximate.
 place camp 100 -2400 Abbasid camp :: Position approximate.
 phase 120 07:00 Two empires meet :: China's Tang empire and the new Abbasid caliphate both want the towns of Central Asia. General Gao Xianzhi has marched hundreds of kilometres to get here. Most of his army are Karluk Turks, not Chinese. :: attested=The make-up of Gao's army. ; disputed=Numbers. Chinese sources give Gao 30,000 and his enemy 200,000. Arab sources give 100,000 Chinese.
 phase 120 Shields and crossbows :: For five days neither side can break the other. Arrows and crossbow bolts fly, and horsemen charge now and then. :: attested=The five days of even fighting.
@@ -17,7 +17,7 @@ phase 90 The fifth day :: Both armies press forward once more. Nothing seems dif
 phase 60 The Karluks change sides :: Suddenly the Karluks attack the Chinese from behind, while the Abbasids strike from the front. :: attested=The attack by the Karluks. ; disputed=Whether they switched that day or had been on the Arab side all along.
 phase 90 Until dark :: The Chinese hold out until night, surrounded on almost all sides. Then what is left breaks out to the camp. :: attested=The Tang army held until nightfall.
 phase 150 A blocked pass :: Li Siye, Gao's officer, cuts a way through a pass crowded with fleeing allies. About 2,000 men get home. China soon has a civil war and never comes back this far. :: attested=Li Siye at the pass and the few survivors. ; disputed=That captured Chinese brought papermaking west is probably a legend.
-unit a_c a foot 14000 saracen 0,-900,0,1200,80 Abbasid infantry :: Men of Khurasan, who had just put the new dynasty in power.
+unit a_c a foot;dry 14000 saracen 0,-900,0,1200,80 Abbasid infantry :: Men of Khurasan, who had just put the new dynasty in power.
 0,-350 | !0,-90 *0.9481 | !0,-70 *0.917 | !0,-20 *0.8651 | !0,150 *0.8133 | 0,1500
 unit a_l a horse 5000 saracen-rider -950,-1000,0,600,90 Cavalry, left :: From Merv and Samarkand.
 -950,-450 | !-850,-120 *0.9481 | !. *0.917 | !-850,120,20 *0.8651 | !-600,420,60 *0.8237 | -300,2300,0

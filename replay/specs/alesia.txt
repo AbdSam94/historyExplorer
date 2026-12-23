@@ -12,7 +12,7 @@ wall 7 0,850 700,700 1100,150 900,-500 200,-750 -600,-650 -1050,-250 -1000,350 -
 wall 7 100,1350 1100,1100 1600,250 1350,-800 300,-1200 -900,-1050 -1550,-350 -1500,450 -1000,850 -500,1250 100,1350 Outer line :: About 21 km long, facing the relief army.
 place town 0 0 Alesia :: The town on the hill, crowded with 80,000 men.
 place hill -950 1050 Mont Réa :: The weak spot. The hill was too wide to include in the lines.
-place camp -2350 -750 Gallic relief camp :: On a hill about a mile from the Roman lines.
+place camp -2050 -1200 Gallic relief camp :: On a hill about a mile from the Roman lines.
 phase 150 06:00 A ring around the hill :: Vercingetorix, leader of the Gauls, falls back into Alesia. Caesar does not attack. He digs: ditches, a rampart, 23 forts and hidden pits with stakes, 16 km in all. :: attested=The inner line and its 23 forts (Caesar, Gallic War 7). ; disputed=Whether the lines were unbroken. Digs suggest gaps.
 phase 120 Riders in the night :: Before the ring closes, Vercingetorix sends his horsemen home to raise every tribe. Caesar answers with a second line, 21 km long, facing outwards. Now he besieges and is besieged. :: attested=The cavalry sent out, and the outer line.
 phase 120 Hunger, then help :: The townspeople of Alesia are sent out, and Caesar will not let them through. They starve between the lines. Then a huge relief army covers the hills in the west. :: attested=The fate of the townspeople. ; disputed=The relief army. Caesar says about 250,000; modern estimates are 50,000 to 100,000.

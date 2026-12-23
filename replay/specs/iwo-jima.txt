@@ -50,7 +50,7 @@ unit u_l a ship 60 steam -1700,-3700,0,2300,500 Landing ships ::
 -1700,-2500 | -1700,-2100 | -1700,-3000 | . | . | .
 unit u_n a ship 40 battleship -1500,-4700,90,500,3800 Fleet :: More than 500 ships in all. Only the nearest are drawn.
 !. | !. | !. | !. | . | .
-unit u_p a plane 60 plane-blue -2600,-5000,45,900,300 Navy and Marine aircraft :: From aircraft carriers.
+unit u_p a plane;bombs=700 60 plane-blue -2600,-5000,45,900,300 Navy and Marine aircraft :: From aircraft carriers.
 !-300,0 | !1200,300 | !-3500,-300,-90 | !1500,300,45 | !2100,1200 | 2600,2000
 unit j_s b foot 1900 japanese-1944 -4250,-200,90,350,250 Suribachi :: The tunnel to the rest of the island was never finished.
 . | !*0.8 | !*0.1 | *0.05 | - | -

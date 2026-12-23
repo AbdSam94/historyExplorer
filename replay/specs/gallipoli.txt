@@ -34,9 +34,9 @@ unit t_s a foot 88000 turkish-1914 200,-1500,185,800,150 Southern group ::
 . | !-900,-2450,190,800,130 *0.86 | !*0.62 | !*0.48 | *0.4 | .
 unit t_n a foot 76000 turkish-1914 3300,4300,210,900,160 Troops from the north :: They came from Bulair, where a landing had been expected.
 . | 2400,3600 | . | !700,3000,-95,900,140 *0.75 | *0.65 | .
-unit t_r a foot 101000 turkish-1914 3000,600,250,900,200 Fifth Army reserves :: Under the German general Liman von Sanders.
+unit t_r a foot;dry 101000 turkish-1914 3000,600,250,900,200 Fifth Army reserves :: Under the German general Liman von Sanders.
 . | . | !1000,800,-100 *0.85 | !900,1200,-90 *0.55 | *0.42 | .
-unit t_g a gun 40 field-gun 2100,-900,180,900,100 Forts and guns at the strait :: 
+unit t_g a gun;dry 40 field-gun 2100,-900,180,900,100 Forts and guns at the strait :: 
 !. | . | !1000,-1300,200,1800,40 | !. | . | .
 unit b_f b ship 16 battleship -500,-3900,40,600,700 Battleships :: The Queen Elizabeth was the newest of them.
 !1650,-2500,35,350,1000 *0.8 @0-0.7 | -2300,-3400,30,900,500 | -2300,-1500 | -1900,900,60 | . | .

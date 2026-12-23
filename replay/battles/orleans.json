@@ -355,7 +355,7 @@
     [
      "07:48",
      456.0,
-     371.0,
+     571.0,
      0.0,
      440.0,
      160.0,
@@ -367,7 +367,7 @@
     [
      "09:00",
      456.0,
-     371.0,
+     571.0,
      0.0,
      440.0,
      160.0,
@@ -379,7 +379,7 @@
     [
      "09:08",
      456.0,
-     371.0,
+     571.0,
      0.0,
      440.0,
      160.0,
@@ -1731,17 +1731,27 @@
   },
   {
    "name": "The Augustins",
-   "kind": "camp",
+   "kind": "fort",
    "r": 456.0,
    "f": 927.0,
-   "note": "A ruined monastery, turned into a fort."
+   "note": "A ruined monastery, turned into a fort.",
+   "size": 260
   },
   {
    "name": "Saint-Loup",
-   "kind": "camp",
+   "kind": "fort",
    "r": -2488.0,
    "f": -680.0,
-   "note": "The English fort in the east."
+   "note": "The English fort in the east.",
+   "size": 240
+  },
+  {
+   "name": "The bridge",
+   "kind": "bridge",
+   "r": 409.0,
+   "f": 214.0,
+   "note": "A stone bridge with the fort of the Tourelles at its southern end.",
+   "length": 400
   }
  ],
  "alternatives": [],

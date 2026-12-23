@@ -35,11 +35,11 @@ unit c_mag a horse 1000 numidian 1250,-250,0,120,60 Mago's horsemen :: Hidden be
 . | . | . | !450,500,200,300,40 *0.9804 | !300,600,190 *0.9609 | .
 unit c_maf a foot 1000 spaniard 1180,-300,0,100,60 Mago's infantry :: Picked men, hidden before dawn.
 . | . | . | !250,480,190,300,30 *0.9804 | !200,550 *0.9511 | .
-unit r_leg b foot 16000 legionary,legionaryMail 100,2500,180,700,60 Roman legions :: In the middle, under Sempronius.
+unit r_leg b foot 16000 legionary,legionaryMail 100,2450,180,700,60 Roman legions :: In the middle, under Sempronius.
 0,1150,180,300,400 | 0,150,180,900,60 | 0,50 | !0,-280 *0.9497 | !0,-900 *0.8592 | -900,1700,150 @0-1 *0.8189
 unit r_all b foot 10000 legionary -500,2600,180,500,60 Italian allies, right :: On the northern side.
 -500,1200,180,250,400 | -720,150,180,550,60 | -720,50 | !-700,0 *0.8994 | !~-600,900 *0.5976 | ~-600,2000 *0.3964
-unit r_alr b foot 10000 legionary 700,2600,180,500,60 Italian allies, left :: On the southern side.
+unit r_alr b foot 10000 legionary 700,2450,180,500,60 Italian allies, left :: On the southern side.
 500,1200,180,250,400 | 720,150,180,550,60 | 720,50 | !700,0 *0.8793 | !~600,900 *0.497 | ~600,2000 *0.3159
 unit r_vel b light 6000 veles,velesPlain 0,2200,180,1400,60 Velites :: Light troops who had thrown most of their javelins on the way.
 !0,900 | !0,-60 *0.9497 | 0,350 *0.9195 | !0,450 *0.7988 | ~0,1000 *0.5976 | ~0,1900 *0.497
