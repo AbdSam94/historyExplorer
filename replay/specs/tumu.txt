@@ -38,7 +38,7 @@ unit d_2 b foot 28000 ming -2651,2085,90,900,320 Foot soldiers, west :: They saw
 -1379,1877 | -795,1668,270 | . *0.9909 | -848,556,200 | !-689,486 *0.5017 | ~1591,1112 *0.4383 @0-1 
 unit d_3 b foot 28000 ming -1485,3197,90,900,320 Foot soldiers, east :: Many of them got away to the mountains.
 53,2571 | 848,1807,90 | . *0.9909 | 689,486,170 | !689,486 *0.6376 | ~2227,1737 *0.547 @0-1 
-unit d_g b foot 16000 ming-gun -795,2988,90,900,120 Men with firearms :: Thousands of guns were found on the field later.
+unit d_g b foot 16000 ming-handgun -795,2988,90,900,120 Men with firearms :: Thousands of guns were found on the field later.
 636,2571 | 424,2085,0 | . *0.9909 | 424,1043,180 | !477,1043 *0.547 | ~1591,1877 *0.4745 @0-1 
 unit d_r b horse 10000 ming-rider -795,2015,90,900,200 Cavalry :: Hungry riders on thirsty horses.
 265,1668 | 318,1181,180 | . *0.9909 | 530,-417,180 | !477,-417 *0.5923 | ~2545,-278 *0.5289 @0-1 

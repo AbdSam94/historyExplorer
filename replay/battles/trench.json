@@ -2671,7 +2671,8 @@
    "f": 2150.0,
    "note": "Position approximate.",
    "open": true,
-   "size": 420
+   "size": 420,
+   "wrecked": "13:00"
   },
   {
    "name": "Camp of the Ghatafan",
@@ -2680,7 +2681,8 @@
    "f": 2350.0,
    "note": "Position approximate.",
    "open": true,
-   "size": 420
+   "size": 420,
+   "wrecked": "13:00"
   },
   {
    "name": "Medina",
@@ -2752,10 +2754,10 @@
   {
    "at": "13:00",
    "light": "night",
-   "weather": "storm",
+   "weather": "dust",
    "ground": "wet",
    "sure": "attested",
-   "note": "The attackers left in a cold, windy night."
+   "note": "The attackers left in a cold, windy night, with sand in the air."
   }
  ],
  "month": 3

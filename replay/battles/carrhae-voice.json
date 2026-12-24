@@ -33,5 +33,79 @@
   "Crassus has a son, Publius, a brave young officer. He charges out, with thirteen hundred horsemen, and infantry behind them. The Parthians turn and run. He chases them, further and further from the square. Then they stop running, and surround him. A while later the Parthians come back. They are carrying his head on a spear.",
   "All through the afternoon it goes on. The armoured lancers drive the Romans closer together, and the arrows fall on them. Only the night ends it, because the Parthians do not fight in the dark.",
   "In the night, Crassus slips away, and leaves four thousand wounded men behind. In the morning, they are killed. Some days later he goes to a meeting, to talk about a truce, and is cut down there. Twenty thousand Romans are dead. Ten thousand are prisoners. Seven of the golden eagles of the legions are lost."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.41
+   ],
+   [
+    20.01,
+    15.41
+   ],
+   [
+    36.22,
+    13.26
+   ],
+   [
+    50.28,
+    15.65
+   ],
+   [
+    66.73,
+    12.66
+   ],
+   [
+    80.19,
+    11.27
+   ]
+  ],
+  "lines": [
+   "عام ثلاثة وخمسين قبل الميلاد. كراسوس، أغنى رجل في روما، يريد نصرًا خاصًا به. يزحف باثنين وأربعين ألف رجل إلى السهل. وحين يبلغه الكشافة عن العدو يشكل مربعًا أجوف، اثنتا عشرة كتيبة في كل جانب.",
+   "يخفي سورينا أعداده الحقيقية. ثم تدوي الطبول ويلقي الفرسان أغطيتهم وتلمع الشمس على ألف فارس مدرع. المربع أعمق من أن يُقتحم، فيتراجعون ويدورون حوله.",
+   "يرمي تسعة آلاف رامٍ راكب المربع المتراص من كل جانب. يأمل الرومان أن تفرغ الجعاب قريبًا. ثم يرون جمالًا تحمل المزيد من السهام.",
+   "يهجم بوبليوس ابن القائد مع ألف وثلاثمئة فارس وخمسمئة رامٍ وثماني كتائب. يفر البارثيون ويستدرجونه بعيدًا ثم يستديرون ويحاصرونه. ويعود رأسه على رمح.",
+   "الآن يدفع الرماحة المدرعون الرومان بعضهم على بعض والسهام مستمرة. لا ينهي ذلك إلا الليل، لأن البارثيين لا يقاتلون في الظلام.",
+   "يتسلل كراسوس إلى حران ويترك أربعة آلاف جريح يُقتلون. وبعد أيام يُصرع في لقاء للتفاوض على هدنة. وتضيع سبعة نسور."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.25
+   ],
+   [
+    15.85,
+    13.83
+   ],
+   [
+    30.48,
+    10.96
+   ],
+   [
+    42.24,
+    12.21
+   ],
+   [
+    55.25,
+    9.33
+   ],
+   [
+    65.38,
+    11.27
+   ]
+  ],
+  "lines": [
+   "Milattan önce elli üç. Roma'nın en zengin adamı Crassus kendine ait bir zafer ister. Kırk iki bin askerle ovaya yürür. Gözcüler düşmanı haber verince her yanında on iki kohort olan içi boş bir kare kurar.",
+   "Surena gerçek sayısını gizler. Sonra davullar gürler, biniciler örtülerini atar ve güneş zırhlı bin atlının üstünde parlar. Kare hücum edilemeyecek kadar derindir; geri çekilip çevresinde dönerler.",
+   "Dokuz bin atlı okçu sıkışık kareye her yandan ok atar. Romalılar sadakların yakında boşalacağını umar. Sonra develerin yeni oklar getirdiğini görürler.",
+   "Komutanın oğlu Publius bin üç yüz atlı, beş yüz okçu ve sekiz kohortla hücum eder. Partlar kaçar, onu uzağa çeker, sonra dönüp kuşatır. Başı bir mızrağın ucunda geri gelir.",
+   "Şimdi zırhlı mızraklılar Romalıları bir araya sıkıştırır, oklar sürer. Bunu ancak gece bitirir, çünkü Partlar karanlıkta savaşmaz.",
+   "Crassus Carrhae'ye sıvışır ve dört bin yaralı bırakır; onlar öldürülür. Günler sonra ateşkes görüşmesinde kendisi de öldürülür. Yedi kartal sancak yitirilir."
+  ]
+ }
 }

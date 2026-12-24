@@ -33,5 +33,79 @@
   "Then the Danish line gives way, and the Saxons chase the fleeing men north, to their stronghold.",
   "Alfred takes the cattle outside the walls, and waits. After fourteen days, cold and hungry, the Danes give up.",
   "Guthrum is baptised, and Alfred stands as his godfather. The Danes settle in the east. And Alfred's family will go on to make one England."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.87
+   ],
+   [
+    18.47,
+    5.59
+   ],
+   [
+    24.86,
+    9.06
+   ],
+   [
+    34.72,
+    4.79
+   ],
+   [
+    40.31,
+    9.73
+   ],
+   [
+    50.85,
+    12.06
+   ]
+  ],
+  "lines": [
+   "عام ثمانمئة وثمانية وسبعين. في يناير طرد دنماركيو غوثروم ألفرد إلى المستنقعات. وفي مايو يستدعي رجال سومرست وويلتشير وهامبشير. يفرحون برؤيته حيًا ويسيرون معه يومين.",
+   "خرج غوثروم للقائه. يقاتل الطرفان راجلين بتروس متشابكة.",
+   "يكتب آسر، الذي عرف ألفرد، أن الملك قاتل بضراوة في جدار تروس كثيف وثابر على ذلك وقتًا طويلًا.",
+   "ينهار الصف الدنماركي ويطارد الساكسون الفارين شمالًا.",
+   "يأخذ ألفرد الماشية خارج الحصن وينتظر. بعد أربعة عشر يومًا من البرد والجوع يستسلم الدنماركيون.",
+   "يُعمَّد غوثروم ويكون ألفرد عرّابه. يستقر الدنماركيون في الشرق. ومن وسكس تمضي أسرة ألفرد لتصنع إنجلترا واحدة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.87
+   ],
+   [
+    16.47,
+    6.38
+   ],
+   [
+    23.65,
+    7.04
+   ],
+   [
+    31.48,
+    3.81
+   ],
+   [
+    36.09,
+    7.66
+   ],
+   [
+    44.55,
+    10.17
+   ]
+  ],
+  "lines": [
+   "Yıl sekiz yüz yetmiş sekiz. Ocakta Guthrum'un Danimarkalıları Alfred'i bataklıklara sürmüştür. Mayısta Somerset, Wiltshire ve Hampshire askerlerini çağırır. Onu sağ görünce sevinir, iki gün onunla yürürler.",
+   "Guthrum onu karşılamaya çıkmıştır. İki taraf da yaya, kalkanları birbirine kenetli dövüşür.",
+   "Alfred'i tanıyan Asser, kralın sık bir kalkan duvarında yaman dövüştüğünü ve uzun süre dayandığını yazar.",
+   "Danimarka hattı çöker, Saksonlar kaçanları kuzeye kovalar.",
+   "Alfred kalenin dışındaki sığırları alır ve bekler. On dört gün sonra üşümüş ve aç Danimarkalılar teslim olur.",
+   "Guthrum vaftiz edilir, vaftiz babası Alfred olur. Danimarkalılar doğuya yerleşir. Alfred'in ailesi Wessex'ten yola çıkıp tek bir İngiltere kurar."
+  ]
+ }
 }

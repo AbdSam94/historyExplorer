@@ -33,5 +33,79 @@
   "The Russian flagship burns, and cannot steer. Its admiral is badly wounded. By half past seven, three more battleships are gone, and the flagship is one of them.",
   "When it gets dark, small torpedo boats come in, from all sides, very close. They sink or cripple four more large ships.",
   "The next morning, the last five ships are surrounded, and surrender. Only three ships ever reach Vladivostok. In September, Russia makes peace. An Asian power has beaten a great European one."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.37
+   ],
+   [
+    21.97,
+    16.38
+   ],
+   [
+    39.15,
+    14.49
+   ],
+   [
+    54.43,
+    17.42
+   ],
+   [
+    72.65,
+    11.72
+   ],
+   [
+    85.16,
+    18.47
+   ]
+  ],
+  "lines": [
+   "أبحر أسطول البلطيق الروسي ثلاثة وثلاثين ألف كيلومتر في سبعة أشهر لإنقاذ بورت آرثر، وكانت قد سقطت. في السابع والعشرين من مايو ألف وتسعمئة وخمسة يحاول التسلل إلى فلاديفوستوك. وقد رأت سفينة يابانية أضواءه.",
+   "في الثالث عشر وخمس وخمسين دقيقة يرفع الأميرال توغو علمًا: مصير الإمبراطورية معلق بهذه المعركة. ثم تستدير سفنه واحدة بعد أخرى تحت النار لتبحر بمحاذاة الروس.",
+   "السفن اليابانية أسرع. تتقدم وتنعطف أمام الصف الروسي فتستطيع كل مدافعها الرمي على السفن الأولى. وتغرق البارجة أوسليابيا في نحو الثالثة وعشر دقائق.",
+   "تحترق سفينة القيادة سوفوروف ولا تستطيع التوجيه. يُصاب الأميرال روجيستفنسكي بجرح بليغ ويُنقل منها. وبحلول السابعة والنصف تكون ألكسندر الثالث وبورودينو وسوفوروف قد غرقت أيضًا.",
+   "حين يحل الظلام تقترب زوارق طوربيد صغيرة جدًا من كل جانب. فتغرق أو تعطب أربع سفن كبيرة أخرى وتخسر ثلاثة زوارق.",
+   "في الصباح التالي لم يبقَ للأميرال نيبوغاتوف إلا خمس سفن وهو محاصر، فيستسلم. لا تصل إلى فلاديفوستوك إلا ثلاث سفن. وفي سبتمبر تعقد روسيا الصلح. هزمت قوة آسيوية قوة أوروبية كبرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.5
+   ],
+   [
+    18.1,
+    12.17
+   ],
+   [
+    31.07,
+    12.2
+   ],
+   [
+    44.07,
+    11.43
+   ],
+   [
+    56.3,
+    8.82
+   ],
+   [
+    65.92,
+    14.37
+   ]
+  ],
+  "lines": [
+   "Rus Baltık Donanması Port Arthur'u kurtarmak için yedi ayda otuz üç bin kilometre yol almıştır, ama Port Arthur çoktan düşmüştür. Yirmi yedi Mayıs bin dokuz yüz beşte Vladivostok'a sıvışmaya çalışır. Bir Japon gemisi ışıklarını görmüştür.",
+   "On üç elli beşte Amiral Tōgō bir bayrak çeker: imparatorluğun kaderi bu savaşa bağlıdır. Sonra gemileri ateş altında birer birer dönüp Rusların yanında yol alır.",
+   "Japon gemileri daha hızlıdır. Öne geçip Rus hattının önünde kıvrılır, böylece bütün topları ilk gemilere ateş edebilir. Oslyabya zırhlısı üçü on geçe sularında batar.",
+   "Amiral gemisi Suvorov yanar ve dümen tutmaz. Amiral Rojestvenski ağır yaralanıp gemiden alınır. Yedi buçukta Üçüncü Aleksandr, Borodino ve Suvorov da batmıştır.",
+   "Karanlık çökünce küçük torpidobotlar her yandan iyice yaklaşır. Dört büyük gemiyi daha batırır ya da sakatlar, üç bot yitirirler.",
+   "Ertesi sabah Amiral Nebogatov'un beş gemisi kalmıştır ve kuşatılmıştır. Teslim olur. Vladivostok'a yalnız üç gemi ulaşır. Eylülde Rusya barış yapar. Bir Asya gücü büyük bir Avrupa gücünü yenmiştir."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "But Sundiata has learned his secret. The sacred animal of the king is the rooster. So he shoots an arrow, tipped with the spur of a cock. It wounds Sumanguru, and his power is gone.",
   "The king turns his horse, and flees, and his army breaks behind him. In the legend, he vanishes in the mountains, and is never seen again.",
   "Sundiata marches on, and destroys the city of Sosso. The empire that he founds is called Mali. It will rule most of West Africa, for the next two hundred years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.69
+   ],
+   [
+    19.29,
+    7.67
+   ],
+   [
+    27.77,
+    13.23
+   ],
+   [
+    41.8,
+    11.03
+   ],
+   [
+    53.63,
+    10.12
+   ],
+   [
+    64.55,
+    11.8
+   ]
+  ],
+  "lines": [
+   "نحو عام ألف ومئتين وخمسة وثلاثين. سقطت إمبراطورية غانا القديمة، ويحكم البلاد سومانغورو ملك السوسو. عاش سوندياتا، أمير الماندينكا، بعيدًا في المنفى. والآن يعود بجيش من ممالك صغيرة كثيرة.",
+   "يلتقيان قرب بلدة كيرينا عند نهر النيجر. لم يدوّن أحد كم رجلًا كان هناك.",
+   "تُروى القصة في ملحمة سوندياتا التي ما زالت تُنشد إلى اليوم. وفيها سومانغورو ساحر. لا تؤذيه الرماح والسهام، وتفشل الهجمات الأولى.",
+   "لكن سوندياتا عرف سره: حيوان الملك المقدس هو الديك. يرمي سهمًا في رأسه مخلب ديك. يجرح سومانغورو فتزول قوته.",
+   "يدير الملك حصانه ويهرب، وينهار جيشه خلفه. وفي الأسطورة يختفي في جبال كوليكورو ولا يُرى بعدها أبدًا.",
+   "يواصل سوندياتا الزحف ويدمر مدينة سوسو. والإمبراطورية التي يؤسسها، مالي، تحكم معظم غرب أفريقيا في المئتي سنة التالية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.54
+   ],
+   [
+    18.14,
+    6.95
+   ],
+   [
+    25.89,
+    10.43
+   ],
+   [
+    37.12,
+    12.06
+   ],
+   [
+    49.98,
+    8.36
+   ],
+   [
+    59.14,
+    8.87
+   ]
+  ],
+  "lines": [
+   "Yaklaşık olarak yıl bin iki yüz otuz beş. Eski Gana imparatorluğu yıkıldı, ülkeyi Sossoların kralı Sumanguru yönetiyor. Mandinkaların prensi Sundiata uzakta sürgünde yaşadı. Şimdi birçok küçük krallıktan bir orduyla dönüyor.",
+   "Nijer nehri kıyısında, Kirina kenti yakınında karşılaşıyorlar. Orada kaç kişi olduğunu kimse yazmadı.",
+   "Öykü, bugün de söylenen Sundiata Destanı'nda anlatılır. Destanda Sumanguru bir büyücüdür. Mızraklar ve oklar ona işlemez, ilk saldırılar boşa çıkar.",
+   "Ama Sundiata onun sırrını öğrenmiştir: kralın kutsal hayvanı horozdur. Ucunda horoz mahmuzu olan bir ok atar. Ok Sumanguru'yu yaralar ve gücü yok olur.",
+   "Kral atını çevirip kaçıyor, ordusu arkasında dağılıyor. Efsanede Koulikoro dağlarında kaybolur ve bir daha hiç görülmez.",
+   "Sundiata yürüyüp Sosso kentini yıkıyor. Kurduğu imparatorluk Mali, sonraki iki yüz yıl boyunca Batı Afrika'nın çoğunu yönetiyor."
+  ]
+ }
 }

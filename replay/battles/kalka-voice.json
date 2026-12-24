@@ -33,5 +33,79 @@
   "They flee, straight through the men of Chernigov, who are just coming over the river. Heavy Mongol lancers charge into the gap.",
   "The army of Rus runs for the river Dnieper. Mstislav the Bold gets away, and destroys the boats behind him, so that nobody can follow.",
   "The prince of Kiev has watched it all from a hill. He holds his camp for three days, and gives up, when his life is promised. The Mongols lay the princes under boards, and hold their feast on top. Then they vanish, for fourteen years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.59
+   ],
+   [
+    19.19,
+    12.61
+   ],
+   [
+    32.6,
+    8.86
+   ],
+   [
+    42.26,
+    10.35
+   ],
+   [
+    53.42,
+    11.7
+   ],
+   [
+    65.92,
+    16.6
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وثلاثة وعشرين. دار جيبي وسوبوتاي حول بحر قزوين بنحو عشرين ألف رجل. يقتل أمراء الروس مبعوثيهما ويزحفون ضدهما. يضحي المغول بمؤخرة ويبتعدون تسعة أيام داخل السهوب.",
+   "يتوقف المغول خلف نهر كالكا. يعبر مستيسلاف الجسور مع الكومان ودانيال الفوليني الشاب ولا يخبر أحدًا. وما زال الآخرون في الطريق.",
+   "يستدير المغول. يرمي رماة الخيل ويبتعدون ويعودون. يُجرح دانيال ويواصل القتال. ويكتفي الكومان.",
+   "يندفع الكومان مباشرة بين رجال تشيرنيغوف وهم يعبرون النهر للتو. ويهجم رماحة مغول ثقال في الثغرة.",
+   "يفر جيش الروس نحو الدنيبر. يُقتل مستيسلاف أمير تشيرنيغوف. وينجو مستيسلاف الجسور ويدمر القوارب خلفه كي لا يتبعه أحد.",
+   "شاهد مستيسلاف أمير كييف كل شيء من تل. يصمد في معسكره ثلاثة أيام ويستسلم حين يوعد بحياته. يضع المغول الأمراء تحت ألواح ويقيمون وليمتهم فوقها. ثم يختفون أربعة عشر عامًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.07
+   ],
+   [
+    16.67,
+    9.61
+   ],
+   [
+    27.08,
+    10.15
+   ],
+   [
+    38.03,
+    8.81
+   ],
+   [
+    47.64,
+    9.42
+   ],
+   [
+    57.86,
+    15.41
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yirmi üç. Cebe ve Subutay yirmi bin kadar askerle Hazar Denizi'ni dolanmıştır. Rus knezleri elçilerini öldürür ve üstlerine yürür. Moğollar bir artçıyı feda edip dokuz gün bozkırın içine at sürer.",
+   "Moğollar Kalka'nın ardında durur. Cesur Mstislav, Kumanlar ve genç Volhinyalı Daniil'le geçer ve kimseye haber vermez. Ötekiler hâlâ yoldadır.",
+   "Moğollar geri döner. Atlı okçular ok atar, uzaklaşır, yine gelir. Daniil yaralanır ve dövüşmeyi sürdürür. Kumanlar artık dayanamaz.",
+   "Kumanlar, tam nehri geçmekte olan Çernigov askerlerinin arasından dümdüz at sürer. Ağır Moğol mızraklıları boşluğa hücum eder.",
+   "Rus ordusu Dinyeper'e kaçar. Çernigovlu Mstislav ölür. Cesur Mstislav kurtulur ve kimse izleyemesin diye arkasındaki tekneleri yok eder.",
+   "Kievli Mstislav her şeyi bir tepeden izlemiştir. Kampını üç gün tutar ve canına söz verilince teslim olur. Moğollar knezleri tahtaların altına yatırıp üstünde şölen yapar. Sonra on dört yıl ortadan kaybolurlar."
+  ]
+ }
 }

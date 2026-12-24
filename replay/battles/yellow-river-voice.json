@@ -33,5 +33,79 @@
   "The two armies meet on the frozen plain. The arrows of the Mongols fall into the packed lines. Then the lancers charge, from the sides.",
   "The army of the Western Xia is destroyed. It was the last one. Lingwu falls, and the road to the capital lies open.",
   "Genghis Khan does not live to see the end. He dies in August, twelve twenty-seven, while his men besiege the capital. How he died is still disputed. They keep his death secret. A few days later, the city surrenders, and is wiped out."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.1
+   ],
+   [
+    17.7,
+    11.37
+   ],
+   [
+    29.87,
+    10.52
+   ],
+   [
+    41.19,
+    10.2
+   ],
+   [
+    52.19,
+    7.3
+   ],
+   [
+    60.29,
+    14.65
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وستة وعشرين. وعدت شيا الغربية جنكيز خان يومًا بالجنود. وحين طلبهم سخروا منه. والآن، بعد انتصاراته في الغرب، يعود بجيش كبير ويأخذ مدينة بعد مدينة.",
+   "يطوق المغول لينغوو، آخر مدينة قوية قبل العاصمة. يفرغ الإمبراطور بلاده من الجنود ويرسلهم جميعًا لإنقاذها.",
+   "النهر والقنوات متجمدة تمامًا. لا ينتظر جنكيز خان عند الأسوار. بل يدير جيشه ويسير للقاء العدو عند النهر.",
+   "يلتقي الجيشان في السهل المتجمد. تسقط سهام المغول في الصفوف المتراصة ثم يهجم الرماحة من الجانبين.",
+   "يُدمر جيش شيا الغربية. وكان الأخير. تسقط لينغوو ويُفتح الطريق إلى العاصمة.",
+   "لا يعيش جنكيز خان ليرى النهاية. يموت في أغسطس ألف ومئتين وسبعة وعشرين ورجاله يحاصرون العاصمة. ويكتمون موته. وبعد أيام قليلة تستسلم المدينة وتُباد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.87
+   ],
+   [
+    15.47,
+    9.01
+   ],
+   [
+    25.27,
+    8.6
+   ],
+   [
+    34.68,
+    7.78
+   ],
+   [
+    43.25,
+    5.72
+   ],
+   [
+    49.77,
+    12.15
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yirmi altı. Batı Xia bir zamanlar Cengiz Han'a asker sözü vermişti. İstediğinde ona güldüler. Şimdi, batıdaki zaferlerinden sonra, büyük bir orduyla döner ve kent üstüne kent alır.",
+   "Moğollar başkentten önceki son güçlü kent Lingwu'yu kuşatır. İmparator ülkesindeki bütün askerleri toplayıp onu kurtarmaya yollar.",
+   "Nehir ve kanallar sert donmuştur. Cengiz Han surlarda beklemez. Ordusunu çevirir ve düşmanı nehirde karşılamaya gider.",
+   "İki ordu donmuş ovada karşılaşır. Moğol okları sıkışık saflara düşer, sonra mızraklılar yanlardan hücum eder.",
+   "Batı Xia ordusu yok edilir. Sonuncusuydu. Lingwu düşer, başkente giden yol açıktır.",
+   "Cengiz Han sonu göremez. Ağustos bin iki yüz yirmi yedide askerleri başkenti kuşatırken ölür. Ölümünü gizli tutarlar. Birkaç gün sonra kent teslim olur ve yok edilir."
+  ]
+ }
 }

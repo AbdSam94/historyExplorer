@@ -33,5 +33,79 @@
   "The Scots stop a charge of the knights, and push on. One group takes the end of the bridge. Now nobody can come over to help, and nobody can go back. On three sides lies the river.",
   "Most of the men on the north bank are killed, and Cressingham is one of them. A few swim to safety. One knight cuts his way back, over the bridge.",
   "The English commander still has most of his army, but no courage. He has the bridge destroyed, and flees. Moray is badly wounded, and dies within weeks. Wallace becomes Guardian of Scotland."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.63
+   ],
+   [
+    23.23,
+    17.53
+   ],
+   [
+    41.56,
+    16.18
+   ],
+   [
+    58.54,
+    14.12
+   ],
+   [
+    73.45,
+    14.1
+   ],
+   [
+    88.36,
+    19.24
+   ]
+  ],
+  "lines": [
+   "في الحادي عشر من سبتمبر ألف ومئتين وسبعة وتسعين يقف جيش إنجليزي من نحو تسعة آلاف جنوب نهر فورث. يعرض راهبان السلام على الاسكتلنديين. فيجيب ويليام والاس: لم نأت لنصنع السلام بل لنقاتل دفاعًا عن أنفسنا ولنحرر مملكتنا.",
+   "الجسر ضيق حتى لا يتسع إلا لفارسين جنبًا إلى جنب. يعرف فارس اسكتلندي في الجانب الإنجليزي مخاضًا أعلى النهر يعبره ستون معًا. لكن أمين الخزانة كريسنغهام يرفض ويتقدم الجميع على الجسر.",
+   "يراقب والاس وموراي من الأرض المرتفعة. ينتظران حتى يعبر من العدد ما يظنان أنهما يقدران على هزمه. وربما كان ذلك ألفي رجل. ثم يرسلان حملة الرماح إلى الأسفل.",
+   "يوقف الاسكتلنديون هجمة للفرسان ويواصلون الدفع. تأخذ مجموعة طرف الجسر. فلا يستطيع أحد أن يعبر للنجدة ولا أن يرجع. والنهر من ثلاث جهات.",
+   "يُقتل معظم من على الضفة الشمالية. ويموت كريسنغهام. ربما سبح بضع مئات إلى الأمان. ويشق الفارس مارمادوك ثوينغ طريقه عائدًا فوق الجسر.",
+   "ما زال لدى إيرل سَري معظم جيشه لكنه بلا شجاعة. يأمر بتدمير الجسر ويفر إلى بيرويك. ويهاجم سادة اسكتلنديون كانوا في خدمته عرباته. يُصاب موراي بجرح بليغ ويموت بحلول نوفمبر. ويصبح والاس حارس اسكتلندا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.62
+   ],
+   [
+    22.22,
+    15.37
+   ],
+   [
+    38.39,
+    11.69
+   ],
+   [
+    50.89,
+    11.42
+   ],
+   [
+    63.1,
+    12.42
+   ],
+   [
+    76.32,
+    16.86
+   ]
+  ],
+  "lines": [
+   "On bir Eylül bin iki yüz doksan yedide yaklaşık dokuz bin kişilik bir İngiliz ordusu Forth nehrinin güneyinde duruyor. İki keşiş İskoçlara barış öneriyor. William Wallace yanıtlıyor: Buraya barış yapmaya değil, kendimizi savunmak ve krallığımızı kurtarmak için savaşmaya geldik.",
+   "Köprü o kadar dar ki yan yana yalnız iki atlı sığıyor. İngiliz tarafındaki bir İskoç şövalyesi yukarıda altmış kişinin birden geçebileceği bir geçit biliyor. Hazinedar Cressingham hayır diyor ve köprüden en önde geçiyor.",
+   "Wallace ile Moray yüksekten izliyor. Yenebileceklerini düşündükleri kadar adam geçene dek bekliyorlar. Bu belki iki bin kişi. Sonra mızrakçıları aşağı yolluyorlar.",
+   "İskoçlar şövalyelerin bir hücumunu durdurup ilerliyor. Bir grup köprünün ucunu alıyor. Kimse yardıma geçemiyor, kimse geri dönemiyor. Nehir üç yanı çeviriyor.",
+   "Kuzey kıyısındakilerin çoğu öldürülüyor. Cressingham ölüyor. Birkaç yüz kişi yüzerek kurtulmuş olabilir. Şövalye Marmaduke Thweng kılıcıyla yol açıp köprüden geri dönüyor.",
+   "Surrey Kontu'nun ordusunun çoğu hâlâ duruyor ama cesareti yok. Köprüyü yıktırıp Berwick'e kaçıyor. Ona hizmet etmiş İskoç beyleri arabalarına saldırıyor. Moray ağır yaralı ve kasıma kadar ölüyor. Wallace İskoçya'nın Muhafızı oluyor."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "An hour later, British and Canadian soldiers land, further east. Special tanks clear mines, and climb walls. At Omaha, small groups find ways up, between the strong points. By noon, the ridge is theirs.",
   "Only one German tank division is near. In the afternoon, it attacks. A few men reach the sea, and go back again. Hitler had slept late, it is said, and nobody had dared to wake him.",
   "By night, about a hundred and fifty-six thousand men are ashore. More than four thousand four hundred have died. It will take eleven weeks to reach Paris. But the door is open."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.59
+   ],
+   [
+    23.19,
+    17.8
+   ],
+   [
+    41.79,
+    18.6
+   ],
+   [
+    61.2,
+    17.71
+   ],
+   [
+    79.71,
+    19.09
+   ],
+   [
+    99.6,
+    16.18
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وأربعة وأربعين. بعد منتصف الليل بقليل تهبط طائرات شراعية بجانب جسر قرب كان، ويأخذه البريطانيون في عشر دقائق. يقفز نحو ثلاثة عشر ألف مظلي أمريكي في الغرب. وتبعثرهم الريح والغيوم في نصف المنطقة.",
+   "عند الفجر يرى الجنود الألمان سفنًا على مد البصر، نحو سبعة آلاف سفينة. تفتح مدافع السفن الحربية النار. وتمر القاذفات في صفوف لا تنتهي، لكن قنابلها عند أوماها تسقط بعيدًا في الداخل.",
+   "في السادسة والنصف ينزل الأمريكيون. عند يوتا يحملهم التيار إلى المكان الخطأ وكان ذلك من حسن الحظ. وعند أوماها تغرق كل الدبابات تقريبًا وتطلق الرشاشات من الجروف. وتُباد سرايا كاملة في دقائق.",
+   "بعد ساعة ينزل جنود بريطانيون وكنديون إلى الشرق. تزيل دبابات خاصة الألغام وتتسلق الجدران. وعند أوماها تجد مجموعات صغيرة طرقًا للصعود بين النقاط الحصينة، وعند الظهر تصبح الحافة لهم.",
+   "لا يوجد قريبًا إلا فرقة دبابات ألمانية واحدة. في نحو الرابعة تهاجم بين جونو وسورد. يصل بضعة رجال إلى البحر ثم يعودون. كان هتلر قد نام حتى وقت متأخر ولم يجرؤ أحد على إرسال الدبابات الأخرى دونه.",
+   "مع الليل يكون نحو مئة وستة وخمسين ألف رجل على البر. مات منهم أكثر من أربعة آلاف وأربعمئة. وما زالت كان في يد الألمان، وسيستغرق الوصول إلى باريس أحد عشر أسبوعًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.61
+   ],
+   [
+    19.21,
+    14.3
+   ],
+   [
+    34.31,
+    15.01
+   ],
+   [
+    50.12,
+    15.46
+   ],
+   [
+    66.38,
+    16.28
+   ],
+   [
+    83.46,
+    11.47
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk dört. Gece yarısından az sonra planörler Caen yakınındaki bir köprünün yanına iner ve İngilizler onu on dakikada alır. Batıda on üç bin kadar Amerikan paraşütçüsü atlar. Rüzgâr ve bulutlar onları yörenin yarısına dağıtır.",
+   "Şafakta Alman askerleri göz alabildiğine gemi görür, yedi bine yakın. Savaş gemilerinin topları ateş açar. Bombardıman uçakları bitmeyen sıralarla geçer, ama Omaha'da bombaları fazla içeriye düşer.",
+   "Altı buçukta Amerikalılar karaya çıkar. Utah'ta akıntı onları yanlış yere götürür ve bu şans olur. Omaha'da neredeyse bütün tanklar batar, yarlardan makineli tüfekler ateş eder. Bütün bölükler dakikalar içinde yok olur.",
+   "Bir saat sonra İngiliz ve Kanadalı askerler daha doğuda karaya çıkar. Özel tanklar mayın temizler ve duvarlara tırmanır. Omaha'da küçük gruplar güçlü noktaların arasından yukarı yol bulur, öğlene sırt onlarındır.",
+   "Yakında yalnız bir Alman tank tümeni vardır. Dört sularında Juno ile Sword arasında saldırır. Birkaç asker denize ulaşır, sonra geri döner. Hitler geç saate dek uyumuş, kimse öteki tankları onsuz yollamaya cesaret edememiştir.",
+   "Geceye yaklaşık yüz elli altı bin asker karadadır. Dört bin dört yüzden fazlası ölmüştür. Caen hâlâ Almanların elindedir ve Paris'e ulaşmak on bir hafta sürecektir."
+  ]
+ }
 }

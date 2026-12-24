@@ -33,5 +33,79 @@
   "The falling water carries them back, on to the points. They stick fast. They break, and they roll over.",
   "About half of the Chinese soldiers die, most of them in the water. The prince is among the dead.",
   "The emperor of Southern Han turns back, with his other troops. The next year, Ngô Quyền becomes king. About a thousand years of Chinese rule are over."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.51
+   ],
+   [
+    19.11,
+    13.25
+   ],
+   [
+    33.15,
+    9.45
+   ],
+   [
+    43.4,
+    7.33
+   ],
+   [
+    51.53,
+    8.0
+   ],
+   [
+    60.33,
+    13.23
+   ]
+  ],
+  "lines": [
+   "عام تسعمئة وثمانية وثلاثين. ترسل هان الجنوبية أسطولًا بقيادة الأمير ليو هونغتساو للاستيلاء على شمال فيتنام. يغرس نغو كوين جذوعًا مدببة مصفحة بالحديد في قاع النهر، لا يراها أحد عند المد.",
+   "مع ارتفاع المد تجدف قوارب فيتنامية صغيرة نحو السفن الكبيرة، تبدأ قتالًا ثم تفر أعلى النهر. يطاردها الأمير مباشرة فوق الأوتاد المخفية.",
+   "ينقلب المد. الآن يخرج أسطول نغو كوين كله ويهاجم. تحاول السفن الثقيلة العودة إلى البحر.",
+   "يحمل الماء المنحسر السفن إلى رؤوس الأوتاد. فتعلق وتتحطم وتنقلب.",
+   "يموت نحو نصف جنود هان، معظمهم في الماء. والأمير ليو هونغتساو بين القتلى.",
+   "يعود إمبراطور هان الجنوبية بقواته الأخرى. وفي عام تسعمئة وتسعة وثلاثين يصبح نغو كوين ملكًا، فينتهي نحو ألف عام من الحكم الصيني."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.96
+   ],
+   [
+    15.56,
+    10.5
+   ],
+   [
+    26.86,
+    6.51
+   ],
+   [
+    34.16,
+    4.92
+   ],
+   [
+    39.88,
+    6.47
+   ],
+   [
+    47.15,
+    9.17
+   ]
+  ],
+  "lines": [
+   "Yıl dokuz yüz otuz sekiz. Güney Han, Prens Liu Hongcao'nun komutasında kuzey Vietnam'ı almak için donanma yollar. Ngô Quyền nehir yatağına demir uçlu sivri kütükler çaktırır. Sular yüksekken kimse göremez.",
+   "Su yükselirken küçük Vietnam tekneleri büyük gemilere yanaşır, dövüş başlatır ve yukarı kaçar. Prens tam gizli kazıkların üstünden peşlerine düşer.",
+   "Gelgit döner. Şimdi Ngô Quyền'in bütün filosu çıkıp saldırır. Ağır gemiler denize dönmeye çalışır.",
+   "Çekilen su gemileri kazık uçlarına taşır. Takılır, kırılır ve devrilirler.",
+   "Han askerlerinin yaklaşık yarısı, çoğu suda, ölür. Prens Liu Hongcao da ölüler arasındadır.",
+   "Güney Han imparatoru öteki birlikleriyle geri döner. Dokuz yüz otuz dokuzda Ngô Quyền kral olur. Yaklaşık bin yıllık Çin yönetimi biter."
+  ]
+ }
 }

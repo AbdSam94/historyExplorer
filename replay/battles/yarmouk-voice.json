@@ -33,5 +33,79 @@
   "The fourth day. Arrows fall so thickly that the Muslims will remember it as the Day of Lost Eyes. Four hundred men swear to stand to the death, and nearly all of them do.",
   "The fifth day. The Roman commander asks for a truce. Khalid says no. He gathers eight thousand horsemen in one mass. In the night, five hundred riders seize the bridge behind the Romans.",
   "The sixth day. Khalid's horsemen sweep around the northern end of the line, and drive the Roman cavalry from the field. Now the infantry is alone. It is hit from the side, and pushed to the west, step by step, towards the ravines. There is no bridge, and no way out. Men fall into the gorge. For the empire, Syria is lost for good."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.23
+   ],
+   [
+    18.83,
+    11.56
+   ],
+   [
+    31.19,
+    7.34
+   ],
+   [
+    39.33,
+    13.33
+   ],
+   [
+    53.46,
+    13.32
+   ],
+   [
+    67.58,
+    14.46
+   ]
+  ],
+  "lines": [
+   "عام ستمئة وستة وثلاثين. أرسل الإمبراطور هرقل جيشًا كبيرًا لاستعادة الشام. يواجهه خالد بن الوليد على جبهة طولها نحو اثني عشر كيلومترًا. يتبارز الأبطال ويُوقف أول هجوم للروم.",
+   "قبل الفجر يدفع الروم طرفي صف المسلمين إلى الخيام. ينقل خالد احتياط فرسانه من طرف إلى آخر فينقذ كليهما.",
+   "يلقي الروم بثقلهم على يمين المسلمين. يتراجع ثم يعود، ويصمد عند الغسق.",
+   "تنهمر السهام بكثافة على اليسار حتى سماه المسلمون يوم التعوير. يقسم عكرمة وأربعمئة رجل على الثبات حتى الموت، ويسقط معظمهم.",
+   "يطلب باهان قائد الروم هدنة بضعة أيام فيرفض خالد. يجمع ثمانية آلاف فارس في كتلة واحدة، وفي الليل يستولي خمسمئة فارس على الجسر خلف الروم.",
+   "يلتف فرسان خالد حول الطرف الشمالي ويطردون فرسان الروم. يُضرب المشاة من الجانب ويُدفعون غربًا حتى يسقط الرجال في الوديان. ضاعت الشام من الروم إلى الأبد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.08
+   ],
+   [
+    17.68,
+    9.91
+   ],
+   [
+    28.38,
+    7.65
+   ],
+   [
+    36.83,
+    10.77
+   ],
+   [
+    48.41,
+    11.54
+   ],
+   [
+    60.75,
+    12.18
+   ]
+  ],
+  "lines": [
+   "Yıl altı yüz otuz altı. İmparator Herakleios Suriye'yi geri almak için büyük bir ordu yollamıştır. Hâlid bin Velîd onu yaklaşık on iki kilometrelik bir cephede karşılar. Yiğitler teke tek dövüşür, ilk Roma saldırısı durdurulur.",
+   "Şafaktan önce Romalılar Müslüman hattının iki ucunu çadırlara kadar iter. Hâlid yedek süvarisini bir uçtan ötekine geçirip ikisini de kurtarır.",
+   "Romalılar bütün ağırlıklarını Müslümanların sağına verir. Sağ kanat geriler, döner ve akşama doğru tutunur.",
+   "Solda oklar öyle yoğun yağar ki Müslümanlar o güne Yitirilen Gözler Günü der. İkrime ve dört yüz adam ölene dek durmaya ant içer, neredeyse hepsi düşer.",
+   "Roma komutanı Vahan birkaç günlük ateşkes ister. Hâlid reddeder. Sekiz bin atlıyı tek kütlede toplar, gece beş yüz atlı Romalıların arkasındaki köprüyü ele geçirir.",
+   "Hâlid'in atlıları kuzey ucundan dolanıp Roma süvarisini sürer. Piyade yandan vurulup batıya itilir, askerler uçurumlara düşer. Suriye Roma için temelli yitirilmiştir."
+  ]
+ }
 }

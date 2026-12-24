@@ -33,5 +33,79 @@
   "Every attack stops at the fence, and falls back, under fire. One of the most famous of the Takeda generals is shot. Men on foot, and men on horseback, fight side by side. There is no great cavalry charge, as in the films.",
   "Around midday, the Takeda army begins to break. Nobunaga lets his men out, from behind the fences. Most of the Takeda generals die now, on the retreat, and not in front of the guns.",
   "The chronicle counts ten thousand dead on the Takeda side. That number is disputed. Katsuyori escapes, and holds out for seven more years. But Nobunaga is now the strongest man in Japan."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.26
+   ],
+   [
+    22.86,
+    15.45
+   ],
+   [
+    39.11,
+    16.1
+   ],
+   [
+    56.01,
+    18.74
+   ],
+   [
+    75.55,
+    13.64
+   ],
+   [
+    89.98,
+    16.46
+   ]
+  ],
+  "lines": [
+   "يحاصر تاكيدا كاتسويوري قلعة ناغاشينو مع خمسة عشر ألف رجل. في يونيو ألف وخمسمئة وخمسة وسبعين يأتي أودا نوبوناغا وتوكوغاوا إياسو للنجدة مع ثمانية وثلاثين ألفًا. يتوقفان خلف جدول صغير ويبنيان أسيجة خشبية ويخفيان عددهما.",
+   "في الليل يقود ساكاي تاداتسوغو أربعة آلاف رجل ملتفًا عبر التلال. وعند الفجر يقتحمون حصن تاكيدا خلف القلعة وينضمون إلى الحامية. وصار لكاتسويوري أعداء في ظهره.",
+   "لم يبق لكاتسويوري إلا التقدم. يهاجم قادته واحدًا بعد الآخر عبر الجدول وحتى الأسيجة. وقد وضع نوبوناغا نحو ألف رامي بنادق بإمرة خمسة ضباط في الصف الأمامي.",
+   "يتوقف كل هجوم عند السياج ويرتد تحت النار. يُصاب ياماغاتا ماساكاغه، أحد أشهر قادة تاكيدا، برصاصة ويموت. يقاتل المشاة والفرسان جنبًا إلى جنب في الجانبين. وليس هناك هجوم فرسان كبير كما في الأفلام.",
+   "قرابة الظهر يبدأ جيش تاكيدا بالانكسار. يُخرج نوبوناغا رجاله من خلف الأسيجة. يموت معظم قادة تاكيدا الآن، في التراجع، لا أمام البنادق.",
+   "تحسب المدونة عشرة آلاف قتيل في جانب تاكيدا، بينهم بابا ونايتو وهارا. ينجو كاتسويوري إلى موطنه في كاي. ويصمد سبع سنوات أخرى، لكن نوبوناغا هو الآن أقوى رجل في اليابان."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.53
+   ],
+   [
+    19.13,
+    12.95
+   ],
+   [
+    32.88,
+    12.59
+   ],
+   [
+    46.26,
+    15.64
+   ],
+   [
+    62.7,
+    12.37
+   ],
+   [
+    75.87,
+    13.16
+   ]
+  ],
+  "lines": [
+   "Takeda Katsuyori on beş bin adamla Nagashino Kalesi'ni kuşattı. Haziran bin beş yüz yetmiş beşte Oda Nobunaga ile Tokugawa Ieyasu otuz sekiz bin kişiyle yardıma geliyor. Küçük bir derenin ardında durup ahşap çitler kuruyor ve sayılarını gizliyorlar.",
+   "Gece Sakai Tadatsugu dört bin adamı tepelerden dolandırıyor. Şafakta kalenin ardındaki Takeda tabyasını basıp garnizona katılıyorlar. Katsuyori'nin artık arkasında da düşman var.",
+   "Katsuyori yalnız ileri gidebilir. Generalleri birbiri ardına dereyi geçip çitlere kadar saldırıyor. Nobunaga ön hatta beş subayın komutasında yaklaşık bin tüfekçi yerleştirdi.",
+   "Her saldırı çitte durup ateş altında geri çekiliyor. En ünlü Takeda generallerinden Yamagata Masakage vuruluyor. İki tarafta da yayalar ve atlılar yan yana dövüşüyor. Filmlerdeki gibi büyük bir süvari hücumu yok.",
+   "Öğleye doğru Takeda ordusu kırılmaya başlıyor. Nobunaga adamlarını çitlerin ardından çıkarıyor. Takeda generallerinin çoğu tüfeklerin önünde değil, şimdi, çekilirken ölüyor.",
+   "Kronik Takeda tarafında aralarında Baba, Naitō ve Hara'nın olduğu on bin ölü sayar. Katsuyori yurdu Kai'ye kaçıyor. Yedi yıl daha dayanıyor ama Nobunaga artık Japonya'nın en güçlü adamı."
+  ]
+ }
 }

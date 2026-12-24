@@ -33,5 +33,79 @@
   "In the south, a few hundred men from Georgia have held a narrow bridge, all morning, against a whole corps. At one o'clock, they run out of bullets, and the bridge is taken.",
   "Now eight thousand Union soldiers climb to the edge of the town. Lee is about to be cut off. Then a fresh division comes up, after a march of twenty-seven kilometres, and drives them back.",
   "Nearly twenty-three thousand men are dead, wounded, or missing. It is the bloodiest day in American history. The next night, Lee goes home. And Lincoln announces freedom, for the slaves of the rebel states."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.61
+   ],
+   [
+    17.21,
+    16.45
+   ],
+   [
+    34.47,
+    14.83
+   ],
+   [
+    50.1,
+    12.13
+   ],
+   [
+    63.03,
+    13.47
+   ],
+   [
+    77.3,
+    14.47
+   ]
+  ],
+  "lines": [
+   "في السابع عشر من سبتمبر ألف وثمانمئة واثنين وستين نقل روبرت لي الحرب إلى الشمال. عند أول ضوء يهاجم فيلق هوكر عبر حقل ذرة عالية. ويُحصد الطرفان صفوفًا.",
+   "يرد رجال تكساس بقيادة هود هوكر ويفقدون أكثر من نصفهم. يتقدم فيلق مانسفيلد ويُقتل مانسفيلد. وفي الغابة الغربية يسقط ألفان ومئتان من رجال سيدجويك في أقل من نصف ساعة.",
+   "في الوسط يمسك كونفدراليون بقيادة د. هـ. هيل بطريق غائر. لأكثر من ثلاث ساعات تأتي موجة بعد موجة. ثم يؤخذ الدرب من الجانب ويرقد القتلى فيه أكوامًا.",
+   "في الجنوب صمد بضع مئات من جورجيا عند جسر ضيق طوال الصباح أمام فيلق كامل. وفي الواحدة ينفد رصاصهم ويؤخذ الجسر.",
+   "يصعد رجال بيرنسايد الثمانية آلاف إلى حافة شاربسبرغ. يوشك لي أن يُعزل. ثم تصل فرقة أ. ب. هيل بعد مسير سبعة وعشرين كيلومترًا وتردهم.",
+   "نحو ثلاثة وعشرين ألف رجل بين قتيل وجريح ومفقود. لم يستعمل ماكليلان احتياطه أبدًا. يعود لي في الليلة التالية، ويعلن لينكولن الحرية لعبيد الولايات المتمردة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.92
+   ],
+   [
+    14.52,
+    14.93
+   ],
+   [
+    30.25,
+    12.13
+   ],
+   [
+    43.18,
+    9.64
+   ],
+   [
+    53.62,
+    13.59
+   ],
+   [
+    68.01,
+    13.07
+   ]
+  ],
+  "lines": [
+   "On yedi Eylül bin sekiz yüz altmış ikide Robert E. Lee savaşı Kuzey'e taşımıştır. İlk ışıkla Hooker'ın kolordusu yüksek mısır tarlasından saldırır. İki taraf da sıra sıra biçilir.",
+   "Hood'un Teksaslıları Hooker'ı geri atar ve askerlerinin yarısından çoğunu yitirir. Mansfield'ın kolordusu gelir. Mansfield ölür. Batı Ormanı'nda Sedgwick'in iki bin iki yüz askeri yarım saatten kısa sürede düşer.",
+   "Ortada D. H. Hill'in Konfederasyon askerleri çukur bir yolu tutar. Üç saatten fazla dalga dalga saldırı gelir. Sonra yol yandan alınır, ölüler içinde yığın yığın yatar.",
+   "Güneyde birkaç yüz Georgialı dar bir köprüyü bütün sabah koca bir kolorduya karşı tutmuştur. Saat birde kurşunları biter ve köprü alınır.",
+   "Burnside'ın sekiz bin askeri Sharpsburg'un kıyısına tırmanır. Lee'nin yolu kesilmek üzeredir. O sırada A. P. Hill'in tümeni yirmi yedi kilometrelik yürüyüşten sonra yetişip onları geri sürer.",
+   "Yirmi üç bine yakın kişi ölü, yaralı ya da kayıptır. McClellan yedeklerini hiç kullanmamıştır. Lee ertesi gece yurduna döner, Lincoln asi eyaletlerin kölelerine özgürlük ilan eder."
+  ]
+ }
 }

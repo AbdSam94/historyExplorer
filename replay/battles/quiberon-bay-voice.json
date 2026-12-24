@@ -33,5 +33,79 @@
   "At five, in the dark, Hawke signals to anchor. All night, ships in trouble fire their guns, and nobody can tell whose they are.",
   "In the morning, the French flagship wakes up among the British. It runs ashore, where it is burnt. Two British ships are wrecked on the same rocks.",
   "Some French ships throw their guns overboard, to escape up a small river. The invasion is off. For the rest of the war, Britain rules the sea."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.86
+   ],
+   [
+    20.46,
+    12.72
+   ],
+   [
+    33.98,
+    14.12
+   ],
+   [
+    48.9,
+    8.81
+   ],
+   [
+    58.51,
+    11.84
+   ],
+   [
+    71.15,
+    11.55
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وتسعة وخمسين. تخطط فرنسا لإنزال جيش في بريطانيا. تسلل أسطولها المؤلف من إحدى وعشرين سفينة من بريست ليحمل الجنود. يجده الأميرال هوك في عاصفة متصاعدة ويعطي إشارة المطاردة العامة.",
+   "يندفع الأميرال كونفلان إلى الخليج. إنه واثق أن أحدًا لن يتبعه بين الصخور بلا مرشدين. ليس لدى هوك مرشدون، فيتبع الفرنسيين.",
+   "الخليج فوضى من ريح وأمواج ومدافع. تفتح السفينتان تيزي وسوبيرب كوى مدافعهما السفلى فيدخلهما الماء وتغرقان بالجميع تقريبًا. وتستسلم فورميدابل.",
+   "في الخامسة يعطي هوك إشارة الرسو. طوال الليل تطلق سفن في محنة مدافعها ولا يعرف أحد لمن هي.",
+   "تستيقظ سفينة القيادة الفرنسية بين البريطانيين فتجنح إلى الشاطئ حيث تُحرق. وتتحطم سفينتان بريطانيتان على الصخور نفسها.",
+   "تلقي بعض السفن الفرنسية مدافعها في البحر لتفر في نهر صغير. أُلغي الغزو، وتسود بريطانيا البحر حتى نهاية الحرب."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.47
+   ],
+   [
+    17.07,
+    10.9
+   ],
+   [
+    28.76,
+    11.26
+   ],
+   [
+    40.82,
+    8.56
+   ],
+   [
+    50.18,
+    10.34
+   ],
+   [
+    61.32,
+    11.04
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz elli dokuz. Fransa İngiltere'ye ordu çıkarmayı tasarlar. Yirmi bir gemilik donanması askerleri almak için Brest'ten sıvışmıştır. Amiral Hawke onu yükselen fırtınada bulur ve genel kovalama işareti verir.",
+   "Amiral Conflans koya kaçar. Kılavuzsuz kimsenin onu kayaların arasında izlemeyeceğinden emindir. Hawke'ın kılavuzu yoktur, o da Fransızları izler.",
+   "Koy rüzgâr, dalga ve toplardan bir kargaşadır. Thésée ve Superbe alt top kapaklarını açar, su alır ve neredeyse herkesle batar. Formidable teslim olur.",
+   "Saat beşte Hawke demir atma işareti verir. Bütün gece zor durumdaki gemiler top atar, kimin olduklarını kimse anlayamaz.",
+   "Fransız amiral gemisi İngilizlerin arasında uyanır ve karaya oturur, orada yakılır. Aynı kayalarda iki İngiliz gemisi parçalanır.",
+   "Kimi Fransız gemileri küçük bir nehirden kaçabilmek için toplarını denize atar. İstila iptal olur, savaşın geri kalanında denizlere İngiltere hâkimdir."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "British and Irish volunteers charge three guns on the hill, and lancers from the plains ride into the line. The royalists start to give up.",
   "Riders have found a ford, and appear behind the enemy. Santander's men storm the bridge, with the bayonet.",
   "By half past four, it is over. A boy soldier catches the Spanish commander, hiding among the rocks. He offers the boy gold, people say, and the boy refuses. Three days later, Bolívar rides into Bogotá."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.81
+   ],
+   [
+    19.41,
+    17.56
+   ],
+   [
+    37.77,
+    11.03
+   ],
+   [
+    49.6,
+    12.09
+   ],
+   [
+    62.49,
+    7.67
+   ],
+   [
+    70.96,
+    14.94
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وتسعة عشر. في موسم الأمطار قاد سيمون بوليفار جيشه فوق جبال الأنديز المتجمدة. الآن يسرع جيش إسباني بقيادة باريرو إلى بوغوتا للدفاع عنها. وعلى كليهما عبور هذا الجسر.",
+   "في الثانية من السابع من أغسطس ألف وثمانمئة وتسعة عشر تستريح طليعة الملكيين عند البيت ذي القرميد. يباغتها رجال سانتاندير ويدفعونها عبر الجسر. والقوة الرئيسية ما زالت على بعد نصف ميل.",
+   "هناك الآن قتالان. يحاول سانتاندير عبور الجسر تحت النار. ويهاجم أنثواتيغي قوة باريرو الرئيسية على تل منخفض.",
+   "يهجم متطوعون بريطانيون وأيرلنديون على ثلاثة مدافع فوق التل، ويندفع رماحة السهول في الصف. ويبدأ رجال باريرو بالاستسلام.",
+   "وجد فرسان مخاضة وظهروا خلف الطليعة. ويقتحم رجال سانتاندير الجسر بالحراب.",
+   "في الرابعة والنصف ينتهي الأمر. يمسك جندي صبي، بيدرو باسكاسيو مارتينيث، بباريرو مختبئًا بين الصخور ويرفض ذهبه. وبعد ثلاثة أيام يدخل بوليفار بوغوتا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.24
+   ],
+   [
+    16.84,
+    14.33
+   ],
+   [
+    31.96,
+    10.24
+   ],
+   [
+    43.01,
+    10.65
+   ],
+   [
+    54.46,
+    6.96
+   ],
+   [
+    62.22,
+    12.16
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz on dokuz. Simón Bolívar yağmur mevsiminde ordusunu dondurucu And Dağları'ndan geçirmiştir. Şimdi Barreiro'nun İspanyol ordusu Bogotá'yı savunmaya koşar. İkisi de bu köprüden geçmek zorundadır.",
+   "Yedi Ağustos bin sekiz yüz on dokuzda saat ikide kralcı öncü kiremitli evin yanında dinlenmektedir. Santander'in askerleri onu gafil avlayıp köprünün karşısına sürer. Ana kuvvet hâlâ yarım mil geridedir.",
+   "Artık iki ayrı dövüş vardır. Santander ateş altında köprüyü geçmeye çalışır. Anzoátegui alçak bir tepedeki Barreiro'nun ana kuvvetine saldırır.",
+   "İngiliz ve İrlandalı gönüllüler tepedeki üç topa hücum eder, ovaların mızraklı süvarileri hatta dalar. Barreiro'nun askerleri teslim olmaya başlar.",
+   "Atlılar bir geçit bulmuş, öncünün arkasında belirmiştir. Santander'in askerleri köprüyü süngüyle alır.",
+   "Dört buçukta her şey biter. Çocuk asker Pedro Pascasio Martínez, kayaların arasına saklanan Barreiro'yu yakalar ve altınını reddeder. Üç gün sonra Bolívar Bogotá'ya girer."
+  ]
+ }
 }

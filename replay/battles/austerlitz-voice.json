@@ -33,5 +33,79 @@
   "The Russian Guard comes uphill, and breaks a French battalion. Napoleon sends in the cavalry of his own Guard, and the Russians are driven back.",
   "In the north, the fight goes on all morning. In the end, the Russians there retreat, in good order. The allied army is now cut in two.",
   "Soult turns south, and falls on the back of the allied columns. Many men flee across frozen ponds, and French guns break the ice. How many drowned is still disputed. Eight months later, the Holy Roman Empire comes to an end, after some eight hundred years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.28
+   ],
+   [
+    19.88,
+    14.88
+   ],
+   [
+    35.56,
+    15.95
+   ],
+   [
+    52.31,
+    10.78
+   ],
+   [
+    63.88,
+    10.17
+   ],
+   [
+    74.85,
+    15.07
+   ]
+  ],
+  "lines": [
+   "في الثاني من ديسمبر ألف وثمانمئة وخمسة، بعد عام من تتويجه، ينتظر نابليون خلف جدول. ترك مرتفعات براتسن خالية وجعل جناحه الأيمن يبدو ضعيفًا. يريد من إمبراطوري روسيا والنمسا أن يهاجماه.",
+   "يقع الحلفاء في الفخ. تنزل أربعة أرتال طويلة من المرتفعات وتقتحم القرى في الجنوب. ويصل رجال دافو، الذين ساروا من فيينا، في اللحظة المناسبة للصمود فيها.",
+   "في نحو التاسعة إلا ربعًا تشرق الشمس من بين الضباب. يرسل المارشال سولت ستة عشر ألف رجل صعودًا إلى براتسن في الثغرة. يُباغت آخر أرتال الحلفاء ويقاتل بضراوة لكنه يخسر التل.",
+   "يقود الدوق الأكبر قسطنطين الحرس الروسي صعودًا ويكسر كتيبة فرنسية. يدفع نابليون بفرسان حرسه فيُرد الروس.",
+   "في الشمال يقاتل لان ومورا باغراتيون طوال الصباح. وأخيرًا ينسحب بانتظام. صار جيش الحلفاء مشطورًا نصفين.",
+   "ينعطف سولت جنوبًا وينقض على ظهر أرتال الحلفاء. يفر كثيرون فوق الجليد فتكسره المدافع الفرنسية. وبعد ثمانية أشهر تنتهي الإمبراطورية الرومانية المقدسة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.12
+   ],
+   [
+    17.72,
+    9.81
+   ],
+   [
+    28.32,
+    11.07
+   ],
+   [
+    40.2,
+    10.75
+   ],
+   [
+    51.74,
+    8.76
+   ],
+   [
+    61.3,
+    12.93
+   ]
+  ],
+  "lines": [
+   "İki Aralık bin sekiz yüz beşte, taç giymesinden bir yıl sonra, Napolyon bir derenin ardında bekler. Pratzen tepelerini boş bırakmış, sağ kanadını zayıf göstermiştir. Rus ve Avusturya imparatorlarının oraya saldırmasını ister.",
+   "Müttefikler kanar. Dört uzun kol tepelerden inip güneydeki köylere hücum eder. Viyana'dan yürümüş olan Davout'un askerleri tam zamanında gelip tutar.",
+   "Dokuza çeyrek kala güneş çıkar. Mareşal Soult on altı bin askeri Pratzen'e, boşluğa sürer. Son müttefik kolu gafil avlanır, sert dövüşür ama tepeyi yitirir.",
+   "Grandük Konstantin Rus Muhafızlarını yokuş yukarı sürüp bir Fransız taburunu bozar. Napolyon kendi Muhafız süvarisini yollar ve Ruslar geri atılır.",
+   "Kuzeyde Lannes ve Murat bütün sabah Bagration'la dövüşür. Sonunda o düzenle çekilir. Müttefik ordusu artık ikiye bölünmüştür.",
+   "Soult güneye dönüp müttefik kollarının arkasına çullanır. Birçok asker buzun üstünden kaçar, Fransız topları buzu kırar. Sekiz ay sonra Kutsal Roma İmparatorluğu sona erer."
+  ]
+ }
 }

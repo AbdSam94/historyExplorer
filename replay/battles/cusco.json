@@ -311,7 +311,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador-rider",
+     "spanish-1520-rider",
      1.0
     ]
    ],
@@ -539,7 +539,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador-rider",
+     "spanish-1520-rider",
      1.0
     ]
    ],
@@ -750,7 +750,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
+     "spanish-1520",
      1.0
     ]
    ],
@@ -1291,7 +1291,15 @@
    "look": [
     [
      "inca-spear",
-     1.0
+     0.7
+    ],
+    [
+     "inca-quilted",
+     0.2
+    ],
+    [
+     "inca-sword",
+     0.1
     ]
    ],
    "fight": [],
@@ -1443,7 +1451,15 @@
    "look": [
     [
      "inca",
-     1.0
+     0.6
+    ],
+    [
+     "inca-quilted",
+     0.25
+    ],
+    [
+     "inca-sword",
+     0.15
     ]
    ],
    "fight": [

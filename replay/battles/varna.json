@@ -10,21 +10,21 @@
   "text": "Flat ground between a long lake and a steep, wooded plateau.",
   "note": "The lake, the plateau and the two burial mounds are still there. The lines follow modern reconstructions.",
   "at": [
-   43.222,
-   27.86
+   43.2261,
+   27.8605
   ],
   "label": "Varna",
   "views": [
    [
     "Region",
-    43.222,
-    27.86,
+    43.2261,
+    27.8605,
     2.4
    ],
    [
     "Battlefield",
-    43.222,
-    27.86,
+    43.2261,
+    27.8605,
     42.3
    ]
   ],
@@ -38,8 +38,8 @@
    },
    {
     "file": "maps/varna-field.jpg",
-    "x": 0.5770230293273926,
-    "y": 0.3663330078125,
+    "x": 0.577023983001709,
+    "y": 0.3663177490234375,
     "w": 0.0007314682006835938,
     "h": 0.00054168701171875
    }
@@ -144,8 +144,44 @@
    "bush": 0.4,
    "groves": 50,
    "open": 1816,
-   "hills": 99
+   "hills": 125
   },
+  "marsh": [
+   [
+    [
+     1200.0,
+     1950.0
+    ],
+    [
+     1310.0,
+     1000.0
+    ],
+    [
+     1340.0,
+     200.0
+    ],
+    [
+     1440.0,
+     -500.0
+    ],
+    [
+     1850.0,
+     -900.0
+    ],
+    [
+     1900.0,
+     300.0
+    ],
+    [
+     1850.0,
+     1200.0
+    ],
+    [
+     1750.0,
+     1900.0
+    ]
+   ]
+  ],
   "water": 0,
   "waterColor": "#3f7f92"
  },
@@ -310,11 +346,7 @@
    "look": [
     [
      "janissary-bow",
-     0.9
-    ],
-    [
-     "janissary",
-     0.1
+     1.0
     ]
    ],
    "fight": [
@@ -1354,11 +1386,11 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ],
     [
-     "rider",
+     "light-spear-rider",
      1.0
     ]
    ],
@@ -1784,7 +1816,7 @@
      1.0
     ],
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1918,7 +1950,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rider",
+     "light-spear-rider",
      1.0
     ],
     [
@@ -2476,14 +2508,14 @@
   {
    "name": "Varna",
    "kind": "town",
-   "r": 1064.0,
+   "r": 1414.0,
    "f": 3538.0,
    "note": "Behind the Christian army, with the sea."
   },
   {
    "name": "Franga Plateau",
    "kind": "hill",
-   "r": -2781.0,
+   "r": -2430.0,
    "f": 383.0,
    "note": "Woods and steep slopes."
   },

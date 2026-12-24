@@ -33,5 +33,79 @@
   "The old king of the Visigoths, Theodoric, rides along his line, to cheer on his men. He falls. Some say that he was trampled, some that a spear killed him. His men charge on, in anger.",
   "They come very close to Attila himself. He falls back behind a ring of wagons. Darkness comes down over the field, and nobody can tell friend from enemy. Both Aetius and the king's son lose their way, and wander among the Huns.",
   "In the morning, nobody attacks. The Visigoths hurry home, to choose their new king. Aetius lets the Huns go. A year later, they invade Italy."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.82
+   ],
+   [
+    18.42,
+    10.91
+   ],
+   [
+    30.13,
+    11.51
+   ],
+   [
+    42.44,
+    11.54
+   ],
+   [
+    54.78,
+    12.98
+   ],
+   [
+    68.56,
+    12.11
+   ]
+  ],
+  "lines": [
+   "عام أربعمئة وواحد وخمسين. عاد أتيلا أدراجه من أورليان والرومان والقوط الغربيون في أثره. أخبره عرافوه أنه سيخسر. ينتظر حتى منتصف العصر كي يغطي الظلام أي انسحاب.",
+   "يركض الجيشان نحو الأرض المرتفعة. يصل ثوريسموند ابن ملك القوط الغربيين وأيتيوس أولًا ويدفعان الهون إلى الأسفل.",
+   "يهجم هون أتيلا على الآلان في الوسط، وهم الذين لا يثق بهم أيتيوس. وعلى اليسار يصد الرومان والفرنجة الغبيديين.",
+   "يمر ثيودوريك المسن على طول صفه ليشجع رجاله، فيسقط ويُداس، أو يقتله رمح. ويواصل القوط الغربيون الهجوم غاضبين.",
+   "يكاد القوط الغربيون يصلون إلى أتيلا نفسه، فيتراجع خلف حلقة عرباته. وفي الظلام يضل ثوريسموند وأيتيوس كلاهما الطريق بين الأعداء.",
+   "في اليوم التالي لا يهاجم أحد. يسرع ثوريسموند إلى بلاده ليضمن عرشه، ويترك أيتيوس الهون يرحلون. وبعد عام يغزون إيطاليا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.97
+   ],
+   [
+    14.57,
+    7.55
+   ],
+   [
+    22.92,
+    8.25
+   ],
+   [
+    31.97,
+    10.22
+   ],
+   [
+    42.99,
+    10.56
+   ],
+   [
+    54.35,
+    11.13
+   ]
+  ],
+  "lines": [
+   "Yıl dört yüz elli bir. Attila, peşinde Romalılar ve Vizigotlarla Orléans'dan dönmüştür. Kâhinleri yenileceğini söylemiştir. Karanlık geri çekilişi örtsün diye ikindiye dek bekler.",
+   "İki ordu da yüksek yere koşar. Vizigot kralının oğlu Thorismund ve Aetius önce varır ve Hunları aşağı iter.",
+   "Attila'nın kendi Hunları ortadaki, Aetius'un güvenmediği Alanlara saldırır. Solda Romalılar ve Franklar Gepidleri tutar.",
+   "Yaşlı Theodorik askerlerini yüreklendirmek için hat boyunca at sürer. Düşüp çiğnenir ya da bir mızrakla ölür. Vizigotlar öfkeyle hücumu sürdürür.",
+   "Vizigotlar neredeyse Attila'ya ulaşır. O da araba çemberinin ardına çekilir. Karanlıkta Thorismund da Aetius da düşman arasında yolunu yitirir.",
+   "Ertesi gün kimse saldırmaz. Thorismund tahtını güvenceye almak için yurduna koşar, Aetius da Hunların gitmesine göz yumar. Bir yıl sonra İtalya'ya girerler."
+  ]
+ }
 }

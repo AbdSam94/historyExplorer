@@ -33,5 +33,79 @@
   "Then a Serbian knight gets close to the sultan, and stabs him. Who he was, and how he did it, is not certain. Later songs call him Miloš Obilić.",
   "Bayezid, whom they call the Thunderbolt, leads a counterattack. The Serbian foot soldiers break.",
   "Prince Lazar is captured, and killed. Bayezid has his own brother strangled, and becomes sultan. Both armies are ruined. But the Ottomans have another one."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.22
+   ],
+   [
+    18.82,
+    8.19
+   ],
+   [
+    27.81,
+    11.76
+   ],
+   [
+    40.37,
+    7.12
+   ],
+   [
+    48.3,
+    10.24
+   ],
+   [
+    59.33,
+    11.8
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وتسعة وثمانين. جاء السلطان مراد ليضم البلقان. ينتظره الأمير لازار الصربي مع نبلاء صرب ورجال من البوسنة. ومعظم ما يُروى عن هذا اليوم كُتب بعده بزمن طويل.",
+   "يرمي الرماة العثمانيون. ويشكل الفرسان الصرب بدروعهم الثقيلة إسفينًا ويهجمون.",
+   "يحطم الإسفين جناح يعقوب ابن السلطان ويدفعه بعيدًا إلى الخلف. وعلى الجانب الآخر يصمد جناح بايزيد أمام البوسنيين.",
+   "يقترب فارس صربي من مراد ويطعنه. وتسميه الأغاني المتأخرة ميلوش أوبيليتش.",
+   "يقود بايزيد الملقب بالصاعقة هجومًا مضادًا. ينهار المشاة الصرب. ويغادر فوك برانكوفيتش الساحة مع رجاله.",
+   "يؤسر الأمير لازار ويُقتل. ويأمر بايزيد بخنق أخيه يعقوب ويصبح سلطانًا. دُمر الجيشان، لكن لدى العثمانيين جيشًا آخر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.4
+   ],
+   [
+    16.0,
+    5.38
+   ],
+   [
+    22.18,
+    8.26
+   ],
+   [
+    31.24,
+    6.57
+   ],
+   [
+    38.61,
+    8.41
+   ],
+   [
+    47.82,
+    10.57
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz seksen dokuz. Sultan Murad Balkanları almak için gelmiştir. Sırbistan Prensi Lazar onu Sırp beyleri ve Bosnalı askerlerle bekler. Bu gün hakkında anlatılanların çoğu çok sonra yazılmıştır.",
+   "Osmanlı okçuları atar. Ağır zırhlı Sırp atlıları kama düzeninde hücum eder.",
+   "Kama, sultanın oğlu Yakub'un kanadına çarpıp onu çok geriye iter. Öteki yanda Bayezid'in kanadı Bosnalılara karşı tutunur.",
+   "Bir Sırp şövalyesi Murad'a yaklaşıp onu hançerler. Sonraki türküler bu şövalyeye Miloš Obilić der.",
+   "Yıldırım lakaplı Bayezid karşı saldırıyı yönetir. Sırp yayaları bozulur. Vuk Branković adamlarıyla alandan ayrılır.",
+   "Prens Lazar esir alınıp öldürülür. Bayezid kardeşi Yakub'u boğdurur ve sultan olur. İki ordu da yıkılmıştır, ama Osmanlıların bir ordusu daha vardır."
+  ]
+ }
 }

@@ -27,16 +27,16 @@ unit t_v a horse 24000 mongol 0,-350,0,2400,140 Vanguard, his grandsons :: Muham
 0,150 | !0,480 *0.9125 | !0,620 *0.8688 | !-300,1000 *0.825 | !-200,2700,180 *0.7813 | .
 unit t_e a elephant 32 war-elephant 0,-50,0,900,60 Elephants :: Taken in Delhi four years before.
 0,350 | !0,620 *0.9563 | !0,760 | 0,900 | . | .
-unit t_f a foot 20000 swordsman 0,-1700,0,1500,180 Foot soldiers and reserve :: They guarded camp and water.
+unit t_f a foot 20000 mongol-foot 0,-1700,0,1500,180 Foot soldiers and reserve :: They guarded camp and water.
 . | 0,-1300 | . | 0,-700 | 0,300 | 0,1200
 unit o_j b foot 10000 janissary-bow 0,1900,180,700,140 Janissaries :: The sultan's own foot soldiers.
 0,1600 | !0,1250 *0.9515 | !0,1300 *0.8546 | !100,1500 *0.697 | !280,2260,180,360,200 *0.2123 | *0.02
 unit o_b b horse 3000 sipahi 0,2200,180,400,120 Bayezid's guard :: He would not listen to advice to wait.
 0,1950 | 0,1700 | 0,1750 *0.9394 | 100,1900 *0.8182 | !300,2480,180,240,120 *0.3335 | *0.02
-unit o_s b horse 14000 sipahi -1500,1900,180,1200,180 Left wing, Prince Süleyman :: Troops from the European provinces.
--1500,1500 | !-1400,800 *0.8788 | !-1400,950 *0.7334 | !-1400,1600 *0.588 | ~-2300,3300,0 *0.4547 | -
-unit o_v b horse 5000 plate-rider 1600,1800,180,600,140 Stefan Lazarević's Serbs :: In black armour, says one writer.
-1500,1400 | !1450,700 *0.9394 | !1450,-250 *0.8182 | !1200,1300,180 *0.697 | ~1900,3400,30 *0.6122 | -
+unit o_s b horse 14000 sipahi 1500,1900,180,1200,180 Left wing, Prince Süleyman :: Troops from the European provinces.
+1500,1500 | !1400,800 *0.8788 | !1400,950 *0.7334 | !1400,1600 *0.588 | ~2300,3300,0 *0.4547 | -
+unit o_v b horse 5000 plate-rider -1600,1800,180,600,140 Stefan Lazarević's Serbs :: In black armour, says one writer.
+-1500,1400 | !-1450,700 *0.9394 | !-1450,-250 *0.8182 | !-1200,1300,180 *0.697 | ~-1900,3400,330 *0.6122 | -
 unit o_a b horse 17000 sipahi 1300,2200,180,1200,180 Horsemen from Anatolia :: Their lands had been Ottoman for only a few years.
 1300,1900 | !900,1300 *0.9031 | !900,1350 *0.7819 | ~2100,2200,60 *0.7334 | ~3300,2600,60 | -
 unit o_t b horse 21000 mongol -1300,2300,180,1200,180 Tatars :: Timur had written to them in secret.
@@ -45,3 +45,4 @@ unit o_f b foot 15000 azap 0,2500,180,1400,140 Foot soldiers :: Called up for th
 0,2250 | 0,2000 *0.9515 | . *0.8546 | ~0,2900,0 *0.5153 | ~-200,3700,0 *0.2123 | *0.1517
 unit o_m b horse 10000 sipahi 0,2900,180,900,150 Rear guard, Prince Mehmed :: He won the war between the brothers.
 0,2700 | . | . | !-200,2900 *0.8182 | ~-500,4100,350 *0.6607 | -
+doubt disputed Numbers, date and places :: 140,000 and 85,000 men are old numbers and probably too high. One book gives 20 July, not 28 July. The Serbs stand on the Ottoman right here, as in one source.

@@ -33,5 +33,79 @@
   "On the fifth of December, the hill is Japanese. From the top, a few men direct the guns. One by one, the Russian battleships sink, at anchor.",
   "Miners dig below the forts, and blow them up. Fort after fort falls.",
   "On New Year's Day, the Russian general asks for terms, to the surprise of his own officers. Tens of thousands of men go into captivity. Ten years later, all of Europe learns what trenches and machine guns can do."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.04
+   ],
+   [
+    19.64,
+    17.08
+   ],
+   [
+    37.52,
+    17.66
+   ],
+   [
+    55.98,
+    12.69
+   ],
+   [
+    69.47,
+    10.56
+   ],
+   [
+    80.82,
+    18.94
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وأربعة. تتقاتل اليابان وروسيا على منشوريا وكوريا. يقتحم الجنرال نوغي، الذي أخذ هذه البلدة في يوم واحد قبل عشر سنوات، الحصون. في ستة أيام يسقط نحو ستة عشر ألفًا من رجاله.",
+   "يحفر رجال نوغي نحو الحصون كما في الحصارات القديمة. وتُجلب من اليابان مدافع ترمي قذائف وزنها مئتين وعشرين كيلوغرامًا. وتجعل الرشاشات والأضواء الكاشفة والأسلاك الشائكة كل هجوم مجزرة.",
+   "في السابع والعشرين من نوفمبر يتحول الهجوم إلى تل أجرد في الغرب. لتسعة أيام يؤخذ ثم يضيع ثم يؤخذ. يسقط هناك نحو ثمانية آلاف ياباني بين قتيل وجريح، ومن القتلى ابن نوغي الثاني.",
+   "في الخامس من ديسمبر يصبح التل يابانيًا. من قمته يوجه بضعة رجال المدافع، فتغرق البوارج الروسية في مراسيها واحدة بعد أخرى.",
+   "يحفر عمال المناجم تحت الحصون وينسفونها. وتسقط حصنًا بعد حصن بين الثامن عشر من ديسمبر ورأس السنة.",
+   "في الأول من يناير ألف وتسعمئة وخمسة يطلب الجنرال ستوسل الشروط، ما يفاجئ ضباطه أنفسهم. يذهب نحو ثلاثة وثلاثين ألف رجل إلى الأسر. وبعد عشر سنوات تتعلم أوروبا كلها ما تفعله الخنادق والرشاشات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.63
+   ],
+   [
+    15.23,
+    14.93
+   ],
+   [
+    30.96,
+    15.09
+   ],
+   [
+    46.86,
+    9.17
+   ],
+   [
+    56.82,
+    8.16
+   ],
+   [
+    65.78,
+    16.06
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz dört. Japonya ve Rusya Mançurya ve Kore için savaşır. Bu kenti on yıl önce bir günde almış olan General Nogi kalelere hücum eder. Altı günde yaklaşık on altı bin askeri düşer.",
+   "Nogi'nin askerleri eski kuşatmalardaki gibi kalelere doğru kazar. Japonya'dan iki yüz yirmi kilogramlık mermi atan toplar getirilir. Makineli tüfekler, projektörler ve dikenli teller her saldırıyı kıyıma çevirir.",
+   "Yirmi yedi Kasım'da saldırı batıdaki çıplak bir tepeye döner. Dokuz gün boyunca alınır, yitirilir, yeniden alınır. Orada yaklaşık sekiz bin Japon ölür ya da yaralanır. Ölenlerden biri Nogi'nin ikinci oğludur.",
+   "Beş Aralık'ta tepe Japonlarındır. Zirveden birkaç kişi topları yönlendirir ve Rus zırhlıları demirli oldukları yerde birer birer batar.",
+   "Madenciler kalelerin altını kazıp havaya uçurur. On sekiz Aralık ile yılbaşı arasında kaleler birer birer düşer.",
+   "Bir Ocak bin dokuz yüz beşte General Stessel, kendi subaylarını da şaşırtarak şartları sorar. Yaklaşık otuz üç bin kişi esir düşer. On yıl sonra bütün Avrupa siperlerin ve makineli tüfeklerin neler yapabildiğini öğrenir."
+  ]
+ }
 }

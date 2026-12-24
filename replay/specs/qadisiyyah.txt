@@ -43,3 +43,5 @@ unit s_l b foot 12000 persian-foot 900,560,180,540,90 Mihran's division, left ::
 !880,60 *0.9541 | !. *0.9265 | !880,20 *0.8714 | !880,140 *0.8162 | ~900,600,0 *0.7244 | ~800,1700 *0.6325
 unit s_c b horse 10999 persian-cataphract 0,820,180,1800,80 Persian cavalry :: Heavy horsemen in armour, from noble families.
 !0,260 *0.9541 | !0,220 *0.9265 | !-200,200 *0.8806 | . *0.853 | ~0,1000,0 *0.7703 | ~0,2100 *0.6784
+doubt disputed How many fought :: A leading encyclopedia thinks that hardly more than 12,000 Arabs and 30,000 Persians fought.
+doubt disputed The story :: Most details come from later storytellers. The elephants, the duels and the way Rostam died are not certain.

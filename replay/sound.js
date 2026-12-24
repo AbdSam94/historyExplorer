@@ -32,6 +32,8 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
     if (other) { voice.pause(); voice.loaded = false; ready = null; spoken = -1; if (voiceOn) unlock(); }
   }
   (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { takes = v; choose(); }).catch(() => {});
+  const sheet = document.getElementById('sheet'); // the credit stands with the sources
+  if (sheet) { const p = document.createElement('p'); p.id = 'voices'; p.textContent = 'The narration is spoken by computer voices. English: Kokoro 82M. Arabic and Turkish: Supertonic 3 by Supertone.'; (sheet.firstElementChild || sheet).append(p); }
   addEventListener('language', choose);
   for (const t of ['click', 'keydown']) addEventListener(t, () => { if (voiceOn && lines && !ready) unlock(); }, true); // narration kept on from the last battle: the first press lets it start
 

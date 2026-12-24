@@ -33,5 +33,79 @@
   "Otto sends back Duke Conrad, with the Franks. He drives off the plunderers, and frees the prisoners.",
   "Now Otto attacks the main army. Hand to hand, light riders with bows cannot stop men in mail, with lances. Conrad himself is killed.",
   "The Hungarians get away over the river Lech. But rain has filled the rivers, and the crossings are guarded. Most of them are caught there, and their leaders are hanged. The great raids are over. Seven years later, Otto becomes emperor."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.56
+   ],
+   [
+    19.16,
+    15.12
+   ],
+   [
+    35.08,
+    12.04
+   ],
+   [
+    47.92,
+    6.26
+   ],
+   [
+    54.98,
+    12.18
+   ],
+   [
+    67.97,
+    17.73
+   ]
+  ],
+  "lines": [
+   "عام تسعمئة وخمسة وخمسين. أغار الفرسان المجريون على ألمانيا نصف قرن. هذه المرة يأتون بمشاة وآلات حصار ويهاجمون البوابة الشرقية لأوغسبورغ. فيصمد عندها الأسقف أولريش ورجاله.",
+   "يأتي الملك أوتو من الشمال الغربي بنحو ثماني فرق في كل منها ألف فارس: بافاريون وفرنجة وشوابيون وبوهيميون ورجاله. يترك المجريون المدينة لملاقاته.",
+   "تلتف قوة مجرية حول الرتل وتمطر مؤخرته بالسهام. ينكسر البوهيميون ثم الشوابيون. لكن الفرسان يتوقفون لنهب الأمتعة.",
+   "يرسل أوتو الدوق كونراد مع الفرنجة. فيطرد الناهبين ويحرر الأسرى.",
+   "الآن يهاجم أوتو الجيش الرئيسي. في القتال المتلاحم لا يستطيع فرسان خفاف بأقواس إيقاف رجال مدرعين برماح. ويُقتل كونراد.",
+   "يفلت المجريون عبر نهر ليش، لكن المطر ملأ الأنهار والمعابر محروسة، فيُقبض على معظمهم هناك ويُشنق قادتهم. تنتهي الغارات الكبرى، وفي عام تسعمئة واثنين وستين يصبح أوتو إمبراطورًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.91
+   ],
+   [
+    15.51,
+    13.86
+   ],
+   [
+    30.17,
+    11.55
+   ],
+   [
+    42.52,
+    5.33
+   ],
+   [
+    48.65,
+    8.75
+   ],
+   [
+    58.2,
+    14.45
+   ]
+  ],
+  "lines": [
+   "Yıl dokuz yüz elli beş. Macar atlıları yarım yüzyıldır Almanya'ya akın eder. Bu kez yaya ve kuşatma makineleri getirip Augsburg'un doğu kapısına saldırırlar. Piskopos Ulrich ve adamları kapıyı tutar.",
+   "Kral Otto kuzeybatıdan, her biri bin atlılık yaklaşık sekiz tümenle gelir: Bavyeralılar, Franklar, Svabyalılar, Bohemyalılar ve kendi askerleri. Macarlar onu karşılamak için kenti bırakır.",
+   "Bir Macar kuvveti kolun çevresinden dolanıp arkasını oka tutar. Önce Bohemyalılar, sonra Svabyalılar bozulur. Ama atlılar ağırlıkları yağmalamak için durur.",
+   "Otto, Dük Konrad'ı Franklarla yollar. Yağmacıları kovar ve esirleri kurtarır.",
+   "Şimdi Otto ana orduya saldırır. Göğüs göğüse dövüşte hafif yaylı atlılar zırhlı mızraklıları durduramaz. Konrad ölür.",
+   "Macarlar Lech'in karşısına kaçar ama yağmur nehirleri doldurmuştur ve geçitler tutulmuştur. Çoğu orada yakalanır, önderleri asılır. Büyük akınlar biter, dokuz yüz altmış ikide Otto imparator olur."
+  ]
+ }
 }

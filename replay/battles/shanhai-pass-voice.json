@@ -33,5 +33,79 @@
   "Then a sandstorm, one account says, sweeps over the field. When it clears, horsemen with shaved foreheads ride round Wu's right side, and into the rebels.",
   "The rebels had not known that the Manchus were there. Their line breaks, and thousands die as they run.",
   "A few days later, the rebels give up Beijing. The Manchus enter it, as the Qing dynasty. They will rule China until nineteen twelve."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.48
+   ],
+   [
+    21.08,
+    8.27
+   ],
+   [
+    30.15,
+    2.64
+   ],
+   [
+    33.59,
+    9.85
+   ],
+   [
+    44.24,
+    7.54
+   ],
+   [
+    52.58,
+    8.08
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وأربعة وأربعين. أخذ متمردون بقيادة لي تسيتشنغ بكين ومات آخر أباطرة مينغ. يقف الجنرال وو سانغوي بينهم وبين المانشو. فيختار المانشو. وقد سار الأمير دورغون طوال الليل إلى البوابة.",
+   "يهاجم جيش وو المتمردين على طول النهر، فيُرد مرة بعد مرة. والمانشو يكتفون بالمشاهدة.",
+   "مع العصر يوشك رجال وو على الانهيار.",
+   "تكتسح عاصفة رملية الساحة. وحين تنقشع ينطلق فرسان حليقو الجباه حول يمين وو إلى جناح المتمردين.",
+   "لم يكن المتمردون يعلمون بوجود المانشو. ينهار الصف ويموت الآلاف في الفرار.",
+   "يتخلى لي عن بكين بعد أيام. يدخلها تشينغ ويحكمون الصين حتى عام ألف وتسعمئة واثني عشر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.82
+   ],
+   [
+    17.42,
+    6.84
+   ],
+   [
+    25.06,
+    2.96
+   ],
+   [
+    28.82,
+    7.71
+   ],
+   [
+    37.33,
+    5.36
+   ],
+   [
+    43.49,
+    5.65
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz kırk dört. Li Zicheng'in önderliğindeki asiler Pekin'i almış, son Ming imparatoru ölmüştür. General Wu Sangui onlarla Mançular arasındadır. Mançuları seçer. Prens Dorgon bütün gece yürüyüp kapıya gelmiştir.",
+   "Wu'nun ordusu nehir boyunca asilere saldırır. Tekrar tekrar geri atılır. Mançular yalnızca seyreder.",
+   "Öğleden sonraya dek Wu'nun askerleri çökmek üzeredir.",
+   "Alanı bir kum fırtınası süpürür. Dinince alınları tıraşlı atlılar Wu'nun sağından dolanıp asilerin yanına dalar.",
+   "Asiler Mançuların orada olduğunu bilmiyordu. Hat çöker, kaçışta binlercesi ölür.",
+   "Li birkaç gün sonra Pekin'i bırakır. Qing'ler girer ve bin dokuz yüz on ikiye dek Çin'i yönetir."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "In August, fresh troops land, but they hardly move. New Zealanders climb to the top of Chunuk Bair. On the tenth, Kemal leads a charge, and throws the enemy off the hill.",
   "In the heat, flies carry disease from the dead to the living. In November, a storm floods the trenches, and men freeze. More are ill than wounded.",
   "In the winter, the allies slip away, by night, almost without a loss. Each side has lost about two hundred and fifty thousand men. Mustafa Kemal becomes the first president of Turkey. Australia and New Zealand still remember the twenty-fifth of April."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.74
+   ],
+   [
+    18.34,
+    21.23
+   ],
+   [
+    40.37,
+    18.42
+   ],
+   [
+    59.59,
+    14.34
+   ],
+   [
+    74.72,
+    12.35
+   ],
+   [
+    87.87,
+    21.3
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وخمسة عشر. تريد بريطانيا وفرنسا فتح الطريق إلى روسيا وإخراج الدولة العثمانية من الحرب. تدخل بوارجهما المضيق. تُغرق الألغام ثلاثًا منها ويعود الباقي.",
+   "الآن على الجنود أن يفعلوها. ينزل البريطانيون عند الطرف، بعضهم تحت نيران مروعة. وينزل أستراليون ونيوزيلنديون إلى الشمال تحت جروف شديدة الانحدار. يدفع مصطفى كمال فرقته نحوهم: أنا لا آمركم بالهجوم، بل آمركم بالموت.",
+   "يهاجم البريطانيون قرية كريثيا ثلاث مرات ويفشلون ثلاث مرات. وفي التاسع عشر من مايو يموت آلاف الجنود العثمانيين في هجوم عند أنزاك. وبعد خمسة أيام يوقف الطرفان إطلاق النار لدفن قتلاهما.",
+   "تنزل قوات جديدة في خليج سوفلا لكنها لا تكاد تتحرك. يصعد نيوزيلنديون إلى قمة تشونوك باير. وفي العاشر من أغسطس يقود كمال هجومًا ويطرد العدو من التل.",
+   "في الحر ينقل الذباب المرض من الموتى إلى الأحياء. وفي نوفمبر تغمر عاصفة الخنادق ويتجمد الرجال. المرضى أكثر من الجرحى.",
+   "في ديسمبر ويناير ينسحب الحلفاء ليلًا بلا خسائر تقريبًا. خسر كل طرف نحو مئتين وخمسين ألف رجل. وفي ألف وتسعمئة وثلاثة وعشرين يصبح مصطفى كمال أول رئيس لتركيا. وما زالت أستراليا ونيوزيلندا تحييان ذكرى الخامس والعشرين من أبريل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.7
+   ],
+   [
+    14.3,
+    20.08
+   ],
+   [
+    35.18,
+    14.37
+   ],
+   [
+    50.35,
+    12.66
+   ],
+   [
+    63.8,
+    10.84
+   ],
+   [
+    75.45,
+    17.58
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz on beş. İngiltere ve Fransa Rusya'ya yol açmak ve Osmanlı Devleti'ni savaş dışı bırakmak ister. Zırhlıları boğaza girer. Mayınlar üçünü batırır, kalanlar geri döner.",
+   "Şimdi iş askerlere kalmıştır. İngilizler uçta, kimileri korkunç ateş altında karaya çıkar. Avustralyalılar ve Yeni Zelandalılar daha kuzeyde, sarp yarların dibine iner. Mustafa Kemal tümenini üstlerine sürer: Ben size taarruzu emretmiyorum, ölmeyi emrediyorum.",
+   "İngilizler Kirte köyüne üç kez saldırır, üçünde de başaramaz. On dokuz Mayıs'ta binlerce Osmanlı askeri Arıburnu'ndaki bir taarruzda ölür. Beş gün sonra iki taraf ölülerini gömmek için ateşi keser.",
+   "Suvla Koyu'na taze birlikler çıkar ama pek ilerlemez. Yeni Zelandalılar Conkbayırı'nın tepesine tırmanır. On Ağustos'ta Mustafa Kemal bir hücuma önderlik edip düşmanı tepeden atar.",
+   "Sıcakta sinekler ölülerden dirilere hastalık taşır. Kasımda bir fırtına siperleri su altında bırakır ve askerler donar. Hastalar yaralılardan çoktur.",
+   "Aralık ve ocakta müttefikler geceleyin neredeyse kayıpsız çekilir. İki taraf da yaklaşık iki yüz elli bin kişi yitirmiştir. Bin dokuz yüz yirmi üçte Mustafa Kemal Türkiye'nin ilk cumhurbaşkanı olur. Avustralya ve Yeni Zelanda yirmi beş Nisan'ı hâlâ anar."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "Far in the north, Cossacks, and other Russian riders, cross the river, and appear behind the French. They win no fight. But the next French attack stops for two hours, and the Russians can fill the holes in their line.",
   "At two o'clock, foot soldiers attack the great redoubt from the front, and heavy horsemen ride in from the back. Their general, Caulaincourt, is killed at the entrance. Saxon and Polish riders force their horses in, through the gaps for the guns. The redoubt falls.",
   "His marshals beg for the last reserve, the Guard. Napoleon, who is ill with a cold, says no. In the night, the Russians go back. At least sixty-eight thousand men are dead, or wounded, in one day. A week later, Napoleon is in Moscow. And nobody offers him peace."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.37
+   ],
+   [
+    24.97,
+    18.76
+   ],
+   [
+    44.53,
+    20.5
+   ],
+   [
+    65.84,
+    16.22
+   ],
+   [
+    82.86,
+    18.42
+   ],
+   [
+    102.08,
+    19.95
+   ]
+  ],
+  "lines": [
+   "منذ يونيو يزحف نابليون داخل روسيا، ولم يفعل الروس إلا التراجع. في السابع من سبتمبر ألف وثمانمئة واثني عشر يقف ميخائيل كوتوزوف العجوز للقتال عند قرية بورودينو. نحو مئتين وخمسين ألف رجل وأكثر من ألف مدفع على كيلومترات قليلة من الأرض.",
+   "في السادسة تفتح مئة مدفع فرنسي النار. يهاجم دافو ثلاثة سواتر صغيرة في اليسار الروسي، هي الفليش. وتنتقل من يد إلى يد مرارًا. يُقتل حصان دافو تحته، ويُجرح الجنرال راب للمرة الثانية والعشرين في حياته.",
+   "يهاجم ناي ومورا ودافو سبع مرات في المجموع. يقود الأمير باغراتيون الهجمات المضادة بنفسه حتى تصيب شظية قذيفة ساقه. فتخور عزيمة رجاله ويتركون السواتر. وفي الوسط يأخذ لواء فرنسي المعقل الكبير ثم يُطرد بالحراب.",
+   "في أقصى الشمال يعبر قوزاق بلاتوف وفرسان أوفاروف النهر ويظهرون خلف الفرنسيين. لا يكسبون أي قتال. لكن أوجين يوقف هجومه التالي ساعتين، فيسد الروس الثغرات في صفهم.",
+   "في الثانية يهاجم مشاة أوجين من الأمام، ويدخل الفرسان الثقال من الخلف. يُقتل الجنرال كولانكور عند المدخل. ويدفع فرسان ساكسونيون وبولنديون خيولهم إلى الداخل عبر فتحات المدافع. فيسقط المعقل.",
+   "يتوسل مارشالاته من أجل الاحتياط الأخير. ويرفض نابليون، وهو مريض بالزكام. ينسحب الروس ليلًا. ثمانية وستين ألف رجل على الأقل بين قتيل وجريح في يوم واحد. وبعد أسبوع يكون نابليون في موسكو، ولا يعرض عليه أحد السلام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.29
+   ],
+   [
+    18.89,
+    15.86
+   ],
+   [
+    35.55,
+    19.85
+   ],
+   [
+    56.2,
+    16.21
+   ],
+   [
+    73.21,
+    15.3
+   ],
+   [
+    89.31,
+    16.34
+   ]
+  ],
+  "lines": [
+   "Napoleon hazirandan beri Rusya'nın içine yürüyor, Ruslar ise hep geri çekildi. Yedi Eylül bin sekiz yüz on ikide yaşlı Mihail Kutuzov Borodino köyünde duruyor. Birkaç kilometrelik alanda yaklaşık iki yüz elli bin adam ve binden fazla top var.",
+   "Altıda yüz Fransız topu ateş açıyor. Davout Rus solundaki üç küçük toprak tabyaya, flèche'lere saldırıyor. Tekrar tekrar el değiştiriyorlar. Davout'nun altındaki at öldürülüyor, General Rapp hayatında yirmi ikinci kez yaralanıyor.",
+   "Ney, Murat ve Davout toplam yedi kez saldırıyor. Prens Bagration bacağına bir gülle parçası isabet edene dek karşı saldırıları kendisi yönetiyor. Adamlarının cesareti kırılıyor ve tabyaları bırakıyorlar. Ortada bir Fransız tugayı büyük tabyayı alıyor ve süngüyle geri atılıyor.",
+   "Çok kuzeyde Platov'un Kazakları ve Uvarov'un atlıları nehri geçip Fransızların arkasında beliriyor. Hiçbir dövüşü kazanmıyorlar. Ama Eugène sıradaki saldırısını iki saat durduruyor ve Ruslar hatlarındaki boşlukları doldurabiliyor.",
+   "Saat ikide Eugène'in yaya askerleri önden saldırıyor, ağır atlılar arkadan giriyor. General Caulaincourt girişte öldürülüyor. Sakson ve Polonyalı atlılar atlarını top mazgallarından içeri sokuyor. Tabya düşüyor.",
+   "Mareşalleri son yedek için yalvarıyor. Soğuk algınlığı çeken Napoleon hayır diyor. Ruslar gece çekiliyor. Bir günde en az altmış sekiz bin kişi öldü ya da yaralandı. Bir hafta sonra Napoleon Moskova'da ve kimse ona barış önermiyor."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "The foot soldiers come on anyway. The guns throw them back. Then the cavalry charges, thousands of riders, on an open plain.",
   "Judar moves his gunmen into place, and they fire, together with the cannons. The charge falls apart.",
   "Some of the Songhai soldiers will not run. They sit down on their shields, and wait for the enemy, who kills them there. In about two hours, the largest empire of West Africa is lost."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.94
+   ],
+   [
+    18.54,
+    12.89
+   ],
+   [
+    32.23,
+    13.41
+   ],
+   [
+    46.43,
+    9.91
+   ],
+   [
+    57.14,
+    11.12
+   ],
+   [
+    69.06,
+    13.33
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وواحد وتسعين. قاد جودر باشا جيشًا مغربيًا عبر الصحراء الكبرى. دام المسير أربعة أشهر. يريد سلطانه ذهب إمبراطورية سونغاي، ولديه ما ينقصهم: البنادق.",
+   "ينتظر أسكيا إسحاق الثاني حاكم سونغاي شمال عاصمته غاو. لديه ربما سبعة إلى عشرة رجال مقابل كل مغربي، وآلاف كثيرة من الفرسان.",
+   "لدى سونغاي خطة. يسوقون ألف رأس من الماشية نحو الخط المغربي وخلفها المشاة. لكن البنادق والمدافع تدوي، فيستدير القطيع المذعور ويندفع في جيشه.",
+   "يتقدم المشاة رغم ذلك. تردهم بنادق الأركبوس. ثم يهجم الفرسان، آلاف منهم على سهل مفتوح.",
+   "يقاتل الفرسان الخيالة المغاربة أولًا. ينقل جودر حملة البنادق إلى مواقعهم فيرمون مع المدافع. ينهار الهجوم.",
+   "يرفض بعض جنود سونغاي الفرار. يجلسون على تروسهم وينتظرون العدو فيقتلهم هناك. في نحو ساعتين تضيع أكبر إمبراطورية في غرب أفريقيا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.64
+   ],
+   [
+    17.24,
+    9.76
+   ],
+   [
+    27.81,
+    13.43
+   ],
+   [
+    42.04,
+    8.21
+   ],
+   [
+    51.05,
+    8.79
+   ],
+   [
+    60.64,
+    13.27
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz doksan bir. Cuder Paşa bir Fas ordusunu Sahra'nın ötesine geçirdi. Yürüyüş dört ay sürdü. Sultanı Songhay İmparatorluğu'nun altınını istiyor ve onlarda olmayan bir şeyi var: ateşli silahlar.",
+   "Songhay hükümdarı Askia İkinci İshak, başkenti Gao'nun kuzeyinde bekliyor. Her Faslıya karşı belki yedi ila on adamı ve binlerce atlısı var.",
+   "Songhayların bir planı var. Bin sığırı Fas hattının üstüne sürüyorlar, arkalarında yaya askerlerle. Ama tüfekler ve toplar gürlüyor, ürken sürü dönüp kendi ordusunun içine koşuyor.",
+   "Yaya askerler yine de geliyor. Arkebüzler onları geri atıyor. Sonra süvari hücum ediyor, açık bir ovada binlerce atlı.",
+   "Atlılar önce Faslı süvariyle dövüşüyor. Cuder tüfekçilerini yerleştiriyor, toplarla birlikte ateş ediyorlar. Hücum dağılıyor.",
+   "Kimi Songhay askerleri kaçmıyor. Kalkanlarının üstüne oturup düşmanı bekliyorlar, düşman onları orada öldürüyor. Yaklaşık iki saatte Batı Afrika'nın en büyük imparatorluğu yitiriliyor."
+  ]
+ }
 }

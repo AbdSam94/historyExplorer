@@ -33,5 +33,79 @@
   "Miners dig a tunnel under a fort, and light a ton of gunpowder. The hill flies into the air. For a day, men fight in the crater, and get no further.",
   "In the town, there is almost nothing left to eat. People eat mules. Half of the soldiers are sick. No army comes to help.",
   "On the third of July, the day that Lee loses at Gettysburg, Pemberton asks for terms. On Independence Day, twenty-nine thousand five hundred men lay down their arms. The Confederacy is cut in two."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.56
+   ],
+   [
+    18.16,
+    16.47
+   ],
+   [
+    35.43,
+    12.87
+   ],
+   [
+    49.09,
+    12.3
+   ],
+   [
+    62.19,
+    8.54
+   ],
+   [
+    71.54,
+    14.97
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وثلاثة وستين. عبر يوليسيس غرانت المسيسيبي وانتصر في خمس معارك في ثلاثة أسابيع ودفع الجنرال بيمبرتون إلى داخل فيكسبيرغ. إنها آخر حصن كبير على النهر.",
+   "يفشل هجومان. في الثاني والعشرين من مايو يقتحم جيش غرانت كله جبهة طولها خمسة كيلومترات. يصل رجال بالسلالم إلى الخنادق فيُقتلون. تقف بضعة أعلام على الأسوار لكن لا يدخل أحد.",
+   "الآن يحفر الجنود. تزحف الخنادق أقرب كل ليلة. وتطلق الزوارق والمدافع الثقيلة ليلًا ونهارًا، وينتقل أهل البلدة إلى الكهوف.",
+   "يحفر عمال المناجم نفقًا تحت حصن ويشعلون طنًا من البارود. يطير التل في الهواء. ويتقاتل الرجال في الحفرة يومًا دون أن يتقدموا.",
+   "لم يبقَ في البلدة ما يؤكل تقريبًا. نصف الجنود مرضى أو في المستشفى. ولا يأتي جيش للنجدة.",
+   "في الثالث من يوليو، يوم خسارة لي في غيتيسبرغ، يطلب بيمبرتون الشروط. وفي عيد الاستقلال يلقي تسعة وعشرون ألف وخمسمئة رجل السلاح. انشطرت الكونفدرالية نصفين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    11.8
+   ],
+   [
+    13.4,
+    14.83
+   ],
+   [
+    29.03,
+    9.7
+   ],
+   [
+    39.53,
+    9.53
+   ],
+   [
+    49.86,
+    7.67
+   ],
+   [
+    58.33,
+    11.59
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz altmış üç. Ulysses S. Grant Mississippi'yi geçmiş, üç haftada beş savaş kazanmış ve General Pemberton'ı Vicksburg'a sürmüştür. Nehirdeki son büyük kaledir.",
+   "İki saldırı başarısız olur. Yirmi iki Mayıs'ta Grant'in bütün ordusu beş kilometrelik cephede hücum eder. Merdivenli askerler hendeklere varır ve vurulur. Duvarlarda birkaç bayrak durur, ama kimse içeri giremez.",
+   "Artık askerler kazar. Siperler her gece biraz daha yaklaşır. Gambotlar ve ağır toplar gece gündüz ateş eder, kent halkı mağaralara taşınır.",
+   "Madenciler bir kalenin altına tünel açıp bir ton barut ateşler. Tepe havaya uçar. Askerler çukurda bir gün dövüşür, daha ileri gidemez.",
+   "Kentte yiyecek neredeyse hiçbir şey kalmamıştır. Askerlerin yarısı hasta ya da hastanededir. Yardıma ordu gelmez.",
+   "Üç Temmuz'da, Lee'nin Gettysburg'da yenildiği gün, Pemberton şartları sorar. Bağımsızlık Günü'nde yirmi dokuz bin beş yüz asker silah bırakır. Konfederasyon ikiye bölünmüştür."
+  ]
+ }
 }

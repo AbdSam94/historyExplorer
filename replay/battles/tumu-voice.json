@@ -33,5 +33,79 @@
   "Esen offers to talk. Wang Zhen does not listen. He orders the whole army to march to the river, and on the way, all order is lost.",
   "The Mongols attack, from all sides. They are only twenty thousand. But the thirsty soldiers can hardly fight, and nearly half of the army is lost.",
   "One of his own officers kills Wang Zhen. The emperor is caught, and led away. But Beijing puts his brother on the throne, closes its gates, and holds out. A year later, the Mongols send the emperor home."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.8
+   ],
+   [
+    25.4,
+    16.13
+   ],
+   [
+    42.33,
+    11.81
+   ],
+   [
+    54.94,
+    9.84
+   ],
+   [
+    65.59,
+    13.25
+   ],
+   [
+    79.64,
+    15.45
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وتسعة وأربعين. هاجم إيسن قائد مغول الأويرات الحدود. يريد الإمبراطور الشاب ينغتسونغ أن يقود الجيش بنفسه. ويوافقه المقرب إليه الخصي وانغ جين. يسير الرجال أيامًا تحت مطر غزير بطعام قليل. وعند داتونغ يعودون أدراجهم.",
+   "كان المغول قد دمروا المؤخرة. يتوقف الجيش في تومو. أسوار هوايلاي على بعد عشرة كيلومترات فقط، ويتوسل الوزراء لمواصلة السير. يرفض وانغ جين. إنه ينتظر أمتعته.",
+   "لا ماء في تومو. النهر إلى الجنوب، ويرسل إيسن فرسانًا ليقفوا بينه وبين الجيش العطشان. مع الصباح يكون المعسكر محاصرًا.",
+   "يعرض إيسن التفاوض. لا يصغي وانغ جين. يأمر الجيش كله بالسير إلى النهر، فيضيع كل نظام في الطريق.",
+   "يهاجم المغول من كل الجهات. إنهم عشرين ألفًا فقط، وإيسن نفسه لا يشارك أصلًا. لكن الجنود العطاش بالكاد يقاتلون. يضيع نحو نصف الجيش.",
+   "يقتل أحد ضباط الجيش نفسه وانغ جين. ويُؤسر الإمبراطور ويُقتاد. لكن بكين تضع أخاه على العرش وتغلق أبوابها وتصمد. بعد عام يعيد المغول ينغتسونغ إلى بلاده."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.08
+   ],
+   [
+    19.68,
+    12.91
+   ],
+   [
+    33.39,
+    8.99
+   ],
+   [
+    43.18,
+    8.31
+   ],
+   [
+    52.29,
+    12.28
+   ],
+   [
+    65.38,
+    14.21
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz kırk dokuz. Oyrat Moğollarının önderi Esen sınıra saldırdı. Genç imparator Yingzong orduyu kendisi yönetmek istiyor. Gözdesi hadım Wang Zhen onaylıyor. Adamlar günlerce şiddetli yağmurda, az yiyecekle yürüyor. Datong'da geri dönüyorlar.",
+   "Moğollar artçıyı çoktan yok etti. Ordu Tumu'da duruyor. Huailai'nin surları yalnızca on kilometre uzakta, bakanlar devam etmek için yalvarıyor. Wang Zhen hayır diyor. Eşyalarını bekliyor.",
+   "Tumu'da su yok. Nehir güneyde ve Esen onunla susuz ordunun arasında dursunlar diye atlılar yolluyor. Sabaha kamp kuşatılmış oluyor.",
+   "Esen görüşme öneriyor. Wang Zhen dinlemiyor. Bütün orduya nehre yürümesini emrediyor ve yolda bütün düzen bozuluyor.",
+   "Moğollar her yandan saldırıyor. Yalnızca yirmi bin kişiler ve Esen'in kendisi katılmıyor bile. Ama susuz askerler güçlükle dövüşüyor. Ordunun neredeyse yarısı yitiriliyor.",
+   "Kendi subaylarından biri Wang Zhen'i öldürüyor. İmparator yakalanıp götürülüyor. Ama Pekin kardeşini tahta çıkarıyor, kapılarını kapatıyor ve dayanıyor. Bir yıl sonra Moğollar Yingzong'u geri yolluyor."
+  ]
+ }
 }

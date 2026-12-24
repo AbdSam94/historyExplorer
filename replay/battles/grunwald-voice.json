@@ -33,5 +33,79 @@
   "The knights press the Polish side, from two directions. The great banner of Kraków falls. Polish knights fight, and win it back.",
   "The Grand Master leads his last sixteen banners round the Polish line. One knight almost reaches the king. Then the Lithuanians come back, and hit the knights from behind.",
   "The Grand Master is killed, with most of the leaders of his Order. The rest run to the wagons, and are caught there. The Teutonic Order never gets its old power back."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.6
+   ],
+   [
+    17.2,
+    11.93
+   ],
+   [
+    29.94,
+    11.83
+   ],
+   [
+    42.56,
+    12.34
+   ],
+   [
+    55.7,
+    12.93
+   ],
+   [
+    69.43,
+    13.21
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وعشرة. ينتظر فرسان التيوتون ساعات في الشمس. لا يخرج الملك ياغيلو ملك بولندا من الغابة. فيرسل إليه السيد الأعظم سيفين لعله يجد الشجاعة ليقاتل.",
+   "يندفع الفرسان الليتوانيون الخفاف بقيادة فيتاوتاس نحو مدافع التيوتون. لا تطلق المدافع إلا مرتين لأن زخة مطر بللت البارود.",
+   "بعد ساعة من القتال العنيف يفر الليتوانيون. يطاردهم كثير من الفرسان ويبدؤون النهب. ويواصل البولنديون القتال ضد الخط الرئيسي.",
+   "يضغط الفرسان على الجانب البولندي من جهتين. تسقط راية كراكوف الكبرى ويقاتل الفرسان البولنديون لاستعادتها. ويدفع الملك باحتياطه.",
+   "يقود أولريش فون يونغنغن آخر ست عشرة راية حول الخط البولندي. يكاد فارس يصل إلى الملك. ثم يعود الليتوانيون ويضربون الفرسان من الخلف.",
+   "يُقتل السيد الأعظم مع معظم قادة الرهبانية. يركض الباقون إلى العربات ويُقبض عليهم هناك. ولن تستعيد الرهبانية قوتها القديمة أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.3
+   ],
+   [
+    13.9,
+    8.6
+   ],
+   [
+    23.3,
+    10.76
+   ],
+   [
+    34.85,
+    10.7
+   ],
+   [
+    46.35,
+    12.09
+   ],
+   [
+    59.24,
+    9.64
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz on. Töton şövalyeleri saatlerce güneşte bekler. Polonya Kralı Jagiełło ormandan çıkmaz. Büyük Üstat dövüşecek cesareti bulsun diye ona iki kılıç yollar.",
+   "Vytautas'ın hafif Litvanya atlıları Töton toplarına sürer. Bir sağanak barutu ıslattığı için toplar yalnız iki kez ateş eder.",
+   "Bir saatlik sert dövüşten sonra Litvanyalılar kaçar. Birçok şövalye peşlerine düşüp yağmaya başlar. Polonyalılar ana hatta karşı dövüşmeyi sürdürür.",
+   "Şövalyeler Polonya yanını iki yönden sıkıştırır. Krakov'un büyük sancağı düşer, Polonya şövalyeleri geri almak için dövüşür. Kral yedeklerini sürer.",
+   "Ulrich von Jungingen son on altı sancağını Polonya hattının çevresinden götürür. Bir şövalye neredeyse krala ulaşır. Sonra Litvanyalılar dönüp şövalyelere arkadan vurur.",
+   "Büyük Üstat, Tarikat'ın önderlerinin çoğuyla ölür. Kalanlar arabalara koşar ve orada yakalanır. Tarikat eski gücünü bir daha bulamaz."
+  ]
+ }
 }

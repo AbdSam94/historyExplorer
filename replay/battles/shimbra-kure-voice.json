@@ -33,5 +33,79 @@
   "On the left, the Somalis are far outnumbered. Many run, and three thousand are killed. Their leader stays, and fights on, with those who are left.",
   "The dust is so thick that nobody can see. Some of the Ethiopians kill each other, by mistake. Then the imam's riders come out of the centre, and the great army begins to go back.",
   "The Ethiopians are pushed back, into the men behind them, and thousands die. Ahmad has won. But his own people want to go home. Two years later, he comes back, and the war lasts until fifteen forty-three."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.28
+   ],
+   [
+    20.88,
+    14.61
+   ],
+   [
+    36.29,
+    9.71
+   ],
+   [
+    46.8,
+    12.11
+   ],
+   [
+    59.7,
+    12.79
+   ],
+   [
+    73.29,
+    17.53
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وتسعة وعشرين. زحف الإمام أحمد بن إبراهيم من عدل إلى المرتفعات. ويأتي الإمبراطور داويت الثاني بجيش أكبر بكثير. يقول مؤرخ إن المسلمين بدوا كالعلامة البيضاء على جلد ثور أسود.",
+   "يشكل أحمد ثلاث مجموعات: الهرلة يمينًا والصوماليون يسارًا وأفضل رجاله في القلب. يريدون الهجوم. فيمنعهم: لا تقاتلوا حتى يبدؤوكم بالقتال.",
+   "يهجم الإثيوبيون على الميمنة في ثلاثة صفوف متتالية. يصمد الهرلة. ويدور القتال ويدور كحجر الرحى.",
+   "في الميسرة يواجه الصوماليون أعدادًا أكبر بكثير. يفر كثيرون ويُقتل ثلاثة آلاف. ويبقى قائدهم متان يقاتل مع من بقي.",
+   "الغبار كثيف حتى لا يرى أحد شيئًا. ويقتل بعض الإثيوبيين بعضًا خطأً. ثم يخرج فرسان الإمام من القلب ويبدأ الجيش الكبير بالتراجع.",
+   "يُدفع الإثيوبيون إلى الرجال الذين خلفهم ويموت الآلاف. انتصر أحمد، لكن رجاله يريدون العودة إلى بيوتهم. يعود بعد عامين، وتدوم الحرب حتى ألف وخمسمئة وثلاثة وأربعين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.48
+   ],
+   [
+    18.08,
+    13.53
+   ],
+   [
+    32.41,
+    8.11
+   ],
+   [
+    41.32,
+    9.32
+   ],
+   [
+    51.43,
+    11.31
+   ],
+   [
+    63.54,
+    14.11
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi dokuz. Adal'dan imam Ahmed bin İbrahim yaylalara yürüdü. İmparator İkinci Dawit çok daha büyük bir orduyla geliyor. Bir vakanüvis, Müslümanların kara bir boğanın derisindeki beyaz leke gibi göründüğünü söyler.",
+   "Ahmed üç grup kuruyor: sağda Harlalar, solda Somaliler, merkezde en iyi adamları. Saldırmak istiyorlar. Onları tutuyor: onlar sizinle dövüşmeye başlamadan dövüşmeyin.",
+   "Etiyopyalılar art arda üç hat halinde sağ kanada hücum ediyor. Harlalar dayanıyor. Dövüş değirmen taşı gibi dönüp duruyor.",
+   "Solda Somaliler sayıca çok az. Birçoğu kaçıyor ve üç bin kişi öldürülüyor. Önderleri Matan kalanlarla birlikte durup dövüşüyor.",
+   "Toz öyle yoğun ki kimse göremiyor. Kimi Etiyopyalılar yanlışlıkla birbirini öldürüyor. Sonra imamın atlıları merkezden çıkıyor ve büyük ordu gerilemeye başlıyor.",
+   "Etiyopyalılar arkalarındaki adamların üstüne itiliyor ve binlercesi ölüyor. Ahmed kazandı ama kendi adamları eve dönmek istiyor. İki yıl sonra geri geliyor ve savaş bin beş yüz kırk üçe dek sürüyor."
+  ]
+ }
 }

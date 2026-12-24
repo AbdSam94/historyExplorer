@@ -11,27 +11,101 @@
   ],
   [
    29.62,
-   7.19
+   10.09
   ],
   [
-   37.61,
+   40.51,
    7.7
   ],
   [
-   46.11,
+   49.01,
    10.01
   ],
   [
-   56.92,
+   59.82,
    11.09
   ]
  ],
  "lines": [
   "July, fourteen fifty-three. The French besiege Castillon, to win back the south-west of France. Old John Talbot, the most famous English commander, rides through the night. He surprises the French archers in a priory, and drives them out.",
   "Then somebody reports that the French are leaving. Dust is rising behind their camp. But it is only the servants, with the horses. Talbot does not wait for the rest of his army.",
-  "He attacks the camp on foot. Behind the wall stand up to three hundred guns. One shot goes through several men.",
+  "His men attack the camp on foot. He alone stays on his white horse. Behind the wall stand up to three hundred guns. One shot goes through several men.",
   "The rest of the English come up, in groups, and run into the same fire. For more than an hour, they try to climb the wall.",
   "A thousand Breton horsemen charge the English, from the side. Talbot's horse is hit, and falls on him, and he is killed. His son dies beside him.",
   "The English run for the river. In October, Bordeaux gives up. After a hundred and sixteen years, the Hundred Years' War is over. And guns have decided its last battle."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.54
+   ],
+   [
+    18.14,
+    12.79
+   ],
+   [
+    31.73,
+    16.73
+   ],
+   [
+    49.26,
+    9.35
+   ],
+   [
+    59.42,
+    12.55
+   ],
+   [
+    72.76,
+    13.02
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وثلاثة وخمسين. يحاصر الفرنسيون كاستيون لاستعادة الجنوب الغربي. يركب جون تالبوت المسن طوال الليل مع ألف وثلاثمئة فارس، ويباغت الرماة في الدير ويطردهم.",
+   "ثم يبلغ أحدهم أن الفرنسيين يرحلون لأن الغبار يرتفع خلف المعسكر. إنهم مجرد خدم مع الخيول. لا ينتظر تالبوت بقية جيشه.",
+   "يهاجم رجاله المعسكر على الأقدام، ويبقى هو وحده على حصانه الأبيض. لدى جان بورو، قائد مدفعية الملك، ما يصل إلى ثلاثمئة مدفع خلف السور. وتخترق الطلقة الواحدة عدة رجال.",
+   "يصل بقية الإنجليز في جماعات ويقعون في النيران نفسها. ولأكثر من ساعة يحاولون تسلق السور.",
+   "يهجم ألف فارس بريتوني على الإنجليز من الجانب. يُصاب حصان تالبوت ويسقط عليه، ويقتله رامٍ بفأس. ويموت ابنه بجانبه.",
+   "يركض الإنجليز نحو النهر. وفي أكتوبر تستسلم بوردو. بعد مئة وست عشرة سنة انتهت حرب المئة عام، وحسمت المدافع معركتها الأخيرة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.1
+   ],
+   [
+    14.7,
+    12.22
+   ],
+   [
+    27.71,
+    13.68
+   ],
+   [
+    42.2,
+    7.82
+   ],
+   [
+    50.82,
+    9.6
+   ],
+   [
+    61.21,
+    10.81
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz elli üç. Fransızlar güneybatıyı geri almak için Castillon'u kuşatır. Yaşlı John Talbot bin üç yüz atlıyla bütün gece yol alır, manastırdaki okçuları gafil avlar ve kovar.",
+   "Sonra biri, kampın arkasında toz kalktığı için Fransızların gittiğini bildirir. Oysa bunlar yalnızca atlı hizmetkârlardır. Talbot ordusunun kalanını beklemez.",
+   "Adamları kampa yaya saldırır. Yalnız o, beyaz atının üstünde kalır. Kralın topçu ustası Jean Bureau'nun duvarın arkasında üç yüz kadar topu vardır. Tek atış birkaç adamı birden deler.",
+   "İngilizlerin kalanı gruplar halinde gelip aynı ateşe koşar. Bir saatten fazla duvara tırmanmaya çalışırlar.",
+   "Bin Breton atlısı İngilizlere yandan hücum eder. Talbot'un atı vurulup üstüne düşer, bir okçu onu baltayla öldürür. Oğlu yanında ölür.",
+   "İngilizler nehre koşar. Ekimde Bordeaux teslim olur. Yüz on altı yıl sonra Yüz Yıl Savaşları biter, son savaşının sonucunu toplar belirlemiştir."
+  ]
+ }
 }

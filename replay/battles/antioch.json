@@ -184,7 +184,7 @@
    "end": "12:00",
    "play": 38,
    "title": "Winter: hunger",
-   "text": "The food runs out, and many people starve or leave. Two armies come to save the city, on 31 December and 9 February. Horsemen led by Bohemond help to beat them both.",
+   "text": "The food runs out, and many people starve or leave. Two armies come to save the city, on 31 December and 9 February. Horsemen led by Bohemond help to beat them both. Three small forts are built to close the gates.",
    "sure": [
     [
      "attested",
@@ -509,7 +509,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
+     "norman-foot",
      1.0
     ]
    ],
@@ -696,7 +696,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
+     "norman-foot",
      1.0
     ]
    ],
@@ -1792,7 +1792,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "azap",
+     "saracen",
      1.0
     ]
    ],
@@ -1934,15 +1934,15 @@
     ],
     [
      363.0,
-     109.0
+     80.0
     ],
     [
      -295.0,
-     86.0
+     0.0
     ],
     [
-     -1042.0,
-     -111.0
+     -1100.0,
+     -215.0
     ],
     [
      -1272.0,
@@ -1986,6 +1986,42 @@
    "r": 22.0,
    "f": -232.0,
    "note": "One of the great cities of the East."
+  },
+  {
+   "name": "Fortified bridge",
+   "kind": "bridge",
+   "r": -700.0,
+   "f": -45.0,
+   "note": "The road to the sea crossed the Orontes here.",
+   "length": 110,
+   "turn": -16
+  },
+  {
+   "name": "Malregard",
+   "kind": "fort",
+   "r": 1330.0,
+   "f": -650.0,
+   "note": "A small fort of the crusaders, built in the winter.",
+   "size": 110,
+   "from": "09:30"
+  },
+  {
+   "name": "Fort before the bridge gate",
+   "kind": "fort",
+   "r": -790.0,
+   "f": 170.0,
+   "note": "Built in March 1098. The place is approximate.",
+   "size": 110,
+   "from": "11:00"
+  },
+  {
+   "name": "Tancred's fort",
+   "kind": "fort",
+   "r": -1480.0,
+   "f": -560.0,
+   "note": "Built in March 1098 before the gate of Saint George. The place is approximate.",
+   "size": 110,
+   "from": "11:30"
   }
  ],
  "alternatives": [],

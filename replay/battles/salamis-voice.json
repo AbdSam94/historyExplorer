@@ -33,5 +33,79 @@
   "There is no room to turn. Persian ships run into each other, while more push in from behind. The Phoenicians are driven onto the shore. The king's own brother, an admiral, is killed.",
   "A wedge of Greek ships cuts the fleet in two. Queen Artemisia, who fights for Persia, is being chased. She escapes by ramming a ship of her own side. Xerxes thinks that she has sunk a Greek.",
   "What is left of the fleet turns and flees for its harbour. Outside the straits, the ships of Aegina are waiting for them. About three hundred Persian ships are lost, and about forty Greek. Winter is coming, and without a fleet, Xerxes cannot feed such an army. He takes most of it home. But he leaves a strong force behind in Greece. There will be one more battle."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.22
+   ],
+   [
+    20.82,
+    16.76
+   ],
+   [
+    38.38,
+    13.06
+   ],
+   [
+    52.24,
+    13.37
+   ],
+   [
+    66.41,
+    14.14
+   ],
+   [
+    81.36,
+    15.14
+   ]
+  ],
+  "lines": [
+   "عام أربعمئة وثمانين قبل الميلاد. يريد قادة السفن الإغريق الرحيل. يرسل ثيميستوكليس خادمه سيكينوس ليخبر خشايارشا أنهم على وشك الهرب. فيأمر خشايارشا أسطوله بإغلاق المضيق، ويجدف بحارته طوال الليل.",
+   "يدخل الأسطول الفارسي من الشرق. يتقدم الفينيقيون من جهة البر، والإغريق الإيونيون من جهة الجزيرة. يواجه الأثينيون الفينيقيين، ويمسك الإسبرطيون والإيجينيون الطرف الآخر.",
+   "يجدف الإغريق ببطء إلى الخلف ويستدرجون السفن الفارسية المزدحمة إلى عمق القناة. ثم تندفع سفينة وتصدم، فيتبعها الصف كله.",
+   "لا متسع للدوران، فتتشابك السفن الفارسية بينما تدفع أخرى من الخلف. يُدفع الفينيقيون إلى ساحل البر، ويُقتل أريابيغنيس شقيق الملك وأميراله.",
+   "يشق إسفين من السفن الإغريقية الأسطول نصفين. وتنجو أرتميسيا ملكة هاليكارناسوس بصدم سفينة من جانبها، فيظن خشايارشا أنها أغرقت سفينة إغريقية.",
+   "يستدير ما بقي من الأسطول نحو مينائه فيقع في الإيجينيين المنتظرين خارجًا. ينزل أريستيديس في بسيتاليا ويقتل الفرس هناك. ويعود خشايارشا بمعظم جيشه إلى بلاده."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.29
+   ],
+   [
+    17.89,
+    12.26
+   ],
+   [
+    30.95,
+    9.46
+   ],
+   [
+    41.21,
+    12.03
+   ],
+   [
+    54.04,
+    13.31
+   ],
+   [
+    68.15,
+    14.13
+   ]
+  ],
+  "lines": [
+   "Milattan önce dört yüz seksen. Yunan kaptanlar gitmek ister. Themistokles, hizmetkârı Sikinnos'u Kserkses'e yollayıp kaçmak üzere olduklarını söyletir. Kserkses donanmasına boğazı kapatmasını emreder, kürekçileri bütün gece çeker.",
+   "Pers donanması doğudan girer. Anakara yanında Fenikeliler, ada yanında İyonlar öndedir. Atinalılar Fenikelilerin karşısında, Spartalılar ve Aiginalılar öteki uçtadır.",
+   "Yunanlar yavaşça geri kürek çekip sıkışık Pers gemilerini kanalın içine çeker. Sonra bir gemi ileri fırlayıp mahmuzlar ve bütün hat onu izler.",
+   "Dönecek yer yoktur; Pers gemileri birbirine dolanırken arkadan yenileri iter. Fenikeliler anakara kıyısına sürülür. Kralın kardeşi ve amirali Ariabignes ölür.",
+   "Yunan gemilerinden bir kama donanmayı ikiye böler. Halikarnassos kraliçesi Artemisia kendi tarafından bir gemiyi mahmuzlayarak kurtulur. Kserkses onun bir Yunan gemisi batırdığını sanır.",
+   "Donanmadan geriye kalan limanına döner ve dışarıda bekleyen Aiginalıların kucağına düşer. Aristides Psyttaleia'ya çıkıp oradaki Persleri öldürür. Kserkses ordusunun çoğunu yurduna götürür."
+  ]
+ }
 }

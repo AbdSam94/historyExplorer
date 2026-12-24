@@ -33,5 +33,79 @@
   "Now Marlborough calls the redcoats back, from the north. A fold in the ground hides them, as they march to the centre. Villeroi notices nothing.",
   "Danish riders go round the end of the French line, and appear on its flank. The whole French right breaks. Then Ramillies falls.",
   "The retreat becomes a rout, and the British cavalry chases it until midnight. Within weeks, Brussels, Antwerp, and Ghent open their gates."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.45
+   ],
+   [
+    15.05,
+    17.14
+   ],
+   [
+    33.0,
+    15.73
+   ],
+   [
+    49.53,
+    12.01
+   ],
+   [
+    62.34,
+    10.8
+   ],
+   [
+    73.93,
+    12.1
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وستة. نشر المارشال فيلروا جيشه في قوس طويل خلف القرى. يقف مارلبورو داخل القوس فيستطيع نقل الرجال من جانب إلى آخر أسرع.",
+   "في الواحدة تفتح المدافع النار. يأخذ الحرس الهولندي تافيير في الجنوب. وفي الشمال يعبر أصحاب المعاطف الحمراء البريطانيون الجدول نحو أوفو، فيرسل فيلروا إلى هناك مزيدًا من الرجال.",
+   "يقاتل فرسان أوفركيرك الهولنديون الحرس الفرنسي في السهل الجنوبي. يندفع الدوق بنفسه فيسقط عن حصانه. وتطيح قذيفة برأس الضابط الذي كان يساعده على الركوب ثانية.",
+   "يستدعي مارلبورو أصحاب المعاطف الحمراء من الشمال. تخفيهم ثنية في الأرض وهم يسيرون إلى القلب. ولا يلاحظ فيلروا شيئًا.",
+   "يلتف فرسان دنماركيون حول طرف الصف الفرنسي ويظهرون على جناحه. ينهار اليمين الفرنسي كله. ثم تسقط راميي.",
+   "يتحول الانسحاب إلى فرار ويطارده الفرسان البريطانيون حتى منتصف الليل. وتفتح بروكسل وأنتويرب وغنت أبوابها خلال أسابيع."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.26
+   ],
+   [
+    14.86,
+    12.8
+   ],
+   [
+    28.47,
+    12.4
+   ],
+   [
+    41.67,
+    9.99
+   ],
+   [
+    52.46,
+    8.98
+   ],
+   [
+    62.24,
+    8.56
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz altı. Mareşal Villeroi ordusunu köylerin ardında uzun bir yay halinde yaymıştır. Marlborough yayın içindedir, bu yüzden askerleri bir yandan ötekine daha çabuk kaydırabilir.",
+   "Saat birde toplar ateş açar. Güneyde Hollanda muhafızları Taviers'yi alır. Kuzeyde İngiliz kırmızı ceketlileri dereyi geçip Offus'a yönelir, Villeroi oraya durmadan asker yollar.",
+   "Overkirk'in Hollanda süvarisi güney ovasında Fransız muhafızlarıyla dövüşür. Dük bizzat dalar ve atından düşer. Yeniden binmesine yardım eden subayın başını bir gülle koparır.",
+   "Marlborough kırmızı ceketlileri kuzeyden geri çağırır. Merkeze yürürlerken bir arazi kıvrımı onları gizler. Villeroi hiçbir şey fark etmez.",
+   "Danimarka atlıları Fransız hattının ucundan dolanıp yanında belirir. Bütün Fransız sağı çöker. Sonra Ramillies düşer.",
+   "Çekilme bozguna döner, İngiliz süvarisi gece yarısına dek kovalar. Brüksel, Anvers ve Gent haftalar içinde kapılarını açar."
+  ]
+ }
 }

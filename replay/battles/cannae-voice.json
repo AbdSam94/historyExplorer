@@ -48,5 +48,109 @@
   "The Numidians chase the fleeing riders. Hasdrubal turns back, and charges the Roman infantry from behind. The largest army Rome had ever sent out is surrounded, with no room to use its numbers.",
   "The killing goes on for hours, from the outside in. The consul Paullus dies here. So does Servilius, a consul of the year before. Livy counts about forty-eight thousand Roman dead. Polybius says seventy thousand.",
   "Some thousands cut their way out to the camps. Varro reaches the town of Venusia with a few dozen riders. Hannibal has lost roughly six to eight thousand men. It was one of the worst days in the history of Rome."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.0
+   ],
+   [
+    22.6,
+    16.2
+   ],
+   [
+    39.6,
+    14.73
+   ],
+   [
+    55.13,
+    15.26
+   ],
+   [
+    71.19,
+    14.32
+   ],
+   [
+    86.31,
+    14.24
+   ],
+   [
+    101.35,
+    13.05
+   ],
+   [
+    115.2,
+    10.34
+   ],
+   [
+    126.34,
+    21.6
+   ]
+  ],
+  "lines": [
+   "عام مئتين وستة عشر قبل الميلاد. عند الفجر يقود فارو، القنصل صاحب القيادة في ذلك اليوم، الجيش الروماني عبر نهر أوفيدوس وينضم إلى قوات المعسكر الأصغر. يرسل حنبعل مقلاعيه ورماحيه أولًا، ثم يعبر بالبقية من موضعين.",
+   "يرصّ فارو المشاة الرومان أعمق بكثير من المعتاد ليخترق الوسط. يرد حنبعل بهلال: الغال والإسبان يبرزون إلى الأمام، والليبيون المخضرمون ينتظرون عند الطرفين.",
+   "تتبادل القوات الخفيفة الرماح وحجارة المقاليع بين الصفين، ولا يحقق أي طرف مكسبًا كبيرًا. يقول ليفيوس إن ريحًا جنوبية شرقية دفعت الغبار في وجوه الرومان.",
+   "يهجم فرسان صدربعل الغال والإسبان على طول النهر. يترجل كثير من الفرسان المحصورين ويقاتلون راجلين. ويُقتل الفرسان الرومان الأقل عددًا أو يُطردون على طول الضفة.",
+   "تصطدم الفيالق بالهلال فتسوّيه ثم تدفعه إلى الداخل. يبقى حنبعل وأخوه ماجو مع الغال والإسبان وهم يتراجعون. ويتزاحم الرومان في الفراغ.",
+   "يستدير الليبيون إلى الداخل ويضربون جانبي المشاة الرومان المتراصين. يدور صدربعل خلف الرومان ليساعد النوميديين، فيفر فرسان فارو الحلفاء قبل وصوله.",
+   "يطارد النوميديون الفرسان الفارين بينما ينقضّ صدربعل على مؤخرة الرومان. المشاة الآن محاصرون ولا متسع لهم للاستفادة من كثرتهم.",
+   "يُقتل الجيش المحاصر من الخارج إلى الداخل. يموت القنصل باولوس، وكذلك سيرفيليوس قنصل العام السابق.",
+   "يشق بضعة آلاف طريقهم إلى المعسكرين، ويصل فارو إلى فينوسيا مع بضع عشرات من الفرسان. ويُصد حرس المعسكر الذي أُرسل ضد معسكر حنبعل ويؤسر. خسر حنبعل نحو خمسة آلاف وسبعمئة رجل بحسب بوليبيوس، ونحو ثمانية آلاف بحسب ليفيوس."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.32
+   ],
+   [
+    19.92,
+    14.55
+   ],
+   [
+    35.27,
+    13.25
+   ],
+   [
+    49.32,
+    14.22
+   ],
+   [
+    64.33,
+    12.85
+   ],
+   [
+    77.98,
+    12.59
+   ],
+   [
+    91.37,
+    9.42
+   ],
+   [
+    101.58,
+    7.0
+   ],
+   [
+    109.39,
+    16.97
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz on altı. Gün ağarırken o günün komutanı konsül Varro, Roma ordusunu Aufidus'un karşısına geçirir ve küçük kamptaki birliklerle birleşir. Hannibal önce sapancılarını ve mızrakçılarını yollar, sonra geri kalanları iki noktadan geçirir.",
+   "Varro, ortayı yarmak için Roma piyadesini her zamankinden çok daha derin dizer. Hannibal hilalle karşılık verir: Galyalılar ve İspanyollar öne doğru bombeleşir, kıdemli Libyalılar iki uçta bekler.",
+   "Hafif birlikler iki hat arasında cirit, sapan taşı ve mızrak atar. İki taraf da pek bir şey kazanmaz. Livius, güneydoğudan esen rüzgârın tozu Romalıların yüzüne savurduğunu söyler.",
+   "Hasdrubal'ın Galyalı ve İspanyol atlıları nehir boyunca saldırır. Sıkışan birçok süvari atından inip yaya dövüşür. Sayıca az olan Roma süvarisi kılıçtan geçirilir ya da kıyı boyunca kovalanır.",
+   "Lejyonlar hilale çarpar, onu önce düzleştirir, sonra içeri iter. Hannibal ve kardeşi Mago, geri çekilen Galyalılar ve İspanyolların yanında kalır. Romalılar boşluğa doluşur.",
+   "Libyalılar içe dönüp sıkışık Roma piyadesinin iki yanına vurur. Hasdrubal, Numidyalılara yardım için Romalıların arkasından dolanır; Varro'nun müttefik süvarisi o varmadan kaçar.",
+   "Numidyalılar kaçan süvariyi kovalarken Hasdrubal Roma'nın gerisine döner. Piyade artık kuşatılmıştır ve sayısını kullanacak yeri yoktur.",
+   "Kuşatılan ordu dıştan içe doğru öldürülür. Konsül Paullus ölür; bir önceki yılın konsülü Servilius da.",
+   "Birkaç bin kişi yararak kamplara ulaşır; Varro birkaç düzine atlıyla Venusia'ya varır. Hannibal'ın kampına yollanan kamp muhafızları püskürtülüp esir alınır. Hannibal'ın kaybı Polybios'a göre yaklaşık beş bin yedi yüz, Livius'a göre yaklaşık sekiz bin kişidir."
+  ]
+ }
 }

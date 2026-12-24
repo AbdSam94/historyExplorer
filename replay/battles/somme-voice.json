@@ -33,5 +33,79 @@
   "In September, something new crawls out of the mist. It is the first attack with tanks in history. Many of them break down. But the front moves two kilometres.",
   "Rain turns the field into a swamp. The last attack ends in snow, in November.",
   "The allies have gone forward about ten kilometres. More than a million men are dead, wounded, or missing."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.95
+   ],
+   [
+    24.55,
+    16.79
+   ],
+   [
+    42.13,
+    12.03
+   ],
+   [
+    54.97,
+    13.85
+   ],
+   [
+    69.62,
+    14.14
+   ],
+   [
+    84.56,
+    13.44
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وستة عشر. أسبوعًا كاملًا أطلقت المدافع على الخنادق الألمانية. في السابعة والنصف تدوي الصفارات. الملاجئ عميقة والرشاشات ما زالت هناك. في هذا اليوم وحده يخسر البريطانيون سبعة وخمسين ألف رجل، منهم أكثر من تسعة عشر ألف قتيل.",
+   "يبلغ الفرنسيون عند النهر والبريطانيون بجانبهم كل أهدافهم تقريبًا. وفي الرابع عشر من يوليو يقتحم هجوم مباغت قبل الفجر الخط الثاني. لكن الفرسان يصلون متأخرين.",
+   "يتحول الصيف إلى قتال على غابات وتلال منفردة. يصمد جنوب أفريقيون في غابة ديلفيل ستة أيام. ويأخذ أستراليون أنقاض بوزيير.",
+   "قرب فلير يزحف شيء جديد من الضباب. إنه أول هجوم بالدبابات في التاريخ. من تسعة وأربعين آلة يتعطل كثير، لكن الجبهة تتقدم كيلومترين.",
+   "تسقط تيبفال أخيرًا بعد تأخر ثلاثة أشهر. يحول المطر الساحة إلى مستنقع. وينتهي الهجوم الأخير عند جدول أنكر في الثلج يوم الثامن عشر من نوفمبر.",
+   "تقدم الحلفاء نحو عشرة كيلومترات. أكثر من مليون رجل بين قتيل وجريح ومفقود. وفي الربيع ينسحب الألمان من تلقاء أنفسهم إلى خط أقوى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.89
+   ],
+   [
+    20.49,
+    12.7
+   ],
+   [
+    33.99,
+    11.05
+   ],
+   [
+    45.84,
+    11.19
+   ],
+   [
+    57.83,
+    9.71
+   ],
+   [
+    68.34,
+    11.71
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz on altı. Toplar bir hafta boyunca Alman siperlerini dövmüştür. Yedi buçukta düdükler çalar. Sığınaklar derindir, makineli tüfekler hâlâ oradadır. İngilizler yalnız bu günde elli yedi bin kişi yitirir, bunların on dokuz binden fazlası ölüdür.",
+   "Nehir kıyısındaki Fransızlar ve yanlarındaki İngilizler hedeflerinin neredeyse hepsine ulaşır. On dört Temmuz'da şafaktan önceki baskın ikinci hattı yarar. Ama süvari çok geç gelir.",
+   "Yaz, tek tek ormanlar ve tepeler için bir dövüşe döner. Güney Afrikalılar Delville Ormanı'nı altı gün tutar. Avustralyalılar Pozières'in yıkıntılarını alır.",
+   "Flers yakınında sisin içinden yeni bir şey sürünerek çıkar. Tarihteki ilk tank saldırısıdır. Kırk dokuz makinenin çoğu bozulur, ama cephe iki kilometre ilerler.",
+   "Thiepval üç ay gecikmeyle sonunda düşer. Yağmur alanı bataklığa çevirir. Ancre deresindeki son saldırı on sekiz Kasım'da karda biter.",
+   "Müttefikler yaklaşık on kilometre ilerlemiştir. Bir milyondan fazla kişi ölü, yaralı ya da kayıptır. İlkbaharda Almanlar kendiliğinden daha güçlü bir hatta çekilir."
+  ]
+ }
 }

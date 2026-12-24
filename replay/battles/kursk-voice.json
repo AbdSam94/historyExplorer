@@ -38,5 +38,89 @@
   "The twelfth of July. Hundreds of Soviet tanks charge, on a narrow strip of land between a river and a railway. They lose far more tanks than the Germans do. But the Germans do not break through.",
   "On the same day, further north, the Red Army strikes the Germans from behind. And the Allies have landed in Sicily. Hitler stops the offensive. It was the last great attack that Germany would make in the east.",
   "In August, it is the Red Army that attacks. Belgorod is freed on the fifth, and Kharkov on the twenty-third. The price is terrible, for both sides, and higher for the Soviets. But from now on, the German armies in the east are mostly in retreat."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.5
+   ],
+   [
+    20.1,
+    12.7
+   ],
+   [
+    33.6,
+    12.0
+   ],
+   [
+    46.4,
+    11.34
+   ],
+   [
+    58.54,
+    13.96
+   ],
+   [
+    73.31,
+    14.91
+   ],
+   [
+    89.02,
+    16.9
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وثلاثة وأربعين. يريد هتلر قطع نتوء كورسك من الشمال والجنوب. ينتظر دبابات جديدة. يعرف الجيش الأحمر ما هو آتٍ فيتحصن ثلاثة أشهر بالخنادق والألغام واحتياطات هائلة خلف الخطوط.",
+   "يهاجم جيش مودل التاسع من الشمال، وهوت وكمبف من الجنوب. في الشمال يتقدم الألمان نحو عشرة كيلومترات في اليوم الأول ثم يتعثرون.",
+   "خمسة أيام يتقاتل الرجال والدبابات على قرية عند السكة الحديدية وحافة منخفضة. وبحلول العاشر من يوليو أُوقف الهجوم الشمالي.",
+   "تخترق دبابات هوت الأحزمة الأولى وتنعطف نحو محطة بروخوروفكا. وقد جاء جيش دبابات سوفيتي جديد من الاحتياط لملاقاتها.",
+   "تهجم مئات الدبابات السوفيتية على فرق دبابات الإس إس في شريط ضيق بين نهر وسكة حديد. يخسر السوفيت دبابات أكثر بكثير، لكن الألمان لا يخترقون.",
+   "في اليوم نفسه يهاجم الجيش الأحمر الألمان قرب أوريول خلف ظهر مودل. ونزل الحلفاء في صقلية. يوقف هتلر الهجوم ويسحب مودل قوات لإنقاذ أوريول.",
+   "في الثالث من أغسطس يضرب السوفيت في الجنوب. تتحرر بيلغورود في الخامس من أغسطس وخاركوف في الثالث والعشرين من أغسطس. ومن الآن يكون الألمان في الشرق في انسحاب معظم الوقت."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.3
+   ],
+   [
+    16.9,
+    9.18
+   ],
+   [
+    26.88,
+    9.17
+   ],
+   [
+    36.85,
+    9.47
+   ],
+   [
+    47.12,
+    11.44
+   ],
+   [
+    59.36,
+    12.3
+   ],
+   [
+    72.46,
+    10.52
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk üç. Hitler Kursk çıkıntısını kuzeyden ve güneyden kesmek ister. Yeni tankları bekler. Kızıl Ordu ne geleceğini bilir ve üç ay boyunca siperler, mayınlar ve hatların ardında dev yedeklerle hazırlanır.",
+   "Model'in Dokuzuncu Ordusu kuzeyden, Hoth ve Kempf güneyden saldırır. Kuzeyde Almanlar ilk gün yaklaşık on kilometre ilerler, sonra takılır.",
+   "Beş gün boyunca askerler ve tanklar bir demiryolu köyü ve alçak bir sırt için dövüşür. On Temmuz'a dek kuzey saldırısı durdurulmuştur.",
+   "Hoth'un tankları ilk kuşakları yarıp Prohorovka tren istasyonuna döner. Yedekten taze bir Sovyet tank ordusu onları karşılamaya gelmiştir.",
+   "Yüzlerce Sovyet tankı, nehirle demiryolu arasındaki dar şeritte SS tank tümenlerine hücum eder. Sovyetler çok daha fazla tank yitirir, ama Almanlar yarıp geçemez.",
+   "Aynı gün Kızıl Ordu, Model'in arkasında, Orel yakınında Almanlara saldırır. Müttefikler Sicilya'ya çıkmıştır. Hitler taarruzu durdurur, Model Orel'i kurtarmak için birlik çeker.",
+   "Üç Ağustos'ta Sovyetler güneyde vurur. Belgorod beş Ağustos'ta, Harkov yirmi üç Ağustos'ta özgürdür. Bundan sonra doğudaki Almanlar çoğunlukla geri çekilir."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "The German, Walloon and Italian troops leave the field. Only the old Spanish regiments stay, in a square like a fort. They beat back one charge after another.",
   "Enghien brings up his guns. The Spanish signal that they will talk. But some of them fire at him, and the French storm in, and at first, give no mercy.",
   "For more than a century, nobody had beaten Spanish infantry in the open. Their old commander lies dead, beside the chair in which he had been carried."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.05
+   ],
+   [
+    18.65,
+    11.77
+   ],
+   [
+    31.22,
+    15.02
+   ],
+   [
+    47.03,
+    12.82
+   ],
+   [
+    60.66,
+    13.06
+   ],
+   [
+    74.52,
+    12.08
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وثلاثة وأربعين. كتم دوق إنغيان خبر موت الملك. يقود جيشه عبر فجوة ضيقة بين الغابة والمستنقع تركها الإسبان مفتوحة. وعند الفجر يقف الجيشان وجهًا لوجه.",
+   "على اليمين يكسر غاسيون وإنغيان الفرسان الإسبان. وعلى اليسار يهاجم الفرنسيون خلافًا للأوامر فيُردّون وتضيع مدافعهم.",
+   "لا يطارد إنغيان الفرسان المهزومين. ينعطف يسارًا خلف الجيش الإسباني ويشق طريقه إلى الجناح الآخر. ويوقف الاحتياط الفرنسي الهجوم الإسباني من الأمام.",
+   "تترك القوات الألمانية والوالونية والإيطالية الساحة. لا تبقى إلا الأفواج الإسبانية القديمة في مربع كالحصن، وتصد هجومًا بعد هجوم.",
+   "يأتي إنغيان بمدافعه. يشير الإسبان إلى أنهم سيتفاوضون لكن بعضهم يطلق عليه النار. يقتحم الفرنسيون ولا يرحمون في البداية.",
+   "لأكثر من قرن لم يهزم أحد المشاة الإسبان في العراء. يرقد القائد المسن فونتين قتيلًا بجانب الكرسي الذي كان يُحمل عليه."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.77
+   ],
+   [
+    16.37,
+    9.17
+   ],
+   [
+    26.34,
+    11.98
+   ],
+   [
+    39.12,
+    10.61
+   ],
+   [
+    50.53,
+    10.64
+   ],
+   [
+    61.97,
+    9.2
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz kırk üç. Enghien Dükü kralın öldüğünü kimseye söylememiştir. Ordusunu, İspanyolların açık bıraktığı, orman ile bataklık arasındaki dar bir geçitten geçirir. Şafakta iki ordu yüz yüzedir.",
+   "Sağda Gassion ve Enghien İspanyol atlılarını bozar. Solda Fransızlar emre aykırı saldırır, püskürtülür ve toplarını yitirir.",
+   "Enghien yenilen atlıları kovalamaz. İspanyol ordusunun arkasından sola döner ve öteki kanada kadar yarar. Fransız yedekleri önde İspanyol saldırısını durdurur.",
+   "Alman, Valon ve İtalyan birlikleri alandan ayrılır. Yalnız eski İspanyol alayları kale gibi bir karede kalır. Hücumları birer birer püskürtürler.",
+   "Enghien toplarını getirir. İspanyollar görüşeceklerini işaret eder, ama kimisi ona ateş açar. Fransızlar içeri dalar ve başta kimseye aman vermez.",
+   "Yüzyıldan uzun süredir İspanyol piyadesini açık alanda kimse yenememişti. Yaşlı komutan Fontaine, taşındığı koltuğun yanında ölü yatar."
+  ]
+ }
 }

@@ -41,3 +41,4 @@ unit r_g b foot 6000 housecarl,fyrd -700,5000,180,900,150 Kiev, Mstislav Romanov
 -800,4000 | -900,3500 | -900,3300,180,400,300 | . | !*0.95 | !*0.02
 doubt disputed How many fought :: Older books give 80,000 men of Rus. Newer estimates go from 8,000 to 30,000 with the Cumans. The replay shows about 22,000.
 doubt disputed What the chronicles leave out :: The chronicles of Rus blame the Cumans or the quarrels of the princes, and they contradict each other. No Mongol account describes the battle in detail.
+doubt disputed The date :: Both 31 May and 16 June 1223 are given.

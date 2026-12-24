@@ -33,5 +33,79 @@
   "Nearly an hour later, a hundred and seventy more aircraft come. The battleship Nevada tries to reach the open sea, under fire. She runs herself aground, so that she will not block the channel.",
   "Admiral Nagumo does not send a third wave. The docks, and the fuel, are untouched. And the American aircraft carriers were at sea. Six of the eight battleships will fight again.",
   "More than two thousand four hundred Americans are dead. The next day, the United States is at war with Japan. Three days later, it is at war with Germany and Italy too. And at home, a hundred and twenty thousand people of Japanese descent will be locked up."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.45
+   ],
+   [
+    23.05,
+    16.19
+   ],
+   [
+    40.05,
+    15.7
+   ],
+   [
+    56.55,
+    11.57
+   ],
+   [
+    68.92,
+    14.92
+   ],
+   [
+    84.64,
+    20.36
+   ]
+  ],
+  "lines": [
+   "في السابع من ديسمبر ألف وتسعمئة وواحد وأربعين تقف ست حاملات طائرات يابانية على بعد ثلاثمئة وسبعين كيلومترًا شمال هاواي. عبرت المحيط سرًا. ترى محطة رادار سحابة من الطائرات. يظنها الضابط المناوب أمريكية ويقول لا داعي للقلق.",
+   "منذ السابع وثماني وأربعين دقيقة تصل مئة وثلاث وثمانون طائرة. تطير قاذفات الطوربيد منخفضة فوق الماء نحو صف البوارج، بينما تضرب أخرى المطارات. ولم تُعلن حرب.",
+   "في نحو الثامنة وثماني دقائق تخترق قنبلة البارجة أريزونا وتفجر ذخيرتها. يموت عليها ألف ومئة وسبعة وسبعون رجلًا. وتنقلب أوكلاهوما وفي داخلها المئات.",
+   "بعد نحو ساعة تأتي مئة وسبعون طائرة أخرى. تحاول البارجة نيفادا بلوغ عرض البحر تحت النار، ثم تجنح عمدًا كي لا تسد القناة.",
+   "لا يرسل الأميرال ناغومو موجة ثالثة. لم تُمس الأحواض ولا الوقود، وكانت حاملات الطائرات الأمريكية الثلاث في البحر. وستقاتل ست من البوارج الثماني من جديد.",
+   "قُتل ألفان وأربعمئة وثلاثة أمريكيين. في اليوم التالي تصبح الولايات المتحدة في حرب مع اليابان، وبعد ثلاثة أيام مع ألمانيا وإيطاليا أيضًا. وفي فبراير يبدأ احتجاز مئة وعشرين ألف شخص من أصل ياباني على الساحل الغربي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.1
+   ],
+   [
+    18.7,
+    12.53
+   ],
+   [
+    32.03,
+    13.14
+   ],
+   [
+    45.97,
+    11.12
+   ],
+   [
+    57.89,
+    11.4
+   ],
+   [
+    70.09,
+    15.55
+   ]
+  ],
+  "lines": [
+   "Yedi Aralık bin dokuz yüz kırk birde altı Japon uçak gemisi Hawaii'nin üç yüz yetmiş kilometre kuzeyindedir. Okyanusu gizlice geçmişlerdir. Bir radar istasyonu uçak bulutu görür. Nöbetçi subay onları Amerikan uçağı sanır ve kaygılanmayın der.",
+   "Yedi kırk sekizden başlayarak yüz seksen üç uçak gelir. Torpido uçakları suyun üstünde alçaktan Zırhlılar Sırası'na uçar, ötekiler hava alanlarını vurur. Savaş ilan edilmemiştir.",
+   "Sekizi sekiz geçe sularında bir bomba Arizona zırhlısının derinine girip cephanesini patlatır. Gemide bin yüz yetmiş yedi kişi ölür. Oklahoma içinde yüzlerce kişiyle alabora olur.",
+   "Yaklaşık bir saat sonra yüz yetmiş uçak daha gelir. Nevada zırhlısı ateş altında açık denize ulaşmaya çalışır ve geçidi tıkamamak için kendini karaya oturtur.",
+   "Amiral Nagumo üçüncü dalgayı yollamaz. Tersaneye ve yakıta dokunulmamıştır, üç Amerikan uçak gemisi de denizdedir. Sekiz zırhlının altısı yeniden savaşacaktır.",
+   "İki bin dört yüz üç Amerikalı ölmüştür. Ertesi gün Amerika Birleşik Devletleri Japonya'yla, üç gün sonra Almanya ve İtalya'yla da savaştadır. Şubatta batı kıyısındaki Japon kökenli yüz yirmi bin kişi kapatılmaya başlanır."
+  ]
+ }
 }

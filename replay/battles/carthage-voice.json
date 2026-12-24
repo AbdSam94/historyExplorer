@@ -33,5 +33,79 @@
   "Then the Carthaginians do something nobody expected. In secret, they have cut a new channel from the harbour to the sea. Out of it row some fifty new ships. But they wait three days before they fight, and they lose the battle. The Romans take the quay, right beside the harbour.",
   "The spring of one forty-six BC. The last attack begins from the harbour. Three streets lead up to the citadel, between tall houses. The Romans fight for them for six days, house by house, and floor by floor. They cross from roof to roof on planks. Behind them, everything burns.",
   "Fifty thousand people come out, and are sold as slaves. Carthage is gone. Scipio watches it burn, and weeps. He is thinking that one day, this could happen to Rome."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.49
+   ],
+   [
+    20.09,
+    9.76
+   ],
+   [
+    30.65,
+    10.86
+   ],
+   [
+    42.31,
+    13.09
+   ],
+   [
+    56.2,
+    13.84
+   ],
+   [
+    70.83,
+    15.68
+   ]
+  ],
+  "lines": [
+   "عام مئة وتسعة وأربعين قبل الميلاد. تنزل روما جيشًا وتطلب السلاح والرهائن فتسلمها قرطاج. ثم تأمر روما الناس بترك مدينتهم. فيغلقون الأبواب ويصنعون أسلحة جديدة ليلًا ونهارًا. ويفشل هجومان.",
+   "لا يحقق القادة الجدد أفضل من ذلك. يغير القائد القرطاجي صدربعل من الجنوب ثم يتولى أمر المدينة.",
+   "يبني سكيبيو إيميليانوس، حفيد الأسرة التي هزمت حنبعل، سورًا عبر الجانب البري وسدًا حجريًا عبر مدخل الميناء.",
+   "يشق القرطاجيون قناة جديدة إلى البحر ويخرجون بخمسين سفينة جديدة. وبعد ثلاثة أيام يخسرون المعركة، ويأخذ الرومان الرصيف بجانب الميناء.",
+   "يبدأ الهجوم الأخير من الميناء. يقاتل الرومان ستة أيام في ثلاثة شوارع من البيوت العالية، طابقًا بعد طابق، حتى بيرصا. والنيران تشتعل خلفهم.",
+   "يخرج خمسون ألف شخص ويُباعون عبيدًا. يستسلم صدربعل. ويُروى أن زوجته ألقت بنفسها وأبنائها في المعبد المحترق. ويبكي سكيبيو وهو يفكر في مستقبل روما نفسها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.34
+   ],
+   [
+    17.94,
+    8.38
+   ],
+   [
+    27.13,
+    6.5
+   ],
+   [
+    34.43,
+    9.68
+   ],
+   [
+    44.91,
+    10.17
+   ],
+   [
+    55.89,
+    12.76
+   ]
+  ],
+  "lines": [
+   "Milattan önce yüz kırk dokuz. Roma ordu çıkarır, silah ve rehine ister. Kartaca verir. Sonra Roma halka kentlerini bırakmalarını emreder. Halk kapıları kapatır, gece gündüz yeni silah yapar. İki saldırı başarısız olur.",
+   "Yeni komutanlar da daha iyisini yapamaz. Kartacalı general Hasdrubal güneyden akınlar yapar, sonra kentin yönetimini alır.",
+   "Hannibal'ı yenen ailenin torunu Scipio Aemilianus kara tarafına duvar, liman ağzına taş set yapar.",
+   "Kartacalılar denize yeni bir kanal açıp elli yeni gemiyle çıkar. Üç gün sonra savaşı yitirirler. Romalılar limanın yanındaki rıhtımı alır.",
+   "Son saldırı limandan başlar. Romalılar yüksek evli üç sokakta altı gün boyunca kat kat, Byrsa'ya kadar dövüşür. Arkalarında yangınlar sürer.",
+   "Elli bin kişi çıkar ve köle olarak satılır. Hasdrubal teslim olur. Geleneğe göre karısı kendini ve çocuklarını yanan tapınağa atar. Scipio ağlar ve Roma'nın kendi geleceğini düşünür."
+  ]
+ }
 }

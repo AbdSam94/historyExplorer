@@ -608,5 +608,15 @@
 "Each figure stands for about {n} men and is drawn about six times life size so you can see it. From far away fewer and larger figures are drawn, so the armies stay visible. In 2D every block stands for the same number, so more blocks means a larger army. Each group of blocks is as wide as the unit's front, and its depth follows from the number of blocks. Label colours tell the sides apart. {t} Distances on the ground are to scale. Heights are drawn {n2} times taller. Fallen figures stay where they fell. How each company moves inside its unit, and the ground at the far edges, are drawn from imagination.": "كل شخصية تمثل نحو {n} من الرجال، ورُسمت بنحو ستة أضعاف حجمها الحقيقي لتستطيع رؤيتها. ومن بعيد تُرسم شخصيات أقل وأكبر لتبقى الجيوش ظاهرة. في المخطط يمثل كل مربع العدد نفسه، فكلما زادت المربعات كبر الجيش. وعرض كل مجموعة مربعات هو عرض جبهة الوحدة، أما عمقها فيتبع عدد المربعات. وألوان الأسماء تميز بين الطرفين. {t} المسافات على الأرض بمقياسها الصحيح. والارتفاعات مضروبة في {n2}. ويبقى القتلى حيث سقطوا. أما حركة كل سرية داخل وحدتها والأرض عند الأطراف البعيدة فمرسومة من الخيال.",
 "Height lines every {n} m": "خطوط ارتفاع كل {n} م",
 "Uncertain; 23,000 in the relief army": "غير مؤكدة؛ 23,000 في جيش النجدة",
-"Part of 120,000 to 300,000": "جزء من 120,000 إلى 300,000"
+"Part of 120,000 to 300,000": "جزء من 120,000 إلى 300,000",
+"About 15,000 Byzantines and 12,000 Bulgars": "نحو 15,000 بيزنطي و12,000 بلغاري",
+"Perhaps 30,000 to 50,000": "ربما 30,000 إلى 50,000",
+"30,000 to 50,000 in Chinese sources, 100,000 in Arab ones": "30,000 إلى 50,000 في المصادر الصينية، و100,000 في العربية",
+"12,000 to 36,000; sources differ": "12,000 إلى 36,000؛ تختلف المصادر",
+"30,000 to 100,000; sources differ": "30,000 إلى 100,000؛ تختلف المصادر",
+"The narration is spoken by computer voices. English: Kokoro 82M. Arabic and Turkish: Supertonic 3 by Supertone.": "السرد بأصوات حاسوبية. الإنجليزية: Kokoro 82M. العربية والتركية: Supertonic 3 من Supertone.",
+"Lidoire": "ليدوار",
+"Csele": "تشيله",
+"Ose": "أوز",
+"Oserain": "أوزران"
 }

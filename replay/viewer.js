@@ -128,10 +128,10 @@ function buildLand() {
   geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.setAttribute('plots', new THREE.BufferAttribute(plots, 1)); geo.computeVertexNormals();
   const land = new THREE.Mesh(geo, farmland()); land.receiveShadow = true; scene.add(land);
 
-  for (const r of L.roads || []) {       // a trodden road, laid over the ground
-    const way = (r.line || r).map(q => T.world(...q)), pos = [], idx = []; let n = 0;
-    for (let k = 1; k < way.length; k++) { const [a, b] = [way[k - 1], way[k]], len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, steps = Math.ceil(len / 18), ux = (b[0] - a[0]) / len, uz = (b[1] - a[1]) / len; for (let i = k > 1 ? 1 : 0; i <= steps; i++) { const x = lerp(a[0], b[0], i / steps), z = lerp(a[1], b[1], i / steps), wet = T.at(x, z) < T.water + 0.3; for (const e of [-1, 0, 1]) { const w = (r.width || 14) / 2 * (0.85 + 0.3 * hash(n + e)), X = x - uz * e * w, Z = z + ux * e * w; pos.push(X, wet ? -1e3 : groundY(X, Z) + 1.1, Z); } if (n) for (const q of [0, 1]) { const o = n * 3 + q; if (pos[o * 3 + 1] > -999 && pos[(o - 3) * 3 + 1] > -999) idx.push(o - 3, o, o - 2, o - 2, o, o + 1); } n++; } }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ color: new THREE.Color(L.soil).lerp(new THREE.Color('#b89c6c'), 0.45), side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.receiveShadow = true; m.frustumCulled = false; scene.add(m);
+  for (const r of [...L.roads || [], ...(L.streams || []).flatMap(s => [{ ...s, width: (s.width || 40) * 1.7, bank: true }, { ...s, width: s.width || 40, stream: true }])]) {       // a trodden road or a small stream between its banks, laid over the ground
+    const brook = r.bank || r.stream, way = brook ? new THREE.CatmullRomCurve3(r.line.map(q => { const [x, z] = T.world(...q); return new THREE.Vector3(x, 0, z); })).getPoints(r.line.length * 10).map(q => [q.x, q.z]) : (r.line || r).map(q => T.world(...q)), pos = [], idx = []; let n = 0;
+    for (let k = 1; k < way.length; k++) { const [a, b] = [way[k - 1], way[k]], len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, steps = Math.ceil(len / 18), ux = (b[0] - a[0]) / len, uz = (b[1] - a[1]) / len; for (let i = k > 1 ? 1 : 0; i <= steps; i++) { const x = lerp(a[0], b[0], i / steps), z = lerp(a[1], b[1], i / steps), wet = T.at(x, z) < T.water + 0.3; for (const e of [-1, 0, 1]) { const w = (r.width || 14) / 2 * (0.85 + 0.3 * hash(n + e)), X = x - uz * e * w, Z = z + ux * e * w; pos.push(X, wet ? -1e3 : groundY(X, Z) + (r.stream ? 1.9 : 1.1), Z); } if (n) for (const q of [0, 1]) { const o = n * 3 + q; if (pos[o * 3 + 1] > -999 && pos[(o - 3) * 3 + 1] > -999) idx.push(o - 3, o, o - 2, o - 2, o, o + 1); } n++; } }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); const m = new THREE.Mesh(g, r.stream ? new THREE.MeshPhongMaterial({ color: L.waterColor || '#5f8f99', specular: '#2f3836', shininess: 70, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }) : new THREE.MeshLambertMaterial({ color: r.bank ? damp.clone().lerp(mud, 0.45) : new THREE.Color(L.soil).lerp(new THREE.Color('#b89c6c'), 0.45), side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.receiveShadow = true; m.frustumCulled = false; scene.add(m);
   }
 
   // beyond the measured ground: plain land and open sea, fading into haze
@@ -215,6 +215,7 @@ function buildLand() {
     const mesh = new THREE.InstancedMesh(kinds[name], leaf, list.length);
     list.forEach(([x, z, h], i) => { mesh.setMatrixAt(i, mm.compose(new THREE.Vector3(x, groundY(x, z) - 0.5, z), qq.setFromAxisAngle(Y, hash(i) * 6.28), new THREE.Vector3(h, h * (0.85 + 0.3 * hash(i + 4)), h))); mesh.setColorAt(i, new THREE.Color().setScalar(0.85 + 0.35 * hash(i + 2))); });
     mesh.castShadow = close; mesh.receiveShadow = close; scene.add(mesh);
+    for (const area of L.cleared || []) { const [cx, cz] = T.world(area.r, area.f), hit = list.flatMap(([x, z, h], i) => Math.hypot(x - cx, z - cz) < area.radius ? [[i, new THREE.Matrix4().fromArray(mesh.instanceMatrix.array, i * 16), new THREE.Matrix4().compose(new THREE.Vector3(x, groundY(x, z) - 0.5, z), new THREE.Quaternion(), new THREE.Vector3(h * 0.12, h * 0.09, h * 0.12))]] : []); if (hit.length) felled.push({ mesh, hit, at: mins(area.from), down: false }); }
   }
   // dry grass, only drawn round the place you are looking at
   const blades = [], bc = [], c1 = new THREE.Color(L.grass), c2 = c1.clone().multiplyScalar(1.35);
@@ -222,6 +223,11 @@ function buildLand() {
   const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(blades, 3)); tg.setAttribute('color', new THREE.Float32BufferAttribute(bc, 3)); tg.setAttribute('normal', new THREE.Float32BufferAttribute(blades.map((_, i) => i % 3 === 1 ? 1 : 0), 3));
   tufts = new THREE.InstancedMesh(tg, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), 9000); tufts.frustumCulled = false; tufts.receiveShadow = true; tufts.visible = false; tufts.toRiver = toRiver; scene.add(tufts);
 }
+// "cleared": trees inside a circle are cut down at a clock time
+const felled = [];
+function fellTrees(t) { for (const f of felled) { const down = t >= f.at; if (down === f.down) continue; f.down = down; for (const [i, up, stump] of f.hit) f.mesh.setMatrixAt(i, down ? stump : up); f.mesh.instanceMatrix.needsUpdate = true; } }
+// "wrecked": from this clock time the tents of a camp lie torn on the ground and its fires are out
+function wreckCamps(t) { for (const p of B.places) if (p.wrecked && p.pitched) { const on = t >= mins(p.wrecked); if (on === !!p.lies) continue; p.lies = on; const o = new THREE.Object3D(); for (const { e, i, x, z, a, size, fire } of p.pitched) { const h = hash(x * 1.3 + z); o.position.set(x, groundY(x, z), z); o.rotation.set(on && !fire ? (h - 0.5) * 0.5 : 0, a + (on ? h - 0.5 : 0), on && !fire ? (hash(z) - 0.5) * 0.7 : 0); o.scale.set(size, fire ? (on ? 0.001 : size) : size * (on ? 0.25 + 0.5 * h * h : 1), size); o.updateMatrix(); e.mesh.setMatrixAt(i, o.matrix); e.mesh.instanceMatrix.needsUpdate = true; } } }
 // tall crops, such as the rye at Waterloo: they stand until a unit walks through them
 let crops = null;
 function sowCrops(fields) {
@@ -347,6 +353,17 @@ function shoreOf(u, t, pace) {           // once per unit and moment: where its 
   u.lands ??= u.track.some(q => inSea(...T.world(q[1], q[2]))); return { mid, sea, river, hold: u.lands || river && !(T.water > -1e3) ? still : 1 };
 }
 const shoreA = [], shoreB = [];
+// Ships keep off the land: every spot of land knows the nearest open water, and a ship whose place in the fleet lies there moves over to it
+let shoals = null;
+function nearestWater(x, z) {
+  if (!shoals) {
+    const n = 180, S = 2 * T.half / n, at = i => -T.half + (i + 0.5) * S, wet = new Uint8Array(n * n), from = new Int32Array(n * n).fill(-1); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) wet[j * n + i] = T.at(at(i), at(j)) <= T.water ? 1 : 0;
+    for (let j = 1; j < n - 1; j++) for (let i = 1; i < n - 1; i++) { const q = j * n + i; if (wet[q] && wet[q - 1] && wet[q + 1] && wet[q - n] && wet[q + n]) from[q] = q; }
+    const far = (q, s) => s < 0 ? 1e9 : Math.hypot(q % n - s % n, (q / n | 0) - (s / n | 0)); for (let round = 0; round < 2; round++) for (const way of [1, -1]) for (let k = 0; k < n * n; k++) { const q = way > 0 ? k : n * n - 1 - k, i = q % n, j = q / n | 0; for (const [a, b] of [[-way, 0], [0, -way], [-way, -way], [way, -way]]) if (i + a >= 0 && i + a < n && j + b >= 0 && j + b < n) { const s = from[(j + b) * n + i + a]; if (far(q, s) < far(q, from[q])) from[q] = s; } }
+    shoals = { n, S, at, from };
+  }
+  const { n, S, at, from } = shoals, i = clamp(Math.floor((x + T.half) / S), 0, n - 1), j = clamp(Math.floor((z + T.half) / S), 0, n - 1), s = from[j * n + i]; return s < 0 || s === j * n + i ? null : [at(s % n), at(s / n | 0)];
+}
 function clearOf(p, odd) {              // p: [x, z], changed in place. odd: a number between 0 and 1 of this man's own
   for (let round = 0; round < 3; round++) {
     const near = solids.get(Math.floor(p[0] / CELL) * 8192 + Math.floor(p[1] / CELL)); if (!near) return p; let moved = false;
@@ -420,11 +437,16 @@ function buildUnit(d) {
   u.companies = { cx, cy, spots, one: [], two: [], state: [], fresh: true };
   units.push(u); return u;
 }
-const spot = [0, 0], fallPose = {}, standAt = (u, i, p0, c) => { const p = dryFeet(T.world(...spotOf(u, i, p0, c, spot)), u); return solidCount && !u.up && u.how.machine !== 'sink' ? clearOf(p, u.seat[i * 6 + 4]) : p; };
+const spot = [0, 0], fallPose = {}, standAt = (u, i, p0, c) => { const p = dryFeet(T.world(...spotOf(u, i, p0, c, spot)), u); return u.how.machine === 'sink' ? keepAfloat(p, u, i) : solidCount && !u.up ? clearOf(p, u.seat[i * 6 + 4]) : p; };
+let drift = 1; // how much of the way to open water a ship makes up in this step
+function keepAfloat(p, u, i) {
+  if (B.land.water === undefined || u.d.hauled) return p; const w = T.at(p[0], p[1]) > T.water - 0.3 ? nearestWater(p[0], p[1]) : null, k = (u.keel ||= new Float32Array(u.n * 2)); if (!w && !k[i * 2] && !k[i * 2 + 1]) return p;
+  for (const q of [0, 1]) { const goal = w ? w[q] - p[q] : 0; k[i * 2 + q] += (goal - k[i * 2 + q]) * drift; if (!w && Math.abs(k[i * 2 + q]) < 0.5) k[i * 2 + q] = 0; p[q] += k[i * 2 + q]; } return p;
+}
 // Places every figure at playback second s. dt is the time since the last call, or 0 after a jump on the timeline.
 function poseUnits(s, dt) {
   const t = clockAt(s), pace = (clockAt(s + 0.05) - clockAt(s - 0.05)) / (Math.min(total, s + 0.05) - Math.max(0, s - 0.05) || 1); // battle minutes per second
-  const ease = dt ? 1 - Math.exp(-dt * 7) : 1;
+  const ease = dt ? 1 - Math.exp(-dt * 7) : 1; drift = dt ? 1 - Math.exp(-dt * 1.5) : 1;
   moveCompanies(s, dt);
   for (const u of units) {
     if (t < u.from || t >= u.until) { u.gone = true; u.shown = false; if (u.d.marker) shine(u, t); u.yaw.fill(NaN); continue; }
@@ -477,10 +499,11 @@ const SEEN = 15;                         // how tall, in pixels, a figure should
 function fillMeshes() {                 // write the figures into the detailed or the plain mesh, by distance from the camera
   const near = innerWidth > 600 ? 520 : 300, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2)), least = SEEN / tall, cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
   for (const u of units) {
+    if (u.d.tied) tieShips(u, clockAt(sec));
     const fill = u.meshes.map(() => [0, 0]), H = B.figure.height * (u.d.size || 1), most = u.how.machine ? 2.2 : 4.5, few = Math.min(1, 6 / u.n);
     const grow = q => clamp(q * least / H, 1, most); u.big = grow(u.mid.distanceTo(camera.position));
     for (let i = 0; i < u.n && !u.gone && !u.d.marker; i++) {
-      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
+      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
       if (!come) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible
       const M = mesh.instanceMatrix.array, o = k * 16, h = u.size[i] * big * show, a = -u.yaw[i] * RAD, sn = Math.sin(a), cs = Math.cos(a), d = u.down[i];
@@ -511,10 +534,10 @@ function buildPlaces() {
       }
     }
     if (p.kind === 'fort' && !p.line) { const s = (p.size || 180) / 2; p.line = [[p.r - s, p.f - s], [p.r + s, p.f - s], [p.r + s, p.f + s], [p.r - s, p.f + s], [p.r - s, p.f - s]]; }
-    if ((p.kind === 'wall' || p.kind === 'fort') && p.line || p.kind === 'trench' && p.line) buildLine(p, dryAt); if (p.kind === 'chain' && p.line) buildChain(p); if (p.kind === 'logroad' && p.line) buildLogs(p); if (p.kind === 'stakes' && p.line) buildStakes(p); if (p.kind === 'camels') buildCamels(p);
+    if ((p.kind === 'wall' || p.kind === 'fort') && p.line || p.kind === 'trench' && p.line) buildLine(p, dryAt); if (p.kind === 'chain' && p.line) buildChain(p); if (p.kind === 'logroad' && p.line) buildLogs(p); if (p.kind === 'stakes' && p.line) buildStakes(p); if (p.kind === 'camels') buildCamels(p); if (p.kind === 'platforms' && p.line) buildPlatforms(p); if (/^(causeway|hurdles|heaps)$/.test(p.kind) && p.line) buildAlong(p); if (p.kind === 'pits' && p.line) buildPits(p);
     if (p.from || p.until) p.things = [...(p.things || []), ...scene.children.slice(had)];
   }
-  buildBed();
+  buildBed(); for (const F of B.land.flood || []) buildFlood(F);
 }
 // a wall with towers and battlements, or a trench with its bank of earth, along a line of [r, f] points
 function buildLine(p, dryAt) {
@@ -533,7 +556,7 @@ function buildLine(p, dryAt) {
   }
   for (const b of breaches) buildRubble(b, stone, p.line);
   const box = new THREE.BoxGeometry(1, 1, 1);
-  if (trench) { const bank = new THREE.CylinderGeometry(0.5, 0.5, 1, 6).rotateX(Math.PI / 2); lay(spots, bank, [13, high * 1.5], 0, 7); lay(spots, bank, [9, high], 0, -7); const floor = new THREE.InstancedMesh(box, new THREE.MeshLambertMaterial({ color: '#3d3222' }), spots.length); spots.forEach(([v, w], i) => { o.position.set((v.x + w.x) / 2, (v.y + w.y) / 2, (v.z + w.z) / 2); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(8, 1.6, v.distanceTo(w) * 1.04); o.updateMatrix(); floor.setMatrixAt(i, o.matrix); }); scene.add(floor); return; }
+  if (trench) { const bank = new THREE.CylinderGeometry(0.5, 0.5, 1, 6).rotateX(Math.PI / 2); lay(spots, bank, [13, high * 1.5], 0, 7); lay(spots, bank, [9, high], 0, -7); const floor = new THREE.InstancedMesh(box, new THREE.MeshLambertMaterial({ color: p.wet ? '#4f8a99' : '#3d3222' }), spots.length); spots.forEach(([v, w], i) => { o.position.set((v.x + w.x) / 2, (v.y + w.y) / 2, (v.z + w.z) / 2); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(8, 1.6, v.distanceTo(w) * 1.04); o.updateMatrix(); floor.setMatrixAt(i, o.matrix); }); scene.add(floor); return; }
   if (plainWall) { lay(spots, box, [6, high + 14], high / 2 - 7); return; } // a low stone wall without towers
   lay(spots, box, [9, high + 14], high / 2 - 7); lay(spots, box, [2.4, 4, 9], high + 2, 3.4); lay(towers, box, [22, high * 1.35 + 14, 22], high * 0.675 - 7); lay(towers, box, [26, 5, 26], high * 1.35 + 1);
 }
@@ -555,7 +578,7 @@ function buildRubble(b, stone, line) {
 const fallen = (b, t) => clamp((t - b.t0) / (b.t1 - b.t0), 0, 1);
 // places that are only there for a while: "from" and "until" are clock times. A bridge leaves its stumps behind
 const standing = (p, t) => (!p.from || t >= mins(p.from)) && (!p.until || t < mins(p.until));
-function comeAndGo(t) { for (const p of B.places) if (p.from || p.until) { const on = standing(p, t), was = p.until && t >= mins(p.until); p.there = on || was && !!p.stumps; for (const m of p.things || []) m.visible = on; if (p.stumps) p.stumps.visible = was; } }
+function comeAndGo(t) { for (const f of floods) f.m.visible = t >= f.t; fellTrees(t); wreckCamps(t); for (const p of B.places) if (p.from || p.until) { const on = standing(p, t), was = p.until && t >= mins(p.until); p.there = on || was && !!p.stumps; for (const m of p.things || []) m.visible = on; if (p.stumps) p.stumps.visible = was; } }
 function crumble(t) {
   if (!rubble.length) return; const o = new THREE.Object3D();
   for (const f of falls3) {
@@ -586,6 +609,51 @@ function buildStakes(p) {
   const make = (geo, color, list, pose) => { const m = new THREE.InstancedMesh(geo, new THREE.MeshLambertMaterial({ color }), list.length); m.castShadow = true; m.frustumCulled = false; list.forEach((s, i) => { pose(s, i); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); scene.add(m); };
   if (beach) { const bars = spots.flatMap((s, i) => [0, 1, 2].map(k => [...s, k, i])); make(new THREE.BoxGeometry(0.7, 9, 0.7), '#4b4038', bars, ([x, z, turn, k, i]) => { o.position.set(x, groundY(x, z) + 2.4, z); o.rotation.set(0.95, turn + k * 2.094 + hash(i), 0, 'YXZ'); o.scale.setScalar(1); }); }
   else make(new THREE.CylinderGeometry(0.08, B.figure.height * 0.045, B.figure.height * 0.95, 5).translate(0, B.figure.height * 0.3, 0), p.style === 'abatis' ? '#5d4a34' : '#a5815a', spots, ([x, z, turn], i) => { o.position.set(x, groundY(x, z), z); o.rotation.set(0.95 + (hash(i) - 0.5) * 0.25, turn + (hash(i * 2.3) - 0.5) * (p.style === 'abatis' ? 1.6 : 0.4), 0, 'YXZ'); o.scale.setScalar(0.85 + 0.3 * hash(i * 3.1)); });
+}
+// things in a row along a line: a raised road, screens of woven branches, heaps of brick or stone
+function buildAlong(p) {
+  const H = B.figure.height, road = p.kind === 'causeway', gap = road ? 18 : p.kind === 'hurdles' ? H * 1.7 : H * 3.2, spots = [], o = new THREE.Object3D(), c = new THREE.Color();
+  for (let k = 1; k < p.line.length; k++) { const a = T.world(...p.line[k - 1]), b = T.world(...p.line[k]), len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(len / gap)), turn = Math.atan2(-(b[1] - a[1]), b[0] - a[0]); for (let i = 0; i < n; i++) spots.push([lerp(a[0], b[0], (i + 0.5) / n), lerp(a[1], b[1], (i + 0.5) / n), turn, len / n]); }
+  const make = (geo, color, list, pose) => { const m = new THREE.InstancedMesh(geo, new THREE.MeshLambertMaterial({ color: '#ffffff' }), list.length); m.castShadow = !road; m.receiveShadow = true; m.frustumCulled = false; list.forEach((q, i) => { o.rotation.order = 'YXZ'; pose(q, i); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.set(color).multiplyScalar(road ? 1 : 0.85 + 0.3 * hash(i * 1.7))); }); scene.add(m); };
+  if (road) for (const [wide, up, color] of [[p.width || 34, 0, '#7d6a48'], [(p.width || 34) * 0.72, 0.9, p.color || '#c2a97a']]) make(new THREE.BoxGeometry(1, 4, 1), color, spots, ([x, z, turn, len]) => { o.position.set(x, groundY(x, z) - 0.6 + up, z); o.rotation.set(0, turn, 0); o.scale.set(len * 1.12, 1, wide); });
+  else if (p.kind === 'hurdles') { make(new THREE.BoxGeometry(H * 1.5, H * 1.15, H * 0.08), '#8a7046', spots, ([x, z, turn], i) => { o.position.set(x, groundY(x, z) + H * 0.55, z); o.rotation.set(-0.18, turn + (hash(i) - 0.5) * 0.2, 0); }); make(new THREE.BoxGeometry(H * 0.07, H * 1.35, H * 0.14), '#5d4830', spots.flatMap(q => [-0.6, -0.2, 0.2, 0.6].map(u => [q[0] + Math.cos(q[2]) * u * H, q[1] - Math.sin(q[2]) * u * H, q[2]])), ([x, z, turn]) => { o.position.set(x, groundY(x, z) + H * 0.6, z); o.rotation.set(-0.18, turn, 0); }); }
+  else make(new THREE.BoxGeometry(H * 0.34, H * 0.2, H * 0.24), p.color || '#b0744a', spots.flatMap(([x, z], k) => Array.from({ length: 46 }, (_, i) => [x, z, k * 50 + i])), ([x, z, q]) => { const a = hash(q) * 6.283, d = Math.sqrt(hash(q + 0.4)) * H * 1.05, X = x + Math.cos(a) * d, Z = z + Math.sin(a) * d; o.position.set(X, groundY(X, Z) + H * 0.08 + (H * 1.05 - d) * 0.75 * hash(q + 0.7), Z); o.rotation.set(hash(q + 2) * 0.6, hash(q + 3) * 6, hash(q + 5) * 0.6); });
+}
+// rows of small pits: some still hidden under branches, some open
+function buildPits(p) {
+  const H = B.figure.height, a = p.line[0], b = p.line[p.line.length - 1], len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, wide = p.width || 100, n = p.count || 60, rows = Math.max(1, Math.round(Math.sqrt(n * wide / len))), files = Math.ceil(n / rows), o = new THREE.Object3D(), c = new THREE.Color(), spots = [];
+  for (let i = 0; i < n; i++) { const row = i % rows, u = (((i / rows) | 0) + 0.5 + (row % 2) * 0.5 + (hash(i) - 0.5) * 0.3) / (files + 0.5), v = ((row + 0.5) / rows - 0.5) * wide, [x, z] = T.world(lerp(a[0], b[0], u) - (b[1] - a[1]) / len * v, lerp(a[1], b[1], u) + (b[0] - a[0]) / len * v); spots.push([x, z, i]); }
+  const put = (geo, color, list, pose) => { const m = new THREE.InstancedMesh(geo, new THREE.MeshLambertMaterial({ color: '#ffffff', polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 }), list.length); m.receiveShadow = true; m.frustumCulled = false; list.forEach((q, i) => { o.rotation.set(0, 0, 0); pose(q, i); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.set(color).multiplyScalar(0.85 + 0.3 * hash(i * 1.7))); }); scene.add(m); };
+  const disc = r => new THREE.CircleGeometry(r, 12).rotateX(-Math.PI / 2), on = up => ([x, z]) => o.position.set(x, groundY(x, z) + up, z);
+  put(disc(H * 0.78), '#8b7350', spots, on(0.7)); put(disc(H * 0.56), '#241a10', spots, on(1));
+  put(new THREE.BoxGeometry(H * 1.35, H * 0.05, H * 0.06), '#7a6a3c', spots.filter(q => q[2] % 5 < 3).flatMap(q => [0, 1, 2, 3, 4, 5].map(k => [...q, k])), ([x, z, i, k]) => { const t = hash(i) * 3 + (k > 2 ? 1.5 : 0), s = (k % 3 - 1) * H * 0.34; o.position.set(x + Math.sin(t) * s, groundY(x, z) + H * 0.12, z + Math.cos(t) * s); o.rotation.set(0, t, 0); });
+}
+// "flood": water that covers a piece of land from a clock time on
+const floods = [];
+function buildFlood(F) {
+  const line = F.line.map(q => T.world(...q)), xs = line.map(q => q[0]), zs = line.map(q => q[1]), S = 40, V = [], inside = (x, z) => { let on = false; for (let i = 0, j = line.length - 1; i < line.length; j = i++) if ((zs[i] > z) !== (zs[j] > z) && x < (xs[j] - xs[i]) * (z - zs[i]) / (zs[j] - zs[i]) + xs[i]) on = !on; return on; }, y = (x, z) => groundY(x, z) + 1.6;
+  for (let x = Math.min(...xs); x < Math.max(...xs); x += S) for (let z = Math.min(...zs); z < Math.max(...zs); z += S) if (inside(x + S / 2, z + S / 2)) for (const [a, b] of [[0, 0], [0, 1], [1, 0], [1, 0], [0, 1], [1, 1]]) V.push(x + a * S, y(x + a * S, z + b * S), z + b * S);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(V, 3)); g.computeVertexNormals(); const m = new THREE.Mesh(g, new THREE.MeshPhongMaterial({ color: F.color || '#5f8f98', transparent: true, opacity: 0.72, shininess: 60, depthWrite: false })); m.receiveShadow = true; m.visible = false; scene.add(m); floods.push({ m, t: mins(F.from) });
+}
+// "tied": ships that lie side by side with ropes and planks between them, from one clock time to another
+function tieShips(u, t) {
+  const [a, b] = u.d.tied; if (!u.planks) { u.planks = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 0.8, 2.4), new THREE.MeshLambertMaterial({ color: '#a98a5c' }), u.n * 2); u.planks.frustumCulled = false; scene.add(u.planks); }
+  u.planks.visible = u.bound = !u.gone && t >= mins(a) && t < mins(b); if (!u.planks.visible) return;
+  // each ship: its nearest neighbour, and the nearest one on its other side
+  const o = new THREE.Object3D(), P = u.pos, up = [...u.seat.keys()].slice(0, u.n).filter(i => !u.down[i]), next = up.map(i => up.filter(j => j !== i).map(j => [Math.hypot(P[j * 3] - P[i * 3], P[j * 3 + 2] - P[i * 3 + 2]), j]).sort((p, q) => p[0] - q[0]).slice(0, 8)), usual = next.map(l => l[0]?.[0] || 0).sort((p, q) => p - q)[next.length >> 1] || 0, most = Math.min(200, usual * 1.7), done = new Set(); let k = 0;
+  up.forEach((i, q) => { const [one, ...rest] = next[q].filter(([d]) => d < most); if (!one) return; const way = j => [P[j * 3] - P[i * 3], P[j * 3 + 2] - P[i * 3 + 2]], [vx, vz] = way(one[1]), other = rest.find(([d, j]) => { const [x, z] = way(j); return (x * vx + z * vz) / (d * one[0]) < -0.4; });
+    for (const e of [one, other]) { if (!e) continue; const j = e[1], key = Math.min(i, j) * 1000 + Math.max(i, j); if (done.has(key)) continue; done.add(key); const [x, z] = way(j); o.position.set(P[i * 3] + x / 2, P[i * 3 + 1] + B.figure.height * 0.62, P[i * 3 + 2] + z / 2); o.rotation.set(0, Math.atan2(-z, x), 0); o.scale.set(e[0], 1, 1); o.updateMatrix(); u.planks.setMatrixAt(k++, o.matrix); } });
+  u.planks.count = k; u.planks.instanceMatrix.needsUpdate = true;
+}
+function buildPlatforms(p) { // high wooden platforms from which archers shoot
+  const H = B.figure.height, h = p.height || H * 3.2, parts = [], put = (g, color) => parts.push([g.toNonIndexed(), new THREE.Color(color)]), wood = '#7a5a38';
+  for (const x of [-1, 1]) for (const z of [-1, 1]) put(new THREE.CylinderGeometry(H * 0.06, H * 0.08, h * 1.03, 5).rotateX(z * -0.09).rotateZ(x * 0.09).translate(x * H * 0.78, h / 2, z * H * 0.78), wood);
+  for (const y of [0.3, 0.62]) for (const q of [-1, 1]) { put(new THREE.BoxGeometry(H * 1.7, H * 0.07, H * 0.07).rotateZ(q * 0.55).translate(0, h * y, H * 0.74), wood); put(new THREE.BoxGeometry(H * 0.07, H * 0.07, H * 1.7).rotateX(q * 0.55).translate(H * 0.74, h * y, 0), wood); put(new THREE.BoxGeometry(H * 0.07, H * 0.07, H * 1.7).rotateX(q * 0.55).translate(-H * 0.74, h * y, 0), wood); }
+  put(new THREE.BoxGeometry(H * 1.9, H * 0.1, H * 1.9).translate(0, h, 0), '#9a7850'); for (const q of [-1, 1]) { put(new THREE.BoxGeometry(H * 1.9, H * 0.5, H * 0.07).translate(0, h + H * 0.3, q * H * 0.92), '#8f6c45'); put(new THREE.BoxGeometry(H * 0.07, H * 0.5, H * 1.9).translate(q * H * 0.92, h + H * 0.3, 0), '#8f6c45'); }
+  for (const [x, z] of [[-0.45, -0.3], [0.4, -0.35], [0, 0.35]]) { put(new THREE.CylinderGeometry(H * 0.13, H * 0.19, H * 0.75, 7).translate(x * H, h + H * 0.42, z * H), p.color || '#5a5f47'); put(new THREE.SphereGeometry(H * 0.12, 7, 6).translate(x * H, h + H * 0.88, z * H), '#c99a72'); put(new THREE.ConeGeometry(H * 0.14, H * 0.14, 7).translate(x * H, h + H * 1.0, z * H), '#4a4038'); }
+  const g = new THREE.BufferGeometry(); for (const n of ['position', 'normal']) g.setAttribute(n, new THREE.Float32BufferAttribute(parts.flatMap(([q]) => [...q.attributes[n].array]), 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(parts.flatMap(([q, k]) => Array.from({ length: q.attributes.position.count }, () => [k.r, k.g, k.b]).flat()), 3));
+  const [a, b] = [p.line[0], p.line[p.line.length - 1]], n = p.count || 6, [ax, az] = T.world(...a), [bx, bz] = T.world(...b), turn = Math.atan2(-(bz - az), bx - ax), m = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true }), n), o = new THREE.Object3D(); m.castShadow = true; m.frustumCulled = false;
+  for (let i = 0; i < n; i++) { const k = n > 1 ? i / (n - 1) : 0.5, x = lerp(ax, bx, k), z = lerp(az, bz, k); o.position.set(x, groundY(x, z) - 1, z); o.rotation.set(0, turn, 0); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } scene.add(m);
 }
 function buildCamels(p) { // animals lying down behind an army
   const H = B.figure.height * 0.62, parts = [], put = (g, x, y, z, sx, sy, sz, color, turn = 0) => { const m = new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(turn, 0, 0)), new THREE.Vector3(sx, sy, sz)); parts.push([g.toNonIndexed().applyMatrix4(m), new THREE.Color(color)]); }, ball = new THREE.SphereGeometry(0.5, 9, 7), rod = new THREE.CylinderGeometry(0.4, 0.5, 1, 7), coat = '#c2a06a', dark = '#a88850';
@@ -686,9 +754,35 @@ function shot(c) {
 }
 // The story camera of a phase, moved just far enough that the nearest unit is well inside the picture. Armies on a long march would otherwise be out of sight.
 function withTroops(c) {
-  const [x, z] = T.world(c.r, c.f); let near = 1e9, to = null; for (const u of units) if (u.shown) { const d = Math.hypot(u.mid.x - x, u.mid.z - z); if (d < near) { near = d; to = u.mid; } }
+  const [x, z] = T.world(c.r, c.f), fight = withFoe(c, x, z); if (fight) return fight;
+  let near = 1e9, to = null; for (const u of units) if (u.shown) { const d = Math.hypot(u.mid.x - x, u.mid.z - z); if (d < near) { near = d; to = u.mid; } }
   const room = c.dist * 0.3; if (!to) return c; if (near <= room) return besideCard(c, to);
   const k = 1 - room / near, [r, f] = plan.frame(x + (to.x - x) * k, z + (to.z - z) * k); return besideCard({ ...c, r, f }, to);
+}
+// While a unit near the story camera fights, the nearest enemy belongs in the picture too: first the camera slides towards the two, then it moves back.
+let foes = null;
+function withFoe(c, x, z) {
+  const t = clockAt(sec), busy = u => u.shown && u.fights.some(([a, b]) => t >= a && t < b), off = u => Math.hypot(u.mid.x - x, u.mid.z - z), gap = (a, b) => Math.hypot(a.mid.x - b.mid.x, a.mid.z - b.mid.z);
+  if (!foes || foes.phase !== phaseNow || foes.calm || !busy(foes.a) || !foes.b.shown) {
+    const old = foes, wide = Math.max(c.dist * 1.2, 1500); let best = 1e9; foes = null; const near = Math.min(...units.filter(u => u.shown).map(off));
+    for (const a of units) if (busy(a) && off(a) < near + Math.max(c.dist * 0.6, 900)) for (const b of units) if (b.shown && b.d.side !== a.d.side) { const g = gap(a, b), far = off(a) * 0.5 + g; if (g < wide && far < best) { best = far; foes = { a, b, phase: phaseNow }; } }
+    if (!foes && old && old.phase === phaseNow && old.a.shown && old.b.shown && gap(old.a, old.b) < wide) foes = { ...old, calm: true }; // stay with the same two, so that the camera does not wander
+    // nobody fights here at this moment: riders on their way to the enemy still need that enemy in the picture
+    if (!foes) { const a = units.filter(u => u.shown).sort((p, q) => off(p) - off(q))[0], b = a && units.filter(u => u.shown && u.d.side !== a.d.side).sort((p, q) => gap(a, p) - gap(a, q))[0]; if (b && gap(a, b) < Math.max(c.dist * 1.2, 1000)) foes = { a, b, phase: phaseNow, calm: true }; }
+    if (!foes) return null;
+  }
+  const s = $('stage').getBoundingClientRect(), dock = $('dock').getBoundingClientRect(), b = $('cardbody').parentElement.getBoundingClientRect(), tools = $('tools').getBoundingClientRect(), pad = 26, ltr = tools.left > s.left + s.width / 2;
+  const x0 = ltr ? s.left + pad : tools.right + pad, x1 = ltr ? tools.left - pad : s.right - pad, y0 = s.top + pad, y1 = (dock.height ? dock.top : s.bottom) - pad * 1.5;
+  // the free part of the picture: beside the card or below it
+  const free = b.width ? [ltr ? [b.right + pad, y0, x1, y1] : [x0, y0, b.left - pad, y1], [x0, b.bottom + pad, x1, y1]].reduce((p, q) => { const w = v => Math.min(v[2] - v[0], (v[3] - v[1]) * 1.6); return w(q) > w(p) ? q : p; }) : [x0, y0, x1, y1];
+  if (free[2] - free[0] < 90 || free[3] - free[1] < 60) return null;
+  const mid = foes.a.mid.clone().add(foes.b.mid).multiplyScalar(0.5), both = [foes.a.mid, foes.b.mid], aim = q => { const g = shot(q); probe.copy(camera); probe.position.copy(g.pos); probe.lookAt(g.target); probe.updateMatrixWorld(); };
+  const fits = (q, box) => { aim(q); return both.every(m => { const v = m.clone().project(probe), px = s.left + (v.x + 1) / 2 * s.width, py = s.top + (1 - v.y) / 2 * s.height; return v.z < 1 && (box ? px >= box[0] && px <= box[2] && py >= box[1] && py <= box[3] : px >= x0 && px <= x1 && py >= y0 && py <= y1 && !(b.width && px > b.left - pad && px < b.right + pad && py < b.bottom + pad)); }); };
+  if (fits(c)) return c;
+  const centred = dist => { let q = { ...c, dist }; for (let i = 0; i < 2; i++) { aim(q); ray.setFromCamera({ x: ((free[0] + free[2]) / 2 - s.left) / s.width * 2 - 1, y: 1 - ((free[1] + free[3]) / 2 - s.top) / s.height * 2 }, probe); const d = ray.ray.direction, o = ray.ray.origin, k = d.y < -0.02 ? (mid.y - o.y) / d.y : 0; if (k <= 0) return q; const [wx, wz] = T.world(q.r, q.f), [r, f] = plan.frame(wx + mid.x - o.x - d.x * k, wz + mid.z - o.z - d.z * k); q = { ...q, r, f }; } return q; };
+  const least = (from, to, make, box) => { for (let i = 0; i < 9; i++) { const m = (from + to) / 2; if (fits(make(m), box)) to = m; else from = m; } return make(to); };
+  const here = centred(c.dist); if (fits(here, free)) return least(0, 1, k => ({ ...c, r: lerp(c.r, here.r, k), f: lerp(c.f, here.f, k) }));
+  const most = clamp(c.dist * 2.6, 3000, 9000); return fits(centred(most), free) ? least(c.dist, most, centred, free) : null;
 }
 // If the card would cover that unit, slide the camera sideways until it stands in the free strip next to the card.
 const probe = new THREE.PerspectiveCamera();
@@ -874,15 +968,16 @@ function showEffects(t) { trample(t); for (const e of B.effects || []) { if (e.b
 function stepEffects(dt, t) {
   for (const e of B.effects || []) {
     if (t < e.t0) e.burst = 0; if (t < e.t0 || t >= e.t1) continue;
-    const w = e.width || 300, d = e.depth || w / 3, any = () => e.spot((Math.random() - 0.5) * w, (Math.random() - 0.5) * d), at = more => { const [x, z] = any(); puff(x, groundY(x, z) + (more.up || 5), z, more); }, now = rate => Math.random() < rate * dt;
+    const w = e.width || 300, d = e.depth || w / 3, on = e.unit && units.find(u => u.d.id === e.unit), any = () => { if (on) { const n = Math.min(on.n, e.count || 3), i = (e.few ||= [...on.stay.keys()].sort((p, q) => on.stay[p] - on.stay[q]).filter(q => on.died[q] > e.t1 || on.died[q] <= 0).slice(0, n))[Math.random() * e.few.length | 0] ?? 0, a = on.yaw[i] * RAD, k = (Math.random() - 0.5) * on.size[i] * 2.6; return [on.pos[i * 3] + Math.sin(a) * k, on.pos[i * 3 + 2] - Math.cos(a) * k]; } return e.spot((Math.random() - 0.5) * w, (Math.random() - 0.5) * d); }, at = more => { const [x, z] = any(); puff(x, groundY(x, z) + (more.up || 5), z, more); }, now = rate => Math.random() < rate * dt;
     if (e.kind === 'gas') { for (let k = 0; k < 2; k++) if (now(20)) at({ smoke: 4, life: 4 + Math.random() * 3, size: (0.7 + Math.random() * 0.6) * clamp(w / 12, 60, 300), rise: 1, up: 20 }); }
-    else if (e.kind === 'fire') { if (now(26)) at({ smoke: 3, life: 0.5 + Math.random() * 0.4, size: 14 + Math.random() * 14, rise: 12 }); if (now(16)) at({ smoke: 1, life: 3 + Math.random() * 3, size: 60 + Math.random() * 50, rise: 12, up: 14 }); }
+    else if (e.kind === 'fire') { if (now(26)) at({ smoke: 3, life: 0.5 + Math.random() * 0.4, size: 14 + Math.random() * 14, rise: 12 }); if (now(16)) at({ smoke: on ? 2 : 1, life: 3 + Math.random() * 3, size: 60 + Math.random() * 50, rise: 12, up: 14 }); }
     else if (e.kind === 'steam') { if (now(5)) at({ smoke: 1, life: 2.5 + Math.random() * 2, size: 16 + Math.random() * 18, rise: 7 }); }
     else if (e.kind === 'flame') { for (let k = 0; k < 3; k++) if (now(30)) { const n = e.count || 4, [x, z] = e.spot((((Math.random() * n) | 0) + 0.5) / n * w - w / 2, 0), v = 90 + Math.random() * 40; puff(x, groundY(x, z) + 8, z, { smoke: Math.random() < 0.8 ? 3 : 2, life: 0.5 + Math.random() * 0.3, size: 16 + Math.random() * 16, rise: 3, vx: e.ahead[0] * v, vz: e.ahead[1] * v }); } }
     else if (e.kind === 'mine') { if ((e.burst = (e.burst || 0) + dt) < 1.6) for (let k = 0; k < 6; k++) { const [x, z] = e.spot(0, 0), a = Math.random() * 6.283, v = Math.random() * 26; puff(x + Math.cos(a) * w * 0.25, groundY(x, z) + 10, z + Math.sin(a) * w * 0.25, { smoke: e.burst < 0.15 ? 3 : Math.random() < 0.55 ? 2 : 0.2, life: 2 + Math.random() * 2.6, size: 90 + Math.random() * 130, rise: 50 + Math.random() * 190 * (1 - v / 40), vx: Math.cos(a) * v, vz: Math.sin(a) * v }); } }
+    else if (e.kind === 'firepots') { if (now(e.count || 3) && rockets.length < 60) { const [x, z] = any(), [tx, tz] = e.to ? T.world(...e.to) : [x + e.ahead[0] * 300, z + e.ahead[1] * 300], off = () => (Math.random() - 0.5) * w * 0.8; rockets.push({ x, z, tx: tx + off(), tz: tz + off() * 0.3, k: 0, far: Math.hypot(tx - x, tz - z), pot: true }); } }
     else if (e.kind === 'rockets') { if (now(e.count || 8) && rockets.length < 60) { const [x, z] = any(), [tx, tz] = e.to ? T.world(...e.to) : [x + e.ahead[0] * 900, z + e.ahead[1] * 900], far = Math.hypot(tx - x, tz - z), off = () => (Math.random() - 0.5) * far * 0.2; rockets.push({ x, z, tx: tx + off(), tz: tz + off(), k: 0, far }); } }
   }
-  for (let i = rockets.length - 1; i >= 0; i--) { const q = rockets[i]; q.k += dt * Math.min(1.2, 700 / q.far); const x = lerp(q.x, q.tx, q.k), z = lerp(q.z, q.tz, q.k), y = groundY(x, z) + 10 + Math.sin(Math.min(1, q.k) * Math.PI) * q.far * 0.22; if (q.k >= 1) { puff(x, y, z, { smoke: 3, life: 0.4, size: 60, rise: 10 }); puff(x, y + 8, z, { smoke: 2, life: 2, size: 55, rise: 16 }); rockets.splice(i, 1); } else { const big = clamp(q.far / 45, 16, 40); puff(x, y, z, { smoke: 3, life: 0.2, size: big * 1.3, rise: 0 }); if (Math.random() < 0.6) puff(x, y, z, { smoke: 1, life: 1, size: big, rise: 2 }); } }
+  for (let i = rockets.length - 1; i >= 0; i--) { const q = rockets[i]; q.k += dt * (q.pot ? 0.55 : Math.min(1.2, 700 / q.far)); const x = lerp(q.x, q.tx, q.k), z = lerp(q.z, q.tz, q.k), y = groundY(x, z) + 10 + Math.sin(Math.min(1, q.k) * Math.PI) * q.far * 0.22; if (q.k >= 1) { puff(x, y, z, { smoke: 3, life: 0.4, size: 60, rise: 10 }); puff(x, y + 8, z, { smoke: 2, life: 2, size: 55, rise: 16 }); rockets.splice(i, 1); } else if (q.pot) { puff(x, y + 6, z, { smoke: 3, life: 0.12, size: 20, rise: 0 }); if (Math.random() < 0.5) puff(x, y + 6, z, { smoke: 2, life: 0.7, size: 12, rise: 2 }); } else { const big = clamp(q.far / 45, 16, 40); puff(x, y, z, { smoke: 3, life: 0.2, size: big * 1.3, rise: 0 }); if (Math.random() < 0.6) puff(x, y, z, { smoke: 1, life: 1, size: big, rise: 2 }); } }
 }
 // bombs: they leave the aircraft while the target is below, fall, and throw up earth and smoke
 const bombs = []; let bombMesh = null;

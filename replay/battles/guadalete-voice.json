@@ -33,5 +33,79 @@
   "Tariq's armoured horsemen charge into the open flank, and his infantry follows them in.",
   "The line breaks. King Roderic is killed, and many of his nobles with him. His body, the story says, is never found. Only his horse is there, beside the water, and one golden boot. He is the last king of the Visigoths to rule from Toledo.",
   "There is no king now, and no army. Town after town opens its gates. Within about seven years, most of Spain and Portugal is under Muslim rule. In parts of it, that will last for almost eight centuries."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.04
+   ],
+   [
+    17.64,
+    11.99
+   ],
+   [
+    30.43,
+    7.1
+   ],
+   [
+    38.32,
+    5.92
+   ],
+   [
+    45.05,
+    11.26
+   ],
+   [
+    57.11,
+    11.21
+   ]
+  ],
+  "lines": [
+   "عام سبعمئة وأحد عشر. يجلس الملك لذريق على العرش منذ عام ولا يقبل به الجميع. كان يقاتل في الشمال حين بلغه أن طارقًا عبر المضيق بجيش معظمه من أمازيغ شمال أفريقيا.",
+   "لأيام يقترب الفرسان الخفاف ويرمون رماحهم ثم يبتعدون. ويتحرك القوط الغربيون في كتل ثقيلة لا تستطيع اللحاق بهم.",
+   "في اليوم الأخير لا يقاتل جزء من فرسان القوط الغربيين. ينسحب ويترك ثغرة.",
+   "يهجم فرسان طارق المدرعون على الجناح المكشوف ويتبعهم مشاته.",
+   "ينكسر الصف ويُقتل لذريق مع كثير من النبلاء. وتقول رواية متأخرة إنه لم يُعثر إلا على حصانه وحذاء ذهبي.",
+   "بلا ملك ولا جيش تفتح المدن أبوابها واحدة بعد أخرى. وخلال نحو سبع سنوات يصبح معظم شبه الجزيرة تحت حكم المسلمين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.25
+   ],
+   [
+    13.85,
+    8.94
+   ],
+   [
+    23.59,
+    4.96
+   ],
+   [
+    29.35,
+    4.33
+   ],
+   [
+    34.48,
+    8.16
+   ],
+   [
+    43.44,
+    8.51
+   ]
+  ],
+  "lines": [
+   "Yıl yedi yüz on bir. Kral Roderik bir yıldır tahttadır ve onu herkes tanımaz. Kuzeyde savaşırken Târık'ın çoğu Kuzey Afrikalı Berberi olan bir orduyla boğazı geçtiği haberi gelir.",
+   "Hafif atlılar günlerce yaklaşır, mızraklarını atar ve uzaklaşır. Ağır kütleler halinde yürüyen Vizigotlar onları yakalayamaz.",
+   "Son gün Vizigot süvarisinin bir bölümü dövüşmez. Çekilip boşluk bırakır.",
+   "Târık'ın zırhlı atlıları açık yana hücum eder, piyadesi onları izler.",
+   "Hat kırılır, Roderik birçok soyluyla birlikte ölür. Sonraki bir anlatıya göre yalnız atı ve altın bir çizmesi bulunur.",
+   "Kral ve ordu kalmayınca kentler birer birer kapılarını açar. Yaklaşık yedi yılda yarımadanın çoğu Müslüman yönetimine girer."
+  ]
+ }
 }

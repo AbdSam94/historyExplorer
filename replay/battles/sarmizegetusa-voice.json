@@ -33,5 +33,79 @@
   "The Romans find the pipes that bring water to the city, and break them. Inside the walls, people begin to suffer from thirst.",
   "The Dacians set their own houses on fire. Some of the leaders take their own lives. Others try to break out, through the forest, with the king.",
   "The Romans enter, and pull the fortress down. Their riders catch up with Decebalus, who kills himself, rather than be captured. His treasure is found, hidden under a river. And Dacia becomes a Roman province."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.08
+   ],
+   [
+    19.68,
+    12.85
+   ],
+   [
+    33.34,
+    11.08
+   ],
+   [
+    45.22,
+    9.73
+   ],
+   [
+    55.75,
+    10.65
+   ],
+   [
+    67.19,
+    14.24
+   ]
+  ],
+  "lines": [
+   "عام مئة وستة. نقض الملك ديسيبالوس السلام الذي عقده مع روما. يعود الإمبراطور تراجان فوق جسره الجديد على الدانوب. تزحف ثلاثة أرتال إلى الجبال وتأخذ حصنًا بعد آخر وتلتقي أسفل العاصمة.",
+   "تصعد الفيالق المنحدر الحاد بالسلالم. يلقي الداسيون الحجارة ويضربون بالفالكس، وهو نصل معقوف يشق التروس والخوذ. فيتراجع الرومان.",
+   "يبني الرومان سورًا حول المدينة كلها. تقذف المجانيق الحجارة على القلعة بينما يرفع الجنود منصة أمام سورها.",
+   "يجد الرومان الأنابيب التي تجلب الماء إلى المدينة ويكسرونها. ويبدأ الناس داخل الأسوار يعانون العطش.",
+   "يشعل الداسيون النار في بيوتهم. ينهي بعض القادة حياتهم بأيديهم. ويحاول آخرون الاختراق عبر الغابة مع الملك.",
+   "يدخل الرومان المكان المقدس ويهدمون القلعة. يلحق فرسان رومان بديسيبالوس، فيقتل نفسه كي لا يُؤسر. يُعثر على كنزه تحت نهر، وتصير داسيا رومانية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.33
+   ],
+   [
+    16.93,
+    11.32
+   ],
+   [
+    29.05,
+    8.74
+   ],
+   [
+    38.59,
+    6.87
+   ],
+   [
+    46.25,
+    10.16
+   ],
+   [
+    57.21,
+    12.73
+   ]
+  ],
+  "lines": [
+   "Yıl yüz altı. Kral Decebalus Roma'yla yaptığı barışı bozdu. İmparator Trajan Tuna üzerindeki yeni köprüsünden geri geliyor. Üç kol dağlara yürüyor, kaleleri birer birer alıyor ve başkentin aşağısında buluşuyor.",
+   "Lejyonlar dik yamacı merdivenlerle tırmanıyor. Daçyalılar taş atıyor ve kalkanları, miğferleri yaran eğri bir bıçak olan falx'ı savuruyor. Romalılar geri çekiliyor.",
+   "Romalılar kentin çevresine boydan boya duvar örüyor. Askerler sura dayalı bir platform yükseltirken mancınıklar kaleye taş atıyor.",
+   "Romalılar kente su getiren boruları bulup kırıyor. Surların içinde insanlar susuzluk çekmeye başlıyor.",
+   "Daçyalılar kendi evlerini ateşe veriyor. Önderlerden bazıları kendi canına kıyıyor. Başkaları kralla birlikte ormandan yarıp çıkmaya çalışıyor.",
+   "Romalılar kutsal yere giriyor ve kaleyi yıkıyor. Roma atlıları Decebalus'a yetişiyor, o da yakalanmaktansa kendini öldürüyor. Hazinesi bir nehrin altında bulunuyor ve Daçya Roma'nın oluyor."
+  ]
+ }
 }

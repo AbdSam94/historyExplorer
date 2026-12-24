@@ -22,6 +22,10 @@ view 3 800,-500,2200,30,22
 view 4 750,350,1300,-50,20
 view 5 500,800,1300,-140,22
 view 6 -200,3000,2600,-150,28
+marsh 330,-150 390,0 240,600 80,1150 -300,1600 -950,1150 -620,620 -150,420 30,-120
+marsh 520,-250 510,0 360,620 230,1130 620,920 1250,1040 1700,1180 1900,600 1500,0 1000,-350
+put {"kind":"causeway","name":"Raised road","line":[[135.0,1230.0],[300.0,600.0],[450.0,0.0],[300.0,-900.0],[-100.0,-1900.0],[-400.0,-2350.0]],"r":300,"f":-900,"width":34,"note":"The only firm way through the wet meadows, from the bridge to the hill."}
+land {"roads":[]}
 phase 60 06:00 We are not here to make peace :: On 11 September 1297 an English army of about 9,000 stands south of the river Forth. Two friars offer the Scots peace. William Wallace answers: "We are not here to make peace but to do battle to defend ourselves and liberate our kingdom." :: attested=The friars. ; tradition=The words of the answer, written down by an English chronicler.
 phase 210 Two by two :: The bridge is so narrow that only two riders fit side by side. A Scottish knight on the English side knows a ford upstream where sixty can cross at once. The treasurer Cressingham says no and leads the way over the bridge. :: attested=The narrow bridge, the ford and Cressingham's advice.
 phase 40 Now! :: Wallace and Moray watch from the high ground. They wait until as many have crossed as they think they can beat. That is perhaps 2,000 men. Then they send the spearmen down. :: attested=The wait and the order. ; approximate=How many had crossed.

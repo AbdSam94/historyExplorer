@@ -143,7 +143,46 @@
    "groves": 0,
    "open": 3500,
    "hills": 16
-  }
+  },
+  "flood": [
+   {
+    "from": "07:00",
+    "line": [
+     [
+      900,
+      2750
+     ],
+     [
+      1500,
+      2500
+     ],
+     [
+      2400,
+      2550
+     ],
+     [
+      3300,
+      2900
+     ],
+     [
+      3500,
+      3700
+     ],
+     [
+      2600,
+      4200
+     ],
+     [
+      1500,
+      4050
+     ],
+     [
+      900,
+      3500
+     ]
+    ]
+   }
+  ]
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
  "phases": [
@@ -540,7 +579,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "chinese-ancient",
+     "jin-foot",
      1.0
     ]
    ],
@@ -2343,6 +2382,23 @@
    "style": "wood",
    "pontoon": 1,
    "from": "09:00"
+  },
+  {
+   "kind": "heaps",
+   "line": [
+    [
+     -640,
+     -2250
+    ],
+    [
+     200,
+     -2250
+    ]
+   ],
+   "from": "09:30",
+   "r": -640,
+   "f": -2250,
+   "note": "Bricks for the mounds on which the Mongol machines stood."
   }
  ],
  "alternatives": [],

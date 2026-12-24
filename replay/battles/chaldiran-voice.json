@@ -33,5 +33,79 @@
   "The Ottoman guns are light enough to be moved. They are swung around, and fire into the horsemen, together with thousands of muskets. No courage can help against that.",
   "The Shah is wounded, and almost captured. His army leaves the field. His camp, and his household, fall into the hands of Selim.",
   "Selim enters Tabriz, the capital of Persia. But he cannot stay, because his soldiers refuse to go any further. The border that was drawn in these years still runs close to the one between Turkey and Iran."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.25
+   ],
+   [
+    21.85,
+    9.39
+   ],
+   [
+    32.04,
+    10.32
+   ],
+   [
+    43.16,
+    9.24
+   ],
+   [
+    53.2,
+    7.45
+   ],
+   [
+    61.45,
+    15.52
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وأربعة عشر. عبر السلطان سليم الأناضول بجنود متعبين وغاضبين. وأحرق الشاه إسماعيل الأرض أمامه. يضع العثمانيون مدافعهم وإنكشاريتهم خلف حاجز من العربات. ولدى الصفويين فرسان لكن بلا مدافع.",
+   "يعرف إسماعيل ما تفعله المدافع. فينطلق فرسانه القزلباش نحو الجناحين العثمانيين بدل القلب.",
+   "يتوغل الهجوم على اليسار العثماني ويقتل قائده حسن باشا. وعلى الجانب الآخر يصطدم الصفويون بنيران المدافع.",
+   "المدافع العثمانية خفيفة يمكن تحريكها. تُدار نحو الجناحين وتطلق على الفرسان مع آلاف البنادق.",
+   "يُجرح الشاه ويكاد يؤسر. يغادر جيشه الساحة ويقع معسكره وأهل بيته في يد سليم.",
+   "يدخل سليم تبريز في السابع من سبتمبر لكنه لا يستطيع البقاء لأن جنوده يرفضون التقدم. وما زالت الحدود التي رُسمت في تلك السنوات قريبة من الحدود بين تركيا وإيران."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.9
+   ],
+   [
+    19.5,
+    7.6
+   ],
+   [
+    27.9,
+    8.03
+   ],
+   [
+    36.73,
+    7.53
+   ],
+   [
+    45.05,
+    6.88
+   ],
+   [
+    52.74,
+    10.96
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz on dört. Sultan Selim yorgun ve öfkeli askerlerle Anadolu'yu geçmiştir. Şah İsmail önündeki toprakları yakmıştır. Osmanlılar toplarını ve yeniçerilerini arabalardan bir engelin ardına koyar. Safevilerin süvarisi vardır, topu yoktur.",
+   "İsmail topların neler yapabildiğini bilir. Atlıları Kızılbaşlar merkez yerine iki Osmanlı kanadına sürer.",
+   "Osmanlı soluna yapılan hücum derine iner ve komutanı Hasan Paşa'yı öldürür. Öteki yanda Safeviler top ateşine girer.",
+   "Osmanlı topları taşınacak kadar hafiftir. Kanatlara çevrilir ve binlerce tüfekle birlikte atlılara ateş açar.",
+   "Şah yaralanır, neredeyse yakalanır. Ordusu alandan ayrılır, kampı ve ev halkı Selim'in eline geçer.",
+   "Selim yedi Eylül'de Tebriz'e girer ama kalamaz, çünkü askerleri ileri gitmeyi reddeder. O yıllarda çizilen sınır bugün hâlâ Türkiye-İran sınırına yakındır."
+  ]
+ }
 }

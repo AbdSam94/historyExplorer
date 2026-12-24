@@ -33,5 +33,79 @@
   "The Austrians try to turn their whole line round, at the village of Leuthen. Men stand thirty deep. In about forty minutes, the Prussians storm the village, and the churchyard.",
   "Austrian horsemen ride at the open Prussian side. They do not see the riders who are waiting for them, and who hit them from three directions. Their general is killed.",
   "In the dark, and the snow, the Austrian army runs. Prussia keeps Silesia. A famous story says that the soldiers stood in the snow, and sang a hymn. It may be a legend."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.0
+   ],
+   [
+    19.6,
+    14.32
+   ],
+   [
+    34.72,
+    10.34
+   ],
+   [
+    45.85,
+    12.51
+   ],
+   [
+    59.16,
+    13.19
+   ],
+   [
+    73.15,
+    12.68
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وسبعة وخمسين. لدى النمساويين ضعف الرجال. يواجه صفهم الغرب وطوله نحو ثمانية كيلومترات. يعرف فريدريك الأرض لأن جيشه كان يتدرب هنا. وتظهر طليعته أمام الطرف الشمالي.",
+   "ينعطف بقية الجيش يمينًا ويسير جنوبًا خلف تلال منخفضة في أرتال متقنة. يراه النمساويون يرحل فيظنونه ينسحب، ويرسلون احتياطهم إلى الطرف الخطأ.",
+   "في الواحدة يهاجم البروسيون الطرف الجنوبي من الجانب، كل كتيبة خلف التالية بقليل. وينهار اليسار النمساوي.",
+   "يحاول النمساويون إدارة صفهم كله عند لويتن. يقف الرجال بعمق ثلاثين. ويقتحم البروسيون القرية والكنيسة في نحو أربعين دقيقة.",
+   "يندفع فرسان نمساويون بقيادة لوكيزي نحو الجانب البروسي المكشوف. لا يرون فرسان دريزن الذين يضربونهم من ثلاث جهات. ويُقتل لوكيزي.",
+   "يفر الجيش النمساوي إلى بريسلاو في الظلام. وتحتفظ بروسيا بسيليزيا. أما قصة أن الجنود أنشدوا ترنيمة في الثلج فقد تكون أسطورة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.78
+   ],
+   [
+    18.38,
+    12.22
+   ],
+   [
+    31.4,
+    8.33
+   ],
+   [
+    40.53,
+    10.81
+   ],
+   [
+    52.14,
+    8.81
+   ],
+   [
+    61.75,
+    9.55
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz elli yedi. Avusturyalıların askeri iki kattır. Hatları batıya bakar ve yaklaşık sekiz kilometre uzunluğundadır. Friedrich araziyi bilir, çünkü ordusu burada talim yapardı. Öncüsü kuzey ucun önünde görünür.",
+   "Ordunun kalanı sağa döner ve alçak tepelerin ardında kusursuz kollarla güneye yürür. Avusturyalılar gittiğini görüp çekildiğini sanır. Yedeklerini yanlış uca yollarlar.",
+   "Saat birde Prusyalılar, her tabur bir öncekinin biraz gerisinde, güney uca yandan saldırır. Avusturya solu dağılır.",
+   "Avusturyalılar bütün hatlarını Leuthen'de döndürmeye çalışır. Askerler otuz sıra derinliktedir. Prusyalılar köyü ve kiliseyi yaklaşık kırk dakikada alır.",
+   "Lucchesi'nin Avusturya atlıları açık Prusya yanına sürer. Driesen'in atlılarını görmezler; onlar üç yönden vurur. Lucchesi ölür.",
+   "Avusturya ordusu karanlıkta Breslau'ya kaçar. Silezya Prusya'da kalır. Askerlerin karda ilahi söylediği öyküsü bir efsane olabilir."
+  ]
+ }
 }

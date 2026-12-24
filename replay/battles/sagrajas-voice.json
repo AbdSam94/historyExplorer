@@ -33,5 +33,79 @@
   "Alfonso breaks through to the camp of the Almoravids, and crosses the ditch around it. His men think that they have won, and chase the runaways. They do not see the men who still wait, behind a hill.",
   "Yusuf leads his reserve round the battle, and falls on the camp of Castile. The horses of the Christians are afraid of his camels. Alfonso must turn round, to save his tents. And now the men of Seville attack again too.",
   "Yusuf sends in his black guard. One of them stabs Alfonso in the thigh, and the king limps for the rest of his life. In the dark, he escapes, with a small group of men. The Arabs call the place the slippery ground, because of the blood."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.48
+   ],
+   [
+    23.08,
+    19.65
+   ],
+   [
+    43.53,
+    16.8
+   ],
+   [
+    61.13,
+    15.31
+   ],
+   [
+    77.25,
+    16.37
+   ],
+   [
+    94.41,
+    17.18
+   ]
+  ],
+  "lines": [
+   "في ألف وخمسة وثمانين يأخذ ألفونسو السادس ملك ليون وقشتالة طليطلة. يخاف أمراء الأندلس المسلمون ويستدعون المرابطين من المغرب. في أكتوبر ألف وستة وثمانين يعسكر قائدهم يوسف بن تاشفين قرب بطليوس. فيأتي ألفونسو للقائه.",
+   "يقول الكتّاب المسلمون إن الجانبين اتفقا على القتال يوم الاثنين. يهاجم ألفونسو يوم الجمعة، يومهم المقدس. لكن الكشافة سمعوا قعقعة السلاح في معسكره. فيصطدم فرسانه الأوائل بفرسان داود بن عائشة ورماته.",
+   "يواصل فرسان قشتالة وأراغون الثقال التقدم. يفر كثير من أمراء الأندلس إلى بطليوس. يُحاصر المعتمد ملك إشبيلية ويواصل القتال. ويرسل يوسف أحد قادته، سير بن أبي بكر، لنجدته.",
+   "يخترق ألفونسو حتى معسكر المرابطين ويعبر الخندق المحيط به. يظن رجاله أنهم انتصروا فيطاردون الهاربين. ولا يرون الرجال الذين ما زالوا ينتظرون خلف تل.",
+   "يقود يوسف احتياطه حول المعركة وينقض على المعسكر القشتالي. تخاف خيول المسيحيين من الجمال. يضطر ألفونسو إلى الرجوع لينقذ خيامه. والآن يعاود رجال المعتمد الهجوم أيضًا.",
+   "يدفع يوسف بحرسه الأسود. يطعن أحدهم ألفونسو في فخذه، فيعرج الملك بقية حياته. وفي الظلام ينجو مع مجموعة صغيرة من الرجال. يسمي العرب المكان الزلاقة، أي الأرض الزلقة، بسبب الدم."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.58
+   ],
+   [
+    19.18,
+    17.27
+   ],
+   [
+    37.25,
+    15.74
+   ],
+   [
+    53.79,
+    12.36
+   ],
+   [
+    66.95,
+    15.77
+   ],
+   [
+    83.52,
+    14.86
+   ]
+  ],
+  "lines": [
+   "Bin seksen beşte León ve Kastilya kralı Altıncı Alfonso Toledo'yu alıyor. Endülüs'ün Müslüman beyleri korkup Fas'tan Murabıtları çağırıyor. Ekim bin seksen altıda önderleri Yusuf bin Taşfin Badajoz yakınında kamp kuruyor. Alfonso onu karşılamaya geliyor.",
+   "Müslüman yazarlara göre iki taraf pazartesi savaşmakta anlaşmıştı. Alfonso onların kutsal günü olan cuma saldırıyor. Ama gözcüler onun kampında silah seslerini duymuş. İlk atlıları Davud bin Aişe'nin atlıları ve okçularıyla karşılaşıyor.",
+   "Kastilya ve Aragon'un ağır atlıları ilerlemeyi sürdürüyor. Birçok Endülüs beyi Badajoz'a kaçıyor. Sevilla kralı Mutemid kuşatılıyor ve dövüşmeye devam ediyor. Yusuf ona yardıma komutanlarından Sir bin Ebu Bekir'i yolluyor.",
+   "Alfonso Murabıt kampına kadar yarıp geçiyor ve çevresindeki hendeği aşıyor. Adamları kazandıklarını sanıp kaçanları kovalıyor. Bir tepenin ardında hâlâ bekleyenleri görmüyorlar.",
+   "Yusuf yedeğini savaşın çevresinden dolandırıp Kastilya kampına çullanıyor. Hristiyanların atları develerden ürküyor. Alfonso çadırlarını kurtarmak için geri dönmek zorunda. Şimdi Mutemid'in adamları da yeniden saldırıyor.",
+   "Yusuf siyah muhafızlarını sürüyor. Biri Alfonso'yu uyluğundan bıçaklıyor, kral ömrünün sonuna dek topallıyor. Karanlıkta küçük bir grupla kaçıyor. Araplar buraya kan yüzünden kaygan toprak anlamında Zellâka diyor."
+  ]
+ }
 }

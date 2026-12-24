@@ -33,5 +33,79 @@
   "The English have learned to come close before they fire. They stay just out of reach of the Spanish grappling hooks, and shoot into the hulls. More Spanish ships come up, and form wings around their leader.",
   "For about eight hours, the guns have fired. In the afternoon, the English run out of ammunition. The Spanish ships are full of holes, and they drift towards the sandbanks.",
   "The next day, the wind turns, and saves the Armada from the banks. But now it can only go home the long way, round Scotland and Ireland. Storms on that voyage sink many more ships than the English did."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.14
+   ],
+   [
+    21.74,
+    15.97
+   ],
+   [
+    38.51,
+    9.83
+   ],
+   [
+    49.14,
+    14.37
+   ],
+   [
+    64.31,
+    11.83
+   ],
+   [
+    76.94,
+    16.38
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وثمانية وثمانين. أبحرت الأرمادا الإسبانية في القنال بانتظام جيد. تنتظر جيش دوق بارما الذي ينبغي أن يعبر إلى إنجلترا تحت حمايتها. ويقف الإنجليز في مهب الريح بنحو مئة وأربعين سفينة.",
+   "نحو منتصف الليل يشعل الإنجليز ثمانيًا من سفنهم ويتركون الريح والمد يحملانها. تُسحب اثنتان أو ثلاث جانبًا وتمر البقية، فيقطع معظم القباطنة الإسبان حبال مراسيهم.",
+   "عند الفجر تكون الأرمادا متفرقة. يقف دوق مدينة سيدونيا وأربع سفن أخرى ويقاتلون كي تتجمع البقية.",
+   "تعلم الإنجليز أن يقتربوا قبل الإطلاق. يبقون خارج متناول الخطاطيف الإسبانية بقليل ويرمون الهياكل. وتشكل سفن إسبانية أخرى جناحين حول قائدها.",
+   "أطلقت المدافع نحو ثماني ساعات. بعد الظهر تنفد ذخيرة الإنجليز. السفن الإسبانية مليئة بالثقوب وتنجرف نحو الضفاف الرملية.",
+   "في اليوم التالي تتحول الريح جنوبية فتنقذ الأرمادا من الضفاف. لا تستطيع العودة إلا حول اسكتلندا وأيرلندا، وتغرق العواصف في الطريق سفنًا أكثر بكثير مما أغرق الإنجليز."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.03
+   ],
+   [
+    15.63,
+    13.49
+   ],
+   [
+    29.93,
+    7.71
+   ],
+   [
+    38.44,
+    12.99
+   ],
+   [
+    52.23,
+    10.47
+   ],
+   [
+    63.49,
+    12.06
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz seksen sekiz. İspanyol Armadası Manş'ı düzenle geçmiştir. Korumasında İngiltere'ye geçecek olan Parma Dükü'nün ordusunu bekler. İngilizler yaklaşık yüz kırk gemiyle rüzgâr üstündedir.",
+   "Gece yarısına doğru İngilizler kendi gemilerinden sekizini ateşe verip rüzgâr ve gelgite bırakır. İki üçü kenara çekilir. Kalanı geçer, İspanyol kaptanların çoğu çapa halatını keser.",
+   "Şafakta Armada dağılmıştır. Medina Sidonia Dükü ve dört gemi daha, ötekiler toplanabilsin diye durup dövüşür.",
+   "İngilizler ateş etmeden önce yaklaşmayı öğrenmiştir. İspanyol kancalarının hemen dışında kalıp gövdelere ateş ederler. Daha çok İspanyol gemisi önderlerinin çevresinde kanat kurar.",
+   "Toplar yaklaşık sekiz saat ateş etmiştir. Öğleden sonra İngilizlerin cephanesi biter. İspanyol gemileri delik deşiktir ve kumluklara sürüklenir.",
+   "Ertesi gün rüzgâr güneyden eser ve Armada'yı kumluklardan kurtarır. Ancak İskoçya ve İrlanda'yı dolanarak dönebilir; yoldaki fırtınalar İngilizlerden çok daha fazla gemi batırır."
+  ]
+ }
 }

@@ -165,6 +165,46 @@
      -3109.0
     ]
    ]
+  ],
+  "marsh": [
+   [
+    [
+     980.0,
+     -700.0
+    ],
+    [
+     640.0,
+     280.0
+    ],
+    [
+     60.0,
+     1220.0
+    ],
+    [
+     -760.0,
+     2060.0
+    ],
+    [
+     -1200.0,
+     1650.0
+    ],
+    [
+     -500.0,
+     900.0
+    ],
+    [
+     -50.0,
+     350.0
+    ],
+    [
+     350.0,
+     -300.0
+    ],
+    [
+     720.0,
+     -850.0
+    ]
+   ]
   ]
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
@@ -327,12 +367,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "pikeman",
-     0.6
+     "scots-spear",
+     0.8
     ],
     [
      "levy",
-     0.4
+     0.2
     ]
    ],
    "fight": [
@@ -535,12 +575,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "pikeman",
-     0.6
+     "scots-spear",
+     0.8
     ],
     [
      "levy",
-     0.4
+     0.2
     ]
    ],
    "fight": [
@@ -772,12 +812,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "pikeman",
-     0.6
+     "scots-spear",
+     0.8
     ],
     [
      "levy",
-     0.4
+     0.2
     ]
    ],
    "fight": [
@@ -996,7 +1036,7 @@
      1.0
     ],
     [
-     "pikeman",
+     "scots-spear",
      1.0
     ]
    ],
@@ -3044,6 +3084,44 @@
    "r": -3138.0,
    "f": -1149.0,
    "note": "The last big castle in English hands."
+  },
+  {
+   "name": "Covered pits",
+   "kind": "pits",
+   "line": [
+    [
+     1000,
+     -900
+    ],
+    [
+     580,
+     -1000
+    ]
+   ],
+   "width": 110,
+   "count": 90,
+   "r": 790,
+   "f": -950,
+   "note": "Rows of small pits, hidden under branches, on both sides of the road."
+  },
+  {
+   "name": "Pits, south side",
+   "kind": "pits",
+   "line": [
+    [
+     1090,
+     -1310
+    ],
+    [
+     660,
+     -1400
+    ]
+   ],
+   "width": 110,
+   "count": 90,
+   "r": 875,
+   "f": -1355,
+   "note": "Rows of small pits, hidden under branches, on both sides of the road."
   }
  ],
  "alternatives": [],

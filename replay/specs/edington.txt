@@ -29,3 +29,4 @@ unit g_k b foot 1200 viking 0,950,180,260,60 Guthrum's own men :: One of three k
 0,400 | !0,90 *0.9311 | !0,120 *0.6785 | !~200,1800,0 *0.4258 | 520,2750,180,200,80 *0.3684 | .
 unit g_r b foot 1300 viking 380,900,180,360,50 Danes, left :: Farmers one year, raiders the next.
 370,350 | !370,60 *0.9311 | !370,90 *0.7129 | !~500,1700,0 *0.4488 | 740,2750,180,200,80 *0.3684 | .
+doubt guess The hours :: No source gives the time of day. One account has the fighting last all day.

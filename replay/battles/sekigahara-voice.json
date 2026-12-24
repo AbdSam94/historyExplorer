@@ -33,5 +33,79 @@
   "Around noon, Kobayakawa Hideaki comes down from his hill, with fifteen thousand men, and attacks his own side. Four more commanders change sides with him.",
   "The western line rolls up. Its regiments break, one after the other, and at last, Ishida's own.",
   "One clan, the Shimazu, is alone among its enemies. It fights its way out to the front, right past Ieyasu himself. Ieyasu becomes shogun. His family will rule Japan for more than two hundred and fifty years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.17
+   ],
+   [
+    17.77,
+    13.14
+   ],
+   [
+    31.71,
+    13.96
+   ],
+   [
+    46.47,
+    11.3
+   ],
+   [
+    58.57,
+    7.14
+   ],
+   [
+    66.51,
+    14.93
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة. يلتقي نصفا اليابان ليقررا من يحكم بدل صبي في السابعة. يمسك جيش إيشيدا ميتسوناري بالسفوح في الغرب. ويصعد توكوغاوا إياسو الطريق من الشرق. ولا يرى أحد شيئًا.",
+   "ينقشع الضباب. يفتتح رجال إي ناوماسا، وكلهم بدروع حمراء، الهجوم. ويلقي فوكوشيما ماسانوري بنفسه على قوة أوكيتا هيدييه الكبيرة.",
+   "لساعات يدفع الصفان أحدهما الآخر جيئة وذهابًا. وعلى التلال خلف إياسو لا يفعل ثمانية وعشرين ألف جندي غربي شيئًا، لأن كيكاوا هيروييه عقد صفقة سرية.",
+   "نحو الظهر ينزل كوباياكاوا هيدياكي من تله بخمسة عشر ألف رجل ويهاجم جانبه. ويغير أربعة قادة آخرون ولاءهم معه.",
+   "ينتحر أوتاني يوشيتسوغو. ثم ينهار رجال أوكيتا ثم كونيشي وأخيرًا إيشيدا.",
+   "تبقى عشيرة شيمازو وحدها بين أعدائها. فتشق طريقها إلى الأمام مارّة بإياسو نفسه. ويصبح إياسو شوغونًا وتحكم أسرته أكثر من مئتين وخمسين سنة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.58
+   ],
+   [
+    18.18,
+    9.95
+   ],
+   [
+    28.93,
+    12.22
+   ],
+   [
+    41.95,
+    9.3
+   ],
+   [
+    52.05,
+    6.76
+   ],
+   [
+    59.61,
+    12.79
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz. Japonya'nın iki yarısı, yedi yaşındaki bir çocuğun yerine kimin yöneteceğini belirlemek için karşılaşır. Ishida Mitsunari'nin ordusu batı yamaçlarını tutar. Tokugawa İeyasu doğudan yolla gelir. Kimse bir şey göremez.",
+   "Sis kalkar. Hepsi kızıl zırhlı Ii Naomasa'nın askerleri saldırıyı başlatır. Fukushima Masanori, Ukita Hideie'nin büyük kuvvetine atılır.",
+   "Saatlerce hatlar birbirini ileri geri iter. İeyasu'nun arkasındaki tepelerde yirmi sekiz bin batılı asker hiçbir şey yapmaz, çünkü Kikkawa Hiroie gizli bir anlaşma yapmıştır.",
+   "Öğleye doğru Kobayakawa Hideaki on beş bin askerle tepesinden iner. Kendi tarafına saldırır. Dört komutan daha onunla taraf değiştirir.",
+   "Ōtani Yoshitsugu canına kıyar. Ardından Ukita'nın, sonra Konishi'nin, en son Ishida'nın askerleri bozulur.",
+   "Shimazu klanı düşmanlarının arasında tek başınadır. Öne doğru, İeyasu'nun yanından geçerek dövüşe dövüşe çıkar. İeyasu şogun olur ve ailesi iki yüz elli yıldan fazla yönetir."
+  ]
+ }
 }

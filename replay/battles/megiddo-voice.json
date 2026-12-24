@@ -33,5 +33,79 @@
   "The Canaanites break at once. They run for the city, and leave behind their camp, and hundreds of chariots.",
   "The Egyptians stop to plunder. The gates of Megiddo slam shut. On the walls, people let down knotted clothes, and haul their men up by hand. The chance to take the city today is gone.",
   "So Thutmose digs a ditch around Megiddo, and builds a fence of wood. After about seven months, the city surrenders, and is spared. But the king of Kadesh has escaped."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.47
+   ],
+   [
+    24.07,
+    12.76
+   ],
+   [
+    37.63,
+    10.65
+   ],
+   [
+    49.08,
+    8.98
+   ],
+   [
+    58.86,
+    14.09
+   ],
+   [
+    73.75,
+    10.51
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وسبعة وخمسين قبل الميلاد. يسلك تحتمس الثالث الطريق المباشر عبر وادي عارونة خلافًا لنصيحة قادته، فيضطر رجاله إلى السير فردًا خلف فرد. كان ملك قادش يحرس الطريقين الأسهل، فيصل المصريون إلى المرج دون مقاومة تُذكر.",
+   "يعسكر الجيش أمام مجدو ويتخذ مواقعه في الظلام في ثلاثة أجنحة تهدد طرفي الخط الكنعاني. وينتظر الكنعانيون على المرتفع بجانب المدينة.",
+   "يقود الفرعون القلب من عربته. تندفع العربات برماتها نحو الخط الكنعاني بينما يُطبق الجناحان من الجهتين.",
+   "يتراجع الكنعانيون على الفور ويركضون نحو المدينة تاركين معسكرهم ومئات العربات وراءهم.",
+   "يتوقف المصريون لنهب المعسكر. وفي أثناء ذلك تُغلق الأبواب، ويرفع الناس على الأسوار الرجال بثياب معقودة. ضاعت فرصة أخذ المدينة في ذلك اليوم.",
+   "يحيط تحتمس مجدو بخندق وسياج خشبي. وبعد نحو سبعة أشهر تستسلم المدينة ويُعفى عنها. أما ملك قادش فقد فرّ."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.64
+   ],
+   [
+    20.24,
+    11.14
+   ],
+   [
+    32.18,
+    7.94
+   ],
+   [
+    40.92,
+    6.25
+   ],
+   [
+    47.97,
+    12.33
+   ],
+   [
+    61.1,
+    8.44
+   ]
+  ],
+  "lines": [
+   "Milattan önce bin dört yüz elli yedi. Üçüncü Tutmosis, komutanlarının öğüdüne karşın Aruna boğazından geçen doğrudan yolu seçer. Askerleri tek sıra yürümek zorundadır. Kadeş kralı daha kolay iki yolu tuttuğu için Mısırlılar vadiye neredeyse engelsiz ulaşır.",
+   "Ordu Megiddo önünde konaklar ve karanlıkta, Kenan hattının iki ucunu da tehdit eden üç kanat halinde yerini alır. Kenanlılar kentin yanındaki yüksek yerde bekler.",
+   "Firavun merkezi savaş arabasından yönetir. Okçulu arabalar Kenan hattına atılırken kanatlar iki yandan kapanır.",
+   "Kenanlılar hemen bozulup kente koşar; kamplarını ve yüzlerce savaş arabasını geride bırakırlar.",
+   "Mısırlılar kampı yağmalamak için durur. O sırada kapılar kapanır, surlardakiler adamları birbirine düğümlenmiş giysilerle yukarı çeker. Kenti o gün alma fırsatı kaçmıştır.",
+   "Tutmosis Megiddo'yu hendek ve ahşap çitle çevirir. Yaklaşık yedi ay sonra kent teslim olur ve bağışlanır. Kadeş kralı kaçmıştır."
+  ]
+ }
 }

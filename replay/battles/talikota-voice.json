@@ -33,5 +33,79 @@
   "In the centre of the sultans' line stand two thousand archers. When the enemy rushes at them, they step aside. Behind them wait the guns, row after row.",
   "Rama Raya sits on a rich throne, in the open, to give his men courage. They charge the guns once more. This time, a later account says, the guns are loaded with copper coins.",
   "Riders cut their way to the throne. Rama Raya is caught, and beheaded, and his huge army falls apart. His capital, one of the great cities of the world, is plundered, and never rebuilt."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.48
+   ],
+   [
+    19.08,
+    16.02
+   ],
+   [
+    35.9,
+    12.14
+   ],
+   [
+    48.85,
+    10.21
+   ],
+   [
+    59.86,
+    14.36
+   ],
+   [
+    75.01,
+    13.67
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وخمسة وستين. أنهى خمسة من سلاطين الدكن نزاعاتهم. ويزحفون معًا على إمبراطورية فيجاياناغارا الغنية. يحرس راما رايا، الوصي العجوز، معابر نهر كريشنا بجيش أكبر بكثير.",
+   "يسير السلاطين ثلاثة أيام على طول النهر كأنهم يبحثون عن معبر. يتبعهم راما رايا في الجانب الآخر. وفي الليلة الثالثة يسرعون عائدين إلى أفضل مخاضة ويعبرون في الظلام.",
+   "الآن يقف الجيشان جنوب النهر. تفتح المدافع المعركة. في البداية يسير الأمر لصالح فيجاياناغارا ويُدفع جناحا السلاطين إلى الخلف.",
+   "في القلب يقف ألفا رامٍ. حين يندفع العدو نحوهم يتنحون جانبًا. وخلفهم تنتظر المدافع صفًا بعد صف.",
+   "ينزل راما رايا من محفته ويجلس على عرش فخم في العراء ليشجع رجاله. يهجمون على المدافع مرة أخرى. وهذه المرة حُشيت المدافع بأكياس من النقود النحاسية.",
+   "يشق فرسان طريقهم إلى العرش ويهرب حاملوه. يُقبض على راما رايا ويُقطع رأسه. ينهار جيشه الهائل، وتُنهب عاصمته ولا يُعاد بناؤها أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.82
+   ],
+   [
+    16.42,
+    12.05
+   ],
+   [
+    29.27,
+    9.36
+   ],
+   [
+    39.43,
+    8.09
+   ],
+   [
+    48.31,
+    12.8
+   ],
+   [
+    61.92,
+    10.72
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz altmış beş. Dekkan'ın beş sultanı kavgalarını bitirdi. Birlikte zengin Vijayanagara imparatorluğuna yürüyorlar. Yaşlı naibi Rama Raya, çok daha büyük bir orduyla Krişna nehrinin geçitlerini koruyor.",
+   "Sultanlar geçit arıyormuş gibi üç gün nehir boyunca yürüyor. Rama Raya karşı kıyıdan izliyor. Üçüncü gece en iyi geçide hızla geri dönüp karanlıkta karşıya geçiyorlar.",
+   "Şimdi iki ordu da nehrin güneyinde. Savaşı toplar açıyor. Başta Vijayanagara için iyi gidiyor, sultanların kanatları geri itiliyor.",
+   "Merkezde iki bin okçu duruyor. Düşman üstlerine atılınca kenara çekiliyorlar. Arkalarında sıra sıra toplar bekliyor.",
+   "Rama Raya tahtırevanından inip adamlarına cesaret vermek için açıkta gösterişli bir tahta oturuyor. Toplara bir kez daha hücum ediyorlar. Bu kez toplar bakır para torbalarıyla dolu.",
+   "Atlılar tahta dek yol açıyor, onu taşıyanlar kaçıyor. Rama Raya yakalanıp başı kesiliyor. Dev ordusu dağılıyor, başkenti yağmalanıyor ve bir daha hiç kurulmuyor."
+  ]
+ }
 }

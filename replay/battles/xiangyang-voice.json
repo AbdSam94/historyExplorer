@@ -33,5 +33,79 @@
   "Then comes a new machine. Two engineers from Persia build a stone thrower, with a heavy counterweight. It throws bigger stones than any machine in China.",
   "Within days, the walls of Fancheng break, and the Mongol army storms in. The bridge is gone. Xiangyang can only watch.",
   "March, twelve seventy-three. One stone brings down a tower in Xiangyang. The governor, who has been alone for years, surrenders. Six years later, the Song dynasty is gone."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.31
+   ],
+   [
+    17.91,
+    12.73
+   ],
+   [
+    31.44,
+    13.48
+   ],
+   [
+    45.72,
+    9.23
+   ],
+   [
+    55.75,
+    9.44
+   ],
+   [
+    65.99,
+    13.24
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وسبعة وستين. يريد قوبلاي خان جنوب الصين. مدينتان تسدان النهر المؤدي إليه. لا يقتحمهما قائداه آجو وليو تشنغ، بل يبنيان الحصون حولهما وينتظران.",
+   "المغول ليسوا بحارة، فيبنون أسطولًا من خمسة آلاف قارب ويدربون الرجال عليه. وكلما أرسلت سونغ نجدة أعلى النهر خسرت آلاف الرجال.",
+   "يخترق نحو مئة قارب ذي عجلات تجديف وعلى متنها ثلاثة آلاف رجل الحصار ليلًا بالملح والملابس. تهلل المدينة، لكن لا يخرج منهم أحد ثانية.",
+   "يبني مهندسان من فارس منجنيقًا بثقل موازن ضخم، يرمي حجارة أكبر من أي آلة في الصين.",
+   "تنكسر أسوار فانتشنغ خلال أيام ويقتحمها جيش يوان. ذهب الجسر، ولا تملك شيانغيانغ إلا أن تشاهد.",
+   "يُسقط حجر واحد برجًا في شيانغيانغ. يستسلم الحاكم لو ونهوان، بعد سنوات من الوحدة، ويدخل في خدمة قوبلاي. وبعد ست سنوات تزول أسرة سونغ."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.09
+   ],
+   [
+    14.69,
+    9.84
+   ],
+   [
+    25.34,
+    8.41
+   ],
+   [
+    34.55,
+    6.8
+   ],
+   [
+    42.15,
+    8.01
+   ],
+   [
+    50.96,
+    10.41
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz altmış yedi. Kubilay Han Çin'in güneyini ister. Oraya giden nehri iki kent kapatır. Generalleri Aju ve Liu Zheng onlara hücum etmez. Çevrelerine kaleler yapıp beklerler.",
+   "Moğollar denizci değildir; beş bin teknelik bir filo yapıp asker eğitirler. Song nehirden yukarı ne zaman yardım yollasa binlerce asker yitirir.",
+   "Üç bin kişilik yaklaşık yüz çarklı tekne geceleyin tuz ve giysiyle geçer. Kent sevinir. Ama hiçbiri bir daha dışarı çıkamaz.",
+   "İranlı iki mühendis ağır karşı ağırlıklı bir mancınık yapar. Çin'deki her makineden daha büyük taş atar.",
+   "Fancheng'in surları birkaç günde kırılır ve Yuan ordusu içeri dalar. Köprü gitmiştir, Xiangyang yalnızca seyredebilir.",
+   "Tek bir taş Xiangyang'da bir kuleyi yıkar. Yıllardır yalnız kalan vali Lü Wenhuan teslim olur ve Kubilay'ın hizmetine girer. Altı yıl sonra Song hanedanı yoktur."
+  ]
+ }
 }

@@ -36,3 +36,4 @@ unit s_l b ship 35 galleon:0.5,carrack:0.5 900,500,0,600,400 The Armada, souther
 unit s_r b ship 35 galleon:0.5,carrack:0.5 -900,500,0,600,400 The Armada, northern horn :: 
 . | ~-700,1500,60,1000,700 @0.6-1 | ~-500,1800 | !-800,300,160,600,250 @0-0.7 | !-800,500 *0.97 | -800,1300,60,1000,500
 doubt approximate Ships counted :: The bars count the ships near Gravelines: 117 Spanish and 140 English, eight of them burnt as fire ships. The directory gives the whole campaign, with the Dutch and all ships lost on the way home.
+doubt disputed The date :: The English still used the old calendar and wrote 28 and 29 July. By the new one these days are 7 and 8 August.

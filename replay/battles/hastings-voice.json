@@ -43,5 +43,99 @@
   "The Norman horsemen try something new. They attack, and then turn, as if they were beaten. Groups of Englishmen run down the slope after them. Then the riders wheel round and cut them off. William of Poitiers says that they did this twice. Some historians doubt the story, and think the retreats were real. Either way, the wall on the ridge grows thinner.",
   "The light is going. William sends in everyone together: arrows, foot soldiers and knights. The ends of the ridge give way. Harold is killed near his standard. The famous arrow in the eye is uncertain. His household men fight on around him.",
   "The survivors run for the forest, with horsemen behind them. In the dusk, some riders plunge into a hidden ditch, and the English turn on them there. Perhaps six thousand men have died today. On Christmas Day, William is crowned king of England."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.51
+   ],
+   [
+    23.11,
+    15.75
+   ],
+   [
+    39.66,
+    16.73
+   ],
+   [
+    57.19,
+    13.74
+   ],
+   [
+    71.72,
+    10.85
+   ],
+   [
+    83.37,
+    18.43
+   ],
+   [
+    102.6,
+    13.28
+   ],
+   [
+    116.68,
+    21.04
+   ]
+  ],
+  "lines": [
+   "عام ألف وستة وستين. يتراص رجال هارولد راجلين على قمة الحافة وتروسهم متلامسة. يأتي ويليام من فوق التل من هاستينغز ويشكل ثلاث فرق في الأسفل: البريتونيون على اليسار والنورمان في الوسط والفرنسيون والفلمنكيون على اليمين.",
+   "يرمي الرماة أولًا لكنهم يصوبون إلى أعلى التل فتوقف التروس معظم السهام. يصعد مشاة ويليام السفح في عاصفة من الرماح والفؤوس والحجارة ولا يستطيعون كسر الصف.",
+   "يصعد الفرسان للمساعدة فلا يكونون أفضل حالًا. على اليسار يستدير البريتونيون ويفرون إلى الوادي الموحل، وتنتشر شائعة بأن ويليام قد مات. فيندفع جزء من اليمين الإنجليزي خلفهم.",
+   "يمر ويليام على طول صفه رافعًا خوذته ليرى رجاله أنه حي. يستدير الفرسان على الإنجليز في الوادي. يقف بعضهم على تل صغير ويُقتلون هناك.",
+   "يستريح الطرفان على الأرجح ويأكلان ويرصان صفوفهما. صار الصف الإنجليزي أقصر قليلًا لكنه لم ينكسر بعد.",
+   "يهاجم الفرسان النورمان ثم يستديرون كأنهم هُزموا، فيستدرجون جماعات من الإنجليز إلى أسفل السفح ثم ينقلبون عليهم. يقول ويليام دي بواتييه إنهم فعلوا ذلك مرتين. ويرقّ الجدار.",
+   "مع أفول الضوء يدفع ويليام الجميع معًا: السهام والمشاة والفرسان. ينهار طرفا الحافة. يُقتل هارولد قرب رايته ويواصل حرسه القتال حوله.",
+   "يركض الناجون نحو الغابة والفرسان خلفهم. يهوي بعض الفرسان في خندق مخفي سُمي لاحقًا مالفوس، فينقلب عليهم الفارون الإنجليز. قُتل نحو أربعة آلاف إنجليزي وألفين من رجال ويليام. ويُتوّج ويليام ملكًا في يوم عيد الميلاد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.44
+   ],
+   [
+    18.04,
+    11.46
+   ],
+   [
+    30.3,
+    12.76
+   ],
+   [
+    43.85,
+    12.0
+   ],
+   [
+    56.66,
+    8.28
+   ],
+   [
+    65.73,
+    12.63
+   ],
+   [
+    79.16,
+    13.02
+   ],
+   [
+    92.98,
+    17.77
+   ]
+  ],
+  "lines": [
+   "Yıl bin altmış altı. Harold'ın askerleri sırtın tepesinde yaya, kalkan kalkana sıkışır. William Hastings yönünden tepeyi aşar ve aşağıda üç tümen kurar: solda Bretonlar, ortada Normanlar, sağda Fransızlar ve Flamanlar.",
+   "Önce okçular atar, ama yokuş yukarı nişan alırlar ve kalkanlar çoğunu durdurur. William'ın yayaları cirit, balta ve taş yağmuru altında yamacı çıkar ve hattı yaramaz.",
+   "Şövalyeler yardıma çıkar ama daha iyisini yapamaz. Solda Bretonlar dönüp bataklık vadiye kaçar ve William'ın öldüğü söylentisi yayılır. İngiliz sağının bir bölümü peşlerine düşer.",
+   "William sağ olduğunu görsünler diye miğferini geriye itip hattı boyunca at sürer. Atlılar vadideki İngilizlere döner. Kimi küçük bir tepede direnir ve orada biçilir.",
+   "İki taraf da herhalde dinlenir, yer ve saflarını sıkıştırır. İngiliz hattı biraz kısalmıştır ama hâlâ kırılmamıştır.",
+   "Norman atlıları saldırır, yenilmiş gibi döner, İngiliz gruplarını yamaçtan aşağı çeker ve üzerlerine kıvrılır. Poitiers'li William bunu iki kez yaptıklarını söyler. Duvar incelir.",
+   "Işık azalırken William herkesi birlikte sürer: oklar, yayalar, şövalyeler. Sırtın uçları çöker. Harold sancağının yanında ölür, maiyeti çevresinde dövüşmeyi sürdürür.",
+   "Kurtulanlar, atlılar peşlerinde, ormana koşar. Kimi atlı sonradan Malfosse denen gizli bir hendeğe düşer ve kaçan İngilizler üstlerine döner. Yaklaşık dört bin İngiliz ve William'ın iki bin askeri ölmüştür. William Noel günü kral olarak taç giyer."
+  ]
+ }
 }

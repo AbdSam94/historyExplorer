@@ -33,5 +33,79 @@
   "In early September, the Turks lose Mount Çal. In ten days, the Greeks have moved sixteen kilometres forward, and are only fifty kilometres from Ankara. But their way round the Turkish left has failed. And every man is already in the line.",
   "Turkish riders attack the long Greek supply roads. For days, neither food nor ammunition reaches the front. Then Mustafa Kemal himself leads a small counterattack, near Mount Çal. The Greek line holds. But the king is afraid for his flank.",
   "After twenty-one days, the Greeks go back, across the Sakarya. They blow up bridges, and railways, and burn villages behind them. Kemal gets the title Gazi, and the rank of marshal. A year later, the Turks attack, and the war ends, at the sea."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.85
+   ],
+   [
+    19.45,
+    15.6
+   ],
+   [
+    35.84,
+    18.19
+   ],
+   [
+    54.83,
+    18.12
+   ],
+   [
+    73.75,
+    20.86
+   ],
+   [
+    95.4,
+    16.94
+   ]
+  ],
+  "lines": [
+   "في أغسطس ألف وتسعمئة وواحد وعشرين يزحف الجيش اليوناني بقيادة الملك قسطنطين على أنقرة، مقر حكومة مصطفى كمال. تراجع الأتراك خلف نهر سقاريا. ويحفرون مواقعهم في التلال على الجانب البعيد.",
+   "يسير اليونانيون تسعة أيام، وبعضهم بمحاذاة طرف الصحراء الملحية. لا يكاد يوجد ماء. وفي الثالث والعشرين من أغسطس يلتقون بأول المواقع التركية جنوب نهر غوك الصغير.",
+   "في السادس والعشرين من أغسطس يهاجم اليونانيون على امتداد الخط كله. يخوضون نهر غوك ويصعدون. ويجب اقتحام كل حافة في وجه الرشاشات. ويفقد الأتراك من الضباط ما جعلهم يسمونها لاحقًا معركة الضباط.",
+   "في الثاني من سبتمبر يضيع جبل تشال. خلال عشرة أيام تقدم اليونانيون ستة عشر كيلومترًا ولم يبق بينهم وبين أنقرة إلا خمسين كيلومترًا. لكن التفافهم حول اليسار التركي فشل، وكل رجل صار في الخط.",
+   "يهاجم فرسان أتراك طرق الإمداد اليونانية الطويلة. لأيام لا يصل طعام ولا ذخيرة إلى الجبهة. في الثامن من سبتمبر يقود مصطفى كمال بنفسه هجومًا مضادًا صغيرًا قرب جبل تشال. يصمد الخط اليوناني، لكن الملك يخاف على جناحه.",
+   "بعد واحد وعشرين يومًا يعود اليونانيون عبر سقاريا. ينسفون الجسور وخطوط السكك ويحرقون القرى خلفهم. ينال كمال لقب غازي ورتبة مارشال. وبعد سنة يهاجم الأتراك وتنتهي الحرب عند البحر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.09
+   ],
+   [
+    16.69,
+    11.85
+   ],
+   [
+    29.34,
+    16.18
+   ],
+   [
+    46.33,
+    13.3
+   ],
+   [
+    60.43,
+    16.99
+   ],
+   [
+    78.22,
+    17.46
+   ]
+  ],
+  "lines": [
+   "Ağustos bin dokuz yüz yirmi birde Kral Konstantin komutasındaki Yunan ordusu Mustafa Kemal hükümetinin merkezi Ankara'ya yürüyor. Türkler Sakarya nehrinin gerisine çekildi. Karşı yandaki tepelerde mevzi kazıyorlar.",
+   "Yunanlar dokuz gün yürüyor, bir bölümü tuz çölünün kenarından. Neredeyse hiç su yok. Yirmi üç Ağustos'ta küçük Gök deresinin güneyinde ilk Türk karakollarıyla karşılaşıyorlar.",
+   "Yirmi altı Ağustos'ta Yunanlar bütün hat boyunca saldırıyor. Gök deresinden geçip tırmanıyorlar. Her sırtı makineli tüfeklere karşı hücumla almak gerekiyor. Türkler o kadar çok subay yitiriyor ki sonradan buna Subaylar Savaşı diyorlar.",
+   "İki Eylül'de Çal Dağı kaybediliyor. Yunanlar on günde on altı kilometre ilerledi ve Ankara'ya yalnız elli kilometre kaldı. Ama Türk solunu dolanma çabaları başarısız oldu ve artık herkes hatta.",
+   "Türk atlıları uzun Yunan ikmal yollarına saldırıyor. Günlerce cepheye ne yiyecek ne cephane ulaşıyor. Sekiz Eylül'de Mustafa Kemal Çal Dağı yakınında küçük bir karşı saldırıyı kendisi yönetiyor. Yunan hattı dayanıyor ama kral kanadı için endişeli.",
+   "Yirmi bir günün sonunda Yunanlar Sakarya'nın gerisine dönüyor. Arkalarında köprüleri ve demiryollarını havaya uçuruyor, köyleri yakıyorlar. Kemal Gazi unvanını ve mareşal rütbesini alıyor. Bir yıl sonra Türkler saldırıyor ve savaş denizde bitiyor."
+  ]
+ }
 }

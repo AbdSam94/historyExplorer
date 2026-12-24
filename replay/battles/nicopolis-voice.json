@@ -33,5 +33,79 @@
   "Tired, and mostly on foot, they climb the hill, to finish the job. On the other side waits the sultan, with fresh horsemen.",
   "The Hungarians come forward, and hold for a while. Then fifteen hundred Serbian knights, who now serve the sultan, hit them.",
   "The king of Hungary escapes, by boat. The next day, Bayezid has a great many prisoners killed. Rich lords are kept, for ransom. No such crusade will come again for nearly fifty years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.16
+   ],
+   [
+    20.76,
+    7.65
+   ],
+   [
+    29.21,
+    11.78
+   ],
+   [
+    41.79,
+    10.75
+   ],
+   [
+    53.34,
+    12.73
+   ],
+   [
+    66.87,
+    14.52
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وستة وتسعين. يحاصر فرسان من فرنسا والمجر وألمانيا نيكوبوليس. يصل السلطان بايزيد أسرع بكثير مما توقعوا. يريد الملك سيغيسموند أن تتقدم القوات الخفيفة، ويطالب الفرنسيون بمكان الشرف.",
+   "ينطلق الفرسان الفرنسيون وحدهم ويشتتون القوات الخفيفة أمام الصف العثماني.",
+   "خلفها صفوف من الأوتاد المدببة، وخلف الأوتاد الرماة. يترجل كثير من الفرسان ليقتلعوا الأوتاد. ومع ذلك يهزمون المشاة.",
+   "متعبين ومعظمهم راجلون يصعدون التل لإنهاء المهمة. وعلى الجانب الآخر ينتظر السلطان بفرسان مرتاحين.",
+   "يتقدم رجال سيغيسموند ويصمدون مدة. ثم يضربهم ألف وخمسمئة فارس صربي بقيادة ستيفان لازاريفيتش، وهو الآن تابع للسلطان.",
+   "يفر سيغيسموند في قارب. وفي اليوم التالي يأمر بايزيد بقتل عدد كبير من الأسرى ويُبقي على الأغنياء للفدية. ولن تأتي حملة كهذه مدة خمسين عامًا تقريبًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.3
+   ],
+   [
+    18.9,
+    6.83
+   ],
+   [
+    26.54,
+    11.06
+   ],
+   [
+    38.39,
+    6.81
+   ],
+   [
+    46.0,
+    10.36
+   ],
+   [
+    57.16,
+    11.03
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz doksan altı. Fransa, Macaristan ve Almanya'dan şövalyeler Niğbolu'yu kuşatır. Sultan Bayezid umduklarından çok daha çabuk gelir. Kral Sigismund önce hafif birliklerin gitmesini ister. Fransızlar şeref yerini talep eder.",
+   "Fransız şövalyeleri tek başlarına atılır. Osmanlı hattının önündeki hafif birlikleri dağıtırlar.",
+   "Arkalarında sıra sıra sivri kazıklar, kazıkların ardında okçular vardır. Birçok şövalye kazıkları sökmek için atından iner. Yine de yayaları yenerler.",
+   "Yorgun ve çoğu yaya, işi bitirmek için tepeye tırmanırlar. Öte yanda sultan dinç atlılarla beklemektedir.",
+   "Sigismund'un askerleri ilerler ve bir süre dayanır. Sonra artık sultanın vasalı olan Stefan Lazarević'in bin beş yüz Sırp şövalyesi onlara vurur.",
+   "Sigismund tekneyle kaçar. Ertesi gün Bayezid pek çok esiri öldürtür. Zengin beyler fidye için tutulur. Neredeyse elli yıl böyle bir sefer bir daha gelmez."
+  ]
+ }
 }

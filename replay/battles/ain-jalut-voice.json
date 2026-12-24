@@ -33,5 +33,79 @@
   "The Mongols do not break. They hit the Mamluk left so hard that it starts to give way. Qutuz throws off his helmet, so that they can see him, rides there, shouting, and brings his men back.",
   "Kitbuqa is killed. His men ride away, east, along the valley.",
   "Near Beisan, they turn once more, and are beaten again. The Mongols will never take Egypt. On the way home, Qutuz is murdered, and Baybars becomes sultan."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.54
+   ],
+   [
+    17.14,
+    6.88
+   ],
+   [
+    24.82,
+    9.48
+   ],
+   [
+    35.1,
+    12.68
+   ],
+   [
+    48.58,
+    5.22
+   ],
+   [
+    54.6,
+    12.57
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وستين. دمّر المغول بغداد وأخذوا دمشق، ومصر هي التالية. لا ينتظرهم السلطان قطز بل يزحف شمالًا ويخفي معظم رجاله في التلال حول هذا المرج.",
+   "يتقدم بيبرس بالطليعة. ولساعات يهاجم ثم ينسحب ثم يهاجم من جديد.",
+   "ثم يفر فيتبعه كتبغا بجيشه كله. من السفوح على الجانبين يرمي المماليك المختبئون ويهجمون.",
+   "لا ينهار المغول. يضربون يسار المماليك بشدة حتى يبدأ بالتراجع. يلقي قطز خوذته ليراه رجاله، ويندفع إليهم صائحًا ويعيدهم.",
+   "يُقتل القائد المغولي وينطلق رجاله شرقًا على طول المرج.",
+   "قرب بيسان يستديرون مرة أخرى ويُهزمون ثانية. لن يأخذ المغول مصر أبدًا. وفي طريق العودة يُقتل قطز ويصبح بيبرس سلطانًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.15
+   ],
+   [
+    14.75,
+    4.94
+   ],
+   [
+    20.49,
+    8.35
+   ],
+   [
+    29.64,
+    12.84
+   ],
+   [
+    43.28,
+    4.11
+   ],
+   [
+    48.19,
+    9.41
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz altmış. Moğollar Bağdat'ı yıkmış, Şam'ı almıştır. Sıra Mısır'dadır. Sultan Kutuz onları beklemez. Kuzeye yürür ve askerlerinin çoğunu bu vadinin çevresindeki tepelere gizler.",
+   "Baybars öncüyle ileri sürer. Saatlerce saldırır, döner, yeniden saldırır.",
+   "Sonra kaçar ve Ketboğa bütün ordusuyla peşine düşer. İki yandaki yamaçlardan gizlenmiş Memlükler ok atar ve hücum eder.",
+   "Moğollar bozulmaz. Memlük soluna öyle sert vururlar ki çözülmeye başlar. Kutuz askerleri kendisini görsün diye miğferini atar, haykırarak oraya at sürer ve onları geri getirir.",
+   "Moğol komutanı ölür. Askerleri vadi boyunca doğuya at sürer.",
+   "Beysan yakınında bir kez daha döner ve yeniden yenilirler. Moğollar Mısır'ı hiç alamaz. Dönüş yolunda Kutuz öldürülür, Baybars sultan olur."
+  ]
+ }
 }

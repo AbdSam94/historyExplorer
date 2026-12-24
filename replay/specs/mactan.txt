@@ -36,11 +36,11 @@ unit l_w a foot 440 mactan-spear 900,800,200,380,90 Western group :: They held l
 . | 760,560 | !340,120,240,320,80 *0.998 | !. *0.996 | !300,-190,250,300,80 *0.99 | 650,450,200
 unit l_b a light 200 mactan-bow 0,1050,180,420,50 Archers :: Bows, bamboo spears and stones.
 . | 0,760 | !0,320 *0.998 | !. | !0,40 *0.995 | 0,520
-unit s_m b foot 17 conquistador 0,-1750,0,50,16 Ferdinand Magellan :: Portuguese captain in the service of Spain.
+unit s_m b foot 17 spanish-1520-captain 0,-1750,0,50,16 Ferdinand Magellan :: Portuguese captain in the service of Spain.
 . | 0,-250 @0-0.9 | !0,20 @0-0.4 | !. *0.95 | !0,-330,0 @0.1-0.7 *0.55 | !~20,-1300,180 *0.5
-unit s_a b foot 18 conquistador 70,-1750,0,50,16 Swords and shields :: Volunteers from the three ships, most of them sailors.
+unit s_a b foot 18 spanish-1520 70,-1750,0,50,16 Swords and shields :: Volunteers from the three ships, most of them sailors.
 . | 70,-250 @0-0.9 | !70,10 @0-0.4 | !. *0.95 | !~70,-900,180 *0.92 | 60,-1680,180
-unit s_h b foot 14 musketeer-1600 -80,-1750,0,50,12 Guns and crossbows :: They fired until nothing was left.
+unit s_h b foot 14 spanish-1520-gun:.6,spanish-1520-crossbow:.4 -80,-1750,0,50,12 Guns and crossbows :: They fired until nothing was left.
 . | -80,-300 @0-0.9 | !-80,-60 @0-0.4 | !-420,330,340,40,16 *0.95 | !~-90,-900,180 @0.1-0.8 *0.88 | -80,-1680,180
 unit s_b b ship 3 canoe 0,-1800,0,240,30 Three boats :: Eleven men stayed here with the small guns.
 . | . | !. | !. | . | 0,-3600,180 @0.35-1

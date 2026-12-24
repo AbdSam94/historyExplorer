@@ -33,5 +33,79 @@
   "The Ethiopians come up together with the fleeing men, so that the Italian centre cannot shoot. From the heights, guns pound it. By noon, it breaks as well.",
   "The right column has gone into another valley, and knows nothing. Its men fight, until the afternoon. Then they are surrounded, and their general is killed.",
   "More than half of the Italian army is lost. Italy has to sign a treaty, which recognises Ethiopia as an independent country. All over Africa, the name of Adwa becomes a sign of hope."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.23
+   ],
+   [
+    17.83,
+    16.53
+   ],
+   [
+    35.16,
+    13.19
+   ],
+   [
+    49.16,
+    14.01
+   ],
+   [
+    63.97,
+    10.47
+   ],
+   [
+    75.23,
+    14.12
+   ]
+  ],
+  "lines": [
+   "تريد إيطاليا إثيوبيا كلها. في الأول من مارس ألف وثمانمئة وستة وتسعين يرسل الجنرال باراتييري ثلاثة أرتال عبر الجبال ليلًا لأخذ مواقع حصينة قرب عدوة. وخرائطه سيئة.",
+   "يبتعد الرتل الأيسر عدة كيلومترات أكثر مما ينبغي. وفي السادسة يصطدم وحده بالجيش الإثيوبي الرئيسي. كان الإمبراطور منليك والإمبراطورة تايتو في صلاة الصباح حين دوت الطلقات.",
+   "يصمد جنود ألبرتوني الإريتريون ساعتين. يدفع منليك بخمسة وعشرين ألفًا من حرسه. وفي نحو الثامنة والنصف يفر بقية الرتل نحو جبل بيلا.",
+   "يصعد الإثيوبيون مختلطين بالفارين فلا يستطيع القلب الإيطالي إطلاق النار. تدكه مدافع سريعة الطلقات من المرتفعات. وعند الظهر ينهار هو أيضًا.",
+   "دخل الرتل الأيمن واديًا آخر ولا يعلم شيئًا. يقاتل رجال دابورميدا حتى العصر. ثم يُحاصرون ويُقتل الجنرال.",
+   "ضاع أكثر من نصف الجيش الإيطالي. تضطر إيطاليا إلى توقيع معاهدة تعترف بإثيوبيا بلدًا مستقلًا. ويصبح اسم عدوة علامة أمل للناس في أفريقيا كلها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.21
+   ],
+   [
+    14.81,
+    13.32
+   ],
+   [
+    28.93,
+    11.07
+   ],
+   [
+    40.8,
+    10.58
+   ],
+   [
+    52.18,
+    10.02
+   ],
+   [
+    63.0,
+    14.04
+   ]
+  ],
+  "lines": [
+   "İtalya bütün Etiyopya'yı ister. Bir Mart bin sekiz yüz doksan altıda General Baratieri, Adva yakınındaki güçlü yerleri almak için geceleyin dağlardan üç kol yollar. Haritaları kötüdür.",
+   "Sol kol birkaç kilometre fazla ileri gider. Saat altıda tek başına Etiyopya ana ordusuna toslar. Silah sesleri geldiğinde İmparator Menelik ve İmparatoriçe Taytu sabah duasındadır.",
+   "Albertone'nin Eritreli askerleri iki saat dayanır. Menelik muhafızlarından yirmi beş binini sürer. Sekiz buçuk sularında kolun kalanı Belah Dağı'na doğru kaçar.",
+   "Etiyopyalılar kaçanlarla birlikte gelir, bu yüzden İtalyan merkezi ateş edemez. Seri ateşli toplar onu tepelerden döver. Öğlene doğru o da bozulur.",
+   "Sağ kol başka bir vadiye girmiştir ve hiçbir şey bilmez. Dabormida'nın askerleri öğleden sonraya dek dövüşür. Sonra kuşatılırlar ve general ölür.",
+   "İtalyan ordusunun yarısından çoğu yitirilmiştir. İtalya, Etiyopya'yı bağımsız ülke olarak tanıyan bir antlaşma imzalamak zorunda kalır. Adva adı bütün Afrika'da insanlar için umut simgesi olur."
+  ]
+ }
 }

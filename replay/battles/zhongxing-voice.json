@@ -33,5 +33,79 @@
   "In autumn, the Mongols try something new. If they cannot climb the walls, perhaps water can break them. They build a dike, and turn the water of the canals against the city. Slowly, the walls begin to soften.",
   "January, twelve ten. The walls are close to falling, when the dike breaks. The water pours into the Mongol camp, and the besiegers run for higher ground.",
   "Both sides have had enough. The emperor accepts Genghis Khan as his lord, and gives him his daughter, with camels, falcons, and cloth. The road into China is open."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.98
+   ],
+   [
+    17.58,
+    11.84
+   ],
+   [
+    30.21,
+    10.66
+   ],
+   [
+    41.67,
+    13.89
+   ],
+   [
+    56.37,
+    9.73
+   ],
+   [
+    66.9,
+    12.42
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وتسعة. عبر جنكيز خان صحراء غوبي. أوقفه حصن في جبال هيلان شهرين. ثم تظاهر بالرحيل فخرجت الحامية فسحقها. والآن يفر آخر الفرسان إلى العاصمة.",
+   "يطوق المغول المدينة. لكنهم فرسان من السهوب. لم يأخذوا قط مدينة كبيرة ذات أسوار ولا يكادون يملكون آلات حصار.",
+   "يبقي الإمبراطور شيانغتسونغ رجاله على الأسوار. ويطلب العون من جيرانه في الشرق، دولة جين. فلا يأتي أحد.",
+   "إن لم يمكن تسلق الأسوار فربما يكسرها الماء. يبني المغول سدًا ويوجهون مياه القنوات الآتية من النهر نحو المدينة. وشيئًا فشيئًا تلين الأسوار.",
+   "توشك الأسوار أن تسقط حين ينكسر السد. يتدفق الماء إلى معسكر المغول ويركض المحاصرون إلى أرض أعلى.",
+   "اكتفى الطرفان. يصبح شيانغتسونغ تابعًا. ويعطي جنكيز خان ابنته تشاقا ومعها جمال وصقور وأقمشة. والطريق إلى الصين مفتوح."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.0
+   ],
+   [
+    15.6,
+    9.55
+   ],
+   [
+    25.95,
+    7.49
+   ],
+   [
+    34.23,
+    10.07
+   ],
+   [
+    45.11,
+    6.35
+   ],
+   [
+    52.26,
+    9.85
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz dokuz. Cengiz Han Gobi'yi aşmıştır. Helan Dağları'ndaki bir kale onu iki ay durdurdu. Sonra gidiyormuş gibi yaptı, garnizon dışarı çıktı ve onu ezdi. Şimdi son atlılar başkente kaçar.",
+   "Moğollar kenti kuşatır. Ama onlar bozkır atlılarıdır. Hiç büyük surlu bir kent almamışlardır ve neredeyse hiç kuşatma makineleri yoktur.",
+   "İmparator Xiangzong askerlerini surlarda tutar. Doğudaki komşuları Jin'den yardım ister. Kimse gelmez.",
+   "Surlara tırmanılamıyorsa belki su onları yıkar. Moğollar bir bent yapıp kanallardaki nehir suyunu kente çevirir. Surlar yavaş yavaş yumuşar.",
+   "Surlar yıkılmak üzereyken bent patlar. Su Moğol kampına dolar, kuşatanlar yüksek yerlere koşar.",
+   "İki taraf da yorulmuştur. Xiangzong bağımlı olur. Cengiz Han'a kızı Çaka'yı, develer, doğanlar ve kumaşlarla birlikte verir. Çin yolu açıktır."
+  ]
+ }
 }

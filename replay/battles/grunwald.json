@@ -145,7 +145,63 @@
    "groves": 90,
    "open": 1650,
    "hills": 68
-  }
+  },
+  "woods": [
+   [
+    [
+     -3600.0,
+     1700.0
+    ],
+    [
+     -1900.0,
+     1900.0
+    ],
+    [
+     -1800.0,
+     2600.0
+    ],
+    [
+     -3600.0,
+     2700.0
+    ]
+   ],
+   [
+    [
+     2700.0,
+     700.0
+    ],
+    [
+     3800.0,
+     600.0
+    ],
+    [
+     3800.0,
+     2200.0
+    ],
+    [
+     2800.0,
+     2000.0
+    ]
+   ],
+   [
+    [
+     -2900.0,
+     -2400.0
+    ],
+    [
+     -1000.0,
+     -2600.0
+    ],
+    [
+     -1100.0,
+     -3400.0
+    ],
+    [
+     -3000.0,
+     -3300.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -311,7 +367,7 @@
      1.0
     ],
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1020,7 +1076,7 @@
      1.0
     ],
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ]
    ],
@@ -1289,7 +1345,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rider",
+     "light-spear-rider",
      1.0
     ],
     [
@@ -1816,7 +1872,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -2090,7 +2146,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "teuton-rider-1400",
      1.0
     ],
     [
@@ -2351,7 +2407,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "teuton-rider-1400",
      1.0
     ],
     [
@@ -2612,7 +2668,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
+     "teuton-rider-1400",
      1.0
     ]
    ],
@@ -2779,7 +2835,7 @@
      1.0
     ],
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ]
    ],
@@ -3112,9 +3168,9 @@
   {
    "at": "09:00",
    "weather": "clear",
-   "ground": "dry",
+   "ground": "wet",
    "sure": "attested",
-   "note": "The knights stood in the sun for hours."
+   "note": "The knights stood in the sun for hours. The ground was soft after a storm in the night."
   },
   {
    "at": "10:30",

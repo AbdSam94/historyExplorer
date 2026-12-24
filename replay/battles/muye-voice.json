@@ -28,5 +28,69 @@
   "Many of the Shang soldiers have no wish to fight. Some run. Some, it is said, turn their spears around, and join the enemy.",
   "The Zhou chariots smash through those who still fight for their king. The loyal troops die where they stand. A later text says there was enough blood to float a log.",
   "The last Shang king flees to his palace. By tradition, he puts on his jewels, and sets fire to the building around him. The Zhou dynasty begins. In name at least, it will last for almost eight hundred years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.46
+   ],
+   [
+    16.06,
+    12.84
+   ],
+   [
+    29.7,
+    10.49
+   ],
+   [
+    41.0,
+    13.62
+   ],
+   [
+    55.42,
+    10.95
+   ]
+  ],
+  "lines": [
+   "نحو عام ألف وستة وأربعين قبل الميلاد. زحف الملك وو ملك تشو من الغرب مع حلفائه. في البرد قبل الفجر يخطب في جيشه ويتهم آخر ملوك شانغ، دي شين، بالقسوة.",
+   "يتقدم رجال تشو وفي مقدمتهم العربات والحرس المختار. جيش شانغ أكبر بكثير، لكن يُقال إن كثيرًا من رجاله عبيد وُضع السلاح في أيديهم.",
+   "لا يرغب كثير من جنود شانغ في القتال. يهرب بعضهم، ويُقال إن بعضهم أدار رماحه وانضم إلى تشو.",
+   "تحطم عربات تشو صف من ظلوا يقاتلون من أجل الملك. تموت القوات الموالية في قتال دامٍ حتى قال نص متأخر إن الدم كان يكفي ليطفو عليه جذع شجرة.",
+   "يفر دي شين إلى قصره، ويُروى أنه أحرق نفسه هناك مع جواهره. تبدأ أسرة تشو، وستدوم اسميًا نحو ثمانمئة سنة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.09
+   ],
+   [
+    14.69,
+    10.51
+   ],
+   [
+    26.0,
+    7.64
+   ],
+   [
+    34.44,
+    12.46
+   ],
+   [
+    47.7,
+    10.74
+   ]
+  ],
+  "lines": [
+   "Yaklaşık olarak milattan önce bin kırk altı. Zhou Kralı Wu müttefikleriyle batıdan yürümüştür. Şafaktan önceki soğukta ordusuna seslenir ve son Shang kralı Di Xin'i zalimlikle suçlar.",
+   "Zhou'lar önde savaş arabaları ve seçme muhafızlarla ilerler. Shang ordusu çok daha büyüktür, ama birçoğunun eline silah verilmiş köleler olduğu söylenir.",
+   "Shang askerlerinin çoğu savaşmak istemez. Kimi kaçar, kiminin de mızrağını çevirip Zhou'lara katıldığı söylenir.",
+   "Zhou arabaları kral için hâlâ dövüşenlerin hattını ezer. Sadık birlikler öyle kanlı bir çarpışmada ölür ki sonraki bir metin, kanın bir kütüğü yüzdürecek kadar çok olduğunu söyler.",
+   "Di Xin sarayına kaçar ve geleneğe göre mücevherleriyle birlikte kendini orada yakar. Zhou hanedanı başlar ve kâğıt üzerinde neredeyse sekiz yüz yıl sürer."
+  ]
+ }
 }

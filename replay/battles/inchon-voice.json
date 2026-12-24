@@ -33,5 +33,79 @@
   "The Marines meet a few tanks, and burn them. On the third day after the landing, they hold the largest airfield in Korea.",
   "Every day, more men come ashore, and push on, to the river. For the North Korean army in the south, the road home is cut. It falls apart.",
   "Seoul is taken, house by house. MacArthur goes on, to the north, up to the border of China. That will bring a new enemy into the war."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.73
+   ],
+   [
+    23.33,
+    16.55
+   ],
+   [
+    40.67,
+    16.14
+   ],
+   [
+    57.61,
+    9.5
+   ],
+   [
+    67.91,
+    10.7
+   ],
+   [
+    79.41,
+    12.9
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وخمسين. اجتاحت كوريا الشمالية الجنوب كله تقريبًا. يريد الجنرال ماك آرثر الإنزال بعيدًا خلف جيشها في إنتشون. أركانه نفسها تظنها فكرة مجنونة. يبلغ المد عشرة أمتار ولا تستطيع السفن الدخول إلا ساعات قليلة في اليوم.",
+   "في السادسة والنصف صباحًا ينزل مشاة البحرية بالدبابات على جزيرة وولميدو الصغيرة. وينتهي الأمر قبل الظهر. ثم ينحسر الماء فيبقون طوال اليوم وحدهم في بحر من الوحل.",
+   "مع مد المساء يأتي الآخرون. عند الشاطئ الأحمر يتسلق الرجال جدار البحر بسلالم خشبية. وعند الشاطئ الأزرق تزحف دبابات عائمة عبر الوحل. وبحلول منتصف الليل تكاد البلدة تُحاصر.",
+   "يلتقي مشاة البحرية ببضع دبابات ويحرقونها. وفي الثامن عشر يمسكون بكيمبو، أكبر مطار في كوريا.",
+   "ينزل مزيد من الرجال كل يوم ويندفعون إلى نهر هان. قُطع طريق العودة على الجيش الكوري الشمالي في الجنوب فيتفكك.",
+   "تؤخذ المدينة بيتًا بيتًا بحلول الثامن والعشرين من سبتمبر. يمضي ماك آرثر شمالًا حتى حدود الصين. وسيجلب ذلك عدوًا جديدًا إلى الحرب."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.94
+   ],
+   [
+    18.54,
+    12.2
+   ],
+   [
+    31.54,
+    13.67
+   ],
+   [
+    46.02,
+    7.48
+   ],
+   [
+    54.29,
+    8.25
+   ],
+   [
+    63.34,
+    9.09
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz elli. Kuzey Kore neredeyse bütün güneyi ele geçirmiştir. General MacArthur ordusunun çok gerisine, Incheon'a çıkmak ister. Kendi kurmayları bunu çılgınlık sayar. Gelgit on metredir ve gemiler günde yalnız birkaç saat girebilir.",
+   "Sabah altı buçukta deniz piyadeleri tanklarla küçük Wolmido adasına çıkar. Öğlene iş biter. Sonra sular çekilir ve bütün gün bir çamur denizinde tek başlarına kalırlar.",
+   "Akşam gelgitiyle ötekiler gelir. Kırmızı Kumsal'da askerler tahta merdivenlerle deniz duvarına tırmanır. Mavi Kumsal'da yüzen tanklar çamurda sürünür. Gece yarısına kent neredeyse kuşatılmıştır.",
+   "Deniz piyadeleri birkaç tankla karşılaşıp yakar. Ayın on sekizinde Kore'nin en büyük hava alanı Kimpo'yu tutarlar.",
+   "Her gün daha çok asker karaya çıkıp Han Nehri'ne ilerler. Güneydeki Kuzey Kore ordusunun dönüş yolu kesilir ve ordu dağılır.",
+   "Kent yirmi sekiz Eylül'e dek ev ev alınır. MacArthur kuzeye, Çin sınırına kadar ilerler. Bu, savaşa yeni bir düşman getirecektir."
+  ]
+ }
 }

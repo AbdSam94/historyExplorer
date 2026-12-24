@@ -33,5 +33,79 @@
   "Israeli tanks rush to the canal, as in earlier wars. They are hit, by small rockets that a single soldier can fire. By the next morning, about two hundred of two hundred and ninety are lost.",
   "On the eighth of October, the Israeli reserves attack, in small groups, without a clear order. They are beaten again. The Egyptian bridgeheads grow together.",
   "A week later, Israel crosses the canal the other way, and now it is Egypt that is in danger. The war ends in a ceasefire. Six years later, the two countries make peace, and the Sinai goes back to Egypt."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.19
+   ],
+   [
+    24.79,
+    20.84
+   ],
+   [
+    46.43,
+    17.47
+   ],
+   [
+    64.7,
+    16.51
+   ],
+   [
+    82.01,
+    12.3
+   ],
+   [
+    95.11,
+    15.29
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وثلاثة وسبعين. منذ حرب ألف وتسعمئة وسبعة وستين تسيطر إسرائيل على سيناء حتى القناة. إنه يوم الغفران، أهدأ أيام السنة اليهودية، وهو أيضًا شهر رمضان. في الثانية بعد الظهر تحلق مئتي طائرة مصرية ويفتح ألفي مدفع النار.",
+   "بعد عشرين دقيقة يجدف أول أربعة آلاف رجل إلى الضفة الأخرى ومعهم سلالم وصواريخ مضادة للدبابات. أمامهم نحو أربعمئة وخمسين جندي احتياط إسرائيليًا في بضعة حصون صغيرة. وبحلول المساء يكون اثنان وثلاثون ألف رجل قد عبروا.",
+   "لا أحد يستطيع فتح طريق في الساتر الرملي بالمتفجرات بالسرعة الكافية. كانت لدى مهندس مصري فكرة بسيطة: المضخات. تفتح نحو ستين ثغرة في الساتر خلال ساعات. وفي الليل تعبر الدبابات أولى الجسور.",
+   "تندفع الدبابات الإسرائيلية إلى القناة كما في الحروب السابقة، فتصيبها صواريخ صغيرة يستطيع جندي واحد إطلاقها. وبحلول الصباح التالي يكون قد ضاع نحو مئتين من مئتين وتسعين.",
+   "يهاجم الاحتياط الإسرائيلي في مجموعات صغيرة بلا أمر واضح ويُهزم ثانية. وتتصل رؤوس الجسور المصرية الخمسة بعضها ببعض.",
+   "بعد أسبوع تعبر إسرائيل القناة في الاتجاه المعاكس وتصبح مصر في خطر. تنتهي الحرب بوقف لإطلاق النار. وبعد ست سنوات يعقد البلدان السلام وتعود سيناء إلى مصر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.32
+   ],
+   [
+    19.92,
+    15.84
+   ],
+   [
+    36.57,
+    15.24
+   ],
+   [
+    52.61,
+    13.0
+   ],
+   [
+    66.41,
+    7.57
+   ],
+   [
+    74.78,
+    10.44
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz yetmiş üç. Bin dokuz yüz altmış yedi savaşından beri İsrail kanala kadar Sina'yı elinde tutmaktadır. Yahudi yılının en sessiz günü Yom Kippur'dur, aynı zamanda ramazandır. Öğleden sonra ikide iki yüz Mısır uçağı geçer ve iki bin top ateş açar.",
+   "Yirmi dakika sonra ilk dört bin asker merdivenler ve tanklara karşı roketlerle karşıya kürek çeker. Karşılarında birkaç küçük kalede dört yüz elli kadar İsrailli yedek asker vardır. Akşama otuz iki bin kişi karşıdadır.",
+   "Kimse kum duvarda patlayıcıyla yeterince çabuk yol açamaz. Mısırlı bir mühendisin basit bir fikri vardır: pompalar. Birkaç saatte duvarda altmış kadar gedik açarlar. Gece tanklar ilk köprülerden geçer.",
+   "İsrail tankları önceki savaşlardaki gibi kanala koşar ve tek bir askerin atabildiği küçük roketlerle vurulur. Ertesi sabaha iki yüz doksan tankın yaklaşık iki yüzü yitirilmiştir.",
+   "İsrail yedekleri açık bir emir olmadan küçük gruplarla saldırır ve yine yenilir. Beş Mısır köprübaşı birleşir.",
+   "Bir hafta sonra İsrail kanalı ters yönde geçer ve Mısır tehlikededir. Savaş ateşkesle biter. Altı yıl sonra iki ülke barış yapar ve Sina Mısır'a döner."
+  ]
+ }
 }

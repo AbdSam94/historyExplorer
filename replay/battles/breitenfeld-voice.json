@@ -33,5 +33,79 @@
   "Tilly swings his infantry round, to strike the open Swedish side. But Gustav Horn is faster. He turns his men, and builds a new front, along a road with ditches.",
   "Now the king rides up the hill, with his right wing, and captures Tilly's guns. They are turned round, and fire into the imperial squares.",
   "Until dark, the squares are shot to pieces. Tilly escapes, wounded. Protestant Germany has its first great victory."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.94
+   ],
+   [
+    22.54,
+    9.36
+   ],
+   [
+    32.7,
+    10.66
+   ],
+   [
+    44.15,
+    11.26
+   ],
+   [
+    56.22,
+    10.26
+   ],
+   [
+    67.27,
+    10.21
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وواحد وثلاثين. انضم غوستاف أدولف ملك السويد إلى أمير ساكسونيا. ينتظر الكونت تيلي على المرتفع بمربعاته العميقة الثقيلة. يقف السويديون في صفوف رقيقة بمدافع خفيفة كثيرة ويطلقون أسرع بثلاث مرات.",
+   "يفقد بابنهايم صبره ويقود فرسانه السود حول اليمين السويدي. فيصدهم يوهان بانير مرة بعد مرة.",
+   "على الجانب الآخر يندفع الفرسان الإمبراطوريون نحو الساكسون. يفر جيش ساكسونيا كله، وهو نحو نصف قوة الحلفاء.",
+   "يدير تيلي مشاته ليضرب الجانب السويدي المكشوف. لكن غوستاف هورن أسرع، فيدير رجاله ويبني جبهة جديدة على طريق ذي خنادق.",
+   "يصعد غوستاف غالغنبرغ بجناحه الأيمن ويستولي على مدافع تيلي. فتُدار وتطلق على المربعات الإمبراطورية.",
+   "تُمزق المربعات بالنيران حتى الظلام. ينجو تيلي جريحًا. وتنال ألمانيا البروتستانتية أول نصر كبير لها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.81
+   ],
+   [
+    17.41,
+    8.81
+   ],
+   [
+    27.02,
+    9.23
+   ],
+   [
+    37.06,
+    10.3
+   ],
+   [
+    48.16,
+    7.59
+   ],
+   [
+    56.55,
+    8.25
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz otuz bir. İsveç Kralı Gustav Adolf, Saksonya Elektörü'yle birleşmiştir. Kont Tilly derin, ağır kareleriyle yükseltide bekler. İsveçliler ince hatlarda, çok sayıda hafif topla durur ve üç kat hızlı ateş eder.",
+   "Pappenheim sabırsızlanıp kara atlılarını İsveç sağının çevresinden götürür. Johan Banér onları tekrar tekrar püskürtür.",
+   "Öteki yanda imparatorluk süvarisi Saksonların üstüne sürer. Müttefik gücünün neredeyse yarısı olan bütün Sakson ordusu kaçar.",
+   "Tilly açık İsveç yanına vurmak için piyadesini döndürür. Gustav Horn daha hızlıdır. Askerlerini çevirip hendekli bir yol boyunca yeni cephe kurar.",
+   "Gustav sağ kanadıyla Galgenberg'e çıkıp Tilly'nin toplarını alır. Toplar çevrilir ve imparatorluk karelerine ateş eder.",
+   "Kareler karanlığa dek top ateşiyle parçalanır. Tilly yaralı kaçar. Protestan Almanya ilk büyük zaferini kazanmıştır."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "Then the horsemen come up against cannon, chained together, and rows of Janissaries, firing volley after volley. The wings close in around them.",
   "In about two hours, the army of Hungary is destroyed. Most of the foot soldiers, in the middle, die where they stand.",
   "King Louis gets away from the field. But as he crosses a stream, he is thrown into the water, and drowns in his armour. He leaves no child to follow him. Hungary is soon split into three. For a hundred and fifty years, the Habsburgs and the Ottomans will fight over it."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.28
+   ],
+   [
+    16.88,
+    11.24
+   ],
+   [
+    28.92,
+    7.15
+   ],
+   [
+    36.87,
+    12.26
+   ],
+   [
+    49.93,
+    6.36
+   ],
+   [
+    57.09,
+    13.13
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وستة وعشرين. لويس ملك المجر في العشرين. لديه نحو خمسة وعشرين ألف رجل ولم ينتظر المزيد. ما زال الجيش العثماني ينزل من الحافة وينصب مدافعه.",
+   "بعد الظهر يقود رئيس الأساقفة توموري الفرسان المدرعين إلى الأمام. فيكسرون أول القوات العثمانية وهي تقيم معسكرها.",
+   "يتراجع قلب إبراهيم باشا في شكل قوس. يرى الملك لويس نصرًا فيدفع بالخط الثاني.",
+   "يصطدم الفرسان بمدافع مربوطة بالسلاسل وصفوف من الإنكشارية يطلقون رشقة بعد رشقة. ويُطبق الجناحان العثمانيان حولهم.",
+   "خلال نحو ساعتين يُدمر الجيش المجري. ويموت معظم مشاة الوسط حيث وقفوا.",
+   "يغرق لويس بدرعه وهو يعبر جدولًا. سرعان ما تنقسم المجر ثلاثة أقسام، ويتقاتل عليها آل هابسبورغ والعثمانيون مئة وخمسين سنة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.64
+   ],
+   [
+    16.24,
+    8.38
+   ],
+   [
+    25.42,
+    6.73
+   ],
+   [
+    32.94,
+    8.99
+   ],
+   [
+    42.73,
+    6.02
+   ],
+   [
+    49.55,
+    9.31
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi altı. Macaristan Kralı Lajos yirmi yaşındadır. Yaklaşık yirmi beş bin askeri vardır ve daha fazlasını beklememiştir. Osmanlı ordusu hâlâ sırttan inmekte ve toplarını kurmaktadır.",
+   "Öğleden sonra Başpiskopos Tomori zırhlı atlıları ileri sürer. Kamp kurmakta olan ilk Osmanlı birliklerini bozarlar.",
+   "İbrahim Paşa'nın merkezi yay gibi geri çekilir. Kral Lajos zafer gördüğünü sanıp ikinci hattı sürer.",
+   "Atlılar zincirli toplara ve yaylım üstüne yaylım ateş eden yeniçeri sıralarına toslar. Osmanlı kanatları çevrelerinde kapanır.",
+   "Yaklaşık iki saatte Macar ordusu yok edilir. Ortadaki yayaların çoğu durduğu yerde ölür.",
+   "Lajos bir dereyi geçerken zırhıyla boğulur. Macaristan kısa sürede üçe bölünür; Habsburglar ve Osmanlılar onun için yüz elli yıl savaşır."
+  ]
+ }
 }

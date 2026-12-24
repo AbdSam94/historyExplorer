@@ -11,32 +11,116 @@
   ],
   [
    32.42,
-   15.96
+   21.48
   ],
   [
-   49.17,
+   54.7,
    20.54
   ],
   [
-   70.52,
+   76.04,
    14.57
   ],
   [
-   85.89,
+   91.41,
    21.21
   ],
   [
-   107.89,
+   113.42,
    11.09
   ]
  ],
  "lines": [
   "Fifty-two BC. Vercingetorix, the leader of the Gauls, falls back into the hill town of Alesia. Caesar does not attack. He digs. Ditches, a rampart, and hidden pits with stakes, right around the hill.",
   "Before the ring is closed, Vercingetorix sends his horsemen out into the night, to raise every tribe in Gaul. Caesar knows they will come back. So he builds a second line, around the first, facing outwards. He is besieging, and he will be besieged.",
-  "In the town, the food runs out. The Gauls send away the people who cannot fight, the old, the women and the children. Caesar will not let them through. They starve, between the lines. Then, at last, a huge army of Gauls covers the hills in the west.",
+  "In the town, the food runs out. The Gauls send away the people who cannot fight, the old, the women and the children. Caesar will not let them through. They starve, between the lines. Then, at last, a huge army of Gauls comes from the west. The next day, the horsemen fight in the plain, from noon until sunset. And Caesar's German riders win.",
   "In the dark, the Gauls outside attack across the plain. When Vercingetorix hears the shouting, he leads his men down from the town. The Romans on the rampart are fighting in both directions. One of the officers who holds the line here is Mark Antony. Many of the attackers never reach it. They fall into the hidden pits.",
   "There is one weak place, a camp below a hill. At noon, a picked force of Gauls attacks it from above, while others press everywhere at once. Caesar sends Labienus to help. Even so, the rampart begins to give way.",
   "Now Caesar comes himself. His men know him from far away, by the colour of his cloak, and a shout goes up from both armies. His horsemen have ridden out, and around. Suddenly they appear behind the Gauls. The attackers turn, and find that there is no way out. The great army that came to save Alesia breaks up, and by the next day it is gone.",
   "Vercingetorix gives himself up, to save his people. He is kept in prison for six years. Then he is led through Rome in Caesar's triumph, and killed. Gaul is Roman."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.28
+   ],
+   [
+    19.88,
+    15.5
+   ],
+   [
+    36.18,
+    19.99
+   ],
+   [
+    56.97,
+    15.27
+   ],
+   [
+    73.03,
+    14.29
+   ],
+   [
+    88.12,
+    12.67
+   ],
+   [
+    101.59,
+    11.57
+   ]
+  ],
+  "lines": [
+   "عام اثنين وخمسين قبل الميلاد. يتراجع فرسن جتريكس، زعيم الغال، إلى أليزيا. لا يهاجم قيصر بل يحفر: خنادق ومتراسًا وثلاثة وعشرين حصنًا وحفرًا مخفية فيها أوتاد، على امتداد ستة عشر كيلومترًا.",
+   "قبل أن تُغلق الحلقة يرسل فرسن جتريكس فرسانه لاستنهاض كل قبيلة. يرد قيصر بخط ثانٍ طوله واحد وعشرون كيلومترًا يواجه الخارج. الآن هو محاصِر ومحاصَر.",
+   "يُخرج أهل أليزيا من المدينة ولا يسمح لهم قيصر بالمرور، فيموتون جوعًا بين الخطين. ثم يأتي جيش نجدة هائل من الغرب. وفي اليوم التالي يتقاتل الفرسان في السهل من الظهر حتى الغروب، وينتصر فرسان قيصر الجرمان.",
+   "يهاجم الغال السهل من الخارج في الظلام بينما ينزل فرسن جتريكس من البلدة. يصمد مارك أنطونيوس وتريبونيوس على المتراس. ويموت كثير من المهاجمين في الحفر.",
+   "عند الظهر تهاجم قوة مختارة المعسكر تحت مون ريا من الأعلى، بينما يضغط آخرون في كل مكان دفعة واحدة. يُرسل لابينوس للنجدة، ويبدأ المتراس بالانهيار.",
+   "ينزل قيصر بنفسه إلى القتال ويعرفه الرجال من عباءته. يلتف فرسانه من الخارج ويضربون الغال من الخلف. فينهار جيش النجدة.",
+   "يسلّم فرسن جتريكس نفسه لينقذ قومه. يُسجن ست سنوات ثم يُقتل بعد موكب نصر قيصر. بلاد الغال صارت رومانية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.22
+   ],
+   [
+    16.82,
+    14.35
+   ],
+   [
+    31.97,
+    17.47
+   ],
+   [
+    50.24,
+    11.22
+   ],
+   [
+    62.26,
+    11.24
+   ],
+   [
+    74.3,
+    10.4
+   ],
+   [
+    85.5,
+    10.83
+   ]
+  ],
+  "lines": [
+   "Milattan önce elli iki. Galyalıların önderi Vercingetorix Alesia'ya çekilir. Caesar saldırmaz, kazar: toplam on altı kilometre boyunca hendekler, bir set, yirmi üç kale ve içi kazıklı gizli çukurlar.",
+   "Halka kapanmadan Vercingetorix her kabileyi ayaklandırmak için atlılarını yurtlarına yollar. Caesar dışa bakan yirmi bir kilometrelik ikinci bir hatla karşılık verir. Artık hem kuşatan hem kuşatılandır.",
+   "Alesia halkı dışarı çıkarılır, Caesar geçmelerine izin vermez. İki hat arasında açlıktan ölürler. Sonra batıdan dev bir yardım ordusu gelir. Ertesi gün atlılar ovada öğleden gün batımına kadar dövüşür ve Caesar'ın Cermen atlıları kazanır.",
+   "Galyalılar karanlıkta dışarıdan ovaya saldırırken Vercingetorix kentten iner. Marcus Antonius ve Trebonius seti tutar. Birçok saldırgan çukurlarda ölür.",
+   "Öğlen seçme bir kuvvet Mont Réa altındaki kampa yukarıdan saldırır, ötekiler her yerde aynı anda bastırır. Labienus yardıma yollanır. Set çözülmeye başlar.",
+   "Caesar bizzat atını sürer, askerler onu pelerininden tanır. Atlıları dışarıdan dolanıp Galyalılara arkadan vurur. Yardım ordusu dağılır.",
+   "Vercingetorix halkını kurtarmak için kendini teslim eder. Altı yıl hapiste tutulur ve Caesar'ın zafer alayından sonra öldürülür. Galya artık Roma'nındır."
+  ]
+ }
 }

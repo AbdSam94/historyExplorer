@@ -33,5 +33,79 @@
   "On the thirtieth of April, the Red Army is a few hundred metres away. In the afternoon, Hitler kills himself, in his bunker. His body is burned in the garden.",
   "Soldiers storm the Reichstag, room by room. Late in the evening, a red flag is put on the roof. The famous photograph is taken two days later.",
   "On the second of May, the city surrenders. Six days later, the war in Europe is over. Berlin will be divided, for forty-five years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    25.02
+   ],
+   [
+    26.62,
+    15.48
+   ],
+   [
+    42.9,
+    15.51
+   ],
+   [
+    59.21,
+    11.43
+   ],
+   [
+    71.44,
+    13.43
+   ],
+   [
+    85.67,
+    11.23
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وخمسة وأربعين. يقف مليونان ونصف مليون جندي على بعد ستين كيلومترًا من برلين. يهاجم جوكوف مرتفعات زيلوف بالأضواء الكاشفة وعاصفة من القذائف. يستغرق الاختراق أربعة أيام وعشرات آلاف الأرواح. ويدع ستالين جوكوف وكونيف يتسابقان إلى المدينة.",
+   "في العشرين من أبريل، آخر عيد ميلاد لهتلر، تسقط أولى القذائف على وسط المدينة. وبعد خمسة أيام تُحاصر برلين. ويتصافح جنود سوفيت وأمريكيون على نهر الإلبه.",
+   "يُرسل شيوخ وفتيان في السادسة عشرة ضد الدبابات. يجلس الناس في الأقبية بلا ضوء ولا ماء. يشنق رجال الإس إس من يريد التوقف. ويغتصب جنود سوفيت أعدادًا كبيرة من النساء.",
+   "الجيش الأحمر على بعد بضع مئات من الأمتار. بعد الظهر يطلق هتلر النار على نفسه في قبوه. وتُحرق جثته في الحديقة.",
+   "من جسر مولتكه يقتحم الجنود الرايخستاغ غرفة غرفة. وفي وقت متأخر من المساء تُوضع راية على السطح. أما الصورة الشهيرة فتُلتقط بعد يومين.",
+   "يسلم الجنرال فايدلينغ المدينة. وبعد ستة أيام تنتهي الحرب في أوروبا. وستبقى برلين مقسمة خمسة وأربعين عامًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.95
+   ],
+   [
+    18.55,
+    10.63
+   ],
+   [
+    29.98,
+    14.23
+   ],
+   [
+    45.01,
+    7.97
+   ],
+   [
+    53.78,
+    10.12
+   ],
+   [
+    64.7,
+    7.78
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk beş. İki buçuk milyon asker Berlin'e altmış kilometre uzaktadır. Jukov, projektörler ve mermi yağmuruyla Seelow tepelerine saldırır. Yarmak dört gün ve on binlerce can alır. Stalin, Jukov ile Konev'i kent için yarıştırır.",
+   "Yirmi Nisan'da, Hitler'in son doğum gününde, ilk mermiler merkeze düşer. Beş gün sonra Berlin kuşatılmıştır. Sovyet ve Amerikan askerleri Elbe'de el sıkışır.",
+   "Yaşlılar ve on altı yaşında çocuklar tanklara karşı yollanır. İnsanlar bodrumlarda ışıksız ve susuz oturur. SS'ler bırakmak isteyenleri asar. Sovyet askerleri çok sayıda kadına tecavüz eder.",
+   "Kızıl Ordu birkaç yüz metre uzaktadır. Öğleden sonra Hitler sığınağında kendini vurur. Cesedi bahçede yakılır.",
+   "Askerler Moltke köprüsünden Reichstag'a hücum edip oda oda alır. Akşam geç saatte çatıya bir bayrak konur. Ünlü fotoğraf iki gün sonra çekilir.",
+   "General Weidling kenti teslim eder. Altı gün sonra Avrupa'da savaş biter. Berlin kırk beş yıl bölünmüş kalacaktır."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "On the second day, hardly a shot is fired. Napoleon offers peace, and gets no answer. More than a hundred thousand fresh men reach his enemies.",
   "The eighteenth of October. Now the allies attack, from three sides at once. In the east, several thousand Saxons leave Napoleon's army, and go over to the other side.",
   "Napoleon retreats, through the city. The only bridge is blown up too early, while thousands of his men are still on the wrong side. In spring, he gives up his throne."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.42
+   ],
+   [
+    17.02,
+    12.89
+   ],
+   [
+    30.71,
+    10.25
+   ],
+   [
+    41.76,
+    10.13
+   ],
+   [
+    52.69,
+    13.1
+   ],
+   [
+    66.59,
+    16.67
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وثلاثة عشر. بعد الكارثة في روسيا اتحد نصف أوروبا ضد نابليون. تهاجم جيوش روسيا والنمسا وبروسيا من الجنوب. وتتبادل القرى الأيدي مرة بعد مرة.",
+   "بعد الظهر يندفع آلاف الفرسان الفرنسيين نحو وسط صف العدو ويكادون يصلون إلى الملوك المتفرجين. فتوقفهم قوات روسية وبروسية جديدة.",
+   "في اليوم نفسه شمال المدينة يقتحم بروسيو بلوخر قرية موكرن بيتًا بيتًا. ومع الليل يخسرها الفرنسيون.",
+   "لا تكاد تُطلق رصاصة. يعرض نابليون السلام فلا يتلقى ردًا. ويصل إلى أعدائه أكثر من مئة ألف رجل جديد.",
+   "الآن يهاجم الحلفاء من ثلاث جهات معًا. تصمد بروبستهايدا. وفي الشرق يترك عدة آلاف من الساكسون جيش نابليون وينضمون إلى الجانب الآخر.",
+   "ينسحب نابليون عبر المدينة إلى الغرب. يُنسف الجسر الوحيد قبل الأوان والآلاف ما زالوا على الجانب الخطأ. يغرق المارشال بونياتوفسكي. وفي الربيع يتنازل نابليون عن عرشه."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.79
+   ],
+   [
+    15.39,
+    11.19
+   ],
+   [
+    27.38,
+    7.73
+   ],
+   [
+    35.9,
+    7.97
+   ],
+   [
+    44.67,
+    9.77
+   ],
+   [
+    55.24,
+    12.78
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz on üç. Rusya'daki felaketten sonra Avrupa'nın yarısı Napolyon'a karşı birleşmiştir. Rusya, Avusturya ve Prusya orduları güneyden saldırır. Köyler tekrar tekrar el değiştirir.",
+   "Öğleden sonra binlerce Fransız atlısı düşman hattının ortasına sürer ve izleyen hükümdarlara neredeyse ulaşır. Taze Rus ve Prusya birlikleri onları durdurur.",
+   "Aynı gün kentin kuzeyinde Blücher'in Prusyalıları Möckern köyünü ev ev alır. Fransızlar geceye dek köyü yitirir.",
+   "Neredeyse hiç ateş edilmez. Napolyon barış önerir, yanıt alamaz. Düşmanlarına yüz binden fazla taze asker katılır.",
+   "Şimdi müttefikler aynı anda üç yandan saldırır. Probstheida dayanır. Doğuda birkaç bin Sakson Napolyon'un ordusunu bırakıp karşı tarafa geçer.",
+   "Napolyon kentin içinden batıya çekilir. Binlercesi hâlâ yanlış yandayken tek köprü çok erken havaya uçurulur. Mareşal Poniatowski boğulur. İlkbaharda Napolyon tahtını bırakır."
+  ]
+ }
 }

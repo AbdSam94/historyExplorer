@@ -21,19 +21,19 @@ phase 90 Two halls by the square :: The Spaniards hold only two large buildings 
 phase 90 The ride that was a trick :: After a week they know that they must take the fortress. Juan Pizarro breaks out with 50 riders and gallops north-west, as if he were fleeing to Lima. Then he turns and attacks the fortress from behind. A stone hits his head, and he dies days later. :: attested=The false flight, the attack and the death of Juan Pizarro.
 phase 90 Ladders in the night :: The Spaniards and their allies climb the walls with ladders at night. A noble named Cahuide holds the last towers until they are stormed. :: attested=The night attack and the defence of the towers.
 phase 60 Ten months :: The city is safer now, but the siege goes on until March 1537. Manco beats the Spanish once at Ollantaytambo. When fresh Spanish soldiers come from Chile, he gives up the siege and founds a small free state in the mountains. :: attested=The length of the siege and Manco's retreat to Vilcabamba.
-unit e_h a horse 30 conquistador-rider 0,-1045,0,120,60 Hernando Pizarro :: Commander of the city.
+unit e_h a horse 30 spanish-1520-rider 0,-1045,0,120,60 Hernando Pizarro :: Commander of the city.
 . | !325,-778 | !325,-556 *0.9693 | 216,-778 | . | !1082,-1446,120
-unit e_j a horse 50 conquistador-rider -216,-1223,0,150,70 Juan Pizarro :: Brother of Hernando. He led the attack on the fortress.
+unit e_j a horse 50 spanish-1520-rider -216,-1223,0,150,70 Juan Pizarro :: Brother of Hernando. He led the attack on the fortress.
 . | . | !-541,-845,320 | !-974,1712,170 @0-0.8 *0.9385 | -974,1446,170 *0.918 | -216,-334,180
-unit e_f a foot 110 conquistador 325,-956,0,140,50 Spanish foot soldiers :: Between the two halls.
+unit e_f a foot 110 spanish-1520 325,-956,0,140,50 Spanish foot soldiers :: Between the two halls.
 . | !*0.9693 | !390,-778 *0.9488 | . | !-498,934,350 @0-0.8 *0.918 | 108,-778
 unit e_a a foot 5000 andean-ally 216,-1334,0,500,140 Allies in the city :: Huanca, Cañari and Chachapoya, old enemies of the Incas.
 . | !260,-1179 *0.918 | !*0.877 | . | . *0.8463 | !325,-890 *0.8258
 unit e_b a foot 3000 andean-ally -325,-1446,0,350,120 Allies with Juan Pizarro :: Led by Pascac, a relative of Manco.
 . | !-325,-1223 *0.9488 | . | !-758,1490,170 @0-0.85 *0.877 | !-693,1045,170 *0.795 | .
-unit i_m b foot 9000 inca-spear 1515,2780,180,700,220 Manco Inca Yupanqui :: The Inca, crowned by the Spanish and betrayed by them.
+unit i_m b foot 9000 inca-spear:0.7,inca-quilted:0.2,inca-sword:0.1 1515,2780,180,700,220 Manco Inca Yupanqui :: The Inca, crowned by the Spanish and betrayed by them.
 . | 1082,2113 | . | . | 1948,2335 | 216,3670 @0-1
-unit i_f b foot 5000 inca -433,890,180,420,120 Warriors of the fortress :: Under Villac Umu, the high priest.
+unit i_f b foot 5000 inca:0.6,inca-quilted:0.25,inca-sword:0.15 -433,890,180,420,120 Warriors of the fortress :: Under Villac Umu, the high priest.
 . | -390,445,180 | -433,667 | !-649,1001,0 *0.8293 | ~649,1890 *0.6585 @0-1 | -
 unit i_c b foot 1200 inca-noble -606,778,180,160,60 Cahuide :: The noble who would not leave the towers.
 . | . | . | !*0.8862 | !*0.02 | -

@@ -40,3 +40,4 @@ unit r_d b foot 10000 byzantine,levy 0,2100,180,1700,130 Rear, Andronikos Doukas
 0,1800 | 0,-100 | 0,-900 | ~0,900,0 *0.9918 | ~0,2900,0 | ~0,3900,0
 unit r_t b horse 2000 horse-archer -2100,1700,180,400,120 Turkish riders in Byzantine pay :: They spoke the same language as the enemy.
 ~-2300,300,180 | - | - | - | - | -
+doubt disputed How many fought :: About half of an army of 40,000 had left before the battle, so perhaps only 20,000 Byzantines were there. The replay draws more.

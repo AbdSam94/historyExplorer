@@ -33,5 +33,79 @@
   "On the right, one officer marches too far, and leads his men straight at the village of Assaye. Guns and horsemen cut them down. The last of them stand in a square, behind their own dead, until the cavalry rides in.",
   "Gunners who had pretended to be dead go back to their guns, and fire into the British backs. Wellesley leads his men back, to take them again. The Marathas make one last line.",
   "At about six, they leave. More than a third of Wellesley's men in the battle are dead, or wounded, and nobody can follow. He will win at Waterloo. But as an old man, he calls Assaye his finest battle."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.01
+   ],
+   [
+    19.61,
+    14.92
+   ],
+   [
+    35.33,
+    23.54
+   ],
+   [
+    59.67,
+    17.06
+   ],
+   [
+    77.53,
+    19.8
+   ],
+   [
+    98.13,
+    16.24
+   ]
+  ],
+  "lines": [
+   "في الثالث والعشرين من سبتمبر ألف وثمانمئة وثلاثة يبحث آرثر ويلزلي، دوق ولينغتون لاحقًا، عن جيش المراثا. يجده قبل نصف يوم مما توقع. إنه أكبر من جيشه أضعافًا ويقف خلف نهر.",
+   "لا يعرف أدلاؤه معبرًا آخر. يرى ويلزلي قريتين على ضفتين متقابلتين فيخمن أن بينهما مخاضة. وهي موجودة. تطيح قذيفة مدفع برأس الفارس الذي بجانبه.",
+   "يدير بولمان، وهو ألماني في خدمة المراثا، خطه كله لمواجهتهم. يملأ الآن الميل بين النهر وأسايي. تحطم مدافعه المدافع البريطانية فيأمر ويلزلي بالحراب. يرمي رجال المرتفعات من الفوج الثامن والسبعين مرة واحدة على خمسين ياردة ويأخذون المدافع.",
+   "في الميمنة يبتعد ضابط أكثر من اللازم ويقود رجاله مباشرة نحو أسايي. تحصدهم المدافع والفرسان. ويقف آخر رجال الفوج الرابع والسبعين في مربع خلف قتلاهم حتى يندفع فرسان ماكسويل.",
+   "يعود مدفعيون تظاهروا بالموت إلى مدافعهم ويرمون ظهور البريطانيين. يقود ويلزلي الفوج الثامن والسبعين وفوجًا من الفرسان عائدين ليأخذوها من جديد. يصنع بولمان خطًا أخيرًا عند الجواه. ويُقتل ماكسويل أمامه.",
+   "في نحو السادسة يترك المراثا أسايي ويعبرون الجواه. أكثر من ثلث رجال ويلزلي في المعركة بين قتيل وجريح ولا يستطيع أحد المطاردة. وفي شيخوخته يصف أسايي بأنها أفضل معاركه."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.17
+   ],
+   [
+    16.77,
+    13.0
+   ],
+   [
+    30.57,
+    21.1
+   ],
+   [
+    52.47,
+    16.61
+   ],
+   [
+    69.88,
+    17.82
+   ],
+   [
+    88.5,
+    13.88
+   ]
+  ],
+  "lines": [
+   "Yirmi üç Eylül bin sekiz yüz üçte, sonradan Wellington Dükü olacak Arthur Wellesley Maratha ordusunu arıyor. Beklediğinden yarım gün önce buluyor. Ordu kendisininkinden kat kat büyük ve bir nehrin arkasında duruyor.",
+   "Kılavuzları başka geçit bilmiyor. Wellesley karşı kıyılarda iki köy görüp aralarında bir geçit olması gerektiğini tahmin ediyor. Var. Bir gülle yanındaki atlının başını koparıyor.",
+   "Maratha hizmetindeki Alman Pohlmann, onları karşılamak için bütün hattını çeviriyor. Hat şimdi nehirle Assaye arasındaki bir mili dolduruyor. Topları İngilizlerinkini parçalıyor, Wellesley süngü emri veriyor. Yetmiş sekizinci Alay'ın İskoçları elli yardadan bir kez ateş edip topları alıyor.",
+   "Sağda bir subay fazla ileri yürüyüp adamlarını doğruca Assaye'nin üstüne götürüyor. Toplar ve atlılar onları biçiyor. Yetmiş dördüncü Alay'ın sonuncuları, Maxwell'in süvarisi yetişene dek kendi ölülerinin arkasında kare halinde duruyor.",
+   "Ölü numarası yapan topçular toplarına dönüp İngilizlerin sırtına ateş ediyor. Wellesley onları yeniden almak için yetmiş sekizinci Alay'ı ve bir süvari alayını geri götürüyor. Pohlmann Juah kıyısında son bir hat kuruyor. Maxwell onun önünde ölüyor.",
+   "Altı sularında Marathalar Assaye'yi bırakıp Juah'ı geçiyor. Wellesley'nin savaştaki adamlarının üçte birinden fazlası ölü ya da yaralı, kimse kovalayamıyor. Yaşlılığında Assaye'ye en iyi savaşım diyecek."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "On one side, riders hold a stream bed, until their bullets run low. When they go back, the line is open. The chest rises, and charges.",
   "The other horn has already come round, behind the rock. Men fight back to back, among the tents. At this hour, the sun goes dark, in an eclipse.",
   "Some thirteen hundred of the soldiers, and their African allies, are dead. It is the worst defeat of the empire by an African army. The British come back, with more men. By July, they burn the Zulu capital."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.05
+   ],
+   [
+    20.65,
+    11.66
+   ],
+   [
+    33.1,
+    13.86
+   ],
+   [
+    47.77,
+    12.1
+   ],
+   [
+    60.66,
+    11.63
+   ],
+   [
+    73.1,
+    16.77
+   ]
+  ],
+  "lines": [
+   "في الثاني والعشرين من يناير ألف وثمانمئة وتسعة وسبعين كان جيش بريطاني قد غزا مملكة الزولو. ذهب اللورد تشيلمسفورد بنصف رجاله بحثًا عن العدو. ويبقى نحو ألف وثمانمئة رجل في معسكر مكشوف تحت الصخرة.",
+   "في نحو الحادية عشرة يطل كشافة من حافة وادٍ. فيه يجلس نحو عشرين ألف جندي زولو صامتين. ينهض الجيش كرجل واحد ويعبر الحافة.",
+   "يهاجمون بتشكيل قديم. يتجه الصدر مباشرة إلى المعسكر ويلتف قرنان من الجانبين. ويقف البريطانيون في صف رقيق بعيد عن الخيام ويطلقون بسرعة.",
+   "يصمد فرسان درنفورد في مجرى جدول أمام القرن الأيسر حتى يقل رصاصهم. وحين يتراجعون ينكشف الصف. فينهض الصدر ويهجم.",
+   "كان القرن الأيمن قد وصل من خلف الصخرة. يتقاتل الرجال ظهرًا لظهر بين الخيام. وفي تلك الساعة تظلم الشمس في كسوف.",
+   "قُتل نحو ألف وثلاثمئة من الجنود وحلفائهم الأفارقة. إنها أسوأ هزيمة للإمبراطورية على يد جيش أفريقي. يعود البريطانيون بمزيد من الرجال، وفي يوليو يحرقون أولوندي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.28
+   ],
+   [
+    17.88,
+    11.12
+   ],
+   [
+    29.81,
+    11.38
+   ],
+   [
+    41.99,
+    9.17
+   ],
+   [
+    51.96,
+    10.0
+   ],
+   [
+    62.75,
+    14.33
+   ]
+  ],
+  "lines": [
+   "Yirmi iki Ocak bin sekiz yüz yetmiş dokuzda bir İngiliz ordusu Zulu krallığına girmiştir. Lord Chelmsford askerlerinin yarısıyla düşmanı aramaya gitmiştir. Yaklaşık bin sekiz yüz kişi kayanın altındaki açık kampta kalır.",
+   "On bir sularında gözcüler bir vadinin kıyısından bakar. İçinde yaklaşık yirmi bin Zulu askeri sessizce oturmaktadır. Ordu tek vücut kalkıp sırtı aşar.",
+   "Eski bir düzenle saldırırlar. Göğüs doğruca kampa gelir, iki boynuz yanlardan dolanır. İngilizler çadırlardan uzakta ince bir hatta durup hızla ateş eder.",
+   "Durnford'un atlıları kurşunları azalana dek bir dere yatağını sol boynuza karşı tutar. Çekilince hat açılır. Göğüs kalkıp hücum eder.",
+   "Sağ boynuz kayanın arkasından çoktan gelmiştir. Askerler çadırların arasında sırt sırta dövüşür. O saatte güneş tutulmayla kararır.",
+   "Askerlerden ve Afrikalı müttefiklerinden yaklaşık bin üç yüzü ölmüştür. İmparatorluğun bir Afrika ordusuna karşı en ağır yenilgisidir. İngilizler daha çok askerle döner ve temmuzda Ulundi'yi yakar."
+  ]
+ }
 }

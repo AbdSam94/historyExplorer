@@ -310,7 +310,7 @@
      1.0
     ],
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -595,7 +595,7 @@
      1.0
     ],
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ]
    ],
@@ -1147,11 +1147,11 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ],
     [
-     "knight",
+     "plate-man",
      1.0
     ]
    ],

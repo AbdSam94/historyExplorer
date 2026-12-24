@@ -11,6 +11,7 @@ city Damascus 33.513 36.292 Seat of the caliph Yazid
 place camp 0 630 Husayn's tents :: Tied together, with a burning ditch behind them. Husayn himself is not shown as a figure in this replay.
 place camp -200 -1300 Umayyad camp :: Position approximate.
 place water 900 -1500 To the Euphrates :: The way to the water was closed for three days.
+extra h_rh,h_lh
 phase 120 06:30 Seventy-two :: Husayn, grandson of the Prophet Muhammad, has refused to accept Yazid as caliph. With his family and a few dozen companions he is stopped at Karbala by some 4,000 men and kept from the water. :: attested=The numbers in most accounts and the closed way to the river. ; disputed=Shia tradition gives an army of up to 30,000.
 phase 60 Al-Hurr changes sides :: Husayn speaks to the men in front of him. Al-Hurr, who had first stopped him on the road, comes over and dies on his side. :: attested=The speech and al-Hurr's choice.
 phase 120 Arrows and duels :: Volleys of arrows are followed by single fights. Attacks on both wings are beaten back. Husayn's horses are shot down, and the riders fight on foot. :: attested=The arrows, the duels and the failed attacks on the wings.
@@ -27,9 +28,17 @@ unit u_a a light 500 archer 0,-620,0,560,30 Archers :: They shot down the horses
 . | 0,-200 | !0,-120 | !0,-20 | . | 0,-600
 unit u_h a horse 500 arab-rider:0.75,arab-mail-rider:0.25 900,-1200,45,260,60 Horsemen on the road to the river :: They kept Husayn's people from the water.
 . | . | . | . | . | .
-unit h_r b foot 25 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 110,330,180,70,14 Right :: Under Zuhayr ibn al-Qayn.
-. | . | !110,270 *0.02 | !100,340 *0.02 | *0.02 | .
-unit h_l b foot 25 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -110,330,180,70,14 Left :: Under the old man Habib ibn Muzahir.
-. | . | !-110,270 *0.02 | !-100,340 *0.02 | *0.02 | .
+unit h_r b foot 9 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 90,340,180,36,10 Right :: Under Zuhayr ibn al-Qayn.
+. | . | !90,280 *0.75 | !80,340 *0.05 | . | .
+unit h_rh b horse 16 arab-rider:0.75,arab-mail-rider:0.25 160,340,180,80,14 Riders, right :: Half of Husayn's 32 horsemen. The arrows hit their horses, and they went on fighting on foot.
+. | . | !160,270 | - | - | -
+unit h_rd b foot 16 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 160,270,180,80,14 Riders on foot, right :: They fought on without their horses.
+- | - | - | !130,340 *0.05 | . | .
+unit h_l b foot 9 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -90,340,180,36,10 Left :: Under the old man Habib ibn Muzahir.
+. | . | !-90,280 *0.75 | !-80,340 *0.05 | . | .
+unit h_lh b horse 16 arab-rider:0.75,arab-mail-rider:0.25 -160,340,180,80,14 Riders, left :: Half of Husayn's 32 horsemen. The arrows hit their horses, and they went on fighting on foot.
+. | . | !-160,270 | - | - | -
+unit h_ld b foot 16 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -160,270,180,80,14 Riders on foot, left :: They fought on without their horses.
+- | - | - | !-130,340 *0.05 | . | .
 unit h_c b foot 22 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 0,360,180,60,14 The family :: Husayn's sons, brothers, nephews and cousins. Abbas carried the standard.
 . | . | . | !0,340 *0.02 | !. *0.02 | .

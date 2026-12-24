@@ -20,6 +20,8 @@ place town;size=500;style=desert;landmark=null 200 -1750 Medina :: The town was 
 duel 4 0.32-0.9 80,265,0 :: a d_al arab-foot;light Ali lives :: b d_am arab-foot Amr ibn Abd al-Wudd dies :: Amr was an old and famous fighter. He called for a duel, and Ali met him.
 play 4 30
 view 4 80,265,240,-60,16
+change Camp of the Quraysh :: {"wrecked":"13:00"}
+change Camp of the Ghatafan :: {"wrecked":"13:00"}
 phase 90 06:00 Six days of digging :: The Quraysh of Mecca have brought many tribes together against Medina. Salman the Persian advises Muhammad to dig a trench. All who can work dig on the open side of the town for six days. The harvest is brought in early. :: attested=The trench, the six days and Salman's advice, in the early Muslim accounts.
 phase 60 An army that cannot cross :: Up to 10,000 men and 600 riders arrive and stop at the edge. The attackers do not know this way of defending a town. About 3,000 men stand on the other side. :: attested=The trench as a surprise. ; approximate=The numbers: 7,500 to 10,000 against about 3,000.
 phase 120 Arrows and insults :: Day after day the two sides shoot and shout at each other. Riders look for a weak place. Attempts to cross at night fail too. :: attested=The arrows and the failed attempts.

@@ -33,5 +33,79 @@
   "In the dark, the attacks grow stronger. By ten o'clock, the stone cattle pen is lost too. The defenders hold only the storehouse, and a small round wall of bags beside it.",
   "The attacks go on until two in the morning, and the shooting until four. Almost every man is hurt. Of twenty thousand spare cartridges, nine hundred are left. The Zulus have marched for days, and have hardly eaten.",
   "The Zulus come once more, look, and go home. An hour later, British troops arrive. Seventeen defenders are dead. The British count three hundred and fifty-one dead Zulus, and then kill many of the wounded. Eleven defenders get the Victoria Cross."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    25.16
+   ],
+   [
+    26.76,
+    20.44
+   ],
+   [
+    48.0,
+    21.98
+   ],
+   [
+    70.77,
+    13.75
+   ],
+   [
+    85.33,
+    15.46
+   ],
+   [
+    101.59,
+    22.12
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وتسعة وسبعين. عند الظهر يدمر جيش زولو المعسكر البريطاني في إيساندلوانا، على بعد عشرة كيلومترات. يحمل فرسان الخبر إلى المركز الصغير في روركس دريفت. يقرر الملازمان تشارد وبرومهيد البقاء. ويبني رجالهما جدرانًا من أكياس الذرة وصناديق البسكويت.",
+   "في الرابعة والنصف يلتف الزولو حول التل، ثلاثة آلاف إلى أربعة آلاف رجل بقيادة الأمير دابولامانزي. يغادر نحو مئة فارس أفريقي وسرية جنود أفارقة حين يرونهم. ولا يبقى خلف الجدران إلا نحو مئة وخمسين رجلًا.",
+   "يمسك الزولو بالبنادق من فوق الجدار ويطعنون برماحهم القصيرة. في السادسة يتخلى تشارد عن نصف الساحة. يحترق سقف المستشفى. وفي الداخل يفتح بضعة جنود ثقوبًا من غرفة إلى غرفة ويسحبون المرضى. يصل تسعة من أحد عشر إلى الساحة.",
+   "في الظلام تشتد الهجمات. وبحلول العاشرة تضيع حظيرة الماشية الحجرية أيضًا. ولا يمسك المدافعون إلا بالمخزن وجدار صغير مستدير من الأكياس بجانبه.",
+   "تستمر الهجمات حتى الثانية فجرًا والرمي حتى الرابعة. يكاد كل رجل يكون مصابًا. من عشرين ألف خرطوشة احتياطية بقيت تسعمئة. سار الزولو أيامًا ولم يأكلوا إلا القليل.",
+   "يأتي الزولو مرة أخرى وينظرون ثم يعودون إلى ديارهم. بعد ساعة تصل قوات بريطانية. قُتل سبعة عشر مدافعًا. يحصي البريطانيون ثلاثمئة وواحد وخمسين قتيلًا من الزولو ثم يقتلون كثيرًا من الجرحى. ويحصل أحد عشر مدافعًا على صليب فيكتوريا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.91
+   ],
+   [
+    22.51,
+    16.79
+   ],
+   [
+    40.1,
+    18.23
+   ],
+   [
+    59.13,
+    11.48
+   ],
+   [
+    71.4,
+    12.86
+   ],
+   [
+    85.06,
+    18.11
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz yetmiş dokuz. Öğlen bir Zulu ordusu on kilometre ötedeki Isandlwana'da İngiliz kampını yok ediyor. Atlılar haberi Rorke's Drift'teki küçük karakola getiriyor. Teğmen Chard ile Teğmen Bromhead kalmaya karar veriyor. Adamları mısır çuvalları ve bisküvi sandıklarından duvar örüyor.",
+   "Dört buçukta Zulular tepenin çevresinden geliyor, Prens Dabulamanzi komutasında üç bin ila dört bin kişi. Yaklaşık yüz Afrikalı atlı ve bir bölük Afrikalı asker onları görünce ayrılıyor. Duvarların ardında yalnız yüz elli kadar kişi kalıyor.",
+   "Zulular duvarın üstünden tüfeklere yapışıyor ve kısa mızraklarıyla saplıyor. Altıda Chard avlunun yarısını bırakıyor. Hastanenin çatısı yanıyor. İçeride birkaç asker odadan odaya delik açıp hastaları çıkarıyor. On bir kişiden dokuzu avluya ulaşıyor.",
+   "Karanlıkta saldırılar güçleniyor. Saat ona kadar taş ağıl da kaybediliyor. Savunmacıların elinde yalnız depo ve yanındaki küçük, yuvarlak çuval duvarı kalıyor.",
+   "Saldırılar gece ikiye, atışlar dörde kadar sürüyor. Neredeyse herkes yaralı. Yirmi bin yedek fişekten dokuz yüzü kaldı. Zulular günlerdir yürüyor ve neredeyse hiçbir şey yemedi.",
+   "Zulular bir kez daha geliyor, bakıyor ve evlerine dönüyor. Bir saat sonra İngiliz birlikleri geliyor. On yedi savunmacı öldü. İngilizler üç yüz elli bir ölü Zulu sayıyor, sonra yaralıların birçoğunu öldürüyor. On bir savunmacı Victoria Haçı alıyor."
+  ]
+ }
 }

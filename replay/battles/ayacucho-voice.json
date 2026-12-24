@@ -33,5 +33,79 @@
   "The rest of the royalists come down the slope, in long lines. General Córdova, twenty-five years old, lifts his hat, and calls his men forward. They strike, before the enemy can form.",
   "In the middle, the cavalry charges. The viceroy is wounded, and captured. By one o'clock, the royalists are running, back up the mountain.",
   "The surrender is signed. After three hundred years, Spanish rule on the mainland of South America is over, except for a few forts."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.97
+   ],
+   [
+    21.57,
+    10.51
+   ],
+   [
+    32.88,
+    13.06
+   ],
+   [
+    46.74,
+    15.17
+   ],
+   [
+    62.71,
+    9.66
+   ],
+   [
+    73.16,
+    11.08
+   ]
+  ],
+  "lines": [
+   "في التاسع من ديسمبر ألف وثمانمئة وأربعة وعشرين يمسك آخر نائب ملك إسباني في أمريكا الجنوبية، خوسيه دي لا سيرنا، بالمرتفعات. لدى رجاله طعام لأقل من خمسة أيام. وينتظره أنطونيو خوسيه دي سوكري في السهل أسفلها.",
+   "قبل القتال يلتقي ضباط وإخوة من الجيشين بين الصفين ويتعانقون. فقد وُلد معظم جنود الملكيين في بيرو.",
+   "يلتف القائد الملكي بالديس عبر وادٍ ويضرب يسار الوطنيين الذي يمسكه بيروفيو لا مار. ينثنون ولا ينكسرون وتأتيهم نجدة من الاحتياط.",
+   "ينزل بقية الملكيين السفح في صفوف طويلة. يرفع الجنرال كوردوفا، وعمره خمس وعشرون سنة، قبعته وينادي رجاله إلى الأمام. فيضربون قبل أن يصطف العدو.",
+   "يهجم فرسان ميلر في الوسط. يُجرح نائب الملك ويؤسر. وفي الواحدة يفر الملكيون عائدين إلى الجبل.",
+   "يوقع الجنرال كانتيراك الاستسلام. بعد ثلاثمئة سنة انتهى الحكم الإسباني في بر أمريكا الجنوبية إلا بضعة حصون."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.93
+   ],
+   [
+    16.53,
+    8.94
+   ],
+   [
+    26.27,
+    10.02
+   ],
+   [
+    37.09,
+    11.9
+   ],
+   [
+    49.78,
+    8.17
+   ],
+   [
+    58.76,
+    9.24
+   ]
+  ],
+  "lines": [
+   "Dokuz Aralık bin sekiz yüz yirmi dörtte Güney Amerika'daki son İspanyol genel valisi José de la Serna tepeleri tutar. Askerlerinin beş günden az yiyeceği vardır. Antonio José de Sucre aşağıdaki ovada onu bekler.",
+   "Dövüşten önce iki ordudan subaylar ve kardeşler hatların arasında buluşup kucaklaşır. Kralcı askerlerin çoğu Peru'da doğmuştur.",
+   "Kralcı general Valdés bir vadiden dolanıp La Mar'ın Perulularının tuttuğu yurtsever soluna vurur. Bükülür ama kırılmazlar, yedekten yardım alırlar.",
+   "Kralcıların kalanı uzun hatlarla yamaçtan iner. Yirmi beş yaşındaki General Córdova şapkasını kaldırıp askerlerini ileri çağırır. Düşman düzen alamadan vururlar.",
+   "Miller'ın süvarisi ortada hücum eder. Genel vali yaralanıp yakalanır. Saat birde kralcılar dağa geri kaçmaktadır.",
+   "General Canterac teslimi imzalar. Üç yüz yıl sonra, birkaç kale dışında, Güney Amerika anakarasında İspanyol yönetimi bitmiştir."
+  ]
+ }
 }

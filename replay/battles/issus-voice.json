@@ -33,5 +33,79 @@
   "On the right, Alexander's guards storm the far bank, and break the infantry there. He rides through the gap with his Companions, and turns towards Darius.",
   "The Great King turns his chariot, and flees. The hired soldiers are struck from the side, and fall apart. By the sea, the horsemen are still winning. Then they see that their king is gone, and they run too.",
   "Alexander hunts Darius until dark, but does not catch him. Then he goes back to the Persian camp. In it he finds the mother of Darius, his wife, and his children. They expect the worst. He treats them with respect. Two years later, the two kings will meet again, at Gaugamela."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.59
+   ],
+   [
+    18.19,
+    15.48
+   ],
+   [
+    34.47,
+    14.04
+   ],
+   [
+    49.31,
+    11.45
+   ],
+   [
+    61.56,
+    12.07
+   ],
+   [
+    74.43,
+    10.97
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وثلاثة وثلاثين قبل الميلاد. مرّ جيشان يبحث كل منهما عن الآخر على جانبي الجبال. صار دارا الثالث خلف الإسكندر. فيستدير الإسكندر ويسير شمالًا على الساحل الضيق.",
+   "يقف دارا خلف نهر بيناروس، ومرتزقته اليونانيون في الوسط ومعظم فرسانه عند البحر. يرسل الإسكندر فرسان ثيساليا إلى بارمينيون على اليسار ليواجهوهم.",
+   "تهجم الفرسان الفرس الثقيلة على طول الشاطئ نحو بارمينيون. وفي الوسط يفقد حملة الرماح انتظامهم في مجرى النهر فيردهم المرتزقة اليونانيون.",
+   "على اليمين يقتحم الحرس الضفة ويكسرون المشاة الفرس هناك. يندفع الإسكندر عبر الثغرة مع فرسان الرفاق ويتجه نحو دارا.",
+   "يدير الملك العظيم عربته ويفر. يُضرب المرتزقة من الجانب فيتفككون. وحين يرى الفرسان عند البحر أن الملك رحل يفرون أيضًا.",
+   "يطارد الإسكندر دارا حتى الظلام فلا يدركه. ويجد في المعسكر أم الملك وزوجته وأبناءه فيعاملهم باحترام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.32
+   ],
+   [
+    14.92,
+    12.81
+   ],
+   [
+    28.53,
+    11.18
+   ],
+   [
+    40.51,
+    8.4
+   ],
+   [
+    49.71,
+    10.16
+   ],
+   [
+    60.67,
+    9.86
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz otuz üç. Birbirini arayan iki ordu dağların iki yanından geçip gitmiştir. Üçüncü Darius artık İskender'in arkasındadır. İskender dönüp dar kıyıdan kuzeye yürür.",
+   "Darius Pinaros'un ardında durur; ortada Yunan paralı askerleri, deniz yanında atlılarının çoğu vardır. İskender onları karşılamak için Tesalya süvarisini soldaki Parmenion'a yollar.",
+   "Pers ağır süvarisi kumsal boyunca Parmenion'a saldırır. Ortada kargılı askerler nehir yatağında düzenini yitirir ve Yunan paralı askerleri onları geri sürer.",
+   "Sağda muhafızlar kıyıya tırmanıp oradaki Pers piyadesini bozar. İskender Hetairoi ile boşluktan geçip Darius'a yönelir.",
+   "Büyük Kral arabasını çevirip kaçar. Yandan vurulan paralı askerler dağılır. Deniz yanındaki atlılar kralın gittiğini görünce onlar da kaçar.",
+   "İskender karanlığa kadar Darius'u kovalar ama yakalayamaz. Kampta kralın annesini, karısını ve çocuklarını bulur, onlara saygıyla davranır."
+  ]
+ }
 }

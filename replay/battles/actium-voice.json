@@ -33,5 +33,79 @@
   "Then a gap opens in the middle. Behind the battle waits Cleopatra, queen of Egypt, with sixty ships, and the treasure on board. She hoists her sails, and runs straight through, out to the open sea. Ancient writers call it panic. Many historians think that it was the plan from the start.",
   "Antony leaves his great flagship for a faster one, and goes after her, with the few that can get away. The rest of his fleet does not know that he is gone. It fights on.",
   "The fighting lasts into the night. The ships he left behind are burned, or sunk, or they surrender. Within a year, Antony and Cleopatra are both dead. Octavian rules alone. Rome will call him Augustus, its first emperor."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.78
+   ],
+   [
+    20.38,
+    15.12
+   ],
+   [
+    36.3,
+    12.27
+   ],
+   [
+    49.36,
+    12.08
+   ],
+   [
+    62.24,
+    11.23
+   ],
+   [
+    74.27,
+    12.78
+   ]
+  ],
+  "lines": [
+   "عام واحد وثلاثين قبل الميلاد. ظل أنطونيوس محاصرًا داخل الخليج أشهرًا ورجاله يعوزهم الطعام. تخرج قوادسه الكبيرة بالمجاديف عبر المضيق. وتنتظر سفن أوكتافيان الأخف في صف طويل في البحر.",
+   "نحو الظهر يتواجه الأسطولان. يبقى أوكتافيان بعيدًا عن المرمى، لأن سفن أنطونيوس الثقيلة آمنة قرب الساحل. ويقود أغريبا اليسار في مواجهة أنطونيوس نفسه.",
+   "يتحرك يسار أنطونيوس أولًا، ويمد أغريبا خطه ليلتف حول يمين أنطونيوس. تتزاحم السفن الصغيرة حول الكبيرة، ولا يتفوق أي طرف.",
+   "تنفتح ثغرة في الوسط. يرفع أسطول كليوباترا، المنتظر في الخلف ومعه الكنوز، أشرعته وينطلق عبرها إلى عرض البحر.",
+   "ينتقل أنطونيوس إلى سفينة أسرع ويلحق بها مع القلة التي تستطيع الإفلات. ويواصل بقية أسطوله القتال من دونه.",
+   "يستمر القتال حتى الليل. تُحرق السفن المتروكة أو تغرق أو تستسلم. وفي غضون عام يموت أنطونيوس وكليوباترا ويحكم أوكتافيان وحده."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.51
+   ],
+   [
+    15.11,
+    12.63
+   ],
+   [
+    28.55,
+    10.82
+   ],
+   [
+    40.16,
+    6.91
+   ],
+   [
+    47.87,
+    7.69
+   ],
+   [
+    56.36,
+    10.55
+   ]
+  ],
+  "lines": [
+   "Milattan önce otuz bir. Antonius aylardır körfezde kapalıdır, askerleri açtır. Büyük kadırgaları kürekle boğazdan çıkar. Octavianus'un daha hafif gemileri açıkta uzun bir hatta bekler.",
+   "Öğleye doğru donanmalar karşı karşıyadır. Antonius'un ağır gemileri kıyıda en güvenli olduğundan Octavianus menzil dışında kalır. Solda, Antonius'un karşısında Agrippa komuta eder.",
+   "Önce Antonius'un solu kımıldar, Agrippa onun sağını dolanmak için hattını uzatır. Küçük gemiler büyüklerin çevresini sarar. İki taraf da üstün değildir.",
+   "Ortada bir boşluk açılır. Hazineyle geride bekleyen Kleopatra'nın filosu yelken açıp aradan açık denize geçer.",
+   "Antonius daha hızlı bir gemiye geçer ve kurtulabilen birkaç gemiyle peşine düşer. Donanmasının kalanı onsuz dövüşür.",
+   "Dövüş geceye dek sürer. Geride kalan gemiler yanar, batar ya da teslim olur. Bir yıl içinde Antonius ve Kleopatra ölür, Octavianus tek başına yönetir."
+  ]
+ }
 }

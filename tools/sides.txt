@@ -27,12 +27,12 @@ fei-river|Eastern Jin|Former Qin|80,000|870,000 as recorded, thought exaggerated
 catalaunian-plains|Romans and Visigoths|Huns and allies|Not reliably known|Not reliably known|Not reliably known|Not reliably known; ancient totals of 165,000 or more are doubted
 badr|Muslims|Quraysh|About 313|600 to 1,000|14 killed|About 70 killed, 70 captured
 yarmouk|Rashidun Caliphate|Byzantium|15,000 to 40,000|20,000 to 40,000 (modern estimates)|About 4,000 killed; 5,000 to 17,000 in all|10,000 to 50,000 killed (modern estimates), 70,000 to 120,000 in early Arab sources
-qadisiyyah|Rashidun Caliphate|Sasanian Persia|About 30,000|50,000 to 100,000|Heavy; figures vary|Heavy; figures vary
+qadisiyyah|Rashidun Caliphate|Sasanian Persia|12,000 to 36,000; sources differ|30,000 to 100,000; sources differ|Heavy; figures vary|Heavy; figures vary
 karbala|Umayyads|Husayn and his party|4,000 to 5,000|72 to 145|88 killed|72 or more killed
 guadalete|Umayyads|Visigoths|1,900 to 12,000|2,500 to 33,000|About 3,000 killed|Heavy; the king was killed
-constantinople-717|Byzantium and Bulgaria|Umayyad Caliphate|About 27,000|About 120,000 (al-Mas'udi)|Unknown|Very heavy; most of the fleet lost
+constantinople-717|Byzantium and Bulgaria|Umayyad Caliphate|About 15,000 Byzantines and 12,000 Bulgars|80,000 to 120,000|Unknown|Very heavy; most of the fleet lost
 tours|Franks and Aquitaine|Umayyads|15,000 to 30,000|20,000 to 30,000|Unknown|Unknown; the commander was killed
-talas|Abbasids and allies|Tang China|About 30,000 (modern estimate)|10,000 to 100,000; sources conflict|Unknown|20,000 to 30,000 killed (Chinese sources), up to 50,000 (Arab sources)
+talas|Abbasids and allies|Tang China|Perhaps 30,000 to 50,000|30,000 to 50,000 in Chinese sources, 100,000 in Arab ones|Unknown|20,000 to 30,000 killed (Chinese sources), up to 50,000 (Arab sources)
 edington|Wessex|Great Heathen Army|2,000 to 6,000|About 4,000|Unknown|Unknown, heavy
 bach-dang|Ngô Quyền|Southern Han|5,000 to 10,000|About 20,000|Unknown|About 10,000
 lechfeld|Germany|Hungary|7,000 to 9,000|8,000 to 10,000|Heavy|Heavy; many killed in the pursuit

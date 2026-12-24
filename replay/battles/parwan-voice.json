@@ -33,5 +33,79 @@
   "On the third day, the Mongols charge the left wing. The Afghans there stand, and shoot. The Mongols turn, and flee, and the Afghans run after them. It is the old trick. The riders swing round, and about five hundred men die in a moment.",
   "Now the prince has the drums beaten. The whole army gets on its horses, and charges down the valley. The Mongols are tired, after three days, and they break.",
   "More than half of the Mongol army is gone. But that evening, two of the prince's commanders fight, over a white horse. One of them leaves in the night, with all of his Afghans. Two months later, the prince is caught, at the river Indus."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.06
+   ],
+   [
+    20.66,
+    15.54
+   ],
+   [
+    37.0,
+    11.18
+   ],
+   [
+    48.98,
+    15.63
+   ],
+   [
+    65.41,
+    10.77
+   ],
+   [
+    76.99,
+    16.09
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وواحد وعشرين. أخذ المغول كل مدن خوارزم الكبرى. يجمع الأمير جلال الدين تركًا وأفغانًا في غزنة ويهزم قوة مغولية صغيرة. فيرسل جنكيز خان شيغي قوتوقو، الذي ربته أسرته صبيًا، بجيش حقيقي.",
+   "الوادي أضيق من أن يلتف فيه المغول حول أحد. يأمر الأمير رجاله بالترجل وربط الأعنة بأحزمتهم والرمي وقوفًا. ويدفع أمين ملك في اليمين المغول إلى معسكرهم.",
+   "في الليل يضع المغول رجالًا من قش على خيولهم الاحتياطية ليبدوا كجيش جديد. يريد بعض ضباط الأمير الفرار. أما هو فلا يُخدع.",
+   "يهجم المغول على الجناح الأيسر. يثبت أفغان إغراق ويرمون. يستدير المغول ويفرون، فيركض الأفغان خلفهم، ثم ينعطف الفرسان. ويموت نحو خمسمئة رجل في لحظة.",
+   "يأمر الأمير بقرع الطبول. يركب الجيش كله خيوله ويهجم في الوادي. وينكسر المغول المتعبون بعد ثلاثة أيام.",
+   "ضاع أكثر من نصف الجيش المغولي. في ذلك المساء يتخاصم قائدان على حصان أبيض ويضرب أحدهما الآخر بسوط. فيرحل إغراق ليلًا مع أفغانه. وبعد شهرين يُدرك الأمير عند السند."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.73
+   ],
+   [
+    19.33,
+    16.01
+   ],
+   [
+    36.14,
+    10.55
+   ],
+   [
+    47.5,
+    12.56
+   ],
+   [
+    60.85,
+    9.02
+   ],
+   [
+    70.67,
+    14.35
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yirmi bir. Moğollar Harezm'in bütün büyük kentlerini almıştır. Şehzade Celaleddin Gazne'de Türkleri ve Afganları toplar ve küçük bir Moğol kuvvetini yener. Cengiz Han, ailesinin çocukken büyüttüğü Şigi Kutuku'yu gerçek bir orduyla yollar.",
+   "Vadi, Moğolların kimsenin çevresinden dolanamayacağı kadar dardır. Şehzade askerlerine attan inmelerini, dizginleri kemerlerine bağlamalarını ve yaya ok atmalarını söyler. Sağda Emin Melik Moğolları kamplarına dek iter.",
+   "Moğollar geceleyin yedek atlarına samandan adamlar koyar, böylece yeni bir ordu gibi görünürler. Şehzadenin kimi subayları kaçmak ister. O kanmaz.",
+   "Moğollar sol kanada hücum eder. İğrak'ın Afganları durup ok atar. Moğollar dönüp kaçar, Afganlar peşlerinden koşar ve atlılar geri döner. Bir anda yaklaşık beş yüz kişi ölür.",
+   "Şehzade davulları çaldırır. Bütün ordu atlarına biner ve vadiden aşağı hücum eder. Üç günün sonunda yorgun Moğollar bozulur.",
+   "Moğol ordusunun yarısından çoğu yok olmuştur. O akşam iki komutan beyaz bir at için kavga eder, biri ötekine kırbaçla vurur. İğrak gece Afganlarıyla ayrılır. İki ay sonra şehzade İndus'ta yakalanır."
+  ]
+ }
 }

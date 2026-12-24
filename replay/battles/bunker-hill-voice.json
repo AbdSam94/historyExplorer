@@ -33,5 +33,79 @@
   "Howe tries again, over the bodies of the first line. The town below the hill burns. The attack breaks a second time.",
   "The third time, the Americans have almost no powder left. The British get into the fort, with the bayonet. Doctor Joseph Warren is among the last to leave, and is killed.",
   "The Americans escape, over the narrow neck of land. The British have the hill. But they have lost more than a thousand men. Nobody calls the colonists a mob again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.83
+   ],
+   [
+    17.43,
+    12.97
+   ],
+   [
+    31.2,
+    15.63
+   ],
+   [
+    47.63,
+    8.24
+   ],
+   [
+    56.67,
+    13.16
+   ],
+   [
+    70.62,
+    13.04
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وخمسة وسبعين. عند الشروق يرى البريطانيون في بوسطن حصنًا ترابيًا جديدًا على التل عبر الماء. حفر المستعمرون طوال الليل. فيُرسل الجنرال هاو بخيرة جنوده.",
+   "ينزل هاو عند الرأس الشرقي فيرى على التل رجالًا أكثر مما توقع وينتظر المدد. ويسد رجال العقيد ستارك الفجوة حتى الشاطئ بسياج وبعض الحجارة.",
+   "يصعد أصحاب المعاطف الحمراء في صفوف طويلة عبر العشب العالي والأسيجة. ينتظر الأمريكيون حتى يقتربوا جدًا. تسقط صفوف كاملة. وعلى الشاطئ تُوقف المشاة الخفيفة تمامًا.",
+   "يحاول هاو ثانية فوق جثث الصف الأول. تحترق تشارلستاون. وينكسر الهجوم مرة أخرى.",
+   "في المرة الثالثة لم يبقَ لدى الأمريكيين بارود تقريبًا. يدخل البريطانيون الحصن بالحراب. والطبيب جوزيف وارن من آخر المغادرين ويُقتل.",
+   "ينجو الأمريكيون عبر العنق الضيق. للبريطانيين التل لكنهم فقدوا أكثر من ألف رجل. ولن يصف أحد المستعمرين بالغوغاء مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.18
+   ],
+   [
+    15.78,
+    11.11
+   ],
+   [
+    27.68,
+    12.55
+   ],
+   [
+    41.04,
+    6.96
+   ],
+   [
+    48.79,
+    10.17
+   ],
+   [
+    59.76,
+    10.2
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz yetmiş beş. Gün doğarken Boston'daki İngilizler suyun karşısındaki tepede yeni bir toprak kale görür. Koloniciler bütün gece kazmıştır. General Howe en iyi askerleriyle karşıya yollanır.",
+   "Howe doğu burnunda karaya çıkar, tepede umduğundan çok adam görür ve takviye bekler. Albay Stark'ın askerleri kumsala kadar olan boşluğu çit ve taşlarla kapatır.",
+   "Kırmızı ceketliler uzun hatlar halinde yüksek otlardan ve çitlerden tırmanır. Amerikalılar iyice yaklaşmalarını bekler. Bütün sıralar düşer. Kumsalda hafif piyade çakılıp kalır.",
+   "Howe ilk hattın cesetlerinin üstünden yeniden dener. Charlestown yanar. Saldırı ikinci kez kırılır.",
+   "Üçüncüsünde Amerikalıların neredeyse hiç barutu kalmamıştır. İngilizler süngüyle kaleye girer. Son çıkanlardan Doktor Joseph Warren öldürülür.",
+   "Amerikalılar dar boyundan kaçar. Tepe İngilizlerindir ama binden fazla asker yitirmişlerdir. Kimse kolonicilere bir daha ayaktakımı demez."
+  ]
+ }
 }

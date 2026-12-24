@@ -33,5 +33,79 @@
   "The path squeezes in between a hill and a bog. And here, the Germans have built a wall of turf beside it. The Romans storm the wall, and are thrown back.",
   "The cavalry rides away, and is caught. The Roman governor, Varus, is wounded, and falls on his own sword. Whole units die where they stand.",
   "Hardly anyone gets back to the Rhine. The emperor Augustus, it is said, cries out: Varus, give me back my legions! The land beyond the Rhine will never be a Roman province again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.55
+   ],
+   [
+    17.15,
+    9.99
+   ],
+   [
+    27.94,
+    11.41
+   ],
+   [
+    40.15,
+    11.01
+   ],
+   [
+    51.96,
+    11.03
+   ],
+   [
+    63.78,
+    13.05
+   ]
+  ],
+  "lines": [
+   "عام تسعة. تسير ثلاثة فيالق بعربات وعائلات عبر الغابة في دروب ضيقة موحلة. أخبر أرمينيوس، وهو ضابط جرماني في خدمة روما، الحاكم فاروس بتمرد صغير. إنه فخ.",
+   "ينهمر المطر. يرمي الجرمان الرماح من بين الأشجار من كل جانب، ولا يستطيع الرتل الممتد أن يشكل صفًا.",
+   "يحفر الرومان معسكرًا لليل ويحرقون العربات ويحصون خسائرهم. ثم يواصلون السير آملين اختراق الطوق نحو الغرب.",
+   "يضيق الدرب بين التل والمستنقع. وقد بنى الجرمان بجانبه سدًا من التراب والعشب. يهاجمه الرومان فيُردّون.",
+   "ينطلق فالا بالفرسان لكنهم يُدرَكون. ويرتمي فاروس الجريح على سيفه. تموت وحدات كاملة حيث تقف أو تستسلم.",
+   "لا يكاد أحد يعود إلى الراين. يُروى أن أغسطس صاح: فاروس، أعد إليّ فيالقي! لن تجعل روما الأرض وراء الراين ولاية مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.92
+   ],
+   [
+    15.52,
+    6.74
+   ],
+   [
+    23.05,
+    8.3
+   ],
+   [
+    32.16,
+    9.63
+   ],
+   [
+    42.59,
+    9.92
+   ],
+   [
+    53.31,
+    11.01
+   ]
+  ],
+  "lines": [
+   "Yıl dokuz. Üç lejyon, arabalar ve ailelerle ormandaki dar, çamurlu patikalardan yürür. Roma hizmetindeki Cermen subay Arminius, vali Varus'a küçük bir isyandan söz etmiştir. Bu bir tuzaktır.",
+   "Yağmur boşanır. Cermenler her yandan ağaçların arasından mızrak atar, uzayıp giden kol hat kuramaz.",
+   "Romalılar gece için kamp kazar, arabaları yakar, kayıplarını sayar. Sonra batıya çıkmak umuduyla yürümeyi sürdürür.",
+   "Yol tepe ile bataklık arasında daralır. Cermenler yanına çim topraktan bir set yapmıştır. Romalılar sete saldırır ve geri püskürtülür.",
+   "Vala süvariyle uzaklaşır ama yakalanırlar. Yaralı Varus kılıcının üstüne düşer. Bütün birlikler durdukları yerde ölür ya da teslim olur.",
+   "Ren'e dönebilen neredeyse yoktur. Augustus'un Varus, lejyonlarımı geri ver! diye haykırdığı söylenir. Roma Ren'in ötesini bir daha eyalet yapamaz."
+  ]
+ }
 }

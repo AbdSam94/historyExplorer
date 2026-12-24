@@ -51,7 +51,7 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 - `fight` (thrust, slash, throw, sling, shoot) is worked out from the weapon if left out. Muskets and rifles give off smoke when the unit fights.
 
 ## Machines
-- Ships by period: `galleon` (Spanish), `galleon-english`, `carrack`, `round-ship`, `river-boat`, `river-boat-viet`, `japan-boat` (red flag), `japan-boat-white`, `fire-boat`, `river-ironclad`, `assault-boat`, `landing-craft`. Boats that carry men: `amtrac`, `landing-boat`, `ship-boat-red`, `ship-boat-khaki`, `ship-boat-turk`.
+- Ships by period: `liburnian` (small, two rows of oars), `heavy-galley` (high, with towers), `galleon` (Spanish), `galleon-english`, `carrack`, `round-ship`, `river-boat`, `river-boat-viet`, `japan-boat` (red flag), `japan-boat-white`, `fire-boat`, `river-ironclad`, `assault-boat`, `landing-craft`. Boats that carry men: `amtrac`, `landing-boat`, `ship-boat-red`, `ship-boat-khaki`, `ship-boat-turk`.
 - `"craft": "amtrac"` on a unit: while it is on the sea, up to 16 of these boats are drawn instead of its men. Any ship model works. Tanks use `landing-craft` without being told. Foot soldiers and riders without `craft` wade, so give every unit that crosses deep water a `craft`.
 - `traction-trebuchet` (pulled by men, before about 1200 in Europe and with the Mongols), `trebuchet` (with a weight). `legionaryOverhead`: shield held over the head; any outfit can have `overhead: true`.
 - `"extra": true` on a unit leaves its men out of the total and the losses of its side. `"strengthNote"` on a side is a short text under its total.
@@ -90,6 +90,10 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 
 - `kind: "stakes"` with `line`: sharpened stakes that point to the left of the line's direction (drawn from left to right as the defenders see it). `style: "beach"` makes steel and log obstacles, `style: "abatis"` felled trees. `rows`, `from` and `until` are optional. A place without `name` gets no label.
 - `ruin: [["09:06", 0], ["12:00", 0.35]]` on a town or city: how much of it is destroyed at that time, with fire and smoke while the share grows.
+- `kind: "platforms"` with `line` and `count`: high wooden platforms for archers. A trench with `"wet": true` has water in it.
+- `"wrecked": "13:00"` on a camp: from then on its tents lie torn on the ground and its fires are out. `land.cleared: [{r, f, radius, from}]`: the trees in that circle are cut down at that time (3D only).
+- With a `line`: `kind: "causeway"` (raised road, `width`), `"hurdles"` (screens of woven branches), `"heaps"` (bricks or stones, `color`). `land.flood: [{from, line: [[r, f], ...]}]`: water covers that outline from a clock time on.
+- `"tied": ["09:30", "11:45"]` on a ship unit: ropes and planks join each ship to its neighbours between those times.
 - `kind: "camels"` with `count`, `width`, `depth`: camels lying down.
 - `land.crops: [[[r, f], ...]]`: fields of tall crops. They are trampled where units walk. `land.swell` (0 to 1.3): long waves, ships rise and fall.
 - A wall with `style: "wagons"` is a line or ring of wagons tied together (`cover: false` for open carts), `style: "plain"` a low wall without towers.
@@ -97,14 +101,23 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 - A wall with `style: "palisade"` is a fence of pointed logs. For earthworks open at the back use a `trench` whose `line` leaves the back out.
 
 ## Effects
-`effects` in the battle file: single events that a source names, drawn in 2D and 3D. Each has `kind`, `r`, `f`, `from`, `until` (clock times), and where it fits `width`, `depth`, `face` (degrees, like units), `count` and a `note`. Use them only with a source.
+`effects` in the battle file: single events that a source names, drawn in 2D and 3D. Each has `kind`, `r`, `f`, `from`, `until` (clock times), and where it fits `width`, `depth`, `face` (degrees, like units), `count` and a `note`. `firepots` (`count` a second, `to: [r, f]`): pots or bombs thrown from a wall. Use them only with a source. A `fire` with `unit` (id) and `count` burns on that many ships or machines of the unit and moves with them; `r` and `f` then give its place in 2D.
 - `gas` (yellow-green cloud), `fire` (burning grass with smoke), `steam` (hot springs), `flame` (`count` flamethrowers that point to `face`), `mine` (one explosion at `from`, `width` of the crater), `searchlights` (`count` beams with `reach`, seen only at night), `rockets` (`count` a second, `to: [r, f]`).
 
 ## Ground in 2D
 `ground.js` paints it from the same terrain as 3D: colour by height, shade, height lines, fields, trees, rivers, coasts. `land.woods: [[[r, f], ...]]` are wood outlines. `land.marsh: [[[r, f], ...]]` (outlines) and `land.roads: [[[r, f], ...]]` (lines) are drawn in both views when the sources give them. `land.fields` from 0 to 1 says how much farmland there is; use 0 in deserts.
+
+## Story camera
+Each phase has a `camera`. The viewer moves it so that the nearest unit is in sight. While a unit near it fights, the nearest enemy comes into the picture too, beside or below the card: the camera slides first and then moves back, at most to 2.6 times `dist` or 3 km.
 
 ## Movement
 `march.js` moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
 
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.
+
+## Streams, pits and later looks
+- `land.streams`: `[{ "name", "width": 36, "line": [[r, f], …] }]`, small streams besides the one river. Troops walk through them. Drawn in 2D and 3D.
+- Place kind `pits`: `line` of two points, `width` across it and `count`: rows of small pits, some still hidden under branches.
+- Weapon `handgun`: a short metal tube on a pole, for guns before about 1500 (`barrel` sets the colour of the metal). Helmets `quilted` (`cap` cloth, `plume` band) and `burgonet` (open helmet of the 16th century).
+- Looks `elephant-armoured` (plates and two shooters), `siege-tower-hides` (leather on all sides) and `junk-guns` (a junk that also fires).

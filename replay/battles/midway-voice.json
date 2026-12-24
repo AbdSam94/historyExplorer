@@ -38,5 +38,89 @@
   "One Japanese carrier is left, the Hiryu. Her dive bombers follow the Americans home, and hit the Yorktown at about noon. The crew puts out the fires, and gets the ship moving again. Two hours later, torpedo aircraft from the Hiryu hit her a second time. She leans over, and her crew has to leave her.",
   "Late in the afternoon, twenty-four dive bombers from the Enterprise find the Hiryu, and set her on fire. She sinks the next morning. All four of the Japanese carriers are gone.",
   "The invasion of Midway is called off. The Yorktown is still afloat, but a Japanese submarine finds her, and sinks her, with the destroyer at her side. American aircraft sink a heavy cruiser. Six months before, six carriers attacked Pearl Harbor. Four of them now lie at the bottom of the ocean."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.48
+   ],
+   [
+    20.08,
+    15.96
+   ],
+   [
+    36.83,
+    17.41
+   ],
+   [
+    55.04,
+    18.63
+   ],
+   [
+    74.47,
+    17.18
+   ],
+   [
+    92.46,
+    11.61
+   ],
+   [
+    104.86,
+    16.9
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة واثنين وأربعين. ترسل حاملات الأميرال ناغومو الأربع مئة وثماني طائرات ضد الجزيرة. لا يعلم أن الأمريكيين قرؤوا الشيفرات اليابانية وأن ثلاث حاملات أمريكية تنتظر في الشمال الشرقي.",
+   "تهاجم قاذفات من ميدواي السفن اليابانية ولا تصيب شيئًا. يأمر ناغومو بإعادة تسليح موجته الثانية لقصف الجزيرة مجددًا. ثم يبلغ كشاف عن سفن أمريكية فيغير رأيه.",
+   "تأتي ثلاثة أسراب من قاذفات الطوربيد الأمريكية البطيئة واحدًا بعد آخر بلا حماية من المقاتلات. يُسقط معظمها ولا يصيب أي منها هدفًا. لكنها تشغل المدافعين على ارتفاع منخفض فوق الماء.",
+   "في العاشر واثنتين وعشرين دقيقة تصل قاذفات انقضاضية من إنتربرايز ويوركتاون على ارتفاع شاهق. وفي نحو خمس دقائق تشعل النار في أكاغي وكاغا وسوريو. وتتكفل القنابل والوقود في حظائرها بالباقي.",
+   "بقيت حاملة يابانية واحدة. تتبع قاذفاتها الانقضاضية الأمريكيين إلى سفنهم وتصيب يوركتاون عند الظهر تقريبًا. وتصيبها طائرات الطوربيد ثانية بعد ساعتين فيضطر طاقمها إلى مغادرتها.",
+   "في آخر العصر تجد أربع وعشرين قاذفة انقضاضية من إنتربرايز الحاملة هيريو وتشعل فيها النار. وتغرق في الصباح التالي.",
+   "يلغي ياماموتو الغزو. تُغرق غواصة يابانية يوركتاون المعطوبة والمدمرة التي بجانبها، وتُغرق طائرات أمريكية طرادًا ثقيلًا. خسرت اليابان أربعًا من الحاملات الست التي هاجمت بيرل هاربر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.78
+   ],
+   [
+    15.38,
+    16.24
+   ],
+   [
+    32.42,
+    11.88
+   ],
+   [
+    45.1,
+    13.92
+   ],
+   [
+    59.82,
+    16.15
+   ],
+   [
+    76.76,
+    7.13
+   ],
+   [
+    84.7,
+    15.44
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk iki. Amiral Nagumo'nun dört uçak gemisi adaya yüz sekiz uçak yollar. Amerikalıların Japon şifrelerini okuduğunu ve kuzeydoğuda üç Amerikan uçak gemisinin beklediğini bilmez.",
+   "Midway'den kalkan bombardıman uçakları Japon gemilerine saldırır ve hiçbirini vuramaz. Nagumo ikinci dalgasını adayı yeniden bombalamak için donattırır. Sonra bir keşif uçağı Amerikan gemilerini bildirir ve kararını değiştirir.",
+   "Üç yavaş Amerikan torpido filosu avcı koruması olmadan art arda gelir. Çoğu düşürülür, hiçbiri isabet ettiremez. Ama savunanları suyun hemen üstünde oyalarlar.",
+   "On yirmi ikide Enterprise ve Yorktown'dan pike bombardıman uçakları yüksekten gelir. Yaklaşık beş dakikada Akagi, Kaga ve Sōryū'yu ateşe verirler. Gerisini hangarlardaki bombalar ve yakıt tamamlar.",
+   "Tek bir Japon uçak gemisi kalmıştır. Pike bombardıman uçakları Amerikalıları gemilerine dek izleyip öğlene doğru Yorktown'ı vurur. İki saat sonra torpido uçakları onu yeniden vurur ve mürettebatı gemiyi bırakmak zorunda kalır.",
+   "Akşamüstü Enterprise'dan yirmi dört pike bombardıman uçağı Hiryū'yu bulup ateşe verir. Ertesi sabah batar.",
+   "Yamamoto istilayı iptal eder. Bir Japon denizaltısı hasarlı Yorktown'ı ve yanındaki muhribi, Amerikan uçakları da bir ağır kruvazörü batırır. Japonya, Pearl Harbor'a saldıran altı uçak gemisinden dördünü yitirmiştir."
+  ]
+ }
 }

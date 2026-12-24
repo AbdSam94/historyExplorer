@@ -33,5 +33,79 @@
   "In June, some six hundred men defend the tunnels of Fort Vaux, in the dark, against fire, and gas. After a week, they give up, because there is no water left.",
   "The Germans come to within about five kilometres of the city, with a new poison gas. A week later, the British attack on the Somme, and the guns are needed there.",
   "In October, the French take Douaumont back, in one day. In December, the front is almost where it began. Some seven hundred thousand men are dead, wounded, or missing. In nineteen eighty-four, a French and a German leader stand here, hand in hand."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.18
+   ],
+   [
+    22.78,
+    16.59
+   ],
+   [
+    40.18,
+    15.34
+   ],
+   [
+    56.32,
+    11.06
+   ],
+   [
+    68.18,
+    15.9
+   ],
+   [
+    84.87,
+    20.68
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وستة عشر. في السابعة والربع يفتح أكثر من ثمانمئة مدفع ألماني النار. في عشر ساعات تسقط مليون قذيفة على بضعة كيلومترات من الغابات. وفي غابة كور يصمد العقيد دريان ورجاله الألف ومئتين يومًا أمام فيلق كامل.",
+   "بعد أربعة أيام يسقط أكبر حصون فردان في يد حفنة من الجنود الألمان لأنه يكاد يكون خاليًا. وفي تلك الليلة يتولى الجنرال بيتان القيادة. ويُبقي طريق واحد الجيش حيًا، بشاحنة كل بضع ثوان.",
+   "في الربيع يهاجم الألمان على الضفة الأخرى من النهر أيضًا. لأسابيع يتقاتلون على تلين يُسميان مور أوم والتل ثلاثمئة وأربعة. وتقتطع القذائف أمتارًا من القمتين.",
+   "في يونيو يدافع نحو ستمئة رجل عن أنفاق حصن فو في الظلام ضد النار والغاز. ويستسلمون بعد أسبوع لأن الماء نفد.",
+   "في الثالث والعشرين من يونيو يصل الألمان إلى نحو خمسة كيلومترات من المدينة بغاز سام جديد. وبعد أسبوع يهاجم البريطانيون على نهر السوم فتصبح المدافع مطلوبة هناك.",
+   "في أكتوبر يستعيد الفرنسيون دوومون في يوم واحد. وفي ديسمبر تكاد الجبهة تعود إلى حيث بدأت. نحو سبعمئة ألف رجل بين قتيل وجريح ومفقود. وفي ألف وتسعمئة وأربعة وثمانين يقف زعيم فرنسي وآخر ألماني هنا يدًا بيد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.1
+   ],
+   [
+    18.7,
+    15.01
+   ],
+   [
+    34.5,
+    12.73
+   ],
+   [
+    48.03,
+    10.79
+   ],
+   [
+    59.63,
+    11.09
+   ],
+   [
+    71.51,
+    15.67
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz on altı. Yediyi çeyrek geçe sekiz yüzden fazla Alman topu ateş açar. On saatte birkaç kilometrelik ormana bir milyon mermi düşer. Bois des Caures'de Albay Driant ve bin iki yüz askeri koca bir kolorduya karşı bir gün dayanır.",
+   "Dört gün sonra Verdun'ün en büyük kalesi, içinde neredeyse kimse olmadığı için bir avuç Alman askerinin eline geçer. O gece General Pétain komutayı alır. Orduyu tek bir yol yaşatır, birkaç saniyede bir kamyon geçer.",
+   "İlkbaharda Almanlar nehrin öteki yakasında da saldırır. Haftalarca Mort-Homme ve üç yüz dört Tepesi denen iki tepe için dövüşürler. Mermiler doruklardan metrelerce toprak koparır.",
+   "Haziranda altı yüz kadar asker Vaux Kalesi'nin tünellerini karanlıkta ateşe ve gaza karşı savunur. Su kalmadığı için bir hafta sonra teslim olurlar.",
+   "Yirmi üç Haziran'da Almanlar yeni bir zehirli gazla kente yaklaşık beş kilometreye kadar gelir. Bir hafta sonra İngilizler Somme'da saldırır ve toplar orada gerekir.",
+   "Ekimde Fransızlar Douaumont'u bir günde geri alır. Aralıkta cephe neredeyse başladığı yerdedir. Yedi yüz bin kadar kişi ölü, yaralı ya da kayıptır. Bin dokuz yüz seksen dörtte bir Fransız ve bir Alman lider burada el ele durur."
+  ]
+ }
 }

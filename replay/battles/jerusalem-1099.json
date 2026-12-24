@@ -140,10 +140,10 @@
   "base": 0,
   "fields": 0,
   "cover": {
-   "olive": 0,
-   "oak": 0,
-   "poplar": 0.2,
-   "bush": 0.12,
+   "olive": 0.0,
+   "oak": 0.0,
+   "poplar": 0.0,
+   "bush": 0.05,
    "stone": 0.7,
    "groves": 0,
    "open": 2240,
@@ -201,7 +201,7 @@
    "end": "10:30",
    "play": 26,
    "title": "Wood from the ships",
-   "text": "On 17 June ships reach Jaffa with timber and tools. The crusaders build two siege towers, a ram and catapults, one tower for the north and one for the south.",
+   "text": "On 17 June ships reach Jaffa with timber and tools. The crusaders build two siege towers, a ram and catapults, one tower for the north and one for the south. On 8 July they walk barefoot round the whole city, praying.",
    "sure": [
     [
      "attested",
@@ -310,7 +310,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
+     "norman-foot",
      1.0
     ]
    ],
@@ -960,7 +960,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
+     "norman-foot",
      1.0
     ]
    ],
@@ -2194,6 +2194,41 @@
    "r": 662.0,
    "f": 1779.0,
    "note": "Raymond's camp, outside the wall."
+  },
+  {
+   "kind": "hurdles",
+   "line": [
+    [
+     -560,
+     -1640
+    ],
+    [
+     -120,
+     -1640
+    ]
+   ],
+   "from": "08:30",
+   "until": "11:30",
+   "r": -560,
+   "f": -1640,
+   "note": "Screens of woven branches against arrows."
+  },
+  {
+   "kind": "hurdles",
+   "line": [
+    [
+     400,
+     1800
+    ],
+    [
+     820,
+     1800
+    ]
+   ],
+   "from": "08:30",
+   "until": "11:40",
+   "r": 400,
+   "f": 1800
   }
  ],
  "alternatives": [],
@@ -2232,8 +2267,8 @@
    "light": "day",
    "weather": "haze",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "Heat and dry ground are assumed. The lack of water is recorded."
+   "sure": "attested",
+   "note": "The heat and the lack of water are recorded."
   }
  ],
  "month": 6

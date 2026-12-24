@@ -11,27 +11,101 @@
   ],
   [
    24.42,
-   10.71
+   15.1
   ],
   [
-   35.93,
+   40.32,
    9.24
   ],
   [
-   45.96,
+   50.36,
    10.62
   ],
   [
-   57.39,
+   61.78,
    15.45
   ]
  ],
  "lines": [
   "June, ten ninety-nine. After three years on the road, the crusaders see Jerusalem. Of all who set out, perhaps twelve to fifteen thousand are left. The city is held for the Fatimids of Egypt, by a governor with a few thousand men.",
   "They attack at once, almost without ladders, and they are beaten back. There is little water around the city.",
-  "Then ships reach Jaffa, with timber and tools. The crusaders build two siege towers, a ram, and catapults. One tower is for the north, and one is for the south.",
+  "Then ships reach Jaffa, with timber and tools. The crusaders build two siege towers, a ram, and catapults. One tower is for the north, and one is for the south. On the eighth of July, they walk barefoot round the whole city, praying.",
   "On the fourteenth of July, they attack from both sides. The garrison answers with stones, and with fire. In the south, Raymond's tower burns.",
   "The next day, Godfrey's tower reaches the northern wall. Around midday, two brothers from Tournai are the first to cross. The gates are opened, and the defenders run.",
   "What follows is a massacre. The crusaders kill people in the streets, in the houses, and in the holy places, Muslims and Jews together. How many died is still disputed. The governor gives up the Tower of David, and is allowed to leave."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.83
+   ],
+   [
+    21.43,
+    6.6
+   ],
+   [
+    28.83,
+    18.73
+   ],
+   [
+    48.37,
+    10.54
+   ],
+   [
+    59.71,
+    11.71
+   ],
+   [
+    72.22,
+    12.26
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعة وتسعين. بعد ثلاث سنوات على الطريق يرى الصليبيون المدينة. بقي من كل الذين انطلقوا ما بين اثني عشر ألفًا وخمسة عشر ألفًا. ويدافع عنها الوالي افتخار الدولة باسم الفاطميين في مصر ببضعة آلاف رجل.",
+   "يهاجمون فورًا دون سلالم تقريبًا فيُردّون. والماء حول المدينة قليل.",
+   "في السابع عشر من يونيو تصل سفن إلى يافا بالأخشاب والأدوات. يبني الصليبيون برجي حصار وكبشًا ومجانيق، برجًا للشمال وبرجًا للجنوب. وفي الثامن من يوليو يمشون حفاة حول المدينة كلها وهم يصلّون.",
+   "يهاجم غودفري من الشمال وريموند من الجنوب. ترد الحامية بالحجارة والنار. ويعلق برج ريموند ويحترق.",
+   "يصل برج غودفري إلى السور الشمالي. ونحو الظهر يكون أخوان من تورنيه أول من يعبر. تُفتح الأبواب ويفر المدافعون.",
+   "يقتل الصليبيون الناس في الشوارع والبيوت والأماكن المقدسة، مسلمين ويهودًا معًا. يسلّم الوالي برج داود ويُسمح له بالمغادرة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.49
+   ],
+   [
+    16.09,
+    6.19
+   ],
+   [
+    23.08,
+    15.89
+   ],
+   [
+    39.77,
+    8.04
+   ],
+   [
+    48.61,
+    9.22
+   ],
+   [
+    58.63,
+    10.2
+   ]
+  ],
+  "lines": [
+   "Yıl bin doksan dokuz. Yolda geçen üç yıldan sonra Haçlılar kenti görür. Yola çıkanlardan on iki bin ila on beş bini kalmıştır. Vali İftihârüddevle kenti Mısır Fâtımîleri adına birkaç bin askerle tutar.",
+   "Neredeyse merdivensiz, hemen saldırırlar ve püskürtülürler. Kentin çevresinde su azdır.",
+   "On yedi Haziran'da gemiler Yafa'ya kereste ve alet getirir. Haçlılar iki kuşatma kulesi, bir koçbaşı ve mancınıklar yapar; kulelerin biri kuzey, biri güney içindir. Sekiz Temmuz'da dua ederek yalınayak bütün kentin çevresini dolaşırlar.",
+   "Godefroi kuzeyden, Raymond güneyden saldırır. Garnizon taş ve ateşle karşılık verir. Raymond'un kulesi takılıp yanar.",
+   "Godefroi'nın kulesi kuzey suruna ulaşır. Öğleye doğru ilk geçenler Tournai'li iki kardeştir. Kapılar açılır, savunanlar kaçar.",
+   "Haçlılar sokaklarda, evlerde ve kutsal yerlerde Müslümanları da Yahudileri de öldürür. Vali Davud Kulesi'ni bırakır ve gitmesine izin verilir."
+  ]
+ }
 }

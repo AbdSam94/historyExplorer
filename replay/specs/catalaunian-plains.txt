@@ -25,7 +25,7 @@ unit a_a a horse 6000 cataphract 0,-1600,0,600,100 Alans :: Under their king San
 0,-700 | 0,-250 | !0,-550 *0.8202 | !0,-350 *0.7603 | 0,300 | .
 unit a_v a foot 12000 german 1050,-1500,0,900,70 Visigoths :: Under the old king Theodoric.
 1050,-650 | 1050,-50 | !1050,250 *0.9041 | !950,850,-15 *0.8083 | !700,1700,-20 *0.7483 | 700,1500
-unit a_t a horse 6000 german-rider 450,-1400,0,500,90 Thorismund's horsemen :: The king's son, king himself by nightfall.
+unit a_t a horse 6000 visigoth-rider 450,-1400,0,500,90 Thorismund's horsemen :: The king's son, king himself by nightfall.
 450,-550 | !450,180 *0.964 | !500,300 *0.9041 | !550,900,-10 *0.8322 | !350,1900,-10 *0.7843 | 400,1500
 unit h_h b horse 14000 hun,horse-archer 0,2300,180,1100,120 Attila's Huns :: Horse archers and lancers, the core of the army.
 0,1100 | !50,450 *0.9423 | !0,-180 *0.8501 | !50,500 *0.7694 | ~0,2350,180,700,200 *0.7002 | .

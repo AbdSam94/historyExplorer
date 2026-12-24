@@ -33,5 +33,79 @@
   "The Persian right crosses the ditch, and pushes the Romans back. Then Huns hit it, from one side. From behind a hill, more riders come out, and hit it from the other side. The Persians run.",
   "Now the Persian commander sends his best riders, the Immortals, against the other wing. The Romans fall back, to the town. Belisarius throws in the Huns, and his own guard, and cuts the attackers in two. Five thousand Persians die.",
   "Belisarius allows a chase of only a few miles, and lets most of the Persians escape. A year later, they beat him. But Dara stays Roman."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.13
+   ],
+   [
+    21.73,
+    16.73
+   ],
+   [
+    39.26,
+    16.89
+   ],
+   [
+    56.94,
+    16.55
+   ],
+   [
+    74.3,
+    18.43
+   ],
+   [
+    93.52,
+    17.4
+   ]
+  ],
+  "lines": [
+   "في يونيو خمسمئة وثلاثين يزحف جيش فارسي من أربعين ألفًا على دارا. لدى بيليساريوس خمسة وعشرين ألف رجل، وهو لا يثق بمشاته. يحفر خندقًا أمام البلدة. الوسط متراجع قرب الأسوار، والجناحان مدفوعان إلى الأمام.",
+   "في اليوم الأول يكتفي الجيشان بمراقبة بعضهما. يطلب فارس فارسي المبارزة. فيخرج أندرياس، الذي يعمل في الحمامات، ويقتله. ثم يقتل ثانيًا. وفي المساء يعود الفرس إلى معسكرهم.",
+   "يكتب بيليساريوس رسالة ويعرض التفاوض بلا نجاح. في اليوم الثاني يصل عشرة آلاف فارسي جديد. قرابة الظهر يطلق الجانبان سحبًا من السهام. تهب الريح من جهة الرومان فتضعف سهام الفرس.",
+   "يعبر اليمين الفارسي الخندق ويدفع اليسار الروماني إلى الخلف. فيضربه سونيكاس وهونه من جانب. ويخرج فاراس وهيروله من خلف تل ويضربونه من الجانب الآخر. فيفر الفرس.",
+   "والآن يرسل بيروز أفضل فرسانه، الخالدين، على الجناح الآخر. يتراجع الرومان إلى البلدة. يدفع بيليساريوس بالهون وحرسه الخاص ويشق المهاجمين نصفين. يُقتل باريسماناس ويموت معه خمسة آلاف فارسي.",
+   "يستدير الرومان المتراجعون ويهزمون مطارديهم. لا يسمح بيليساريوس إلا بمطاردة أميال قليلة ويترك معظم الفرس ينجون. وبعد سنة يهزمه الفرس عند كالينيكوم، لكن دارا تبقى رومانية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.42
+   ],
+   [
+    18.02,
+    14.99
+   ],
+   [
+    33.81,
+    14.33
+   ],
+   [
+    48.94,
+    13.46
+   ],
+   [
+    63.19,
+    17.54
+   ],
+   [
+    81.53,
+    14.81
+   ]
+  ],
+  "lines": [
+   "Haziran beş yüz otuzda kırk bin kişilik bir Pers ordusu Dara'ya yürüyor. Belisarius'un yirmi beş bin adamı var ve yaya askerlerine güvenmiyor. Kentin önüne bir hendek kazdırıyor. Orta bölüm geride, surlara yakın, kanatlar ise ileride.",
+   "İlk gün ordular yalnız birbirini izliyor. Bir Pers atlısı teke tek dövüş istiyor. Hamamlarda çalışan Andreas atıyla çıkıp onu öldürüyor. Sonra bir ikincisini de öldürüyor. Akşam Persler kamplarına dönüyor.",
+   "Belisarius mektup yazıp görüşme öneriyor ama sonuç yok. İkinci gün on bin taze Pers geliyor. Öğleye doğru iki taraf da bulut gibi ok atıyor. Rüzgâr Roma yanından esiyor ve Pers oklarını zayıflatıyor.",
+   "Pers sağı hendeği geçip Roma solunu geri itiyor. O zaman Sunicas ile Hunları ona bir yandan vuruyor. Pharas ile Herulları bir tepenin ardından çıkıp öteki yandan vuruyor. Persler kaçıyor.",
+   "Şimdi Perozes en iyi atlılarını, Ölümsüzleri öteki kanada yolluyor. Romalılar kente doğru çekiliyor. Belisarius Hunları ve kendi muhafızlarını sürüp saldıranları ikiye bölüyor. Baresmanas öldürülüyor, onunla birlikte beş bin Pers ölüyor.",
+   "Çekilmiş olan Romalılar dönüp kovalayanları yeniyor. Belisarius yalnız birkaç millik kovalamaya izin veriyor ve Perslerin çoğunu bırakıyor. Bir yıl sonra Persler onu Callinicum'da yeniyor ama Dara Roma'da kalıyor."
+  ]
+ }
 }

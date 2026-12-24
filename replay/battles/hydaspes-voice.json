@@ -38,5 +38,89 @@
   "Now the elephants charge. They crash into the phalanx. They trample men, and lift them up in their trunks. The pikemen open their ranks, and jab at the animals from the sides.",
   "Wounded, and without their riders, the elephants turn on their own men. Alexander's horsemen and infantry close in around the Indian army, tighter and tighter. The rest of his army crosses the river, fresh, and joins the pursuit.",
   "Porus fights on, from the back of his elephant, until he can fight no more. Alexander asks how he wishes to be treated. Like a king, he says. Alexander gives him back his land, and more."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.8
+   ],
+   [
+    20.4,
+    8.14
+   ],
+   [
+    29.34,
+    13.72
+   ],
+   [
+    43.86,
+    13.0
+   ],
+   [
+    57.66,
+    13.15
+   ],
+   [
+    71.61,
+    11.36
+   ],
+   [
+    83.77,
+    12.06
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وستة وعشرين قبل الميلاد. يسد الملك بوروس كل مخاضة بمئتي فيل. لأسابيع يسير الإسكندر جيئة وذهابًا ليرهقه. ثم في ليلة رعد يعبر على بعد نحو سبعة وعشرين كيلومترًا أعلى النهر خلف جزيرة مشجرة.",
+   "يرسل بوروس ابنه مع فرسان وعربات لوقف الإنزال. تعلق العربات في الوحل ويُقتل الشاب.",
+   "يترك بوروس بعض الرجال عند المخاضة ويدير جيشه. تقف الأفيال على طول الجبهة كالأبراج بينها نحو ثلاثين مترًا، والمشاة بينها والفرسان على الجناحين.",
+   "يمطر رماة الإسكندر الراكبون الجناح الهندي الأيسر بالسهام، ثم يهاجمه بنفسه. ويلتف كوينوس ويضرب الفرسان الهنود من الخلف.",
+   "تقتحم الأفيال الفالانكس فتدوس الرجال وترفعهم بخراطيمها. يفسح حملة الرماح الطريق أمامها ويطعنون الحيوانات وراكبيها من الجوانب.",
+   "جريحة وبلا راكبين، تنقلب الأفيال على رجالها. يطوّق الفرسان والمشاة الجيش الهندي، ويعبر كراتيروس النهر بقوات جديدة.",
+   "يقاتل بوروس من فوق فيله حتى ينهكه التعب. يُسأل كيف يريد أن يُعامل فيقول: كملك. فيعيد إليه الإسكندر أرضه وأكثر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.24
+   ],
+   [
+    18.84,
+    7.7
+   ],
+   [
+    27.34,
+    11.7
+   ],
+   [
+    39.83,
+    9.47
+   ],
+   [
+    50.1,
+    10.44
+   ],
+   [
+    61.34,
+    9.09
+   ],
+   [
+    71.23,
+    12.65
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz yirmi altı. Kral Porus her geçidi iki yüz fille tutar. İskender onu yormak için haftalarca bir aşağı bir yukarı yürür. Sonra gök gürültülü bir gecede, yaklaşık yirmi yedi kilometre yukarıda, ağaçlı bir adanın ardından geçer.",
+   "Porus çıkışı durdurmak için oğlunu atlılar ve arabalarla yollar. Arabalar çamura saplanır. Genç adam ölür.",
+   "Porus geçitte birkaç adam bırakıp ordusunu çevirir. Filler cephe boyunca yaklaşık otuz metre aralıkla kule gibi durur; aralarında piyade, kanatlarda atlılar vardır.",
+   "İskender'in atlı okçuları Hint sol kanadını ok yağmuruna tutar ve kendisi oraya hücum eder. Koinos dolanıp Hint atlılarına arkadan vurur.",
+   "Filler falanksa dalar, adamları çiğner ve hortumlarıyla kaldırır. Kargılı askerler önden açılır, hayvanlara ve binicilerine yanlardan saplar.",
+   "Yaralı ve binicisiz filler kendi askerlerine döner. Atlılar ve yayalar Hint ordusunu sarar, Krateros taze birliklerle nehri geçer.",
+   "Porus bitkin düşene dek filinin üstünde dövüşür. Kendisine nasıl davranılmasını istediği sorulunca bir kral gibi der. İskender ona topraklarını, hatta fazlasını geri verir."
+  ]
+ }
 }

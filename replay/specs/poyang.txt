@@ -16,17 +16,20 @@ city Nanchang 28.683 115.858 Zhu's city, besieged by Chen
 city Nanjing 32.060 118.797 Capital of Zhu Yuanzhang
 city Wuhan 30.593 114.305 Capital of Chen Youliang
 place hill 1137 2743 Kangshan :: An island in the lake. The battle was fought near it.
+effect {"kind":"firepots","r":-1850,"f":-650,"width":500,"depth":60,"to":[-2010,0],"count":3,"from":"08:30","until":"09:20","note":"Smoke, bombs and rockets between the ships are attested; the places are a guess."}
+effect {"kind":"rockets","r":-280,"f":-1250,"width":420,"count":3,"to":[-330,-250],"from":"08:30","until":"09:20","note":"Smoke, bombs and rockets between the ships are attested; the places are a guess."}
+effect {"kind":"firepots","r":1170,"f":-700,"width":500,"depth":60,"to":[1170,-80],"count":3,"from":"08:30","until":"09:20","note":"Smoke, bombs and rockets between the ships are attested; the places are a guess."}
 phase 90 06:00 August 1363: towers on the water :: China's old rulers are losing control, and rebel leaders fight for the land. Chen Youliang has built huge ships like floating towers and besieges Nanchang. Zhu Yuanzhang comes to help the city, and Chen sails into the lake to meet him. :: attested=The siege of Nanchang and the great tower ships.
 phase 90 30 August: eleven squadrons :: Zhu's ships are smaller, and he has only a third of the men. He forms eleven squadrons. Get close, he orders: first the fire weapons, then the bows, then the swords. More than 20 enemy ships burn. :: attested=The eleven squadrons, the order and the burned ships.
 phase 90 The flagship on the sand :: Then Zhu's own ship catches fire and runs on to a sandbank. Chen's great ships push the smaller fleet back into shallow water, where they cannot follow. :: attested=The burning flagship, the sandbank and the retreat.
 phase 90 31 August: the wind turns :: The next day the wind changes and blows towards Chen. Zhu sends burning boats into the enemy fleet. The ships stand close together, and a great part of the fleet burns. :: attested=The wind and the fire ships. ; disputed=How many ships burned. Some texts say several hundred.
 phase 90 2 September: one giant at a time :: They fight again. Zhu's small ships surround the big ones and destroy them one by one. Chen pulls back, and Zhu closes the lake for a month. :: attested=The third fight and the blockade.
 phase 60 4 October: the last try :: Chen tries to break out to the Yangtze. Fire ships drift into his fleet once more. In the fight an arrow hits him in the head, and he dies. Five years later Zhu is emperor, the first of the Ming. :: attested=The breakout, the arrow and the new dynasty.
-unit z_k a ship 40 junk -325,-3484,0,500,160 Zhu Yuanzhang :: Born a poor farmer's son, later the first Ming emperor.
+unit z_k a ship 40 junk:0.5,junk-guns:0.5 -325,-3484,0,500,160 Zhu Yuanzhang :: Born a poor farmer's son, later the first Ming emperor.
 -325,-2224 | -260,-1334 | !195,-1853 *0.8868 | 0,-1557 | !0,-593 *0.8415 | !325,-1038 *0.8189
-unit z_l a ship 60 junk -1949,-3484,0,700,200 Left squadrons :: Small, fast ships.
+unit z_l a ship 60 junk:0.5,junk-guns:0.5 -1949,-3484,0,700,200 Left squadrons :: Small, fast ships.
 -1884,-2224 | !-1819,-815 *0.9434 | -2014,-2150 *0.8868 | -1884,-1557 | !-1754,-445 *0.8189 | !-1494,-890,20 *0.7963
-unit z_r a ship 60 junk 1299,-3484,0,700,200 Right squadrons :: With fire bombs, thrown from catapults on the decks.
+unit z_r a ship 60 junk:0.5,junk-guns:0.5 1299,-3484,0,700,200 Right squadrons :: With fire bombs, thrown from catapults on the decks.
 1234,-2224 | !1169,-815 *0.9434 | 1689,-2150 *0.8868 | 1429,-1557 | !1299,-445 *0.8189 | !1559,-890,340 *0.7963
 unit z_m a ship 48 junk -325,-4226,0,900,160 Rear squadrons :: They took the places of the damaged ships.
 -325,-3039 | -325,-2076 | !-715,-1260 *0.9095 | -520,-2150 | -325,-1334 | !-650,-1557 *0.8642
@@ -34,11 +37,11 @@ unit z_f a ship 12 fire-boat 0,-3929,0,500,50 Fire ships :: Old boats, set on fi
 0,-2743 | . | . | !-130,148 @0.05-1 *0.4341 | - | -
 unit c_k b ship 30 junk -1494,1483,180,420,200 Chen Youliang :: The strongest rebel leader, and lord of the middle Yangtze.
 -1104,741 | -780,519 | -520,-148 | -715,445 *0.9015 | -845,815 *0.7044 | !-195,-222 *0.1625
-unit c_c b ship 100 junk -1234,1260,180,900,200 The tower ships :: More than 100 giants, much higher than the ships of Zhu.
+unit c_c b ship 100 junk:0.6,junk-guns:0.4 -1234,1260,180,900,200 The tower ships :: More than 100 giants, much higher than the ships of Zhu.
 -715,371 | !-325,-148 *0.9015 | !-390,-815 *0.8719 | !-390,148 *0.5073 | !-455,519 *0.33 | !-65,-371 *0.1625
-unit c_l b ship 80 junk -3053,2224,180,700,220 Eastern fleet :: Smaller ships and transports.
+unit c_l b ship 80 junk:0.6,junk-guns:0.4 -3053,2224,180,700,220 Eastern fleet :: Smaller ships and transports.
 -2469,741 | !-2014,148 *0.9409 | !-2079,-890 *0.9015 | !-2079,222 *0.5073 | !-2014,667 *0.3595 | !-1624,-148 *0.2117
-unit c_r b ship 80 junk -195,964,180,600,200 Western fleet :: Nearest to the island.
+unit c_r b ship 80 junk:0.6,junk-guns:0.4 -195,964,180,600,200 Western fleet :: Nearest to the island.
 780,297 | !1169,0 *0.9409 | !1559,-890 *0.9015 | !1299,148 *0.5566 | !1039,519,170 *0.3891 | !1364,-222 *0.2117
 doubt disputed How many fought :: Ming books, written by the winners, give 650,000 men for Chen and 200,000 for Zhu. Nobody knows how many ships there were. The numbers of ships here are guesses.
 doubt approximate Where they fought :: The fleets fought near Kangshan and later further north. Here everything is drawn in one place.

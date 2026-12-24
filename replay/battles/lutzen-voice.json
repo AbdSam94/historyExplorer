@@ -33,5 +33,79 @@
   "Smoke and fog roll in. Gustavus rides to help his infantry. He loses his way, and is shot, among the enemy. His horse runs along the line, with an empty saddle.",
   "Bernard of Weimar takes over, and tells the men that the king is dead. They storm the burning town, and the guns beside the windmills.",
   "In the night, Wallenstein leaves, without his guns. Both armies have lost about a third of their men. The Swedes hold the field. But they have lost their king."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.03
+   ],
+   [
+    19.63,
+    10.44
+   ],
+   [
+    30.87,
+    7.91
+   ],
+   [
+    39.58,
+    12.18
+   ],
+   [
+    52.56,
+    10.73
+   ],
+   [
+    64.09,
+    5.89
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة واثنين وثلاثين. الشتاء يقترب وقد أرسل فالنشتاين جزءًا من جيشه بعيدًا. يرى غوستاف أدولف فرصته، لكن جدولًا وضبابًا كثيفًا يضيعان عليه الصباح. وينطلق رسل لاستدعاء بابنهايم.",
+   "في الحادية عشرة يهاجم السويديون. يعبر فرسان الملك على اليمين الخندق ويدفعون يسار الإمبراطوريين إلى الخلف.",
+   "يصل بابنهايم راكضًا بألفين وثلاثمئة فارس ويرد السويديين. وتقتله قذيفة مدفع.",
+   "يتدفق الدخان والضباب. ينطلق غوستاف لمساعدة مشاته في الوسط فيضل الطريق ويُقتل بين الأعداء. ويركض حصانه بلا راكب على طول الصف.",
+   "يتولى برنارد أمير فايمار القيادة ويخبر الرجال أن الملك مات. فيقتحمون البلدة المحترقة والمدافع عند الطواحين.",
+   "يرحل فالنشتاين ليلًا بلا مدافعه. وفقد الجيشان نحو ثلث رجالهما."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.36
+   ],
+   [
+    16.96,
+    7.26
+   ],
+   [
+    25.01,
+    6.61
+   ],
+   [
+    32.42,
+    9.57
+   ],
+   [
+    42.79,
+    9.2
+   ],
+   [
+    52.79,
+    7.18
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz otuz iki. Kış geliyordur ve Wallenstein ordusunun bir bölümünü uzağa yollamıştır. Gustav Adolf fırsatı görür, ama bir dere ve yoğun sis ona sabahı yitirtir. Ulaklar Pappenheim'ı geri çağırmaya gider.",
+   "Saat on birde İsveçliler saldırır. Sağdaki kral atlıları hendeği geçip imparatorluk solunu geri iter.",
+   "Pappenheim iki bin üç yüz atlıyla dörtnala gelir ve İsveçlileri geri atar. Bir gülle onu öldürür.",
+   "Duman ve sis çöker. Gustav merkezdeki piyadesine yardıma giderken yolunu yitirir ve düşmanın arasında vurulur. Boş atı hat boyunca koşar.",
+   "Weimarlı Bernhard komutayı alır ve askerlere kralın öldüğünü söyler. Yanan kasabaya ve yel değirmenlerindeki toplara hücum ederler.",
+   "Wallenstein geceleyin toplarını bırakıp gider. İki ordu da askerlerinin yaklaşık üçte birini yitirmiştir."
+  ]
+ }
 }

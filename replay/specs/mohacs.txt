@@ -14,6 +14,10 @@ place camp 250 1950 Hungarian camp :: Position approximate.
 place water 1300 2100 Csele stream :: The king drowned here on the way back. Position approximate.
 side a #2f7d4f
 side b #a8322c
+marsh 700,1850 1650,1700 1800,2400 800,2550
+marsh 1500,-600 1950,-450 1850,700 1400,500
+marsh -2250,700 -1550,800 -1650,1500 -2350,1400
+land {"streams":[{"name":"Csele","width":30,"line":[[-900,3300],[-100,2750],[700,2300],[1300,2120],[1950,2000]]}]}
 phase 90 13:00 Waiting on the plain :: King Louis of Hungary is twenty. He has about 25,000 men and has not waited for more. The Ottoman army is still coming down from the ridge and setting up its guns. :: attested=The two Hungarian lines, with foot and guns in the middle and heavy cavalry on both sides. ; disputed=The size of the Ottoman army, 50,000 or 100,000.
 phase 45 Tomori's charge :: In the afternoon Archbishop Tomori leads the armoured horsemen forward. They break the first Ottoman troops, who are making camp. :: attested=Tomori's charge and its first success.
 phase 45 Into the crescent :: Ibrahim Pasha's centre draws back in a curve. King Louis sees a victory and sends in the second line. :: attested=The withdrawal and the advance of the king. ; disputed=Whether the retreat was planned.
@@ -32,7 +36,7 @@ unit o_ak a horse 8000 sipahi -1900,-1500,20,500,150 Akinji raiders :: Light hor
 -1900,-900 | -1800,-200 | -1500,200,50 | !-700,150,90 *0.99 | !-350,500,120 | -200,2000,20
 unit o_sul a horse 6000 sipahi 0,-2100,0,500,90 Suleiman and his guard :: The sultan stood behind the guns. An arrow struck his armour.
 0,-1800 | . | . | . | 0,-1500 | 0,-300
-unit h_c b foot 10000 swiss-pike,pikeman-tercio 0,950,180,900,80 Foot soldiers of the first line :: Mostly hired men, with the guns.
+unit h_c b foot 10000 swiss-pike:.65,handgunner-1450:.35 0,950,180,900,80 Foot soldiers of the first line :: Mostly hired men with pikes and arquebuses.
 . | 0,500 | 0,-250 | !0,-650 *0.8 | !0,-550,180,700,150 *0.3 | *0.12
 unit h_g b gun 60 culverin@#7a5a3a@kettle 0,900,180,850,20 Hungarian guns :: 53 or 85, depending on the source.
 !. | !. | . | . | *0.5 | *0.1

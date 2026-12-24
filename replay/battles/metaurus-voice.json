@@ -33,5 +33,79 @@
   "On the other wing stands the consul Nero, and he cannot climb the hill to reach the Gauls. So he takes some of his men out of the line. He marches them behind the whole Roman army, all the way to the other end, and falls on the side of the Spanish veterans.",
   "They are attacked from the front, from the side, and from behind. The whole line rolls up. Six of the elephants are killed by their own drivers.",
   "Hasdrubal sees that everything is lost. He rides into the Roman ranks, to die. Nero has his head thrown into Hannibal's camp. That is how Hannibal learns that no help is coming."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.7
+   ],
+   [
+    20.3,
+    13.0
+   ],
+   [
+    34.09,
+    10.82
+   ],
+   [
+    45.72,
+    11.45
+   ],
+   [
+    57.97,
+    10.56
+   ],
+   [
+    69.33,
+    12.2
+   ]
+  ],
+  "lines": [
+   "عام مئتين وسبعة قبل الميلاد. عبر صدربعل شقيق حنبعل جبال الألب بجيش جديد. يسمع نفختي بوق بدل واحدة في المعسكر الروماني فيعرف أن قنصلًا ثانيًا قد وصل. يتسلل ليلًا ويفقد أدلاءه ويُحصر عند النهر.",
+   "لا بد لصدربعل من القتال. يضع قدامى الإسبان على اليمين عند النهر، والليغوريين في الوسط خلف عشرة أفيال، والغال على تل شديد الانحدار على اليسار.",
+   "يقود القنصل ليفيوس يسار الرومان إلى الأمام. تقتحم الأفيال الصفوف الرومانية ثم تهيم هائجة بين الجيشين.",
+   "على اليمين الروماني لا يستطيع نيرو الصعود إلى الغال. فيأخذ بعض رجاله ويسير خلف الجيش كله وينقض على طرف الصف الإسباني.",
+   "يُهاجم الإسبان ثم الليغوريون من الأمام والجانب والخلف فيسقطون. ويُقتل ستة أفيال على يد سائقيها.",
+   "يرى صدربعل أن كل شيء ضاع فيندفع نحو كتيبة رومانية ليموت. يلقي نيرو رأسه في معسكر حنبعل. وهكذا يعلم حنبعل أن لا نجدة ستأتي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.5
+   ],
+   [
+    18.1,
+    11.02
+   ],
+   [
+    29.91,
+    7.81
+   ],
+   [
+    38.53,
+    9.78
+   ],
+   [
+    49.11,
+    7.68
+   ],
+   [
+    57.59,
+    11.82
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz yedi. Hannibal'ın kardeşi Hasdrubal yeni bir orduyla Alpler'i aşmıştır. Roma kampında bir yerine iki boru sesi duyar ve ikinci konsülün geldiğini anlar. Geceleyin sıvışır, kılavuzlarını yitirir ve nehre sıkışır.",
+   "Hasdrubal savaşmak zorundadır. İspanyol kıdemlilerini sağda nehrin yanına, Ligurları ortada on filin ardına, Galyalıları solda dik bir tepeye koyar.",
+   "Konsül Livius Roma solunu ileri sürer. Filler Roma hatlarına dalar, sonra iki ordu arasında başıboş koşar.",
+   "Roma sağında Nero Galyalılara tırmanamaz. Askerlerinin bir kısmını alır, bütün ordunun arkasından yürüyüp İspanyol hattının ucuna çullanır.",
+   "Önden, yandan ve arkadan vurulan İspanyollar, ardından Ligurlar düşer. Altı fili kendi sürücüleri öldürür.",
+   "Hasdrubal her şeyin bittiğini görür ve ölmek için bir Roma kohortunun içine at sürer. Nero başını Hannibal'ın kampına attırır. Hannibal yardım gelmeyeceğini böyle öğrenir."
+  ]
+ }
 }

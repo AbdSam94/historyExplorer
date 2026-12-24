@@ -158,9 +158,9 @@
   {
    "start": "05:00",
    "end": "07:30",
-   "play": 20,
+   "play": 22,
    "title": "June 1281: stopped at Hakata",
-   "text": "Kublai Khan sends two fleets against Japan. The first, from Korea, reaches Hakata Bay in June. Samurai fight it on the beaches for days, and it cannot get off the shore. It pulls back to the islands in the west.",
+   "text": "Kublai Khan sends two fleets against Japan. The first, from Korea, reaches Hakata Bay in June. Samurai fight it on the beaches for days, and a stone wall about 20 km long keeps it off the beach. It pulls back to the islands in the west.",
    "sure": [
     [
      "attested",
@@ -208,7 +208,7 @@
    "end": "11:30",
    "play": 55,
    "title": "August: two fleets, one bay",
-   "text": "At last the huge fleet from southern China arrives. Together they have thousands of ships, packed close around the island of Takashima.",
+   "text": "At last the huge fleet from southern China arrives. Together they have thousands of ships, tied together with ropes and planks, around the island of Takashima.",
    "sure": [
     [
      "attested",
@@ -1179,7 +1179,11 @@
     ]
    ],
    "from": "07:30",
-   "until": "14:30"
+   "until": "14:30",
+   "tied": [
+    "09:30",
+    "11:45"
+   ]
   },
   {
    "id": "m_k",
@@ -1307,7 +1311,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "chinese-ancient",
+     "song-foot",
      1.0
     ]
    ],

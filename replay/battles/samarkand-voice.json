@@ -33,5 +33,79 @@
   "The people have lost heart. A large part of the garrison surrenders, and the elders open a gate. The Mongols pull down the walls, and lead the people out, by the hundred.",
   "About two thousand men hold the citadel, for almost a month. One night, half of them cut their way through the Mongol lines, and escape. The others die inside.",
   "About three thousand soldiers are executed, although they had surrendered. Craftsmen are sent to Mongolia. The elephants are let go, and starve on the plain. The shah flees, to an island in the Caspian Sea, and dies there."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.07
+   ],
+   [
+    17.67,
+    8.69
+   ],
+   [
+    27.17,
+    7.72
+   ],
+   [
+    35.69,
+    11.84
+   ],
+   [
+    48.33,
+    11.78
+   ],
+   [
+    60.91,
+    16.16
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وعشرين. يأتي جنكيز خان من بخارى ويأتي ابناه من أترار. وبين رجالهم يسير آلاف الأسرى. تحمل كل جماعة من عشرة راية فيبدو الجيش أكبر بكثير مما هو.",
+   "تفتح الحامية الأبواب وتهاجم وفي مقدمتها عشرين فيلًا حربيًا. ويتراجع المغول لبعض الوقت.",
+   "يطبق المغول من الجانبين. ويُقتل نحو ألف مدافع. وتستدير الأفيال وتدوس رجالها.",
+   "فقد الأهالي شجاعتهم. يستسلم جزء كبير من الحامية ويفتح الشيوخ بابًا. يهدم المغول الأسوار ويخرجون الناس مئة بعد مئة.",
+   "يمسك نحو ألفي رجل بالقلعة قرابة شهر. وفي ليلة يشق نصفهم طريقه عبر خطوط المغول وينجو. ويموت الآخرون في الداخل.",
+   "يُعدم نحو ثلاثة آلاف جندي رغم أنهم استسلموا. ويُرسل الحرفيون إلى منغوليا. وتُطلق الأفيال فتموت جوعًا في السهل. ويفر الشاه إلى جزيرة في بحر قزوين ويموت هناك."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.08
+   ],
+   [
+    15.68,
+    6.04
+   ],
+   [
+    22.52,
+    6.95
+   ],
+   [
+    30.27,
+    11.48
+   ],
+   [
+    42.55,
+    8.65
+   ],
+   [
+    51.99,
+    13.47
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yirmi. Cengiz Han Buhara'dan, oğulları Otrar'dan gelir. Askerlerinin arasında binlerce esir yürür. Her on kişilik grup bir sancak taşır, böylece ordu olduğundan çok daha büyük görünür.",
+   "Garnizon kapıları açıp önde yirmi savaş filiyle saldırır. Moğollar bir süre geri çekilir.",
+   "Moğollar yanlardan kapanır. Yaklaşık bin savunmacı biçilir. Filler döner ve kendi askerlerini çiğner.",
+   "Halkın cesareti kırılmıştır. Garnizonun büyük bölümü teslim olur, ileri gelenler bir kapıyı açar. Moğollar surları yıkar ve halkı yüzer yüzer dışarı çıkarır.",
+   "Yaklaşık iki bin kişi iç kaleyi neredeyse bir ay tutar. Bir gece yarısı Moğol hatlarını yarıp kaçar. Ötekiler içeride ölür.",
+   "Yaklaşık üç bin asker teslim olduğu halde idam edilir. Zanaatkârlar Moğolistan'a yollanır. Filler salıverilir ve ovada açlıktan ölür. Şah Hazar Denizi'nde bir adaya kaçar ve orada ölür."
+  ]
+ }
 }

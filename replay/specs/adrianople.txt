@@ -1,10 +1,10 @@
 # dead 2500 14000
-at 41.8050 26.5200
+at 41.8050 26.5354
 bearing 180
 scale 1.6
 exag 1.8
 cover fields
-where North of Edirne, in European Turkey :: Rolling, open farmland. The Goths had put their wagons in a ring on a hill. :: The battle was about 13 km from the city. The exact hill is not known.
+where North of Edirne, in European Turkey :: Rolling, open farmland. The Goths had put their wagons in a ring on a hill. :: The battle was about 13 km from the city. The exact hill is not known, so this field is a choice.
 city Adrianople 41.677 26.556 Now Edirne. Valens left his treasure here
 city Constantinople 41.008 28.978 The eastern capital
 place camp 0 -900 Gothic wagon ring :: Families and belongings inside, warriors in front.

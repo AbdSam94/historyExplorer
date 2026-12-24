@@ -33,11 +33,11 @@ unit x_h b horse 8000 cataphract -74,-1627,0,900,160 Weiming Linggong's riders :
 !~74,-116,0,600,160 *0.4921 | 74,465,180,600,140 | . | . | . | .
 unit x_w b foot 9000 chinese-crossbow 89,-261,180,1000,60 Western wall :: Crossbowmen behind the battlements.
 . | !*0.9391 | !*0.8578 | . | . *0.7968 | .
-unit x_n b foot 9000 chinese-ancient -408,494,270,1300,60 Northern wall :: This side faced the dike.
+unit x_n b foot 9000 jin-foot -408,494,270,1300,60 Northern wall :: This side faced the dike.
 . | . | !*0.9187 | *0.8375 | *0.7359 | .
 unit x_s b foot 9000 chinese-crossbow 593,494,90,1300,60 Southern wall :: Soldiers and townsmen.
 . | . | !*0.9187 | . | . | .
-unit x_g b foot 5000 chinese-ancient 89,668,180,500,160 Palace guard :: They stayed with the emperor.
+unit x_g b foot 5000 jin-foot 89,668,180,500,160 Palace guard :: They stayed with the emperor.
 . | . | . | . | . | .
 unit x_t b horse;dry 300 camel 89,-116,180,300,60 The tribute :: Camels, falcons and bales of cloth.
 - | - | - | - | - | 148,-1162,180

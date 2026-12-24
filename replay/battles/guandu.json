@@ -2127,7 +2127,54 @@
    "kind": "camp",
    "r": 3550.0,
    "f": 2200.0,
-   "note": "Where Yuan Shao kept his grain."
+   "note": "Where Yuan Shao kept his grain. In truth it was about 16 km away."
+  },
+  {
+   "name": "Ditch inside the camp",
+   "kind": "trench",
+   "from": "08:30",
+   "height": 4,
+   "line": [
+    [
+     -850.0,
+     -650.0
+    ],
+    [
+     -300.0,
+     -640.0
+    ],
+    [
+     300.0,
+     -640.0
+    ],
+    [
+     900.0,
+     -650.0
+    ]
+   ],
+   "r": -850.0,
+   "f": -650.0,
+   "note": "Cao Cao dug it to stop the tunnels."
+  },
+  {
+   "kind": "platforms",
+   "name": "Archers' platforms",
+   "line": [
+    [
+     -240,
+     -70
+    ],
+    [
+     240,
+     -70
+    ]
+   ],
+   "count": 4,
+   "from": "08:30",
+   "until": "14:20",
+   "r": 0,
+   "f": -70,
+   "note": "Yuan Shao had high platforms built, from which archers shot into Cao Cao's camp."
   }
  ],
  "alternatives": [],

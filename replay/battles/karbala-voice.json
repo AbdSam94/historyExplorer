@@ -33,5 +33,79 @@
   "After the noon prayer, they are surrounded. The companions fall, one after another. Then the men of the family go out: Husayn's son, Ali al-Akbar, and his brother, Abbas.",
   "Husayn is left alone. He is wounded many times, and in the afternoon, he is killed. The tents are plundered.",
   "The women and the children are taken away, to Damascus. Every year, on this day, Ashura, Shia Muslims mourn for Husayn. Millions visit his shrine at Karbala."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.92
+   ],
+   [
+    17.52,
+    10.0
+   ],
+   [
+    28.32,
+    9.63
+   ],
+   [
+    38.75,
+    11.78
+   ],
+   [
+    51.33,
+    6.53
+   ],
+   [
+    58.66,
+    12.27
+   ]
+  ],
+  "lines": [
+   "عام ستمئة وثمانين. رفض الحسين، حفيد النبي محمد، مبايعة يزيد خليفة. يُوقَف مع أهله وبضع عشرات من أصحابه في كربلاء على يد نحو أربعة آلاف رجل ويُمنعون من الماء.",
+   "يخاطب الحسين الرجال أمامه. ينضم إليه الحر، الذي كان أول من أوقفه في الطريق، ويموت في صفه.",
+   "تتبع رشقات السهام مبارزات فردية. تُصد الهجمات على الجناحين. تُصرع خيول الحسين فيقاتل فرسانه راجلين.",
+   "يُحاصر الأصحاب ويسقطون واحدًا بعد آخر. ثم يخرج رجال الأسرة، ومنهم علي الأكبر ابن الحسين وأخوه العباس.",
+   "يبقى الحسين وحيدًا مثخنًا بالجراح، ويُقتل بعد الظهر. وتُنهب الخيام.",
+   "تؤخذ النساء والأطفال إلى الكوفة ثم إلى دمشق. يحيي المسلمون الشيعة ذكرى هذا اليوم كل عام في عاشوراء، ويزور الملايين المرقد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.1
+   ],
+   [
+    15.7,
+    6.97
+   ],
+   [
+    23.48,
+    9.6
+   ],
+   [
+    33.87,
+    9.24
+   ],
+   [
+    43.92,
+    6.22
+   ],
+   [
+    50.93,
+    9.47
+   ]
+  ],
+  "lines": [
+   "Yıl altı yüz seksen. Hz. Muhammed'in torunu Hüseyin, Yezîd'i halife olarak tanımamıştır. Ailesi ve birkaç düzine yoldaşıyla Kerbela'da yaklaşık dört bin kişi tarafından durdurulur ve sudan yoksun bırakılır.",
+   "Hüseyin karşısındakilere seslenir. Onu yolda ilk durduran Hür onun yanına geçer ve onun safında ölür.",
+   "Ok yağmurlarını teke tek dövüşler izler. İki kanada yapılan saldırılar püskürtülür. Hüseyin'in atları vurulur, biniciler yaya dövüşür.",
+   "Yoldaşlar kuşatılır ve birer birer düşer. Sonra ailenin erkekleri çıkar; aralarında Hüseyin'in oğlu Ali Ekber ve kardeşi Abbas da vardır.",
+   "Hüseyin yalnız kalır, pek çok yara almıştır ve öğleden sonra öldürülür. Çadırlar yağmalanır.",
+   "Kadınlar ve çocuklar Kûfe'ye, sonra Şam'a götürülür. Şii Müslümanlar bu günün yasını her yıl Aşura'da tutar, milyonlarca kişi türbeyi ziyaret eder."
+  ]
+ }
 }

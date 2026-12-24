@@ -33,5 +33,79 @@
   "Four hundred lancers charge what looks like a small group. Behind it, in a hollow, wait two thousand five hundred men. One of the riders is twenty-three years old. His name is Winston Churchill.",
   "The Khalifa has kept his best men back. Now they hit the end of the marching column. Three thousand Sudanese and Egyptian soldiers stand alone, against fifteen thousand. They beat one attack from the west, turn round, and beat a second one, from the north.",
   "By half past eleven, it is over. Some twelve thousand of the Khalifa's men are dead, and forty-seven on the other side. Many of the wounded are killed on the field, and Churchill is one of those who criticise it. A year later, the Khalifa dies in battle."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.08
+   ],
+   [
+    23.68,
+    19.43
+   ],
+   [
+    43.91,
+    13.86
+   ],
+   [
+    58.57,
+    18.1
+   ],
+   [
+    77.47,
+    20.92
+   ],
+   [
+    99.19,
+    19.24
+   ]
+  ],
+  "lines": [
+   "في الثاني من سبتمبر ألف وثمانمئة وثمانية وتسعين يقف هربرت كتشنر على النيل بخمسة وعشرين ألف جندي بريطاني ومصري وسوداني. لديه رشاشات وزوارق مدفعية. يريد استعادة السودان الذي تحكمه حركة المهدي منذ ألف وثمانمئة وخمسة وثمانين.",
+   "في نحو السادسة يأتي جيش الخليفة عبد الله عبر السهل بالرايات والقطن الأبيض. تصيبه القذائف من نحو ثلاثة كيلومترات. لا يقترب أحد إلى أقل من خمسين مترًا من الخط البريطاني. في ساعتين يسقط نحو أربعة آلاف رجل.",
+   "شمال المعسكر يستدرج فرسان برودوود آلافًا من المهاجمين بعيدًا معهم. ويكاد راكبو الجمال البطيئون يُدركون. يصعد زورقان مدفعيان فينقذانهم.",
+   "يريد كتشنر أن يصل إلى المدينة أولًا. يهجم أربعمئة رماح على ما يبدو مجموعة صغيرة. وخلفها ينتظر ألفان وخمسمئة رجل في منخفض. يخترقهم وينستون تشرشل على حصانه وعمره ثلاث وعشرون سنة.",
+   "أبقى الخليفة أفضل رجاله في الخلف، والآن يضربون نهاية الرتل الزاحف. يقف جنود هكتور ماكدونالد الثلاثة آلاف من السودانيين والمصريين وحدهم أمام خمسة عشر ألفًا. يصدون هجومًا من الغرب ثم يستديرون ويصدون ثانيًا من الشمال.",
+   "في الحادية عشرة والنصف ينتهي الأمر. نحو اثني عشر ألف سوداني قتلى، وسبعة وأربعون رجلًا في الجانب الآخر. يُقتل كثير من الجرحى في الساحة، وتشرشل ممن ينتقدون ذلك. ينجو الخليفة ويموت في معركة بعد عام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.18
+   ],
+   [
+    19.78,
+    16.92
+   ],
+   [
+    37.5,
+    11.19
+   ],
+   [
+    49.49,
+    15.04
+   ],
+   [
+    65.33,
+    17.34
+   ],
+   [
+    83.46,
+    15.06
+   ]
+  ],
+  "lines": [
+   "İki Eylül bin sekiz yüz doksan sekizde Herbert Kitchener yirmi beş bin İngiliz, Mısırlı ve Sudanlı askerle Nil kıyısında duruyor. Makineli tüfekleri ve gambotları var. Bin sekiz yüz seksen beşten beri Mehdi'nin hareketinin yönettiği Sudan'ı geri almak istiyor.",
+   "Altı sularında Halife Abdullah'ın ordusu bayraklarla ve beyaz pamuklular içinde ovadan geliyor. Mermiler ona neredeyse üç kilometreden vuruyor. Kimse İngiliz hattına elli metreden fazla yaklaşamıyor. İki saatte dört bin kadar adam düşüyor.",
+   "Kampın kuzeyinde Broadwood'un atlıları binlerce saldırganı peşlerinden uzağa çekiyor. Yavaş devecilere neredeyse yetişiliyor. İki gambot gelip onları kurtarıyor.",
+   "Kitchener kente ilk varmak istiyor. Dört yüz mızraklı, küçük bir grup gibi görünene hücum ediyor. Arkasında iki bin beş yüz kişi bir çukurda bekliyor. Yirmi üç yaşındaki Winston Churchill aralarından at sürüp geçiyor.",
+   "Halife en iyi adamlarını geride tuttu, şimdi yürüyen kolun sonuna vuruyorlar. Hector MacDonald'ın üç bin Sudanlı ve Mısırlı askeri on beş bin kişiye karşı yalnız duruyor. Batıdan bir saldırıyı püskürtüyor, dönüp kuzeyden ikincisini püskürtüyorlar.",
+   "On bir buçukta her şey bitiyor. On iki bin kadar Sudanlı ölü, öteki tarafta kırk yedi kişi. Alandaki yaralıların birçoğu öldürülüyor, Churchill bunu eleştirenlerden biri. Halife kaçıyor ve bir yıl sonra savaşta ölüyor."
+  ]
+ }
 }

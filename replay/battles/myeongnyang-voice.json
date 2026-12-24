@@ -28,5 +28,69 @@
   "At last, one ship comes up, then another, and then the rest. The body of a Japanese commander is pulled from the water.",
   "Then the tide turns. It pushes the crowded Japanese ships into one another, and the Koreans row in, with cannon, and with rams.",
   "About thirty-one Japanese ships are smashed, and the fleet turns back. Not one Korean ship is lost. Nobody had expected this."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.35
+   ],
+   [
+    20.95,
+    9.64
+   ],
+   [
+    31.39,
+    11.87
+   ],
+   [
+    44.06,
+    10.56
+   ],
+   [
+    55.42,
+    8.92
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وسبعة وتسعين. دُمر الأسطول الكوري بينما كان يي سون سين في السجن. عاد أميرالًا ولم يبقَ له إلا ثلاث عشرة سفينة. يسد الطرف الشمالي للمضيق، ويصعد نحو مئة وثلاثين سفينة حربية من الجنوب.",
+   "يجري التيار ضد يي، ويتأخر قباطنته خوفًا. ولوقت طويل تمسك سفينة قيادته بالمضيق وحدها تقريبًا.",
+   "تتقدم سفينة آن وي أولًا ثم سفينة كيم أونغهام ثم البقية. وتُنتشل جثة القائد الياباني كوروشيما ميتشيفوسا من الماء.",
+   "يغير التيار اتجاهه ويدفع السفن اليابانية المزدحمة بعضها على بعض. ويجدف الكوريون نحوها بالمدافع والكباش.",
+   "تُحطم نحو إحدى وثلاثين سفينة ويعود الأسطول الياباني أدراجه. ولا تضيع سفينة كورية واحدة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.46
+   ],
+   [
+    16.06,
+    7.93
+   ],
+   [
+    24.79,
+    8.53
+   ],
+   [
+    34.12,
+    7.99
+   ],
+   [
+    42.91,
+    6.54
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz doksan yedi. Yi Sun-sin hapisteyken Kore donanması yok edilmiştir. Yeniden amiraldir ve on üç gemisi kalmıştır. Boğazın kuzey ucunu kapatır. Güneyden yaklaşık yüz otuz savaş gemisi gelir.",
+   "Akıntı Yi'ye karşıdır. Kaptanları korkudan geride durur. Amiral gemisi uzun süre boğazı neredeyse tek başına tutar.",
+   "Önce An Wi'nin, sonra Kim Ŭngham'ın gemisi, ardından kalanlar gelir. Japon komutanı Kuruşima Michifusa'nın cesedi sudan çıkarılır.",
+   "Akıntı yön değiştirir ve sıkışık Japon gemilerini birbirine iter. Koreliler top ve mahmuzla üzerlerine kürek çeker.",
+   "Yaklaşık otuz bir gemi parçalanır ve Japon donanması geri döner. Tek bir Kore gemisi yitirilmez."
+  ]
+ }
 }

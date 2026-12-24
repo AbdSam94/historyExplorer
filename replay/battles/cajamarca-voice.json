@@ -28,5 +28,69 @@
   "Then a friar walks up to him. He demands that Atahualpa accept the Christian faith, and the king of Spain. Atahualpa refuses.",
   "A signal. Cannon and guns fire into the crowd. Horsemen charge out of the halls, with bells on their horses. The people cannot get out, and are crushed. A wall falls down under their weight.",
   "Pizarro himself pulls Atahualpa from his litter. About two thousand people are dead, nearly all of them Inca. The army outside scatters, without a fight. For his freedom, Atahualpa offers to fill a room with gold. And he does it. From every corner of the empire, the gold is brought. The Spanish take it. And the next year, they kill him."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.81
+   ],
+   [
+    22.41,
+    14.67
+   ],
+   [
+    37.87,
+    11.51
+   ],
+   [
+    50.18,
+    13.5
+   ],
+   [
+    64.49,
+    16.29
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة واثنين وثلاثين. فرانسيسكو بيثارو معه مئة وثمانية وستون رجلًا في عمق إمبراطورية الإنكا. دعا حاكمها أتاوالبا إلى ساحة البلدة الخالية. ويختبئ الفرسان والمشاة وأربعة مدافع صغيرة في القاعات حولها.",
+   "في آخر النهار يُحمل أتاوالبا على محفة مع عدة آلاف من المرافقين. يبقى عشرات الآلاف من جنوده في معسكرهم خارجًا. وقد جاء قومه بلا سلاح تقريبًا.",
+   "لا يُرى أي إسباني. ثم يتقدم راهب اسمه بالبيردي ويطلب من أتاوالبا قبول المسيحية وملك إسبانيا. فيرفض أتاوالبا.",
+   "عند إشارة تطلق المدافع والبنادق ويهجم الفرسان والأجراس على خيولهم. لا يستطيع الحشد الخروج فيُسحق الناس. وينهار جدار تحت دفعهم.",
+   "يسحب بيثارو نفسه أتاوالبا من محفته ويُجرح في يده وهو يحميه. يتفرق الجيش في الخارج. يملأ أتاوالبا غرفة بالذهب مقابل حريته، لكن الإسبان يقتلونه في العام التالي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.06
+   ],
+   [
+    17.66,
+    11.66
+   ],
+   [
+    30.12,
+    10.78
+   ],
+   [
+    41.7,
+    10.41
+   ],
+   [
+    52.91,
+    15.28
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz otuz iki. Francisco Pizarro yüz altmış sekiz askerle İnka İmparatorluğu'nun içlerindedir. Hükümdar Atahualpa'yı boş kent meydanına çağırmıştır. Atlılar, yayalar ve dört küçük top çevredeki salonlarda gizlidir.",
+   "Günün sonunda Atahualpa birkaç bin kişilik maiyetle tahtırevanda getirilir. On binlerce askeri dışarıdaki kampta kalır. Adamları neredeyse silahsız gelmiştir.",
+   "Ortada tek İspanyol görünmez. Sonra rahip Valverde yaklaşıp Atahualpa'dan Hristiyanlığı ve İspanya kralını kabul etmesini ister. Atahualpa reddeder.",
+   "Bir işaretle toplar ve tüfekler ateşlenir, atlılar atlarında çanlarla fırlar. Kalabalık çıkamaz, insanlar ezilir. İtişmeyle bir duvar yıkılır.",
+   "Pizarro Atahualpa'yı tahtırevandan kendisi indirir ve onu korurken elinden yaralanır. Dışarıdaki ordu dağılır. Atahualpa özgürlüğü için bir odayı altınla doldurur, ama İspanyollar ertesi yıl onu öldürür."
+  ]
+ }
 }

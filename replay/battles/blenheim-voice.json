@@ -33,5 +33,79 @@
   "At about five, some eighty squadrons go forward together. Behind the tired French cavalry, there are only nine young battalions. They are cut down in their ranks.",
   "The French marshal, Tallard, is captured. Many of his riders drown in the Danube. On the other wing, Eugene breaks through, at the third attempt.",
   "Blenheim is surrounded, and about ten thousand men surrender there, who have hardly fired a shot. Marlborough writes a note to his wife, on the back of a tavern bill."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.57
+   ],
+   [
+    19.17,
+    15.63
+   ],
+   [
+    35.6,
+    13.22
+   ],
+   [
+    49.62,
+    12.33
+   ],
+   [
+    62.75,
+    10.28
+   ],
+   [
+    73.83,
+    12.43
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وأربعة. يظن الفرنسيون أن دوق مارلبورو على وشك الانسحاب. ثم يرتفع الضباب فإذا بجيشه أمامهم. ينتظر ساعات بينما يقود الأمير أوجين الجناح الأيمن عبر التلال.",
+   "في الواحدة يهاجم المشاة البريطانيون بلينهايم فيُردّون بخسائر رهيبة. لكن القائد الفرنسي هناك يصاب بالذعر ويحشر سبع وعشرين كتيبة في القرية حيث لا يستطيع معظمها القتال.",
+   "في الوسط يعبر رجال مارلبورو المستنقع مشاة وفرسانًا مختلطين. يكاد اللواء الأيرلندي يكسرهم في أوبرغلاوهايم، فيرسل أوجين فرسانه للمساعدة.",
+   "في نحو الخامسة يتقدم نحو ثمانين سربًا معًا. ليس خلف فرسان تالار المتعبين إلا تسع كتائب من الشبان، فيُحصدون في صفوفهم.",
+   "يؤسر تالار ويغرق كثير من فرسانه في النهر. وعلى الجناح الآخر يأخذ أوجين لوتسنغن في المحاولة الثالثة.",
+   "تُحاصر بلينهايم ويستسلم عشرة آلاف رجل لم يكادوا يطلقون رصاصة. ويكتب مارلبورو رسالة إلى زوجته على ظهر فاتورة حانة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.93
+   ],
+   [
+    15.53,
+    12.77
+   ],
+   [
+    29.1,
+    12.21
+   ],
+   [
+    42.11,
+    11.6
+   ],
+   [
+    54.51,
+    7.39
+   ],
+   [
+    62.69,
+    9.03
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz dört. Fransızlar Marlborough Dükü'nün çekilmek üzere olduğunu sanır. Sonra sis kalkar ve ordusu karşılarında durur. Prens Eugen sağ kanadı tepelerden dolandırırken o saatlerce bekler.",
+   "Saat birde İngiliz piyadesi Blenheim'a saldırır. Korkunç kayıpla geri atılır. Ama oradaki Fransız komutan paniğe kapılıp yirmi yedi taburu, çoğunun dövüşemeyeceği köye doldurur.",
+   "Ortada Marlborough'nun askerleri, yaya ve atlı karışık, bataklığı geçer. İrlanda Tugayı Oberglauheim'da onları neredeyse bozar. Eugen yardım için kendi süvarisini yollar.",
+   "Saat beş sularında yaklaşık seksen süvari bölüğü birlikte ilerler. Tallard'ın yorgun süvarisinin ardında yalnız dokuz genç tabur vardır. Saflarında biçilirler.",
+   "Tallard esir düşer. Birçok atlısı nehirde boğulur. Öteki kanatta Eugen üçüncü denemede Lutzingen'i alır.",
+   "Blenheim kuşatılır, neredeyse hiç ateş etmemiş on bin asker teslim olur. Marlborough bir meyhane hesabının arkasına karısına not yazar."
+  ]
+ }
 }

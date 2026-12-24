@@ -33,5 +33,79 @@
   "A few hundred men have shut themselves in the citadel, the Ark, and fight on, day and night. The Mongols drive townspeople in front of them, and throw stones, and pots of fire.",
   "The houses are of wood, and the fire spreads. In a few days, most of Bukhara is ash. The great brick minaret still stands.",
   "On the twelfth day, the Ark falls. Every defender is killed. The people are led out of the ruins. And the young men must march to the next siege: Samarkand."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.68
+   ],
+   [
+    18.28,
+    13.02
+   ],
+   [
+    32.1,
+    12.06
+   ],
+   [
+    44.95,
+    11.82
+   ],
+   [
+    57.58,
+    10.6
+   ],
+   [
+    68.98,
+    14.47
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وعشرين. يتوقع الشاه العدو من الشرق. لكن جنكيز خان عبر قزل قوم، وهي صحراء لم يكن يُظن أن جيشًا يعبرها هكذا. وفجأة يقف أمام بخارى بعيدًا خلف خطوط الشاه.",
+   "بعد يومين أو ثلاثة يخرج معظم الحامية من المدينة ويتجه إلى نهر جيحون. يدعهم المغول يمرون ثم يتبعونهم ويدمرونهم على الضفة.",
+   "يسلم شيوخ المدينة. يركب جنكيز خان إلى الجامع الكبير. ويقول للأغنياء إنه عقاب الله على ذنوبهم، ويسأل أين ذهبهم.",
+   "تحصن بضع مئات من الرجال في القلعة ويقاتلون ليلًا ونهارًا. يسوق المغول الأهالي أمامهم ويرمون الحجارة وقدور النار.",
+   "البيوت من خشب والنار تنتشر. وفي أيام قليلة يصبح معظم بخارى رمادًا. وتبقى المئذنة الآجرية والقصر.",
+   "ينكسر سور القلعة بعد عشرة أيام، وتسقط في اليوم الثاني عشر. يُقتل كل مدافع. ويُخرج الناس من الأنقاض، وعلى الشبان السير إلى الحصار التالي: سمرقند."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.44
+   ],
+   [
+    15.04,
+    9.55
+   ],
+   [
+    25.39,
+    12.0
+   ],
+   [
+    38.18,
+    8.52
+   ],
+   [
+    47.5,
+    7.21
+   ],
+   [
+    55.51,
+    13.82
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yirmi. Şah düşmanı doğudan bekler. Ama Cengiz Han, hiçbir ordunun böyle geçemeyeceği sanılan Kızılkum çölünü aşmıştır. Birden şahın hatlarının çok gerisinde, Buhara'nın önündedir.",
+   "İki üç gün sonra garnizonun çoğu kentten çıkıp Ceyhun nehrine at sürer. Moğollar geçmelerine izin verir, izler ve onları kıyıda yok eder.",
+   "Kentin ileri gelenleri teslim olur. Cengiz Han büyük camiye at sürer. Zenginlere günahları için Tanrı'nın cezası olduğunu söyler ve altınlarının nerede olduğunu sorar.",
+   "Birkaç yüz kişi iç kaleye kapanmıştır ve gece gündüz dövüşür. Moğollar halkı önlerine sürer, taş ve ateş çömlekleri atar.",
+   "Evler ahşaptır ve ateş yayılır. Birkaç günde Buhara'nın çoğu küldür. Tuğla minare ve saray ayakta kalır.",
+   "Ark'ın suru on gün sonra yıkılır, kale on ikinci gün düşer. Bütün savunmacılar öldürülür. Halk yıkıntılardan çıkarılır, genç erkekler bir sonraki kuşatmaya yürümek zorundadır: Semerkant."
+  ]
+ }
 }

@@ -20,6 +20,8 @@ place bridge;style=wood;pontoon=1;from=2.5 987 1182 Upper bridge of boats :: It 
 place bridge;style=wood;pontoon=1;from=2.5 -1631 -1306 Lower bridge of boats :: It closed the river below the city. Position approximate.
 ruin Palace of the caliphs :: 6=0 7=.6
 ruin Karkh :: 6=0 7=.4
+put {"kind":"heaps","line":[[-640,-2250],[200,-2250]],"from":"09:30","r":-640,"f":-2250,"note":"Bricks for the mounds on which the Mongol machines stood."}
+land {"flood":[{"from":"07:00","line":[[900,2750],[1500,2500],[2400,2550],[3300,2900],[3500,3700],[2600,4200],[1500,4050],[900,3500]]}]}
 phase 120 06:00 January 1258: the broken dykes :: Hulegu, grandson of Genghis Khan, orders Caliph al-Musta'sim to submit. He refuses. His army rides out on the west bank. In the night the Mongols break the canal dykes behind it, and thousands drown. :: attested=The sortie and the flooding of the caliph's army. ; approximate=The place.
 phase 120 The ring :: By 22 January the city is closed in. In a day and a night the Mongols dig a ditch and build a wall of wood all the way round. Bridges of boats close the river above and below. :: attested=The ditch, the palisade and the bridges of boats.
 phase 120 Stones against bricks :: From 30 January machines worked by Chinese engineers break the eastern wall. There are few stones here, so stones are brought from far away and palm trunks are cut up. The Ajami Tower falls. :: attested=The bombardment and the breach at the Ajami Tower. ; approximate=The palm trunks, from a Persian writer.
@@ -28,7 +30,7 @@ phase 60 10 February: the caliph comes out :: Al-Musta'sim surrenders with his s
 phase 120 The sack :: For a week from 13 February the city is robbed and burned. On 20 February the caliph is killed. The caliphate of Baghdad ends after 508 years. :: attested=The sack and the caliph's death. ; disputed=The number of dead: from 90,000 to 2,000,000 in different sources.
 unit m_h a horse 45000 mongol 741,-4340,0,1800,260 Hulegu :: The main army, from the east.
 371,-3410 | 148,-2790,0,1700,200 | !148,-2356 *0.9865 | !148,-1612,0,1500,160 *0.9798 | . | 222,-682,0,1300,260
-unit m_g a foot 15000 chinese-ancient 0,-4030,0,900,200 Engineers and foot :: A thousand teams of Chinese experts, led by Guo Kan and others.
+unit m_g a foot 15000 jin-foot 0,-4030,0,900,200 Engineers and foot :: A thousand teams of Chinese experts, led by Guo Kan and others.
 -148,-3100 | -222,-2418,0,800,140 | !*0.973 | !-297,-1674 *0.9596 | . | -371,-930
 unit m_t a gun 40 trebuchet -74,-3410,0,900,50 Stone throwers :: The number is a guess.
 -148,-2852 | -222,-2201 | !. | . | . | .

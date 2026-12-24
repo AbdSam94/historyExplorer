@@ -33,5 +33,79 @@
   "But then, the Tatars in the Ottoman army leave Bayezid. Many horsemen from Anatolia go too, because their old princes ride with Timur.",
   "Bayezid's sons save what they can, and ride away. The sultan stays, on a hill, with his Janissaries, until dark.",
   "He tries to break out, and is caught. Months later, he dies, a prisoner. For eleven years, his sons will fight each other. And Constantinople, which he had almost taken, gets another fifty."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.67
+   ],
+   [
+    18.27,
+    10.37
+   ],
+   [
+    29.43,
+    8.82
+   ],
+   [
+    39.05,
+    11.51
+   ],
+   [
+    51.36,
+    9.44
+   ],
+   [
+    61.6,
+    11.99
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة واثنين. التف تيمور، الفاتح القادم من سمرقند، حول السلطان بايزيد وأخذ مكان معسكره وحوّل مجرى الجدول. يصل العثمانيون متعبين عطشى بعد مسير في حر الصيف.",
+   "يهاجم بايزيد فورًا. يوقف رماة تيمور الراكبون الهجوم. وقد جلب معه اثنان وثلاثون فيلًا من الهند.",
+   "على أحد الجناحين يشق فرسان ستيفان لازاريفيتش الصرب صفوف تيمور مرة بعد مرة، فيدهشون رجاله.",
+   "يتخلى التتار في الجيش العثماني عن بايزيد. ثم يرحل كثير من فرسان الأناضول أيضًا لأن أمراءهم القدامى يركبون مع تيمور.",
+   "ينقذ أبناء بايزيد والصرب ما يستطيعون ويرحلون. ويبقى السلطان على تل مع إنكشاريته حتى الظلام.",
+   "يحاول بايزيد الخروج فيؤسر، ويموت في الأسر بعد أشهر. يتقاتل أبناؤه أحد عشر عامًا، وتكسب القسطنطينية خمسين عامًا أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.87
+   ],
+   [
+    16.47,
+    6.85
+   ],
+   [
+    24.12,
+    8.11
+   ],
+   [
+    33.03,
+    8.78
+   ],
+   [
+    42.61,
+    7.81
+   ],
+   [
+    51.22,
+    11.44
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz iki. Semerkantlı fatih Timur, Sultan Bayezid'in çevresinden dolanıp konak yerini almıştır. Dereyi de başka yana çevirmiştir. Osmanlılar yaz sıcağında yürüyüşten sonra yorgun ve susuz gelir.",
+   "Bayezid hemen saldırır. Timur'un atlı okçuları hücumu durdurur. Hindistan'dan otuz iki fil getirmiştir.",
+   "Bir kanatta Stefan Lazarević'in Sırp şövalyeleri Timur'un saflarını tekrar tekrar yarar. Timur'un askerleri onlara şaşar.",
+   "Osmanlı ordusundaki Tatarlar Bayezid'i bırakır. Sonra birçok Anadolu atlısı da gider, çünkü eski beyleri Timur'un yanındadır.",
+   "Bayezid'in oğulları ve Sırplar kurtarabildiklerini alıp gider. Sultan karanlığa dek yeniçerileriyle bir tepede kalır.",
+   "Bayezid yararak çıkmaya çalışır ve yakalanır. Aylar sonra esarette ölür. Oğulları on bir yıl birbiriyle savaşır, Konstantinopolis bir elli yıl daha kazanır."
+  ]
+ }
 }

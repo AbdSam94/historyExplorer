@@ -33,5 +33,79 @@
   "A British attack puts a few guns out of action, for some hours. In the night, Cornwallis tries to escape over the river. A storm scatters his boats.",
   "More than a hundred guns are firing now. A drummer boy climbs on the wall. Beside him, an officer waves a white handkerchief.",
   "Some eight thousand men march out, and lay down their arms. Cornwallis says that he is ill, and sends his deputy. The war is not over yet. But Britain has lost it."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.68
+   ],
+   [
+    19.28,
+    12.74
+   ],
+   [
+    32.82,
+    15.68
+   ],
+   [
+    49.29,
+    10.27
+   ],
+   [
+    60.36,
+    8.03
+   ],
+   [
+    69.19,
+    12.31
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وواحد وثمانين. انتقل اللورد كورنواليس إلى الساحل وينتظر السفن. يصل الأسطول الفرنسي أولًا. وسار واشنطن وروشامبو سبعمئة كيلومتر من نيويورك وأغلقا الجانب البري.",
+   "يحفر المحاصرون خندقًا طويلًا في ليلة واحدة. وبعد ثلاثة أيام تفتح المدافع النار. ويُقال إن واشنطن أطلق أول طلقة أمريكية بنفسه.",
+   "يعيق حصنان صغيران الخندق الثاني. بعد الظلام يقتحم أربعمئة فرنسي أحدهما، ويقتحم أربعمئة أمريكي بقيادة ألكسندر هاملتون الآخر ببنادق فارغة وحراب.",
+   "يعطل هجوم بريطاني بضعة مدافع لساعات. وفي الليل يحاول كورنواليس الفرار عبر النهر فتبعثر عاصفة قواربه.",
+   "يطلق الآن أكثر من مئة مدفع. يصعد طبال على السور ومعه ضابط يلوح بمنديل أبيض.",
+   "يخرج نحو ثمانية آلاف رجل ويلقون السلاح. يقول كورنواليس إنه مريض ويرسل نائبه. لم تنتهِ الحرب، لكن بريطانيا خسرتها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.21
+   ],
+   [
+    15.81,
+    9.7
+   ],
+   [
+    26.31,
+    12.04
+   ],
+   [
+    39.15,
+    9.48
+   ],
+   [
+    49.43,
+    6.42
+   ],
+   [
+    56.65,
+    10.12
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz seksen bir. Lord Cornwallis kıyıya çekilmiş, gemi beklemektedir. Önce Fransız donanması gelir. Washington ve Rochambeau New York'tan yedi yüz kilometre yürümüş ve kara yanını kapatmıştır.",
+   "Kuşatanlar tek gecede uzun bir siper kazar. Üç gün sonra toplar ateş açar. İlk Amerikan atışını Washington'ın kendisinin yaptığı söylenir.",
+   "İki küçük kale ikinci siperi engeller. Karanlık çökünce birini dört yüz Fransız, ötekini Alexander Hamilton'ın komutasında dört yüz Amerikalı, boş tüfek ve süngüyle alır.",
+   "Bir İngiliz saldırısı birkaç topu birkaç saat susturur. Geceleyin Cornwallis nehirden kaçmaya çalışır, bir fırtına teknelerini dağıtır.",
+   "Artık yüzden fazla top ateş etmektedir. Bir davulcu, beyaz mendil sallayan bir subayla sura çıkar.",
+   "Yaklaşık sekiz bin asker çıkıp silah bırakır. Cornwallis hasta olduğunu söyleyip yardımcısını yollar. Savaş bitmemiştir, ama İngiltere yitirmiştir."
+  ]
+ }
 }

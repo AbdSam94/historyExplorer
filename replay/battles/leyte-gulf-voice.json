@@ -33,5 +33,79 @@
   "Admiral Halsey takes the bait, and races north, with all of his fast ships. One strait is left open, and nobody is told clearly. Kurita has turned again. In the dark, he comes through.",
   "At dawn, his battleships find six small carriers, with a few destroyers. The destroyers attack the giants. Three of them sink. After two and a half hours, Kurita breaks off, though the way to Leyte is open. Nobody is quite sure why.",
   "In the north, all four of Ozawa's carriers sink. On the same day, pilots crash their aircraft into American ships, on purpose. They are called kamikaze, the divine wind. The Japanese navy will never fight a great battle again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    24.26
+   ],
+   [
+    25.86,
+    15.32
+   ],
+   [
+    41.98,
+    16.34
+   ],
+   [
+    59.12,
+    15.11
+   ],
+   [
+    75.03,
+    17.14
+   ],
+   [
+    92.97,
+    16.25
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وأربعة وأربعين. نزلت قوات أمريكية في ليتي. ترسل اليابان آخر أساطيلها الكبرى في ثلاثة أقسام. في الشمال لدى الأميرال أوزاوا أربع حاملات طائرات بلا طائرات تقريبًا، والمقصود أن يُعثر عليه. وفي الغرب تُغرق غواصتان طرادين من طرادات كوريتا.",
+   "تهاجم الطائرات سفن كوريتا طوال اليوم في بحر سيبويان. وتغرق موساشي، إحدى أكبر بارجتين بُنيتا، بعد نحو تسعة عشر طوربيدًا. يستدير كوريتا فيظن هالسي أنه هُزم.",
+   "في الجنوب تدخل قوة يابانية أخرى مضيق سوريغاو الضيق. تنتظر في نهايته بوارج أمريكية، بعضها انتُشل من وحل بيرل هاربر. ولا يكاد يخرج شيء. إنه آخر قتال بوارج ضد بوارج.",
+   "يبتلع الأميرال هالسي الطعم ويندفع شمالًا بكل سفنه السريعة. يُترك مضيق سان برناردينو مفتوحًا ولا يُبلغ أحد بوضوح. وقد استدار كوريتا ثانية وعبر في الظلام.",
+   "عند الفجر تجد بوارج كوريتا ست حاملات مرافقة صغيرة مع بضع مدمرات. تهاجم المدمرات العمالقة وتغرق ثلاث منها. وبعد ساعتين ونصف يوقف كوريتا القتال رغم أن الطريق إلى ليتي مفتوح.",
+   "في الشمال تغرق حاملات أوزاوا الأربع كلها. وفي اليوم نفسه يحطم طيارون طائراتهم على السفن الأمريكية عمدًا: الكاميكازي. ولن تخوض البحرية اليابانية معركة كبرى مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.52
+   ],
+   [
+    21.12,
+    15.13
+   ],
+   [
+    37.05,
+    15.22
+   ],
+   [
+    53.07,
+    12.06
+   ],
+   [
+    65.93,
+    14.03
+   ],
+   [
+    80.76,
+    12.63
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk dört. Amerikan birlikleri Leyte'ye çıkmıştır. Japonya son büyük donanmasını üç parça halinde yollar. Kuzeyde Amiral Ozawa'nın neredeyse uçaksız dört uçak gemisi vardır; bulunması istenir. Batıda iki denizaltı Kurita'nın iki kruvazörünü batırır.",
+   "Uçaklar bütün gün Sibuyan Denizi'nde Kurita'nın gemilerine saldırır. Bugüne dek yapılmış en büyük iki zırhlıdan biri olan Musashi, yaklaşık on dokuz torpidodan sonra batar. Kurita geri döner, Halsey onu yenilmiş sanır.",
+   "Güneyde başka bir Japon kuvveti dar Surigao Boğazı'na girer. Ucunda, kimi Pearl Harbor'ın çamurundan çıkarılmış Amerikan zırhlıları bekler. Neredeyse hiçbir şey geri çıkmaz. Zırhlıların zırhlılara karşı son dövüşüdür.",
+   "Amiral Halsey yemi yutup bütün hızlı gemileriyle kuzeye koşar. San Bernardino Boğazı açık bırakılır ve kimseye açıkça söylenmez. Kurita yeniden dönmüştür ve karanlıkta geçer.",
+   "Şafakta Kurita'nın zırhlıları, birkaç muhriple altı küçük refakat uçak gemisi bulur. Muhripler devlere saldırır. Üçü batar. Leyte yolu açık olduğu halde iki buçuk saat sonra Kurita dövüşü bırakır.",
+   "Kuzeyde Ozawa'nın dört uçak gemisi de batar. Aynı gün pilotlar uçaklarını bilerek Amerikan gemilerine çarpar: kamikaze. Japon donanması bir daha büyük bir savaş vermez."
+  ]
+ }
 }

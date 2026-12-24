@@ -35,3 +35,4 @@ unit s_e b ship 288 junk 962,-185,180,700,260 Eastern end :: The men drank sea w
 . | . *0.9899 | . | . | !*0.3957 | !*0.0533
 unit s_z b ship 12 junk 412,222,180,160,90 Zhang Shijie :: He wanted to save the emperor, but the minister trusted nobody.
 . | . | . | . | !550,-1631,180 @0.4-1 *0.9496 | 756,-3929,180
+doubt disputed The Yuan fleet :: One count gives 50 warships or more. The replay draws 300 ships for about 20,000 men.

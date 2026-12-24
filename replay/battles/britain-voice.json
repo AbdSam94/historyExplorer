@@ -33,5 +33,79 @@
   "In September, Hitler wants to break the city instead. Hundreds of bombers set the docks of London on fire. For the city, it is terrible. But the airfields get time to breathe.",
   "The fifteenth of September. Two great raids come, on one Sunday. In the bunker, Churchill asks what reserves there are. There are none, says the commander. By evening, some fifty-eight German aircraft have not come back.",
   "Two days later, Hitler puts off the invasion. The bombing goes on, by night, until May. But for the first time, Hitler's plans have failed. Never, says Churchill, was so much owed by so many to so few."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.59
+   ],
+   [
+    17.19,
+    15.95
+   ],
+   [
+    33.94,
+    19.65
+   ],
+   [
+    54.38,
+    11.85
+   ],
+   [
+    67.03,
+    19.3
+   ],
+   [
+    87.13,
+    9.6
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وأربعين. سقطت فرنسا. تقف بريطانيا وإمبراطوريتها وحدهما أمام هتلر. تهاجم طائرات ألمانية السفن في القناة لاستدراج المقاتلات البريطانية.",
+   "يريد غورينغ تدمير سلاح الجو الملكي في أيام قليلة. لكن سلسلة من أبراج الرادار وآلاف المراقبين على الأرض ترى كل غارة قادمة. وتنتظر مقاتلات هيو داودينغ اللحظة المناسبة.",
+   "لأسبوعين تضرب القاذفات المطارات حول لندن. يطير طيارون شبان أربع أو خمس مرات في اليوم. ويُقتل منهم أكثر مما تستطيع المدارس تعويضه. واحد من كل خمسة جاء من الخارج، منهم بولنديون وتشيك ونيوزيلنديون وكنديون.",
+   "الآن يريد هتلر كسر المدينة بدلًا من ذلك. تشعل مئات القاذفات الأرصفة. الأمر مروع على لندن، لكن المطارات تلتقط أنفاسها.",
+   "تأتي غارتان كبيرتان في يوم أحد واحد. تلقاهما الأسراب فوق كنت، وينتظر تشكيل كبير من دكسفورد فوق المدينة. في الملجأ يسأل تشرشل عن الاحتياط. يقول بارك: لا يوجد. ولا تعود نحو ثماني وخمسين طائرة ألمانية.",
+   "بعد يومين يؤجل هتلر الغزو. ويستمر القصف ليلًا حتى مايو. إنها المرة الأولى التي تفشل فيها خطط هتلر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.39
+   ],
+   [
+    13.99,
+    12.8
+   ],
+   [
+    27.58,
+    18.91
+   ],
+   [
+    47.3,
+    10.86
+   ],
+   [
+    58.96,
+    17.1
+   ],
+   [
+    76.86,
+    8.74
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk. Fransa düşmüştür. İngiltere ve imparatorluğu Hitler'e karşı tek başınadır. Alman uçakları İngiliz avcılarını çekmek için Manş'taki gemilere saldırır.",
+   "Göring, Kraliyet Hava Kuvvetleri'ni birkaç günde yok etmek ister. Ama bir radar kuleleri zinciri ve yerdeki binlerce gözcü her akını önceden görür. Hugh Dowding'in avcıları doğru anı bekler.",
+   "Bombardıman uçakları iki hafta Londra çevresindeki hava alanlarını vurur. Genç pilotlar günde dört beş kez uçar. Okulların yetiştirebildiğinden çoğu ölür. Beşte biri yurt dışından gelmiştir; aralarında Polonyalılar, Çekler, Yeni Zelandalılar ve Kanadalılar vardır.",
+   "Hitler artık bunun yerine kenti kırmak ister. Yüzlerce bombardıman uçağı rıhtımları ateşe verir. Londra için korkunçtur, ama hava alanları soluk alır.",
+   "Bir pazar günü iki büyük akın gelir. Filolar onları Kent üstünde karşılar, Duxford'dan büyük bir oluşum kentin üstünde bekler. Sığınakta Churchill ne kadar yedek olduğunu sorar. Hiç yok der Park. Elli sekiz kadar Alman uçağı geri dönmez.",
+   "İki gün sonra Hitler istilayı erteler. Bombardıman geceleri mayısa dek sürer. Hitler'in planları ilk kez başarısız olmuştur."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "But Ahmad Shah has kept thousands of armoured riders back. In the early afternoon, he sends them in, with small guns, on the backs of camels. Weak horses, and hungry men, cannot stand it.",
   "A young prince, the heir of the Marathas, is killed by a bullet. Bhau gets off his elephant, and his men think that he is dead. Two of his generals ride away.",
   "Tens of thousands die on the field, and thousands of prisoners the next day. The Afghans go home. The gap that they leave behind will soon be filled, by the British."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.81
+   ],
+   [
+    22.41,
+    11.41
+   ],
+   [
+    34.62,
+    9.88
+   ],
+   [
+    45.3,
+    13.23
+   ],
+   [
+    59.32,
+    11.03
+   ],
+   [
+    71.15,
+    12.85
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وواحد وستين. قطع المراثا الهند من أقصاها إلى أقصاها. قطع أحمد شاه إمداداتهم وهم يموتون جوعًا. عند الفجر يخرجون والحلوى في أفواههم والزعفران على وجوههم ليحرزوا النصر أو يموتوا.",
+   "على يسار المراثا يزحف ثمانية آلاف من المشاة المدربين على الطريقة الفرنسية نحو الروهيلا ويحصدونهم صفًا بعد صف.",
+   "يهاجم سداشيفراو بهاو الوزير الأفغاني شاه ولي بنفسه. ينثني القلب الأفغاني ويبدأ الرجال بالفرار.",
+   "أبقى أحمد شاه آلاف الفرسان المدرعين في الخلف. في أوائل العصر يدفع بهم مع مدافع صغيرة على الجمال. ولا تستطيع خيول ضعيفة ورجال جياع الصمود.",
+   "تقتل رصاصة فيشواسراو، الابن الشاب للبيشوا. ينزل بهاو عن فيله فيظن رجاله أنه مات. ويرحل رجال هولكار وسنديا.",
+   "يموت عشرات الآلاف في الساحة وآلاف الأسرى في اليوم التالي. ويعود الأفغان إلى بلادهم. وسرعان ما يملأ البريطانيون الفراغ الذي تُرك."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.37
+   ],
+   [
+    16.97,
+    7.87
+   ],
+   [
+    25.64,
+    7.47
+   ],
+   [
+    33.91,
+    11.11
+   ],
+   [
+    45.82,
+    9.19
+   ],
+   [
+    55.82,
+    9.12
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz altmış bir. Marathalar Hindistan'ı boydan boya yürümüştür. Ahmed Şah ikmallerini kesmiştir, açlıktan ölmektedirler. Şafakta ağızlarında tatlı, yüzlerinde safranla, kazanmak ya da ölmek için çıkarlar.",
+   "Maratha solunda Fransız usulü eğitilmiş sekiz bin piyade Rohillaların üstüne yürür ve onları sıra sıra vurur.",
+   "Sadashivrao Bhau, Afgan veziri Şah Veli'ye bizzat hücum eder. Afgan merkezi bükülür ve askerler kaçmaya başlar.",
+   "Ahmed Şah binlerce zırhlı atlıyı geride tutmuştur. Öğleden az sonra onları develerdeki küçük toplarla sürer. Güçsüz atlar ve aç askerler buna dayanamaz.",
+   "Peşva'nın genç oğlu Vishwasrao kurşunla ölür. Bhau filinden iner, askerleri öldüğünü sanır. Holkar'ın ve Scindia'nın adamları uzaklaşır.",
+   "Alanda on binlerce kişi, ertesi gün binlerce esir ölür. Afganlar yurduna döner. Kalan boşluğu yakında İngilizler dolduracaktır."
+  ]
+ }
 }

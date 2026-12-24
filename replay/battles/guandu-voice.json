@@ -33,5 +33,79 @@
   "They reach Wuchao, and set the grain on fire. Yuan Shao sees the flames in the sky. He sends only a small force to save his food. His main force he sends against Cao Cao's camp, while Cao Cao is away.",
   "But the camp holds. And then the attackers hear the news: the grain is gone. There will be nothing to eat. Their own generals give up, and go over to Cao Cao.",
   "Yuan Shao's great army falls apart. He escapes across the river, with about eight hundred horsemen. Tens of thousands of his men are dead, and many of them were prisoners, killed afterwards. Cao Cao will go on to unite the north of China. But when he turns to the south, eight years later, he will find a wider river in his way."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.5
+   ],
+   [
+    19.1,
+    10.23
+   ],
+   [
+    30.14,
+    13.81
+   ],
+   [
+    44.75,
+    14.31
+   ],
+   [
+    59.86,
+    12.39
+   ],
+   [
+    73.04,
+    8.69
+   ]
+  ],
+  "lines": [
+   "عام مئتين. يعبر يوان شاو، أقوى أمراء الحرب في الشمال، النهر الأصفر بمئة وعشرة آلاف رجل. لدى تساو تساو عدد أقل بكثير. كان قد قتل قائدين للعدو في معارك سابقة، ويتراجع إلى غواندو.",
+   "يتحصن الطرفان. يقيم يوان شاو تلالًا ترابية ويحفر نحو المعسكر، ويرد تساو تساو بالمثل. لكن طعامه ينفد.",
+   "يغيّر شو يو، مستشار يوان شاو، ولاءه. يخبر تساو تساو أن حبوب العدو في ووتشاو وحراستها ضعيفة. فينطلق تساو تساو في الليلة نفسها مع رجال مختارين.",
+   "يحرق المغيرون الحبوب ويهزمون حارسها تشونيو تشيونغ. يرسل يوان شاو قوة صغيرة فقط لنجدته، ويرسل قوته الرئيسية ضد معسكر تساو تساو بدلًا من ذلك.",
+   "يصمد تساو هونغ في المعسكر. وحين يسمع المهاجمون أن الحبوب ضاعت يستسلم قائداهم تشانغ خه وغاو لان وينضمان إلى تساو تساو.",
+   "يتفكك جيش يوان شاو ويفر عبر النهر مع نحو ثمانمئة فارس. ويمضي تساو تساو ليوحد شمال الصين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.31
+   ],
+   [
+    15.91,
+    10.21
+   ],
+   [
+    26.92,
+    10.6
+   ],
+   [
+    38.32,
+    9.9
+   ],
+   [
+    49.02,
+    8.14
+   ],
+   [
+    57.96,
+    8.72
+   ]
+  ],
+  "lines": [
+   "Yıl iki yüz. Kuzeyin en güçlü savaş beyi Yuan Shao yüz on bin askerle Sarı Irmak'ı geçer. Cao Cao'nun askeri çok daha azdır. Önceki dövüşlerde iki düşman generalini öldürmüştür ve Guandu'ya çekilir.",
+   "İki taraf da siper kazar. Yuan Shao tepecikler yığar ve kampa doğru tünel açar. Cao Cao aynı biçimde karşılık verir. Yiyeceği tükenmektedir.",
+   "Yuan Shao'nun danışmanı Xu You taraf değiştirir. Cao Cao'ya düşman tahılının Wuchao'da, kötü korunduğunu söyler. Cao Cao aynı gece seçme askerlerle yola çıkar.",
+   "Akıncılar tahılı yakar ve bekçisi Chunyu Qiong'u yener. Yuan Shao ona yalnız küçük bir yardım yollar. Ana kuvvetini ise Cao Cao'nun kampına sürer.",
+   "Cao Hong kampı tutar. Saldıranlar tahılın gittiğini duyunca generalleri Zhang He ve Gao Lan vazgeçip Cao Cao'ya katılır.",
+   "Yuan Shao'nun ordusu dağılır. Yaklaşık sekiz yüz atlıyla nehrin karşısına kaçar. Cao Cao Çin'in kuzeyini birleştirmeyi sürdürür."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "The king's son, Edward, is sixteen years old, and he leads the front line. He is beaten to his knees, and men come to help him.",
   "King John of Bohemia is blind. He has his horse tied to those of his knights, and he rides into the fight. The next day, all of them are found dead.",
   "Around midnight, the French king leaves the field, with an arrow wound in his face. In the morning, fresh French troops arrive in the fog, and are beaten too. The archers have changed the way wars are fought."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.1
+   ],
+   [
+    18.7,
+    14.55
+   ],
+   [
+    34.05,
+    12.23
+   ],
+   [
+    47.08,
+    10.91
+   ],
+   [
+    58.79,
+    10.8
+   ],
+   [
+    70.39,
+    11.36
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وستة وأربعين. أحرق إدوارد الثالث طريقه عبر شمال فرنسا. الآن يتوقف وينتظر. يقف فرسانه راجلين والرماة على الجانبين، وتُحفر حفر صغيرة في الأمام.",
+   "في آخر العصر يهاجم فيليب السادس خلافًا للنصيحة برجال ساروا طوال اليوم. بعد زخة مطر يتقدم رماة النشاب الجنويون أولًا، فتردهم السهام الإنجليزية.",
+   "يندفع فرسان كونت ألنسون فوق رماة النشاب من جانبهم. تصيب السهام الخيول. ويعود الفرسان مرة بعد مرة صاعدين التل في الوحل.",
+   "يقود إدوارد ابن الملك، وعمره ست عشرة سنة، الصف الأمامي. يُضرب حتى يجثو على ركبتيه، فيأتي رجال لمساعدته.",
+   "يوحنا ملك بوهيميا أعمى. يأمر بربط حصانه بخيول فرسانه ويندفع إلى القتال. وُجدوا جميعًا قتلى في اليوم التالي.",
+   "يغادر فيليب الساحة في الظلام وفي وجهه جرح سهم. وفي الصباح تصل قوات فرنسية جديدة في الضباب فتُهزم هي أيضًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.48
+   ],
+   [
+    15.08,
+    13.02
+   ],
+   [
+    28.9,
+    10.75
+   ],
+   [
+    40.45,
+    6.97
+   ],
+   [
+    48.22,
+    8.11
+   ],
+   [
+    57.14,
+    8.93
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz kırk altı. Üçüncü Edward kuzey Fransa'yı yakıp yıkarak geçmiştir. Şimdi durur ve bekler. Şövalyeleri yayadır. Okçular yanlardadır, önlerine küçük çukurlar kazılmıştır.",
+   "İkindi sonu Altıncı Philippe öğütlere karşın bütün gün yürümüş askerlerle saldırır. Bir sağanaktan sonra önce Cenevizli arbaletçiler ilerler. İngiliz okları onları geri sürer.",
+   "Alençon Kontu'nun şövalyeleri kendi arbaletçilerini çiğneyerek ileri atılır. Oklar atları vurur. Şövalyeler çamurda, yokuş yukarı tekrar tekrar gelir.",
+   "Kralın on altı yaşındaki oğlu Edward ön hattı yönetir. Dizlerinin üstüne düşürülür, yardımına gelirler.",
+   "Bohemya Kralı Jan kördür. Atını şövalyelerinin atlarına bağlatıp dövüşe girer. Ertesi gün hepsi ölü bulunur.",
+   "Yüzünde ok yarasıyla Philippe karanlıkta alandan ayrılır. Sabah sisin içinde taze Fransız birlikleri gelir ve onlar da yenilir."
+  ]
+ }
 }

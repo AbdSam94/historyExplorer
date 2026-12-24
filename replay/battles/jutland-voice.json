@@ -33,5 +33,79 @@
   "Jellicoe puts twenty-four battleships in one line, across the German path. All of his guns can fire. One more British ship explodes, and breaks in two. But the Germans are in a trap.",
   "Admiral Scheer makes all of his ships turn, at the same moment, and vanishes into the mist. Then he comes back, runs into the same line, and turns again. His battlecruisers charge, to cover him. His torpedo boats make Jellicoe turn away.",
   "In the dark, the Germans break through behind the British fleet, and by morning, they are home. Britain has lost more ships. But its blockade of Germany goes on. Both sides claim the victory."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.29
+   ],
+   [
+    16.89,
+    15.67
+   ],
+   [
+    33.36,
+    10.02
+   ],
+   [
+    44.18,
+    14.95
+   ],
+   [
+    59.94,
+    17.8
+   ],
+   [
+    78.53,
+    17.25
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وستة عشر. منذ عامين ينتظر أكبر أسطولين في العالم. تقف بينهما باخرة صغيرة فتأتي سفن من الطرفين لتفحصها. وهكذا يجد كل منهما الآخر.",
+   "تستدير طرادات المعركة للأميرال هيبر وتقود بيتي جنوبًا نحو الأسطول الألماني الرئيسي. وتنفجر طرادتا معركة بريطانيتان خلال نصف ساعة ويموت فيهما نحو ألفين وثلاثمئة رجل.",
+   "الآن يرى بيتي الأسطول الألماني كله أمامه. فيستدير ويقوده شمالًا، مباشرة إلى أحضان الأميرال جيليكو.",
+   "في السادسة والربع يصف جيليكو أربع وعشرين بارجة في خط واحد يقطع طريق الألمان، فتستطيع كل مدافعه الرمي. تنفجر إنفينسيبل وتنشطر نصفين، لكن الألمان في فخ.",
+   "يجعل الأميرال شير كل سفنه تستدير في اللحظة نفسها ويختفي في الضباب. ثم يعود فيصطدم بالصف نفسه ويستدير ثانية. تهجم طرادات المعركة لتغطيته، وتجبر زوارق الطوربيد جيليكو على الابتعاد.",
+   "في الظلام يخترق الألمان من خلف الأسطول البريطاني، من مسافة قريبة وتحت الأضواء الكاشفة. ومع الصباح يصلون إلى موانئهم. خسرت بريطانيا سفنًا أكثر، لكن حصارها لألمانيا مستمر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.5
+   ],
+   [
+    15.1,
+    14.29
+   ],
+   [
+    30.19,
+    8.07
+   ],
+   [
+    39.06,
+    12.78
+   ],
+   [
+    52.64,
+    15.57
+   ],
+   [
+    69.01,
+    14.5
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz on altı. Dünyanın en büyük iki donanması iki yıldır beklemektedir. Aralarında küçük bir vapur durur, iki taraftan gemiler ona bakmaya gelir. Birbirlerini böyle bulurlar.",
+   "Amiral Hipper'in muharebe kruvazörleri dönüp Beatty'yi güneye, Alman ana donanmasına doğru çeker. Yarım saat içinde iki İngiliz muharebe kruvazörü havaya uçar. İçlerinde iki bin üç yüz kadar kişi ölür.",
+   "Şimdi Beatty bütün Alman donanmasını karşısında görür. Dönüp onu kuzeye, doğruca Amiral Jellicoe'nun kucağına çeker.",
+   "Altıyı çeyrek geçe Jellicoe yirmi dört zırhlıyı Almanların yolunu kesen tek bir hatta dizer. Bütün topları ateş edebilir. Invincible patlayıp ikiye bölünür, ama Almanlar kapandadır.",
+   "Amiral Scheer bütün gemilerini aynı anda döndürüp siste kaybolur. Sonra geri gelir, aynı hatta toslar ve yine döner. Muharebe kruvazörleri onu korumak için hücum eder, torpidobotlar Jellicoe'yu uzaklaşmak zorunda bırakır.",
+   "Karanlıkta Almanlar İngiliz donanmasının arkasından, yakın mesafede ve projektörler altında yarıp geçer. Sabaha limanlarındadırlar. İngiltere daha çok gemi yitirmiştir, ama Almanya'ya ablukası sürer."
+  ]
+ }
 }

@@ -36,7 +36,7 @@ unit a_w b horse 2500 horse-archer 1350,700,180,560,120 Riders on the western si
 . | 1300,350 | !1250,-150,240 *0.9234 | !1200,500,180 *0.7266 | ~1100,1900,0 *0.4532 | ~900,3900,0 *0.3657
 unit a_e b horse 2500 horse-archer -1350,700,180,560,120 Riders on the eastern side :: Some had not been paid for months.
 . | -1300,350 | !-1250,-150,120 *0.9234 | !-1200,500,180 *0.7266 | ~-1100,1900,0 *0.4532 | ~-900,3900,0 *0.3657
-unit a_g b foot 3000 mahdist 0,1450,180,520,200 The caliph's guard :: Black African soldiers with spears set in the ground.
+unit a_g b foot 3000 almohad-guard 0,1450,180,520,200 The caliph's guard :: Black African soldiers with spears set in the ground.
 . | . | . | . | !*0.2892 | *0.02
 unit a_r b foot 2000 saracen 0,1900,180,900,120 Andalusian troops :: They left early, angry with the caliph.
 . | . | . | ~0,2900,0 *0.9672 | ~200,4000,0 *0.8906 | *0.8688

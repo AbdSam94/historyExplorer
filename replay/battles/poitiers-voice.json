@@ -33,5 +33,79 @@
   "And then, the next French division leaves the field. Half of it never fights at all. The English think that they have won.",
   "But the last and best French division is still coming, with the king in front. The English are exhausted, and out of arrows. They leave the hedge, and attack.",
   "A hundred and sixty of them have ridden round the hill. They hit the French from behind, and the French break. King John is caught, with his youngest son. The price of his freedom almost ruins France."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.39
+   ],
+   [
+    19.99,
+    12.46
+   ],
+   [
+    33.25,
+    12.06
+   ],
+   [
+    46.11,
+    10.42
+   ],
+   [
+    57.33,
+    12.9
+   ],
+   [
+    71.03,
+    13.3
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وستة وخمسين. أغار إدوارد، الأمير الأسود، على وسط فرنسا بستة آلاف رجل. لحق به جيش فرنسي يفوقه بأكثر من الضعف. يقف رجاله خلف سياج كثيف من الشجيرات فيه ثغرة واحدة.",
+   "يرى الفرنسيون راية تتحرك فيظنون أن الإنجليز يرحلون. يهجم مارشالان بفرسان مختارين. ويرمي الرماة في المستنقع الخيول من الجانب.",
+   "الآن يأتي الفرنسيون راجلين. يقود ابن الملك الأكبر أربعة آلاف مدرع نحو السياج. يقاتلون نحو ساعتين ثم يعودون بانتظام.",
+   "تترك الفرقة التالية بقيادة دوق أورليان الساحة، ونصفها لم يقاتل أصلًا. ويظن الإنجليز أنهم انتصروا.",
+   "ثم تتقدم آخر الفرق الفرنسية وأفضلها والملك في مقدمتها. الإنجليز منهكون وقد نفدت سهامهم. فيتركون السياج ويهاجمون.",
+   "التف كابتال دي بوش حول التل مع مئة وستين رجلًا. يضرب الفرنسيين من الخلف فينهارون. يؤسر الملك جان مع أصغر أبنائه، وتكاد فديته تفلس فرنسا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.6
+   ],
+   [
+    16.2,
+    11.47
+   ],
+   [
+    28.47,
+    9.64
+   ],
+   [
+    38.91,
+    8.51
+   ],
+   [
+    48.22,
+    9.24
+   ],
+   [
+    58.26,
+    12.27
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz elli altı. Kara Prens Edward altı bin askerle orta Fransa'ya akın yapmıştır. İki katından büyük bir Fransız ordusu ona yetişmiştir. Askerleri tek gediği olan sık bir çitin ardında durur.",
+   "Fransızlar bir sancağın kımıldadığını görüp İngilizlerin gittiğini sanır. İki mareşal seçme atlılarla hücum eder. Bataklıktaki okçular atları yandan vurur.",
+   "Şimdi Fransızlar yaya gelir. Kralın büyük oğlu dört bin zırhlıyı çite sürer. Yaklaşık iki saat dövüşür, sonra düzenle geri çekilirler.",
+   "Orléans Dükü'nün komutasındaki sonraki tümen alandan ayrılır, yarısı hiç dövüşmemiştir. İngilizler kazandıklarını sanır.",
+   "Sonra başında kralla son ve en iyi Fransız tümeni gelir. İngilizler bitkindir, okları tükenmiştir. Çiti bırakıp saldırırlar.",
+   "Captal de Buch yüz altmış adamla tepeyi dolanmıştır. Fransızlara arkadan vurur ve hat çöker. Kral Jean en küçük oğluyla yakalanır. Fidyesi Fransa'yı neredeyse batırır."
+  ]
+ }
 }

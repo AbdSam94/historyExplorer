@@ -11,23 +11,25 @@ city Corcyra 39.624 19.922 Held by Octavian's side
 city Nicopolis 39.012 20.733 City founded by Octavian after the victory
 place camp -3336 1429 Octavian's camp :: His army under Taurus watched from the shore. Position approximate.
 place camp -430 2935 Antony's camp :: On the Actium side.
+effect {"kind":"fire","r":-1000,"f":620,"width":160,"depth":60,"from":"16:00","until":"18:00","note":"Antony's big ships, set alight by burning missiles.","unit":"a_r","count":3}
+effect {"kind":"fire","r":780,"f":640,"width":160,"depth":60,"from":"16:15","until":"18:15","note":"Antony's big ships, set alight by burning missiles.","unit":"a_l","count":3}
 phase 120 06:00 Antony comes out :: Antony has been shut inside the gulf for months and his men are short of food. His big galleys row out through the strait. Octavian's lighter ships wait in a long line at sea. :: attested=Antony's fleet left the gulf in the morning. ; disputed=Antony had perhaps 140 to 230 warships besides Cleopatra's; older totals reach 500.
 phase 240 Hours of waiting :: Around noon the fleets face each other. Octavian stays out of range, because Antony's heavy ships are safest near the shore. Agrippa commands on the left, against Antony himself. :: attested=The pause at noon and who faced whom.
 phase 120 Ramming and boarding :: Antony's left moves first, and Agrippa stretches his line to get round Antony's right. Small ships swarm round the big ones. Neither side is winning. :: attested=The fighting was undecided through the afternoon. ; approximate=The stretching of the lines to the north.
 phase 60 Cleopatra sails through :: A gap opens in the middle. Cleopatra's squadron, waiting behind with the treasure on board, hoists its sails and runs through to the open sea. :: attested=Her squadron sailed through the fight to open water. ; disputed=Ancient writers call it panic. Many historians think a breakout was the plan from the start.
 phase 60 Antony follows :: Antony changes to a faster ship and goes after her with the few that can get away. The rest of his fleet fights on without him. :: attested=Antony left to follow Cleopatra.
 phase 180 Fire on the water :: The fighting lasts into the night. The ships left behind are burned, sunk or give up. Within a year Antony and Cleopatra are dead, and Octavian rules alone. :: attested=Fighting after nightfall and the capture or burning of the rest. ; approximate=About 250 ships lost in some accounts.
-unit o_l a ship 100 trireme -1050,-1150,0,900,160 Agrippa's wing :: The left of the line, under the best admiral of the age.
+unit o_l a ship 100 liburnian -1050,-1150,0,900,160 Agrippa's wing :: The left of the line, under the best admiral of the age.
 . | -1050,-700 | !-1250,150,10,1050,150 *0.9754 | !-1150,250,20 *0.9631 | !-1000,300,30 *0.9508 | !-800,600 *0.9385
-unit o_c a ship 80 trireme 0,-1150,0,760,160 Centre :: Under Lucius Arruntius.
+unit o_c a ship 80 liburnian 0,-1150,0,760,160 Centre :: Under Lucius Arruntius.
 . | 0,-700 | !-100,100 *0.9754 | !-120,150 *0.9631 | !-50,250 *0.9508 | !0,600 *0.9385
-unit o_r a ship 80 trireme 950,-1150,0,760,160 Octavian's wing :: The right, under Marcus Lurius. Octavian was on board a small ship.
+unit o_r a ship 80 liburnian 950,-1150,0,760,160 Octavian's wing :: The right, under Marcus Lurius. Octavian was on board a small ship.
 . | 950,-700 | !900,100 *0.9754 | !850,200,-10 *0.9631 | !800,300,-15 *0.9508 | !650,550,-20 *0.9385
-unit a_r b ship 80 quinquereme -300,1700,180,300,300 Antony's right :: Led by Antony himself, with Poplicola.
+unit a_r b ship 80 heavy-galley -300,1700,180,300,300 Antony's right :: Led by Antony himself, with Poplicola.
 -950,900,180,700,150 | -950,750 | !-1200,330,190,900,150 *0.9531 | !-1150,480,200 *0.8593 | !-1000,560,200 *0.6247 | !-850,850,190 *0.1087
-unit a_c b ship 75 quinquereme -100,2150,180,280,400 Antony's centre :: Under Marcus Octavius and Marcus Insteius.
+unit a_c b ship 75 heavy-galley -100,2150,180,280,400 Antony's centre :: Under Marcus Octavius and Marcus Insteius.
 -50,900,180,620,150 | -50,750 | !-120,330 *0.9531 | !-250,450,180,400,150 *0.8593 | !-200,560,180,420,150 *0.6247 | !-100,900 *0.1087
-unit a_l b ship 75 quinquereme 250,1650,180,280,300 Antony's left :: Under Gaius Sosius.
+unit a_l b ship 75 heavy-galley 250,1650,180,280,300 Antony's left :: Under Gaius Sosius.
 850,900,180,640,150 | 850,750 | !850,320 *0.9531 | !900,450 *0.8593 | !800,560 *0.6247 | !600,900,160 *0.1087
-unit a_k b ship 60 round-ship -50,2500,180,240,200 Cleopatra's squadron :: Sixty ships with the queen and the war chest on board.
+unit a_k b ship 60 quinquereme -50,2500,180,240,200 Cleopatra's squadron :: Sixty ships with the queen and the war chest on board.
 50,1450,180,400,160 | . | . | 1100,-1000,140,240,260 @0.05-1 | 1900,-2000,140 | 2600,-2800

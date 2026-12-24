@@ -33,5 +33,79 @@
   "The British hold their fire, until the French are about thirty metres away. Two volleys break the attack. Wolfe is hit for the third time, and dies as the French run.",
   "Highlanders chase the French, with swords, to the gates of the city. Montcalm is shot on the way back, and dies the next morning.",
   "The good troops arrive too late, and turn round again. Five days later, Québec surrenders. Within four years, France gives up Canada."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.03
+   ],
+   [
+    21.63,
+    14.01
+   ],
+   [
+    36.45,
+    15.5
+   ],
+   [
+    52.75,
+    14.48
+   ],
+   [
+    68.03,
+    8.84
+   ],
+   [
+    77.68,
+    9.81
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وتسعة وخمسين. فشل الجنرال وولف ثلاثة أشهر في أخذ كيبك. في الليل تنجرف قواربه مع النهر. يرد ضابط يتحدث الفرنسية على الحراس. ويتسلق أربعة وعشرون متطوعًا الجرف ويأخذون المخفر في أعلاه.",
+   "مع الصباح يقف نحو أربعة آلاف وأربعمئة جندي بريطاني على الهضبة في صفين فقط. ويطلق رجال الميليشيا والمحاربون الأصليون عليهم من بين الشجيرات.",
+   "كان بإمكان الجنرال مونكالم انتظار ألف وخمسمئة جندي جيد قريبين خلف البريطانيين. لكنه يهاجم في العاشرة من دونهم. وعلى الأرض الوعرة تفقد صفوفه شكلها.",
+   "يمسك البريطانيون نيرانهم حتى يصبح الفرنسيون على نحو ثلاثين مترًا. وتكسر رشقتان الهجوم. يُصاب وولف للمرة الثالثة ويموت بينما يفر الفرنسيون.",
+   "يطارد جنود المرتفعات الفرنسيين بالسيوف. يُصاب مونكالم في طريق العودة ويموت في الصباح التالي.",
+   "يصل بوغانفيل ثم يعود أدراجه. تستسلم كيبك بعد خمسة أيام. وخلال أربع سنوات تتخلى فرنسا عن كندا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.49
+   ],
+   [
+    18.09,
+    10.11
+   ],
+   [
+    29.0,
+    11.09
+   ],
+   [
+    40.89,
+    11.06
+   ],
+   [
+    52.75,
+    6.69
+   ],
+   [
+    60.23,
+    7.76
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz elli dokuz. General Wolfe üç aydır Québec'i alamamıştır. Geceleyin tekneleri nehirden aşağı süzülür. Fransızca bilen bir subay nöbetçilere yanıt verir. Yirmi dört gönüllü yara tırmanıp tepedeki karakolu alır.",
+   "Sabaha platoda yaklaşık dört bin dört yüz İngiliz askeri yalnız iki sıra halinde durur. Milisler ve yerli savaşçılar çalılardan ateş eder.",
+   "General Montcalm, İngilizlerin hemen arkasındaki bin beş yüz iyi askeri bekleyebilirdi. Onlarsız, saat onda saldırır. Engebeli arazide hatları bozulur.",
+   "İngilizler Fransızlar yaklaşık otuz metreye gelene dek ateş etmez. İki yaylım saldırıyı kırar. Wolfe üçüncü kez vurulur ve Fransızlar kaçarken ölür.",
+   "Highland askerleri Fransızları kılıçla kovalar. Montcalm dönüşte vurulur ve ertesi sabah ölür.",
+   "Bougainville gelir ve geri döner. Québec beş gün sonra teslim olur. Dört yıl içinde Fransa Kanada'dan vazgeçer."
+  ]
+ }
 }

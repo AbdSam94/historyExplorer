@@ -33,5 +33,79 @@
   "The French try again, with all they have, in three columns. On the hill, they are thrown back again. On the plain, young Porfirio Díaz stops the third column.",
   "The Mexican cavalry charges the tired French, and drives them from the plain. They go back to a farm, and wait for an attack that never comes.",
   "The French have lost almost five hundred men. A year later, they come again, with a far larger army, and take the city. But the fifth of May, Cinco de Mayo, stays a feast day, above all among Mexicans in the United States."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    26.62
+   ],
+   [
+    28.22,
+    13.77
+   ],
+   [
+    42.79,
+    13.13
+   ],
+   [
+    56.72,
+    14.06
+   ],
+   [
+    71.58,
+    12.81
+   ],
+   [
+    85.19,
+    16.81
+   ]
+  ],
+  "lines": [
+   "لا تستطيع المكسيك دفع ديونها، ويريد نابليون الثالث إمبراطور فرنسا أن ينصّب إمبراطورًا هناك. يظن الجنرال لورنسيز أن المدينة سترحب به. في الخامس من مايو ألف وثمانمئة واثنين وستين يقف نحو خمسة آلاف وسبعمئة جندي فرنسي أمام بويبلا. ولدى إغناسيو ساراغوسا أقل من أربعة آلاف.",
+   "يتجه لورنسيز مباشرة إلى أقوى نقطة، الحصنين على التل. ترمي مدافعه نحو ساعتين ولا تضر إلا قليلًا. إنها بعيدة ومنخفضة أكثر مما ينبغي.",
+   "يركض الزواف صعودًا نحو غوادالوبي. تردهم مدافع الحصنين والمشاة بينهما. ويرمي مكسيكيون آخرون بجانبهم فرسان من حقل من الأغاف.",
+   "يحاول الفرنسيون مرة أخرى بكل ما لديهم، رتلان على التل وواحد على السهل شرقًا. يُرد رتلا التل من جديد. وعلى السهل يوقف الشاب بورفيريو دياث الرتل الثالث.",
+   "يهجم الفرسان المكسيكيون على الفرنسيين المتعبين ويطردهم دياث من السهل. يعود الفرنسيون إلى المزرعة وينتظرون هجومًا لا يأتي أبدًا.",
+   "خسر الفرنسيون نحو خمسمئة رجل وعادوا إلى أوريثابا. بعد عام يعودون بجيش أكبر بكثير ويأخذون المدينة. لكن الخامس من مايو يبقى عيدًا، وبخاصة بين المكسيكيين في الولايات المتحدة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.34
+   ],
+   [
+    23.94,
+    11.95
+   ],
+   [
+    36.69,
+    12.86
+   ],
+   [
+    50.36,
+    13.01
+   ],
+   [
+    64.16,
+    9.95
+   ],
+   [
+    74.91,
+    14.9
+   ]
+  ],
+  "lines": [
+   "Meksika borçlarını ödeyemiyor ve Fransa'dan Üçüncü Napolyon oraya bir imparator koymak istiyor. General Lorencez kentin kendisini iyi karşılayacağına inanıyor. Beş Mayıs bin sekiz yüz altmış ikide beş bin yedi yüz kadar Fransız askeri Puebla'nın önünde duruyor. Ignacio Zaragoza'nın dört binden az adamı var.",
+   "Lorencez doğruca en güçlü noktaya, tepedeki iki kaleye yöneliyor. Topları neredeyse iki saat ateş ediyor ve az zarar veriyor. Çok uzakta ve çok alçakta duruyorlar.",
+   "Zuavlar Guadalupe'ye doğru yukarı koşuyor. İki kalenin topları ve aralarındaki piyade onları geri atıyor. Yanlarında süvariyle daha çok Meksikalı bir agav tarlasından ateş ediyor.",
+   "Fransızlar ellerindeki her şeyle yeniden deniyor: iki kol tepeye, biri doğudaki ovaya. Tepedeki kollar yine geri atılıyor. Ovada genç Porfirio Díaz üçüncü kolu durduruyor.",
+   "Meksika süvarisi yorgun Fransızlara hücum ediyor, Díaz onları ovadan sürüyor. Fransızlar çiftliğe dönüp hiç gelmeyen bir saldırıyı bekliyor.",
+   "Fransızlar neredeyse beş yüz kişi yitirip Orizaba'ya dönüyor. Bir yıl sonra çok daha büyük bir orduyla yeniden gelip kenti alıyorlar. Ama beş mayıs, en çok da ABD'deki Meksikalılar arasında bayram olarak kalıyor."
+  ]
+ }
 }

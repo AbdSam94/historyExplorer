@@ -291,7 +291,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador-rider",
+     "spanish-1520-rider",
      1.0
     ]
    ],
@@ -425,7 +425,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador-rider",
+     "spanish-1520-rider",
      1.0
     ]
    ],
@@ -559,12 +559,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
-     1.0
+     "spanish-1520",
+     0.85
     ],
     [
-     "arquebusier",
-     1.0
+     "spanish-1520-gun",
+     0.15
     ]
    ],
    "fight": [
@@ -714,7 +714,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "culverin@#7a5a3a@morion",
+     "culverin@#7a5a3a@kettle",
      1.0
     ]
    ],
@@ -812,7 +812,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
+     "spanish-1520-captain",
      1.0
     ]
    ],

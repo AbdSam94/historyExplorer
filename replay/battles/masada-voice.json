@@ -33,5 +33,79 @@
   "Up the ramp they push a tower, covered with iron. Its ram breaks through the wall. The defenders build a second wall behind it, of wood and earth. The Romans set it on fire.",
   "The next morning, the Romans climb in. Nobody fights them. The historian Josephus says that the defenders chose to die, rather than be captured. Many scholars doubt parts of his story.",
   "Josephus says that two women and five children were found alive. The Great Revolt against Rome is over. The ramp is still there today."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.13
+   ],
+   [
+    15.73,
+    12.13
+   ],
+   [
+    28.67,
+    10.38
+   ],
+   [
+    39.85,
+    12.48
+   ],
+   [
+    53.13,
+    12.48
+   ],
+   [
+    66.41,
+    12.26
+   ]
+  ],
+  "lines": [
+   "عام ثلاثة وسبعين. سقطت القدس، لكن جماعة متمردة تسمى السيكاري ما زالت تعيش على هذه الصخرة مع عائلاتها. يصل سيلفا بالفيلق العاشر ويبني ثمانية معسكرات.",
+   "يحيط الرومان الصخرة بسور حجري. يجب حمل الماء والطعام من بعيد. أما الذين في الأعلى فصهاريجهم ومخازنهم ممتلئة.",
+   "على الجانب الغربي يكدس الرومان التراب والحجارة فوق نتوء طبيعي حتى يبلغ السور. ويحمل آلاف العمال الأحمال.",
+   "يُدفع برج مغطى بالحديد صعودًا على المنحدر، ويكسر كبشه السور. يبني المدافعون سورًا ثانيًا من الخشب والتراب، فيحرقه الرومان.",
+   "في الصباح التالي يصعد الرومان ولا يقاتلهم أحد. يكتب يوسيفوس أن المدافعين اختاروا الموت على الأسر. وُجدت امرأتان وخمسة أطفال أحياء.",
+   "تنتهي الثورة الكبرى هنا في ربيع عام ثلاثة وسبعين أو أربعة وسبعين. وبعد زمن طويل تصبح مسادا من أشهر الأماكن في إسرائيل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    11.12
+   ],
+   [
+    12.72,
+    9.74
+   ],
+   [
+    23.27,
+    7.81
+   ],
+   [
+    31.88,
+    10.73
+   ],
+   [
+    43.41,
+    11.58
+   ],
+   [
+    55.78,
+    8.59
+   ]
+  ],
+  "lines": [
+   "Yıl yetmiş üç. Kudüs düşmüştür, ama Sicarii denen bir isyancı grubu aileleriyle hâlâ bu kayanın üstünde yaşar. Silva Onuncu Lejyon'la gelir ve sekiz kamp kurar.",
+   "Romalılar kayayı taş duvarla çevirir. Su ve yiyecek uzaktan taşınmak zorundadır. Yukarıdakilerin ise sarnıçları ve ambarları doludur.",
+   "Batı yanında Romalılar doğal bir çıkıntının üstüne duvara erişene dek toprak ve taş yığar. Yükleri binlerce işçi taşır.",
+   "Demir kaplı bir kule rampadan yukarı itilir, koçbaşı duvarı kırar. Savunanlar ahşap ve topraktan ikinci bir duvar yapar. Romalılar onu ateşe verir.",
+   "Ertesi sabah Romalılar içeri tırmanır, karşılarına kimse çıkmaz. Josephus savunanların esir düşmektense ölmeyi seçtiğini yazar. İki kadın ve beş çocuk sağ bulunur.",
+   "Büyük İsyan burada, yetmiş üç ya da yetmiş dört ilkbaharında biter. Çok sonra Masada İsrail'in en bilinen yerlerinden biri olur."
+  ]
+ }
 }

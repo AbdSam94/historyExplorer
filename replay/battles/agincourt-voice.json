@@ -38,5 +38,89 @@
   "The archers drop their bows, and join the fight with hatchets, mallets and swords. Behind the first French line, the second pushes in, and makes the crush worse. Men who fall in the mud cannot get up again.",
   "Then a raid strikes the English baggage, and the French rear looks ready to attack. Henry gives a terrible order: kill the prisoners. It is stopped once the danger has passed. How many died, historians still dispute.",
   "The last French line rides away. About six thousand French are dead, among them the Constable of France, and three dukes. The English dead are far fewer, though nobody agrees on the number. The field belongs to Henry."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.72
+   ],
+   [
+    22.32,
+    11.32
+   ],
+   [
+    34.44,
+    13.07
+   ],
+   [
+    48.3,
+    14.66
+   ],
+   [
+    63.77,
+    14.29
+   ],
+   [
+    78.86,
+    12.71
+   ],
+   [
+    92.36,
+    15.58
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وخمسة عشر. يقف جيش هنري الصغير عبر الفجوة بين غابتين: المدرعون في الوسط والرماة بأوتاد مدببة على الجناحين. ويصطف الفرنسيون في صفوف عميقة وراء الحقل المحروث. ولنحو ثلاث ساعات لا يتحرك أحد.",
+   "يقدّم هنري صفه إلى مدى السهام ويغرس الأوتاد من جديد ويأمر برشقة. الغرض أن يهاجم الفرنسيون، وهذا ما يحدث.",
+   "يهاجم الفرسان الفرنسيون الرماة على الجناحين. تمنعهم الغابتان من الالتفاف والأوتاد من الاختراق، وترتد الخيول الجريحة فوق مشاتهم.",
+   "يتقدم المدرعون الفرنسيون بدروع ثقيلة في وحل معجون ورؤوسهم منخفضة تحت السهام. يدفعون الإنجليز قليلًا، لكنهم أشد تراصًا من أن يلوّحوا بأسلحتهم.",
+   "يلقي الرماة أقواسهم وينضمون بالفؤوس والمطارق والسيوف. يندفع الصف الفرنسي الثاني خلف الأول فيزيد التزاحم. ومن يسقط لا يستطيع النهوض.",
+   "تصيب غارة الأمتعة الإنجليزية وتبدو المؤخرة الفرنسية مستعدة للهجوم. فيأمر هنري بقتل الأسرى. ويُوقف الأمر حين يزول الخطر.",
+   "يرحل الصف الفرنسي الأخير. قُتل نحو ستة آلاف فرنسي منهم القائد العام للجيش وثلاثة دوقات. وتتراوح الخسائر الإنجليزية بين مئة واثني عشر اسمًا معروفًا وعدة مئات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.95
+   ],
+   [
+    19.55,
+    9.55
+   ],
+   [
+    29.9,
+    10.98
+   ],
+   [
+    41.68,
+    12.61
+   ],
+   [
+    55.08,
+    10.18
+   ],
+   [
+    66.06,
+    11.18
+   ],
+   [
+    78.04,
+    11.59
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz on beş. Henry'nin küçük ordusu iki koru arasındaki açıklıkta durur: ortada zırhlılar, kanatlarda sivri kazıklı okçular. Fransızlar sürülmüş tarlanın ötesinde derin hatlar halindedir. Yaklaşık üç saat kimse kıpırdamaz.",
+   "Henry hattını ok menziline kadar ilerletir, kazıkları yeniden diktirir ve yaylım emreder. Amaç Fransızları saldırtmaktır, öyle de olur.",
+   "Fransız süvarisi iki kanattaki okçulara hücum eder. Korular dolanmalarını, kazıklar geçmelerini engeller; yaralı atlar kendi piyadelerinin üstüne kaçar.",
+   "Fransız zırhlıları ağır zırhla, çiğnenmiş çamurda, okların altında başları eğik yürür. İngilizleri biraz geri iterler, ama silahlarını savuramayacak kadar sıkışıktırlar.",
+   "Okçular yaylarını atıp balta, tokmak ve kılıçla katılır. İkinci Fransız hattı birincinin arkasından yüklenip ezilmeyi artırır. Düşen kalkamaz.",
+   "Bir baskın İngiliz ağırlıklarını vurur, Fransız artçısı saldıracak gibi görünür. Henry esirlerin öldürülmesini emreder. Tehlike geçince emir durdurulur.",
+   "Son Fransız hattı uzaklaşır. Başkomutan ve üç dük dahil yaklaşık altı bin Fransız ölmüştür. İngiliz kaybı bilinen yüz on iki addan birkaç yüze kadar değişir."
+  ]
+ }
 }

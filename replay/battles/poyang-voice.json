@@ -33,5 +33,79 @@
   "The next day, the wind changes, and blows towards Chen. Zhu sends burning boats into the enemy fleet. The ships stand close together, and a great part of them burns.",
   "Two days later, they fight again. The small ships surround the big ones, and destroy them, one by one. Chen pulls back, and for a month, Zhu closes the lake.",
   "In October, Chen tries to break out. Once more, fire ships drift into his fleet. An arrow hits him in the head, and he dies. Five years later, Zhu is emperor, the first of the Ming dynasty."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.21
+   ],
+   [
+    21.81,
+    15.59
+   ],
+   [
+    38.19,
+    12.44
+   ],
+   [
+    51.44,
+    12.43
+   ],
+   [
+    64.66,
+    10.64
+   ],
+   [
+    76.1,
+    16.36
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وثلاثة وستين. يفقد حكام الصين القدامى السيطرة ويتقاتل قادة المتمردين على البلاد. بنى تشن يوليانغ سفنًا هائلة كأبراج عائمة ويحاصر نانتشانغ. يأتي تشو يوانتشانغ لنجدة المدينة، فيدخل تشن البحيرة لملاقاته.",
+   "سفن تشو أصغر وليس لديه إلا ثلث الرجال. يشكل أحد عشر سربًا. يأمر: اقتربوا، أسلحة النار أولًا ثم الأقواس ثم السيوف. تحترق أكثر من عشرين سفينة للعدو.",
+   "ثم تشتعل سفينة تشو نفسه وتجنح على ضفة رملية. وتدفع سفن تشن الكبيرة الأسطول الأصغر إلى ماء ضحل لا تستطيع اللحاق به فيه.",
+   "في اليوم التالي تتغير الريح وتهب نحو تشن. يرسل تشو قوارب مشتعلة إلى أسطول العدو. السفن متقاربة، فيحترق جزء كبير من الأسطول.",
+   "يتقاتلون من جديد. تحيط سفن تشو الصغيرة بالكبيرة وتدمرها واحدة بعد أخرى. ينسحب تشن، ويغلق تشو البحيرة شهرًا.",
+   "يحاول تشن الخروج إلى اليانغتسي. تنجرف سفن النار إلى أسطوله مرة أخرى. وفي القتال يصيبه سهم في رأسه فيموت. بعد خمس سنوات يصير تشو إمبراطورًا، أول أباطرة مينغ."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.91
+   ],
+   [
+    19.51,
+    14.77
+   ],
+   [
+    35.08,
+    9.58
+   ],
+   [
+    45.47,
+    10.05
+   ],
+   [
+    56.32,
+    9.14
+   ],
+   [
+    66.26,
+    12.25
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz altmış üç. Çin'in eski yöneticileri denetimi yitiriyor, ayaklanma önderleri ülke için dövüşüyor. Chen Youliang yüzen kuleler gibi dev gemiler yaptırdı ve Nanchang'ı kuşatıyor. Zhu Yuanzhang kente yardıma geliyor, Chen onu karşılamak için göle giriyor.",
+   "Zhu'nun gemileri daha küçük, adamı da yalnızca üçte bir. On bir filo kuruyor. Yaklaşın, diye emrediyor: önce ateşli silahlar, sonra yaylar, sonra kılıçlar. Yirmiden fazla düşman gemisi yanıyor.",
+   "Sonra Zhu'nun kendi gemisi tutuşup bir kumsala oturuyor. Chen'in büyük gemileri küçük donanmayı, peşinden gelemeyecekleri sığ suya geri itiyor.",
+   "Ertesi gün rüzgâr dönüp Chen'e doğru esiyor. Zhu düşman donanmasına yanan tekneler yolluyor. Gemiler birbirine yakın, donanmanın büyük bölümü yanıyor.",
+   "Yeniden dövüşüyorlar. Zhu'nun küçük gemileri büyükleri sarıp birer birer yok ediyor. Chen geri çekiliyor, Zhu gölü bir ay kapatıyor.",
+   "Chen Yangtze'ye çıkmayı deniyor. Ateş gemileri bir kez daha donanmasına sürükleniyor. Dövüşte başına bir ok saplanıyor ve ölüyor. Beş yıl sonra Zhu imparator, Ming'in ilki oluyor."
+  ]
+ }
 }

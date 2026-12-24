@@ -33,5 +33,79 @@
   "A second general comes to help, with eight thousand horsemen, and rides into the same trap. The Persians fire at the leaders, high up on their elephants. About a thousand men tie their long coats together, and fight on foot, until all of them are dead.",
   "The emperor brings his main army out, and lines it up, behind the canal. It never moves. At sunset, he goes back to his tents.",
   "Nader does not attack the camp. He lets it go hungry, until the emperor comes to him. In March, he enters Delhi. After a riot, his soldiers kill thousands there. He leaves with the Peacock Throne, and the Koh-i-Noor diamond. The Mughal empire never recovers."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.55
+   ],
+   [
+    18.15,
+    12.27
+   ],
+   [
+    31.22,
+    17.92
+   ],
+   [
+    49.94,
+    17.41
+   ],
+   [
+    68.14,
+    14.2
+   ],
+   [
+    83.14,
+    18.68
+   ]
+  ],
+  "lines": [
+   "يحكم نادر شاه فارس ويريد ذهب الهند. في الرابع والعشرين من فبراير ألف وسبعمئة وتسعة وثلاثين يلتف حول معسكر الإمبراطور محمد شاه الكبير ويقف شرقه على أرض مفتوحة.",
+   "أحضر سعادت خان للتو قوات جديدة للإمبراطور. ثم يسمع أن الفرس ينهبون أمتعته. فيخرج فورًا خلافًا لكل نصيحة ببضعة آلاف رجل.",
+   "بُعيد الواحدة يتظاهر فرسان فارس بالفرار. يرمون إلى الخلف من فوق السروج ويستدرجونه أميالًا بعيدًا عن المعسكر. ثم يتنحون جانبًا. وخلفهم مئات المدافع الصغيرة التي جاءت على ظهور الجمال.",
+   "يأتي خان دوران للنجدة بثمانية آلاف فارس فيقع في الفخ نفسه. ساعتين يرمي الفرس القادة العالين على فيلتهم. ويربط نحو ألف رجل معاطفهم الطويلة معًا ويقاتلون راجلين حتى يموتوا جميعًا.",
+   "يُخرج محمد شاه جيشه الرئيسي ويصفه خلف القناة. ولا يتحرك أبدًا. يُؤسر سعادت خان وخان دوران يحتضر. وعند الغروب يعود الإمبراطور إلى خيامه.",
+   "لا يهاجم نادر المعسكر. يتركه يجوع حتى يأتيه الإمبراطور. في مارس يدخل دلهي. وبعد شغب يقتل جنوده الآلاف هناك. في مايو يرحل ومعه عرش الطاووس وماسة كوه نور، ولا تتعافى إمبراطورية المغول أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.18
+   ],
+   [
+    14.78,
+    11.09
+   ],
+   [
+    26.67,
+    14.2
+   ],
+   [
+    41.67,
+    16.2
+   ],
+   [
+    58.67,
+    12.77
+   ],
+   [
+    72.24,
+    18.87
+   ]
+  ],
+  "lines": [
+   "Nadir Şah İran'ı yönetiyor ve Hindistan'ın altınını istiyor. Yirmi dört Şubat bin yedi yüz otuz dokuzda imparator Muhammed Şah'ın büyük kampının çevresinden dolanıp doğusunda, açık arazide duruyor.",
+   "Saadet Han imparatora yeni birlikler getirdi. Sonra İranlıların ağırlıklarını yağmaladığını duyuyor. Bütün öğütlere karşın birkaç bin kişiyle hemen çıkıyor.",
+   "Biri biraz geçe İran atlıları kaçar gibi yapıyor. Eyerden geriye ateş edip onu kamptan millerce uzağa çekiyorlar. Sonra kenara çekiliyorlar. Arkalarında deve sırtında gelmiş yüzlerce küçük top var.",
+   "Han Devran sekiz bin atlıyla yardıma geliyor ve aynı tuzağa düşüyor. İranlılar iki saat boyunca fillerinin üstündeki generallere ateş ediyor. Bin kadar adam uzun kaftanlarını birbirine bağlayıp hepsi ölene dek yaya dövüşüyor.",
+   "Muhammed Şah ana ordusunu çıkarıp kanalın arkasına diziyor. Ordu hiç kıpırdamıyor. Saadet Han esir düşüyor, Han Devran ölmek üzere. Gün batarken imparator çadırlarına dönüyor.",
+   "Nadir kampa saldırmıyor. İmparator kendisine gelene dek aç bırakıyor. Martta Delhi'ye giriyor. Bir ayaklanmadan sonra askerleri orada binlerce kişiyi öldürüyor. Mayısta Tavus Tahtı ve Kûh-i Nûr elmasıyla ayrılıyor, Babür imparatorluğu bir daha toparlanamıyor."
+  ]
+ }
 }

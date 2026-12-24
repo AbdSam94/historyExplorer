@@ -28,5 +28,69 @@
   "Then the deep column drives into the Spartans. In front run three hundred men, the Sacred Band. The rest of the Theban line hangs back, at a slant, and keeps out of the fight.",
   "King Cleombrotus falls, badly wounded. His men fight hard enough to carry him out. But fifty ranks are pushing. Step by step, the Spartans go back.",
   "Sparta's allies have hardly fought. When they see the right give way, they leave. Seven hundred full citizens of Sparta stood here. About four hundred of them are dead. There are too few left to replace them. Sparta never recovers."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.81
+   ],
+   [
+    22.41,
+    10.55
+   ],
+   [
+    33.77,
+    13.1
+   ],
+   [
+    47.67,
+    13.59
+   ],
+   [
+    62.06,
+    14.95
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وواحد وسبعين قبل الميلاد. زحف كليومبروتوس ملك إسبرطة إلى بيوتيا. يقف أفضل الجنود دائمًا على اليمين، وكذلك إسبرطيوه. أما إيبامينونداس فيضع خيرة رجاله على يساره مقابلهم مباشرة، بعمق خمسين ترسًا.",
+   "تبدأ المعركة بالفرسان. الطيبيون فرسان أفضل، فيُهزم الفرسان الإسبرطيون ويرتدون راكضين إلى مشاتهم.",
+   "بينما يتأخر بقية البيوتيين في خط مائل، يندفع الرتل الطيبي في اليمين الإسبرطي. ويركض بيلوبيداس في المقدمة مع رجال الفرقة المقدسة الثلاثمئة.",
+   "يسقط كليومبروتوس بجرح بليغ. يقاتل رجاله بضراوة تكفي ليحملوه خارجًا. ثم يدفع ثقل خمسين صفًا الإسبرطيين خطوة بعد خطوة إلى معسكرهم.",
+   "لم يكد حلفاء إسبرطة على اليسار يقاتلون. حين يرون اليمين ينهار يرحلون. قُتل نحو أربعمئة من سبعمئة مواطن إسبرطي كامل المواطنة. ولن تتعافى إسبرطة أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.44
+   ],
+   [
+    18.04,
+    8.85
+   ],
+   [
+    27.69,
+    9.4
+   ],
+   [
+    37.89,
+    11.02
+   ],
+   [
+    49.71,
+    14.34
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz yetmiş bir. Sparta Kralı Kleombrotos Boiotia'ya girmiştir. En iyi birlikler hep sağda durur, Spartalılar da öyle. Epameinondas ise en iyilerini solda, tam onların karşısına, elli kalkan derinliğinde dizer.",
+   "Savaş süvariyle başlar. Tebliler daha iyi binicidir. Sparta atlıları yenilir ve dörtnala kendi piyadesinin içine kaçar.",
+   "Öteki Boiotialılar eğik biçimde geride kalırken Teb kolu Sparta'nın sağına dalar. Pelopidas, Kutsal Bölük'ün üç yüz adamıyla önden koşar.",
+   "Kleombrotos ağır yaralanıp düşer. Askerleri onu çıkarabilecek kadar sert dövüşür. Sonra elli sıranın ağırlığı Spartalıları adım adım kamplarına iter.",
+   "Soldaki Sparta müttefikleri neredeyse hiç dövüşmemiştir. Sağın çöktüğünü görünce giderler. Oradaki yedi yüz tam Sparta yurttaşından yaklaşık dört yüzü ölmüştür. Sparta bir daha toparlanamaz."
+  ]
+ }
 }

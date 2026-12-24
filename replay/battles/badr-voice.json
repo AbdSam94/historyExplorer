@@ -33,5 +33,79 @@
   "The Muslims have orders to stay in line, and shoot. The Meccans charge, and cannot break them.",
   "Then Muhammad gives the order to attack, and the rows go forward together. The leader of the Meccans, Abu Jahl, is killed. His men turn, and run for the hills.",
   "By early afternoon, it is over. About seventy Meccans are dead, and seventy are prisoners. The Muslims have lost fourteen. It is a small battle. But after it, a small community in Medina is a power in Arabia."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.9
+   ],
+   [
+    18.5,
+    16.95
+   ],
+   [
+    36.25,
+    17.18
+   ],
+   [
+    54.23,
+    8.57
+   ],
+   [
+    63.6,
+    9.08
+   ],
+   [
+    73.48,
+    13.76
+   ]
+  ],
+  "lines": [
+   "عام ستمئة وأربعة وعشرين. خرجت قريش من مكة لحماية قافلة غنية. نجت القافلة لكنهم يواصلون التقدم. يأخذ المسلمون أقرب بئر إليهم ويردمون البقية. وقد هطل المطر ليلًا.",
+   "عند الفجر يقف نحو ثلاثمئة وثلاثة عشر مسلمًا في صفوف متراصة، ومعهم حصانان وسبعون جملًا. وينزل نحوهم على المنحدر الرملي ما يصل إلى ألف رجل، مئة منهم على الخيل.",
+   "يتقدم ثلاثة من أشراف مكة ويطلبون أكفاءهم. يبارز حمزة شيبة، ويبارز علي الوليد، ويبارز عبيدة عتبة. يُقتل المكيون الثلاثة جميعًا. ويُصاب عبيدة بجرح بليغ ويموت في طريق العودة.",
+   "يبقى المسلمون في صفوفهم كما أُمروا ويرمون. يهجم المكيون فلا يستطيعون كسرهم.",
+   "بأمر من النبي محمد يهاجم المسلمون. يُقتل أبو جهل زعيم المكيين، ويفر رجاله إلى التلال.",
+   "ينتهي كل شيء مع أوائل العصر. قُتل نحو سبعين مكيًا وأُسر سبعون، وفقد المسلمون أربعة عشر. صارت جماعة صغيرة في المدينة قوة في جزيرة العرب."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.17
+   ],
+   [
+    16.77,
+    11.9
+   ],
+   [
+    29.46,
+    11.46
+   ],
+   [
+    41.72,
+    6.99
+   ],
+   [
+    49.52,
+    7.41
+   ],
+   [
+    57.73,
+    12.22
+   ]
+  ],
+  "lines": [
+   "Yıl altı yüz yirmi dört. Mekkeli Kureyş zengin bir kervanı korumak için çıkmıştır. Kervan kurtulmuştur ama onlar yürümeyi sürdürür. Müslümanlar en yakın kuyuyu tutup ötekileri kapatır. Gece yağmur yağmıştır.",
+   "Şafakta yaklaşık üç yüz on üç Müslüman sık saflar halinde durur. Aralarında iki at ve yetmiş deve vardır. Kumlu yamaçtan, yüzü atlı, bine yakın kişi üzerlerine iner.",
+   "Üç Mekkeli soylu öne çıkıp denklerini ister. Hamza Şeybe'yle, Ali Velid'le, Ubeyde Utbe'yle karşılaşır. Üç Mekkeli de ölür. Ubeyde ağır yaralanır ve dönüş yolunda ölür.",
+   "Müslümanlar emredildiği gibi saflarında kalıp ok atar. Mekkeliler hücum eder ama onları bozamaz.",
+   "Hz. Muhammed'in emriyle Müslümanlar saldırır. Mekkelilerin önderi Ebû Cehil ölür, adamları tepelere kaçar.",
+   "Öğleden az sonra her şey biter. Yaklaşık yetmiş Mekkeli ölmüş, yetmişi esir düşmüştür. Müslümanların kaybı on dörttür. Medine'deki küçük topluluk Arabistan'da bir güç olmuştur."
+  ]
+ }
 }

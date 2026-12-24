@@ -33,5 +33,79 @@
   "In February, one of the generals inside loses hope. He leaves through a gate, with his men, and gives himself up. The brothers despise a man who betrays his master, and have him killed. Their riders pour in, through the same gate.",
   "The governor holds the citadel, with his last men. A Persian writer says that he fought on from a roof, when his arrows were gone, throwing bricks that women handed him.",
   "He is taken alive, and executed. A famous story says that molten silver was poured into his eyes. It is probably a legend. Otrar is destroyed. And the war that began here goes on, all the way to the Caspian Sea."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.71
+   ],
+   [
+    20.31,
+    12.14
+   ],
+   [
+    33.25,
+    12.06
+   ],
+   [
+    46.11,
+    14.44
+   ],
+   [
+    61.35,
+    12.62
+   ],
+   [
+    74.77,
+    14.19
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وتسعة عشر. قتل الحاكم إينالجق أربعمئة وخمسين تاجرًا من منغوليا بتهمة التجسس واحتفظ ببضائعهم. رفض الشاه معاقبته وقتل مبعوثًا. والآن يقف جنكيز خان على أبواب أترار.",
+   "لا يبقى جنكيز خان. يرسل جيشًا مع مجرى النهر وآخر إلى الجبال، ويسير بثالث نحو الصحراء. ويتولى ابناه جغطاي وأوقطاي أترار.",
+   "المدينة حسنة التسليح، وقد أرسل الشاه مزيدًا من الرجال. أسبوعًا بعد أسبوع يهاجم المغول الأسوار، وأسبوعًا بعد أسبوع يُردون.",
+   "يفقد القائد قراجة الأمل. فيخرج من باب مع رجاله ويسلم نفسه. يحتقر الأخوان رجلًا يخون سيده فيأمران بقتله. ويتدفق فرسانهما من الباب نفسه.",
+   "يمسك إينالجق بالقلعة مع آخر رجاله. ويكتب الجويني أنه واصل القتال من سطح بعد نفاد سهامه، يرمي آجرًا تناوله إياه النساء.",
+   "يؤخذ إينالجق حيًا ويُعدم. وتقول قصة مشهورة إن فضة مذابة صُبت في عينيه وأذنيه. تُدمر أترار، وتمتد الحرب التي بدأت هنا حتى بحر قزوين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.88
+   ],
+   [
+    17.48,
+    10.59
+   ],
+   [
+    28.87,
+    8.56
+   ],
+   [
+    38.23,
+    13.41
+   ],
+   [
+    52.44,
+    10.41
+   ],
+   [
+    63.65,
+    12.72
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz on dokuz. Vali İnalcuk, Moğolistan'dan gelen dört yüz elli tüccarı casus diye öldürtmüş, mallarına el koymuştu. Şah onu cezalandırmayı reddetti ve bir elçiyi öldürttü. Şimdi Cengiz Han Otrar'ın kapılarındadır.",
+   "Cengiz Han kalmaz. Bir orduyu nehir boyunca aşağı, birini dağlara yollar, üçüncüsüyle çöle doğru gider. Otrar oğulları Çağatay ve Ögeday'a kalır.",
+   "Kent iyi silahlanmıştır ve şah daha çok asker yollamıştır. Moğollar haftalarca surlara saldırır, haftalarca geri atılırlar.",
+   "General Karaca umudunu yitirir. Adamlarıyla bir kapıdan çıkıp teslim olur. Kardeşler efendisine ihanet eden birini hor görür ve onu öldürtür. Atlıları aynı kapıdan içeri dolar.",
+   "İnalcuk son adamlarıyla iç kaleyi tutar. Cüveynî, okları bitince kadınların uzattığı tuğlaları atarak bir damdan dövüşmeyi sürdürdüğünü yazar.",
+   "İnalcuk canlı yakalanıp idam edilir. Ünlü bir hikâye, gözlerine ve kulaklarına erimiş gümüş döküldüğünü söyler. Otrar yıkılır, burada başlayan savaş Hazar Denizi'ne dek sürer."
+  ]
+ }
 }

@@ -39,19 +39,19 @@ phase 75 Along the causeways :: Every day the attackers fight along the causeway
 phase 60 Cortés nearly taken :: At the end of June the Spanish push too far into the city. Dozens are captured and sacrificed, and Cortés himself is only just pulled free. Many allies go home. :: attested=The defeat, the captives and the narrow escape.
 phase 90 House by house :: The allies return. Now the attackers pull down every house they take, so that nobody can shoot from the roofs. Inside, people starve. :: attested=The destruction of the city and the hunger.
 phase 60 The last emperor :: On 13 August Cuauhtémoc is caught in a canoe on the lake. The city that ruled Mexico is a ruin, and Mexico City is built on top of it. :: attested=The date and the capture on the water.
-unit s_al a foot 180 conquistador:.8,arquebusier:.1,conquistador-crossbow:.1 -2950,240,90,60,120 Alvarado's Spaniards :: From Tlacopan, on the western causeway.
+unit s_al a foot 180 spanish-1520:.8,spanish-1520-gun:.1,spanish-1520-crossbow:.1 -2950,240,90,60,120 Alvarado's Spaniards :: From Tlacopan, on the western causeway.
 . | !-1900,130 *0.98 | !-1050,-20 *0.95 | !-700,150,80 *0.8 | !-250,650,60 *0.75 | -150,750
 unit s_at a foot 16000 tlaxcalan -3150,260,90,220,350 Tlaxcalans :: Old enemies of the Mexica, and the largest group in the attack.
 . | -2200,170,90,90,700 | !-1250,20,90,90,700 *0.97 | !-1000,40,90,90,800 *0.93 | !-420,480,60,700,300 *0.85 | !-260,620 *0.84
-unit s_ol a foot 400 conquistador:.8,arquebusier:.1,conquistador-crossbow:.1 370,-4950,-3,60,150 Olid's and Cortés's Spaniards :: On the southern causeway.
+unit s_ol a foot 400 spanish-1520:.8,spanish-1520-gun:.1,spanish-1520-crossbow:.1 370,-4950,-3,60,150 Olid's and Cortés's Spaniards :: On the southern causeway.
 . | !200,-2600 *0.99 | !110,-1250 *0.95 | !60,-350 *0.75 | !30,350 *0.7 | 0,550
-unit s_oh a horse 86 conquistador-rider 520,-4750,-3,120,60 Riders :: All the horsemen of the three camps together. On the causeways they were of little use.
+unit s_oh a horse 86 spanish-1520-rider 520,-4750,-3,120,60 Riders :: All the horsemen of the three camps together. On the causeways they were of little use.
 . | 230,-4000,-3,60,120 | 200,-3000 | . | !40,-250,0,120,60 *0.9 | 20,150
 unit s_og a gun 3 cannon 330,-4800,-3,60,20 Cannon :: Cortés had 18 guns in all, some of them on the ships.
 . | !240,-3000 | !130,-1450 | !80,-650 | !40,-50 | .
 unit s_os a foot 20000 tlaxcalan 420,-5200,-3,300,300 Allies from Chalco and Huexotzinco :: 
 . | 260,-3300,-3,90,900 | !130,-1600,-3,90,900 *0.97 | !80,-900,0,300,500 *0.93 | !50,100,0,900,300 *0.86 | !20,380 *0.85
-unit s_sa a foot 200 conquistador:.8,arquebusier:.1,conquistador-crossbow:.1 120,3250,180,60,120 Sandoval's Spaniards :: He closed the northern causeway, the last way out.
+unit s_sa a foot 200 spanish-1520:.8,spanish-1520-gun:.1,spanish-1520-crossbow:.1 120,3250,180,60,120 Sandoval's Spaniards :: He closed the northern causeway, the last way out.
 . | !80,2300 *0.99 | !20,1550 *0.97 | !20,1450 *0.9 | !-20,1150 *0.88 | -20,1050
 unit s_sn a foot 15000 tlaxcalan 140,3450,180,250,300 Allies in the north :: 
 . | 110,2700,180,90,700 | !50,1900 *0.98 | !40,1700 *0.96 | !-40,1320,180,300,300 *0.91 | .

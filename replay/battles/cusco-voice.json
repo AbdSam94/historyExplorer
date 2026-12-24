@@ -33,5 +33,79 @@
   "After a week, the Spaniards know that they must take the fortress. Juan Pizarro breaks out, with fifty riders, and gallops away, as if he were fleeing. Then he turns, and attacks the fortress from behind. A stone hits his head. Days later, he dies.",
   "By night, the Spaniards and their allies climb the walls, with ladders. An Inca noble holds the last towers, until they are stormed.",
   "The city is safer now. But the siege goes on, for ten months. When fresh Spanish soldiers come, from Chile, Manco gives it up. He founds a small free state, in the mountains."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.46
+   ],
+   [
+    21.06,
+    13.7
+   ],
+   [
+    35.57,
+    14.94
+   ],
+   [
+    51.3,
+    17.34
+   ],
+   [
+    69.44,
+    10.7
+   ],
+   [
+    80.95,
+    19.67
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وستة وثلاثين. أُريد لمانكو إنكا أن يكون ملكًا يطيع الإسبان. لكنه يتسلل بعيدًا ويستنفر البلاد كلها. والآن التلال حول كوسكو سوداء من المحاربين. في المدينة مئة وتسعين إسبانيًا ونحو ألف حليف.",
+   "ينزل المحاربون من حصن ساكسايوامان. يلفون حجارة ساخنة بالقطن ويقذفونها بالمقاليع. تشتعل السقوف القشية، وسرعان ما يضيع معظم المدينة.",
+   "لا يمسك الإسبان إلا بمبنيين كبيرين عند الساحة الرئيسية. تخرج مجموعات صغيرة من الفرسان مرة بعد مرة. ويتعلم الإنكا إيقاف الخيل بالحبال والحجارة.",
+   "بعد أسبوع يدركون أن عليهم أخذ الحصن. يخرج خوان بيثارو بخمسين فارسًا ويعدو نحو الشمال الغربي كأنه يفر إلى ليما. ثم يستدير ويهاجم الحصن من الخلف. يصيب حجر رأسه فيموت بعد أيام.",
+   "يتسلق الإسبان وحلفاؤهم الأسوار بالسلالم ليلًا. ويتمسك نبيل اسمه كاويدي بآخر الأبراج حتى تُقتحم.",
+   "صارت المدينة أكثر أمانًا، لكن الحصار يستمر حتى مارس ألف وخمسمئة وسبعة وثلاثين. يهزم مانكو الإسبان مرة في أولانتايتامبو. وحين يأتي جنود إسبان جدد من تشيلي يرفع الحصار ويؤسس دولة حرة صغيرة في الجبال."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.98
+   ],
+   [
+    18.58,
+    11.09
+   ],
+   [
+    30.47,
+    11.56
+   ],
+   [
+    42.83,
+    16.34
+   ],
+   [
+    59.97,
+    9.3
+   ],
+   [
+    70.07,
+    16.03
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz otuz altı. Manco İnca'nın İspanyollara boyun eğen bir kral olması istenmişti. Sıvışıp bütün ülkeyi çağırıyor. Şimdi Cusco çevresindeki tepeler savaşçılardan kapkara. Kentte yüz doksan İspanyol ve bin kadar müttefik var.",
+   "Savaşçılar Sacsayhuamán kalesinden iniyor. Kızgın taşları pamuğa sarıp sapanla atıyorlar. Saz damlar tutuşuyor ve kısa sürede kentin çoğu yitiriliyor.",
+   "İspanyollar yalnız ana meydandaki iki büyük yapıyı elinde tutuyor. Küçük gruplar tekrar tekrar at sürüp çıkıyor. İnkalar atları ip ve taşla durdurmayı öğreniyor.",
+   "Bir hafta sonra kaleyi almaları gerektiğini anlıyorlar. Juan Pizarro elli atlıyla çıkıyor ve Lima'ya kaçıyormuş gibi kuzeybatıya dörtnala gidiyor. Sonra dönüp kaleye arkadan saldırıyor. Başına bir taş geliyor ve günler sonra ölüyor.",
+   "İspanyollar ve müttefikleri gece merdivenlerle surlara tırmanıyor. Cahuide adlı bir soylu, son kuleleri hücumla alınana dek tutuyor.",
+   "Kent artık daha güvende ama kuşatma Mart bin beş yüz otuz yediye dek sürüyor. Manco Ollantaytambo'da İspanyolları bir kez yeniyor. Şili'den yeni İspanyol askerleri gelince kuşatmayı bırakıyor ve dağlarda küçük, özgür bir devlet kuruyor."
+  ]
+ }
 }

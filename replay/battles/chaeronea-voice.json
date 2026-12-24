@@ -33,5 +33,79 @@
   "On the other wing, Alexander's men break through the Thebans. The Sacred Band is surrounded. It will not surrender.",
   "Now Philip stops. From higher ground, his long pikes push forward again. The Athenians are caught in the valley. More than a thousand are killed, and two thousand are taken.",
   "The Sacred Band lies dead where it stood. A stone lion still marks a grave here, and it is probably theirs. Philip now leads all of Greece. In two years he will be dead, and Alexander will be king."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.04
+   ],
+   [
+    20.64,
+    14.65
+   ],
+   [
+    36.09,
+    12.5
+   ],
+   [
+    49.39,
+    8.27
+   ],
+   [
+    58.46,
+    12.1
+   ],
+   [
+    71.36,
+    13.35
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وثمانية وثلاثين قبل الميلاد. ينزل فيليب الثاني المقدوني من فوكيس بنحو اثنين وثلاثين ألف رجل. تسد أثينا وطيبة وأصدقاؤهما السهل من التلال إلى النهر بخط طوله نحو أربعة كيلومترات.",
+   "يواجه فيليب نفسه الأثينيين عند التلال. ويقف ابنه الإسكندر، وعمره ثماني عشرة سنة، على الجناح الآخر مع خيرة الضباط مقابل الطيبيين وفرقتهم المقدسة.",
+   "يتراجع جناح فيليب ببطء. يندفع الأثينيون خلفه صائحين أنهم سيطاردونه حتى مقدونيا. يتمدد خطهم وتنفتح فيه الثغرات.",
+   "يحطم جناح الإسكندر الطرف الطيبي من الخط. تُحاصر الفرقة المقدسة وترفض الاستسلام.",
+   "من أرض أعلى يندفع حملة رماح فيليب إلى الأمام من جديد. يُحصر الأثينيون في الوادي، فيُقتل أكثر من ألف ويؤسر ألفين.",
+   "يفر الحلفاء عبر الممر إلى ليباديا. وترقد الفرقة المقدسة ميتة حيث وقفت. يقود فيليب الآن اليونان كلها، وبعد عامين سيقودها الإسكندر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.99
+   ],
+   [
+    16.59,
+    12.1
+   ],
+   [
+    29.49,
+    9.8
+   ],
+   [
+    40.09,
+    6.31
+   ],
+   [
+    47.21,
+    9.75
+   ],
+   [
+    57.76,
+    11.07
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz otuz sekiz. Makedonya Kralı İkinci Filip yaklaşık otuz iki bin askerle Phokis yolundan iner. Atina, Teb ve dostları ovayı tepelerden nehre kadar yaklaşık dört kilometrelik bir hatla kapatır.",
+   "Filip tepelerin yanında Atinalıların karşısındadır. On sekiz yaşındaki oğlu İskender, en iyi subaylarla öteki kanatta, Teblilerin ve Kutsal Bölük'ün karşısında durur.",
+   "Filip'in kanadı yavaşça geriler. Atinalılar onu Makedonya'ya kadar kovalayacaklarını bağırarak peşinden koşar. Hatları uzar, boşluklar açılır.",
+   "İskender'in kanadı hattın Teb ucunu ezip geçer. Kutsal Bölük kuşatılır ve teslim olmayı reddeder.",
+   "Filip'in kargılı askerleri daha yüksek yerden yeniden ileri iter. Atinalılar vadide sıkışır. Binden fazlası ölür, iki bini esir düşer.",
+   "Müttefikler geçitten Lebadeia'ya kaçar. Kutsal Bölük durduğu yerde ölü yatar. Artık bütün Yunanistan'a Filip önderlik eder, iki yıl sonra da İskender edecektir."
+  ]
+ }
 }

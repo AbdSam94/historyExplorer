@@ -2263,8 +2263,10 @@
   "like": "plate-man",
   "chest": "#a8232c",
   "tunic": "#a8232c",
+  "helmet": "burgonet",
   "shield": "none",
-  "weapon": "sword"
+  "weapon": "sword",
+  "beard": true
  },
  "maltese": {
   "tunic": "#b8a883",
@@ -3020,5 +3022,134 @@
  },
  "traction-trebuchet": {
   "model": "traction-trebuchet"
+ },
+ "liburnian": {
+  "model": "liburnian"
+ },
+ "heavy-galley": {
+  "model": "heavy-galley"
+ },
+ "almohad-guard": {
+  "like": "almoravid",
+  "skin": "#3f2a1e",
+  "tunic": "#e3dcc8",
+  "cap": "#e3dcc8",
+  "trousers": "#e3dcc8",
+  "weapon": "pike",
+  "shield": "big",
+  "shieldColor": "#e8dfc6"
+ },
+ "foot-1400": {
+  "tunic": "#9a8560",
+  "trousers": "#5b4a3a",
+  "armour": "linen",
+  "helmet": "kettle",
+  "weapon": "halberd"
+ },
+ "teuton-rider-1400": {
+  "like": "plate-rider",
+  "chest": "#e9e2d2",
+  "cloth": "#e9e2d2",
+  "weapon": "lance"
+ },
+ "hospitaller-1400": {
+  "like": "plate-man",
+  "tunic": "#23262b",
+  "chest": "#23262b",
+  "patches": [
+   "#efe8d6"
+  ]
+ },
+ "handgunner-1450": {
+  "tunic": "#6a5540",
+  "trousers": "#7a3a2e",
+  "armour": "linen",
+  "helmet": "kettle",
+  "weapon": "handgun",
+  "bayonet": false
+ },
+ "talbot": {
+  "mount": true,
+  "tunic": "#8e2f3a",
+  "trousers": "#4a3a4a",
+  "cloak": "#a8322c",
+  "helmet": "cap",
+  "cap": "#5b2a4a",
+  "weapon": "sword",
+  "coat": "#ece6da",
+  "cloth": "#a8322c"
+ },
+ "spanish-1520": {
+  "like": "conquistador",
+  "helmet": "kettle",
+  "armour": "linen"
+ },
+ "spanish-1520-captain": {
+  "like": "conquistador",
+  "helmet": "kettle"
+ },
+ "spanish-1520-rider": {
+  "like": "conquistador-rider",
+  "helmet": "kettle",
+  "armour": "mail"
+ },
+ "spanish-1520-gun": {
+  "like": "conquistador",
+  "helmet": "cap",
+  "cap": "#3a2f2a",
+  "armour": "none",
+  "weapon": "musket",
+  "bayonet": false,
+  "shield": "none"
+ },
+ "spanish-1520-crossbow": {
+  "like": "conquistador",
+  "helmet": "kettle",
+  "armour": "linen",
+  "weapon": "crossbow",
+  "shield": "none"
+ },
+ "pancerny": {
+  "like": "light-spear-rider",
+  "tunic": "#8e2f2a",
+  "armour": "mail",
+  "coif": true,
+  "helmet": "cap",
+  "cap": "#6b4a30",
+  "moustache": true
+ },
+ "ming-handgun": {
+  "like": "ming",
+  "weapon": "handgun",
+  "barrel": "#9a7440"
+ },
+ "elephant-armoured": {
+  "model": "elephantPlates"
+ },
+ "inca-quilted": {
+  "like": "inca",
+  "tunic": "#efe8d6",
+  "helmet": "quilted",
+  "cap": "#e2d3ae",
+  "weapon": "spear",
+  "plume": "#a8322c"
+ },
+ "inca-sword": {
+  "like": "inca-quilted",
+  "tunic": "#a8322c",
+  "weapon": "sword",
+  "metal": "#c3c8cc",
+  "plume": "#a8322c"
+ },
+ "hospitaller-1396": {
+  "like": "man-at-arms-1350-rider",
+  "chest": "#23262b",
+  "tunic": "#23262b",
+  "patches": [
+   "#efe8d6"
+  ],
+  "weapon": "spear",
+  "cloth": "#23262b",
+  "shieldColor": "#23262b"
  }
 }

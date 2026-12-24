@@ -121,7 +121,7 @@
     "About 4,000"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 7,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 8,300."
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -138,9 +138,65 @@
    "oak": 0.9,
    "bush": 0.4,
    "groves": 50,
-   "open": 3500,
+   "open": 3108,
    "hills": 114
-  }
+  },
+  "streams": [
+   {
+    "name": "Lidoire",
+    "width": 36,
+    "line": [
+     [
+      2313,
+      -1644
+     ],
+     [
+      1778,
+      -1703
+     ],
+     [
+      1266,
+      -1806
+     ],
+     [
+      770,
+      -1619
+     ],
+     [
+      402,
+      -1420
+     ],
+     [
+      24,
+      -1497
+     ],
+     [
+      -465,
+      -1747
+     ],
+     [
+      -1009,
+      -2004
+     ],
+     [
+      -1661,
+      -1843
+     ],
+     [
+      -2390,
+      -1328
+     ],
+     [
+      -2810,
+      -647
+     ],
+     [
+      -3027,
+      -28
+     ]
+    ]
+   }
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -189,7 +245,7 @@
    "end": "08:15",
    "play": 41,
    "title": "Three hundred guns",
-   "text": "He attacks the camp on foot. Jean Bureau, the king's master of artillery, has up to 300 guns behind the wall. One shot goes through several men.",
+   "text": "His men attack the camp on foot. He alone stays on his white horse. Jean Bureau, the king's master of artillery, has up to 300 guns behind the wall. One shot goes through several men.",
    "sure": [
     [
      "attested",
@@ -423,11 +479,11 @@
    "look": [
     [
      "crossbow",
-     1.0
+     0.6
     ],
     [
-     "arquebusier",
-     1.0
+     "handgunner-1450",
+     0.4
     ]
    ],
    "fight": [
@@ -1032,10 +1088,10 @@
    "id": "e_t",
    "side": "b",
    "kind": "horse",
-   "label": "John Talbot",
+   "label": "Talbot's horsemen",
    "men": 1300,
    "led": "John Talbot",
-   "about": "Earl of Shrewsbury, nearly 70. He fought without armour, because he had promised the French king never to wear it against him.",
+   "about": "They rode through the night and got down from their horses to attack the camp.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1052,21 +1108,6 @@
     [
      "06:04",
      "06:29",
-     "front"
-    ],
-    [
-     "08:04",
-     "08:14",
-     "front"
-    ],
-    [
-     "08:17",
-     "09:14",
-     "front"
-    ],
-    [
-     "09:17",
-     "09:59",
      "front"
     ]
    ],
@@ -1144,7 +1185,7 @@
      0.05
     ],
     [
-     "07:32",
+     "08:15",
      863.0,
      831.0,
      220.0,
@@ -1156,6 +1197,132 @@
      0.05
     ],
     [
+     "09:15",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "10:00",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ],
+    [
+     "10:45",
+     863.0,
+     831.0,
+     220.0,
+     360.0,
+     90.0,
+     0,
+     0,
+     0.973,
+     0.05
+    ]
+   ],
+   "until": "07:30",
+   "extra": true
+  },
+  {
+   "id": "e_td",
+   "side": "b",
+   "kind": "foot",
+   "label": "Talbot's men on foot",
+   "men": 1299,
+   "led": "John Talbot",
+   "about": "They attacked the camp without their horses.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "plate-man",
+     1.0
+    ],
+    [
+     "longbow",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:04",
+     "08:14",
+     "front"
+    ],
+    [
+     "08:17",
+     "09:14",
+     "front"
+    ],
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     863.0,
+     831.0,
+     220.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:30",
+     863.0,
+     831.0,
+     220.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:30",
+     863.0,
+     831.0,
+     220.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     863.0,
+     831.0,
+     220.0,
+     420.0,
+     80.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
      "08:06",
      291.0,
      158.0,
@@ -1164,7 +1331,7 @@
      80.0,
      0,
      0,
-     0.9136,
+     0.9325,
      0.25
     ],
     [
@@ -1250,6 +1417,201 @@
      0,
      0.2079,
      0.85
+    ]
+   ],
+   "from": "07:30"
+  },
+  {
+   "id": "e_tj",
+   "side": "b",
+   "kind": "horse",
+   "label": "John Talbot",
+   "men": 1,
+   "led": "John Talbot",
+   "about": "Earl of Shrewsbury, nearly 70. He wore a cap and a red cloak and no armour, because he had promised the French king never to wear it against him.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "talbot",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:17",
+     "09:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "05:30",
+     3600.0,
+     1230.0,
+     300.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:06",
+     2110.0,
+     930.0,
+     290.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:30",
+     2110.0,
+     930.0,
+     290.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "06:33",
+     2110.0,
+     930.0,
+     290.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:18",
+     800.0,
+     760.0,
+     220.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:30",
+     800.0,
+     760.0,
+     220.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:32",
+     800.0,
+     760.0,
+     220.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:06",
+     300.0,
+     330.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "08:15",
+     300.0,
+     330.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:15",
+     300.0,
+     330.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:17",
+     300.0,
+     330.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "09:51",
+     300.0,
+     300.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     0.706,
+     0.25
+    ],
+    [
+     "10:00",
+     300.0,
+     300.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "10:45",
+     300.0,
+     300.0,
+     180.0,
+     10.0,
+     10.0,
+     0,
+     0,
+     0.02,
+     0.05
     ]
    ]
   },
@@ -1516,7 +1878,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ],
     [

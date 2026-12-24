@@ -1207,7 +1207,7 @@
      1.0
     ],
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1403,7 +1403,7 @@
      1.0
     ],
     [
-     "swordsman",
+     "foot-1400",
      1.0
     ]
    ],
@@ -1669,12 +1669,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rider",
-     1.0
+     "plate-rider",
+     0.4
     ],
     [
-     "horse-archer",
-     1.0
+     "light-spear-rider",
+     0.6
     ]
    ],
    "fight": [
@@ -1939,12 +1939,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "crusader",
-     1.0
+     "hospitaller-1400",
+     0.6
     ],
     [
-     "knight",
-     1.0
+     "plate-man",
+     0.4
     ]
    ],
    "fight": [
@@ -2210,7 +2210,11 @@
    "look": [
     [
      "rider",
-     1.0
+     0.6
+    ],
+    [
+     "light-spear-rider",
+     0.4
     ]
    ],
    "fight": [],

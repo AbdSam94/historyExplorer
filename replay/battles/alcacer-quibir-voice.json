@@ -33,5 +33,79 @@
   "The sultan gets on his horse, to hold his men together. It is too much for him, and he dies. The news is kept from his soldiers, until the battle is won.",
   "The riders come round both sides, and the Portuguese wings give way. After four hours, almost all of the men are dead, or caught. Sebastian rides into the enemy, and is never seen again.",
   "The Moroccan prince drowns in the river, as he flees. So three kings die on one day. Portugal has no heir. Two years later, the king of Spain takes it. For centuries, people will hope that Sebastian might come back."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.2
+   ],
+   [
+    23.8,
+    12.03
+   ],
+   [
+    36.63,
+    16.91
+   ],
+   [
+    54.34,
+    10.28
+   ],
+   [
+    65.41,
+    14.83
+   ],
+   [
+    81.04,
+    16.52
+   ]
+  ],
+  "lines": [
+   "سيباستيان ملك البرتغال عمره أربعة وعشرون ويحلم بحملة صليبية. في الرابع من أغسطس ألف وخمسمئة وثمانية وسبعين يقف عميقًا داخل المغرب بثلاثة وعشرين ألف رجل في حر رهيب وخلفه مجرى ماء. ومعه أبو عبد الله الذي يريد استعادة عرشه الضائع.",
+   "السلطان عبد الملك مريض جدًا ويُحمل على محفة. جيشه أكبر بكثير. يتقدم في هلال واسع والفرسان في طرفيه ليطبق على البرتغاليين.",
+   "يبدأ الطرفان بالبنادق والمدافع. يُقتل مبكرًا بقذيفة مدفع توماس ستوكلي، وهو مغامر إنجليزي يقود الإيطاليين. يهجم قلب المسيحيين ويغرز انبعاجًا عميقًا في الخط المغربي.",
+   "يركب عبد الملك حصانه ليجمع رجاله. لكن ذلك فوق طاقته فيموت. ويُخفى الخبر عن جنوده حتى تُكسب المعركة.",
+   "يلتف الفرسان من الجانبين وينهار جناحا الجيش البرتغالي. بعد أربع ساعات يكون الجميع تقريبًا قتلى أو أسرى. يندفع سيباستيان بحصانه بين الأعداء ولا يُرى بعدها أبدًا.",
+   "يغرق أبو عبد الله في النهر وهو يفر. فيموت ثلاثة ملوك في يوم واحد. ويصير أحمد المنصور سلطانًا على مغرب غني مهاب. وليس للبرتغال وريث، فيأخذها ملك إسبانيا بعد عامين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.08
+   ],
+   [
+    19.68,
+    11.29
+   ],
+   [
+    31.77,
+    13.5
+   ],
+   [
+    46.08,
+    9.89
+   ],
+   [
+    56.77,
+    12.71
+   ],
+   [
+    70.28,
+    14.09
+   ]
+  ],
+  "lines": [
+   "Portekiz kralı Sebastião yirmi dört yaşında ve bir haçlı seferi düşlüyor. Dört Ağustos bin beş yüz yetmiş sekizde yirmi üç bin kişiyle Fas'ın derinlerinde, korkunç sıcakta, arkasında bir dereyle duruyor. Yanında yitirdiği tahtını geri isteyen Ebu Abdullah var.",
+   "Sultan Abdülmelik çok hasta ve tahtırevanda taşınıyor. Ordusu çok daha büyük. Portekizlileri sarmak için iki ucunda atlılarla geniş bir hilal halinde ilerliyor.",
+   "İki taraf da tüfek ve topla başlıyor. İtalyanları yöneten İngiliz serüvenci Thomas Stukley erkenden bir gülleyle ölüyor. Hıristiyan merkezi hücum edip Fas hattında derin bir girinti açıyor.",
+   "Abdülmelik adamlarını bir arada tutmak için atına biniyor. Bu ona fazla geliyor ve ölüyor. Haber savaş kazanılana dek askerlerinden saklanıyor.",
+   "Atlılar iki yandan dolanıyor, Portekiz ordusunun kanatları çöküyor. Dört saat sonra neredeyse herkes ölü ya da esir. Sebastião düşmanın içine at sürüyor ve bir daha hiç görülmüyor.",
+   "Ebu Abdullah kaçarken nehirde boğuluyor. Böylece bir günde üç kral ölüyor. Ahmed el-Mansur zengin ve korkulan bir Fas'ın sultanı oluyor. Portekiz'in vârisi yok ve iki yıl sonra İspanya kralı onu alıyor."
+  ]
+ }
 }

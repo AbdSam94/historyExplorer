@@ -33,5 +33,79 @@
   "Then Tsar Peter leads his army out of the camp, and draws it up in two lines, with its guns. About four thousand Swedish foot soldiers stand opposite twenty-two thousand.",
   "The Swedes walk into the fire, without shooting back. Their right wing even breaks the first Russian line. But on the left, a gap opens, and the Russians pour in.",
   "Within half an hour, it is over. Charles escapes to the Ottomans, with about fifteen hundred men. Three days later, the rest surrender. From now on, Russia is the great power of the north."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.93
+   ],
+   [
+    21.53,
+    13.38
+   ],
+   [
+    35.71,
+    11.31
+   ],
+   [
+    47.81,
+    13.75
+   ],
+   [
+    62.36,
+    12.11
+   ],
+   [
+    75.27,
+    14.56
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وتسعة. غزا كارل الثاني عشر روسيا، وأفنى أسوأ شتاء في الذاكرة نصف جيشه. هو جريح يُحمل على محفة، ولم يبقَ لرجاله إلا القليل من البارود. في الظلام يصطفون أمام خط من الحصون الروسية الصغيرة.",
+   "الخطة أن يندفعوا متجاوزين الحصون دون توقف. وهذا ما يفعله معظم الأرتال. أما الجنرال روس فيتأخر ويهاجم أحد الحصون مرة بعد مرة.",
+   "يتجمع السويديون في العراء وراء الحصون وينتظرون روس. ثلث مشاتهم مفقود. تحاصره القوات الروسية في الغابة فيستسلم.",
+   "يقود القيصر بطرس اثنتين وأربعين كتيبة خارج المعسكر ويصفها في خطين مع مدافعها. يقف نحو أربعة آلاف راجل سويدي في مواجهة اثنين وعشرين ألفًا.",
+   "يسير السويديون في النار دون أن يردوا. بل يكسر جناحهم الأيمن الخط الروسي الأول. لكن ثغرة تنفتح على اليسار ويتدفق الروس عبرها.",
+   "خلال نصف ساعة ينتهي كل شيء. يفر كارل إلى العثمانيين بنحو ألف وخمسمئة رجل، ويستسلم الباقون بعد ثلاثة أيام. من الآن روسيا هي القوة الكبرى في الشمال."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.39
+   ],
+   [
+    17.99,
+    8.7
+   ],
+   [
+    27.49,
+    10.66
+   ],
+   [
+    38.94,
+    9.25
+   ],
+   [
+    48.99,
+    10.11
+   ],
+   [
+    59.9,
+    10.82
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz dokuz. On ikinci Karl Rusya'ya girmiş, hatırlanan en kötü kış ordusunu yarıya indirmiştir. Yaralıdır, sedyeyle taşınır. Askerlerinin barutu azdır. Karanlıkta bir dizi küçük Rus kalesinin önünde dizilirler.",
+   "Plan, kaleleri durmadan geçmektir. Kolların çoğu öyle yapar. General Roos ise geride kalıp bir kaleye tekrar tekrar saldırır.",
+   "İsveçliler kalelerin ötesinde açıkta toplanıp Roos'u bekler. Piyadelerinin üçte biri yoktur. Rus birlikleri onu ormanda kuşatır, o da teslim olur.",
+   "Çar Petro kırk iki taburu kamptan çıkarıp toplarıyla iki hatta dizer. Yaklaşık dört bin İsveç yayası yirmi iki bin kişinin karşısındadır.",
+   "İsveçliler karşılık vermeden ateşin içine yürür. Sağ kanatları ilk Rus hattını bile yarar. Ama solda bir boşluk açılır ve Ruslar içeri akar.",
+   "Yarım saatte her şey biter. Karl yaklaşık bin beş yüz adamla Osmanlılara sığınır. Kalanlar üç gün sonra teslim olur. Artık kuzeyin büyük gücü Rusya'dır."
+  ]
+ }
 }

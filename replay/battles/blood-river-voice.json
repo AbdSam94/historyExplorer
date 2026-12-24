@@ -33,5 +33,79 @@
   "Pretorius sends out riders, to break the crowd apart. The best Zulu regiments come to the river now. But the men who flee run into them.",
   "Many try to hide, in the river, and in the gully, and are shot there. The water turns red. For three hours, Boers on horseback hunt the rest.",
   "The Boers count more than three thousand dead Zulu. Of themselves, three are wounded. For Boers, the sixteenth of December became a holy day. For others, it was a day of conquest. Since nineteen ninety-five, South Africa has kept it as the Day of Reconciliation."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    27.15
+   ],
+   [
+    28.75,
+    14.77
+   ],
+   [
+    44.32,
+    16.98
+   ],
+   [
+    62.1,
+    13.05
+   ],
+   [
+    75.95,
+    12.07
+   ],
+   [
+    88.82,
+    21.76
+   ]
+  ],
+  "lines": [
+   "في فبراير ألف وثمانمئة وثمانية وثلاثين أمر الملك دينغاني بقتل قائد البوير بيت ريتيف ورجاله. والآن يقود أندريس بريتوريوس أربعمئة وأربعة وستين من البوير إلى بلاد الزولو. في ليلة السادس عشر من ديسمبر يجلسون في حلقة من العربات بين نهر ومجرى جاف. الضباب كثيف. يعلقون المصابيح على السياط.",
+   "عبر آلاف من جنود الزولو النهر في الظلام. حين تشرق الشمس تكون السماء صافية وهم جالسون قرب العربات صفًا خلف صف. وما زال آخرون على الضفة البعيدة.",
+   "على الزولو أن يأتوا من الجانب المفتوح الوحيد. يرمي البوير وخدمهم ومدفعان صغيران الحشد بأسرع ما يستطيعون التلقيم. ويصل حملة الرماح إلى العربات مرة بعد مرة ثم يتراجعون.",
+   "يرسل بريتوريوس فرسانًا ليفرقوا الحشد. ويأتي ندليلا الآن بأفضل أفواجه، التروس السوداء والبيضاء، إلى النهر، لكن الفارين يصطدمون بها.",
+   "يحاول كثيرون الاختباء في النهر والمجرى الجاف فيُقتلون هناك بالرصاص. يحمر الماء. ويطارد البوير الباقين على الخيل ثلاث ساعات.",
+   "يعد البوير أكثر من ثلاثة آلاف قتيل من الزولو. وجُرح منهم ثلاثة بينهم بريتوريوس. صار السادس عشر من ديسمبر يومًا مقدسًا للبوير، ويوم احتلال لغيرهم. ومنذ ألف وتسعمئة وخمسة وتسعين تحييه جنوب أفريقيا يومًا للمصالحة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.23
+   ],
+   [
+    24.83,
+    10.48
+   ],
+   [
+    36.11,
+    13.54
+   ],
+   [
+    50.45,
+    10.66
+   ],
+   [
+    61.91,
+    9.09
+   ],
+   [
+    71.8,
+    17.51
+   ]
+  ],
+  "lines": [
+   "Şubat bin sekiz yüz otuz sekizde kral Dingane Boer önderi Piet Retief'i ve adamlarını öldürttü. Şimdi Andries Pretorius dört yüz altmış dört Boer'i Zulu ülkesine götürüyor. On altı Aralık'a bağlanan gece bir nehirle bir hendek arasında arabalardan bir halkanın içinde oturuyorlar. Sis yoğun. Kırbaçlara fener asıyorlar.",
+   "Karanlıkta binlerce Zulu askeri nehri geçti. Güneş doğduğunda gök açık ve onlar arabaların yakınında sıra sıra oturuyor. Ötekiler hâlâ karşı kıyıda.",
+   "Zulular tek açık yandan gelmek zorunda. Boerler, hizmetkârları ve iki küçük top, doldurabildikleri hızla kalabalığa ateş ediyor. Mızraklı adamlar tekrar tekrar arabalara ulaşıp geri çekiliyor.",
+   "Pretorius kalabalığı dağıtmak için atlılar çıkarıyor. Ndlela şimdi en iyi alaylarını, Kara ve Ak Kalkanlar'ı nehre getiriyor ama kaçanlar onlara çarpıyor.",
+   "Birçoğu nehirde ve hendekte saklanmaya çalışıyor, orada vuruluyor. Su kızıla dönüyor. Atlı Boerler kalanları üç saat kovalıyor.",
+   "Boerler üç binden fazla Zulu ölüsü sayıyor. Kendilerinden Pretorius dahil üç kişi yaralı. On altı Aralık Boerler için kutsal gün, başkaları için bir fetih günü oldu. Güney Afrika onu bin dokuz yüz doksan beşten beri Uzlaşma Günü olarak anıyor."
+  ]
+ }
 }

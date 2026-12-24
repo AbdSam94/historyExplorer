@@ -38,6 +38,9 @@ extra k_r
 craft o_j ship-boat-turk
 craft o_1 ship-boat-turk
 craft o_c ship-boat-turk
+extra o_w,k_r
+strength a and 8,000 from Sicily in September
+effect {"kind":"fire","r":-90,"f":690,"width":34,"depth":30,"from":"13:00","until":"13:40","note":"The siege tower, broken by a gun hidden low in the wall."}
 phase 60 06:00 18 May 1565: the sails :: Sultan Suleiman the Magnificent sends almost 200 ships and more than 30,000 men to Malta. The island belongs to the Knights of Saint John. Grand Master Jean de Valette is about 70 years old and has some 6,000 people who can fight. :: attested=The date, the fleet and the defenders. ; disputed=The Ottoman army: estimates go from 22,000 to 48,000.
 phase 120 The little fort :: The Ottomans first want Saint Elmo, because it closes the harbour for their fleet. They think that it needs a few days. Three dozen guns turn the walls into rubble. Every night boats bring fresh men over and take the wounded away. :: attested=The guns, the rubble and the boats at night.
 phase 90 Thirty days :: The fort falls on 23 June, after almost a month. Some 1,500 defenders are dead, but also 6,000 Ottomans, among them half of the Janissaries in the army. The old corsair Dragut is killed too. Both sides cut off the heads of prisoners. :: attested=The date, the losses on both sides and the killings. ; disputed=Who fired the shot that killed Dragut.
@@ -70,6 +73,8 @@ unit o_b b ship;hauled 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissar
 - | - | - | !700,-80,-90 *0.05 @0-0.6 | - | -
 unit o_g b gun 65 culverin@#a8493a@turban@#a8754f:0.7,great-gun@#a8493a@turban@#a8754f:0.3 3300,1650,180,500,40 Ottoman guns :: They fired about 130,000 balls, one defender wrote.
 2200,-700 | !900,-1700,90,500,40 | !. | !0,1500,180,1200,40 @0-1 | !. | ~2700,3200,120 @0-1
+unit o_w b gun 1 siege-tower-hides -130,1100,180,30,30 Siege tower :: It came against Fort St Michael in late August, covered with wet leather. A hidden gun low in the wall broke it with chain shot.
+- | - | - | - | !-90,690 @0-0.4 *0.02 | -
 unit o_f b ship;wet 130 galley -1000,-4200,120,500,400 Ottoman fleet :: It lay in a southern bay first and came to the harbour north of Sciberras when St Elmo had fallen.
 - | - | - | 2300,-3500,180,300,500 | . | .
 doubt disputed The size of the Ottoman army :: De Valette himself once wrote 15,000 and later 40,000. The official historian of the order counts about 30,000. The replay shows 33,000.

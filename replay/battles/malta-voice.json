@@ -33,5 +33,79 @@
   "The Ottomans drag a hundred small boats over the hill, into the inner harbour. In July, a thousand Janissaries row towards the town of Senglea. Five hidden guns, at the water, wait until they are near. After two salvos, nearly all the boats are gone, and eight hundred men are dead.",
   "In August, the walls of the town of Birgu are broken, and all seems lost. Then, suddenly, the attackers turn back. Horsemen have raided their camp, and they think that a relief army has come. Later that month, by one account, old de Valette himself leads men to the broken wall.",
   "In September, about eight thousand men from Sicily land in the north. The Ottomans, tired and sick, go back to their ships, and lose one more fight. Perhaps twenty-five thousand of them are dead. On the bare hill, the Knights build a new city, and call it Valletta."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.81
+   ],
+   [
+    23.41,
+    20.81
+   ],
+   [
+    45.02,
+    19.5
+   ],
+   [
+    65.33,
+    21.13
+   ],
+   [
+    87.26,
+    24.52
+   ],
+   [
+    112.57,
+    21.48
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وخمسة وستين. يرسل السلطان سليمان القانوني نحو مئتي سفينة وأكثر من ثلاثين ألف رجل إلى مالطا. الجزيرة لفرسان القديس يوحنا. المقدم الأكبر جان دي فاليت عمره نحو سبعين سنة ولديه نحو ستة آلاف قادر على القتال.",
+   "يريد العثمانيون أولًا حصن سانت إلمو لأنه يغلق المرفأ أمام أسطولهم. ويظنون أنه يحتاج إلى أيام قليلة. تحول ثلاث دزينات من المدافع الأسوار إلى ركام. وكل ليلة تنقل القوارب رجالًا جددًا إليه وتعود بالجرحى.",
+   "يسقط الحصن في الثالث والعشرين من يونيو بعد نحو شهر. قُتل نحو ألف وخمسمئة مدافع، ولكن أيضًا ستة آلاف عثماني، بينهم نصف الإنكشارية في الجيش. ويُقتل القرصان العجوز طرغود أيضًا. ويقطع الجانبان رؤوس الأسرى.",
+   "يجر العثمانيون مئة قارب صغير فوق التل إلى المرفأ الداخلي. في الخامس عشر من يوليو يجدف ألف إنكشاري نحو سنغليا. تنتظر خمسة مدافع مخفية عند الماء حتى يقتربوا. وبعد رشقتين تختفي كل القوارب تقريبًا ويموت ثمانمئة رجل.",
+   "في السابع من أغسطس تنثلم أسوار بيرغو وتبدو البلدة ضائعة. ثم يرجع المهاجمون فجأة. فقد أغار فرسان من مدينا على معسكرهم، وظنوا أن جيش نجدة قد وصل. وفي وقت لاحق من أغسطس يقود دي فاليت العجوز بنفسه رجالًا إلى السور المثلوم، بحسب إحدى الروايات.",
+   "في السابع من سبتمبر ينزل نحو ثمانية آلاف رجل من صقلية في الشمال. يعود العثمانيون متعبين ومرضى إلى سفنهم ويخسرون قتالًا آخر. ربما مات منهم خمسة وعشرون ألفًا. وعلى التل الأجرد يبني الفرسان مدينة جديدة ويسمونها فاليتا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.77
+   ],
+   [
+    18.37,
+    14.66
+   ],
+   [
+    33.83,
+    16.73
+   ],
+   [
+    51.36,
+    17.3
+   ],
+   [
+    69.46,
+    20.09
+   ],
+   [
+    90.35,
+    16.38
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz altmış beş. Kanuni Sultan Süleyman Malta'ya iki yüze yakın gemi ve otuz binden fazla adam yolluyor. Ada Aziz Yuhanna Şövalyeleri'nin. Büyük Üstat Jean de Valette yaklaşık yetmiş yaşında ve savaşabilecek altı bin kadar kişisi var.",
+   "Osmanlılar önce limanı donanmalarına kapatan Saint Elmo'yu istiyor. Birkaç günde alınacağını sanıyorlar. Üç düzine top surları moloza çeviriyor. Her gece tekneler taze adam getiriyor ve yaralıları götürüyor.",
+   "Kale neredeyse bir ay sonra, yirmi üç Haziran'da düşüyor. Bin beş yüz kadar savunmacı öldü, ama ordudaki yeniçerilerin yarısı dahil altı bin Osmanlı da. Yaşlı korsan Turgut Reis de öldürülüyor. İki taraf da esirlerin başını kesiyor.",
+   "Osmanlılar yüz küçük tekneyi tepeden aşırıp iç limana indiriyor. On beş Temmuz'da bin yeniçeri Senglea'ya kürek çekiyor. Su kıyısındaki beş gizli top onlar yaklaşana dek bekliyor. İki salvodan sonra teknelerin neredeyse hepsi yok, sekiz yüz kişi ölü.",
+   "Yedi Ağustos'ta Birgu surları yıkılıyor ve kent kaybedilmiş görünüyor. Sonra saldıranlar birden geri dönüyor. Mdina'dan atlılar kamplarını basmış, onlar da bir yardım ordusunun geldiğini sanmış. Bir anlatıya göre ağustosun ilerisinde yaşlı de Valette adamları yıkık sura kendisi götürüyor.",
+   "Yedi Eylül'de Sicilya'dan yaklaşık sekiz bin adam kuzeyde karaya çıkıyor. Yorgun ve hasta Osmanlılar gemilerine dönüyor ve bir dövüş daha kaybediyor. Belki yirmi beş bini öldü. Şövalyeler çıplak tepede yeni bir kent kurup ona Valletta diyor."
+  ]
+ }
 }

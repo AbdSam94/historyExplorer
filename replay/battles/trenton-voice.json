@@ -33,5 +33,79 @@
   "Colonel Rall gathers his men in a field outside the town, and leads them back in. They are shot at from three sides, and he falls from his horse.",
   "Two regiments give up, in an orchard. The third tries to reach the bridge. But the Americans are already there.",
   "Around nine hundred prisoners cross the river, with Washington. New soldiers sign up. The revolution lives."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.49
+   ],
+   [
+    21.09,
+    9.69
+   ],
+   [
+    31.58,
+    13.62
+   ],
+   [
+    46.0,
+    11.99
+   ],
+   [
+    58.79,
+    8.2
+   ],
+   [
+    67.79,
+    9.9
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وستة وسبعين. جيش واشنطن متجمد ومهزوم ويوشك على العودة إلى بيوته. في عاصفة من الثلج والجليد ينقل ألفين وأربعمئة رجل وثمانية عشر مدفعًا عبر نهر ديلاوير. وقد تأخروا ثلاث ساعات.",
+   "في الثامنة يدخل رتل بقيادة غرين من الشمال وآخر بقيادة سوليفان على طول النهر. ويصلان بفارق دقائق.",
+   "يركض الهيسيون من البيوت. تطلق المدافع الأمريكية مباشرة على طول الشارعين. ويُجرح ملازم شاب اسمه جيمس مونرو وهم يستولون على مدافع الهيسيين.",
+   "يجمع العقيد رال رجاله في حقل خارج البلدة ويقودهم عائدًا إليها. تُطلق عليهم النار من ثلاث جهات ويسقط عن حصانه.",
+   "يستسلم فوجان في بستان. ويحاول الثالث الوصول إلى الجسر لكن سوليفان سبقه إليه.",
+   "يعبر نحو تسعمئة أسير النهر مع واشنطن. لم يُقتل أي أمريكي في القتال. يتطوع جنود جدد وتعيش الثورة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.85
+   ],
+   [
+    16.45,
+    6.44
+   ],
+   [
+    23.69,
+    10.48
+   ],
+   [
+    34.98,
+    8.53
+   ],
+   [
+    44.3,
+    7.07
+   ],
+   [
+    52.18,
+    8.58
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz yetmiş altı. Washington'ın ordusu donmuş, yenik ve evine dönmek üzeredir. Kar ve buz fırtınasında iki bin dört yüz askeri ve on sekiz topu Delaware'in karşısına geçirir. Üç saat gecikmişlerdir.",
+   "Saat sekizde Greene'in kolu kuzeyden, Sullivan'ın kolu nehir boyunca gelir. Dakikalar arayla varırlar.",
+   "Hessenliler evlerden fırlar. Amerikan topları iki sokağı boydan boya döver. Hessen topları alınırken James Monroe adlı genç bir teğmen yaralanır.",
+   "Albay Rall askerlerini kentin dışındaki bir tarlada toplayıp geri götürür. Üç yandan ateş altındadırlar ve o atından düşer.",
+   "İki alay bir meyve bahçesinde teslim olur. Üçüncüsü köprüye ulaşmaya çalışır ama Sullivan oradadır.",
+   "Yaklaşık dokuz yüz esir Washington'la nehri geçer. Dövüşte hiçbir Amerikalı ölmemiştir. Yeni askerler yazılır ve devrim yaşar."
+  ]
+ }
 }

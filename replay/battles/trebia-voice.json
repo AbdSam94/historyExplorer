@@ -33,5 +33,79 @@
   "Now the sides of the Roman army are bare, and the Numidians swarm around them. But that is not the trap. In a stream bed, hidden by bushes, Hannibal's brother Mago has been lying since the night, with two thousand picked men. Now they rise up, and strike the Romans from behind.",
   "In the middle, the Roman infantry cuts its way right through the Gauls, and keeps going. But behind it, both wings are pushed back to the river, and most of the dead fall there.",
   "About ten thousand Romans march away in good order. The rest are killed, or scattered in the snow. It is Hannibal's first great victory in Italy. The Gauls of the north now come over to him. And the next Roman army will meet him in the spring, beside Lake Trasimene."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.11
+   ],
+   [
+    20.71,
+    14.15
+   ],
+   [
+    35.66,
+    13.31
+   ],
+   [
+    49.77,
+    13.88
+   ],
+   [
+    64.45,
+    10.56
+   ],
+   [
+    75.81,
+    12.4
+   ]
+  ],
+  "lines": [
+   "عام مئتين وثمانية عشر قبل الميلاد. قبل الفجر يعبر فرسان حنبعل النوميديون النهر ويستفزون الرومان ليخرجوا من معسكرهم. يرسل القنصل سمبرونيوس الجميع خلفهم قبل الفطور عبر ماء يصل إلى الصدر.",
+   "أكل رجال حنبعل ودهنوا أجسادهم بالزيت عند نيرانهم، والآن يصطفون. يقف الغال في الوسط، والأفارقة والإسبان إلى جانبهم، ثم الأفيال والفرسان.",
+   "تتبادل القوات الخفيفة الرمي، ولم يبقَ لدى الرومان إلا رماح قليلة. وعلى الجناحين يكتسح أحد عشر ألف فارس لحنبعل أربعة آلاف فارس روماني.",
+   "يتدفق النوميديون والقوات الخفيفة حول جانبي الرومان المكشوفين. ثم ينهض ماجو شقيق حنبعل من بين الشجيرات مع ألف راجل وألف فارس ويضرب من الخلف.",
+   "يشق وسط الرومان طريقه عبر الغال ويواصل السير. وخلفه يُدفع الجناحان إلى النهر حيث يسقط معظم القتلى.",
+   "ينسحب نحو عشرة آلاف روماني بانتظام إلى بلاسينتيا. ويُقتل الباقون أو يتفرقون في الثلج. وينضم غال الشمال الآن إلى حنبعل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.7
+   ],
+   [
+    17.3,
+    13.06
+   ],
+   [
+    31.16,
+    10.34
+   ],
+   [
+    42.3,
+    10.49
+   ],
+   [
+    53.59,
+    8.05
+   ],
+   [
+    62.45,
+    9.65
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz on sekiz. Şafaktan önce Hannibal'ın Numidya atlıları nehri geçip Romalıları kışkırtarak kampından çıkarır. Konsül Sempronius herkesi kahvaltı etmeden, göğse kadar gelen suyun içinden peşlerine yollar.",
+   "Hannibal'ın askerleri yemek yemiş, ateş başında vücutlarını yağlamıştır. Şimdi dizilirler. Ortada Galyalılar, yanlarında Afrikalılar ve İspanyollar, sonra filler ve atlılar durur.",
+   "Hafif birlikler karşılıklı atar, Romalılarda az cirit kalmıştır. İki kanatta Hannibal'ın on bir bin atlısı dört bin Roma atlısını silip süpürür.",
+   "Numidyalılar ve hafif birlikler açıkta kalan Roma yanlarını sarar. Sonra Hannibal'ın kardeşi Mago bin yaya ve bin atlıyla çalılardan çıkıp arkadan vurur.",
+   "Roma'nın ortası Galyalıları yarıp yoluna devam eder. Arkasında iki kanat nehre itilir, ölülerin çoğu orada düşer.",
+   "Yaklaşık on bin Romalı düzenli biçimde Placentia'ya yürür. Kalanlar ölür ya da karda dağılır. Kuzeyin Galyalıları artık Hannibal'a katılır."
+  ]
+ }
 }

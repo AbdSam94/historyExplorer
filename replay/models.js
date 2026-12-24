@@ -44,12 +44,14 @@ Figures.model('trebuchet', 2, k => { // long arm with a hanging weight
   k.at(thrower, 2.3, 0, 2.0).limb(V(0, 2.75, -0.75), V(0, 0.75, 2.6), 0.09, 0.04, wood, 1, 5).box(V(0, 2.35, -0.95), [0.6, 0.6, 0.55], '#6b4f33').limb(V(0, 0.75, 2.6), V(0, 0.3, 1.9), 0.012, 0.012, '#d9c9a0', 1, 3).ball(V(0, 0.27, 1.85), [0.24, 0.2, 0.24], '#8b8577');
   crew(k, oldCrew, [[-0.95, 0.9], [0.95, -0.4], [0.8, 1.7]]);
 });
-Figures.model('siege-tower', 2, k => { // storeys on wheels, hides on the front, bridge raised at the top
-  const plank = '#8a6b45', hide = '#6b4a35'; wheels(k, 0.95, 0.3, 0.7, 0.3); wheels(k, 0.95, 0.3, -0.7, 0.3); k.at(still).box(V(0, 0.45, 0), [2, 0.2, 2], wood);
-  for (const [y, w] of [[1.2, 1.8], [2.55, 1.6], [3.9, 1.4]]) { k.box(V(0, y, 0), [w, 1.3, w], plank).box(V(0, y, -w / 2 - 0.02), [w * 0.96, 1.18, 0.05], hide).box(V(0, y + 0.66, 0), [w + 0.14, 0.09, w + 0.14], wood); if (k.hi) for (const s of [-1, 1]) k.box(V(s * (w / 2 + 0.01), y + 0.1, 0), [0.03, 0.3, 0.2], '#2a1f16'); }
+const siegeTower = (plank, hide, clad) => k => { // storeys on wheels, hides on the front, bridge raised at the top
+  wheels(k, 0.95, 0.3, 0.7, 0.3); wheels(k, 0.95, 0.3, -0.7, 0.3); k.at(still).box(V(0, 0.45, 0), [2, 0.2, 2], wood);
+  for (const [y, w] of [[1.2, 1.8], [2.55, 1.6], [3.9, 1.4]]) { k.box(V(0, y, 0), [w, 1.3, w], plank).box(V(0, y, -w / 2 - 0.02), [w * 0.96, 1.18, 0.05], hide).box(V(0, y + 0.66, 0), [w + 0.14, 0.09, w + 0.14], wood); if (clad) for (const s of [-1, 1]) k.box(V(s * (w / 2 + 0.02), y, 0), [0.05, 1.18, w * 0.96], hide); if (k.hi) for (const s of [-1, 1]) k.box(V(s * (w / 2 + 0.01), y + 0.1, 0), [0.03, 0.3, 0.2], '#2a1f16'); }
   k.box(V(0, 5.15, -0.78), [1, 1.15, 0.07], plank, 0.12); for (const s of [-1, 1]) k.box(V(s * 0.68, 4.8, 0), [0.05, 0.45, 1.4], wood);
   crew(k, { ...oldCrew, weapon: 'spear' }, k.hi ? [[-0.3, 0.1, 4.6], [0.3, 0.2, 4.6], [0, -0.3, 4.6]] : [[0, 0, 4.6]]);
-});
+};
+Figures.model('siege-tower', 2, siegeTower('#8a6b45', '#6b4a35'));
+Figures.model('siege-tower-hides', 2, siegeTower('#6b5138', '#4a3226', true)); // covered all round with wet leather
 Figures.model('machine-gun', 2, k => {
   k.at(still); for (const [x, z] of [[-0.25, 0.25], [0.25, 0.25], [0, -0.3]]) k.limb(V(0, 0.36, 0), V(x, 0, z), 0.022, 0.018, dark, 1, 4); k.at(recoil, 0, 0, 0.03).limb(V(0, 0.4, 0.2), V(0, 0.4, -0.45), 0.055, 0.05, dark);
   crew(k, { tunic: '#5e6650', trousers: '#5e6650', head: 'coal', metal: '#4d534b' }, [[-0.3, 0.55, -0.25], [0.35, 0.45, -0.25]]);
@@ -66,6 +68,7 @@ Figures.model('chariot', 1, chariot({ coat: '#8a5a33', coat2: '#5a3a22', color: 
 Figures.model('chariot-three', 1, chariot({ coat: '#6d4527', coat2: '#8a5a33', color: '#8a4a3a', driver: { tunic: '#b58a5a', skin: '#a8754f', head: 'conical', metal: '#b08a48' }, archer: { tunic: '#8a4a3a', skin: '#a8754f', head: 'conical', metal: '#b08a48', weapon: 'spear' }, third: { tunic: '#a07a4a', skin: '#a8754f', head: 'conical', metal: '#b08a48', shield: { w: 0.36, h: 0.5, color: '#c9973a' } } }));
 Figures.model('scythed-chariot', 1, chariot({ coat: '#8a5a33', coat2: '#6d4527', color: '#7d2f45', scythes: true, driver: { tunic: '#b58a3c', skin: '#a8754f', beard: true, head: 'cap', cap: '#e0cf9a' } }));
 
+const men = (k, o, spots, h = 0.45) => { for (const [x, z, y = 0.1] of spots) k.at(still).limb(V(x, y, z), V(x, y + h * 0.62, z - 0.02), 0.08, 0.1, o.tunic, 0.75).ball(V(x, y + h * 0.88, z - 0.03), [0.12, 0.15, 0.13], o.skin || '#c99a72').dome(V(x, y + h * 0.9, z - 0.02), [0.15, 0.16, 0.16], o.hat || '#2b211a'); };
 // a hull as slices along the keel: [z, half width, deck height]
 function hull(k, L, W, H, color, deck = '#b59a68', bow = 1) {
   const n = k.hi ? 10 : 5, at = i => { const t = i / n * 2 - 1, w = W * Math.pow(1 - Math.pow(Math.abs(t), t < 0 ? 2 : 3.2), 0.6); return [t * L / 2, Math.max(w, 0.02), H * (1 + 0.45 * bow * t * t)]; };
@@ -79,6 +82,10 @@ const mast = (k, z, h, r = 0.05) => k.limb(V(0, 0, z), V(0, h, z), r, r * 0.6, w
 const galley = banner => k => { hull(k, 5.6, 0.5, 0.42, '#7a4a2a'); mast(k, -0.3, 2.2); sail(k, -0.4, 1.5, 1.5, 1.1, '#e6dcc0'); k.limb(V(0, 0.05, -2.7), V(0, 0.02, -3.2), 0.08, 0.02, '#a08040', 1, 4).box(V(0, 0.75, 2.3), [0.5, 0.35, 0.5], '#8e2430');
   k.at(oar); const n = k.hi ? 9 : 5; for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const z = -1.8 + i * 3.4 / (n - 1); k.limb(V(s * 0.42, 0.36, z), V(s * 1.15, -0.05, z + 0.1), 0.02, 0.03, wood, 1, 3); }  if (banner) { k.at(still).box(V(0.02, 2.05, 0.42), [0.03, 0.62, 1.3], banner[0]).box(V(0.03, 2.05, 0.42), [0.035, 0.2, 0.75], banner[1]).limb(V(0, 0.8, 2.7), V(0, 1.9, 2.9), 0.03, 0.02, wood, 1, 4).box(V(0, 1.65, 3.2), [0.03, 0.4, 0.6], banner[0]); } }; // the last part: a great banner at the mast and at the stern
 Figures.model('galley', 3, galley());
+// Octavian's light ships: small and low, two rows of oars. Antony's heavy ships: high sides, towers with fighters on deck
+Figures.model('liburnian', 3, k => { hull(k, 4.3, 0.34, 0.27, '#8a5a34'); mast(k, -0.3, 1.4, 0.035); k.box(V(0, 1.25, -0.3), [1.0, 0.09, 0.09], '#e6dcc0').limb(V(0, 0.03, -2.05), V(0, 0.0, -2.5), 0.06, 0.02, '#a08040', 1, 4).box(V(0, 0.42, 1.8), [0.3, 0.2, 0.35], '#2f5d8a'); oars(k, k.hi ? 9 : 5, -1.45, 1.35, 0.3, 0.26, 0.6); oars(k, k.hi ? 8 : 4, -1.37, 1.27, 0.28, 0.15, 0.48); });
+Figures.model('heavy-galley', 3, k => { hull(k, 6.2, 0.78, 0.8, '#6b3f26', '#a98a5c', 0.5); k.at(still).box(V(0, 0.82, 0), [1.5, 0.12, 4.3], '#8a5a34').limb(V(0, 0.1, -2.95), V(0, 0.05, -3.6), 0.12, 0.03, '#a08040', 1, 5).box(V(0, 1.15, 2.55), [0.7, 0.5, 0.6], '#8e2430'); for (const z of [-1.65, 1.3]) { k.box(V(0, 1.28, z), [0.75, 0.85, 0.75], '#9a7850').box(V(0, 1.72, z), [0.88, 0.16, 0.88], '#7a5a38'); men(k, { tunic: '#a8493a', hat: '#a08a50' }, [[-0.2, z - 0.15, 1.75], [0.2, z + 0.1, 1.75]], 0.45); } men(k, { tunic: '#a8493a', hat: '#a08a50' }, [[-0.4, -0.6, 0.86], [0.4, -0.3, 0.86], [-0.4, 0.3, 0.86], [0.4, 0.5, 0.86]], 0.45); mast(k, -0.35, 2.5, 0.06); k.box(V(0, 2.25, -0.35), [1.7, 0.14, 0.14], '#e6dcc0'); oars(k, k.hi ? 11 : 6, -2.0, 2.0, 0.7, 0.55, 0.85); oars(k, k.hi ? 10 : 5, -1.9, 1.9, 0.66, 0.32, 0.8); });
+
 Figures.model('galley-league', 3, galley(['#2c5aa0', '#f0d27a']));
 Figures.model('galley-ottoman', 3, galley(['#2e7d4a', '#f0d27a']));
 // oars along both sides, from a deck's edge at half width x and height y
@@ -121,7 +128,7 @@ Figures.model('brigantine', 3, k => { // small, two masts, sails and oars, a gun
   k.at(recoil, 0, 0, 0.1).limb(V(0, 0.52, -1), V(0, 0.56, -1.6), 0.06, 0.05, '#a08040'); k.at(oar); const n = k.hi ? 6 : 4; for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const z = -1 + i * 2.1 / (n - 1); k.limb(V(s * 0.36, 0.34, z), V(s * 0.95, -0.05, z + 0.1), 0.018, 0.028, wood, 1, 3); }
 }, 2);
 Figures.model('round-ship', 3, k => { hull(k, 4, 0.75, 0.7, '#6d4a2c'); mast(k, 0, 2.9, 0.07); sail(k, -0.1, 1.9, 1.9, 1.4, '#eee6d0'); k.box(V(0, 1.05, 1.5), [1, 0.5, 0.8], '#7d5a36').box(V(0, 1.0, -1.45), [0.7, 0.35, 0.6], '#7d5a36'); });
-Figures.model('junk', 3, k => { hull(k, 4.4, 0.7, 0.6, '#6b3f2a', '#b59a68', 1.4); for (const [z, h] of [[-1.2, 2.1], [0, 2.8], [1.3, 2]]) { mast(k, z, h); k.box(V(0.05, h * 0.62, z - 0.05), [h * 0.55, h * 0.62, 0.03], '#b5764a', 0, 0.5); } k.box(V(0, 1.05, 1.7), [0.9, 0.5, 0.7], '#7d4a30'); });
+for (const [name, puff] of [['junk', 0], ['junk-guns', 1]]) Figures.model(name, 3, k => { hull(k, 4.4, 0.7, 0.6, '#6b3f2a', '#b59a68', 1.4); for (const [z, h] of [[-1.2, 2.1], [0, 2.8], [1.3, 2]]) { mast(k, z, h); k.box(V(0.05, h * 0.62, z - 0.05), [h * 0.55, h * 0.62, 0.03], '#b5764a', 0, 0.5); } k.box(V(0, 1.05, 1.7), [0.9, 0.5, 0.7], '#7d4a30'); }, puff);
 // a ship of the line: bands of colour along the gun decks, with the gun ports in them
 const liner = (paint, bands) => k => { hull(k, 6.2, 0.8, 0.85, paint, '#b59a68', 0.6); for (const [z, h] of [[-1.8, 3.6], [0, 4], [1.8, 3.2]]) { mast(k, z, h, 0.07); for (const [y, w, t] of [[0.36, 1.9, 1], [0.62, 1.6, 0.85], [0.84, 1.2, 0.6]]) sail(k, z - 0.08, h * y, w, t, '#efe8d8'); }
   const n = k.hi ? 10 : 4, side = (z, y, out = 0) => { const t = z / 3.1; return 0.8 * Math.pow(1 - Math.pow(Math.abs(t), t < 0 ? 2 : 3.2), 0.6) * (0.6 + 0.4 * (y + 0.25) / 1.1) + out; }; // the side of the hull, which leans in towards the water
@@ -165,7 +172,6 @@ const rocket = coat => k => { k.at(still); const a = V(0, 0.32, 0.55), b = V(0, 
 Figures.model('rocket-stand-1813', 3, rocket({ tunic: '#27395c', trousers: '#8c8c86', head: 'cap', cap: '#23211f' }), 5);
 Figures.model('rocket-stand-1879', 3, rocket({ tunic: '#2b3a5c', trousers: '#2b3a5c', head: 'cap', cap: '#e2d5b5' }), 5);
 // ---- ships and engines of single periods
-const men = (k, o, spots, h = 0.45) => { for (const [x, z, y = 0.1] of spots) k.at(still).limb(V(x, y, z), V(x, y + h * 0.62, z - 0.02), 0.08, 0.1, o.tunic, 0.75).ball(V(x, y + h * 0.88, z - 0.03), [0.12, 0.15, 0.13], o.skin || '#c99a72').dome(V(x, y + h * 0.9, z - 0.02), [0.15, 0.16, 0.16], o.hat || '#2b211a'); };
 // an open boat with rowers and a few fighters
 const rowboat = (L, W, color, crew1, more) => k => { hull(k, L, W, 0.34, color, '#a98a5c', 1.1); const n = k.hi ? 7 : 4; oars(k, n, -L * 0.3, L * 0.32, W * 0.86, 0.32, 0.55); men(k, crew1, Array.from({ length: n * 2 }, (_, i) => [(i % 2 ? 1 : -1) * W * 0.42, -L * 0.28 + ((i / 2) | 0) * L * 0.6 / (n - 1), 0.12])); more?.(k); };
 Figures.model('river-boat', 3, rowboat(3.6, 0.42, '#6b4a30', { tunic: '#7a5a3a' }));

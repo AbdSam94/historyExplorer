@@ -33,5 +33,79 @@
   "Custer has gone north, behind the hills, with five companies. Come on, says his last message. Big village. Be quick. Some of his riders come down to a ford. Now, warriors from the whole camp turn against him.",
   "Gall comes from the south, and Crazy Horse from the other side. The companies are broken, one after another. The last forty or fifty men lie behind dead horses, on a hilltop. Within an hour or so, all two hundred and ten are dead.",
   "Reno holds another hill, until the next evening. Then the whole camp moves away, because more soldiers are coming. It is the greatest victory of the Plains nations. A year later, most of them have been forced to give up."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.22
+   ],
+   [
+    23.82,
+    15.24
+   ],
+   [
+    39.86,
+    15.43
+   ],
+   [
+    56.08,
+    17.66
+   ],
+   [
+    74.54,
+    17.44
+   ],
+   [
+    92.78,
+    17.25
+   ]
+  ],
+  "lines": [
+   "وُجد الذهب في التلال السوداء، وهي أرض وعدت بها معاهدة شعب لاكوتا. يُرسل الجيش ليجبرهم على دخول المحميات. في الخامس والعشرين من يونيو ألف وثمانمئة وستة وسبعين يجد جورج كستر معسكرًا هائلًا عند النهر. لديه نحو ستمئة فارس فيقسمهم.",
+   "يندفع رجال الرائد رينو نحو الطرف الجنوبي للمعسكر. وحين يرى حجمه ينزلهم عن خيولهم ليشكلوا خطًا رقيقًا. يخرج مئات المحاربين ويلتفون حول طرفه المفتوح.",
+   "يتراجع رجال رينو إلى الأشجار عند النهر. ثم يعدون لينجوا بحياتهم عبر الماء وصعودًا في الضفة الحادة. يُقتل أكثر من ثلاثين. ويجد النقيب بنتين الباقين على التل.",
+   "ذهب كستر شمالًا خلف الجروف بخمس سرايا. تقول رسالته الأخيرة: تعالوا. قرية كبيرة. أسرعوا. أحضروا الحمولات. ينزل بعض فرسانه إلى مخاضة. ويتحول الآن محاربون من المعسكر كله ضده.",
+   "يأتي غال من الجنوب وكريزي هورس من الجانب الآخر. تُكسر السرايا واحدة بعد أخرى. ويستلقي آخر أربعين أو خمسين رجلًا خلف خيول ميتة على قمة تل. في نحو ساعة يموت المئتان والعشرة جميعًا.",
+   "يصمد رينو وبنتين على تلهما حتى مساء اليوم التالي. ثم يرحل المعسكر كله لأن مزيدًا من الجنود قادم. إنه أعظم نصر لأمم السهول. وبعد عام كان معظمهم قد أُجبر على الاستسلام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.52
+   ],
+   [
+    21.12,
+    12.32
+   ],
+   [
+    34.24,
+    14.98
+   ],
+   [
+    50.02,
+    15.05
+   ],
+   [
+    65.87,
+    14.76
+   ],
+   [
+    81.43,
+    14.87
+   ]
+  ],
+  "lines": [
+   "Bir antlaşmanın Lakotalara söz verdiği Kara Tepeler'de altın bulundu. Ordu onları rezervasyonlara zorlamaya yollanıyor. Yirmi beş Haziran bin sekiz yüz yetmiş altıda George Custer nehir kıyısında dev bir kamp buluyor. Altı yüz kadar atlısı var ve onları bölüyor.",
+   "Binbaşı Reno'nun adamları kampın güney ucuna at sürüyor. Ne kadar büyük olduğunu görünce onları indirip ince bir hat kurduruyor. Yüzlerce savaşçı çıkıp açık ucundan dolanıyor.",
+   "Reno'nun adamları nehir kıyısındaki ağaçlara çekiliyor. Sonra canlarını kurtarmak için suyun içinden ve dik kıyıdan yukarı at sürüyorlar. Otuzdan fazlası ölüyor. Yüzbaşı Benteen kalanları tepede buluyor.",
+   "Custer beş bölükle yarların ardından kuzeye gitti. Son mesajı şöyle: Gelin. Büyük köy. Çabuk olun. Yükleri getirin. Atlılarından kimileri bir geçide iniyor. Şimdi bütün kamptan savaşçılar ona yöneliyor.",
+   "Gall güneyden, Çılgın At öteki yandan geliyor. Bölükler birbiri ardına dağılıyor. Son kırk elli kişi bir tepenin üstünde ölü atların arkasında yatıyor. Bir saat kadar içinde iki yüz on kişinin hepsi ölüyor.",
+   "Reno ve Benteen tepelerini ertesi akşama dek tutuyor. Sonra daha çok asker geldiği için bütün kamp göçüyor. Ovaların halklarının en büyük zaferi bu. Bir yıl sonra çoğu teslim olmak zorunda bırakılmış olacak."
+  ]
+ }
 }

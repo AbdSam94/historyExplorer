@@ -33,5 +33,79 @@
   "Two twelve BC. The city is celebrating a feast of the goddess Artemis, and the guards are drunk. In the night, a thousand Romans climb a low part of the northern wall, and open a gate. By morning, the whole upper city is lost. But the old city, by the harbour, still holds.",
   "The army of Carthage comes to save it, and camps beside the harbour, on low and marshy ground. It is summer, and the heat is terrible. A sickness breaks out in the camp. It spreads until the army is simply gone. A fleet comes with help, and then turns away.",
   "After eight more months, an officer in the city lets the Romans in. Syracuse is sacked. Marcellus has given orders that Archimedes must live. A soldier kills him anyway."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.71
+   ],
+   [
+    19.31,
+    13.76
+   ],
+   [
+    33.87,
+    11.94
+   ],
+   [
+    46.61,
+    12.73
+   ],
+   [
+    60.14,
+    9.94
+   ],
+   [
+    70.88,
+    11.57
+   ]
+  ],
+  "lines": [
+   "عام مئتين وثلاثة عشر قبل الميلاد. تركت سرقوسة روما وانحازت إلى قرطاج. يأتي مارسيلوس بستين سفينة إلى السور البحري بينما يهاجم أبيوس كلاوديوس من البر. ويتوقعان دخول المدينة في أيام.",
+   "تصيب الحجارة والسهام الرومان من كل مسافة. ترفع مخالب حديدية على عوارض مقدمات السفن ثم تسقطها. وبعد مدة يفر الجنود كلما ظهر حبل على السور.",
+   "يكف مارسيلوس عن الهجوم ويحاول تجويع المدينة. ما زالت السفن القرطاجية تتسلل بالطعام، ويتجول جيش بقيادة هيميلكو في صقلية.",
+   "في عيد لأرتميس كان الحراس سكارى. يتسلق ألف روماني جزءًا منخفضًا من السور الشمالي ليلًا ويفتحون الباب. ومع الصباح ضاعت الهضبة كلها.",
+   "يعسكر هيميلكو عند الميناء لينقذ المدينة. في حر الصيف يمحو المرض جيشه. ويعود أسطول النجدة أدراجه.",
+   "بعد ثمانية أشهر أخرى يُدخل ضابط إسباني اسمه موريسكوس الرومان. تُنهب المدينة، ويقتل جندي أرخميدس خلافًا لأوامر مارسيلوس."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.78
+   ],
+   [
+    15.38,
+    12.19
+   ],
+   [
+    28.37,
+    9.02
+   ],
+   [
+    38.19,
+    10.89
+   ],
+   [
+    49.88,
+    9.3
+   ],
+   [
+    59.98,
+    10.75
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz on üç. Sirakuza Roma'yı bırakıp Kartaca'ya geçmiştir. Marcellus altmış gemiyle deniz suruna gelir, Appius Claudius karadan saldırır. Birkaç günde içeri girmeyi umarlar.",
+   "Taşlar ve oklar Romalıları her uzaklıkta vurur. Kirişlerdeki demir pençeler gemileri burnundan kaldırıp bırakır. Bir süre sonra askerler surda bir ip görünse kaçar olur.",
+   "Marcellus saldırmayı bırakıp kenti aç bırakmaya çalışır. Kartaca gemileri yine de yiyecek sokar, Himilko'nun ordusu Sicilya'da dolaşır.",
+   "Bir Artemis bayramında nöbetçiler sarhoştur. Bin Romalı geceleyin kuzey surunun alçak bir yerine tırmanıp kapıyı açar. Sabaha bütün plato yitirilmiştir.",
+   "Himilko kenti kurtarmak için limanın yanında konaklar. Yaz sıcağında bir hastalık ordusunu yok eder. Yardım donanması geri döner.",
+   "Sekiz ay daha geçince İspanyol subay Moericus Romalıları içeri alır. Kent yağmalanır. Bir asker, Marcellus'un buyruğuna karşın Arşimet'i öldürür."
+  ]
+ }
 }

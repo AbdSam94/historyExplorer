@@ -3292,8 +3292,8 @@
    "at": "00:30",
    "weather": "clear",
    "ground": "wet",
-   "sure": "assumed",
-   "note": "Clear weather is assumed, because the guns could fire."
+   "sure": "attested",
+   "note": "Rain in the night before is told, so the ground is wet. A clear sky is assumed, because the guns could fire."
   }
  ],
  "month": 6

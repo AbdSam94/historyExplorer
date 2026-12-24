@@ -33,5 +33,79 @@
   "By the afternoon, the Rajputs have fought for hours, without food. Their own charges have broken their lines.",
   "Muhammad has kept back twelve thousand heavy horsemen. Now he leads them, straight at the centre. Govind Rai of Delhi is killed, and the line collapses.",
   "Prithviraj is caught as he flees, and is later killed. Muhammad's general goes on to Delhi. A few years later, that city is the capital of a sultanate, which will last for more than three hundred years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.06
+   ],
+   [
+    19.66,
+    11.47
+   ],
+   [
+    31.93,
+    15.23
+   ],
+   [
+    47.96,
+    9.15
+   ],
+   [
+    57.91,
+    10.85
+   ],
+   [
+    69.56,
+    14.04
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئة واثنين وتسعين. قبل عام هزم بريثفيراج صاحب أجمير محمدًا الغوري في هذا السهل نفسه. وقد عاد محمد الآن. أثناء التفاوض على هدنة يترك نيران معسكره مشتعلة ويتقدم في الظلام.",
+   "يضرب الغوريون بينما كثير من الراجبوت ما زالوا يغتسلون ويأكلون. لكن جيش الراجبوت كبير ويشكل صفوفه في الوقت المناسب.",
+   "تهاجم أربع فرق من الفرسان الخفاف، نحو عشرة آلاف في المجموع، من كل الجهات بالأقواس. وحين تهجم الأفيال والفرسان الثقيلة يستديرون ويبتعدون ثم يعودون.",
+   "مع العصر يكون الراجبوت قد قاتلوا ساعات بلا طعام، وقد تفككت صفوفهم بسبب هجماتهم هم.",
+   "أبقى محمد اثني عشر ألف فارس ثقيل في الاحتياط. يقودهم مباشرة نحو القلب. يُقتل غوفيند راي صاحب دلهي وينهار الصف.",
+   "يُقبض على بريثفيراج أثناء فراره ثم يُقتل لاحقًا. ويمضي قطب الدين أيبك، قائد محمد، إلى دلهي. وفي عام ألف ومئتين وستة تبدأ سلطنة دلهي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.94
+   ],
+   [
+    16.54,
+    7.85
+   ],
+   [
+    25.19,
+    10.8
+   ],
+   [
+    36.79,
+    6.58
+   ],
+   [
+    44.17,
+    8.65
+   ],
+   [
+    53.62,
+    9.76
+   ]
+  ],
+  "lines": [
+   "Yıl bin yüz doksan iki. Bir yıl önce Ecmîr hükümdarı Prithviraj, Gurlu Muhammed'i aynı alanda yenmişti. Şimdi Muhammed geri dönmüştür. Ateşkes görüşülürken kamp ateşlerini yanık bırakır ve karanlıkta ilerler.",
+   "Racputların çoğu hâlâ yıkanıp yemek yerken Gurlular vurur. Ama Racput ordusu büyüktür ve hatlarını zamanında kurar.",
+   "Toplam yaklaşık on bin hafif atlıdan oluşan dört tümen her yandan yaylarla saldırır. Filler ve ağır süvari hücum edince dönüp uzaklaşır, sonra geri gelirler.",
+   "Öğleden sonraya dek Racputlar saatlerce aç dövüşmüştür. Hatları kendi hücumlarıyla bozulmuştur.",
+   "Muhammed on iki bin ağır atlıyı geride tutmuştur. Onları doğruca merkeze sürer. Delhili Govind Rai ölür ve hat çöker.",
+   "Prithviraj kaçarken yakalanır ve sonra öldürülür. Muhammed'in komutanı Kutbüddin Aybek Delhi'ye yürür. Bin iki yüz altıda Delhi Sultanlığı başlar."
+  ]
+ }
 }

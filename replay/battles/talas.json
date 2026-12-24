@@ -1,7 +1,7 @@
 {
  "id": "talas",
  "title": "Talas, 751",
- "summary": "Tang China's Karluk allies changed sides, and the Tang army collapsed.",
+ "summary": "The Karluks fought against Tang China, in some accounts after changing sides, and the Tang army collapsed.",
  "date": "Summer of 751",
  "level": "outline",
  "locator": {
@@ -79,7 +79,7 @@
   "bearing": 90.0
  },
  "figure": {
-  "men": 14,
+  "men": 20,
   "height": 10
  },
  "sides": {
@@ -112,8 +112,8 @@
   "table": [
    [
     "Strength",
-    "About 30,000 (modern estimate)",
-    "10,000 to 100,000; sources conflict"
+    "Perhaps 30,000 to 50,000",
+    "30,000 to 50,000 in Chinese sources, 100,000 in Arab ones"
    ],
    [
     "Losses",
@@ -121,7 +121,7 @@
     "20,000 to 30,000 killed (Chinese sources), up to 50,000 (Arab sources)"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 24,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,000 and 24,000."
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -139,8 +139,8 @@
    "bush": 0.35,
    "stone": 0.3,
    "groves": 0,
-   "open": 1350,
-   "hills": 70
+   "open": 1679,
+   "hills": 77
   }
  },
  "clockNote": "Clock times are estimates.",
@@ -148,9 +148,9 @@
   {
    "start": "07:00",
    "end": "09:00",
-   "play": 20,
+   "play": 21,
    "title": "Two empires meet",
-   "text": "China's Tang empire and the new Abbasid caliphate both want the towns of Central Asia. General Gao Xianzhi has marched hundreds of kilometres to get here. Most of his army are Karluk Turks, not Chinese.",
+   "text": "China's Tang empire and the new Abbasid caliphate both want the towns of Central Asia. General Gao Xianzhi has marched hundreds of kilometres to get here. By Chinese accounts two thirds of his men are Karluk Turks.",
    "sure": [
     [
      "attested",
@@ -162,9 +162,9 @@
     ]
    ],
    "camera": {
-    "r": -108,
-    "f": 134,
-    "dist": 2309,
+    "r": 0,
+    "f": -95,
+    "dist": 2125,
     "turn": -35,
     "tilt": 24
    }
@@ -192,9 +192,9 @@
   {
    "start": "11:00",
    "end": "12:30",
-   "play": 12,
+   "play": 13,
    "title": "The fifth day",
-   "text": "Both armies press forward once more. Nothing seems different.",
+   "text": "Both armies press forward once more. One account puts this on the fourth day.",
    "sure": [
     [
      "approximate",
@@ -212,9 +212,9 @@
   {
    "start": "12:30",
    "end": "13:30",
-   "play": 14,
-   "title": "The Karluks change sides",
-   "text": "Suddenly the Karluks attack the Chinese from behind, while the Abbasids strike from the front.",
+   "play": 23,
+   "title": "The Karluks attack",
+   "text": "The Karluks fall on the Chinese from behind, while the Abbasids strike from the front. In some accounts they change sides at this moment. In others they were with the Abbasids from the start.",
    "sure": [
     [
      "attested",
@@ -226,9 +226,9 @@
     ]
    ],
    "camera": {
-    "r": -32,
-    "f": 182,
-    "dist": 854,
+    "r": -4,
+    "f": 299,
+    "dist": 1203,
     "turn": 40,
     "tilt": 23
    }
@@ -246,9 +246,9 @@
     ]
    ],
    "camera": {
-    "r": 23,
-    "f": 360,
-    "dist": 1245,
+    "r": 244,
+    "f": 418,
+    "dist": 1139,
     "turn": -20,
     "tilt": 17
    }
@@ -270,8 +270,8 @@
     ]
    ],
    "camera": {
-    "r": -1,
-    "f": 1753,
+    "r": 80,
+    "f": 2091,
     "dist": 1250,
     "turn": 55,
     "tilt": 26
@@ -1074,10 +1074,10 @@
    "id": "a_k",
    "side": "a",
    "kind": "horse",
-   "label": "Karluks",
-   "men": 6000,
+   "label": "Karluks, west",
+   "men": 10000,
    "led": "Ziyad ibn Salih",
-   "about": "Turkish horsemen who came with the Chinese. They are drawn in the winner's colour from the start.",
+   "about": "Turkish horsemen, about 20,000 in all by one estimate. They are drawn in the winner's colour from the start.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1088,7 +1088,7 @@
    ],
    "fight": [
     [
-     "13:15",
+     "13:04",
      "13:29",
      "front"
     ],
@@ -1101,11 +1101,11 @@
    "track": [
     [
      "07:00",
-     -500.0,
-     1300.0,
+     -1700.0,
+     1200.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1,
@@ -1113,11 +1113,11 @@
     ],
     [
      "07:06",
-     -500.0,
-     1300.0,
+     -1700.0,
+     1200.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1,
@@ -1125,11 +1125,11 @@
     ],
     [
      "08:36",
-     -500.0,
-     900.0,
+     -1700.0,
+     950.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1.0,
@@ -1137,11 +1137,11 @@
     ],
     [
      "09:00",
-     -500.0,
-     900.0,
+     -1700.0,
+     950.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1,
@@ -1149,11 +1149,11 @@
     ],
     [
      "11:00",
-     -500.0,
-     900.0,
+     -1700.0,
+     950.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1,
@@ -1161,134 +1161,333 @@
     ],
     [
      "12:30",
-     -500.0,
-     900.0,
+     -1700.0,
+     950.0,
      180.0,
-     900.0,
-     150.0,
+     700.0,
+     200.0,
      0,
      0,
      1,
      0.05
     ],
     [
-     "12:33",
-     -500.0,
-     900.0,
+     "13:06",
+     -470.0,
+     560.0,
      180.0,
-     900.0,
-     150.0,
-     0,
-     0,
-     1,
-     0.05
-    ],
-    [
-     "13:18",
-     -150.0,
-     480.0,
+     850.0,
      180.0,
-     900.0,
-     150.0,
      0,
      0,
-     0.9813,
+     0.994,
      0.25
     ],
     [
      "13:30",
-     -150.0,
-     480.0,
+     -470.0,
+     560.0,
      180.0,
-     900.0,
-     150.0,
+     850.0,
+     180.0,
      0,
      0,
-     0.9378,
+     0.98,
      0.25
     ],
     [
      "13:34",
-     -150.0,
-     480.0,
+     -470.0,
+     560.0,
      180.0,
-     900.0,
-     150.0,
+     850.0,
+     180.0,
      0,
      0,
-     0.9378,
+     0.98,
      0.25
     ],
     [
      "14:42",
-     -50.0,
-     520.0,
+     -560.0,
+     780.0,
+     165.0,
+     850.0,
      180.0,
-     900.0,
-     150.0,
      0,
      0,
-     0.9254,
+     0.974,
      0.25
     ],
     [
      "15:00",
-     -50.0,
-     520.0,
+     -560.0,
+     780.0,
+     165.0,
+     850.0,
      180.0,
-     900.0,
-     150.0,
      0,
      0,
-     0.8963,
+     0.96,
      0.25
     ],
     [
      "15:08",
-     -50.0,
-     520.0,
+     -560.0,
+     780.0,
+     165.0,
+     850.0,
      180.0,
-     900.0,
-     150.0,
      0,
      0,
-     0.8963,
+     0.96,
      0.25
     ],
     [
-     "16:00",
-     -50.0,
-     520.0,
+     "15:59",
+     -560.0,
+     780.0,
      0.0,
-     900.0,
-     150.0,
+     850.0,
+     180.0,
      0,
      0,
-     0.8963,
+     0.96,
      0.05
     ],
     [
      "17:00",
-     -200.0,
+     -1200.0,
      2100.0,
      0.0,
-     900.0,
-     150.0,
+     850.0,
+     180.0,
      0,
      0,
-     0.8963,
+     0.96,
      0.05
     ],
     [
      "17:30",
-     -200.0,
+     -1200.0,
      2100.0,
      0.0,
-     900.0,
-     150.0,
+     850.0,
+     180.0,
      0,
      0,
-     0.8963,
+     0.96,
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "a_k2",
+   "side": "a",
+   "kind": "horse",
+   "label": "Karluks, east",
+   "men": 10000,
+   "led": "Ziyad ibn Salih",
+   "about": "The other half of the Karluk horsemen.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "horse-archer",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:04",
+     "13:29",
+     "front"
+    ],
+    [
+     "14:38",
+     "14:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     1700.0,
+     1300.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:06",
+     1700.0,
+     1300.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:36",
+     1700.0,
+     1050.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     1700.0,
+     1050.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "11:00",
+     1700.0,
+     1050.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:30",
+     1700.0,
+     1050.0,
+     180.0,
+     700.0,
+     200.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "13:06",
+     450.0,
+     600.0,
+     180.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.994,
+     0.25
+    ],
+    [
+     "13:30",
+     450.0,
+     600.0,
+     180.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "13:34",
+     450.0,
+     600.0,
+     180.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.98,
+     0.25
+    ],
+    [
+     "14:42",
+     650.0,
+     820.0,
+     195.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.974,
+     0.25
+    ],
+    [
+     "15:00",
+     650.0,
+     820.0,
+     195.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "15:08",
+     650.0,
+     820.0,
+     195.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.96,
+     0.25
+    ],
+    [
+     "16:00",
+     650.0,
+     820.0,
+     0.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ],
+    [
+     "17:00",
+     1200.0,
+     2100.0,
+     0.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.96,
+     0.05
+    ],
+    [
+     "17:30",
+     1200.0,
+     2100.0,
+     0.0,
+     850.0,
+     180.0,
+     0,
+     0,
+     0.96,
      0.05
     ]
    ]
@@ -2359,6 +2558,11 @@
  ],
  "alternatives": [],
  "doubts": [
+  [
+   "disputed",
+   "How many Karluks",
+   "Sources make them two thirds of Gao's army. The replay shows 20,000 Karluks beside 24,000 men who stayed with him."
+  ],
   [
    "guess",
    "How exact this replay is",

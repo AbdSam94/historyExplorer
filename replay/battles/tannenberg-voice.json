@@ -33,5 +33,79 @@
   "One German general is ordered to turn. He goes straight on. Three days into the battle, his thin line of soldiers stands on the road behind the Russians.",
   "Lost in the woods, without orders, whole divisions give up. In the night, Samsonov walks away from his staff, and does not come back. He has taken his own life.",
   "Hindenburg reports ninety-two thousand prisoners. He becomes a national hero, and later, president. In nineteen thirty-three, he makes Hitler chancellor."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.25
+   ],
+   [
+    21.85,
+    11.37
+   ],
+   [
+    34.02,
+    18.02
+   ],
+   [
+    52.84,
+    15.37
+   ],
+   [
+    69.01,
+    10.55
+   ],
+   [
+    80.36,
+    12.19
+   ]
+  ],
+  "lines": [
+   "في أغسطس ألف وتسعمئة وأربعة عشر يزحف جيشان روسيان إلى بروسيا الشرقية وبينهما بحيرات. ليس للألمان هناك إلا جيش واحد. يترك هيندنبورغ ولودندورف الجيش الروسي الأول وشأنه، ويرسلان الجميع تقريبًا ضد الثاني بالقطار.",
+   "يندفع الجنرال سامسونوف في الوسط. لا يكاد رجاله يجدون خبزًا. وتُرسل رسائله اللاسلكية بلا شيفرة فيقرؤها الألمان.",
+   "في السادس والعشرين والسابع والعشرين من أغسطس يضرب الألمان طرفي صفه. في الشمال الشرقي يفر فيلق عائدًا عبر الحدود. وفي الغرب يخترق الجنرال فرانسوا الصف عند أوسداو بعد عاصفة من القذائف.",
+   "يُؤمر فرانسوا بالانعطاف لكنه يمضي قدمًا. وبحلول مساء التاسع والعشرين من أغسطس يقف صف جنوده الرقيق على الطريق من نايدنبورغ إلى فيلنبرغ خلف الروس.",
+   "تستسلم فرق كاملة تائهة في الغابات وبلا أوامر. وفي الليل يبتعد سامسونوف عن أركانه ويطلق النار على نفسه.",
+   "يعلن هيندنبورغ اثنين وتسعين ألف أسير. ويصبح بطلًا قوميًا ثم رئيسًا. وفي ألف وتسعمئة وثلاثة وثلاثين يعين هتلر مستشارًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.23
+   ],
+   [
+    18.83,
+    9.96
+   ],
+   [
+    29.59,
+    13.34
+   ],
+   [
+    43.73,
+    10.56
+   ],
+   [
+    55.09,
+    8.45
+   ],
+   [
+    64.34,
+    9.42
+   ]
+  ],
+  "lines": [
+   "Ağustos bin dokuz yüz on dörtte iki Rus ordusu, aralarında göllerle Doğu Prusya'ya yürür. Almanların orada tek ordusu vardır. Hindenburg ve Ludendorff birinci Rus ordusunu kendi haline bırakır, neredeyse herkesi trenle ikincisinin üstüne yollar.",
+   "General Samsonov ortada ilerler. Askerlerinin neredeyse hiç ekmeği yoktur. Telsiz mesajları şifresiz gönderilir ve Almanlar bunları okur.",
+   "Yirmi altı ve yirmi yedi Ağustos'ta Almanlar hattının iki ucuna vurur. Kuzeydoğuda bir kolordu sınırın ötesine kaçar. Batıda General François, mermi yağmurundan sonra Usdau'da hattı yarar.",
+   "François'ya dönmesi emredilir ama o dümdüz gider. Yirmi dokuz Ağustos akşamı ince asker hattı Neidenburg'dan Willenberg'e giden yolda, Rusların arkasındadır.",
+   "Ormanda kaybolmuş, emirsiz kalmış bütün tümenler teslim olur. Geceleyin Samsonov karargâhından uzaklaşıp kendini vurur.",
+   "Hindenburg doksan iki bin esir bildirir. Ulusal kahraman, sonra da cumhurbaşkanı olur. Bin dokuz yüz otuz üçte Hitler'i şansölye yapar."
+  ]
+ }
 }

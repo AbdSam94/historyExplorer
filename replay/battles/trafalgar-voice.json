@@ -33,5 +33,79 @@
   "At about a quarter past one, high in the rigging of the Redoutable, a marksman takes aim. Nelson is hit, on his own deck. But the British crews fire faster, and in the middle of the line, one ship after another gives up.",
   "The ships at the head of the line have sailed on, almost untouched. Now at last they turn back. But the wind is weak, and turning takes a very long time. They fire from a distance, and most of them leave again. For the ships in the middle, the help has come too late.",
   "At half past four, Nelson dies. He knows that he has won. Not one British ship has been lost. The French ship Achille burns, and blows up. That night, a great storm begins. The damaged ships are driven towards the rocks, and most of those that the British captured are lost. Napoleon will not challenge Britain at sea like this again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.1
+   ],
+   [
+    21.7,
+    17.16
+   ],
+   [
+    39.66,
+    16.38
+   ],
+   [
+    56.84,
+    14.31
+   ],
+   [
+    71.95,
+    11.82
+   ],
+   [
+    84.57,
+    13.03
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وخمسة. عاد أسطول فيلنوف نحو قادس ويقف في صف طويل غير منتظم. لا يشكل نيلسون صفًا بمحاذاته كما جرت العادة، بل يبحر نحوه مباشرة في رتلين، رتله ورتل كولينغوود، بسرعة المشي في ريح خفيفة جدًا.",
+   "أعطى نيلسون إشارة بأن إنجلترا تنتظر من كل رجل أن يؤدي واجبه. عند الظهر تُطلق أولى الطلقات على السفينة رويال سوفرين. فتخترق الصف خلف سانتا آنا متقدمة كثيرًا على السفن التي تتبعها.",
+   "تتحمل سفينة نيلسون فيكتوري النار طويلًا دون رد. في نحو الثاني عشر وخمس وأربعين دقيقة تمر خلف سفينة القيادة الفرنسية بوسنتور وتطلق على مؤخرتها ثم تلتحم مع ريدوتابل.",
+   "في نحو الواحدة والربع يصيب قناص في صواري ريدوتابل نيلسون على سطح سفينته. تطلق الأطقم البريطانية أسرع وتستسلم السفن واحدة بعد أخرى في وسط الصف.",
+   "واصلت سفن دومانوار في رأس الصف إبحارها دون أن تُمس تقريبًا. الآن تعود وتطلق من بعيد ثم يرحل معظمها ثانية.",
+   "يموت نيلسون في الرابع والنصف وهو يعلم أنه انتصر. تحترق أشيل وتنفجر. وفي تلك الليلة تبدأ عاصفة تضيع فيها معظم السفن المأسورة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.86
+   ],
+   [
+    18.46,
+    14.1
+   ],
+   [
+    33.36,
+    13.01
+   ],
+   [
+    47.17,
+    13.78
+   ],
+   [
+    61.75,
+    9.99
+   ],
+   [
+    72.54,
+    9.96
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz beş. Villeneuve'ün donanması Cádiz'e dönmüştür ve uzun, düzensiz bir hattadır. Nelson alışıldığı gibi yanında hat kurmaz. Çok hafif bir rüzgârda, yürüme hızıyla, kendisinin ve Collingwood'un iki koluyla doğruca üstüne sürer.",
+   "Nelson, İngiltere'nin herkesten görevini yapmasını beklediği işaretini vermiştir. Öğlen ilk atışlar Royal Sovereign'a yapılır. Kendisini izleyen gemilerin çok önünde, Santa Ana'nın ardından hattı yarar.",
+   "Nelson'ın Victory'si uzun süre karşılık vermeden ateş yer. On iki kırk beş sularında Fransız amiral gemisi Bucentaure'ün arkasından geçip kıçına ateş eder, sonra Redoutable'la birbirine kenetlenir.",
+   "Saat biri çeyrek geçe sularında Redoutable'ın direklerindeki bir nişancı Nelson'ı kendi güvertesinde vurur. İngiliz mürettebatı daha hızlı ateş eder ve hattın ortasında gemiler birer birer teslim olur.",
+   "Dumanoir'ın hattın başındaki gemileri neredeyse hiç zarar görmeden yoluna devam etmiştir. Şimdi döner, uzaktan ateş eder, çoğu yeniden uzaklaşır.",
+   "Nelson dört otuzda kazandığını bilerek ölür. Achille yanıp havaya uçar. O gece bir fırtına başlar ve ele geçirilen gemilerin çoğu yitirilir."
+  ]
+ }
 }

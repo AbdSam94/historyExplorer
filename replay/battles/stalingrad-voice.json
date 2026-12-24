@@ -33,5 +33,79 @@
   "But Zhukov has gathered a million men, on both sides, far out in the steppe. On the nineteenth of November, they break through, where the Romanian armies stand. After four days, the ring is closed. Some three hundred thousand men are inside.",
   "Göring promises to feed them by air. He brings less than a quarter of what they need. German tanks come within forty-eight kilometres, and must turn back. Hitler forbids Paulus to break out.",
   "On the second of February, starving and frozen, the last men give up. Ninety-one thousand go into captivity. About six thousand ever come home. From now on, the war in the east goes the other way."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.38
+   ],
+   [
+    24.98,
+    19.5
+   ],
+   [
+    45.28,
+    17.49
+   ],
+   [
+    63.57,
+    16.79
+   ],
+   [
+    81.16,
+    16.58
+   ],
+   [
+    98.54,
+    13.56
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة واثنين وأربعين. يريد هتلر نفط الجنوب والمدينة التي تحمل اسم ستالين. في الثالث والعشرين من أغسطس تحول طائراته ستالينغراد إلى أنقاض في يوم واحد. وما زال فيها آلاف الناس. وفي ذلك المساء تبلغ أولى الدبابات الفولغا في الشمال.",
+   "في سبتمبر يندفع الجنرال باولوس داخل المدينة. يعبر حرس روديمتسيف النهر المشتعل تحت النار ويموت معظمهم في أيام قليلة. يتقاتلون على الطوابق والسلالم والأقبية. وتتبادل المحطة الأيدي خمس مرات في يوم واحد.",
+   "في الرابع عشر من أكتوبر يأتي أصعب يوم. يسقط مصنع الجرارات والدبابات ما زالت تُصنع فيه. ويتمسك جيش الجنرال تشويكوف ببضعة شرائط من ضفة النهر عمقها في بعض المواضع مئتي متر فقط.",
+   "لكن جوكوف حشد مليون رجل على الجانبين بعيدًا في السهوب. يخترقون حيث تقف جيوش رومانية بلا مدافع جيدة مضادة للدبابات. وبعد أربعة أيام تُغلق الحلقة. وفي داخلها نحو ثلاثمئة ألف رجل.",
+   "يعد غورينغ بإطعامهم جوًا ولا يجلب إلا أقل من ربع حاجتهم. تصل دبابات مانشتاين إلى مسافة ثمانية وأربعين كيلومترًا وتضطر إلى العودة. ويمنع هتلر باولوس من الخروج.",
+   "يستسلم آخر الرجال جوعى متجمدين. من واحد وتسعين ألف أسير يعود إلى وطنه نحو ستة آلاف. ومن الآن تسير الحرب في الشرق في الاتجاه المعاكس."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.79
+   ],
+   [
+    18.39,
+    14.89
+   ],
+   [
+    34.09,
+    13.09
+   ],
+   [
+    47.97,
+    15.15
+   ],
+   [
+    63.92,
+    14.95
+   ],
+   [
+    79.67,
+    9.42
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk iki. Hitler güneydeki petrolü ve Stalin'in adını taşıyan kenti ister. Yirmi üç Ağustos'ta uçakları Stalingrad'ı bir günde yıkıntıya çevirir. İçeride hâlâ binlerce insan vardır. O akşam ilk tanklar kuzeyde Volga'ya ulaşır.",
+   "Eylülde General Paulus kente girer. Rodimtsev'in muhafızları yanan nehri ateş altında geçer, çoğu birkaç günde ölür. Katlar, merdivenler ve bodrumlar için dövüşürler. İstasyon bir günde beş kez el değiştirir.",
+   "On dört Ekim'de en zor gün gelir. Traktör fabrikası, içinde hâlâ tank yapılırken düşer. General Çuykov'un ordusu, yer yer yalnız iki yüz metre derinliğinde birkaç nehir kıyısı şeridini tutar.",
+   "Ama Jukov iki yanda, bozkırın uzaklarında bir milyon asker toplamıştır. İyi tanksavar topu olmayan Rumen ordularının durduğu yerden yararlar. Dört gün sonra çember kapanır. İçinde üç yüz bin kadar kişi vardır.",
+   "Göring onları havadan besleme sözü verir ve gereğinin dörtte birinden azını getirir. Manstein'ın tankları kırk sekiz kilometreye dek yaklaşır ve dönmek zorunda kalır. Hitler Paulus'un çemberi yarıp çıkmasını yasaklar.",
+   "Aç ve donmuş son askerler teslim olur. Doksan bir bin esirden yaklaşık altı bini yurduna döner. Bundan sonra doğudaki savaş ters yöne gider."
+  ]
+ }
 }

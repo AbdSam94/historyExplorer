@@ -33,5 +33,79 @@
   "The Prussian infantry forms a line, at an angle, and fires into the heads of the columns. Only seven battalions ever shoot.",
   "Seydlitz has gathered his riders again. They charge from the side, and the whole army runs.",
   "It has taken about ninety minutes. Frederick has lost some five hundred and fifty men, his enemies about ten thousand. A month later, he marches to Silesia, and wins again, at Leuthen."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.25
+   ],
+   [
+    19.85,
+    11.95
+   ],
+   [
+    32.6,
+    14.11
+   ],
+   [
+    47.5,
+    8.81
+   ],
+   [
+    57.11,
+    6.18
+   ],
+   [
+    64.09,
+    11.88
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وسبعة وخمسين. لدى الأمير سوبيز نحو ضعف رجال فريدريك العظيم. في أواخر الصباح يبدأ جيشه الالتفاف حول المعسكر البروسي والموسيقى تعزف. ويراقبه ملازم من سطح بيت ريفي كبير.",
+   "في الثانية والنصف يعطي فريدريك الأمر. في دقائق يختفي المعسكر ويسير جيشه خلف الحافة. يظن الحلفاء أنه يفر فيسرعون.",
+   "تفتح المدافع النار من التل. ثم يأتي ثمانية وثلاثون سربًا بقيادة زيدليتس من فوق الحافة ويضربون فرسان الحلفاء وهم ما زالوا في ترتيب المسير.",
+   "يشكل مشاة الأمير هاينريش صفًا بزاوية ويطلقون على رؤوس الأرتال. ولا تطلق النار إلا سبع كتائب.",
+   "جمع زيدليتس فرسانه من جديد. يهجمون من الجانب فيفر الجيش كله.",
+   "يخسر فريدريك نحو خمسمئة وخمسين رجلًا وأعداؤه نحو عشرة آلاف. وبعد شهر يزحف إلى سيليزيا وينتصر ثانية في لويتن."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.18
+   ],
+   [
+    17.78,
+    10.16
+   ],
+   [
+    28.75,
+    9.29
+   ],
+   [
+    38.84,
+    6.82
+   ],
+   [
+    46.46,
+    5.46
+   ],
+   [
+    52.72,
+    8.68
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz elli yedi. Prens Soubise'in askeri Büyük Friedrich'inkinin neredeyse iki katıdır. Öğleye doğru ordusu, müzik çalarak Prusya kampının çevresinden yürümeye başlar. Bir teğmen onu bir malikânenin çatısından izler.",
+   "Saat iki buçukta Friedrich emri verir. Dakikalar içinde kamp yoktur, ordusu sırtın ardından yürür. Müttefikler kaçtığını sanıp acele eder.",
+   "Tepeden toplar ateş açar. Sonra Seydlitz'in otuz sekiz süvari bölüğü sırtı aşıp hâlâ yürüyüş düzenindeki müttefik süvarisine vurur.",
+   "Prens Heinrich'in piyadesi açılı bir hat kurup kolların başına ateş eder. Yalnızca yedi tabur ateş açmıştır.",
+   "Seydlitz atlılarını yeniden toplamıştır. Yandan hücum ederler ve bütün ordu kaçar.",
+   "Friedrich yaklaşık beş yüz elli, düşmanları on bin kadar asker yitirir. Bir ay sonra Silezya'ya yürür ve Leuthen'de yeniden kazanır."
+  ]
+ }
 }

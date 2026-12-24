@@ -33,5 +33,79 @@
   "The seventh of October. Burgoyne sends about two thousand men out, to look for a way round. The Americans attack them from three sides. General Fraser is shot from his horse.",
   "Benedict Arnold has lost his command, after a quarrel. He rides into the fight anyway. He leads men into a redoubt, and is shot in the leg. Three years later, he will betray his country.",
   "Burgoyne retreats, in the rain, and is surrounded. On the seventeenth of October, he surrenders, with about six thousand men. And France enters the war, on the American side."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.47
+   ],
+   [
+    19.07,
+    17.99
+   ],
+   [
+    37.86,
+    13.41
+   ],
+   [
+    52.07,
+    12.09
+   ],
+   [
+    64.96,
+    14.33
+   ],
+   [
+    80.09,
+    13.28
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وسبعة وسبعين. يزحف الجنرال بورغوين من كندا ليشطر الولايات الثائرة نصفين. يسد الأمريكيون الطريق عند النهر. فيرسل جيشه في ثلاثة أرتال بين أشجار لا يرى فيها أحد بعيدًا.",
+   "يصيب رماة دانيال مورغان الضباط البريطانيين أولًا. طوال العصر يتقاتل الطرفان عبر فسحة واحدة وتتبادل المدافع الأيدي مرة بعد مرة. ثم تأتي قوات ألمانية من النهر وتنقذ الموقف لبورغوين.",
+   "احتفظ البريطانيون بالساحة لكنهم خسروا نحو ستمئة رجل. ثلاثة أسابيع يتحصنون وينتظرون مددًا من نيويورك. لا يأتي، ويتضاعف الجيش الأمريكي.",
+   "يرسل بورغوين نحو ألفي رجل للبحث عن طريق التفاف. يهاجم الأمريكيون من ثلاث جهات. ويُصاب الجنرال فريزر وهو على حصانه.",
+   "فقد بنديكت أرنولد قيادته بعد خلاف، لكنه يندفع إلى القتال مع ذلك. يقود الرجال إلى معقل برايمان ويُصاب في ساقه. وبعد ثلاث سنوات سيخون بلاده.",
+   "ينسحب بورغوين تحت المطر ويُحاصر. وفي السابع عشر من أكتوبر يستسلم بنحو ستة آلاف رجل. وتدخل فرنسا الحرب إلى جانب الأمريكيين."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.14
+   ],
+   [
+    17.74,
+    14.92
+   ],
+   [
+    33.46,
+    11.94
+   ],
+   [
+    46.2,
+    9.72
+   ],
+   [
+    56.72,
+    13.33
+   ],
+   [
+    70.85,
+    9.5
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz yetmiş yedi. General Burgoyne asi eyaletleri ikiye bölmek için Kanada'dan yürür. Amerikalılar nehir kıyısındaki yolu kapatır. O da ordusunu, kimsenin uzağı göremediği ağaçların arasından üç kolla ilerletir.",
+   "Daniel Morgan'ın keskin nişancıları önce İngiliz subaylarını vurur. İki taraf öğleden sonra boyunca tek bir açıklıkta dövüşür, toplar durmadan el değiştirir. Alman birlikleri nehirden gelip Burgoyne'u kurtarır.",
+   "Alan İngilizlerde kalır ama altı yüze yakın asker yitirmişlerdir. Üç hafta siper kazıp New York'tan yardım beklerler. Yardım gelmez, Amerikan ordusu iki katına çıkar.",
+   "Burgoyne dolanacak yol aramak için yaklaşık iki bin asker çıkarır. Amerikalılar üç yandan saldırır. General Fraser atının üstünde vurulur.",
+   "Benedict Arnold bir tartışma sonucu komutasını yitirmiştir ama yine de dövüşe dalar. Askerleri Breymann tabyasına götürür ve bacağından vurulur. Üç yıl sonra ülkesine ihanet edecektir.",
+   "Burgoyne yağmurda çekilir ve kuşatılır. On yedi Ekim'de yaklaşık altı bin askerle teslim olur. Fransa Amerikalıların yanında savaşa girer."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "The king gathers his guard, and charges, again and again. His chariots are lighter. They carry archers, and they turn faster. The heavy Hittite chariots are pushed back towards the river.",
   "The Hittite king sends a thousand more chariots. Then an Egyptian force, coming by another road, arrives and strikes them. From the south, a third division is marching up.",
   "The Hittites are pinned against the river Orontes. Many leave their chariots, and swim. The next day, neither side can win. Both kings will claim the victory. But the Hittites keep Kadesh."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.51
+   ],
+   [
+    19.11,
+    11.36
+   ],
+   [
+    31.27,
+    9.78
+   ],
+   [
+    41.86,
+    14.27
+   ],
+   [
+    56.93,
+    11.39
+   ],
+   [
+    69.13,
+    17.14
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وأربعة وسبعين قبل الميلاد. يسرع رمسيس الثاني شمالًا مع فرقة آمون ويعسكر بجوار قادش. أخبره بدويان أن الحثيين بعيدون، والحقيقة أن جيش مواتالي كله مختبئ خلف المدينة.",
+   "تعبر العربات الحثية النهر جنوب المدينة وتصطدم بفرقة رع وهي في مسيرها. تتفكك الفرقة ويركض الناجون نحو المعسكر.",
+   "يخترق الحثيون سور التروس حول المعسكر. يكاد رمسيس يُعزل مع حرسه، ويتوقف كثير من الحثيين للنهب.",
+   "يجمع الملك حرسه ويهجم مرة بعد مرة. عرباته الأخف تحمل الرماة وتدور أسرع من عربات الحثيين الثقيلة ذات الرجال الثلاثة، فتُدفع هذه نحو النهر.",
+   "يرسل مواتالي ألف عربة أخرى. ثم تصل النعارين، وهي قوة سلكت طريقًا آخر، فتضربها، بينما تصل فرقة بتاح من الجنوب.",
+   "فشلت ست هجمات حثية. تُحصر عرباتهم عند النهر فيتركها كثير من الطواقم ويسبحون. لا يعبر المشاة الحثيون أبدًا. وفي اليوم التالي لا يستطيع أي طرف أن ينتصر، فيعود رمسيس إلى بلاده."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.12
+   ],
+   [
+    17.72,
+    8.76
+   ],
+   [
+    27.28,
+    8.6
+   ],
+   [
+    36.67,
+    12.05
+   ],
+   [
+    49.53,
+    8.64
+   ],
+   [
+    58.96,
+    13.64
+   ]
+  ],
+  "lines": [
+   "Milattan önce bin iki yüz yetmiş dört. İkinci Ramses, Amun tümeniyle kuzeye koşar ve Kadeş'in yanında konaklar. İki göçebe ona Hititlerin uzakta olduğunu söylemiştir. Oysa Muvatalli'nin bütün ordusu kentin arkasında saklıdır.",
+   "Hitit arabaları kentin güneyinde nehri geçer ve hâlâ yürüyüşteki Re tümenine çarpar. Tümen dağılır, sağ kalanlar kampa koşar.",
+   "Hititler kampın kalkan duvarını yarar. Ramses muhafızlarıyla neredeyse tek başına kalır. Birçok Hitit yağma için durur.",
+   "Kral muhafızlarını toplayıp tekrar tekrar saldırır. Okçu taşıyan hafif arabaları, Hititlerin üç kişilik ağır arabalarından daha çabuk döner ve onları nehre doğru iter.",
+   "Muvatalli bin araba daha yollar. Derken başka yoldan yürümüş olan Ne'arin kuvveti gelip onlara vurur; Ptah tümeni de güneyden yetişir.",
+   "Altı Hitit saldırısı boşa çıkmıştır. Arabaları nehre sıkışır, birçok mürettebat onları bırakıp yüzer. Hitit piyadesi hiç karşıya geçmez. Ertesi gün iki taraf da yenemez ve Ramses yurduna döner."
+  ]
+ }
 }

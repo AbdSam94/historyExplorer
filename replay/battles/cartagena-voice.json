@@ -33,5 +33,79 @@
   "On the twentieth of April, at four in the morning, the British attack the fort on the hill. The ladders are ten feet too short. When the sun comes up, hundreds of men stand below the wall, under fire. Then Spanish soldiers march out of the city, to cut them off from their ships, and they run.",
   "The admiral and the general blame each other. In the wet heat, yellow fever goes through the camps, and the ships. In a few days, half of the soldiers on land cannot stand up any more.",
   "After sixty-seven days, the British sail away. Some eighteen thousand of them are dead, or too sick to serve. Lezo dies, less than four months later. Spain keeps its empire in America, for about eighty more years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    27.77
+   ],
+   [
+    29.37,
+    17.63
+   ],
+   [
+    47.8,
+    15.95
+   ],
+   [
+    64.55,
+    22.58
+   ],
+   [
+    87.93,
+    13.92
+   ],
+   [
+    102.65,
+    25.99
+   ]
+  ],
+  "lines": [
+   "بريطانيا وإسبانيا في حرب على التجارة. في مارس ألف وسبعمئة وواحد وأربعين يصل الأميرال فيرنون إلى قرطاجنة بتسع وعشرين سفينة خط وعشرات السفن الأصغر ونحو سبعة وعشرين ألفًا بحار وجندي. في المدينة ربما أربعة آلاف إلى ستة آلاف مقاتل. يقود بلاس دي ليسو سفنهم. فقد في حروب سابقة ساقًا وعينًا واستعمال ذراع.",
+   "لا تؤدي إلى الخليج إلا قناة واحدة. ينزل البريطانيون بجانب حصن سان لويس ويجرون مدافع ثقيلة ويكسرون سوره. في الخامس من أبريل يقتحمونه. ويُغرق ليسو سفنه نفسها ليسد الطريق.",
+   "يدخل الأسطول الخليج الكبير. يتخلى الإسبان عن الحصون الخارجية ويتجمعون في المدينة وعلى تل سان لازارو. فيرنون واثق من الفوز حتى إنه يرسل سفينة إلى الوطن بالخبر السار.",
+   "يهاجم البريطانيون سان لازارو في الرابعة صباحًا دون أن يفتحوا ثغرة في أسواره. السلالم أقصر مما يلزم بعشر أقدام. وحين تشرق الشمس يقف مئات الرجال أسفل السور تحت النار. وحين يخرج جنود إسبان من المدينة ليقطعوهم عن سفنهم يفرون.",
+   "يتبادل الأميرال والجنرال اللوم. وفي الحر الرطب تنتشر الحمى الصفراء في المعسكرات والسفن. في أيام قليلة لا يستطيع نصف الجنود على البر الوقوف.",
+   "بعد سبعة وستين يومًا يبحر البريطانيون بعيدًا. نحو ثمانية عشر ألفًا منهم ماتوا أو أعجزهم المرض عن الخدمة. ومن ثلاثة آلاف وستمئة رجل من المستعمرات الأمريكية لا يعود إلا ثلاثمئة. يموت ليسو بعد أقل من أربعة أشهر. وتحتفظ إسبانيا بإمبراطوريتها في أمريكا ثمانين سنة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    26.63
+   ],
+   [
+    28.23,
+    13.73
+   ],
+   [
+    42.76,
+    12.05
+   ],
+   [
+    55.61,
+    18.44
+   ],
+   [
+    74.85,
+    11.59
+   ],
+   [
+    87.25,
+    20.07
+   ]
+  ],
+  "lines": [
+   "İngiltere ve İspanya ticaret yüzünden savaşta. Mart bin yedi yüz kırk birde Amiral Vernon yirmi dokuz hat gemisi, onlarca küçük gemi ve yirmi yedi bin kadar denizci ve askerle Cartagena'ya geliyor. Kentte belki dört bin ila altı bin savaşçı var. Gemilerini Blas de Lezo yönetiyor. Önceki savaşlarda bir bacağını, bir gözünü ve bir kolunun hareketini yitirmişti.",
+   "Koya yalnız bir kanal gidiyor. İngilizler San Luis Kalesi'nin yanına çıkıp ağır toplar çekiyor ve duvarını yıkıyor. Beş Nisan'da hücumla alıyorlar. Lezo yolu kapatmak için kendi gemilerini batırıyor.",
+   "Donanma büyük koya giriyor. İspanyollar dış kaleleri bırakıp kentte ve San Lázaro tepesinde toplanıyor. Vernon kazanacağından öyle emin ki müjdeyle ülkeye bir gemi yolluyor.",
+   "İngilizler duvarlarında gedik açmadan sabah dörtte San Lázaro'ya saldırıyor. Merdivenler on ayak kısa. Güneş doğduğunda yüzlerce adam ateş altında duvarın dibinde duruyor. İspanyol askerleri onları gemilerinden koparmak için kentten çıkınca kaçıyorlar.",
+   "Amiral ve general birbirini suçluyor. Nemli sıcakta sarıhumma kampları ve gemileri dolaşıyor. Birkaç günde karadaki askerlerin yarısı ayakta duramaz oluyor.",
+   "Altmış yedi gün sonra İngilizler yelken açıp gidiyor. On sekiz bin kadarı ölü ya da hizmet edemeyecek kadar hasta. Amerikan kolonilerinden üç bin altı yüz kişiden yalnız üç yüzü evine dönüyor. Lezo dört ay geçmeden ölüyor. İspanya Amerika'daki imparatorluğunu seksen yıl daha koruyor."
+  ]
+ }
 }

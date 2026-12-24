@@ -33,5 +33,79 @@
   "The worst part is still to come. On the plateau in the north, every bunker is joined to others, by tunnels. Marines take a hill, and the enemy comes up again, behind them. Flamethrowers, and tanks that spit fire, go in front.",
   "Marines attack in the dark, without any shelling, and surprise their enemy. In March, a Japanese officer leads a thousand men in a charge, against his general's orders. In the morning, seven hundred and eighty-four of them are dead. The Marines reach the north coast.",
   "The last of Kuribayashi's men hold a gorge, in the north-west. On the twenty-sixth of March, some three hundred come out, in silence, and attack the soldiers near the airfield. Then it is over. Some six thousand eight hundred Americans are dead, and almost all of the Japanese. Only two hundred and sixteen are captured."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.38
+   ],
+   [
+    24.98,
+    20.13
+   ],
+   [
+    45.91,
+    23.82
+   ],
+   [
+    70.52,
+    16.01
+   ],
+   [
+    87.34,
+    21.79
+   ],
+   [
+    109.92,
+    24.22
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وخمسة وأربعين. يريد الأمريكيون مطارات إيو جيما، في منتصف الطريق إلى طوكيو. يعرف الجنرال كوريباياشي أنه لا يستطيع الفوز. وقد وضع واحد وعشرين ألف رجل في ملاجئ وكهوف وأنفاق. قبل التاسعة بدقيقة ينزل أول جنود مشاة البحرية.",
+   "طوال ساعة لا يكاد يحدث شيء. يمتلئ الشاطئ برجال ومركبات تغوص في الرماد الرخو. ثم يفتح اليابانيون النار من كل مكان. بحلول المساء يكون ثلاثون ألفًا من مشاة البحرية على البر. وعند المحجر بقي لكتيبة مئة وخمسين من رجالها التسعمئة.",
+   "يعزل فوج مشاة البحرية الثامن والعشرين البركان في اليوم الأول. في الثالث والعشرين من فبراير تبلغ دورية القمة وترفع علمًا على أنبوب ماء. ثم يُرفع علم أكبر، ويلتقط جو روزنتال أشهر صورة في الحرب. ويُقتل ثلاثة من الرجال الستة فيها قبل نهاية المعركة.",
+   "الأسوأ لم يأت بعد. في هضبة الشمال يتصل كل ملجأ بغيره بالأنفاق. يأخذ مشاة البحرية تلًا فيظهر العدو خلفهم من جديد. وتتقدم قاذفات اللهب والدبابات النافثة للنار.",
+   "يهاجم فوج مشاة البحرية التاسع في الظلام بلا قصف ويفاجئ عدوه. في الثامن من مارس يقود ضابط ياباني ألف رجل في هجوم خلافًا لأوامر جنراله. وفي الصباح يكون سبعمئة وأربعة وثمانون منهم قتلى. ويبلغ مشاة البحرية الساحل الشمالي.",
+   "يمسك آخر رجال كوريباياشي بوادٍ ضيق في الشمال الغربي. في السادس والعشرين من مارس يخرج نحو ثلاثمئة منهم بصمت ويهاجمون الجنود قرب المطار. ثم ينتهي الأمر. قُتل نحو ستة آلاف وثمانمئة أمريكي وكل اليابانيين تقريبًا. ولم يُؤسر إلا مئتين وستة عشر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.45
+   ],
+   [
+    22.05,
+    17.83
+   ],
+   [
+    40.68,
+    20.01
+   ],
+   [
+    61.49,
+    15.27
+   ],
+   [
+    77.56,
+    17.6
+   ],
+   [
+    95.96,
+    20.53
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk beş. Amerikalılar Tokyo'ya giden yolun yarısındaki Iwo Jima'nın havaalanlarını istiyor. General Kuribayashi kazanamayacağını biliyor. Yirmi bir bin adamı sığınaklara, mağaralara ve tünellere yerleştirdi. Dokuza bir dakika kala ilk deniz piyadeleri karaya çıkıyor.",
+   "Bir saat boyunca neredeyse hiçbir şey olmuyor. Kumsal, gevşek küle batan adamlar ve araçlarla doluyor. Sonra Japonlar her yerden ateş açıyor. Akşama kadar otuz bin deniz piyadesi karada. Taş Ocağı'nda bir taburun dokuz yüz adamından yüz ellisi kaldı.",
+   "Yirmi sekizinci Deniz Piyade Alayı ilk gün yanardağın bağlantısını kesiyor. Yirmi üç Şubat'ta bir devriye tepeye ulaşıp bir su borusuna bayrak çekiyor. Sonra daha büyüğü dikiliyor ve Joe Rosenthal savaşın en ünlü fotoğrafını çekiyor. İçindeki altı kişiden üçü savaş bitmeden ölüyor.",
+   "En kötüsü daha gelmedi. Kuzeydeki yaylada her sığınak tünellerle ötekilere bağlı. Deniz piyadeleri bir tepeyi alıyor, düşman yine arkalarında ortaya çıkıyor. Önde alev makineleri ve ateş püskürten tanklar gidiyor.",
+   "Dokuzuncu Deniz Piyade Alayı hiç top ateşi olmadan karanlıkta saldırıp düşmanını şaşırtıyor. Sekiz Mart'ta bir Japon subayı generalinin emrine karşı bin adamla hücuma kalkıyor. Sabah yedi yüz seksen dördü ölü. Deniz piyadeleri kuzey kıyısına ulaşıyor.",
+   "Kuribayashi'nin son adamları kuzeybatıda dar bir boğazı tutuyor. Yirmi altı Mart'ta üç yüz kadarı sessizce çıkıp havaalanı yakınındaki askerlere saldırıyor. Sonra her şey bitiyor. Altı bin sekiz yüz kadar Amerikalı ve Japonların neredeyse tümü öldü. Yalnız iki yüz on altısı esir alındı."
+  ]
+ }
 }

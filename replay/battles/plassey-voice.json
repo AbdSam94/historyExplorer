@@ -33,5 +33,79 @@
   "The Nawab loses his nerve, and orders a retreat. On the eastern side stands Mir Jafar, with a huge force. He never moves against the British.",
   "Clive's men storm the pond, a small hill, and the earth walls. By five, it is over.",
   "The Nawab is caught, and killed. Mir Jafar takes his place, and pays. And a trading company, the East India Company, starts to turn into the ruler of India."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.18
+   ],
+   [
+    19.78,
+    9.72
+   ],
+   [
+    30.3,
+    12.36
+   ],
+   [
+    43.46,
+    10.87
+   ],
+   [
+    55.14,
+    8.29
+   ],
+   [
+    64.23,
+    10.4
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة وسبعة وخمسين. يعمل روبرت كلايف لدى شركة تجارية. يواجه بنحو ثلاثة آلاف رجل نواب البنغال الذي لديه نحو خمسين ألفًا. لكن كلايف عقد اتفاقًا سريًا مع مير جعفر أحد قادة النواب.",
+   "يطلق مدفعيون فرنسيون في خدمة النواب أولًا. وبعد نصف ساعة يسحب كلايف رجاله خلف السد الطيني للبستان.",
+   "عند الظهر تبلل عاصفة شديدة بارود النواب. أما مدفعيو الشركة فقد غطوا بارودهم. يهجم مير مدان ظانًا أن كل المدافع مبللة فيُقتل.",
+   "يفقد النواب رباطة جأشه ويأمر بالانسحاب. ولا تتحرك قوة مير جعفر الضخمة على الجانب الشرقي ضد البريطانيين أبدًا.",
+   "يقتحم رجال كلايف البركة وتلًا صغيرًا والأسوار الترابية. وبحلول الخامسة ينتهي الأمر.",
+   "يُقبض على النواب ويُقتل. ويأخذ مير جعفر مكانه ويدفع. وتبدأ شركة الهند الشرقية بالتحول إلى حاكمة الهند."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.47
+   ],
+   [
+    17.07,
+    8.84
+   ],
+   [
+    26.71,
+    11.26
+   ],
+   [
+    38.77,
+    8.2
+   ],
+   [
+    47.78,
+    6.02
+   ],
+   [
+    54.6,
+    8.48
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz elli yedi. Robert Clive bir ticaret şirketi için çalışır. Yaklaşık üç bin adamla, elli bin kadar askeri olan Bengal Nevvabı'nın karşısındadır. Ama Clive Nevvab'ın generallerinden Mir Cafer'le gizlice anlaşmıştır.",
+   "Önce Nevvab'ın hizmetindeki Fransız topçular ateş eder. Yarım saat sonra Clive askerlerini koruluğun çamur setinin ardına çeker.",
+   "Öğlen şiddetli bir fırtına Nevvab'ın barutunu ıslatır. Şirket topçuları barutlarını örtmüştür. Mir Madan bütün topların ıslandığını sanarak hücum eder ve ölür.",
+   "Nevvab cesaretini yitirip çekilme emri verir. Mir Cafer'in doğu yanındaki dev kuvveti İngilizlere karşı hiç kımıldamaz.",
+   "Clive'ın askerleri göleti, küçük bir tepeyi ve toprak surları alır. Saat beşte her şey biter.",
+   "Nevvab yakalanıp öldürülür. Yerine Mir Cafer geçer ve öder. Doğu Hindistan Şirketi Hindistan'ın hâkimine dönüşmeye başlar."
+  ]
+ }
 }

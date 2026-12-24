@@ -33,5 +33,79 @@
   "On the right, Cromwell beats the riders in front of him. He sends only a part of his men after them. With the rest, he turns on the king's infantry.",
   "Charles wants to lead his last reserve forward. A Scottish lord grabs his bridle, and the reserve turns the wrong way. The infantry lays down its arms.",
   "Rupert returns too late. The king rides away, and has lost his army. Parliament finds his private letters, and prints them. Within a year, the war is over."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.63
+   ],
+   [
+    21.23,
+    11.77
+   ],
+   [
+    33.8,
+    12.0
+   ],
+   [
+    46.6,
+    10.62
+   ],
+   [
+    58.02,
+    12.99
+   ],
+   [
+    71.8,
+    10.39
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وخمسة وأربعين. بنى البرلمان جيشًا من نوع جديد: مدفوع الأجر ومدرب ويقوده ضباط اختيروا لمهارتهم. لدى الملك تشارلز نحو نصف هذا العدد. ينتظر فيرفاكس على إحدى الحافتين وكرومويل على يمينه.",
+   "يكسر الأمير روبرت جزءًا من جناح إيرتون ويواصل نحو الأمتعة في نيزبي. يغيب ساعة. ويطلق الدراغون النار من خلف السياج.",
+   "في الوسط يطلق مخضرمو الملك مرة واحدة ثم يقاتلون يدًا بيد. يتراجع صف البرلمان الأول. ويُصاب سكيبون بجرح بليغ لكنه يبقى.",
+   "على اليمين يهزم كرومويل فرسان لانغديل على السفح. يرسل جزءًا فقط لمطاردتهم، وينقلب بالبقية على مشاة الملك.",
+   "يريد تشارلز أن يقود آخر احتياطه إلى الأمام. يمسك لورد اسكتلندي بلجام حصانه فيستدير الاحتياط في الاتجاه الخطأ. ويلقي المشاة السلاح.",
+   "يعود روبرت متأخرًا وينطلق الملك إلى ليستر. يجد البرلمان رسائله الخاصة وينشرها. وتنتهي الحرب خلال عام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.53
+   ],
+   [
+    18.13,
+    9.96
+   ],
+   [
+    28.89,
+    9.39
+   ],
+   [
+    39.09,
+    8.77
+   ],
+   [
+    48.66,
+    8.97
+   ],
+   [
+    58.43,
+    7.84
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz kırk beş. Parlamento yeni türden bir ordu kurmuştur: maaşlı, eğitimli ve becerisine göre seçilmiş subaylarla. Kral Charles'ın askeri bunun yarısı kadardır. Fairfax bir sırtta bekler, sağında Cromwell vardır.",
+   "Prens Rupert, Ireton'ın kanadının bir kısmını bozup Naseby'deki ağırlıklara doğru sürer. Bir saat ortada yoktur. Dragonlar çitin ardından ateş eder.",
+   "Ortada kralın kıdemlileri bir kez ateş edip göğüs göğüse dövüşür. Parlamento'nun ilk hattı çekilir. Skippon ağır yaralanır ama kalır.",
+   "Sağda Cromwell, Langdale'in atlılarını yamaçta yener. Peşlerine yalnız bir bölümünü yollar. Kalanıyla kralın piyadesine döner.",
+   "Charles son yedeğini ileri götürmek ister. İskoç bir lord atının dizginine yapışır, yedek yanlış yöne döner. Piyade silah bırakır.",
+   "Rupert çok geç döner, kral Leicester'a kaçar. Parlamento özel mektuplarını bulup bastırır. Savaş bir yıl içinde biter."
+  ]
+ }
 }

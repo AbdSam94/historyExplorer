@@ -28,13 +28,13 @@ unit o_b a horse 1200 sipahi 0,-2850,0,400,120 Bayezid's guard :: The sultan was
 . | . | . | 0,-2250 | 0,-900 @0.3-1 | 0,300
 unit o_v a horse 1500 plate-rider 900,-2700,0,400,110 Stefan Lazarević's Serbs :: Son of Prince Lazar, who died at Kosovo.
 . | . | . | 900,-2000 | !500,50,330 @0.2-1 *0.8079 | 400,900
-unit c_f b horse 3500 plate-rider,knight 0,900,180,800,130 French knights :: Led by John of Nevers, 25 years old, and the Count of Eu.
+unit c_f b horse 3500 plate-rider,man-at-arms-1350-rider 0,900,180,800,130 French knights :: Led by John of Nevers, 25 years old, and the Count of Eu.
 0,500 | !0,-520 @0.1-1 *0.9413 | !0,-1000 *0.7063 | !0,-1720 @0.1-1 *0.2365 | *0.02 | .
-unit c_a b foot 3000 crossbow,swordsman 0,1200,180,800,110 French foot and archers :: They could not keep up with the riders.
+unit c_a b foot 3000 crossbow,foot-1400 0,1200,180,800,110 French foot and archers :: They could not keep up with the riders.
 0,900 | 0,300 | 0,-500 | !0,-1100 *0.6476 | ~100,300,0 *0.2365 | ~100,1400,0 *0.119
-unit c_h b horse 6000 rider,horse-archer 0,1700,180,1100,160 Sigismund's Hungarians :: The king later became emperor in Germany.
+unit c_h b horse 6000 plate-rider:.4,light-spear-rider:.6 0,1700,180,1100,160 Sigismund's Hungarians :: The king later became emperor in Germany.
 0,1500 | 0,1200 | 0,900 | 0,500 | !0,-50 *0.5536 | ~50,1500,0 *0.2952
-unit c_g b foot 1500 crusader,knight -700,1500,180,500,110 Hospitallers and Germans :: The Hospitallers had come from Rhodes with ships.
+unit c_g b foot 1500 hospitaller-1400:.6,plate-man:.4 -700,1500,180,500,110 Hospitallers and Germans :: The Hospitallers had come from Rhodes with ships.
 -700,1300 | -700,1000 | -700,700 | -700,300 | !-600,-150 *0.4714 | ~-400,1400,0 *0.2717
-unit c_w b horse 3000 rider 900,1700,180,700,120 Wallachians and Transylvanians :: They knew how the Ottomans fought, but nobody asked them.
+unit c_w b horse 3000 rider:.6,light-spear-rider:.4 900,1700,180,700,120 Wallachians and Transylvanians :: They knew how the Ottomans fought, but nobody asked them.
 900,1500 | 900,1200 | 900,900 | ~1400,1600,60 *0.9648 | ~2600,2000,60 | ~3400,2400,60

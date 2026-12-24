@@ -33,5 +33,79 @@
   "The Roman left fights its way right up to the wagons. But there is nobody behind it to help. And at this moment, the horsemen of the Goths come back. They strike like lightning.",
   "The Roman cavalry flees. The infantry is left alone, with enemies on every side. The men are pushed together, tighter and tighter, until many of them cannot even lift their swords.",
   "It goes on until dark. Two thirds of the army are dead. Somewhere among them is Valens himself. His body is never found. The Goths will not leave the empire again. A hundred years later, there will be no emperor in the west."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.0
+   ],
+   [
+    19.6,
+    9.4
+   ],
+   [
+    29.8,
+    7.59
+   ],
+   [
+    38.18,
+    10.47
+   ],
+   [
+    49.45,
+    7.82
+   ],
+   [
+    58.07,
+    12.25
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وثمانية وسبعين. لا يريد الإمبراطور فالنس انتظار النجدة من الغرب. يسير رجاله نحو ثلاثة عشر كيلومترًا تحت شمس أغسطس ويجدون القوط خلف عرباتهم. إنهم عطشى ولم يأكلوا.",
+   "يكسب فريتيغيرن الوقت لأن فرسانه بعيدون يبحثون عن الطعام. يرسل رسلًا ويحرق الحقول الجافة.",
+   "يهاجم رماة رومان وحرس بقيادة باكوريوس دون أمر فيُردّون. انتهت المفاوضات.",
+   "يصل اليسار الروماني إلى العربات لكن لا أحد يسنده. في تلك اللحظة يعود فرسان القوط والآلان ويضربون كالبرق.",
+   "يفر الفرسان الرومان. يُحشر المشاة بشدة حتى إن كثيرين لا يستطيعون استعمال أسلحتهم.",
+   "يستمر القتال حتى الظلام. مات ثلثا الجيش وفالنس نفسه، ولم يُعثر على جثته أبدًا. وبقي القوط داخل الإمبراطورية إلى الأبد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.25
+   ],
+   [
+    16.85,
+    7.47
+   ],
+   [
+    25.12,
+    7.65
+   ],
+   [
+    33.57,
+    8.25
+   ],
+   [
+    42.62,
+    4.89
+   ],
+   [
+    48.31,
+    10.2
+   ]
+  ],
+  "lines": [
+   "Yıl üç yüz yetmiş sekiz. İmparator Valens batıdan gelecek yardımı beklemez. Askerleri ağustos güneşi altında yaklaşık on üç kilometre yürür ve Gotları arabalarının ardında bulur. Susuzdurlar, yemek de yememişlerdir.",
+   "Fritigern oyalar, çünkü atlıları yiyecek aramaya gitmiştir. Elçiler yollar ve kuru tarlaları ateşe verir.",
+   "Bacurius'un komutasındaki Roma okçuları ve muhafızları emirsiz saldırır ve püskürtülür. Görüşmeler bitmiştir.",
+   "Roma solu arabalara ulaşır ama destekleyen yoktur. O anda Got ve Alan süvarisi döner ve yıldırım gibi çarpar.",
+   "Roma atlıları kaçar. Piyade öyle sıkışır ki birçoğu silahını kullanamaz.",
+   "Dövüş karanlığa dek sürer. Ordunun üçte ikisi ve Valens ölmüştür. Cesedi hiç bulunmaz. Gotlar kalıcı olarak imparatorluğun içinde kalır."
+  ]
+ }
 }

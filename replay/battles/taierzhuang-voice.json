@@ -33,5 +33,79 @@
   "By the fourth of April, two thirds of the town are lost. The defenders stand with their backs to the canal. But they keep the south gate. Every night, new men, and food, come through it.",
   "Now the hidden armies close in, from behind, and cut the railway. The attackers run out of shells, fuel, and water. Boxes dropped from aircraft land among the Chinese.",
   "On the seventh of April, the Japanese break out, and leave thousands of dead behind. It is the first great Chinese victory of the war, and people celebrate it, all over the country. The war will last for seven more years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.17
+   ],
+   [
+    21.77,
+    13.9
+   ],
+   [
+    36.47,
+    17.87
+   ],
+   [
+    55.14,
+    15.61
+   ],
+   [
+    71.55,
+    16.14
+   ],
+   [
+    88.49,
+    17.28
+   ]
+  ],
+  "lines": [
+   "أخذت اليابان بكين وشنغهاي ونانجينغ. في مارس ألف وتسعمئة وثمانية وثلاثين تدفع اثنتان من فرقها جنوبًا نحو ملتقى سكك كبير. يترك الجنرال لي تسونغرن إحداهما تتقدم إلى بلدة صغيرة على قناة. وخلفها يخفي جيشًا في التلال.",
+   "يهاجم اليابانيون بالمدافع والدبابات. في الثامنة مساءً يقتحم ثلاثمئة رجل البوابة الشمالية الشرقية. يدفعهم الصينيون إلى معبد ويحرقونه.",
+   "منذ التاسع والعشرين من مارس يمسك اليابانيون بجزء من البلدة. وصار في كل جدار ثقوب للرمي. يرمي الرجال قنابل يدوية من السطوح. وتدمر المدافع الصينية ثمانيًا من إحدى عشرة دبابة في صباح واحد.",
+   "بحلول الرابع من أبريل ضاع ثلثا البلدة. يقف المدافعون بقيادة تشي فنغتشنغ وظهورهم إلى القناة. لكنهم يحتفظون بالبوابة الجنوبية، وكل ليلة يدخل منها رجال جدد وطعام.",
+   "الآن تطبق الجيوش المخفية. ينزل تانغ إنبو خلف اليابانيين ويقطع آخرون السكة. تنفد قذائف المهاجمين ووقودهم وماؤهم. وتسقط صناديق من الطائرات بين الصينيين.",
+   "يخترق اليابانيون الطوق ويتركون آلاف القتلى خلفهم. إنه أول نصر صيني كبير في الحرب ويحتفل به الناس في البلاد كلها. وفي مايو تسقط شوتشو رغم ذلك. وتدوم الحرب سبع سنوات أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.24
+   ],
+   [
+    19.84,
+    10.99
+   ],
+   [
+    31.63,
+    14.53
+   ],
+   [
+    46.96,
+    13.46
+   ],
+   [
+    61.23,
+    15.7
+   ],
+   [
+    77.72,
+    12.72
+   ]
+  ],
+  "lines": [
+   "Japonya Pekin'i, Şanghay'ı ve Nanjing'i aldı. Mart bin dokuz yüz otuz sekizde iki tümeni güneye, büyük bir demiryolu kavşağına ilerliyor. General Li Zongren birinin bir kanal kıyısındaki küçük kente gelmesine izin veriyor. Arkasında, tepelerde gizli bir ordu tutuyor.",
+   "Japonlar top ve tanklarla saldırıyor. Akşam sekizde üç yüz kişi kuzeydoğu kapısından içeri giriyor. Çinliler onları bir tapınağa sıkıştırıp ateşe veriyor.",
+   "Yirmi dokuz Mart'tan beri Japonlar kentin bir bölümünü tutuyor. Artık her duvarda ateş etmek için delikler var. Adamlar damlardan el bombası atıyor. Çin topları bir sabahta on bir tanktan sekizini yok ediyor.",
+   "Dört Nisan'a dek kentin üçte ikisi yitirildi. Chi Fengcheng'in komutasındaki savunanlar sırtları kanala dönük duruyor. Ama güney kapısını tutuyorlar ve her gece oradan yeni adamlar ve yiyecek geliyor.",
+   "Şimdi gizli ordular çemberi kapatıyor. Tang Enbo Japonların arkasına iniyor, başkaları demiryolunu kesiyor. Saldıranların mermisi, yakıtı ve suyu tükeniyor. Uçaklardan atılan sandıklar Çinlilerin arasına düşüyor.",
+   "Japonlar çemberi yarıp arkalarında binlerce ölü bırakıyor. Savaşın ilk büyük Çin zaferi bu ve bütün ülkede kutlanıyor. Yine de mayısta Xuzhou düşüyor. Savaş yedi yıl daha sürüyor."
+  ]
+ }
 }

@@ -33,5 +33,79 @@
   "Then, at a narrow place, a famous fighter named Amr gets over, with a few riders. Ali meets him, alone, and kills him. The others flee, back across the trench.",
   "The Banu Qurayza, a Jewish tribe in the south of the town, talk with the attackers. What they agreed to is disputed. Meanwhile, a secret Muslim named Nuaym goes from camp to camp, and makes the allies suspect each other.",
   "It is cold, and wet, and food runs out. A strong wind blows over tents, and fires. In the night, the attackers go home. The Banu Qurayza are then besieged. By the early Muslim accounts, they give up, their men are killed, and the women and children are made slaves. Some modern writers doubt that account."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.14
+   ],
+   [
+    19.74,
+    15.08
+   ],
+   [
+    35.61,
+    10.46
+   ],
+   [
+    46.87,
+    12.57
+   ],
+   [
+    60.24,
+    16.09
+   ],
+   [
+    77.13,
+    18.93
+   ]
+  ],
+  "lines": [
+   "عام ستمئة وسبعة وعشرين. جمعت قريش من مكة قبائل كثيرة على المدينة. يشير سلمان الفارسي على النبي محمد بحفر خندق. يحفر كل قادر على العمل في الجانب المكشوف من البلدة ستة أيام. ويُحصد الزرع مبكرًا.",
+   "يصل ما يبلغ عشرة آلاف رجل وستمئة فارس ويتوقفون عند الحافة. لا يعرف المهاجمون هذه الطريقة في الدفاع عن بلدة. ويقف نحو ثلاثة آلاف رجل على الجانب الآخر.",
+   "يومًا بعد يوم يتبادل الجانبان السهام والصياح. يبحث الفرسان عن موضع ضعيف. وتفشل محاولات العبور ليلًا أيضًا.",
+   "عند موضع ضيق قرب جبل سلع يعبر المقاتل الشهير عمرو بن عبد ود مع بضعة فرسان. يبارزه علي وحده ويقتله. ويفر الآخرون عائدين.",
+   "يتحدث بنو قريظة، وهم قبيلة يهودية في جنوب البلدة، مع المهاجمين. يُعاد رجال لحراسة البيوت. ويتنقل نعيم، وكان مسلمًا يخفي إسلامه، بين المعسكرات ويزرع الشك بين الحلفاء.",
+   "الجو بارد ورطب، والطعام ينفد، وريح قوية تقلب الخيام وتطفئ النيران. يرحل المهاجمون ليلًا. ثم يُحاصر بنو قريظة. وبحسب الروايات الإسلامية المبكرة يستسلمون، ويُقتل رجالهم، وتُسبى النساء والأطفال."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.71
+   ],
+   [
+    17.31,
+    10.86
+   ],
+   [
+    28.97,
+    8.21
+   ],
+   [
+    37.99,
+    10.83
+   ],
+   [
+    49.62,
+    14.85
+   ],
+   [
+    65.27,
+    19.41
+   ]
+  ],
+  "lines": [
+   "Yıl altı yüz yirmi yedi. Mekkeli Kureyş birçok kabileyi Medine'ye karşı topladı. Selman-ı Farisi, Hz. Muhammed'e hendek kazmayı öğütlüyor. Çalışabilen herkes altı gün boyunca kentin açık yanında kazıyor. Ürün erken kaldırılıyor.",
+   "On bine varan adam ve altı yüz atlı geliyor ve kenarda duruyor. Saldıranlar bir kenti böyle savunmayı bilmiyor. Öteki yanda yaklaşık üç bin kişi duruyor.",
+   "İki taraf günlerce birbirine ok atıp bağırıyor. Atlılar zayıf bir yer arıyor. Gece geçme denemeleri de başarısız oluyor.",
+   "Sel Dağı yakınında dar bir yerde ünlü savaşçı Amr bin Abdüvüd birkaç atlıyla geçiyor. Ali onu tek başına karşılıyor ve öldürüyor. Ötekiler geri kaçıyor.",
+   "Kentin güneyindeki Yahudi kabilesi Benî Kurayza saldıranlarla görüşüyor. Evleri korumak için adamlar geri yollanıyor. Müslümanlığını gizleyen Nuaym kamp kamp dolaşıp müttefikleri birbirinden kuşkulandırıyor.",
+   "Hava soğuk ve ıslak, yiyecek tükeniyor, sert bir rüzgâr çadırları ve ateşleri deviriyor. Saldıranlar gece evlerine dönüyor. Ardından Benî Kurayza kuşatılıyor. Erken İslam anlatılarına göre teslim oluyorlar, erkekleri öldürülüyor, kadınlar ve çocuklar köleleştiriliyor."
+  ]
+ }
 }

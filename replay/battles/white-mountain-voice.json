@@ -33,5 +33,79 @@
   "Tilly's cavalry drives the riders back. The Bohemian foot soldiers fire one volley, from too far away, and turn round.",
   "The last of them are pushed against the wall of a park, below a palace built like a star. After about an hour, the battle is over.",
   "The king flees the same night. People call him the Winter King, because he ruled for one winter. Bohemia loses its rights for three hundred years, and the war spreads over all of Germany."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.55
+   ],
+   [
+    20.15,
+    12.45
+   ],
+   [
+    33.41,
+    9.6
+   ],
+   [
+    43.8,
+    8.53
+   ],
+   [
+    53.13,
+    6.59
+   ],
+   [
+    60.52,
+    9.72
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وعشرين. ألقت بوهيميا برجال الإمبراطور من نافذة واختارت ملكها. يصل كريستيان أمير أنهالت بجيشه المتعب بلا رواتب إلى التل أولًا، لكن لا وقت لديه للتحصن. ويقف تيلي وبوكوي في الأسفل.",
+   "يصعد يمين الإمبراطوريين السفح ليختبر العدو. يتراجع الفرسان البوهيميون أمامه على الفور تقريبًا، فيرسل تيلي مزيدًا من الرجال.",
+   "يهجم ابن القائد بالفرسان والمشاة. يكسر عدة وحدات إمبراطورية ولا يصمد إلا والون فيردوغو.",
+   "يرد فرسان تيلي الخيالة. ويطلق المشاة البوهيميون رشقة واحدة من مسافة بعيدة ثم يستديرون.",
+   "يُدفع آخر البروتستانت إلى سور الحديقة. وبعد نحو ساعة تنتهي المعركة.",
+   "يفر الملك فريدريش في الليلة نفسها. تفقد بوهيميا حقوقها ثلاثمئة سنة، وتمتد الحرب إلى ألمانيا كلها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.99
+   ],
+   [
+    17.59,
+    9.4
+   ],
+   [
+    27.78,
+    8.06
+   ],
+   [
+    36.64,
+    6.77
+   ],
+   [
+    44.21,
+    5.67
+   ],
+   [
+    50.68,
+    6.83
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz yirmi. Bohemya, imparatorun adamlarını pencereden atıp kendi kralını seçmiştir. Anhaltlı Christian yorgun, maaşsız ordusunu tepeye önce çıkarır ama siper kazacak vakti yoktur. Tilly ve Bucquoy aşağıdadır.",
+   "İmparatorluk sağı düşmanı yoklamak için yamacı çıkar. Önündeki Bohemya atlıları neredeyse hemen çekilir, Tilly daha çok asker yollar.",
+   "Komutanın oğlu atlı ve yayayla hücum eder. Birkaç imparatorluk birliğini bozar, yalnız Verdugo'nun Valonları dayanır.",
+   "Tilly'nin süvarisi atlıları geri sürer. Bohemya yayaları çok uzaktan tek yaylım ateş eder ve döner.",
+   "Son Protestanlar parkın duvarına sıkıştırılır. Yaklaşık bir saat sonra savaş biter.",
+   "Kral Friedrich aynı gece kaçar. Bohemya haklarını üç yüz yıl yitirir, savaş bütün Almanya'ya yayılır."
+  ]
+ }
 }

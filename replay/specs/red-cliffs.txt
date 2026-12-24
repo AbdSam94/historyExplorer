@@ -11,12 +11,14 @@ city Jiangling 30.350 112.190 Cao Cao's base, also called Nan Commandery
 city Xiakou 30.550 114.280 Where Liu Bei's men had gathered
 place camp 0 -1250 Zhou Yu's camp :: On the southern bank.
 place camp 0 850 Cao Cao's camp at Wulin :: On the northern bank.
+land {"roads":[[[-150,1150],[-800,2300],[-1900,2950],[-3400,3700],[-4400,4200]]],"marsh":[[[-1050,1950],[-1900,2450],[-3400,3150],[-4400,3600],[-4400,4500],[-3300,4250],[-1900,3500],[-900,2800]]]}
+tied k_f 15:30 23:30
 phase 90 14:00 The first clash :: Cao Cao rules northern China and comes down the Yangtze with a huge army. Sun Quan and Liu Bei join forces and sail up to meet him. After a short fight Cao Cao pulls back to the northern bank. :: attested=The first skirmish and the move to Wulin. ; disputed=Cao Cao claimed 800,000 men. Zhou Yu counted on 220,000 to 240,000.
 phase 120 Sick men and chained ships :: Many of Cao Cao's northern soldiers fall ill, and they are not used to boats. He has the ships tied together to stop the rolling. :: attested=The sickness and the ships chained together.
 phase 60 A false surrender :: Huang Gai, an officer of Zhou Yu, writes that he wants to change sides. His boats come over under sail, full of dry reeds and oil. :: attested=Huang Gai's false surrender with boats made ready to burn.
 phase 60 Fire on the south-east wind :: Near the enemy the crews light the boats and jump off. The wind drives them into the chained fleet. The fire spreads to the camp on the bank. :: attested=The fire ships and the strong wind from the south-east.
 phase 90 Zhou Yu crosses :: The allies land and attack in the smoke. Men and horses burn or drown. :: attested=The attack after the fire.
-phase 150 The muddy road :: Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms. :: attested=The retreat by the Huarong road and the pursuit.
+phase 150 The muddy road :: Heavy rain has fallen. Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms. :: attested=The retreat by the Huarong road and the pursuit.
 unit z_f a ship;wet 180 junk -200,-150,0,1500,60 Zhou Yu's fleet :: Sailors who had grown up on the river.
 !-150,-30 *0.9938 | -100,-130 | . | -100,-160 | !0,70 *0.9876 | -900,60,300
 unit z_h a ship 20 fire-boat 700,-60,0,300,50 Huang Gai's fire boats :: Ten or more boats, the first ones full of reeds and oil.

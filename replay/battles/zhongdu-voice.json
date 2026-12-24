@@ -33,5 +33,79 @@
   "This time, they close every road. They do not storm the walls. They wait for hunger.",
   "In spring, two armies come from the south, with grain. The Mongols catch them on the road. Inside the walls, people starve, and some eat the dead.",
   "June, twelve fifteen. The governor takes poison. The general flees, by night. The gates open, and for weeks, the city is robbed, and burned. A story was told later of a white hill outside it, made of bones."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.9
+   ],
+   [
+    21.5,
+    12.6
+   ],
+   [
+    34.9,
+    12.33
+   ],
+   [
+    48.03,
+    10.41
+   ],
+   [
+    59.24,
+    11.12
+   ],
+   [
+    71.16,
+    12.75
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وأربعة عشر. في ثلاث سنوات هزم المغول كل جيوش جين في الميدان. والآن يعسكر جنكيز خان خارج العاصمة. يهاجم رجاله الأسوار ويفشلون. وتصيبهم الرميات من الأبراج والحصون الأربعة من الجانبين.",
+   "ينتشر المرض في معسكر المغول ويقل الطعام. يعرض الإمبراطور الجديد ذهبًا وحريرًا وخيولًا وأميرة. فيأخذها جنكيز خان ويرحل.",
+   "لم يعد الإمبراطور يشعر بالأمان هنا. فينقل بلاطه إلى كايفنغ في أقصى الجنوب. يعد جنكيز خان ذلك نكثًا للعهد ويعيد رجاله.",
+   "يغلق ساموقا وشيمو مينغآن، وهو قائد بدّل ولاءه، كل الطرق. لا يقتحمان الأسوار. بل ينتظران الجوع.",
+   "يأتي جيشان من الجنوب بالحبوب. فيدركهما المغول في الطريق. وداخل الأسوار يموت الناس جوعًا ويأكل بعضهم الموتى.",
+   "يتناول حاكم المدينة السم. ويفر القائد ليلًا. تُفتح الأبواب وتُنهب المدينة وتُحرق أسابيع. وكتب رحالة لاحقًا عن تل أبيض من العظام."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.17
+   ],
+   [
+    18.77,
+    9.5
+   ],
+   [
+    29.06,
+    10.71
+   ],
+   [
+    40.57,
+    8.62
+   ],
+   [
+    49.99,
+    8.78
+   ],
+   [
+    59.57,
+    11.12
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz on dört. Moğollar üç yılda bütün Jin ordularını meydanda yenmiştir. Şimdi Cengiz Han başkentin dışında ordugâh kurar. Askerleri surlara saldırır ve başaramaz. Kulelerden ve dört kaleden gelen atışlar onları iki yandan yakalar.",
+   "Moğol kampında hastalık yayılır, yiyecek azdır. Yeni imparator altın, ipek, at ve bir prenses önerir. Cengiz Han bunları alıp gider.",
+   "İmparator artık burada kendini güvende hissetmez. Sarayını çok güneydeki Kaifeng'e taşır. Cengiz Han bunu sözden dönme sayar ve askerlerini geri yollar.",
+   "Samuka ve taraf değiştirmiş bir general olan Shimo Ming'an bütün yolları kapatır. Surlara hücum etmezler. Açlığı beklerler.",
+   "Güneyden tahılla iki ordu gelir. Moğollar onları yolda yakalar. Surların içinde insanlar açlıktan ölür, kimileri ölüleri yer.",
+   "Kentin valisi zehir içer. General gece kaçar. Kapılar açılır, kent haftalarca yağmalanıp yakılır. Bir gezgin sonradan kemikten beyaz bir tepeden söz etti."
+  ]
+ }
 }

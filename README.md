@@ -13,7 +13,7 @@ A world map of history you can watch. Pick a century, a war or a campaign, press
 - **Events**: 277 moments beside the battles, such as Everest, Columbus and the typewriter, in layers you can switch on and off.
 - **Search** over all of it, in three languages, with other names and small spelling mistakes.
 - **Campaigns**: 11 routes to follow stop by stop, such as those of Hannibal, Alexander, Saladin and Napoleon.
-- **Languages**: English, Arabic and Turkish. The narration is in English only.
+- **Languages**: English, Arabic and Turkish. The narration follows the language you choose.
 
 ## How far to trust it
 

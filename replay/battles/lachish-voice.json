@@ -33,5 +33,79 @@
   "Heavy rams, on wheels, are pushed up the ramp. The defenders throw torches at them. But blow by blow, the wall gives way.",
   "The Assyrians climb through the breach, and the city burns. Some people try to escape, on the other side of the hill.",
   "Families are led past the king, with their animals, and what they can carry. The road ahead leads into exile. Jerusalem is never taken. Instead, Sennacherib covers a room of his palace with pictures of Lachish. They can still be seen today."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.74
+   ],
+   [
+    19.34,
+    18.41
+   ],
+   [
+    38.55,
+    11.61
+   ],
+   [
+    50.96,
+    9.93
+   ],
+   [
+    61.69,
+    8.78
+   ],
+   [
+    71.27,
+    16.36
+   ]
+  ],
+  "lines": [
+   "عام سبعمئة وواحد قبل الميلاد. توقف حزقيا ملك يهوذا وجيرانه عن دفع الجزية لآشور. يأتي الملك سنحاريب بجيشه ليعاقبهم. وفي طريقه إلى القدس يتوقف عند لخيش، المدينة الثانية في البلاد.",
+   "التل شديد الانحدار من الشمال. وفي الجنوب الغربي تمرر صفوف طويلة من العمال الحجارة من يد إلى يد وتكوّم منحدرًا على التل. يقدر الباحثون الحجارة بنحو ثلاثة ملايين، ويرون أن خمسة وعشرين يومًا كانت تكفي.",
+   "يرمي الرماة وأصحاب المقاليع أعلى السور من خلف تروس كبيرة من الخوص. ويلقي المدافعون عليهم الحجارة والمشاعل المشتعلة.",
+   "تُدفع كباش ثقيلة على عجلات إلى أعلى المنحدر. يرميها المدافعون بالمشاعل، لكن السور ينهار ضربة بعد ضربة.",
+   "يصعد الآشوريون عبر الثغرة وتحترق المدينة. يحاول بعض الناس الهرب من الجانب الآخر للتل.",
+   "تُساق العائلات أمام الملك مع حيواناتها وما تستطيع حمله. ويُقتل زعماء المدينة. أما القدس فلا تُؤخذ أبدًا، ويغطي سنحاريب بدلًا من ذلك قاعة في قصره بنينوى بصور لخيش."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.13
+   ],
+   [
+    15.73,
+    13.68
+   ],
+   [
+    30.22,
+    9.77
+   ],
+   [
+    40.78,
+    8.41
+   ],
+   [
+    49.99,
+    6.56
+   ],
+   [
+    57.35,
+    14.86
+   ]
+  ],
+  "lines": [
+   "Milattan önce yedi yüz bir. Yahuda kralı Hizkiya ve komşuları Asur'a haraç ödemeyi kesti. Kral Sanherib onları cezalandırmak için ordusuyla geliyor. Kudüs yolunda ülkenin ikinci kenti Lakiş'te duruyor.",
+   "Tepe kuzeyde fazla dik. Güneybatıda uzun işçi sıraları taşları elden ele geçirip tepeye dayanan bir rampa yığıyor. Araştırmacılar yaklaşık üç milyon taş sayıyor ve yirmi beş günün yettiğini düşünüyor.",
+   "Okçular ve sapancılar büyük hasır kalkanların ardından surun tepesine atış yapıyor. Savunmacılar üzerlerine taş ve yanan meşaleler atıyor.",
+   "Tekerlekli ağır koçbaşları rampadan yukarı itiliyor. Savunmacılar üzerlerine meşale atıyor ama sur darbe darbe çöküyor.",
+   "Asurlular gedikten tırmanıyor ve kent yanıyor. Bazı insanlar tepenin öteki yanından kaçmaya çalışıyor.",
+   "Aileler hayvanları ve taşıyabildikleriyle kralın önünden geçiriliyor. Kentin önderleri öldürülüyor. Kudüs hiç alınmıyor, Sanherib bunun yerine Ninova'daki sarayının bir odasını Lakiş kabartmalarıyla kaplatıyor."
+  ]
+ }
 }

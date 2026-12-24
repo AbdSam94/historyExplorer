@@ -33,5 +33,79 @@
   "Two knights cannot wait any longer. They ride out, with the cry, Saint George! All of the Hospitallers follow, and then the French. Richard sees that he must support them, and sends in everybody.",
   "Saladin's right wing stands too close to escape, and the whole line breaks. An eyewitness finds only seventeen guards, and one drummer, beside the sultan.",
   "Twice, Richard stops his knights, so that nobody rides into a trap. Then the sultan's guards strike back. After a third charge, Saladin's army vanishes, in the hills. The crusaders now hold the coast."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    25.36
+   ],
+   [
+    26.96,
+    17.16
+   ],
+   [
+    44.92,
+    19.71
+   ],
+   [
+    65.43,
+    15.91
+   ],
+   [
+    82.14,
+    17.38
+   ],
+   [
+    100.33,
+    20.18
+   ]
+  ],
+  "lines": [
+   "في السابع من سبتمبر ألف ومئة وواحد وتسعين يسير ريتشارد قلب الأسد من عكا إلى يافا. وهو يزحف منذ أغسطس. يحمي البحر جانبه الأيمن. يركب الفرسان قرب الماء، ويمشي مشاة بالأقواس المستعرضة من جهة البر ليحموا خيولهم. وفي الغابة إلى اليسار ينتظر جيش صلاح الدين.",
+   "يندفع جيش صلاح الدين من الغابة بالطبول والأبواق والصنوج. يرمي مشاة سودانيون وبدو أولًا ثم يفسحون الطريق للرماة الراكبين. وأمر ريتشارد هو الحفاظ على الصفوف ومواصلة السير.",
+   "يوجه صلاح الدين ثقله نحو المجموعة الأخيرة، فرسان الإسبتارية. يمشي بعض مشاتهم إلى الوراء كي تبقى وجوههم إلى العدو. الجو حار والخيل تسقط. يطلب مقدمهم غارنييه الإذن بالهجوم مرة بعد مرة. ويرفض ريتشارد.",
+   "لم يعد فارسان يطيقان الانتظار. يخرجان بصيحة القديس جرجس! ويتبعهما كل الإسبتارية. ثم يهجم الفرنسيون أيضًا. يرى ريتشارد أن عليه دعمهم فيدفع بالجميع.",
+   "يقف جناح صلاح الدين الأيمن أقرب من أن يفلت. بل إن بعض فرسانه نزلوا عن خيولهم ليحسنوا الرمي. ينكسر الصف كله. ويجد شاهد عيان سبعة عشر حارسًا فقط وطبالًا واحدًا بجانب السلطان.",
+   "يوقف ريتشارد فرسانه مرتين كي لا يقع أحد في فخ. ذهب جيمس الأفيني أبعد مما ينبغي وقُتل. ويرد تقي الدين الهجوم مع سبعمئة من حرس السلطان. وبعد هجمة ثالثة يختفي الأيوبيون في التلال. وصار الصليبيون يمسكون بالساحل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.93
+   ],
+   [
+    21.53,
+    13.12
+   ],
+   [
+    35.45,
+    18.7
+   ],
+   [
+    54.95,
+    16.63
+   ],
+   [
+    72.38,
+    14.13
+   ],
+   [
+    87.31,
+    18.97
+   ]
+  ],
+  "lines": [
+   "Yedi Eylül bin yüz doksan birde Aslan Yürekli Richard Akka'dan Yafa'ya gidiyor. Ağustostan beri yürüyüşte. Sağ yanını deniz koruyor. Şövalyeler suya yakın gidiyor, arbaletli yaya askerler atları korumak için kara yanında yürüyor. Soldaki ormanda Selahaddin'in ordusu bekliyor.",
+   "Selahaddin'in ordusu davul, boru ve zillerle ormandan fırlıyor. Önce Sudanlı ve bedevi yaya askerler atıyor, sonra atlı okçulara yol veriyor. Richard'ın emri safları bozmadan yürümek.",
+   "Selahaddin ağırlığını son gruba, Hospitalier şövalyelerine veriyor. Yaya askerlerinden bazıları yüzleri düşmana dönük kalsın diye geri geri yürüyor. Hava sıcak, atlar düşüyor. Üstatları Garnier tekrar tekrar saldırı izni istiyor. Richard hayır diyor.",
+   "İki şövalye daha fazla bekleyemiyor. Aziz George! diye haykırıp atılıyorlar, bütün Hospitalierler de peşlerinden. Sonra Fransızlar da hücum ediyor. Richard onları desteklemesi gerektiğini görüyor ve herkesi sürüyor.",
+   "Selahaddin'in sağ kanadı kaçamayacak kadar yakında. Bazı atlıları daha iyi atış için attan bile inmiş. Bütün hat kırılıyor. Bir görgü tanığı sultanın yanında yalnız on yedi muhafız ve bir davulcu buluyor.",
+   "Kimse tuzağa düşmesin diye Richard şövalyelerini iki kez durduruyor. Avesnesli James fazla ileri gitti ve öldü. Takiyüddin sultanın yedi yüz muhafızıyla karşı vuruyor. Üçüncü hücumdan sonra Eyyubiler tepelerde kayboluyor. Kıyı artık Haçlıların elinde."
+  ]
+ }
 }

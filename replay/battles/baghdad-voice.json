@@ -33,5 +33,79 @@
   "By the fourth of February, Mongols stand on the eastern wall. The commander of the caliph's army tries to escape down the river. The bridge of boats stops him.",
   "On the tenth, the caliph surrenders, with his sons. His soldiers lay down their weapons, are divided up, and killed.",
   "For a week, the city is robbed, and burned. Then the caliph is killed too. Nobody knows how many people died. After five hundred and eight years, the caliphate of Baghdad is over."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.44
+   ],
+   [
+    19.04,
+    15.59
+   ],
+   [
+    35.43,
+    14.38
+   ],
+   [
+    50.6,
+    11.37
+   ],
+   [
+    62.77,
+    8.35
+   ],
+   [
+    71.92,
+    14.37
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وثمانية وخمسين. يأمر هولاكو، حفيد جنكيز خان، الخليفة المستعصم بالخضوع فيرفض. يخرج جيشه على الضفة الغربية. وفي الليل يكسر المغول سدود القنوات خلفه فيغرق الآلاف.",
+   "بحلول الثاني والعشرين من يناير تكون المدينة محاصرة. في يوم وليلة يحفر المغول خندقًا ويبنون سورًا خشبيًا حولها كلها. وتغلق جسور القوارب النهر من أعلى ومن أسفل.",
+   "ابتداءً من الثلاثين من يناير تكسر آلات يشغلها مهندسون صينيون السور الشرقي. الحجارة هنا قليلة فتُجلب من بعيد وتُقطع جذوع النخل. ويسقط برج العجمي.",
+   "بحلول الرابع من فبراير يقف المغول على السور الشرقي. يحاول قائد جيش الخليفة الفرار عبر النهر، لكن جسر القوارب يوقفه.",
+   "يستسلم المستعصم مع أبنائه ورجال دولته. يلقي جنوده السلاح ويُقسَّمون ويُقتلون.",
+   "لأسبوع ابتداءً من الثالث عشر من فبراير تُنهب المدينة وتُحرق. وفي العشرين من فبراير يُقتل الخليفة. وتنتهي الخلافة في بغداد بعد خمسمئة وثماني سنوات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.6
+   ],
+   [
+    17.2,
+    11.03
+   ],
+   [
+    29.03,
+    11.04
+   ],
+   [
+    40.88,
+    9.26
+   ],
+   [
+    50.94,
+    7.29
+   ],
+   [
+    59.03,
+    10.29
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz elli sekiz. Cengiz Han'ın torunu Hülagû, Halife Müsta'sım'a boyun eğmesini emreder. O reddeder. Ordusu batı yakasında çıkar. Moğollar geceleyin arkasındaki kanal bentlerini yıkar ve binlerce kişi boğulur.",
+   "Yirmi iki Ocak'ta kent kapatılmıştır. Moğollar bir gün bir gecede çepeçevre hendek kazıp ahşap duvar yapar. Tekne köprüleri nehri yukarıdan ve aşağıdan keser.",
+   "Otuz Ocak'tan başlayarak Çinli mühendislerin makineleri doğu surunu kırar. Burada taş azdır; uzaktan getirilir, hurma kütükleri kesilir. Acemi Burcu düşer.",
+   "Dört Şubat'ta Moğollar doğu surunun üstündedir. Halifenin ordu komutanı nehirden aşağı kaçmaya çalışır ama tekne köprüsü onu durdurur.",
+   "Müsta'sım oğulları ve görevlileriyle teslim olur. Askerleri silah bırakır, bölüştürülür ve öldürülür.",
+   "On üç Şubat'tan başlayarak bir hafta boyunca kent soyulur ve yakılır. Yirmi Şubat'ta halife öldürülür. Bağdat halifeliği beş yüz sekiz yıl sonra sona erer."
+  ]
+ }
 }

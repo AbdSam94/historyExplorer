@@ -30,6 +30,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  effect JSON, put JSON, land JSON          (one event, one place, values for land: as README.md describes them, clock times as they are)
  change PLACE NAME :: JSON               (sets values on a place)
  craft UNIT BOAT                         (the boat that carries the unit while it is on the sea)
+ tied UNIT FROM [UNTIL]                  (ropes and planks between the ships of the unit, clock times)
  flag UNIT #COLOUR ...                  (flags carried by some of its men)
  extra ID,ID,...                        (units that are left out of the side's total: fled before the fight, came at the end, drawn twice)
  strength a|b TEXT                      (short words beside the side's total)
@@ -60,7 +61,8 @@ COVER={'steppe':{'olive':.08,'oak':0,'bush':.35,'stone':.3,'groves':0},'mediterr
 SOIL={'steppe':('#b9a56b','#90915a','#a7a562'),'mediterranean':('#bfa266','#83854f','#a3a05c'),'woods':('#8f8a5c','#65744a','#7d9152'),'fields':('#a5985f','#6f7d4c','#8fa05a'),'desert':('#d3b680','#ab9866','#c2ab72'),'snow':('#e4e6e6','#a9aca4','#dfe3e2'),'tropical':('#8d7b50','#4f6f3d','#6f9148'),'sea':('#a5985f','#6f7d4c','#8fa05a')}
 MACHINES='cattle cattleBlack cattleWhite siege-tower catapult trebuchet field-gun siege-gun bombard machine-gun cannon howitzer chariot scythed-chariot galley canoe brigantine trireme round-ship carrack junk sail frigate steam ironclad battleship carrier tank tank-grey tank-sand tank-ww1 plane plane-blue plane-pale biplane bomber jet elephant'.split()
 NAMED=re.findall(r"[a-z0-9][a-z0-9-]*",re.search(r'^## Machines\n(.*?)^Plain names',open('README.md').read(),re.S|re.M)[1]) # the types of tanks, guns, aircraft and ships in machines.js
-NAMED+=['culverin', 'galley', 'great-gun', 'junk', 'panzer-iii-sand', 'panzer-iv-sand'] # not in that list
+NAMED+=['biplane', 'brigantine', 'canoe', 'carrier', 'catapult', 'cattleBlack', 'cattleWhite', 'culverin', 'galley', 'great-gun', 'junk', 'junk-guns', 'machine-gun', 'panzer-iii-sand', 'panzer-iv-sand', 'scythed-chariot', 'siege-tower', 'siege-tower-hides', 'steam'] # not in that list
+NAMED+=['siege-tower-hides']
 KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(NAMED)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
 def parse(id):
@@ -87,6 +89,7 @@ def parse(id):
             q=[[float(y) for y in x.split(',')] for x in v.split()];S['places'].append(dict(kind='stakes',**{a:float(x) if re.fullmatch(r'[\d.]+',x) else x for a,x in(y.split('=') for y in k.split(';')[1:])},line=q,r=q[0][0],f=q[0][1]))
         elif k in('effect','put','land'):S.setdefault(k,[]).append(json.loads(v))
         elif k=='change':S.setdefault('change',[]).append([c[0],json.loads(c[1])])
+        elif k=='tied':a=v.split();S.setdefault('tied',{})[a[0]]=a[1:3]
         elif k=='craft':a=v.split();S.setdefault('craft',{})[a[0]]=a[1]
         elif k=='flag':a=v.split();S.setdefault('flag',{})[a[0]]=a[1:] if len(a)>2 else a[1]
         elif k=='extra':S['extra']=set(v.split(','))
@@ -232,6 +235,7 @@ def build(id,ground=True):
         q=[p for p in S['places'] if p.get('name')==name];assert q,(id,'no place to change',name)
         for p in q:p.update(x)
     for u in units:
+        if u['id'] in S.get('tied',{}):u['tied']=S['tied'][u['id']]
         if u['id'] in S.get('craft',{}):u['craft']=S['craft'][u['id']]
         if u['id'] in S.get('extra',()):u['extra']=True
         if u['id'] in S.get('flag',{}):u['flag']=S['flag'][u['id']]

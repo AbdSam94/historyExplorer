@@ -33,5 +33,79 @@
   "Millions of farmers bring rice, and shells, to the front, in wheelbarrows. Later, a Communist general says that the battle was won by them.",
   "The last armies leave the city, and are caught in open fields. For weeks, they sit in the snow, without food, while the other side calls over, with warm meals. Every night, men walk across.",
   "In January, it is over. The Nationalists have lost five hundred and fifty thousand men. On the first of October, Mao Zedong proclaims the People's Republic of China. Chiang goes to Taiwan."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.31
+   ],
+   [
+    18.91,
+    18.34
+   ],
+   [
+    38.05,
+    10.9
+   ],
+   [
+    49.75,
+    12.75
+   ],
+   [
+    63.3,
+    14.13
+   ],
+   [
+    78.24,
+    17.71
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وثمانية وأربعين. دامت الحرب الأهلية في الصين سنوات. لدى تشيانغ كاي شيك رجال ودبابات وطائرات أكثر. ولدى الشيوعيين القرى. يقترح سو يو تدمير الجيوش حول شوتشو واحدًا بعد آخر.",
+   "يضيع جيش بقيادة هوانغ بايتاو أيامًا عند جسر واحد على القناة الكبرى. وفي الطريق ينتقل ثلاثة وعشرين ألفًا من جيرانه إلى الجانب الآخر. يُحاصر في بضع قرى ويُدمر. ويطلق هوانغ النار على نفسه.",
+   "يقطع ليو بوتشنغ ودنغ شياوبينغ السكة الحديدية عند سوشيان. ويأتي جيش آخر للنجدة فيدخل حلقة خاصة به عند شوانغدويجي.",
+   "يجلب ملايين الفلاحين الأرز والقذائف إلى الجبهة بعربات اليد. ويقول الجنرال الشيوعي تشن يي لاحقًا إنهم هم من كسب المعركة.",
+   "تغادر آخر الجيوش شوتشو فتُحاصر في حقول مكشوفة. لأسابيع تجلس في الثلج بلا طعام بينما يناديها الجانب الآخر بوجبات ساخنة. وفي كل ليلة يعبر رجال إليه.",
+   "في العاشر من يناير ألف وتسعمئة وتسعة وأربعين ينتهي الأمر. خسر القوميون خمسمئة وخمسين ألف رجل. وفي الأول من أكتوبر يعلن ماو تسي تونغ الجمهورية الشعبية ويذهب تشيانغ إلى تايوان."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.87
+   ],
+   [
+    16.47,
+    12.59
+   ],
+   [
+    29.85,
+    8.5
+   ],
+   [
+    39.15,
+    9.4
+   ],
+   [
+    49.35,
+    11.6
+   ],
+   [
+    61.75,
+    10.82
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk sekiz. Çin'in iç savaşı yıllardır sürmektedir. Çan Kay-şek'in askeri, tankı ve uçağı daha çoktur. Köyler Komünistlerindir. Su Yu, Xuzhou çevresindeki orduları birer birer yok etmeyi önerir.",
+   "Huang Baitao'nun ordusu Büyük Kanal'daki tek köprüde günler yitirir. Yolda komşularından yirmi üç bini taraf değiştirir. Birkaç köyde kuşatılıp yok edilir. Huang kendini vurur.",
+   "Liu Bocheng ve Deng Xiaoping demiryolunu Suxian'da keser. Yardıma gelen başka bir ordu Shuangduiji'de kendi çemberinin içine yürür.",
+   "Milyonlarca çiftçi el arabalarıyla cepheye pirinç ve mermi taşır. Komünist general Chen Yi sonradan savaşı onların kazandığını söyler.",
+   "Son ordular Xuzhou'dan çıkar ve açık tarlalarda yakalanır. Haftalarca karda yiyeceksiz otururlar, karşı taraf sıcak yemekle seslenir. Her gece askerler karşıya geçer.",
+   "On Ocak bin dokuz yüz kırk dokuzda biter. Milliyetçiler beş yüz elli bin kişi yitirmiştir. Bir Ekim'de Mao Zedong Halk Cumhuriyeti'ni ilan eder, Çan Tayvan'a gider."
+  ]
+ }
 }

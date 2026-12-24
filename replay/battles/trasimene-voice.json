@@ -48,5 +48,109 @@
   "The rear of the column is trapped against the lake. Men wade out in their armour, until only their heads show above the water. The horsemen follow them in.",
   "Then the sun burns the mist away. From their hill, the six thousand finally see the valley, covered with the dead. They hurry away.",
   "Fifteen thousand Romans are dead. The six thousand surrender the next day. Hannibal searches for the body of Flaminius, to give him a burial. He never finds it."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.09
+   ],
+   [
+    23.69,
+    11.22
+   ],
+   [
+    35.71,
+    15.28
+   ],
+   [
+    51.79,
+    15.22
+   ],
+   [
+    67.81,
+    12.37
+   ],
+   [
+    80.98,
+    18.61
+   ],
+   [
+    100.39,
+    12.89
+   ],
+   [
+    114.09,
+    8.8
+   ],
+   [
+    123.68,
+    19.75
+   ]
+  ],
+  "lines": [
+   "عام مئتين وسبعة عشر قبل الميلاد. تجاوز حنبعل فلامينيوس وعسكر على مرأى منه فوق تل عند البحيرة. في الظلام يرسل بقية جيشه خلف التلال. يصطف الغال على السفوح فوق الممر، وينتظر الفرسان على جانبي الحافة، ويختبئ المقلاعون وراء المعسكر.",
+   "عسكر فلامينيوس عند البحيرة وقت الغروب ولم يرسل كشافة. عند أول ضوء ينطلق خلف حنبعل في الشريط الضيق بين التل والماء.",
+   "يمر الرتل عبر الممر ويخرج إلى أرض الوادي. يغطي ضباب كثيف البحيرة والأرض المنخفضة بينما تبقى قمم التلال صافية. لا أحد يرى الرجال المنتظرين في الأعلى.",
+   "حين يصطدم رأس الرتل بفرقة حنبعل نفسه يعطي الإشارة. تهبط القوات المختبئة من التلال معًا. يسمع الرومان الصياح قبل أن يروا أحدًا، ولا وقت لديهم لتشكيل صف.",
+   "يشق رجال مقدمة الرتل طريقهم عبر المقلاعين والرماحين ويصعدون إلى أرض مرتفعة. ولا يعرفون في الضباب كيف تسير المعركة خلفهم.",
+   "يقاتل وسط الرتل حيثما استطاع الرجال التجمع. يحشدهم فلامينيوس إلى أن يصرعه فارس غالي من الإنسوبريين اسمه دوكاريوس. يقول ليفيوس إن زلزالًا هز إيطاليا أثناء القتال ولم يلحظه أحد هناك.",
+   "ما زالت مؤخرة الرتل محصورة بين التل والماء. يخوض الرجال بدروعهم حتى لا يظهر إلا رؤوسهم. ويتبعهم الفرسان إلى المياه الضحلة.",
+   "تحرق الشمس الضباب. يرى الستة آلاف من تلهم الوادي مغطى بالقتلى فيسرعون إلى قرية قريبة.",
+   "قُتل نحو خمسة عشر ألف روماني مقابل ألف وخمسمئة من رجال حنبعل بحسب بوليبيوس، معظمهم من الغال. يحاصر مهربعل الستة آلاف في اليوم التالي فيستسلمون. ويبحث حنبعل عن جثة القنصل ليدفنها فلا يجدها أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.56
+   ],
+   [
+    24.16,
+    9.79
+   ],
+   [
+    34.75,
+    9.94
+   ],
+   [
+    45.5,
+    12.73
+   ],
+   [
+    59.03,
+    10.15
+   ],
+   [
+    69.97,
+    17.97
+   ],
+   [
+    88.74,
+    10.7
+   ],
+   [
+    100.25,
+    7.78
+   ],
+   [
+    108.82,
+    15.2
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz on yedi. Hannibal, Flaminius'un yanından geçip göl kıyısındaki bir tepede göz önünde konaklamıştır. Karanlıkta ordusunun kalanını tepelerin arkasından dolandırır. Galyalılar geçidin üstündeki yamaçlara dizilir, süvari sırtın iki yanında bekler, sapancılar kampın ötesinde saklanır.",
+   "Flaminius gün batımında göl kıyısında konaklamış, gözcü çıkarmamıştır. İlk ışıkla tepe ile su arasındaki dar şeritten Hannibal'ın ardına düşer.",
+   "Kol geçitten süzülüp vadi tabanına çıkar. Göl ve alçak yerler yoğun sisle kaplıdır, tepeler ise açıktır. Yukarıda bekleyenleri kimse görmez.",
+   "Kolun başı Hannibal'ın kendi birliğine çarpınca o işareti verir. Saklı birlikler tepelerden hep birden iner. Romalılar kimseyi görmeden bağrışları duyar ve hat kuracak vakit bulamaz.",
+   "Kolun başındakiler sapancıları ve mızrakçıları yarıp yüksek bir yere çıkar. Sisin içinde arkalarında savaşın nasıl gittiğini anlayamazlar.",
+   "Kolun ortası, adamlar nerede toplanabilirse orada dövüşür. Flaminius onları toparlar, ta ki Insubreslerden Galyalı atlı Ducarius onu devirene dek. Livius, dövüş sırasında İtalya'yı bir depremin salladığını ve orada kimsenin fark etmediğini söyler.",
+   "Kolun arkası hâlâ tepe ile su arasında sıkışıktır. Askerler zırhlarıyla yalnız başları görünene dek suya girer. Atlılar sığlıklarda peşlerindedir.",
+   "Güneş sisi dağıtır. Altı bin kişi tepelerinden vadinin ölülerle kaplı olduğunu görür ve yakındaki bir köye koşar.",
+   "Yaklaşık on beş bin Romalı ölmüştür; Polybios'a göre Hannibal'ın kaybı çoğu Galyalı bin beş yüz kişidir. Maharbal ertesi gün altı bin kişiyi kuşatır ve teslim olurlar. Hannibal gömmek için konsülün cesedini arar ama hiç bulamaz."
+  ]
+ }
 }

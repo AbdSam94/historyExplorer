@@ -33,5 +33,79 @@
   "The French wait, and then fire. The horses will not run into the bayonets. The riders stream around the squares, and are shot at, from two sides. Dust and smoke darken the sky. After about three quarters of an hour, it is over.",
   "Near the river, the French form columns, and storm a village. Its garrison breaks. Many jump into the Nile, and hundreds drown.",
   "Murad rides away, to Upper Egypt, wounded, with a few thousand horsemen. The French report twenty-nine dead. Three days later, Bonaparte is in Cairo. And ten days after the battle, Admiral Nelson destroys his fleet."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.36
+   ],
+   [
+    23.96,
+    18.82
+   ],
+   [
+    43.57,
+    16.06
+   ],
+   [
+    60.43,
+    17.19
+   ],
+   [
+    78.42,
+    10.85
+   ],
+   [
+    90.07,
+    20.04
+   ]
+  ],
+  "lines": [
+   "في الحادي والعشرين من يوليو ألف وسبعمئة وثمانية وتسعين يكون جيش نابليون بونابرت قد سار الليل كله إلى النيل قرب القاهرة. يشير إلى الأهرام ويقول: أربعون قرنًا تتأملكم. وينتظره مراد بك مع ستة آلاف فارس مملوكي وكثير من المشاة.",
+   "تشكل كل فرقة فرنسية مستطيلًا كبيرًا مجوفًا. المدافع عند الزوايا، والخيل والأمتعة تنتظر في الوسط. يتقدم ديزيه في اليمين. ويزحف بون في اليسار بجانب النهر. وعبر النيل لا يملك إبراهيم بك إلا المشاهدة.",
+   "قرابة الثالثة والنصف يقود أيوب بك الهجوم الكبير. المماليك من أفضل فرسان العالم. لكل منهم حصان وسيف وعدة أسلحة نارية، ويندفعون مباشرة نحو ديزيه ورينييه.",
+   "ينتظر الفرنسيون ثم يطلقون النار. لا تندفع الخيل على الحراب. ينساب الفرسان حول المربعات ويُرمون من جهتين. يعتم الغبار والدخان السماء. وبعد نحو ثلاثة أرباع الساعة ينتهي الأمر.",
+   "قرب النهر يشكل رجال بون أرتالًا ويقتحمون القرية. تنهار الحامية. يقفز كثيرون إلى النيل ويغرق المئات.",
+   "يُصاب مراد بجرح في خده وينطلق إلى صعيد مصر مع بضعة آلاف من الفرسان. يعلن الفرنسيون تسعة وعشرين قتيلًا ومئتين وستين جريحًا. وبعد ثلاثة أيام يكون بونابرت في القاهرة. وبعد عشرة أيام يدمر نيلسون أسطوله."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.31
+   ],
+   [
+    18.91,
+    17.03
+   ],
+   [
+    36.74,
+    13.96
+   ],
+   [
+    51.49,
+    14.45
+   ],
+   [
+    66.75,
+    8.71
+   ],
+   [
+    76.25,
+    15.3
+   ]
+  ],
+  "lines": [
+   "Yirmi bir Temmuz bin yedi yüz doksan sekizde Napoleon Bonaparte'ın ordusu bütün gece yürüyüp Kahire yakınında Nil'e geldi. Piramitleri gösterip Kırk yüzyıl sizi seyrediyor diyor. Murad Bey onu altı bin Memlük atlısı ve birçok yaya askerle bekliyor.",
+   "Her Fransız tümeni içi boş büyük bir dikdörtgen oluşturuyor. Köşelerde toplar duruyor, atlar ve ağırlıklar ortada bekliyor. Sağda Desaix önde gidiyor. Solda, nehrin yanında Bon yürüyor. Nil'in ötesinde İbrahim Bey yalnız seyredebiliyor.",
+   "Üç buçuk sularında Eyüp Bey büyük saldırıyı yönetiyor. Memlükler dünyanın en iyi atlılarından. Her birinin bir atı, bir kılıcı ve birkaç silahı var, dosdoğru Desaix ile Reynier'nin üstüne sürüyorlar.",
+   "Fransızlar bekliyor, sonra ateş ediyor. Atlar süngülere koşmuyor. Atlılar karelerin çevresinden akıyor ve iki yandan vuruluyor. Toz ve duman göğü karartıyor. Yaklaşık üç çeyrek saat sonra her şey bitiyor.",
+   "Nehrin yanında Bon'un adamları kol düzenine geçip köye saldırıyor. Garnizon çöküyor. Birçoğu Nil'e atlıyor, yüzlercesi boğuluyor.",
+   "Murad yanağından yaralanıyor ve birkaç bin atlıyla Yukarı Mısır'a gidiyor. Fransızlar yirmi dokuz ölü ve iki yüz altmış yaralı bildiriyor. Üç gün sonra Bonaparte Kahire'de. On gün sonra Nelson donanmasını yok ediyor."
+  ]
+ }
 }

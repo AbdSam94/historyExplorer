@@ -38,5 +38,89 @@
   "The Prussians fight their way into the village of Plancenoit, behind Napoleon's right. He has to send his Young Guard to hold them. But in the centre, the farm of La Haye Sainte falls to the French. Wellington's line is close to breaking. This is as near as Napoleon comes to victory.",
   "Evening. Napoleon sends his Imperial Guard up the slope. British guardsmen rise up from behind the ridge, and fire at close range. The Guard falls back. The cry goes all along the French line.",
   "Wellington waves his whole army forward. The Prussians storm Plancenoit. In the dusk, the French army comes apart. Close to fifty thousand men, from both sides, have been killed or wounded in a single day. Four days later, Napoleon gives up his throne."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.95
+   ],
+   [
+    19.55,
+    14.05
+   ],
+   [
+    34.4,
+    14.78
+   ],
+   [
+    49.99,
+    15.95
+   ],
+   [
+    66.73,
+    14.76
+   ],
+   [
+    82.29,
+    18.17
+   ],
+   [
+    101.26,
+    13.18
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وخمسة عشر. بللت الأمطار الأرض. يهاجم رجال راي المزرعة المسورة أمام يمين ولينغتون، ربما لاستدراج احتياطه فقط. فيتحول الأمر إلى معركة قائمة بذاتها تدوم طوال اليوم.",
+   "بعد قصف بمدافع محتشدة يعبر نحو ستة عشر ألفًا من المشاة الوادي نحو يسار ولينغتون. يصلون إلى القمة، ويُقتل الجنرال بيكتون وهو يشن هجومًا مضادًا.",
+   "يخترق الفرسان الثقيلة البريطانية المشاة الفرنسيين ويأخذون نسرين. ثم يبتعدون أكثر مما ينبغي ويصلون إلى المدافع الفرنسية فيمزقهم فرسان مرتاحون.",
+   "يرسل المارشال ناي آلاف الفرسان صعودًا بين المزرعتين. يشكل مشاة ولينغتون مربعات، وتدور حولها موجة بعد موجة دون أن تخترقها. وبعيدًا في الشرق يخرج أول البروسيين من الغابة.",
+   "يشق فيلق بولوف طريقه إلى بلانسنوا خلف يمين نابليون. فيرسل لوباو ثم الحرس الفتي للتمسك بها. وفي القلب تسقط لا هاي سانت ويوشك صف ولينغتون على الانهيار.",
+   "في نحو التاسع عشر والنصف يرسل نابليون كتائب من حرسه الإمبراطوري صعودًا. ينهض الحرس البريطاني من السفح الخلفي ويطلق من مسافة قريبة. وللمرة الأولى يتراجع الحرس، وتسري الصيحة في الصف الفرنسي.",
+   "يلوح ولينغتون لجيشه بالتقدم بينما يقتحم البروسيون بلانسنوا. يتفكك الجيش الفرنسي عند الغسق. وبعد أربعة أيام يتنازل نابليون عن عرشه."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.23
+   ],
+   [
+    16.83,
+    11.01
+   ],
+   [
+    28.65,
+    11.68
+   ],
+   [
+    41.13,
+    15.37
+   ],
+   [
+    57.3,
+    13.6
+   ],
+   [
+    71.7,
+    15.9
+   ],
+   [
+    88.4,
+    11.67
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz on beş. Yağmur yeri sırılsıklam etmiştir. Reille'in askerleri Wellington'ın sağının önündeki duvarlı çiftliğe, belki yalnız yedeklerini çekmek için saldırır. Bütün gün süren ayrı bir savaşa dönüşür.",
+   "Yığılmış topların ateşinden sonra yaklaşık on altı bin piyade vadiyi geçip Wellington'ın soluna yürür. Tepeye ulaşırlar, General Picton karşı saldırıda vurulup ölür.",
+   "İngiliz ağır süvarisi Fransız piyadesini ezip iki kartal sancak alır. Sonra fazla uzağa gider, Fransız toplarına varır ve dinç süvari tarafından biçilir.",
+   "Mareşal Ney iki çiftliğin arasından binlerce atlıyı yokuş yukarı sürer. Wellington'ın piyadesi kareler kurar, dalga dalga atlılar içeri giremeden çevrelerinde döner. Uzakta, doğuda ilk Prusyalılar ormandan çıkar.",
+   "Bülow'un kolordusu dövüşerek Napolyon'un sağının arkasındaki Plancenoit'ya girer. Napolyon önce Lobau'yu, sonra Genç Muhafızları yollar. Merkezde La Haye Sainte düşer, Wellington'ın hattı kırılmak üzeredir.",
+   "On dokuz otuz sularında Napolyon İmparatorluk Muhafızlarından taburları yokuş yukarı yollar. İngiliz muhafızları arka yamaçtan kalkıp yakından ateş eder. Muhafızlar bu kez geri çekilir ve haykırış Fransız hattında yayılır.",
+   "Prusyalılar Plancenoit'yı alırken Wellington ordusuna ilerleme işareti verir. Fransız ordusu alacakaranlıkta dağılır. Napolyon dört gün sonra tahtını bırakır."
+  ]
+ }
 }

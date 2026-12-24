@@ -597,5 +597,15 @@
 "Each figure stands for about {n} men and is drawn about six times life size so you can see it. From far away fewer and larger figures are drawn, so the armies stay visible. In 2D every block stands for the same number, so more blocks means a larger army. Each group of blocks is as wide as the unit's front, and its depth follows from the number of blocks. Label colours tell the sides apart. {t} Distances on the ground are to scale. Heights are drawn {n2} times taller. Fallen figures stay where they fell. How each company moves inside its unit, and the ground at the far edges, are drawn from imagination.": "Her figür yaklaşık {n} kişiyi temsil eder ve görülebilsin diye gerçek boyunun yaklaşık altı katı çizilmiştir. Uzaktan daha az ve daha büyük figür çizilir, böylece ordular görünür kalır. 2B görünümde her blok aynı sayıyı gösterir; daha çok blok daha büyük ordu demektir. Her blok grubu birliğin cephesi kadar geniştir, derinliği ise blok sayısına bağlıdır. Ad renkleri tarafları ayırır. {t} Yerdeki uzaklıklar ölçeklidir. Yükseklikler {n2} kat büyütülmüştür. Düşen figürler düştükleri yerde kalır. Her bölüğün birlik içindeki hareketi ve uzak kenarlardaki arazi hayal gücüyle çizilmiştir.",
 "Height lines every {n} m": "Her {n} m'de bir yükselti çizgisi",
 "Uncertain; 23,000 in the relief army": "Belirsiz; yardım ordusunda 23.000",
-"Part of 120,000 to 300,000": "120.000 ila 300.000 kişinin bir bölümü"
+"Part of 120,000 to 300,000": "120.000 ila 300.000 kişinin bir bölümü",
+"About 15,000 Byzantines and 12,000 Bulgars": "Yaklaşık 15.000 Bizanslı ve 12.000 Bulgar",
+"Perhaps 30,000 to 50,000": "Belki 30.000 ila 50.000",
+"30,000 to 50,000 in Chinese sources, 100,000 in Arab ones": "Çin kaynaklarında 30.000 ila 50.000, Arap kaynaklarında 100.000",
+"12,000 to 36,000; sources differ": "12.000 ila 36.000; kaynaklar farklı",
+"30,000 to 100,000; sources differ": "30.000 ila 100.000; kaynaklar farklı",
+"The narration is spoken by computer voices. English: Kokoro 82M. Arabic and Turkish: Supertonic 3 by Supertone.": "Anlatımı bilgisayar sesleri okuyor. İngilizce: Kokoro 82M. Arapça ve Türkçe: Supertone'dan Supertonic 3.",
+"Lidoire": "Lidoire",
+"Csele": "Csele",
+"Ose": "Ose",
+"Oserain": "Oserain"
 }

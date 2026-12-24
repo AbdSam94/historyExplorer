@@ -33,5 +33,79 @@
   "The Earl of Gloucester attacks before the others are ready, and dies on the spears. The other knights have no room to charge.",
   "English archers get to the side of the Scots, and start to shoot. Five hundred Scottish horsemen ride them down.",
   "Step by step, the spears push the packed English army back, into the stream, the Bannock Burn. Edward escapes. Scotland stays independent, though peace will take fourteen more years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.31
+   ],
+   [
+    21.91,
+    13.04
+   ],
+   [
+    35.76,
+    11.27
+   ],
+   [
+    47.83,
+    9.35
+   ],
+   [
+    57.98,
+    9.45
+   ],
+   [
+    68.23,
+    14.69
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وأربعة عشر. يأتي إدوارد الثاني لإنقاذ قلعة ستيرلنغ بأكبر جيش إنجليزي منذ سنوات. يرى فارس شاب اسمه هنري دي بوهون الملك روبرت بروس وحيدًا على حصان صغير فيهجم عليه. فيشق بروس رأسه بفأس.",
+   "يقود كليفورد الفرسان حول الغابة نحو القلعة. يخرج رماحو راندولف ويتراصون في مجموعة محكمة ويصدونهم. فيستسلم الفرسان لليأس.",
+   "يقضي الإنجليز الليل على أرض رطبة عند الجدول. وفي الصباح يخرج الاسكتلنديون من الغابة نحوهم راجلين برماح طويلة.",
+   "يهاجم إيرل غلوستر قبل أن يستعد الآخرون فيموت على الرماح. ولا متسع لبقية الفرسان كي يهجموا.",
+   "يصل الرماة الإنجليز إلى جانب الاسكتلنديين ويبدؤون الرمي. فيكتسحهم فرسان كيث الخمسمئة.",
+   "خطوة بعد خطوة تدفع الرماح الجيش الإنجليزي المتراص إلى جدول بانوك. يفر إدوارد إلى دنبار. تبقى اسكتلندا مستقلة، وإن استغرق السلام أربع عشرة سنة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.61
+   ],
+   [
+    18.21,
+    10.15
+   ],
+   [
+    29.15,
+    9.25
+   ],
+   [
+    39.2,
+    7.87
+   ],
+   [
+    47.87,
+    7.03
+   ],
+   [
+    55.69,
+    10.89
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz on dört. İkinci Edward yılların en büyük İngiliz ordusuyla Stirling Kalesi'ni kurtarmaya gelir. Genç şövalye Henry de Bohun, Kral Robert Bruce'u küçük bir atın üstünde yalnız görüp hücum eder. Bruce baltayla kafasını yarar.",
+   "Clifford atlıları koruluğun çevresinden kaleye götürür. Randolph'un mızraklıları çıkar, sıkı bir küme olur ve onları tutar. Atlılar vazgeçer.",
+   "İngilizler geceyi derenin yanındaki ıslak yerde geçirir. Sabah İskoçlar uzun mızraklarla yaya olarak korudan üzerlerine yürür.",
+   "Gloucester Kontu ötekiler hazır olmadan saldırır ve mızraklarda ölür. Kalan şövalyelerin hücum edecek yeri yoktur.",
+   "İngiliz okçuları İskoçların yanına geçip ok atmaya başlar. Keith'in beş yüz atlısı onları ezip geçer.",
+   "Mızraklar sıkışık İngiliz ordusunu adım adım Bannock deresine iter. Edward Dunbar'a kaçar. İskoçya bağımsız kalır, ama barış on dört yıl daha alır."
+  ]
+ }
 }

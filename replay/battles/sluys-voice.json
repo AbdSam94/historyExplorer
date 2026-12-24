@@ -33,5 +33,79 @@
   "Men with swords climb over. The chained ships cannot move, or help each other. The first line is taken, and then the second.",
   "In the evening, Flemish boats come out of the harbour, and attack the last line from behind. The Genoese captain never tied up his galleys. He fights his way out.",
   "The French have lost a hundred and ninety ships. Thousands of men have drowned, and both admirals are dead. The long war that follows will be fought in France."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.41
+   ],
+   [
+    23.01,
+    14.34
+   ],
+   [
+    38.15,
+    16.02
+   ],
+   [
+    54.97,
+    9.28
+   ],
+   [
+    65.04,
+    13.27
+   ],
+   [
+    79.11,
+    11.11
+   ]
+  ],
+  "lines": [
+   "عام ألف وثلاثمئة وأربعين. جمع فيليب السادس ملك فرنسا أكثر من مئتي سفينة لغزو إنجلترا. تقف عبر المدخل في ثلاثة صفوف مقيدة بالسلاسل كصف من القلاع. يريد القبطان الجنوي باربافيرا الإبحار إلى الخارج، فيرفض الأميرالان.",
+   "يأتي إدوارد الثالث بمئة وعشرين إلى مئة وخمسين سفينة. ينتظر حتى يعلو المد وتصير الريح والشمس خلفه. وتنجرف السفن الفرنسية بعضها على بعض.",
+   "يهاجم الإنجليز في مجموعات من ثلاث: سفينتان مليئتان بالرماة وبينهما سفينة فيها مدرعون. ترمي الأقواس الطويلة أسرع بكثير من النشابات. فتخلو الأسطح الفرنسية.",
+   "يعبر رجال بالسيوف. لا تستطيع السفن المقيدة الحركة ولا مساعدة بعضها. يؤخذ الصف الأول ثم الثاني.",
+   "في المساء تخرج قوارب فلمنكية من الميناء وتهاجم الصف الأخير من الخلف. أما باربافيرا الذي لم يقيد قوادسه فيشق طريقه إلى الخارج.",
+   "ضاعت مئة وتسعون سفينة فرنسية وغرق آلاف الرجال، ومات الأميرالان الفرنسيان. الحرب الطويلة التالية ستُخاض في فرنسا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.27
+   ],
+   [
+    19.87,
+    10.6
+   ],
+   [
+    31.28,
+    13.35
+   ],
+   [
+    45.42,
+    9.46
+   ],
+   [
+    55.68,
+    8.78
+   ],
+   [
+    65.26,
+    10.84
+   ]
+  ],
+  "lines": [
+   "Yıl bin üç yüz kırk. Fransa Kralı Altıncı Philippe İngiltere'yi istila için iki yüzden fazla gemi toplamıştır. Koyun ağzında üç hat halinde, bir sıra kale gibi birbirine zincirli dururlar. Cenevizli kaptan Barbavera açılmak ister. Amiraller hayır der.",
+   "Üçüncü Edward yüz yirmi ila yüz elli gemiyle gelir. Su yükselene, rüzgâr ve güneş arkasına geçene dek bekler. Fransız gemileri birbirine sürüklenir.",
+   "İngilizler üçerli gruplarla saldırır: okçu dolu iki gemi, aralarında zırhlı askerli bir gemi. Uzun yaylar arbaletlerden çok daha hızlı atar. Fransız güverteleri boşalır.",
+   "Kılıçlı askerler karşıya tırmanır. Zincirli gemiler kıpırdayamaz, birbirine yardım edemez. Önce birinci, sonra ikinci hat alınır.",
+   "Akşam Flaman tekneleri limandan çıkıp son hatta arkadan saldırır. Kadırgalarını hiç bağlamamış olan Barbavera dövüşerek çıkar.",
+   "Fransız gemilerinin yüz doksanı yitirilir, binlerce asker boğulur. İki Fransız amirali de ölmüştür. Ardından gelen uzun savaş Fransa'da yapılacaktır."
+  ]
+ }
 }

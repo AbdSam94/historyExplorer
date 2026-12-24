@@ -33,5 +33,79 @@
   "At four o'clock, three hundred men storm forward, sailors, and soldiers. They get in, with little trouble.",
   "Suddenly, shots come from under their feet. From hidden trenches, a few steps away, the defenders fire. Many officers fall. The storming party runs back, and carries the reserve with it.",
   "In the night, the defenders slip away, between the British posts. Before that, wounded British soldiers inside the fortress are given water. Hēni Te Kiri Karamū, a woman who fought there, is remembered for it. In June, the British win the next battle."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.6
+   ],
+   [
+    21.2,
+    15.14
+   ],
+   [
+    37.14,
+    14.05
+   ],
+   [
+    51.98,
+    9.38
+   ],
+   [
+    62.16,
+    15.33
+   ],
+   [
+    78.29,
+    16.38
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وأربعة وستين. بنى محاربو نغاي تي رانغي حصنًا صغيرًا على الحافة وتحدوا البريطانيين أن يأتوا. في ليلة مظلمة ماطرة يخوض سبعمئة رجل من الفوج الثامن والستين في المستنقع ويسدون المخرج خلفه.",
+   "منذ الصباح الباكر تقصف المدافع والهاوتزر والهاون الحافة. أحدها مدفع عملاق من عيار مئة وعشرة أرطال. يجلس المدافعون في ملاجئ تحت الأرض ويلزمون الصمت.",
+   "عند الظهر يُجر مدفع إلى أرض مرتفعة في الغرب ويرمي داخل المعقل الصغير. وبحلول بعد الظهر ينهار جزء من الساتر الأمامي. ويهطل المطر طوال اليوم.",
+   "في الرابعة يندفع ثلاثمئة رجل، بحارة وجنود من الفوج الثالث والأربعين. ويدخلون بلا عناء يُذكر.",
+   "فجأة تأتي الطلقات من تحت أقدامهم. يرمي المدافعون من خنادق مخفية على بعد خطوات. يسقط كثير من الضباط. ويركض المقتحمون راجعين ويجرفون الاحتياط معهم.",
+   "في الليل يتسلل المدافعون بين المواقع البريطانية. وقبل ذلك يُسقى جنود بريطانيون جرحى داخل المعقل ماءً. وتُذكر هيني تي كيري كارامو بذلك. وفي يونيو ينتصر البريطانيون في تي رانغا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.47
+   ],
+   [
+    18.07,
+    11.48
+   ],
+   [
+    30.36,
+    10.66
+   ],
+   [
+    41.81,
+    8.2
+   ],
+   [
+    50.82,
+    12.88
+   ],
+   [
+    64.5,
+    15.98
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz altmış dört. Ngāi Te Rangi savaşçıları sırtta küçük bir kale yaptı ve İngilizlere meydan okudu. Karanlık, yağmurlu bir gecede altmış sekizinci Alay'dan yedi yüz adam bataklıktan geçip kalenin arkasındaki çıkışı kapatıyor.",
+   "Sabahın erkeninden beri toplar, obüsler ve havanlar sırtı dövüyor. Biri yüz on librelik dev bir top. Savunmacılar yer altı sığınaklarında oturup ses çıkarmıyor.",
+   "Öğlen bir top batıdaki yüksek yere çekiliyor ve küçük tabyanın içine ateş ediyor. Öğleden sonra ön setin bir bölümü yıkılmış oluyor. Bütün gün yağmur yağıyor.",
+   "Saat dörtte denizciler ve kırk üçüncü Alay'dan askerler, üç yüz adam ileri atılıyor. Pek zorlanmadan içeri giriyorlar.",
+   "Birden ayaklarının altından ateş açılıyor. Savunmacılar birkaç adım ötedeki gizli siperlerden vuruyor. Birçok subay düşüyor. Hücum birliği geri kaçıyor ve yedeği de sürüklüyor.",
+   "Gece savunmacılar İngiliz karakolları arasından sıvışıyor. Ondan önce tabyanın içindeki yaralı İngiliz askerlerine su veriliyor. Hēni Te Kiri Karamū bununla anılır. Haziranda İngilizler Te Ranga'da kazanıyor."
+  ]
+ }
 }

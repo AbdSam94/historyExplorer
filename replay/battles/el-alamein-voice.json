@@ -33,5 +33,79 @@
   "By the coast, the Australians attack, night after night. Rommel sends his best men against them. That is what Montgomery needs.",
   "On the second of November, the last blow falls, a little further south. A British tank brigade drives straight at the guns, and loses most of its tanks. But the line cracks. By evening, Rommel has about thirty-five tanks left.",
   "Hitler forbids a retreat. On the fourth of November, the line breaks. Italian foot soldiers, without trucks, are left behind. In Britain, church bells ring, for the first time in years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.03
+   ],
+   [
+    23.63,
+    20.33
+   ],
+   [
+    44.76,
+    17.92
+   ],
+   [
+    63.48,
+    9.92
+   ],
+   [
+    74.2,
+    17.12
+   ],
+   [
+    92.12,
+    15.11
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة واثنين وأربعين. يقف جيش رومل الألماني الإيطالي على بعد مئة كيلومتر من الإسكندرية. لا يتعجل القائد البريطاني الجديد مونتغمري. في الجنوب يبني دبابات وهمية وشاحنات وهمية وحتى أنبوب ماء وهميًا كي يتوقعه رومل هناك.",
+   "في الحادي والعشرين وأربعين دقيقة يفتح نحو ألف مدفع النار تحت بدر كامل. يسير رجال من بريطانيا وأستراليا ونيوزيلندا وجنوب أفريقيا والهند واسكتلندا إلى حقول الألغام. ويفتح المهندسون ممرات بالعصي وأجهزة الكشف.",
+   "تتزاحم الدبابات في الممرات الضيقة. يعود رومل بالطائرة وكان مريضًا في ألمانيا. وفي مكان يُسمى سنايب يوقف بضع مئات من الجنود البريطانيين ومعهم تسعة عشر مدفعًا هجمات الدبابات واحدًا بعد آخر.",
+   "عند الساحل يهاجم الأستراليون ليلة بعد ليلة. يرسل رومل أفضل رجاله ضدهم. وهذا ما يحتاجه مونتغمري.",
+   "تقع الضربة الأخيرة إلى الجنوب قليلًا. يندفع لواء دبابات بريطاني مباشرة نحو المدافع المضادة ويخسر معظم دباباته، لكن الصف يتصدع. وبحلول المساء يبقى لرومل نحو خمس وثلاثين دبابة.",
+   "يمنع هتلر الانسحاب فيضيع يوم. وفي الرابع من نوفمبر ينكسر الصف. يُترك المشاة الإيطاليون بلا شاحنات. وفي بريطانيا تُقرع أجراس الكنائس لأول مرة منذ سنوات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.27
+   ],
+   [
+    18.87,
+    15.71
+   ],
+   [
+    35.38,
+    12.84
+   ],
+   [
+    49.02,
+    9.52
+   ],
+   [
+    59.34,
+    13.73
+   ],
+   [
+    73.87,
+    13.07
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk iki. Rommel'in Alman ve İtalyan ordusu İskenderiye'ye yüz kilometre uzaktadır. Yeni İngiliz komutanı Montgomery acele etmez. Güneyde sahte tanklar, sahte kamyonlar, hatta sahte bir su borusu yaptırır ki Rommel onu orada beklesin.",
+   "Yirmi bir kırkta dolunay altında bine yakın top ateş açar. İngiltere, Avustralya, Yeni Zelanda, Güney Afrika, Hindistan ve İskoçya'dan askerler mayın tarlalarına yürür. İstihkâmcılar çubuklar ve dedektörlerle geçitler açar.",
+   "Tanklar dar geçitlerde sıkışır. Almanya'da hasta olan Rommel uçakla döner. Snipe denen yerde birkaç yüz İngiliz askeri on dokuz topla tank saldırılarını birbiri ardına durdurur.",
+   "Kıyıda Avustralyalılar geceler boyu saldırır. Rommel en iyi askerlerini onların karşısına yollar. Montgomery'nin istediği de budur.",
+   "Son darbe biraz daha güneye iner. Bir İngiliz tank tugayı doğruca tanksavar toplarının üstüne sürer ve tanklarının çoğunu yitirir, ama hat çatlar. Akşama Rommel'in yaklaşık otuz beş tankı kalmıştır.",
+   "Hitler çekilmeyi yasaklar, bununla bir gün yitirilir. Dört Kasım'da hat kırılır. Kamyonu olmayan İtalyan piyadesi geride bırakılır. İngiltere'de kilise çanları yıllardır ilk kez çalar."
+  ]
+ }
 }

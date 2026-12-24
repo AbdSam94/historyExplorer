@@ -33,5 +33,79 @@
   "In the middle, General Foch is pushed back, at the marshes. But his line does not break. Further east, the armies wear each other out.",
   "The British, and a French army, walk into the gap, slowly, and carefully. On the ninth of September, a German staff officer drives from army to army, and orders the retreat.",
   "The Germans go back to the river Aisne, and dig in. The quick victory that they had planned is gone. The trenches will stay for four years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.95
+   ],
+   [
+    22.55,
+    13.47
+   ],
+   [
+    36.82,
+    13.17
+   ],
+   [
+    50.79,
+    11.21
+   ],
+   [
+    62.81,
+    14.72
+   ],
+   [
+    78.32,
+    10.15
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وأربعة عشر. في شهر واحد زحف الجيش الألماني عبر بلجيكا حتى كاد يبلغ باريس. جنوده منهكون. يوقف القائد الفرنسي جوفر الانسحاب ويأمر بالهجوم. وقرب نهر أورك تُطلق أولى الطلقات قبل موعدها بيوم.",
+   "لمواجهة الخطر من باريس يدير الجنرال كلوك جيشه. تنفتح بينه وبين جاره بولوف ثغرة عرضها نحو خمسين كيلومترًا. ويراها الطيارون الفرنسيون.",
+   "في ليلة السابع من سبتمبر تنقل نحو ستمئة سيارة أجرة باريسية الجنود إلى الجبهة. هم قلة بين هذه الجموع، لكن البلد كله يسمع بذلك.",
+   "في الوسط يُدفع الجنرال فوش إلى الخلف عند مستنقعات سان غون لكن صفه لا ينكسر. وإلى الشرق تستنزف الجيوش بعضها بعضًا.",
+   "يتقدم البريطانيون والجيش الفرنسي الخامس في الثغرة ببطء وحذر. وفي التاسع من سبتمبر يتنقل ضابط الأركان الألماني هينتش من جيش إلى جيش ويأمر بالانسحاب.",
+   "يعود الألمان إلى نهر الأين ويتحصنون. ضاع النصر السريع الذي خططوا له. وستبقى الخنادق أربع سنوات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.02
+   ],
+   [
+    17.62,
+    12.76
+   ],
+   [
+    31.18,
+    9.16
+   ],
+   [
+    41.14,
+    8.36
+   ],
+   [
+    50.3,
+    11.23
+   ],
+   [
+    62.33,
+    7.6
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz on dört. Bir ayda Alman ordusu Belçika'dan neredeyse Paris'e yürümüştür. Askerleri bitkindir. Fransız komutan Joffre çekilmeyi durdurup saldırı emri verir. Ourcq yakınında ilk atışlar bir gün erken yapılır.",
+   "Paris'ten gelen tehlikeyi karşılamak için General Kluck ordusunu çevirir. Komşusu Bülow'la arasında yaklaşık elli kilometre genişliğinde bir boşluk açılır. Fransız havacıları bunu görür.",
+   "Yedi Eylül gecesi yaklaşık altı yüz Paris taksisi cepheye asker taşır. Bunca kişinin arasında azdırlar, ama bütün ülke bunu duyar.",
+   "Ortada General Foch, Saint-Gond bataklıklarında geri itilir ama hattı kırılmaz. Daha doğuda ordular birbirini yıpratır.",
+   "İngilizler ve Fransız Beşinci Ordusu yavaşça, dikkatle boşluğa yürür. Dokuz Eylül'de Alman kurmay subayı Hentsch ordudan orduya dolaşıp çekilme emri verir.",
+   "Almanlar Aisne'e çekilip siper kazar. Tasarladıkları çabuk zafer kaybolmuştur. Siperler dört yıl kalacaktır."
+  ]
+ }
 }

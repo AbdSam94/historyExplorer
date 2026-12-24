@@ -33,5 +33,79 @@
   "At noon, music starts on the Mongol ships. The Song think that the enemy is having a feast, and they rest. The ships come close, with soldiers hidden under cloth.",
   "A horn sounds, and arrows fly. Ship after ship is taken, and the chained fleet cannot move. Only about a dozen ships cut loose, and get away.",
   "A minister takes the little emperor on his back, and jumps into the sea. Both of them drown, and thousands follow. For the first time, all of China has a foreign ruler."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.62
+   ],
+   [
+    19.22,
+    12.78
+   ],
+   [
+    32.8,
+    7.7
+   ],
+   [
+    41.3,
+    12.41
+   ],
+   [
+    54.52,
+    12.86
+   ],
+   [
+    68.18,
+    12.7
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وتسعة وسبعين. حكمت سونغ الصين ثلاثمئة سنة. الآن يعيش بلاطها على السفن: نحو مئتي ألف شخص مع إمبراطور صبي في السابعة. يقيد تشانغ شيجيه ألف سفينة معًا كي لا يفر أحد.",
+   "لا تنفع السفن الحارقة لأن سونغ طلت هياكل سفنها بالطين. فيغلق قائد يوان، تشانغ هونغفان، الخليج ويقطع عنهم الماء العذب والحطب.",
+   "يقسم هونغفان أسطوله أربعة أقسام. تهاجم المجموعة الشمالية أولًا فتُردّ.",
+   "ثم تبدأ الموسيقى على سفن يوان. يظن أهل سونغ أن العدو يقيم وليمة فيستريحون. وتقترب السفن وجنودها مختبئون تحت القماش.",
+   "يدوي بوق وتنطلق السهام. تؤخذ سفينة بعد سفينة ولا يستطيع الأسطول المقيد الحركة. يقطع تشانغ شيجيه الحبال ويفلت بنحو اثنتي عشرة سفينة.",
+   "يحمل الوزير لو شيوفو الإمبراطور على ظهره ويقفز. يغرقان معًا ويتبعهما الآلاف. ولأول مرة يحكم الصين كلها حاكم أجنبي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.39
+   ],
+   [
+    17.99,
+    10.7
+   ],
+   [
+    29.48,
+    5.27
+   ],
+   [
+    35.56,
+    10.06
+   ],
+   [
+    46.42,
+    10.15
+   ],
+   [
+    57.36,
+    10.11
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz yetmiş dokuz. Songlar Çin'i üç yüz yıl yönetmiştir. Şimdi sarayları gemilerde yaşar: yedi yaşında bir imparatorla yaklaşık iki yüz bin kişi. Zhang Shijie kimse kaçamasın diye bin gemiyi birbirine zincirler.",
+   "Ateş gemileri işe yaramaz, çünkü Songlar teknelerini çamurla sıvamıştır. Yuan generali Zhang Hongfan koyu kapatıp onları tatlı su ve odundan yoksun bırakır.",
+   "Hongfan filosunu dörde böler. Önce kuzey grubu saldırır ve geri püskürtülür.",
+   "Sonra Yuan gemilerinde müzik başlar. Songlar düşmanın şölen yaptığını sanıp dinlenir. Gemiler, askerleri bezlerin altında gizli, yaklaşır.",
+   "Bir boru öter, oklar uçar. Gemiler birer birer alınır, zincirli donanma kıpırdayamaz. Zhang Shijie bir düzine kadar gemiyle kendini koparır.",
+   "Bakan Lu Xiufu imparatoru sırtına alıp atlar. İkisi de boğulur, binlercesi peşlerinden gider. İlk kez bütün Çin'in yabancı bir hükümdarı vardır."
+  ]
+ }
 }

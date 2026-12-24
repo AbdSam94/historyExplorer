@@ -3,35 +3,109 @@
  "at": [
   [
    0.8,
-   15.74
+   18.24
   ],
   [
-   17.34,
+   19.84,
    8.02
   ],
   [
-   26.17,
-   9.37
+   28.66,
+   10.86
   ],
   [
-   36.33,
+   40.32,
    12.1
   ],
   [
-   49.23,
+   53.22,
    9.64
   ],
   [
-   59.67,
+   63.66,
    7.89
   ]
  ],
  "lines": [
-  "June, twelve eighty-one. Kublai Khan sends two fleets against Japan. The first one, from Korea, reaches Hakata Bay. For days, samurai fight it on the beaches, and it cannot get off the shore. It pulls back, to the islands in the west.",
+  "June, twelve eighty-one. Kublai Khan sends two fleets against Japan. The first one, from Korea, reaches Hakata Bay. For days, samurai fight it on the beaches, and a stone wall, about twenty kilometres long, keeps it off the land. It pulls back, to the islands in the west.",
   "By night, again and again, samurai row out in small boats. They climb on to the big ships, and fight, and set fires.",
-  "In August, the second fleet arrives at last, a huge one, from southern China. Now thousands of ships lie packed together, around one island.",
+  "In August, the second fleet arrives at last, a huge one, from southern China. Now thousands of ships lie around one island, tied together, with ropes and planks.",
   "Then a typhoon hits the bay. Ships crash into each other, and on to the rocks. In one night, most of the fleet is destroyed. The Japanese call it kamikaze, the wind of the gods.",
   "The commanders get away, in the ships that still float. Tens of thousands of soldiers stay behind on the island, without food, and without boats.",
   "A week later, the samurai land there. They kill most of the men, and take the rest prisoner. The Mongols never come back."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    22.78
+   ],
+   [
+    24.38,
+    9.09
+   ],
+   [
+    34.27,
+    10.51
+   ],
+   [
+    45.58,
+    12.99
+   ],
+   [
+    59.38,
+    9.87
+   ],
+   [
+    70.05,
+    11.2
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وواحد وثمانين. يرسل قوبلاي خان أسطولين ضد اليابان. يصل الأول من كوريا إلى خليج هاكاتا في يونيو. يقاتله الساموراي على الشواطئ أيامًا، ويمنعه سور حجري طوله نحو عشرين كيلومترًا من تجاوز الشاطئ. فيتراجع إلى الجزر في الغرب.",
+   "مرة بعد مرة يجدف الساموراي بقوارب صغيرة ويتسلقون السفن الكبيرة ويقاتلون ويشعلون النيران.",
+   "أخيرًا يصل الأسطول الضخم من جنوب الصين. لديهما معًا آلاف السفن المربوطة بالحبال والألواح حول جزيرة تاكاشيما.",
+   "يضرب إعصار الخليج. تتصادم السفن وترتطم بالصخور. يُدمر معظم الأسطول في ليلة واحدة. ويسميه اليابانيون كاميكازي، أي ريح الآلهة.",
+   "يفر القادة في السفن التي ما زالت طافية. ويبقى عشرات الآلاف من الجنود في تاكاشيما بلا طعام ولا قوارب.",
+   "ينزل الساموراي على الجزيرة. يقتلون معظم الرجال ويأسرون عشرين ألفًا إلى ثلاثين ألفًا. ولن يعود المغول أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.02
+   ],
+   [
+    20.62,
+    6.72
+   ],
+   [
+    28.15,
+    10.34
+   ],
+   [
+    39.29,
+    10.82
+   ],
+   [
+    50.91,
+    6.79
+   ],
+   [
+    58.51,
+    8.47
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz seksen bir. Kubilay Han Japonya'ya iki donanma yollar. Kore'den gelen ilki haziranda Hakata Körfezi'ne varır. Samuraylar kumsallarda günlerce dövüşür, yaklaşık yirmi kilometrelik bir taş duvar da onu kumsalda tutar. Donanma batıdaki adalara çekilir.",
+   "Samuraylar tekrar tekrar küçük teknelerle açılır, büyük gemilere tırmanır, dövüşür ve yangın çıkarır.",
+   "Sonunda güney Çin'den dev donanma gelir. Birlikte, Takaşima adasının çevresinde halat ve kalaslarla birbirine bağlanmış binlerce gemileri vardır.",
+   "Körfezi bir tayfun vurur. Gemiler birbirine ve kayalara çarpar. Donanmanın çoğu bir gecede yok olur. Japonlar buna kamikaze, tanrıların rüzgârı der.",
+   "Komutanlar hâlâ yüzen gemilerle kaçar. On binlerce asker Takaşima'da yiyeceksiz ve teknesiz kalır.",
+   "Samuraylar adaya çıkar. Askerlerin çoğunu öldürür, yirmi bin ila otuz bin esir alırlar. Moğollar bir daha gelmez."
+  ]
+ }
 }

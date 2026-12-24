@@ -38,5 +38,89 @@
   "At dawn, Leonidas learns that he will soon be surrounded. Most of the Greeks march away. Perhaps he sent them, or perhaps they just left. The ancient writers did not agree. The Spartans stay. With them stay seven hundred men from Thespiae, and four hundred from Thebes.",
   "This time, the Greeks come out in front of the wall, and fight in the open. Leonidas is killed. Both sides struggle over his body, back and forth.",
   "Then the Immortals arrive from behind. The last Greeks climb a small hill. They fight with swords, and when those are gone, with hands and teeth, until the arrows cover them. The road to Athens is open."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.89
+   ],
+   [
+    19.49,
+    13.2
+   ],
+   [
+    33.5,
+    11.97
+   ],
+   [
+    46.27,
+    14.08
+   ],
+   [
+    61.14,
+    11.12
+   ],
+   [
+    73.06,
+    11.51
+   ],
+   [
+    85.37,
+    13.98
+   ]
+  ],
+  "lines": [
+   "عام أربعمئة وثمانين قبل الميلاد. يمسك ليونيداس ملك إسبرطة بالممر مع نحو سبعة آلاف إغريقي. ينتظر خشايارشا أربعة أيام لعلهم يهربون. ويحرس ألف فوكي الدرب الجبلي الذي يلتف خلف الممر.",
+   "يهاجم الميديون ورجال كيسيا في موجات من نحو عشرة آلاف رجل. رماحهم قصيرة وتروسهم خفيفة، ولا تنفعهم الكثرة في الممر الضيق.",
+   "يرسل خشايارشا حرسه الخاص. يتظاهر الإسبرطيون بالفرار ثم ينقضّون على من يطاردونهم. ولا يكون اليوم الثاني أفضل للفرس.",
+   "يدل رجل محلي اسمه إفيالتيس الفرس على درب الجبل. يقود هيدارنيس الخالدين عبره ليلًا. يتراجع الفوكيون المباغتون إلى قمة تل فيتجاوزهم الفرس.",
+   "عند الفجر يعلم ليونيداس أنه محاصر. ينسحب معظم الحلفاء. ويبقى إسبرطيوه مع سبعمئة ثيسبي وأربعمئة طيبي.",
+   "هذه المرة يخرج الإغريق أمام السور ويقاتلون في الجزء الواسع من الممر. يُقتل ليونيداس ويتصارع الطرفان على جثته.",
+   "حين يصل الخالدون من الخلف يصعد آخر الإغريق تلًا صغيرًا. يقاتلون بالسيوف ثم بالأيدي والأسنان حتى تغطيهم السهام. الطريق إلى أثينا مفتوح."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.01
+   ],
+   [
+    14.61,
+    9.99
+   ],
+   [
+    25.4,
+    10.11
+   ],
+   [
+    36.31,
+    12.6
+   ],
+   [
+    49.71,
+    9.83
+   ],
+   [
+    60.34,
+    7.75
+   ],
+   [
+    68.89,
+    11.07
+   ]
+  ],
+  "lines": [
+   "Milattan önce dört yüz seksen. Spartalı Leonidas geçidi yaklaşık yedi bin Yunanla tutar. Kserkses kaçmaları için dört gün bekler. Bin Phokisli, arkaya dolanan dağ patikasını korur.",
+   "Medler ve Kissialılar yaklaşık on biner kişilik dalgalarla saldırır. Mızrakları kısa, kalkanları hafiftir. Dar geçitte sayı işe yaramaz.",
+   "Kserkses kendi muhafızlarını yollar. Spartalılar kaçar gibi yapıp kendilerini kovalayanlara döner. İkinci gün de Persler için daha iyi geçmez.",
+   "Yerli bir adam, Ephialtes, Perslere dağ yolunu gösterir. Hydarnes Ölümsüzleri geceleyin oradan geçirir. Şaşıran Phokisliler bir tepeye çekilir ve Persler yanlarından geçip gider.",
+   "Şafakta Leonidas kuşatıldığını öğrenir. Müttefiklerin çoğu çekilir. Spartalıları, yedi yüz Thespiaili ve dört yüz Teblili ile kalır.",
+   "Bu kez Yunanlar duvarın önüne çıkıp geçidin geniş yerinde dövüşür. Leonidas ölür, iki taraf cesedi için çarpışır.",
+   "Ölümsüzler arkadan gelince son Yunanlar küçük bir tepeye çıkar. Kılıçla, sonra el ve dişle dövüşürler, ta ki oklar üzerlerini örtene dek. Atina yolu açıktır."
+  ]
+ }
 }

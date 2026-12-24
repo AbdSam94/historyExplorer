@@ -33,5 +33,79 @@
   "On the left, the Hungarians beat back every attack. Their general, John Hunyadi, rides to wherever help is needed. He tells the king to wait.",
   "The king does not wait. With about five hundred Polish knights, he rides straight at the sultan, and almost reaches his tent. Then his horse goes down, among the Janissaries.",
   "Without him, the army falls apart. Hunyadi escapes, in the dark. The body of the king is never found. Nine years later, Constantinople falls."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.33
+   ],
+   [
+    20.93,
+    8.47
+   ],
+   [
+    30.21,
+    12.67
+   ],
+   [
+    43.68,
+    11.08
+   ],
+   [
+    55.55,
+    12.31
+   ],
+   [
+    68.66,
+    7.8
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وأربعة وأربعين. تريد حملة صليبية بقيادة الملك فواديسواف، وعمره عشرون سنة، طرد العثمانيين من أوروبا. لكن السلطان مراد جاء خلفهم بجيش أكبر بكثير. وليس وراء ظهورهم إلا البحر.",
+   "ينزل فرسان عثمانيون خفاف من الهضبة ويضربون يمين المسيحيين. فتوقفهم المدافع.",
+   "يطاردهم الأساقفة على اليمين أبعد مما ينبغي. يضربهم فرسان الأناضول من الجانب. يفر الجناح نحو المستنقعات ويضيع معظمه.",
+   "على اليسار يصد المجريون كل هجوم. يندفع قائدهم يانوش هونيادي إلى حيث تلزم النجدة، ويطلب من الملك أن ينتظر.",
+   "لا ينتظر الملك. ينطلق مع نحو خمسمئة فارس بولندي مباشرة نحو السلطان. يكاد يصل إلى الخيمة، ثم يسقط حصانه بين الإنكشارية.",
+   "من دونه يتفكك الجيش. يفر هونيادي في الظلام. وبعد تسع سنوات تسقط القسطنطينية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.86
+   ],
+   [
+    18.46,
+    6.57
+   ],
+   [
+    25.82,
+    9.25
+   ],
+   [
+    35.88,
+    8.69
+   ],
+   [
+    45.37,
+    10.79
+   ],
+   [
+    56.95,
+    6.49
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz kırk dört. Yirmi yaşındaki Kral Władysław'ın önderliğindeki bir Haçlı seferi Osmanlıları Avrupa'dan çıkarmak ister. Oysa Sultan Murad arkalarına çok daha büyük bir ordu getirmiştir. Sırtlarında yalnız deniz vardır.",
+   "Hafif Osmanlı atlıları platodan inip Hristiyanların sağına vurur. Toplar onları durdurur.",
+   "Sağdaki piskoposlar onları fazla uzağa kovalar. Anadolu atlıları yandan vurur. Kanat bataklıklara kaçar ve çoğu yitirilir.",
+   "Solda Macarlar her saldırıyı püskürtür. Generalleri János Hunyadi yardım gereken yere koşar. Krala beklemesini söyler.",
+   "Kral beklemez. Yaklaşık beş yüz Polonya şövalyesiyle doğruca sultanın üstüne sürer. Çadıra neredeyse varır. Sonra atı yeniçerilerin arasında düşer.",
+   "O olmayınca ordu dağılır. Hunyadi karanlıkta kaçar. Dokuz yıl sonra Konstantinopolis düşer."
+  ]
+ }
 }

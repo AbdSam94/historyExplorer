@@ -142,7 +142,91 @@
    "groves": 50,
    "open": 2000,
    "hills": 14
-  }
+  },
+  "streams": [
+   {
+    "name": "Csele",
+    "width": 30,
+    "line": [
+     [
+      -900,
+      3300
+     ],
+     [
+      -100,
+      2750
+     ],
+     [
+      700,
+      2300
+     ],
+     [
+      1300,
+      2120
+     ],
+     [
+      1950,
+      2000
+     ]
+    ]
+   }
+  ],
+  "marsh": [
+   [
+    [
+     700.0,
+     1850.0
+    ],
+    [
+     1650.0,
+     1700.0
+    ],
+    [
+     1800.0,
+     2400.0
+    ],
+    [
+     800.0,
+     2550.0
+    ]
+   ],
+   [
+    [
+     1500.0,
+     -600.0
+    ],
+    [
+     1950.0,
+     -450.0
+    ],
+    [
+     1850.0,
+     700.0
+    ],
+    [
+     1400.0,
+     500.0
+    ]
+   ],
+   [
+    [
+     -2250.0,
+     700.0
+    ],
+    [
+     -1550.0,
+     800.0
+    ],
+    [
+     -1650.0,
+     1500.0
+    ],
+    [
+     -2350.0,
+     1400.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -1603,17 +1687,17 @@
    "label": "Foot soldiers of the first line",
    "men": 10000,
    "led": "Louis II, Pál Tomori",
-   "about": "Mostly hired men, with the guns.",
+   "about": "Mostly hired men with pikes and arquebuses.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
      "swiss-pike",
-     1.0
+     0.65
     ],
     [
-     "pikeman-tercio",
-     1.0
+     "handgunner-1450",
+     0.35
     ]
    ],
    "fight": [

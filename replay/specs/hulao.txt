@@ -12,6 +12,7 @@ city Chang'an 34.264 108.944 Capital of the Tang, today Xi'an
 city Kaifeng 34.797 114.307 A city on the plain in the east
 place town -1699 -918 Sishui :: The small walled town by the pass.
 place opencamp -666 -1756 Tang camp :: High in the hills. The place is a guess.
+land {"roads":[[[200,4300],[-300,2000],[-900,600],[-1600,-700],[-1950,-1300],[-2300,-2300]]]}
 phase 90 06:00 Spring 621: the gate to Luoyang :: Prince Li Shimin of the Tang is besieging Luoyang. Now Dou Jiande of Xia comes to save the city, with more than 100,000 men. Li Shimin leaves most of his army behind, takes 3,500 men and closes the pass of Hulao. :: attested=The siege, the relief army and the march to the pass.
 phase 90 28 May: the empty meadow :: He sends 1,000 horses across the Yellow River, so that Dou thinks the riders have left. In the night they come back. In the morning Dou lines up his army along the stream and offers battle. :: attested=The trick with the horses.
 phase 210 Let them stand :: The Tang do not come down. They stay in the hills and wait, from about eight until noon. Only a few hundred riders of each side fight a duel by the water. :: attested=The long wait and the fight of 200 against 300 riders.

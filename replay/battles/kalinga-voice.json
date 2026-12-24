@@ -33,5 +33,79 @@
   "The fight is long, and bloody. In the end, the larger army breaks through. The men of Kalinga are cut down, as they run.",
   "Ashoka himself gives the count. A hundred and fifty thousand people were taken away from their homes. A hundred thousand were killed. And many more died later.",
   "Then Ashoka does something rare. He has his regret carved in stone, for all to read. He turns to the teaching of the Buddha, and fights no more wars of conquest. But near the battlefield itself, the rock leaves the story out. Here lived the people whom he had hurt."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.67
+   ],
+   [
+    18.27,
+    9.07
+   ],
+   [
+    28.14,
+    13.49
+   ],
+   [
+    42.43,
+    8.64
+   ],
+   [
+    51.87,
+    10.77
+   ],
+   [
+    63.44,
+    18.14
+   ]
+  ],
+  "lines": [
+   "نحو عام مئتين وواحد وستين قبل الميلاد. أشوكا ملك على إمبراطورية ماوريا منذ ثماني سنوات. وهي تغطي معظم الهند. ولم تبقَ حرة إلا كالينغا على الساحل الشرقي. جاء أشوكا ليأخذها.",
+   "تقول الرواية إن الجيشين التقيا عند نهر دايا أسفل تل دهاولي. ولا أحد يعرف اسم قائد كالينغا.",
+   "كالينغا ليست عدوًا ضعيفًا. كتب سفير يوناني يومًا عن جيشها القوي من المشاة والفرسان والفيلة. يندفع الماوريون عبر النهر تحت مطر من السهام.",
+   "القتال طويل ودموي. وفي النهاية يخترق الجيش الأكبر الصفوف، ويُقتل رجال كالينغا وهم يفرون.",
+   "أشوكا نفسه يذكر العدد. أُبعد مئة وخمسون ألف إنسان عن بيوتهم، وقُتل مئة ألف، ومات كثيرون غيرهم بعد ذلك.",
+   "ثم يفعل أشوكا أمرًا نادرًا. يأمر بنقش ندمه على الحجر ليقرأه الجميع. ويتجه إلى تعاليم بوذا ولا يخوض حروب فتح بعدها. أما صخرة دهاولي فتسكت عن القصة: فهنا عاش الناس الذين آذاهم."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.56
+   ],
+   [
+    18.16,
+    8.8
+   ],
+   [
+    27.76,
+    11.33
+   ],
+   [
+    39.89,
+    6.47
+   ],
+   [
+    47.16,
+    8.94
+   ],
+   [
+    56.9,
+    15.73
+   ]
+  ],
+  "lines": [
+   "Yaklaşık olarak milattan önce iki yüz altmış bir. Aşoka sekiz yıldır Maurya İmparatorluğu'nun kralı. İmparatorluk Hindistan'ın neredeyse tamamını kaplıyor. Yalnız doğu kıyısındaki Kalinga hâlâ özgür. Aşoka onu almaya geliyor.",
+   "Gelenek, orduların Dhauli tepesinin altında, Daya nehri kıyısında karşılaştığını söyler. Kalinga'nın önderinin adını kimse bilmiyor.",
+   "Kalinga zayıf bir düşman değil. Bir Yunan elçisi bir zamanlar onun yaya, atlı ve fillerden oluşan güçlü ordusunu yazmıştı. Mauryalar ok yağmuru altında nehri geçiyor.",
+   "Dövüş uzun ve kanlı. Sonunda büyük ordu hattı yarıyor, Kalinga'nın adamları kaçarken öldürülüyor.",
+   "Sayıyı Aşoka'nın kendisi verir. Yüz elli bin kişi yurdundan sürüldü, yüz bin kişi öldürüldü, çok daha fazlası sonradan öldü.",
+   "Sonra Aşoka ender bir şey yapar. Pişmanlığını herkes okusun diye taşa kazıtır. Buda'nın öğretisine yönelir ve bir daha fetih savaşı yapmaz. Dhauli'deki kaya bu olayı anmaz: burada onun incittiği insanlar yaşıyordu."
+  ]
+ }
 }

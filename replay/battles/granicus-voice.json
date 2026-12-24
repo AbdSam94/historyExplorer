@@ -33,5 +33,79 @@
   "Then Alexander charges himself. His lance breaks, and he gets another one. A Persian noble hits him on the helmet. A second one lifts his sword, behind him. And Cleitus the Black cuts off the arm.",
   "At close quarters, the long Macedonian lances are better than javelins. The Persian left gives way first, and then the middle. In the end, all of the horsemen flee.",
   "The Greek hired soldiers still stand where they were. They ask for terms, one ancient writer says, and Alexander refuses. He attacks them from all sides. About two thousand are taken prisoner. The road into Asia lies open."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    24.03
+   ],
+   [
+    25.63,
+    19.73
+   ],
+   [
+    46.16,
+    15.32
+   ],
+   [
+    62.28,
+    14.73
+   ],
+   [
+    77.81,
+    16.19
+   ],
+   [
+    94.79,
+    20.49
+   ]
+  ],
+  "lines": [
+   "في مايو ثلاثمئة وأربعة وثلاثين قبل الميلاد يكون الإسكندر، وعمره إحدى وعشرون سنة، قد عبر للتو إلى آسيا. عند نهر غرانيكوس الصغير ينتظره الولاة الفرس على الضفة البعيدة. يقف فرسانهم في الأمام، وينتظر مرتزقتهم اليونانيون بعيدًا في الخلف.",
+   "كان ممنون، وهو يوناني في خدمة الفرس، قد نصحهم بحرق الأرض وتجنب المعركة. لكن الولاة لم يريدوا إتلاف حقول رعيتهم. والآن يرون الإسكندر أمام جناحهم الأيسر فينقلون إليه مزيدًا من الفرسان.",
+   "بعد لحظة صمت يرسل الإسكندر أمينتاس إلى النهر مع سرية واحدة وفرسان خفاف وبعض المشاة. تنهمر عليهم الرماح القصيرة من الضفة العالية. فيُدفعون إلى الخلف بخسائر.",
+   "يهجم الإسكندر مع بقية الرفاق. ينكسر رمحه فيأخذ غيره. يضربه نبيل فارسي على الخوذة. ويرفع آخر سيفه من خلفه، فيقطع كليتوس الأسود ذراعه.",
+   "الرماح المقدونية الطويلة أفضل من الرماح القصيرة في الالتحام. ينهار اليسار الفارسي أولًا ثم الوسط. وفي النهاية يفر جناحا الفرسان كلاهما. وقد عبر الفالانكس النهر أيضًا.",
+   "ما زال المرتزقة اليونانيون واقفين في مكانهم. يقول بلوتارخ إنهم طلبوا شروطًا للاستسلام فرفض الإسكندر. يهاجم الفالانكس من الأمام والفرسان من كل الجهات الأخرى. يؤسر نحو ألفين. وتصبح آسيا الصغرى مفتوحة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.6
+   ],
+   [
+    17.2,
+    15.92
+   ],
+   [
+    33.92,
+    13.0
+   ],
+   [
+    47.72,
+    14.47
+   ],
+   [
+    62.99,
+    11.99
+   ],
+   [
+    75.78,
+    17.57
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz otuz dört Mayısında yirmi bir yaşındaki İskender Asya'ya yeni geçmiş. Küçük Granikos nehrinde Pers valileri onu karşı kıyıda bekliyor. Atlıları önde duruyor, Yunan paralı askerleri çok geride bekliyor.",
+   "Pers hizmetindeki Yunan Memnon toprağı yakmalarını ve savaştan kaçınmalarını öğütlemişti. Valiler halkının tarlalarını mahvetmek istemedi. Şimdi İskender'i sol kanatlarının karşısında görüyor ve oraya daha çok atlı kaydırıyorlar.",
+   "Bir sessizlik anından sonra İskender, Amyntas'ı bir bölük, hafif atlılar ve biraz yaya askerle nehre yolluyor. Yüksek kıyıdan üzerlerine ciritler yağıyor. Kayıplarla geri itiliyorlar.",
+   "İskender öteki Hetairoi ile hücum ediyor. Mızrağı kırılıyor, bir başkasını alıyor. Bir Pers soylusu miğferine vuruyor. Bir ikincisi arkasından kılıcını kaldırıyor ve Kara Kleitos onun kolunu kesiyor.",
+   "Yakın dövüşte uzun Makedon mızrakları ciritlerden iyi. Önce Pers solu, sonra ortası çöküyor. Sonunda iki atlı kanadı da kaçıyor. Falanks da nehri geçmiş durumda.",
+   "Yunan paralı askerleri hâlâ oldukları yerde duruyor. Plutarkhos teslim şartları istediklerini ve İskender'in reddettiğini söyler. Falanks önden, atlılar öteki bütün yanlardan saldırıyor. Yaklaşık iki bin kişi esir alınıyor. Anadolu'nun yolu açık."
+  ]
+ }
 }

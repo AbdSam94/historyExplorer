@@ -33,5 +33,79 @@
   "Mardonius, the Persian general, sees the empty ground, and believes the Greeks are running. He leads his men across the river, straight at the Spartans. Persian archers plant a wall of wicker shields, and shoot from behind it. And the Spartans kneel under the arrows, and wait, because the sacrifices have not yet given a good omen.",
   "Then the omens change, and the Spartans charge. The wall of shields goes down. The Persians are brave, but their spears are shorter, and they have no heavy armour. A Spartan kills Mardonius with a stone, and his army loses heart. On the other wing, the Athenians are fighting Greeks: the men of Thebes, who chose the Persian side.",
   "The Persians crowd into their wooden fort. The men of Tegea are the first over the wall. Few of those inside survive. One Persian general has kept out of the battle, and he leads tens of thousands of men on the long road home. No Persian army will ever invade Greece again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.69
+   ],
+   [
+    19.29,
+    14.01
+   ],
+   [
+    34.11,
+    17.92
+   ],
+   [
+    52.82,
+    15.57
+   ],
+   [
+    69.19,
+    16.68
+   ],
+   [
+    86.67,
+    15.62
+   ]
+  ],
+  "lines": [
+   "عام أربعمئة وتسعة وسبعين قبل الميلاد. يلزم الإغريق السفوح السفلى الوعرة. يصعد الفرسان الفرس في موجات ويرمون الرماح، إلى أن يسقط قائدهم ماسيستيوس عن حصانه ويقتله الأثينيون.",
+   "ينزل الإغريق نحو نهر أسوبوس طلبًا للماء. لا يريد أي طرف أن يعبر. ثم يقطع الفرسان الفرس طريق الإمداد ويفسدون النبع الذي يشرب منه الجيش.",
+   "يأمر باوسانياس بالتراجع ليلًا. يبتعد القلب أكثر مما ينبغي ويتوقف عند البلدة. ويرفض ضابط إسبرطي عنيد اسمه أمومفاريتوس الانسحاب أصلًا. يطلع الفجر والإغريق في ثلاث مجموعات متفرقة.",
+   "يظن ماردونيوس أن الإغريق يفرون، فيعبر بفرسه النهر نحو الإسبرطيين والتيجيين. يرمي رماته من خلف جدار من تروس الخيزران بينما ينتظر باوسانياس فألًا حسنًا.",
+   "يهجم الإسبرطيون. رماح الفرس أقصر وليس لرجالهم دروع ثقيلة. يقتل إسبرطي ماردونيوس بحجر فتنهار عزيمة جيشه. وعلى الجناح الآخر يقاتل الأثينيون إغريقًا من طيبة.",
+   "يتزاحم الفرس داخل حصنهم. التيجيون أول من يعبر السور، وقليل ممن في الداخل ينجو. يعود أرتابازوس بعشرات الآلاف دون قتال. لن يأتي جيش فارسي إلى اليونان مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.24
+   ],
+   [
+    15.84,
+    9.7
+   ],
+   [
+    26.34,
+    14.06
+   ],
+   [
+    41.2,
+    14.33
+   ],
+   [
+    56.32,
+    15.57
+   ],
+   [
+    72.69,
+    13.6
+   ]
+  ],
+  "lines": [
+   "Milattan önce dört yüz yetmiş dokuz. Yunanlar engebeli aşağı yamaçlarda kalır. Pers atlıları dalga dalga gelip cirit atar; sonunda önderleri Masistios atından düşer ve Atinalılarca öldürülür.",
+   "Yunanlar su için Asopos'a doğru iner. İki taraf da geçmek istemez. Sonra Pers atlıları ikmal yolunu keser ve ordunun su içtiği pınarı bozar.",
+   "Pausanias geceleyin geri çekilme emreder. Merkez fazla uzaklaşıp kentin yanında durur. İnatçı bir Spartalı subay, Amompharetos, çekilmeyi hiç kabul etmez. Şafak söktüğünde Yunanlar üç ayrı gruptur.",
+   "Mardonios Yunanların kaçtığını sanıp Perslerini nehrin karşısına, Spartalıların ve Tegealıların üstüne sürer. Okçuları hasır kalkan duvarının ardından atar, Pausanias ise uğurlu işaret bekler.",
+   "Spartalılar hücum eder. Pers mızrakları daha kısadır, askerlerinin ağır zırhı yoktur. Bir Spartalı Mardonios'u taşla öldürür ve ordusu yılgınlığa düşer. Öteki kanatta Atinalılar Tebli Yunanlarla dövüşür.",
+   "Persler kalelerine doluşur. Duvarı ilk aşan Tegealılardır, içeridekilerin pek azı kurtulur. Artabazos on binlerce askeri savaşmadan yurduna götürür. Bir daha Yunanistan'a Pers ordusu gelmez."
+  ]
+ }
 }

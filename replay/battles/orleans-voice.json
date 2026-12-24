@@ -33,5 +33,79 @@
   "The French storm a lonely fort, in the east. It is their first success for months.",
   "Now they cross the river, and attack the fort at the bridge. An arrow hits Joan. But in the evening, she comes back, and the fort falls. The drawbridge breaks, and the English captain drowns.",
   "The English line up for battle, wait, and then march away. In July, the Dauphin is crowned king of France. Two years later, Joan is burned. She is nineteen years old."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.23
+   ],
+   [
+    20.83,
+    14.07
+   ],
+   [
+    35.7,
+    11.59
+   ],
+   [
+    48.09,
+    8.24
+   ],
+   [
+    57.13,
+    15.23
+   ],
+   [
+    73.17,
+    12.08
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وثمانية وعشرين. يريد الإنجليز المدينة التي تفتح الطريق إلى جنوب فرنسا. في الرابع والعشرين من أكتوبر يقتحمون الحصن عند طرف الجسر. وبعد قليل يُقتل قائدهم سالزبوري بطلقة مدفع.",
+   "الإنجليز أقل من أن يغلقوا الدائرة كلها، فيبنون الحصون وينتظرون الجوع. في فبراير يفشل هجوم فرنسي على قافلة إمداد. وتفقد المدينة الأمل.",
+   "جان دارك في نحو السابعة عشرة، ابنة فلاح تقول إن الله أرسلها. تدخل المدينة بالطعام والجنود، فيتزاحم الناس ليلمسوها.",
+   "يقتحم الفرنسيون سان لو، الحصن المنعزل في الشرق. إنه أول نجاح لهم منذ أشهر.",
+   "يعبرون النهر ويأخذون أوغوستان. وفي اليوم التالي يهاجمون توريل. يصيب سهم جان لكنها تعود في المساء ويسقط الحصن. وينكسر الجسر المتحرك فيغرق القبطان غلاسديل.",
+   "يصطف الإنجليز للمعركة وينتظرون ثم يرحلون. وفي يوليو يُتوّج ولي العهد ملكًا. وبعد عامين تُحرق جان وعمرها تسع عشرة سنة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.33
+   ],
+   [
+    15.93,
+    12.97
+   ],
+   [
+    29.69,
+    11.83
+   ],
+   [
+    42.33,
+    5.52
+   ],
+   [
+    48.65,
+    12.32
+   ],
+   [
+    61.77,
+    10.05
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz yirmi sekiz. İngilizler güney Fransa'nın yolunu açan kenti ister. Yirmi dört Ekim'de köprünün ucundaki kaleyi alırlar. Kısa süre sonra önderleri Salisbury bir top atışıyla ölür.",
+   "İngilizler bütün çemberi kapatmaya yetmez. Kaleler yapıp açlığı beklerler. Şubatta bir ikmal kervanına yapılan Fransız saldırısı başarısız olur. Kent umudunu yitirir.",
+   "Jeanne d'Arc yaklaşık on yedi yaşında, kendisini Tanrı'nın yolladığını söyleyen bir çiftçi kızıdır. Yiyecek ve askerlerle kente girer. Halk ona dokunmak için çevresine üşüşür.",
+   "Fransızlar doğudaki yalnız kale Saint-Loup'yu alır. Aylardır ilk başarılarıdır.",
+   "Nehri geçip Augustins'i alırlar. Ertesi gün Tourelles'e saldırırlar. Jeanne okla vurulur ama akşam geri döner ve kale düşer. Asma köprü kırılır, yüzbaşı Glasdale boğulur.",
+   "İngilizler savaş düzeni alır, bekler, sonra çekip gider. Temmuzda veliaht kral olarak taç giyer. İki yıl sonra Jeanne on dokuz yaşında yakılır."
+  ]
+ }
 }

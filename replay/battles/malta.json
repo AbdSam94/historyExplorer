@@ -103,7 +103,8 @@
      "",
      ""
     ]
-   ]
+   ],
+   "strengthNote": "and 8,000 from Sicily in September"
   },
   "b": {
    "name": "Ottoman Empire",
@@ -141,7 +142,7 @@
     "25,000 to 35,000 dead, many of disease"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13,555 and 32,795. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13,555 and 32,796. Men who drop out include the wounded and captured, not only the dead."
  },
  "clock": "days",
  "lossWord": "lost",
@@ -1346,7 +1347,7 @@
      140.0,
      0,
      0,
-     0.2599,
+     0.26,
      0.25
     ],
     [
@@ -1394,7 +1395,7 @@
      140.0,
      0,
      0,
-     0.1565,
+     0.1566,
      0.85
     ]
    ],
@@ -1639,7 +1640,7 @@
      180.0,
      0,
      0,
-     0.1565,
+     0.1566,
      0.85
     ]
    ],
@@ -1855,7 +1856,7 @@
      200.0,
      0,
      0,
-     0.1293,
+     0.1294,
      0.85
     ]
    ]
@@ -1994,7 +1995,7 @@
      200.0,
      0,
      0,
-     0.1157,
+     0.1158,
      0.85
     ]
    ]
@@ -2125,7 +2126,7 @@
      120.0,
      0,
      0,
-     0.4558,
+     0.4559,
      0.25
     ],
     [
@@ -2137,7 +2138,7 @@
      120.0,
      0,
      0,
-     0.4558,
+     0.4559,
      0.25
     ],
     [
@@ -2482,6 +2483,131 @@
    ]
   },
   {
+   "id": "o_w",
+   "side": "b",
+   "kind": "gun",
+   "label": "Siege tower",
+   "men": 1,
+   "led": "Mustafa Pasha, Piali Pasha, Dragut",
+   "about": "It came against Fort St Michael in late August, covered with wet leather. A hidden gun low in the wall broke it with chain shot.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "siege-tower-hides",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     -130.0,
+     1100.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     -130.0,
+     1100.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:00",
+     -130.0,
+     1100.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:30",
+     -130.0,
+     1100.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -130.0,
+     1100.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:48",
+     -90.0,
+     690.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.6001,
+     0.25
+    ],
+    [
+     "14:00",
+     -90.0,
+     690.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.25
+    ],
+    [
+     "15:30",
+     -90.0,
+     690.0,
+     180.0,
+     30.0,
+     30.0,
+     0,
+     0,
+     0.02,
+     0.05
+    ]
+   ],
+   "from": "12:00",
+   "until": "14:00",
+   "extra": true
+  },
+  {
    "id": "o_f",
    "side": "b",
    "kind": "ship",
@@ -2817,6 +2943,18 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "fire",
+   "r": -90,
+   "f": 690,
+   "width": 34,
+   "depth": 30,
+   "from": "13:00",
+   "until": "13:40",
+   "note": "The siege tower, broken by a gun hidden low in the wall."
+  }
  ],
  "sky": [
   {

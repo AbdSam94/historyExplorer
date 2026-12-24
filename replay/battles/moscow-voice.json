@@ -33,5 +33,79 @@
   "The ground freezes, and the tanks roll again. In the north, they come within about thirty kilometres of the Kremlin. In the south, they are stopped. The Germans have no winter clothes. In the bitter cold, their engines do not start.",
   "But fresh Soviet divisions have been kept hidden. At dawn, on the fifth of December, they attack, through deep snow. In ten days, two cities are free again.",
   "The German army is pushed back, a hundred kilometres, and more. Hitler dismisses his generals, and takes command himself. The war will not be short."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.71
+   ],
+   [
+    22.31,
+    16.4
+   ],
+   [
+    39.51,
+    11.35
+   ],
+   [
+    51.66,
+    19.83
+   ],
+   [
+    72.29,
+    12.84
+   ],
+   [
+    85.93,
+    13.27
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وواحد وأربعين. يريد هتلر موسكو قبل الشتاء. تغلق ثلاث مجموعات دبابات حلقتين هائلتين عند فيازما وبريانسك. وتضيع أربعة جيوش سوفيتية وأكثر، أي ما يزيد على نصف مليون رجل. والطريق إلى العاصمة شبه خالٍ.",
+   "ثم يحول المطر الطرق إلى وحل عميق وتعلق الشاحنات والدبابات. يتولى غيورغي جوكوف القيادة ويضع ما لديه على خط موجايسك. في موسكو تُلغّم المصانع ويفر الناس. ويبقى ستالين.",
+   "في يوم الثورة يسير الجنود عبر الساحة الحمراء في الثلج ومنها مباشرة إلى الجبهة التي تبعد أقل من مئة كيلومتر.",
+   "تتجمد الأرض وتسير الدبابات من جديد. تصل ذراع إلى القناة شمال المدينة على نحو ثلاثين كيلومترًا من الكرملين. وتُوقف الأخرى عند تولا وكاشيرا. ليس لدى الألمان ملابس شتوية. وعند ثلاثين درجة تحت الصفر لا تعمل محركاتهم.",
+   "أُبقيت فرق جديدة مخفية، بعضها من سيبيريا. عند فجر الخامس من ديسمبر تهاجم عبر ثلج عميق. وتتحرر كلين وكالينين خلال عشرة أيام.",
+   "يُدفع الجيش الألماني إلى الخلف من مئة إلى مئتين وخمسين كيلومترًا. يعزل هتلر جنرالاته ويتولى القيادة بنفسه. لن تكون الحرب قصيرة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.68
+   ],
+   [
+    18.28,
+    15.32
+   ],
+   [
+    34.4,
+    7.09
+   ],
+   [
+    42.29,
+    16.09
+   ],
+   [
+    59.17,
+    10.54
+   ],
+   [
+    70.52,
+    10.36
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz kırk bir. Hitler kıştan önce Moskova'yı ister. Üç tank grubu Vyazma ve Bryansk'ta iki dev çemberi kapatır. Dört Sovyet ordusu ve daha fazlası, yarım milyondan çok kişi yitirilir. Başkente giden yol neredeyse boştur.",
+   "Sonra yağmur yolları derin çamura çevirir, kamyonlar ve tanklar saplanır. Georgi Jukov komutayı alır ve elindekini Mojaysk hattına yerleştirir. Moskova'da fabrikalara mayın döşenir, insanlar kaçar. Stalin kalır.",
+   "Devrimin yıl dönümünde askerler karda Kızıl Meydan'dan geçip doğruca yüz kilometreden yakın olan cepheye yürür.",
+   "Toprak donar ve tanklar yeniden yürür. Bir kol kentin kuzeyindeki kanala, Kremlin'e yaklaşık otuz kilometreye ulaşır. Öteki Tula ve Kaşira'da durdurulur. Almanların kışlık giysisi yoktur. Eksi otuz derecede motorları çalışmaz.",
+   "Kimi Sibirya'dan gelen taze tümenler gizli tutulmuştur. Beş Aralık şafağında derin karda saldırırlar. Klin ve Kalinin on gün içinde yeniden özgürdür.",
+   "Alman ordusu yüz ila iki yüz elli kilometre geri atılır. Hitler generallerini görevden alıp komutayı kendisi üstlenir. Savaş kısa sürmeyecektir."
+  ]
+ }
 }

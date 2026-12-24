@@ -33,5 +33,79 @@
   "Then Rana Sanga is hit, and falls down, without his senses. His friends carry him away. Another chief takes his place, so that the army will not lose heart.",
   "Babur sees that the middle of the Rajput army has grown thin. He orders everyone forward, guns and all. The Rajput leaders rush to the front, and many of them die there.",
   "Their last charge fails too. The Mughals are too tired to follow. Babur has a tower built, from the skulls of the dead. His family will rule in India for more than three hundred years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.52
+   ],
+   [
+    23.12,
+    10.46
+   ],
+   [
+    34.37,
+    10.14
+   ],
+   [
+    45.32,
+    11.4
+   ],
+   [
+    57.51,
+    14.1
+   ],
+   [
+    72.42,
+    14.68
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وسبعة وعشرين. أخذ بابر دلهي وأغرا. والآن يأتي رانا سانغا، أقوى ملوك شمال الهند، ومعه جميع أمراء الراجبوت تقريبًا. يعرف بابر أنه لا يستطيع هزيمتهم في العراء. فيربط العربات بسلاسل حديد ويحفر الخنادق.",
+   "يهجم الراجبوت على القلب. ترمي المدافع والبنادق من خلف العربات. يُهيج الضجيج الخيل والفيلة فتدوس رجالها.",
+   "يتحول سانغا إلى الجناحين. وثلاث ساعات يعود فرسانه مرة بعد مرة. يرسل بابر مجموعة بعد أخرى لتثبيت الصف.",
+   "يُصاب رانا سانغا ويسقط فاقدًا الوعي. يحمله أصحابه بعيدًا. ويأخذ زعيم اسمه أجا مكانه كي لا يفقد الجيش عزيمته.",
+   "يرى بابر أن وسط جيش الراجبوت قد رقّ. فيأمر الجميع بالتقدم، والمدافع أيضًا. يندفع قادة الراجبوت إلى المقدمة ويموت هناك كثيرون منهم.",
+   "يفشل آخر هجوم للراجبوت أيضًا. المغول أتعب من أن يطاردوهم. يأمر بابر ببناء برج من جماجم القتلى. وستحكم أسرته في الهند أكثر من ثلاثمئة سنة."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.31
+   ],
+   [
+    18.91,
+    11.11
+   ],
+   [
+    30.82,
+    9.27
+   ],
+   [
+    40.88,
+    8.75
+   ],
+   [
+    50.43,
+    10.87
+   ],
+   [
+    62.11,
+    13.94
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi yedi. Babür Delhi'yi ve Agra'yı aldı. Şimdi Kuzey Hindistan'ın en güçlü kralı Rana Sanga, neredeyse bütün Racput prensleriyle geliyor. Babür onları açıkta yenemeyeceğini biliyor. Arabaları demir zincirlerle bağlıyor ve hendekler kazıyor.",
+   "Racputlar merkeze hücum ediyor. Arabaların arkasından toplar ve tüfekler ateş ediyor. Gürültü atları ve filleri çıldırtıyor, kendi adamlarını çiğniyorlar.",
+   "Sanga iki kanada yöneliyor. Atlıları üç saat boyunca tekrar tekrar geliyor. Babür hattı tutmak için birbiri ardına gruplar yolluyor.",
+   "Rana Sanga vuruluyor ve bayılıp düşüyor. Dostları onu taşıyıp götürüyor. Ordu yılmasın diye Ajja adlı bir bey yerine geçiyor.",
+   "Babür Racput ordusunun ortasının inceldiğini görüyor. Toplar dahil herkese ileri emri veriyor. Racput önderleri öne atılıyor ve birçoğu orada ölüyor.",
+   "Racputların son hücumu da boşa çıkıyor. Babürlüler kovalayamayacak kadar yorgun. Babür ölülerin kafataslarından bir kule yaptırıyor. Ailesi Hindistan'da üç yüz yıldan uzun süre hüküm sürecek."
+  ]
+ }
 }

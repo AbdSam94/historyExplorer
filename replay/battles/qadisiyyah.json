@@ -2,7 +2,7 @@
  "id": "qadisiyyah",
  "title": "Al-Qadisiyyah, 636",
  "summary": "After days of fighting, the Sasanian commander was killed and his army broke.",
- "date": "November 636",
+ "date": "636 or 637",
  "level": "outline",
  "locator": {
   "title": "Where it happened",
@@ -104,8 +104,8 @@
   "table": [
    [
     "Strength",
-    "About 30,000",
-    "50,000 to 100,000"
+    "12,000 to 36,000; sources differ",
+    "30,000 to 100,000; sources differ"
    ],
    [
     "Losses",
@@ -3597,6 +3597,16 @@
  "alternatives": [],
  "doubts": [
   [
+   "disputed",
+   "How many fought",
+   "A leading encyclopedia thinks that hardly more than 12,000 Arabs and 30,000 Persians fought."
+  ],
+  [
+   "disputed",
+   "The story",
+   "Most details come from later storytellers. The elephants, the duels and the way Rostam died are not certain."
+  ],
+  [
    "guess",
    "How exact this replay is",
    "This is an outline. The main events come from the sources below, but unit sizes, positions, routes and times are reconstructed to show how the battle went, not measured."
@@ -3847,6 +3857,5 @@
    "ground": "dry",
    "sure": "assumed"
   }
- ],
- "month": 11
+ ]
 }

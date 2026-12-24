@@ -137,7 +137,67 @@
    "groves": 50,
    "open": 1950,
    "hills": 12
-  }
+  },
+  "roads": [
+   [
+    [
+     -150,
+     1150
+    ],
+    [
+     -800,
+     2300
+    ],
+    [
+     -1900,
+     2950
+    ],
+    [
+     -3400,
+     3700
+    ],
+    [
+     -4400,
+     4200
+    ]
+   ]
+  ],
+  "marsh": [
+   [
+    [
+     -1050,
+     1950
+    ],
+    [
+     -1900,
+     2450
+    ],
+    [
+     -3400,
+     3150
+    ],
+    [
+     -4400,
+     3600
+    ],
+    [
+     -4400,
+     4500
+    ],
+    [
+     -3300,
+     4250
+    ],
+    [
+     -1900,
+     3500
+    ],
+    [
+     -900,
+     2800
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -250,7 +310,7 @@
    "end": "23:30",
    "play": 55,
    "title": "The muddy road",
-   "text": "Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms.",
+   "text": "Heavy rain has fallen. Cao Cao flees west by the Huarong road, so deep in mud that sick men are trampled as they lay straw for the horses. China stays split, and soon there are three kingdoms.",
    "sure": [
     [
      "attested",
@@ -1176,6 +1236,10 @@
      0.02,
      0.05
     ]
+   ],
+   "tied": [
+    "15:30",
+    "23:30"
    ]
   },
   {
@@ -1950,7 +2014,7 @@
    "weather": "rain",
    "ground": "mud",
    "sure": "attested",
-   "note": "The road was so wet that straw had to be laid for the horses. The rain itself is assumed."
+   "note": "The road was so wet that straw had to be laid for the horses. Heavy rain before the retreat is recorded."
   }
  ],
  "month": 1

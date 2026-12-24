@@ -33,5 +33,79 @@
   "Fresh men take the height beside the fort. The French general, Rochambeau, attacks with his guard, and is thrown back.",
   "A sudden downpour ends the fighting. In the night, Rochambeau leaves the forts, and asks for terms.",
   "Ten days later, the French sail away. On the first of January, eighteen oh four, Haiti becomes the first country created by people who had freed themselves from slavery."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.89
+   ],
+   [
+    20.49,
+    7.28
+   ],
+   [
+    28.57,
+    12.61
+   ],
+   [
+    41.97,
+    7.53
+   ],
+   [
+    50.3,
+    6.22
+   ],
+   [
+    57.32,
+    13.8
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وثلاثة. قبل اثني عشر عامًا ثار المستعبدون في سان دومينغ. أرسل نابليون جيشًا ليعيدهم إلى القيود. دمرت الحرب والحمى الصفراء معظمه. وما بقي منه يمسك الحصون حول كاب فرانسيه.",
+   "نصب الجنرال ديسالين مدافع في الليل ضد حصن بريدا. فيخرج الفرنسيون لملاقاته.",
+   "يقود فرانسوا كابوا رجاله صعودًا في وادٍ تحت مدافع فيرتيير. تسقط صفوف كاملة. يُصاب حصانه وتطير قبعته برصاصة ويواصل بسيفه.",
+   "يأخذ رجال جدد بقيادة غابار المرتفع بجانب الحصن. يهاجم حرس روشامبو فيُرد.",
+   "ينهي سيل مفاجئ القتال. وفي الليل يترك روشامبو الحصون ويطلب الشروط.",
+   "يبحر الفرنسيون بعد عشرة أيام. وفي الأول من يناير ألف وثمانمئة وأربعة تصبح هايتي أول بلد أنشأه أناس حرروا أنفسهم من العبودية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.85
+   ],
+   [
+    18.45,
+    6.81
+   ],
+   [
+    26.06,
+    12.91
+   ],
+   [
+    39.77,
+    7.38
+   ],
+   [
+    47.94,
+    5.67
+   ],
+   [
+    54.41,
+    9.73
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz üç. On iki yıl önce Saint-Domingue'in köleleştirilmiş halkı ayaklandı. Napolyon onları yeniden zincire vurmak için ordu yolladı. Savaş ve sarıhumma çoğunu yok etmiştir. Kalanlar Cap-Français çevresindeki kaleleri tutar.",
+   "General Dessalines geceleyin Bréda Kalesi'ne karşı top getirmiştir. Fransızlar onu karşılamaya çıkar.",
+   "François Capois askerlerini Vertières'in topları altında bir dereden yukarı çıkarır. Bütün sıralar düşer. Atı vurulur, şapkası kurşunla uçar, o kılıcıyla ilerlemeyi sürdürür.",
+   "Gabart'ın dinç askerleri kalenin yanındaki yükseltiyi alır. Rochambeau'nun muhafızları saldırır ve geri atılır.",
+   "Ani bir sağanak dövüşü bitirir. Geceleyin Rochambeau kaleleri bırakıp şartları sorar.",
+   "Fransızlar on gün sonra denize açılır. Bir Ocak bin sekiz yüz dörtte Haiti, kölelikten kendini kurtarmış insanların kurduğu ilk ülke olur."
+  ]
+ }
 }

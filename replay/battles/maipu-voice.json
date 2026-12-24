@@ -33,5 +33,79 @@
   "In the middle, the royalists attack, and the patriot line begins to give way. San Martín sends in his reserve. It splits one enemy battalion, and scatters another. On the left, his riders win too.",
   "The royalists form squares, and hold out, against up to ten charges, while they fall back. Osorio leaves the field. His second in command gathers the men, at a farm.",
   "One patriot battalion runs straight at the farm, and is shot to pieces. Then the guns do the work, and the royalists give up. Some fifteen hundred of them are dead. Chile stays free. And San Martín looks towards Peru."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.59
+   ],
+   [
+    21.19,
+    15.47
+   ],
+   [
+    37.47,
+    15.33
+   ],
+   [
+    53.6,
+    19.78
+   ],
+   [
+    74.19,
+    14.69
+   ],
+   [
+    89.68,
+    20.13
+   ]
+  ],
+  "lines": [
+   "في الخامس من أبريل ألف وثمانمئة وثمانية عشر يتواجه جيشان من نحو خمسة آلاف رجل قرب سانتياغو. يقود خوسيه دي سان مارتين أرجنتينيين وتشيليين. ويقود ماريانو أوسوريو جنود ملك إسبانيا. والفائز يأخذ تشيلي.",
+   "في الحادية عشرة والنصف تفتح مدافع سان مارتين النار ويرد الملكيون. لا يُصاب أحد طوال نصف ساعة. ثم يرسل مشاته إلى الأمام، لاس هيراس في اليمين وألفارادو في اليسار.",
+   "يهاجم فرسان ملكيون في اليمين. يردهم غرناديو ثابيولا الراكبون ويطاردونهم أبعد مما ينبغي فيُرمون من تل. ثم يعودون مع نجدة ويفوزون في المرة الثانية.",
+   "يهاجم أوردونييث في الوسط مع كتيبة بورغوس، ويبدأ صف قوات الاستقلال بالتراجع. يدفع سان مارتين باحتياطه، فيشطر كتيبة بورغوس ويشتت كتيبة أريكيبا. وفي اليسار يفوز فرسان رامون فريري أيضًا، لكن العقيد بويراس يُقتل.",
+   "يشكل الملكيون مربعات ويصمدون أمام ما يبلغ عشر هجمات وهم يتراجعون. يغادر أوسوريو الميدان. ويتولى أوردونييث القيادة ويجمع رجاله في مزرعة لو إسبيخو.",
+   "تندفع كتيبة كوكيمبو مباشرة نحو المزرعة فتمزقها النيران. ثم تتولى المدافع الأمر، فيستسلم أوردونييث. قُتل نحو ألف وخمسمئة ملكي وأُسر ألفان ومئتان وتسعة وثمانون. تبقى تشيلي حرة، ويتطلع سان مارتين إلى بيرو."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.61
+   ],
+   [
+    19.21,
+    12.81
+   ],
+   [
+    32.81,
+    12.43
+   ],
+   [
+    46.04,
+    18.09
+   ],
+   [
+    64.93,
+    12.03
+   ],
+   [
+    77.76,
+    17.01
+   ]
+  ],
+  "lines": [
+   "Beş Nisan bin sekiz yüz on sekizde yaklaşık beş bin kişilik iki ordu Santiago yakınında karşı karşıya. José de San Martín Arjantinlileri ve Şililileri yönetiyor. Mariano Osorio İspanya kralının askerlerini yönetiyor. Kazanan Şili'yi alacak.",
+   "On bir buçukta San Martín'in topları ateş açıyor, kralcılar yanıt veriyor. Yarım saat kimse vurulmuyor. Sonra yaya askerlerini ileri yolluyor, sağda Las Heras, solda Alvarado.",
+   "Sağda kralcı atlılar saldırıyor. Zapiola'nın atlı humbaracıları onları geri atıyor, fazla uzağa kovalıyor ve bir tepeden vuruluyor. Yardımla dönüp ikinci kez kazanıyorlar.",
+   "Ordóñez ortada Burgos taburuyla saldırıyor ve bağımsızlıkçı hat gerilemeye başlıyor. San Martín yedeğini sürüyor. Yedek, Burgos taburunu bölüyor ve Arequipa taburunu dağıtıyor. Solda Ramón Freire'nin atlıları da kazanıyor ama Albay Bueras öldürülüyor.",
+   "Kralcılar kareler oluşturup çekilirken on kadar hücuma dayanıyor. Osorio alandan ayrılıyor. Ordóñez komutayı alıp adamlarını Lo Espejo çiftliğinde topluyor.",
+   "Coquimbo taburu dosdoğru çiftliğe koşuyor ve ateşle biçiliyor. Sonra işi toplar görüyor ve Ordóñez teslim oluyor. Yaklaşık bin beş yüz kralcı öldü, iki bin iki yüz seksen dokuzu esir. Şili özgür kalıyor ve San Martín gözünü Peru'ya çeviriyor."
+  ]
+ }
 }

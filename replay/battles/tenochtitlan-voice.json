@@ -33,5 +33,79 @@
   "At the end of June, the Spanish push too far into the city. Dozens are captured, and sacrificed. Cortés himself is only just pulled free. Many of his allies go home.",
   "But the allies return. Now the attackers pull down every house they take, so that nobody can shoot from the roofs. Inside the city, people starve.",
   "On the thirteenth of August, Cuauhtémoc, the last emperor, is caught in a canoe on the lake. The city that ruled Mexico is a ruin. Mexico City will be built on top of it."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.1
+   ],
+   [
+    22.7,
+    10.21
+   ],
+   [
+    33.7,
+    9.57
+   ],
+   [
+    44.08,
+    16.19
+   ],
+   [
+    61.06,
+    10.27
+   ],
+   [
+    72.14,
+    11.69
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وواحد وعشرين. بعد عام من فراره يعود كورتيس بنحو تسعمئة إسباني وعشرات الآلاف من الحلفاء الذين يريدون التحرر من المشيكا. كان الجدري قد قتل كثيرًا من أهل المدينة. وأول عمل هو كسر القناة التي تجلب الماء العذب.",
+   "بُنيت ثلاث عشرة سفينة حربية صغيرة في الجبال وحُملت أجزاء إلى البحيرة. تهب ريح فتدهس مئات الزوارق.",
+   "كل يوم يقاتل المهاجمون على الطرق ويردمون الفجوات بالأنقاض. وكل ليلة يفتحها المشيكا من جديد.",
+   "في أواخر يونيو يتوغل الإسبان في المدينة أبعد مما ينبغي. يؤسر العشرات ويُقدَّمون قرابين، ولا يُنتزع كورتيس نفسه إلا بصعوبة. ويعود كثير من الحلفاء إلى بلادهم.",
+   "يعود الحلفاء. الآن يهدم المهاجمون كل بيت يأخذونه كي لا يرمي أحد من السطوح. وفي الداخل يموت الناس جوعًا.",
+   "في الثالث عشر من أغسطس يؤسر كواوتيموك في زورق على البحيرة. المدينة التي حكمت المكسيك أنقاض، وتُبنى فوقها مدينة مكسيكو."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.41
+   ],
+   [
+    19.01,
+    8.32
+   ],
+   [
+    28.13,
+    7.62
+   ],
+   [
+    36.55,
+    10.79
+   ],
+   [
+    48.14,
+    9.15
+   ],
+   [
+    58.09,
+    7.62
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi bir. Kaçışından bir yıl sonra Cortés yaklaşık dokuz yüz İspanyol ve Meksikalardan kurtulmak isteyen on binlerce müttefikle döner. Çiçek hastalığı kentin çoğunu zaten öldürmüştür. İlk iş, tatlı su getiren boruyu kırmaktır.",
+   "Dağlarda on üç küçük savaş gemisi yapılmış, parça parça göle taşınmıştır. Rüzgâr çıkar ve yüzlerce kanoyu ezip geçerler.",
+   "Saldıranlar her gün set yollarda dövüşür ve gedikleri molozla doldurur. Meksikalar her gece onları yeniden açar.",
+   "Haziran sonunda İspanyollar kente fazla dalar. Onlarcası yakalanıp kurban edilir, Cortés'in kendisi güçlükle kurtarılır. Birçok müttefik evine döner.",
+   "Müttefikler geri gelir. Saldıranlar artık damlardan ateş edilmesin diye aldıkları her evi yıkar. İçeride insanlar açlıktan ölür.",
+   "On üç Ağustos'ta Cuauhtémoc gölde bir kanoda yakalanır. Meksika'yı yöneten kent yıkıntıdır, üstüne Meksiko kurulur."
+  ]
+ }
 }

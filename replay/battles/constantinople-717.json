@@ -117,8 +117,8 @@
   "table": [
    [
     "Strength",
-    "About 27,000",
-    "About 120,000 (al-Mas'udi)"
+    "About 15,000 Byzantines and 12,000 Bulgars",
+    "80,000 to 120,000"
    ],
    [
     "Losses",
@@ -126,7 +126,7 @@
     "Very heavy; most of the fleet lost"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27,000 and 81,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 27,000 and 81,460."
  },
  "clock": "days",
  "lossWord": "lost",
@@ -201,7 +201,7 @@
    "end": "13:00",
    "play": 55,
    "title": "The winter",
-   "text": "Snow lies on the ground for weeks. The army outside runs out of food and eats its horses and camels. Sickness follows.",
+   "text": "Snow lies on the ground for more than three months. The army outside runs out of food and eats its horses and camels. Sickness follows.",
    "sure": [
     [
      "attested",
@@ -1779,9 +1779,9 @@
    "side": "b",
    "kind": "ship",
    "label": "New fleets from Egypt and Africa",
-   "men": 300,
+   "men": 760,
    "led": "Maslama ibn Abd al-Malik",
-   "about": "Anchored on the Asian side.",
+   "about": "400 ships from Egypt and 360 from Africa, anchored on the Asian side.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1801,10 +1801,10 @@
     [
      "06:00",
      -4209.0,
-     -3017.0,
+     -3042.0,
      120.0,
-     600.0,
-     300.0,
+     560.0,
+     315.0,
      0,
      0,
      1,
@@ -1813,10 +1813,10 @@
     [
      "08:30",
      -4209.0,
-     -3017.0,
+     -3042.0,
      120.0,
-     600.0,
-     300.0,
+     560.0,
+     315.0,
      0,
      0,
      1,
@@ -1825,10 +1825,10 @@
     [
      "10:30",
      -4209.0,
-     -3017.0,
+     -3042.0,
      120.0,
-     600.0,
-     300.0,
+     560.0,
+     315.0,
      0,
      0,
      1,
@@ -1837,10 +1837,10 @@
     [
      "13:00",
      -4209.0,
-     -3017.0,
+     -3042.0,
      120.0,
-     600.0,
-     300.0,
+     560.0,
+     315.0,
      0,
      0,
      1,
@@ -1851,8 +1851,8 @@
      -3158.0,
      -3259.0,
      120.0,
-     600.0,
-     300.0,
+     800.0,
+     450.0,
      0,
      0,
      0.706,
@@ -1863,8 +1863,8 @@
      -3158.0,
      -3259.0,
      120.0,
-     600.0,
-     300.0,
+     800.0,
+     450.0,
      0,
      0,
      0.02,
@@ -1875,8 +1875,8 @@
      -3158.0,
      -3259.0,
      120.0,
-     600.0,
-     300.0,
+     800.0,
+     450.0,
      0,
      0,
      0.02,
@@ -1887,8 +1887,8 @@
      -3158.0,
      -3259.0,
      120.0,
-     600.0,
-     300.0,
+     800.0,
+     450.0,
      0,
      0,
      0.02,
@@ -2290,7 +2290,7 @@
    "weather": "snow",
    "ground": "snow",
    "sure": "attested",
-   "note": "Snow lay for weeks in this hard winter."
+   "note": "Snow lay for more than three months in this hard winter."
   },
   {
    "at": "13:00",

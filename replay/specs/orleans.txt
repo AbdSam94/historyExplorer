@@ -36,5 +36,5 @@ unit e_s b foot 200 longbow -3732,-1359,270,120,90 Saint-Loup :: Two kilometres 
 -2471,-680,90 | . | . | !*0.02 | . | .
 unit e_t b foot 800 plate-man,longbow 498,2100,180,240,120 Tourelles and Augustins, Glasdale :: He had sworn to kill everybody in the city.
 !456,680 @0-0.6 *0.652 | . *0.4432 | . | . | !456,593,0,120,100 @0-0.5 *0.02 | .
-unit e_b b foot 1500 swordsman -995,-2348,180,300,120 Burgundians :: Their duke called them home in April.
+unit e_b b foot 1500 foot-1400 -995,-2348,180,300,120 Burgundians :: Their duke called them home in April.
 - | -829,-1606,180 | ~-1576,-3212,0 | - | - | -

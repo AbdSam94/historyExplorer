@@ -33,5 +33,79 @@
   "After a while, the Han soldiers seem to give up. They drop flags, and drums, and run back to the river. The line there opens, lets them in, and closes again. Zhao follows, with every man. But nobody by the river gives way.",
   "The camp of Zhao is almost empty. The two thousand riders gallop in, pull down the flags of Zhao, and put up two thousand red flags, of Han.",
   "Tired, the men of Zhao turn back, and see red flags on their own walls. They panic. Han Xin attacks from the front, and the great army is gone. In China, people still speak of fighting with your back to the river."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.26
+   ],
+   [
+    20.86,
+    13.2
+   ],
+   [
+    34.86,
+    10.05
+   ],
+   [
+    45.71,
+    17.18
+   ],
+   [
+    63.69,
+    9.63
+   ],
+   [
+    74.12,
+    18.26
+   ]
+  ],
+  "lines": [
+   "عام مئتين وخمسة قبل الميلاد. يعبر هان شين الجبال بثلاثين ألف رجل كثير منهم مجندون جدد. وأمامه ينتظر جيش تشاو، ويُقال إن قوته مئتا ألف. في الليل يرسل ألفي فارس في درب للماعز إلى التلال خلف معسكر العدو.",
+   "قبل الفجر يرسل عشرة آلاف رجل إلى الأمام. ويوقفهم وظهورهم إلى النهر حيث لا مهرب لأحد. يراهم جنود تشاو فيضحكون.",
+   "الآن يخرج هان شين نفسه من الممر بالطبول ورايات القائد. ويرسل تشن يو، قائد رجال تشاو، جيشه ليمسك به.",
+   "بعد حين يبدو أن جنود هان يستسلمون. يرمون الرايات والطبول ويركضون عائدين إلى النهر. ينفتح الصف هناك ويدخلهم ثم ينغلق. تلحق بهم تشاو بكل رجالها، لكن لا أحد عند النهر يتراجع.",
+   "معسكر تشاو خالٍ تقريبًا. يندفع إليه الفرسان الألفين وينزلون رايات تشاو ويرفعون رايات هان الحمراء.",
+   "يعود رجال تشاو متعبين فيرون رايات حمراء على أسوارهم. يصيبهم الذعر. يهاجم هان شين من الأمام فينتهي الجيش الكبير. يُقتل تشن يو. وما زال الناس في الصين يتحدثون عن القتال والظهر إلى النهر."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.39
+   ],
+   [
+    17.99,
+    10.66
+   ],
+   [
+    29.45,
+    9.62
+   ],
+   [
+    39.87,
+    17.17
+   ],
+   [
+    57.84,
+    7.99
+   ],
+   [
+    66.63,
+    16.24
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz beş. Han Xin, birçoğu acemi otuz bin kişiyle dağları aşıyor. Önünde iki yüz bin kişilik olduğu söylenen Zhao ordusu bekliyor. Gece iki bin atlıyı bir keçi yolundan düşman kampının arkasındaki tepelere yolluyor.",
+   "Şafaktan önce on bin kişiyi ileri yolluyor. Onları, kimsenin kaçamayacağı biçimde sırtları nehre dönük durduruyor. Zhao askerleri bunu görüp gülüyor.",
+   "Şimdi Han Xin'in kendisi davullar ve general bayraklarıyla geçitten çıkıyor. Zhao'nun önderi Chen Yu, onu yakalamak için ordusunu dışarı yolluyor.",
+   "Bir süre sonra Han askerleri pes eder gibi oluyor. Bayrakları ve davulları bırakıp nehre geri koşuyorlar. Oradaki hat açılıyor, onları içeri alıyor ve yeniden kapanıyor. Zhao bütün adamlarıyla kovalıyor ama nehir kıyısında kimse gerilemiyor.",
+   "Zhao kampı neredeyse boş. İki bin atlı dörtnala giriyor, Zhao bayraklarını indirip Han'ın kızıl bayraklarını dikiyor.",
+   "Yorgun Zhao askerleri geri dönünce kendi duvarlarında kızıl bayraklar görüyor. Paniğe kapılıyorlar. Han Xin önden saldırıyor ve büyük ordu dağılıyor. Chen Yu öldürülüyor. Çin'de insanlar hâlâ sırtı nehre dönük dövüşmekten söz eder."
+  ]
+ }
 }

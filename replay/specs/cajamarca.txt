@@ -30,15 +30,15 @@ phase 60 Atahualpa enters :: Late in the day Atahualpa is carried in on a litter
 phase 30 The friar :: No Spaniard is to be seen. Then a friar, Valverde, walks up and demands that Atahualpa accept the Christian faith and the king of Spain. Atahualpa refuses. :: attested=The friar's demand and the refusal. ; disputed=What Atahualpa did with the book he was handed.
 phase 40 The attack :: At a signal the cannon and guns fire, and the horsemen charge out with bells on their horses. The crowd cannot get out and people are crushed. A wall gives way as they push. :: attested=The gunfire, the horses with bells and the panic. ; approximate=About 2,000 dead, nearly all Inca.
 phase 50 The ruler is taken :: Pizarro himself pulls Atahualpa from his litter and is cut on the hand while protecting him. The army outside scatters. Atahualpa fills a room with gold for his freedom, but the Spanish kill him the next year. :: attested=The capture, Pizarro's wound, the ransom and the killing.
-unit s_h1 a horse 30 conquistador-rider -330,-500,0,220,60 Horsemen under Hernando de Soto :: One of the hidden groups of riders.
+unit s_h1 a horse 30 spanish-1520-rider -330,-500,0,220,60 Horsemen under Hernando de Soto :: One of the hidden groups of riders.
 . | . | . | !-260,-120 @0.05-0.5 | -250,250 @0-0.6
-unit s_h2 a horse 32 conquistador-rider 330,-500,0,220,60 Horsemen under Hernando Pizarro :: Francisco's brother.
+unit s_h2 a horse 32 spanish-1520-rider 330,-500,0,220,60 Horsemen under Hernando Pizarro :: Francisco's brother.
 . | . | . | !260,-120 @0.05-0.5 | 250,250 @0-0.6
-unit s_f a foot 95 conquistador,arquebusier 0,-500,0,300,40 Foot soldiers :: With swords, a few crossbows and about a dozen guns.
+unit s_f a foot 95 spanish-1520:.85,spanish-1520-gun:.15 0,-500,0,300,40 Foot soldiers :: With swords, a few crossbows and about a dozen guns.
 . | . | . | !0,-140 @0.1-0.6 | !0,-60
-unit s_g a gun 4 culverin@#7a5a3a@morion -200,-470,0,200,20 Small cannon :: Fired as the signal, under Pedro de Candia.
+unit s_g a gun 4 culverin@#7a5a3a@kettle -200,-470,0,200,20 Small cannon :: Fired as the signal, under Pedro de Candia.
 . | . | . | !. | .
-unit s_p a foot 11 conquistador -420,480,180,60,30 Francisco Pizarro and his guard :: He went straight for Atahualpa.
+unit s_p a foot 11 spanish-1520-captain -420,480,180,60,30 Francisco Pizarro and his guard :: He went straight for Atahualpa.
 . | . | . | !-90,120,150 @0.1-0.6 | !-40,40
 unit i_at b foot 80 inca-noble 0,2300,180,60,40 Atahualpa's litter bearers :: High nobles who held up the litter with their hands until they were cut down.
 0,1500 | 0,20 @0-0.9 | . | !*0.55 | !*0.1

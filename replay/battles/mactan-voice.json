@@ -33,5 +33,79 @@
   "Magellan sends some men to burn the houses, and frighten the people. It makes them furious. Stones, spears, and arrows rain on the legs of the Spaniards, where they have no armour.",
   "A poisoned arrow hits Magellan in the leg. He orders a slow retreat. But most of his men run. A few stay with him, in the shallow water, for about an hour. Then he is struck down, with swords, and spears.",
   "The others reach the boats, and leave their dead behind. Five ships had left Spain. In September, fifteen twenty-two, one of them comes home, the first to sail round the world. The Philippines honour Lapulapu as a national hero."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.48
+   ],
+   [
+    22.08,
+    15.39
+   ],
+   [
+    38.26,
+    16.02
+   ],
+   [
+    55.08,
+    13.81
+   ],
+   [
+    69.69,
+    14.41
+   ],
+   [
+    84.9,
+    19.69
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وواحد وعشرين. يرفض لابولابو، وهو زعيم في ماكتان، طاعة ملك سيبو وملك إسبانيا. يأتي ماجلان مع ستين رجلًا في ثلاثة قوارب ليجبره. يتبعهم رجال سيبو، لكن ماجلان يأمرهم بالبقاء في قواربهم والمشاهدة.",
+   "مع ضوء النهار يقفز تسعة وأربعون رجلًا ويخوضون نحو الشاطئ في ماء يصل إلى أفخاذهم. ويبقى أحد عشر مع القوارب. وتُبقي الصخور والشعاب القوارب والسفن بعيدة.",
+   "ينتظر نحو ألف وخمسمئة محارب في ثلاث مجموعات ويهاجمون من الأمام ومن الجانبين. ترمي البنادق والأقواس المستعرضة نصف ساعة من مسافة بعيدة جدًا فلا تكاد تؤذي.",
+   "يرسل ماجلان بعض الرجال ليحرقوا البيوت ويخيفوا الناس، فيزيدهم ذلك غضبًا. تنهمر الحجارة والرماح والسهام على سيقان الإسبان حيث لا دروع لهم.",
+   "يصيب سهم مسموم ماجلان في ساقه. يأمر بتراجع بطيء، لكن معظم رجاله يهربون. تبقى معه قلة في الماء الضحل نحو ساعة. ثم يُقتل بالسيوف والرماح.",
+   "يصل الآخرون إلى القوارب ويتركون موتاهم خلفهم. من السفن الخمس التي غادرت إسبانيا تعود واحدة في سبتمبر ألف وخمسمئة واثنين وعشرين، وهي أول سفينة تدور حول العالم. وتكرم الفلبين لابولابو بطلًا وطنيًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.29
+   ],
+   [
+    18.89,
+    12.49
+   ],
+   [
+    32.18,
+    11.59
+   ],
+   [
+    44.57,
+    11.89
+   ],
+   [
+    57.26,
+    13.41
+   ],
+   [
+    71.46,
+    16.77
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi bir. Mactan'ın reislerinden Lapulapu ne Cebu kralına ne İspanya kralına boyun eğiyor. Macellan onu zorlamak için üç tekneyle altmış adamla geliyor. Cebulular izliyor ama Macellan onlara teknelerinde kalıp seyretmelerini söylüyor.",
+   "Gün ışıyınca kırk dokuz adam atlayıp uyluklarına kadar gelen suda kıyıya yürüyor. On bir kişi teknelerde kalıyor. Kayalar ve bir resif, tekneleri ve gemileri uzakta tutuyor.",
+   "Yaklaşık bin beş yüz savaşçı üç grup hâlinde bekliyor, önden ve iki yandan saldırıyor. Tüfekler ve arbaletler yarım saat boyunca fazla uzaktan atıyor ve az zarar veriyor.",
+   "Macellan evleri yakıp halkı korkutmak için bazı adamları yolluyor. Bu onları öfkeden çıldırtıyor. Taşlar, mızraklar ve oklar İspanyolların zırhsız bacaklarına yağıyor.",
+   "Zehirli bir ok Macellan'ı bacağından vuruyor. Yavaş bir çekilme emrediyor ama adamlarının çoğu kaçıyor. Birkaçı sığ suda bir saat kadar yanında kalıyor. Sonra kılıç ve mızraklarla öldürülüyor.",
+   "Ötekiler teknelere ulaşıyor ve ölülerini geride bırakıyor. İspanya'dan ayrılan beş gemiden biri Eylül bin beş yüz yirmi ikide eve dönüyor, dünyanın çevresini dolaşan ilk gemi oluyor. Filipinler Lapulapu'yu ulusal kahraman olarak anıyor."
+  ]
+ }
 }

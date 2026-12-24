@@ -2757,6 +2757,23 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "firepots",
+   "r": 0,
+   "f": 1035,
+   "width": 1500,
+   "depth": 20,
+   "to": [
+    120,
+    1750
+   ],
+   "count": 3,
+   "from": "06:15",
+   "until": "07:20",
+   "note": "The defenders threw fire pots and bombs filled with gunpowder."
+  }
+ ],
  "sky": [
   {
    "at": "06:00",

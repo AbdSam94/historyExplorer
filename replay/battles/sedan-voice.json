@@ -33,5 +33,79 @@
   "To open a way out, French horsemen charge down the hill, three times. Oh, the brave men, says the king of Prussia, as he watches them.",
   "The last woods fall. A final attempt to break out fails. Napoleon has a white flag raised over the town.",
   "The next morning, the whole army surrenders, a hundred and four thousand men, and the emperor with it. In Paris, a republic is declared. Four months later, a German Empire is founded, at Versailles."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.8
+   ],
+   [
+    20.4,
+    17.06
+   ],
+   [
+    38.26,
+    15.6
+   ],
+   [
+    54.66,
+    13.87
+   ],
+   [
+    69.33,
+    11.62
+   ],
+   [
+    81.75,
+    15.51
+   ]
+  ],
+  "lines": [
+   "في الأول من سبتمبر ألف وثمانمئة وسبعين يستريح جيش شالون الفرنسي وإمبراطوره نابليون الثالث في سيدان. قبل الشروق تعبر قوات بافارية نهر الموز وتقاتل على كل بيت في بازاي. ويطلق مدنيون النار أيضًا.",
+   "يُجرح المارشال ماكماهون في البداية. يتولى دوكرو القيادة ويأمر بالانسحاب. ثم يُظهر فيمبفن رسالة من باريس فيتولى القيادة ويلغي الأمر. وفي أثناء ذلك يلتف الألمان من الجانبين.",
+   "عند الظهر تُغلق الحلقة. يقف أكثر من أربعمئة مدفع ألماني على التلال ويطلق على الجيش الفرنسي المزدحم. مدافعهم الفولاذية الجديدة أبعد مدى من أي مدفع فرنسي.",
+   "لفتح مخرج يهجم الفرسان الفرنسيون نزولًا عند فلوان ثلاث مرات. ويُصاب الجنرال مارغريت في وجهه. يقول الملك فيلهلم وهو يشاهد: يا للرجال الشجعان!",
+   "تسقط آخر الغابات في نحو الثانية والنصف، وتفشل محاولة للخروج نحو الجنوب. ويأمر نابليون برفع راية بيضاء فوق البلدة.",
+   "في الصباح التالي يستسلم الجيش كله ومعه الإمبراطور: مئة وأربعة آلاف رجل. تُعلن الجمهورية في باريس. وبعد أربعة أشهر تُؤسس الإمبراطورية الألمانية في فرساي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.92
+   ],
+   [
+    16.52,
+    13.66
+   ],
+   [
+    30.98,
+    11.46
+   ],
+   [
+    43.24,
+    10.9
+   ],
+   [
+    54.94,
+    8.58
+   ],
+   [
+    64.32,
+    12.33
+   ]
+  ],
+  "lines": [
+   "Bir Eylül bin sekiz yüz yetmişte Fransız Châlons ordusu ve imparatoru Üçüncü Napolyon Sedan'da dinlenmektedir. Gün doğmadan Bavyera birlikleri Meuse'ü geçer ve Bazeilles'ın her evi için dövüşür. Siviller de ateş eder.",
+   "Mareşal MacMahon başta yaralanır. Ducrot komutayı alıp çekilme emreder. Sonra Wimpffen Paris'ten bir mektup gösterir, komutayı alır ve emri iptal eder. Bu sırada Almanlar iki yandan dolanır.",
+   "Öğlene doğru çember kapanır. Dört yüzden fazla Alman topu tepelerden sıkışık Fransız ordusuna ateş eder. Yeni çelik topların menzili her Fransız topundan uzundur.",
+   "Çıkış açmak için Fransız atlıları Floing'de üç kez yokuş aşağı hücum eder. General Margueritte yüzünden vurulur. İzleyen Kral Wilhelm Ah, şu yiğit adamlar der.",
+   "Son ormanlar iki buçuk sularında düşer, güneye çıkma denemesi başarısız olur. Napolyon kentin üstüne beyaz bayrak çektirir.",
+   "Ertesi sabah bütün ordu, imparatorla birlikte teslim olur: yüz dört bin kişi. Paris'te cumhuriyet ilan edilir. Dört ay sonra Versailles'da Alman İmparatorluğu kurulur."
+  ]
+ }
 }

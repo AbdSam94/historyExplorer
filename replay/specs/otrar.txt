@@ -28,7 +28,7 @@ unit m_c a horse 12000 mongol-lancer 163,3280,180,1000,200 Chagatai :: The secon
 163,1724,180 | 163,1390 | !163,1112,180,1000,140 *0.9379 | !204,612,180,500,140 @0.3-1 *0.929 | !41,411,180,500,90 *0.9112 | 163,834
 unit m_o a horse 12000 mongol 2367,834,260,1000,200 Ogedei :: The third son. Nine years later he became Great Khan.
 1632,389,265 | 1306,167,270 | !1061,0,270,900,140 *0.9467 | !612,0,270,450,140 @0.3-1 *0.9379 | !449,0,270,400,90 *0.9201 | 1143,56,270
-unit m_f a foot 5000 chinese-ancient -898,2613,160,600,160 Foot soldiers and engineers :: Chinese experts with ladders and machines.
+unit m_f a foot 5000 jin-foot -898,2613,160,600,160 Foot soldiers and engineers :: Chinese experts with ladders and machines.
 -775,1446,150 | -775,1112 | !-775,723,140,600,90 *0.8669 | !-326,500,140,400,120 @0.4-1 *0.8491 | !-367,222,110,350,90 *0.8047 | .
 unit m_t a gun 20 traction-trebuchet -408,2836,180,400,40 Stone throwers :: The number is a guess.
 -326,1279,180 | . | !. | !. | !-163,834 @0-0.4 | .

@@ -11,27 +11,101 @@
   ],
   [
    34.87,
-   11.9
+   12.5
   ],
   [
-   47.57,
+   48.17,
    12.48
   ],
   [
-   60.85,
+   61.45,
    12.29
   ],
   [
-   73.94,
+   74.54,
    11.46
   ]
  ],
  "lines": [
   "Seven seventeen. Maslama, the brother of the caliph, brings a huge army across the Hellespont, and builds a wall right across the land side of Constantinople. The city is closed in. Inside is Leo, who has been emperor for only a few months.",
   "In September, the fleet arrives, and sails for the Bosphorus. Then the wind drops. Out come Leo's ships, with Greek fire, a burning liquid that is blown from pipes. That night, a great chain is drawn across the harbour, and the fleet cannot come in.",
-  "Winter comes, and it is a terrible one. Snow lies on the ground for weeks. The army outside runs out of food. The men eat their horses, and their camels. Then comes sickness.",
+  "Winter comes, and it is a terrible one. Snow lies on the ground for more than three months. The army outside runs out of food. The men eat their horses, and their camels. Then comes sickness.",
   "In spring, new fleets arrive, from Egypt and from Africa. But many of their sailors are Christians. By night, they row over to the city, and tell Leo where the ships are hidden. He burns them.",
   "And then a new enemy appears. Tervel, khan of the Bulgars, is Leo's ally, and he falls on the camp from the north-west. The army that besieges the city is now besieged itself.",
   "August, seven eighteen. After a year, the caliph calls his army home. Storms wreck most of the ships on the way. Constantinople will stay Christian for seven more centuries."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.2
+   ],
+   [
+    16.8,
+    14.61
+   ],
+   [
+    32.21,
+    10.99
+   ],
+   [
+    44.0,
+    13.01
+   ],
+   [
+    57.81,
+    10.54
+   ],
+   [
+    69.15,
+    10.73
+   ]
+  ],
+  "lines": [
+   "عام سبعمئة وسبعة عشر. يعبر مسلمة، أخو الخليفة، الدردنيل بجيش ضخم ويبني سورًا عبر الجانب البري كله. وفي الداخل ليو، وهو إمبراطور منذ أشهر قليلة فقط.",
+   "يصل الأسطول ويبحر نحو البوسفور. تهدأ الريح فتخرج سفن ليو بالنار الإغريقية، وهي سائل مشتعل يُنفث من أنابيب. وفي تلك الليلة تغلق سلسلة الميناء.",
+   "يبقى الثلج على الأرض أكثر من ثلاثة أشهر. ينفد طعام الجيش في الخارج فيأكل خيوله وجماله. ثم يأتي المرض.",
+   "تأتي أساطيل جديدة من مصر وأفريقية. كثير من بحارتها مسيحيون، فيجدفون ليلًا إلى المدينة ويخبرون ليو أين خُبئت السفن. فيحرقها.",
+   "ينقض حليف ليو، تيرفيل خان البلغار، على المعسكر من الشمال الغربي. الجيش الذي يحاصر المدينة صار هو المحاصَر.",
+   "بعد عام يستدعي الخليفة الجيش. وتحطم العواصف معظم السفن في الطريق. وتبقى القسطنطينية مسيحية سبعة قرون أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.2
+   ],
+   [
+    14.8,
+    12.22
+   ],
+   [
+    27.81,
+    8.96
+   ],
+   [
+    37.58,
+    11.33
+   ],
+   [
+    49.71,
+    7.74
+   ],
+   [
+    58.25,
+    9.91
+   ]
+  ],
+  "lines": [
+   "Yıl yedi yüz on yedi. Halifenin kardeşi Mesleme dev bir orduyu Çanakkale Boğazı'ndan geçirir ve kara tarafı boyunca duvar yapar. İçeride yalnızca birkaç aydır imparator olan Leon vardır.",
+   "Donanma gelir ve Boğaziçi'ne yelken açar. Rüzgâr kesilir, Leon'un gemileri borulardan püskürtülen yanıcı sıvıyla, Rum ateşiyle çıkar. O gece limanı bir zincir kapatır.",
+   "Kar üç aydan uzun süre yerde kalır. Dışarıdaki ordunun yiyeceği tükenir, atlarını ve develerini yer. Ardından hastalık gelir.",
+   "Mısır ve Afrika'dan yeni donanmalar gelir. Denizcilerin çoğu Hristiyandır. Geceleyin kente kürek çekip Leon'a gemilerin nerede saklandığını söylerler. O da yakar.",
+   "Leon'un müttefiki Bulgar hanı Tervel kuzeybatıdan kampa çullanır. Kenti kuşatan ordu artık kendisi kuşatılmıştır.",
+   "Bir yıl sonra halife orduyu geri çağırır. Fırtınalar yolda gemilerin çoğunu parçalar. Konstantinopolis yedi yüzyıl daha Hristiyan kalır."
+  ]
+ }
 }

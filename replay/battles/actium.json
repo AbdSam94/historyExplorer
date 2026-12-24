@@ -320,7 +320,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "trireme",
+     "liburnian",
      1.0
     ]
    ],
@@ -565,7 +565,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "trireme",
+     "liburnian",
      1.0
     ]
    ],
@@ -810,7 +810,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "trireme",
+     "liburnian",
      1.0
     ]
    ],
@@ -1055,7 +1055,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "quinquereme",
+     "heavy-galley",
      1.0
     ]
    ],
@@ -1324,7 +1324,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "quinquereme",
+     "heavy-galley",
      1.0
     ]
    ],
@@ -1593,7 +1593,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "quinquereme",
+     "heavy-galley",
      1.0
     ]
    ],
@@ -1862,7 +1862,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "round-ship",
+     "quinquereme",
      1.0
     ]
    ],
@@ -2080,6 +2080,32 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "fire",
+   "r": -1000,
+   "f": 620,
+   "width": 160,
+   "depth": 60,
+   "from": "16:00",
+   "until": "18:00",
+   "note": "Antony's big ships, set alight by burning missiles.",
+   "unit": "a_r",
+   "count": 3
+  },
+  {
+   "kind": "fire",
+   "r": 780,
+   "f": 640,
+   "width": 160,
+   "depth": 60,
+   "from": "16:15",
+   "until": "18:15",
+   "note": "Antony's big ships, set alight by burning missiles.",
+   "unit": "a_l",
+   "count": 3
+  }
+ ],
  "sky": [
   {
    "at": "06:00",
@@ -2087,6 +2113,13 @@
    "ground": "dry",
    "sure": "assumed",
    "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+  },
+  {
+   "at": "14:00",
+   "weather": "clear",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "The north wind that rose in the afternoon is recorded. It carried Cleopatra and Antony south."
   }
  ],
  "month": 9

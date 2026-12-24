@@ -33,5 +33,79 @@
   "In the centre, Royalist horsemen cut into the allied infantry, and whole regiments run. Some of the Scots hold, with their pikes in the ground.",
   "But Cromwell has kept his men together. He rides behind the Royalist army, and beats the other wing too, on the far side of the field.",
   "One regiment, the whitecoats, refuses to give up. Under the moon, it dies, almost to the last man. The king has lost the north of England."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.08
+   ],
+   [
+    22.68,
+    13.88
+   ],
+   [
+    37.35,
+    12.8
+   ],
+   [
+    50.95,
+    11.22
+   ],
+   [
+    62.97,
+    9.59
+   ],
+   [
+    73.36,
+    11.55
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وأربعة وأربعين. حرر الأمير روبرت يورك دون قتال ويريد الآن معركة. تواجهه ثلاثة جيوش: اثنان للبرلمان وواحد اسكتلندي. تطلق المدافع ساعات. وفي المساء يقرر روبرت أن شيئًا لن يحدث ويبدأ رجاله بالطهو.",
+   "في السابعة والنصف يركض صف الحلفاء كله نازلًا السفح تحت المطر والرعد. وعلى اليسار يكسر فرسان أوليفر كرومويل الصف الأول من فرسان الملكيين.",
+   "يهاجم روبرت كرومويل بنفسه، لكن فرسان ليزلي الاسكتلنديين يضربونه من الجانب. وعلى الجناح الآخر يشتت ملكيو غورينغ فرسان فيرفاكس.",
+   "يشق فرسان ملكيون طريقهم في مشاة الحلفاء. تفر أفواج كاملة. ويصمد بعض الاسكتلنديين ورماحهم مغروسة في الأرض.",
+   "يحافظ كرومويل على تماسك رجاله ويمر خلف الجيش الملكي ويهزم غورينغ على الجانب الآخر من الساحة.",
+   "يرفض أصحاب المعاطف البيضاء لنيوكاسل الاستسلام ويموتون حتى آخر رجل تقريبًا تحت القمر. وخسر الملك شمال إنجلترا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.4
+   ],
+   [
+    22.0,
+    11.37
+   ],
+   [
+    34.16,
+    10.36
+   ],
+   [
+    45.32,
+    7.91
+   ],
+   [
+    54.03,
+    7.25
+   ],
+   [
+    62.08,
+    9.04
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz kırk dört. Prens Rupert York'u dövüşsüz kurtarmıştır ve şimdi savaş ister. Karşısında üç ordu vardır: ikisi Parlamento'nun, biri İskoçların. Toplar saatlerce atar. Akşam Rupert artık bir şey olmayacağına karar verir ve askerleri yemek pişirmeye başlar.",
+   "Saat yedi buçukta bütün müttefik hattı yağmur ve gök gürültüsü içinde yamaçtan aşağı koşar. Solda Oliver Cromwell'in atlıları Kralcı süvarinin ilk hattını bozar.",
+   "Rupert Cromwell'e bizzat hücum eder, ama Leslie'nin İskoç atlıları ona yandan vurur. Öteki kanatta Goring'in Kralcıları Fairfax'in süvarisini dağıtır.",
+   "Kralcı atlılar müttefik piyadesine dalar. Bütün alaylar kaçar. Kimi İskoçlar kargılarını yere dayayıp tutunur.",
+   "Cromwell askerlerini bir arada tutar, Kralcı ordunun arkasından geçer ve alanın öteki yanında Goring'i yener.",
+   "Newcastle'ın beyaz ceketlileri teslim olmayı reddeder ve ay ışığında neredeyse son adama dek ölür. Kral kuzey İngiltere'yi yitirmiştir."
+  ]
+ }
 }

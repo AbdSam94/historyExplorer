@@ -60,6 +60,8 @@ const hats = {                          // later headgear; q is the middle of th
   phrygian(k, o, q) { const c = o.metal || bronze; k.dome(V(0, 0.885, 0), [0.18, 0.24, 0.2], c).ball(V(0, 1.02, -0.035), [0.06, 0.1, 0.1], c); if (o.plume) k.ball(V(0, 1.05, 0.05), [0.03, 0.09, 0.2], o.plume, -0.5); },
   kettle(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.905, 0), [0.17, 0.2, 0.18], c).limb(V(0, 0.9, 0), V(0, 0.92, 0), 0.135, 0.09, c); },
   great(k, o, q) { const c = o.metal || steel; k.ball(V(0, 0.9, 0), [0.19, 0.24, 0.21], c).limb(V(0, 0.78, 0), V(0, 0.86, 0), 0.115, 0.09, c).box(V(0, 0.9, -0.1), [0.12, 0.014, 0.02], '#1d2226'); if (o.plume) k.ball(V(0, 1.06, 0.04), [0.04, 0.1, 0.14], o.plume, -0.4); },
+  quilted(k, o, q) { const c = o.cap || '#efe8d6', d = o.plume || '#a8322c'; k.dome(V(0, 0.895, 0), [0.2, 0.22, 0.215], c).limb(V(0, 0.885, 0), V(0, 0.93, 0), 0.108, 0.104, d, 1.05); if (k.hi) k.box(V(0, 0.955, 0), [0.015, 0.1, 0.2], d).box(V(0, 0.955, 0), [0.19, 0.1, 0.015], d).box(V(0, 0.82, 0.095), [0.15, 0.12, 0.03], c, -0.15); },
+  burgonet(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.9, 0), [0.18, 0.22, 0.2], c).box(V(0, 1.0, 0.01), [0.014, 0.05, 0.18], c).box(V(0, 0.925, -0.115), [0.13, 0.014, 0.06], c, 0.25).box(V(0, 0.83, 0.095), [0.13, 0.05, 0.05], c, 0.5); for (const x of [-1, 1]) k.box(V(x * 0.082, 0.845, -0.02), [0.018, 0.1, 0.08], c); },
   morion(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.9, 0), [0.17, 0.22, 0.2], c).box(V(0, 1.0, 0), [0.014, 0.08, 0.17], c).ball(V(0, 0.915, 0), [0.23, 0.03, 0.32], c); },
   turban(k, o, q) { const c = o.cap || '#efe8d6'; k.ball(V(0, 0.95, 0.01), [0.22, 0.12, 0.23], c).ball(V(0, 0.99, 0.01), [0.15, 0.13, 0.16], o.plume || c); },
   spiked(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.89, 0), [0.18, 0.25, 0.2], c).limb(V(0, 1.0, 0), V(0, 1.12, 0), 0.02, 0.003, c, 1, 4).limb(V(0, 0.8, 0.02), V(0, 0.9, 0.012), 0.1, 0.09, mail); if (o.cap) k.limb(V(0, 0.9, 0), V(0, 0.94, 0), 0.104, 0.1, o.cap, 1.1); },
@@ -147,6 +149,7 @@ function arms(k, o, s, y) {
   if (w === 'curved') k.box(V(h.x, h.y + 0.17, h.z - 0.03), [0.016, 0.3, 0.04], '#c3c8cc', 0.1).box(V(h.x, h.y + 0.39, h.z - 0.025), [0.016, 0.2, 0.036], '#c3c8cc', -0.28).box(V(h.x, h.y + 0.02, h.z), [0.03, 0.025, 0.09], '#c9a24a');
   if (w === 'musket' || w === 'rifle' || w === 'smg') { const L = w === 'musket' ? 0.62 : w === 'rifle' ? 0.45 : 0.22, at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16);
     k.limb(at(-0.26), at(-0.02), 0.03, 0.017, wood, 1, 4).limb(at(-0.02), at(L * 0.8), 0.017, 0.013, wood, 1, 4).limb(at(0), at(L), 0.009, 0.008, '#4a4f54', 1, 4); if (w !== 'smg' && o.bayonet !== false) k.limb(at(L), at(L + 0.2), 0.008, 0.002, '#c3c8cc', 1, 4); else if (w === 'smg') k.box(V(h.x - 0.01, h.y + 0.08, h.z - 0.08), [0.018, 0.04, 0.12], '#2d3033'); }
+  if (w === 'handgun') { const at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16); k.limb(at(-0.42), at(0.3), 0.017, 0.017, wood, 1, 4).limb(at(0.26), at(0.52), 0.032, 0.027, o.barrel || '#4a4f54', 1, 6).limb(at(0.5), at(0.54), 0.034, 0.034, o.barrel || '#4a4f54', 1, 6); } // a short metal tube on a pole
   if (w === 'crossbow') k.limb(V(h.x, h.y - 0.1, h.z + 0.02), V(h.x, h.y + 0.32, h.z - 0.06), 0.02, 0.016, wood, 1, 4).limb(V(h.x - 0.17, h.y + 0.22, h.z), V(h.x, h.y + 0.3, h.z - 0.06), 0.009, 0.013, '#4a4f54', 1, 4).limb(V(h.x, h.y + 0.3, h.z - 0.06), V(h.x + 0.17, h.y + 0.22, h.z), 0.013, 0.009, '#4a4f54', 1, 4);
   if (w === 'panzerfaust') k.limb(V(h.x, h.y - 0.24, h.z + 0.06), V(h.x, h.y + 0.34, h.z - 0.08), 0.02, 0.02, '#6b6a4a', 1, 6).limb(V(h.x, h.y + 0.34, h.z - 0.08), V(h.x, h.y + 0.46, h.z - 0.11), 0.055, 0.05, '#6b6a4a', 1, 7).limb(V(h.x, h.y + 0.46, h.z - 0.11), V(h.x, h.y + 0.54, h.z - 0.13), 0.05, 0.012, '#6b6a4a', 1, 7);
   if (w === 'axe') k.limb(V(h.x, h.y - 0.3, h.z + 0.04), V(h.x, h.y + 0.42, h.z - 0.06), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.37, h.z - 0.13), [0.016, 0.17, 0.12], '#b9bfc4', 0.12);
@@ -227,6 +230,12 @@ function elephant(k, o) {
   k.at(J.horse); if (o.cloth) k.box(V(0, 1.44, 0.08), [0.5, 0.04, 0.55], o.cloth).box(V(-0.36, 1.18, 0.08), [0.05, 0.42, 0.55], o.cloth, 0, 0, -0.35).box(V(0.36, 1.18, 0.08), [0.05, 0.42, 0.55], o.cloth, 0, 0, 0.35);
   k.limb(V(0, 1.42, -0.5), V(0, 1.68, -0.5), 0.1, 0.13, o.tunic || '#e2d5b5', 0.7).ball(V(0, 1.79, -0.5), [0.13, 0.16, 0.15], '#8a5d3f').dome(V(0, 1.8, -0.49), [0.16, 0.17, 0.17], '#1d1510');
   for (const x of [-1, 1]) k.limb(V(x * 0.13, 1.66, -0.5), V(x * 0.14, 1.46, -0.68), 0.04, 0.028, '#8a5d3f').limb(V(x * 0.1, 1.44, -0.5), V(x * 0.25, 1.2, -0.66), 0.06, 0.04, '#8a5d3f');
+  if (o.plates) { // metal plates on head, trunk and flanks, and two shooters behind the driver
+    const s = o.plates; k.at(J.neck, 1.15, -0.6).box(V(0, 1.38, -1.0), [0.34, 0.36, 0.05], s, 0.5).box(V(0, 1.02, -1.14), [0.2, 0.26, 0.04], s, 0.3).box(V(0, 0.8, -1.2), [0.15, 0.16, 0.04], s, 0.2); if (k.hi) k.ball(V(0, 1.4, -1.03), [0.09, 0.09, 0.04], '#c9a24a');
+    k.at(J.horse); for (const x of [-1, 1]) for (const [i, z] of (k.hi ? [-0.32, -0.04, 0.24, 0.52] : [-0.18, 0.38]).entries()) for (const y of k.hi ? [1.28, 1.03, 0.8] : [1.05]) k.box(V(x * (0.4 + (1.28 - y) * 0.06), y, z), [0.03, k.hi ? 0.22 : 0.7, k.hi ? 0.26 : 0.52], (i + Math.round(y * 4)) % 2 ? s : '#8b9196', 0, 0, x * 0.1);
+    k.box(V(0, 1.5, 0.2), [0.62, 0.05, 0.72], '#6b4a2f'); for (const x of [-1, 1]) k.box(V(x * 0.31, 1.58, 0.2), [0.03, 0.14, 0.72], '#8a5a34');
+    for (const [z, face] of [[0.02, -1], [0.4, 1]]) { k.limb(V(0, 1.5, z), V(0, 1.82, z), 0.11, 0.13, z < 0.2 ? '#7a8a5a' : '#a8623c', 0.7).ball(V(0, 1.93, z), [0.13, 0.16, 0.15], '#8a5d3f').ball(V(0, 2.0, z), [0.2, 0.11, 0.2], '#efe8d6'); for (const x of [-1, 1]) k.limb(V(x * 0.13, 1.78, z), V(x * 0.05 + 0.05, 1.76, z + face * 0.22), 0.036, 0.028, '#8a5d3f'); k.limb(V(0.08, 1.74, z - face * 0.05), V(0.06, 1.84, z + face * 0.62), 0.02, 0.011, '#3a2f28', 1, 4); }
+  }
 }
 
 // ---- who wore what. Shield and cloak colours mark the sides; they are a drawing choice.
@@ -252,12 +261,12 @@ const looks = {
   ligurian: k => man(k, { tunic: '#8c7a58', hem: Bd, head: 'bare', hair: '#5a3b22', long: true, beard: true, weapon: 'spear', shield: oval(Bl, wood) }),
   carthaginian: k => man(k, { tunic: '#e8dfc9', hem: '#6d2a78', chest: '#ddd3ba', greaves: true, head: 'helmet', plume: Bl, skin: '#b07f58', beard: true, hair: '#1f1611', weapon: 'spear', shield: round(Bl, 0.46, bone) }),
   triarius: k => man(k, { tunic: '#9c3b2e', mail: true, chest: mail, greaves: true, head: 'helmet', plume: '#2a1b2f', weapon: 'spear', shield: oval(R, bone, '#d9b14a') }),
-  elephant: k => elephant(k, { cloth: Bl }),
+  elephant: k => elephant(k, { cloth: Bl }), elephantPlates: k => elephant(k, { cloth: '#7a2f28', plates: '#aab0b4' }),
   cattle: k => cow(k, { coat: '#75492c' }), cattleBlack: k => cow(k, { coat: '#2b2522' }), cattleWhite: k => cow(k, { coat: '#ddd3c0', patch: '#6b4a33' }),
   numidian: k => rider(k, { tunic: '#a9c0cf', head: 'bare', hair: '#19110c', beard: true, skin: '#7d5236', weapon: 'javelin', shield: round('#3a78ad', 0.34, '#d8c08c'), bareback: true, pony: true, coat: '#a57f55', mane: '#3b2818' })
 };
 // how the weapon arm fights: 1 thrust, 2 slash, 3 throw, 4 sling
-const style = { legionary: 1, legionaryMail: 1, veles: 3, velesPlain: 3, eques: 1, allyRider: 1, gaul: 2, gaulPlaid: 2, spaniard: 1, libyan: 1, slinger: 4, spearman: 3, celtRider: 1, spanishRider: 1, numidian: 3, ligurian: 1, carthaginian: 1, triarius: 1, elephant: 1 };
+const style = { legionary: 1, legionaryMail: 1, veles: 3, velesPlain: 3, eques: 1, allyRider: 1, gaul: 2, gaulPlaid: 2, spaniard: 1, libyan: 1, slinger: 4, spearman: 3, celtRider: 1, spanishRider: 1, numidian: 3, ligurian: 1, carthaginian: 1, triarius: 1, elephant: 1, elephantPlates: 1 };
 
 // ---- the joints. move = (stride phase, how hard it walks 0..1.6, how hard it fights 0..1 or -1 when fallen, a random number)
 const glsl = `
@@ -309,7 +318,7 @@ void act(inout vec3 p, inout vec3 n){
   if (uHorse > .5) { if (t < 11. || t == 15. || t == 16.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
   else { turnX(p, n, -(.13 * g + .14 * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
 }`;
-const clock = { value: 0 }, rig = { elephant: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = {}, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
+const clock = { value: 0 }, rig = { elephant: 1, elephantPlates: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = { elephantPlates: 1 }, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
 for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
 function animate(material, horse, st) {
   material.onBeforeCompile = s => {
@@ -343,7 +352,7 @@ window.Figures = {
     for (const name of Object.keys(outfits)) {
       const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
-      const fires = /musket|rifle|smg|panzerfaust/.test(o.weapon); smoke[name] = fires ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
+      const fires = /musket|handgun|rifle|smg|panzerfaust/.test(o.weapon); smoke[name] = fires ? (/musket|handgun/.test(o.weapon) ? 1 : 0.4) : 0;
       throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
       style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }

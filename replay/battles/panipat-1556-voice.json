@@ -33,5 +33,79 @@
   "Mughal horsemen ride round, and strike the Afghan centre from behind. Two of Hemu's best officers fall. Still, he seems close to winning.",
   "Hemu rides high on his elephant, where every man can see him. An arrow hits him in the eye, and he collapses.",
   "Without a leader, the army runs. Hemu is captured, and beheaded. The Mughals hold northern India again. And the boy Akbar will become the greatest of their emperors."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.71
+   ],
+   [
+    22.31,
+    10.53
+   ],
+   [
+    33.64,
+    10.65
+   ],
+   [
+    45.09,
+    12.21
+   ],
+   [
+    58.11,
+    7.61
+   ],
+   [
+    66.52,
+    7.92
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وستة وخمسين. أكبر في الثالثة عشرة. يبقيه وصيه بيرم خان على بعد نحو ثلاثة عشر كيلومترًا خلف الجيش. يأتي هيمو، الذي أخذ دلهي وأغرا، بثلاثين ألف فارس ومئات الأفيال. وكان قد خسر مدافعه في غارة للمغول.",
+   "يرسل هيمو أفياله ضد جناحي المغول. يتراجع الجناحان لكن كثيرًا من الفرسان ينتشرون على الجانبين ويرمون السهام.",
+   "يقف قلب المغول خلف وادٍ عميق لا تستطيع الأفيال ولا الخيول عبوره. وتأتي السهام والطلقات من الجانب البعيد.",
+   "يقود علي قلي خان الفرسان ويضرب القلب الأفغاني من الخلف. يسقط اثنان من أفضل ضباط هيمو. ومع ذلك يبدو قريبًا من النصر.",
+   "يركب هيمو عاليًا على فيله هواي حيث يراه كل رجل. يصيبه سهم في عينه فينهار.",
+   "بلا قائد يفر الجيش. يؤسر هيمو ويُقطع رأسه. ويمسك المغول بشمال الهند من جديد."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.53
+   ],
+   [
+    19.13,
+    7.15
+   ],
+   [
+    27.08,
+    7.97
+   ],
+   [
+    35.84,
+    9.06
+   ],
+   [
+    45.7,
+    6.65
+   ],
+   [
+    53.15,
+    6.62
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz elli altı. Ekber on üç yaşındadır. Vasisi Bayram Han onu ordunun yaklaşık on üç kilometre gerisinde tutar. Delhi ve Agra'yı almış olan Hemu otuz bin atlı ve yüzlerce fille gelir. Toplarını bir Babürlü baskınında önceden yitirmiştir.",
+   "Hemu fillerini iki Babürlü kanadına sürer. Kanatlar çekilir ama birçok atlı yanlara açılıp ok atar.",
+   "Babürlü merkezi fillerin ve atların geçemediği derin bir yarın ardındadır. Karşı yandan oklar ve tüfek atışları gelir.",
+   "Ali Kuli Han atlıları dolandırıp Afgan merkezine arkadan vurur. Hemu'nun en iyi iki subayı düşer. Yine de kazanmaya yakın görünür.",
+   "Hemu, fili Hawai'nin üstünde, herkesin görebileceği yüksekliktedir. Gözüne bir ok saplanır ve yığılır.",
+   "Başsız kalan ordu kaçar. Hemu yakalanıp başı kesilir. Kuzey Hindistan yeniden Babürlülerin olur."
+  ]
+ }
 }

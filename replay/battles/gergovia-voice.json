@@ -33,5 +33,79 @@
   "They run on, all the way to the wall of the town. They have no ladders. A centurion named Fabius is lifted up on the shoulders of his men. He gets onto the wall, and is thrown down, dead. And now the Gauls come running back, on foot and on horses.",
   "Then more warriors appear on the right. They are Gauls who fight for Caesar, coming to help. But the tired soldiers take them for the enemy, and they panic. They are driven down the hill.",
   "At the bottom, the Tenth Legion stands firm, and stops the pursuit. Caesar admits to seven hundred and forty-six dead. The true number may be higher. He gives up the siege, and most of the tribes of Gaul now join Vercingetorix."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.87
+   ],
+   [
+    18.47,
+    14.75
+   ],
+   [
+    34.02,
+    14.74
+   ],
+   [
+    49.56,
+    12.76
+   ],
+   [
+    63.12,
+    11.46
+   ],
+   [
+    75.38,
+    16.11
+   ]
+  ],
+  "lines": [
+   "عام اثنين وخمسين قبل الميلاد. يتبع قيصر فرسن جتريكس إلى مدينته. يعسكر الغال على كل السفح الأعلى خلف سور حجري. يبدو الاقتحام ميؤوسًا منه، فيأخذ قيصر تلًا صغيرًا ليقطع الماء.",
+   "يرسل قيصر سائقي البغال بخوذ على رؤوسهم حول الجهة الغربية ليبدوا كالفرسان. يسرع الغال لتحصين ذلك الطرف، فيبقى السفح المواجه للمعسكر الصغير شبه خالٍ.",
+   "تصعد ثلاثة فيالق السفح وتقفز فوق السور وتأخذ ثلاثة معسكرات. يأمر قيصر بنفخ الأبواق لاستدعائهم، لكن معظمهم لا يسمع أو لا يريد أن يسمع.",
+   "يصل الجنود إلى سور البلدة بلا سلالم. يُرفع قائد مئة اسمه فابيوس فوقه ثم يُلقى قتيلًا. ثم يعود الغال راكضين مشاة وفرسانًا.",
+   "يصعد الإيدوي حلفاء قيصر من اليمين للمساعدة. يظنهم الجنود المتعبون أعداء فيصابون بالذعر، ويُدفعون إلى أسفل التل.",
+   "يوقف الفيلق العاشر المطاردة في السهل. يعترف قيصر بسبعمئة وستة وأربعين قتيلًا في أسوأ أيامه في بلاد الغال. يرفع الحصار وتنضم معظم القبائل الآن إلى فرسن جتريكس."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.18
+   ],
+   [
+    16.78,
+    11.87
+   ],
+   [
+    29.45,
+    9.4
+   ],
+   [
+    39.65,
+    11.41
+   ],
+   [
+    51.86,
+    9.55
+   ],
+   [
+    62.21,
+    13.6
+   ]
+  ],
+  "lines": [
+   "Milattan önce elli iki. Caesar, Vercingetorix'i kendi kentine kadar izler. Galyalılar taş bir duvarın ardında bütün üst yamaca yayılmıştır. Saldırı umutsuz görünür; Caesar suyu kesmek için küçük bir tepeyi alır.",
+   "Caesar katırcılara miğfer giydirip süvari gibi görünsünler diye batı yanından dolandırır. Galyalılar o ucu tahkim etmeye koşar; küçük kampa bakan yamaç neredeyse boş kalır.",
+   "Üç lejyon yamacı tırmanır, duvarı aşar ve üç kampı alır. Caesar geri dönsünler diye boru çaldırır. Çoğu duymaz ya da duymak istemez.",
+   "Askerler merdivensiz kent duvarına ulaşır. Fabius adlı bir yüzbaşı duvara çıkarılır ve ölüsü aşağı atılır. Sonra Galyalılar yaya ve atlı koşarak geri gelir.",
+   "Caesar'ın müttefiki Aedui yardım için sağdan tırmanır. Yorgun lejyonerler onları düşman sanıp paniğe kapılır. Tepeden aşağı sürülürler.",
+   "Onuncu Lejyon kovalamayı ovada durdurur. Caesar yedi yüz kırk altı ölü verdiğini kabul eder; Galya'daki en kötü günüdür. Kuşatmayı bırakır ve kabilelerin çoğu artık Vercingetorix'e katılır."
+  ]
+ }
 }

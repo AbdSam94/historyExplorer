@@ -38,5 +38,89 @@
   "And the hidden men stand up. They run at the horsemen, and thrust their javelins like spears. The riders jam together. They panic, and flee to the hills. The archers behind them are left alone, and are cut down.",
   "The hidden line keeps going, round Pompey's open flank, while Caesar sends in fresh men from the front. Pompey sees it, and rides back to his tent.",
   "Caesar's men storm the camp. Inside, they find tables laid with silver, for a feast of victory that nobody will eat. Pompey escapes, across the sea to Egypt. As he steps ashore, he is murdered. Caesar has beaten his last great rival. In four years, he too will be dead."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.73
+   ],
+   [
+    19.33,
+    12.79
+   ],
+   [
+    32.92,
+    13.04
+   ],
+   [
+    46.75,
+    11.74
+   ],
+   [
+    59.29,
+    13.27
+   ],
+   [
+    73.36,
+    12.31
+   ],
+   [
+    86.47,
+    11.56
+   ]
+  ],
+  "lines": [
+   "عام ثمانية وأربعين قبل الميلاد. لدى بومبيوس ضعف عدد المشاة وسبعة أضعاف عدد الفرسان. يفضّل الانتظار، لكن الشيوخ في معسكره يريدون معركة. ويسعد قيصر الذي ينقصه الطعام بأن يعطيهم إياها.",
+   "يحشد بومبيوس فرسانه على يساره ليلتفوا حول جناح قيصر. يلاحظ قيصر ذلك فيأخذ كتائب من خطه الثالث ويخفيها خلف فرسانه القلائل.",
+   "يركض رجال قيصر إلى الأمام فيرون أن خط بومبيوس لا يتحرك. دون أمر من أحد يتوقفون ويلتقطون أنفاسهم ثم يهجمون من جديد.",
+   "يدفع نحو ستة آلاف فارس بقيادة لابينوس، الذي كان يومًا أفضل ضباط قيصر، فرسان قيصر إلى الخلف ويستديرون نحو جناحه.",
+   "تنهض الكتائب المخفية وتهاجم الفرسان برماحها. يتزاحم الفرسان ويصابون بالذعر ويفرون إلى التلال. ويُقتل الرماة الذين كانوا خلفهم.",
+   "يواصل الخط الرابع التفافه حول جناح بومبيوس المكشوف بينما يدفع قيصر خطه الثالث المرتاح. يعود بومبيوس على حصانه إلى خيمته.",
+   "يقتحم رجال قيصر المعسكر فيجدون موائد معدّة لوليمة نصر. يفر بومبيوس إلى مصر ويُقتل وهو ينزل إلى الشاطئ."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.29
+   ],
+   [
+    14.89,
+    11.35
+   ],
+   [
+    27.05,
+    9.73
+   ],
+   [
+    37.58,
+    8.15
+   ],
+   [
+    46.53,
+    10.45
+   ],
+   [
+    57.77,
+    8.35
+   ],
+   [
+    66.93,
+    9.39
+   ]
+  ],
+  "lines": [
+   "Milattan önce kırk sekiz. Pompeius'un yayası iki kat, atlısı yedi kat fazladır. Beklemeyi yeğler ama kampındaki senatörler savaş ister. Yiyeceği kıt olan Caesar buna seve seve razıdır.",
+   "Pompeius, Caesar'ın yanından dolanmak için atlılarını soluna yığar. Caesar bunu görür. Üçüncü hattından kohortlar alıp kendi az sayıdaki atlısının ardına gizler.",
+   "Caesar'ın askerleri ileri koşar ve Pompeius'un hattının kıpırdamadığını görür. Emir verilmeden durur, soluklanır, sonra yeniden hücum ederler.",
+   "Bir zamanlar Caesar'ın en iyi subayı olan Labienus'un yaklaşık altı bin atlısı Caesar'ın süvarisini geri iter ve yanına döner.",
+   "Gizli kohortlar kalkıp mızraklarıyla atlılara saldırır. Biniciler birbirine girer, paniğe kapılıp tepelere kaçar. Arkalarındaki okçular biçilir.",
+   "Dördüncü hat Pompeius'un açık yanını dolanmayı sürdürür, Caesar dinç üçüncü hattını sürer. Pompeius atıyla çadırına döner.",
+   "Caesar'ın askerleri kampı basar ve zafer şöleni için kurulmuş sofralar bulur. Pompeius Mısır'a kaçar ve karaya adım atarken öldürülür."
+  ]
+ }
 }

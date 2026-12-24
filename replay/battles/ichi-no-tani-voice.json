@@ -33,5 +33,79 @@
   "But Yoshitsune has gone round, through the hills, with a small group of horsemen. They ride down a slope that nobody guards, into the middle of the camp.",
   "Fire and shouting spread. The Taira run for the boats. Too many climb in, and some of the boats sink.",
   "A famous tale tells how an old warrior had to kill Atsumori, a boy of about sixteen, who carried a flute. Some three thousand Taira escape over the sea. They will fight once more, on the water."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.54
+   ],
+   [
+    20.14,
+    11.82
+   ],
+   [
+    32.76,
+    7.52
+   ],
+   [
+    41.07,
+    13.34
+   ],
+   [
+    55.21,
+    8.65
+   ],
+   [
+    64.66,
+    16.35
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئة وأربعة وثمانين. حكمت عشيرة تايرا اليابان يومًا. طُردت من كيوتو فأغلقت هذا الشاطئ بأسوار من طرفيه. وينتظر الإمبراطور الطفل على سفينة. يريد الميناموتو استعادته مع الكنوز المقدسة.",
+   "يهاجم نوريوري بقوة الميناموتو الرئيسية عند غابة إيكوتا. يخرج المحاربون وينادون بأسمائهم باحثين عن ند يقاتلونه.",
+   "في الطرف الآخر تهاجم مجموعة أخرى على طول الشاطئ. ويصمد التايرا عند البوابتين.",
+   "التف يوشيتسونه، الأخ غير الشقيق لزعيم الميناموتو، عبر التلال مع مجموعة صغيرة من الفرسان. ينزلون منحدرًا لا يحرسه أحد إلى وسط المعسكر.",
+   "تنتشر النار والصياح. يركض التايرا إلى القوارب، ويغرق بعضها لكثرة من صعدوا إليها.",
+   "يُقتل تايرا نو تادانوري ويؤسر شيغيهيرا. وتروي حكاية مشهورة كيف اضطر محارب مسن إلى قتل أتسوموري، وهو فتى في نحو السادسة عشرة. وينجو نحو ثلاثة آلاف إلى جزيرة شيكوكو."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.83
+   ],
+   [
+    17.43,
+    9.73
+   ],
+   [
+    27.96,
+    5.46
+   ],
+   [
+    34.22,
+    10.43
+   ],
+   [
+    45.45,
+    6.28
+   ],
+   [
+    52.52,
+    13.76
+   ]
+  ],
+  "lines": [
+   "Yıl bin yüz seksen dört. Taira klanı bir zamanlar Japonya'yı yönetiyordu. Kyoto'dan sürülünce bu kıyıyı iki ucundan duvarla kapatmıştır. Çocuk imparator bir gemide bekler. Minamotolar onu ve kutsal hazineleri geri ister.",
+   "Noriyori, Minamotoların ana kuvvetiyle İkuta koruluğunda saldırır. Savaşçılar öne çıkıp adlarını haykırır ve dövüşecek bir denk arar.",
+   "Öteki uçta başka bir grup kıyı boyunca saldırır. Tairalar iki kapıyı da tutar.",
+   "Minamoto önderinin üvey kardeşi Yoşitsune küçük bir atlı grubuyla tepelerden dolanmıştır. Kimsenin beklemediği bir yamaçtan kampın ortasına inerler.",
+   "Ateş ve bağrışlar yayılır. Tairalar teknelere koşar, bazıları fazla kişi bindiği için batar.",
+   "Taira no Tadanori ölür, Shigehira esir düşer. Ünlü bir öykü, yaşlı bir savaşçının on altı yaşlarındaki Atsumori'yi öldürmek zorunda kalışını anlatır. Yaklaşık üç bin kişi Şikoku adasına kaçar."
+  ]
+ }
 }

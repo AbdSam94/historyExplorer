@@ -33,5 +33,79 @@
   "Saladin's men set fire to the dry grass. From about nine in the morning, smoke blows into the eyes of thirsty men. Raymond of Tripoli charges. The enemy line opens, lets him out, and he rides away.",
   "The foot soldiers give up the line, and climb a hill with two peaks, the Horns of Hattin. They will not come down again. Guy and his knights fight on, around his red tent. Twice, they charge at Saladin.",
   "The red tent falls, and the king is taken. Saladin gives him water. But one lord, Raynald, he kills himself. In October, Jerusalem opens its gates to him."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.24
+   ],
+   [
+    19.84,
+    11.63
+   ],
+   [
+    32.27,
+    12.21
+   ],
+   [
+    45.28,
+    14.22
+   ],
+   [
+    60.3,
+    12.09
+   ],
+   [
+    73.19,
+    13.18
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئة وسبعة وثمانين. يهاجم صلاح الدين طبرية ليستدرج الصليبيين إلى الخارج، وينجح. يزحف الملك غي بكل جندي في مملكته تقريبًا، نحو ألف ومئتي فارس وخمسة عشر ألف راجل، في حر يوليو.",
+   "يتجاوز الجيش نبع طرعان ويواصل السير. يُطبق رجال صلاح الدين من خلفه. ويرمي الرماة الراكبون المؤخرة حتى لا تستطيع الحركة.",
+   "يعسكر غي في مسكنة. ليس للرجال والخيل ما يشربونه. طوال الليل يسمعون الطبول والصلوات من الجانب الآخر، حيث وصل الماء على الجمال.",
+   "يشعل رجال صلاح الدين العشب الجاف. ومنذ نحو التاسعة صباحًا يهب الدخان في عيون الرجال العطشى. يهجم ريموند الطرابلسي فينفتح له صف العدو ويخرج ويبتعد.",
+   "يترك المشاة الصف ويصعدون التل ولا يريدون النزول. يواصل غي وفرسانه القتال حول خيمته الحمراء ويهجمون مرتين نحو صلاح الدين.",
+   "يؤسر الملك. يعطيه صلاح الدين الماء لكنه يقتل أرناط بنفسه. ويُعدم نحو مئتين من فرسان الرهبانيات. وفي أكتوبر تفتح القدس أبوابها."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.76
+   ],
+   [
+    17.36,
+    10.54
+   ],
+   [
+    28.71,
+    10.47
+   ],
+   [
+    39.97,
+    14.33
+   ],
+   [
+    55.1,
+    9.7
+   ],
+   [
+    65.6,
+    12.56
+   ]
+  ],
+  "lines": [
+   "Yıl bin yüz seksen yedi. Selahaddin Haçlıları dışarı çekmek için Taberiye'ye saldırır ve başarır. Kral Guy krallığının neredeyse bütün askerleriyle, yaklaşık bin iki yüz şövalye ve on beş bin yayayla temmuz sıcağında yola çıkar.",
+   "Ordu Turan pınarını geçip yürümeyi sürdürür. Selahaddin'in askerleri arkasını kapatır. Atlı okçular artçıyı kıpırdayamaz hale getirene dek vurur.",
+   "Guy Meskene'de konaklar. Askerlerin ve atların içecek bir şeyi yoktur. Bütün gece, suyun develerle geldiği karşı taraftan davul ve dua sesleri duyarlar.",
+   "Selahaddin'in askerleri kuru otları tutuşturur. Sabah dokuz sularından itibaren duman susuz askerlerin gözüne dolar. Trablus Kontu Raymond hücum eder, düşman hattı açılıp onu bırakır, o da uzaklaşır.",
+   "Yayalar hattı bırakıp tepeye çıkar ve bir daha inmez. Guy ve şövalyeleri kızıl çadırının çevresinde dövüşür, iki kez Selahaddin'e hücum eder.",
+   "Kral esir düşer. Selahaddin ona su verir, ama Châtillonlu Renaud'yu kendi eliyle öldürür. Tarikatlardan yaklaşık iki yüz şövalye idam edilir. Ekimde Kudüs kapılarını açar."
+  ]
+ }
 }

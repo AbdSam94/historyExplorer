@@ -33,5 +33,79 @@
   "On the left, more Paraguayans break out of the woods. One Brazilian division holds, and its general is wounded to death. General Osório rides wherever the line is thin, and brings up men from behind.",
   "On the right, seven thousand horsemen scatter the Argentine cavalry. Then they run into foot soldiers, in squares, and into guns. They are shot to pieces.",
   "By four, it is over. About six thousand Paraguayans are dead, and seven thousand wounded. It is the bloodiest battle in the history of South America. The war goes on for four more years, and kills a great part of Paraguay's people."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    24.11
+   ],
+   [
+    25.71,
+    17.08
+   ],
+   [
+    43.6,
+    16.4
+   ],
+   [
+    60.79,
+    14.98
+   ],
+   [
+    76.57,
+    10.37
+   ],
+   [
+    87.75,
+    18.08
+   ]
+  ],
+  "lines": [
+   "باراغواي في حرب مع البرازيل والأرجنتين وأوروغواي معًا. في الرابع والعشرين من مايو ألف وثمانمئة وستة وستين يعسكر رجالهم الخمسة والثلاثون ألفًا بين مستنقعين بقيادة بارتولومي ميتري رئيس الأرجنتين. يريد فرانسيسكو سولانو لوبيث أن يدمرهم في صباح واحد.",
+   "في الثانية عشرة إلا خمس دقائق ينطلق صاروخ. يخرج الباراغوايون من الغابات والمستنقع في صفوف حمراء طويلة حفاة الأقدام. يقف رجال أوروغواي في المقدمة فيُدفعون إلى الخلف.",
+   "حفر إميليو ماليت خندقًا مخفيًا أمام مدافعه. يهجم الفرسان عليه مرة بعد مرة. يقول: دعوهم يأتون، لن يمروا من هنا. ترمي مدافعه بسرعة حتى إن الناس يسمونها المسدس.",
+   "في الميسرة يندفع باريوس من الغابات. تصمد فرقة سامبايو ويُصاب هو بجرح قاتل. يذهب الجنرال أوزوريو إلى كل موضع يضعف فيه الصف ويأتي برجال من الخلف.",
+   "يشتت فرسان ريسكين السبعة آلاف فرسان الأرجنتين. ثم يصطدمون بمشاة في مربعات وبالمدافع فيُمزقون بالنار.",
+   "في الرابعة ينتهي الأمر. نحو ستة آلاف باراغوايي قتلى وسبعة آلاف جرحى. إنها أكثر معارك أمريكا الجنوبية دموية في تاريخها. تستمر الحرب أربع سنوات أخرى وتقتل جزءًا كبيرًا من شعب باراغواي."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.2
+   ],
+   [
+    21.8,
+    11.27
+   ],
+   [
+    33.87,
+    13.75
+   ],
+   [
+    48.43,
+    11.99
+   ],
+   [
+    61.21,
+    9.43
+   ],
+   [
+    71.44,
+    13.46
+   ]
+  ],
+  "lines": [
+   "Paraguay aynı anda Brezilya, Arjantin ve Uruguay'la savaşta. Yirmi dört Mayıs bin sekiz yüz altmış altıda onların otuz beş bin askeri, Arjantin cumhurbaşkanı Bartolomé Mitre'nin komutasında iki bataklık arasında konaklıyor. Francisco Solano López onları tek sabahta yok etmek istiyor.",
+   "On ikiye beş kala bir fişek yükseliyor. Paraguaylılar uzun kızıl hatlar halinde, yalınayak, ormandan ve bataklıktan çıkıyor. Öndeki Uruguaylılar geri atılıyor.",
+   "Emílio Mallet toplarının önüne gizli bir hendek kazdırdı. Atlılar tekrar tekrar hücum ediyor. Gelsinler, diyor. Buradan geçemeyecekler. Topları öyle hızlı ateş ediyor ki onlara altıpatlar deniyor.",
+   "Solda Barrios ormandan fırlıyor. Sampaio'nun tümeni dayanıyor, kendisi ölümcül yara alıyor. General Osório hattın inceldiği her yere at sürüp arkadan adam getiriyor.",
+   "Resquín'in yedi bin atlısı Arjantin süvarisini dağıtıyor. Sonra kare düzenindeki piyadeye ve toplara çarpıp ateşle paramparça oluyorlar.",
+   "Dörtte her şey bitiyor. Altı bin kadar Paraguaylı ölü, yedi bini yaralı. Güney Amerika tarihinin en kanlı savaşı bu. Savaş dört yıl daha sürüyor ve Paraguay halkının büyük bölümünü öldürüyor."
+  ]
+ }
 }

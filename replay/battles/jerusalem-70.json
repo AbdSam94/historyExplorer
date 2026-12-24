@@ -137,13 +137,21 @@
   "base": 0,
   "fields": 0,
   "cover": {
-   "olive": 0.6,
+   "olive": 0.15,
    "oak": 0.3,
    "bush": 0.7,
    "groves": 40,
    "open": 1997,
    "hills": 330
-  }
+  },
+  "cleared": [
+   {
+    "r": 200,
+    "f": 200,
+    "radius": 2600,
+    "from": "11:00"
+   }
+  ]
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
  "phases": [
@@ -194,17 +202,21 @@
   {
    "start": "11:00",
    "end": "13:30",
-   "play": 18,
+   "play": 20,
    "title": "Ramps and hunger",
-   "text": "The Romans raise ramps against the Antonia fortress, and the defenders dig under them. A wall is built round the whole city, and people inside starve.",
+   "text": "The Romans raise ramps against the Antonia fortress, and the defenders dig under one and burn it with its machines. In three days the army builds a stone wall round the whole city. People inside starve.",
    "sure": [
     [
      "attested",
      "The ramps against the Antonia took 17 days."
     ],
     [
+     "attested",
+     "The wall round the city, about 8 km long."
+    ],
+    [
      "approximate",
-     "The wall round the city is told by Josephus and is not drawn here."
+     "Its exact line."
     ]
    ],
    "camera": {
@@ -2239,6 +2251,78 @@
    "r": -703.0,
    "f": -159.0,
    "note": "Too steep for siege machines."
+  },
+  {
+   "name": "Siege wall of Titus",
+   "kind": "wall",
+   "from": "11:45",
+   "height": 5,
+   "style": "plain",
+   "line": [
+    [
+     520.0,
+     -600.0
+    ],
+    [
+     760.0,
+     -1000.0
+    ],
+    [
+     1250.0,
+     -900.0
+    ],
+    [
+     1560.0,
+     -420.0
+    ],
+    [
+     1600.0,
+     300.0
+    ],
+    [
+     1560.0,
+     1050.0
+    ],
+    [
+     1150.0,
+     1750.0
+    ],
+    [
+     350.0,
+     2150.0
+    ],
+    [
+     -500.0,
+     2080.0
+    ],
+    [
+     -1050.0,
+     1500.0
+    ],
+    [
+     -1290.0,
+     700.0
+    ],
+    [
+     -1300.0,
+     -250.0
+    ],
+    [
+     -1050.0,
+     -780.0
+    ],
+    [
+     -520.0,
+     -640.0
+    ],
+    [
+     -160.0,
+     -600.0
+    ]
+   ],
+   "r": 520.0,
+   "f": -600.0,
+   "note": "A rough stone wall right round the city, about 8 km long, built in three days. Its line follows Josephus, but it is approximate."
   }
  ],
  "alternatives": [],
@@ -2275,6 +2359,18 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "fire",
+   "r": 0,
+   "f": -375,
+   "width": 90,
+   "depth": 50,
+   "from": "12:00",
+   "until": "12:45",
+   "note": "The defenders burned a ramp and its machines."
+  }
  ],
  "sky": [
   {

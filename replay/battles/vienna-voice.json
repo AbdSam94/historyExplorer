@@ -33,5 +33,79 @@
   "The allies close in from the north. A small group of hussars charges first, to test the ground.",
   "At about six, Sobieski leads the cavalry down the hill, in one of the greatest charges in history. In front ride some three thousand winged hussars. The Ottoman line breaks.",
   "Within three hours, the camp is taken. We came, we saw, God conquered, writes Sobieski to the Pope. Kara Mustafa is executed. And the Ottomans never threaten Vienna again."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.37
+   ],
+   [
+    20.97,
+    11.31
+   ],
+   [
+    33.09,
+    9.99
+   ],
+   [
+    43.88,
+    10.84
+   ],
+   [
+    55.52,
+    12.77
+   ],
+   [
+    69.09,
+    11.67
+   ]
+  ],
+  "lines": [
+   "عام ألف وستمئة وثلاثة وثمانين. فيينا محاصرة منذ شهرين وأسوارها تتصدع. جاء يان سوبيسكي ملك بولندا بجيش نجدة عبر التلال المشجرة. وعند الفجر يبدأ الألمان على اليسار بشق طريقهم نزولًا نحو قرى الدانوب.",
+   "بيتًا بعد بيت يأخذ رجال شارل دوق لورين نوسدورف وهايليغنشتات. ويبقي قره مصطفى أفضل قواته في الخنادق أمام المدينة.",
+   "في أوائل العصر يظهر البولنديون على اليمين. ترتفع الهتافات على طول الصف. ويأخذون القرى عند سفح التلال.",
+   "يقترب الألمان والنمساويون من توركنشانتسه من الشمال. وتهجم مجموعة صغيرة من الهوسار أولًا لاختبار الأرض.",
+   "في نحو السادسة يقود سوبيسكي الفرسان نزولًا في أربع كتل، وفي مقدمتهم نحو ثلاثة آلاف من الهوسار المجنحين. وينكسر الصف العثماني.",
+   "خلال ثلاث ساعات يؤخذ المعسكر وتخرج الحامية للمساعدة. ويُعدم قره مصطفى في بلغراد. ولن يهدد العثمانيون فيينا مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.72
+   ],
+   [
+    18.32,
+    9.6
+   ],
+   [
+    28.72,
+    8.68
+   ],
+   [
+    38.2,
+    8.11
+   ],
+   [
+    47.11,
+    10.16
+   ],
+   [
+    58.07,
+    9.2
+   ]
+  ],
+  "lines": [
+   "Yıl bin altı yüz seksen üç. Viyana iki aydır kuşatma altındadır, surları çatlamaktadır. Polonya Kralı Jan Sobieski ağaçlı tepelerden bir yardım ordusu getirmiştir. Şafakta soldaki Almanlar dövüşerek Tuna köylerine inmeye başlar.",
+   "Lorraine'li Karl'ın askerleri ev ev Nussdorf ve Heiligenstadt'ı alır. Kara Mustafa en iyi birliklerini kentin önündeki siperlerde tutar.",
+   "Öğleden az sonra sağda Polonyalılar görünür. Bütün hatta sevinç çığlıkları yükselir. Tepelerin eteğindeki köyleri alırlar.",
+   "Almanlar ve Avusturyalılar kuzeyden Türkenschanze'ye yaklaşır. Araziyi yoklamak için önce küçük bir hussar grubu hücum eder.",
+   "Saat altı sularında Sobieski süvariyi dört kütle halinde aşağı indirir, önde yaklaşık üç bin kanatlı hussar vardır. Osmanlı hattı kırılır.",
+   "Üç saat içinde kamp alınır, garnizon yardıma çıkar. Kara Mustafa Belgrad'da idam edilir. Osmanlılar Viyana'yı bir daha tehdit etmez."
+  ]
+ }
 }

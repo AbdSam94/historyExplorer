@@ -13,9 +13,17 @@ wall 7 100,1350 1100,1100 1600,250 1350,-800 300,-1200 -900,-1050 -1550,-350 -15
 place town 0 0 Alesia :: The town on the hill, crowded with 80,000 men.
 place hill -950 1050 Mont Réa :: The weak spot. The hill was too wide to include in the lines.
 place camp -2050 -1200 Gallic relief camp :: On a hill about a mile from the Roman lines.
+river 40 2400,600 2050,200 1900,-200 1400,-200 1000,0 800,200 400,400 0,600 -600,600 -1200,430 -1750,480 -2400,470 -2700,900 -2600,1500 Ose :: A small river at the foot of the hill, on the north side.
+put {"kind":"trench","line":[[0,803],[662,662],[1040,142],[850,-472],[189,-709],[-567,-614],[-992,-236],[-945,331],[-472,709],[0,803]],"height":2,"wet":true,"r":0,"f":803}
+put {"kind":"trench","line":[[0,765],[630,630],[990,135],[810,-450],[180,-675],[-540,-585],[-945,-225],[-900,315],[-450,675],[0,765]],"height":2,"r":0,"f":765}
+put {"kind":"stakes","line":[[0,722],[-425,638],[-850,298],[-892,-212],[-510,-552],[170,-638],[765,-425],[935,128],[595,595],[0,722]],"rows":4,"r":0,"f":722}
+put {"kind":"trench","line":[[104,1404],[1144,1144],[1664,260],[1404,-832],[312,-1248],[-936,-1092],[-1612,-364],[-1560,468],[-1040,884],[-520,1300],[104,1404]],"height":2,"r":104,"f":1404}
+put {"kind":"trench","line":[[108,1451],[1182,1182],[1720,269],[1451,-860],[322,-1290],[-968,-1129],[-1666,-376],[-1612,484],[-1075,914],[-538,1344],[108,1451]],"height":2,"r":108,"f":1451}
+put {"kind":"stakes","line":[[111,1499],[1221,1221],[1776,278],[1499,-888],[333,-1332],[-999,-1166],[-1721,-389],[-1665,500],[-1110,944],[-555,1388],[111,1499]],"rows":4,"r":111,"f":1499}
+land {"streams":[{"name":"Oserain","width":40,"line":[[5500,-2600],[3400,-2200],[2400,-1850],[1800,-1600],[1400,-1200],[1200,-900],[900,-650],[700,-520],[400,-400],[-400,-400],[-1000,-450],[-1750,-470],[-2300,-470],[-2560,-180],[-2540,200],[-2400,470]]}]}
 phase 150 06:00 A ring around the hill :: Vercingetorix, leader of the Gauls, falls back into Alesia. Caesar does not attack. He digs: ditches, a rampart, 23 forts and hidden pits with stakes, 16 km in all. :: attested=The inner line and its 23 forts (Caesar, Gallic War 7). ; disputed=Whether the lines were unbroken. Digs suggest gaps.
 phase 120 Riders in the night :: Before the ring closes, Vercingetorix sends his horsemen home to raise every tribe. Caesar answers with a second line, 21 km long, facing outwards. Now he besieges and is besieged. :: attested=The cavalry sent out, and the outer line.
-phase 120 Hunger, then help :: The townspeople of Alesia are sent out, and Caesar will not let them through. They starve between the lines. Then a huge relief army covers the hills in the west. :: attested=The fate of the townspeople. ; disputed=The relief army. Caesar says about 250,000; modern estimates are 50,000 to 100,000.
+phase 120 Hunger, then help :: The townspeople of Alesia are sent out, and Caesar will not let them through. They starve between the lines. Then a huge relief army comes from the west. The next day the horsemen fight in the plain from noon until sunset, and Caesar's German riders win. :: attested=The fate of the townspeople and the long cavalry fight. ; disputed=The relief army. Caesar says about 250,000; modern estimates are 50,000 to 100,000.
 phase 120 The night attack :: Gauls attack the plain from outside in the dark while Vercingetorix comes down from the town. Mark Antony and Trebonius hold the rampart. Many attackers die in the pits. :: attested=The night attack and the two officers.
 phase 120 The weak camp :: At noon a picked force attacks the camp under Mont Réa from above, while others press everywhere at once. Labienus is sent to help. The rampart begins to give way. :: attested=The attack at noon on the northern camp. ; approximate=60,000 men, Caesar's figure.
 phase 90 The red cloak :: Caesar rides in himself, and the men know him by his cloak. His horsemen go round outside and strike the Gauls from behind. The relief army breaks. :: attested=Caesar's arrival and the cavalry attack from the rear.
@@ -26,7 +34,7 @@ unit r_e a foot 9000 legionaryMail 1330,0,90,1200,60 Legions, east side :: The q
 . | . | . | . | . | . | .
 unit r_s a foot 10000 legionaryMail 100,-960,180,1200,60 Legions, south side :: Caesar watched from this side.
 . | . | . | . | !*0.9769 | . | .
-unit r_w a foot 14000 legionaryMail -1270,-50,270,1000,60 Legions in the plain :: Under Antony and Trebonius.
+unit r_w a foot 14000 legionaryMail -1270,-50,270,760,80 Legions in the plain :: Under Antony and Trebonius.
 . | . | . | !*0.9193 | !*0.8963 | . | .
 unit r_nw a foot 10000 legionaryMail -900,820,315,560,60 The two legions under Mont Réa :: Under Reginus and Rebilus.
 . | . | . | . | !*0.7464 | !*0.6772 | .
@@ -35,12 +43,12 @@ unit r_lab a foot 3000 legionaryMail 300,980,0,240,50 Labienus with six cohorts 
 unit r_cz a foot 2500 legionaryMail -300,-820,0,220,50 Caesar and his reserve :: The last cohorts he could find.
 . | . | . | . | . | !-720,640,315 @0-0.75 *0.9424 | .
 unit r_cv a horse 5000 german-rider,eques -1200,250,270,360,80 German and Roman cavalry :: Caesar's German riders won every cavalry fight of the siege.
-!-1700,100 *0.9769 | . | . | . | -1300,500 | !-1000,1500,160 @0-0.9 *0.9539 | !-1900,1700,240
+!-1420,60 *0.9769 | . | !-1880,0 @0.5-0.75 | -1150,60 @0-0.25 | -1300,500 | !-1000,1500,160 @0-0.9 *0.9539 | !-1900,1700,240
 unit g_v b foot 45000 gaul,gaulPlaid 0,-60,270,900,300 Vercingetorix's army :: Shut up on the hill.
-. | . | *0.9773 | !-820,-100 @0.05-0.8 *0.9204 | !-650,450,330 *0.8521 | 0,0 *0.8294 | -300,-250,200
-unit g_cv b horse 10000 celtRider -1500,350,90,420,100 Gallic horsemen :: Sent away before the ring closed.
-!. *0.909 | -3200,1300,280 @0-1 | -2300,-300,90 | !-1750,-250 *0.8635 | . | ~-3000,-900,250 *0.7725 | ~-3700,-1500
+. | . | *0.9773 | !-820,0,270,700,380 @0.05-0.8 *0.9204 | !-640,370,330,700,250 *0.8521 | 0,0 *0.8294 | -300,-250,200
+unit g_cv b horse 10000 celtRider -1500,60,90,420,100 Gallic horsemen :: Sent away before the ring closed.
+!. *0.909 | -3200,1300,280 @0-1 | !-1990,0,90 @0-0.45 *0.8635 | -2150,150 @0-0.3 | . | ~-3000,-900,250 *0.7725 | ~-3700,-1500
 unit g_r1 b foot 45000 gaul,gaulPlaid -3600,-900,90,900,250 Relief army :: Men from some forty tribes.
-. | . | -2300,-500 | !-1650,-200 *0.8635 | !-1680,-150 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
-unit g_r2 b foot 40000 gaul,gaulPlaid -3700,-300,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
-. | . | -2400,100 | -1250,1800,150 @0-1 | !-1020,980,135,600,200 *0.8294 | !~-1600,1900,310 *0.4313 | ~-2700,2400,280 *0.2607
+. | . | -2650,-20,90,680,320 | !-1650,0 *0.8635 | !-1680,20 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
+unit g_r2 b foot 40000 gaul,gaulPlaid -3700,500,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
+. | . | -2650,900 | -1250,1800,150 @0-1 | !-1020,980,135,600,200 *0.8294 | !~-1600,1900,310 *0.4313 | ~-2700,2400,280 *0.2607

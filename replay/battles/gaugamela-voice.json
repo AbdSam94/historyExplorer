@@ -38,5 +38,89 @@
   "On the other wing, Alexander's army is in trouble. Mazaeus has nearly surrounded Parmenion. In the middle, Persian and Indian horsemen burst right through the phalanx. They could turn and strike it from behind. Instead, they ride on to the baggage.",
   "Darius is fleeing, and Alexander is chasing him. But he gives up the chase to help Parmenion, and rides straight into the Persian horsemen coming back. It is the fiercest cavalry fight of the day. About sixty of the Companions are killed. On the left, the horsemen of Thessaly drive Mazaeus away.",
   "The Persian army breaks up and runs. How many died, nobody knows. The ancient numbers cannot be trusted. Darius escapes to the east. The next year he is murdered, by Bessus, the man who led his horsemen here. Alexander is now master of Persia."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.52
+   ],
+   [
+    21.12,
+    12.64
+   ],
+   [
+    34.56,
+    9.65
+   ],
+   [
+    45.0,
+    12.78
+   ],
+   [
+    58.59,
+    13.31
+   ],
+   [
+    72.7,
+    16.06
+   ],
+   [
+    89.56,
+    9.9
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة وواحد وثلاثين قبل الميلاد. ينزل الإسكندر من التلال فيجد دارا مصطفًا في السهل وأمامه العربات ذات المناجل. الخط الفارسي طويل حتى إنه يتجاوزه من الطرفين، فيضع خطًا ثانيًا خلف الأول ليحمي ظهره.",
+   "بدل أن يهجم يسير الإسكندر مائلًا إلى يمينه نحو حافة الأرض الممهدة. لا بد لدارا أن يوقفه، فيرسل فرسان بيسوس حول الجناح المقدوني.",
+   "يرسل دارا عرباته ذات المناجل. يصرع رماة الرماح السائقين والخيل، ويفتح المشاة ثغرات لتمر بقيتها.",
+   "خرج من الفرسان الفرس إلى الجناح عدد كبير حتى انفتحت ثغرة في الخط. يشكل الإسكندر فرسان الرفاق إسفينًا وينطلق نحو دارا نفسه.",
+   "يكاد مازايوس يحاصر جناح بارمينيون. وفي الوسط يندفع فرسان فرس وهنود عبر ثغرة في الفالانكس، لكنهم يواصلون نحو الأمتعة بدل أن يستديروا.",
+   "يترك الإسكندر المطاردة ليساعد بارمينيون فيصطدم بالفرسان الفرس العائدين. إنه أشرس قتال فرسان في ذلك اليوم، ويموت فيه نحو ستين من الرفاق. ويطرد الثيساليون مازايوس.",
+   "يتفكك الجيش الفارسي ويفر. يهرب دارا إلى الشرق ويقتله بيسوس في العام التالي. الإسكندر الآن سيد فارس."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.55
+   ],
+   [
+    18.15,
+    11.92
+   ],
+   [
+    30.87,
+    9.03
+   ],
+   [
+    40.7,
+    8.74
+   ],
+   [
+    50.24,
+    11.67
+   ],
+   [
+    62.71,
+    13.07
+   ],
+   [
+    76.58,
+    9.27
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz otuz bir. İskender tepelerden iner ve Darius'u ovada, önünde oraklı arabalarla dizilmiş bulur. Pers hattı öyle uzundur ki iki uçtan taşar; İskender arkasını korumak için birincinin gerisine ikinci bir hat koyar.",
+   "İskender saldırmak yerine eğik biçimde sağına, düzlenmiş alanın kenarına yürür. Darius onu durdurmak zorundadır ve Bessos'un atlılarını Makedon kanadının çevresine yollar.",
+   "Darius oraklı arabalarını sürer. Ciritçiler sürücüleri ve atları vurur, piyade kalanların geçip gitmesi için aralıklar açar.",
+   "Kanada o kadar çok Pers atlısı gitmiştir ki hatta boşluk açılır. İskender Hetairoi'yi kama düzenine sokup doğruca Darius'a atılır.",
+   "Parmenion'un kanadı Mazaios tarafından neredeyse kuşatılmıştır. Ortada Pers ve Hint atlıları falanksdaki bir gedikten dalar, ama dönmek yerine ağırlıklara doğru sürer.",
+   "İskender Parmenion'a yardım için kovalamayı bırakır ve dönen Pers atlılarıyla çarpışır. Günün en sert süvari dövüşüdür, yaklaşık altmış Hetairoi ölür. Tesalyalılar Mazaios'u püskürtür.",
+   "Pers ordusu dağılıp kaçar. Darius doğuya kaçar ve ertesi yıl Bessos tarafından öldürülür. İskender artık Persia'nın efendisidir."
+  ]
+ }
 }

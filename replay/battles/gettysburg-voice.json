@@ -38,5 +38,89 @@
   "The third of July, about one o'clock. More than a hundred and fifty Confederate guns open fire on the Union centre. The noise is immense. But much of the fire goes too high.",
   "Then about twelve thousand Confederates step out, across three quarters of a mile of open fields. Cannon and rifles tear their lines apart. A few hundred men get over the stone wall. None of them stay.",
   "In three days, each army has lost about twenty-three thousand men, or more: killed, wounded, captured or missing. Lee waits for a day in the rain. Then he turns south, to Virginia. He will never again invade the North in such strength."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.99
+   ],
+   [
+    20.59,
+    13.9
+   ],
+   [
+    35.29,
+    15.65
+   ],
+   [
+    51.74,
+    17.1
+   ],
+   [
+    69.64,
+    16.72
+   ],
+   [
+    87.16,
+    18.31
+   ],
+   [
+    106.27,
+    16.78
+   ]
+  ],
+  "lines": [
+   "عام ألف وثمانمئة وثلاثة وستين. يزحف مشاة كونفدراليون نحو غيتيسبرغ فيلتقون بفرسان الاتحاد على الحافات غرب البلدة. يسرع الفيلق الأول للاتحاد للنجدة ويُقتل قائده الجنرال رينولدز على الفور تقريبًا.",
+   "تصل فرقتان كونفدراليتان أخريان من الشمال وتضربان جناح الاتحاد. يُدفع فيلقا الاتحاد عبر الشوارع إلى تل المقبرة. ويقرر إيويل ألا يهاجم التل.",
+   "يمسك جيش الاتحاد الآن بالحافة. يدفع الجنرال سيكلز فيلقه إلى بستان الخوخ خلافًا للأوامر، فيرتطم به رجال لونغستريت. ويمتد القتال عبر حقل القمح ووكر الشيطان.",
+   "تصل ألوية الاتحاد إلى ليتل راوند توب في اللحظة المناسبة وتصمد فيه، آخرها بهجوم بالحراب. وفي الطرف الآخر من الصف يحتفظ رجال نيويورك في الخنادق بمعظم تل كلب حتى الظلام.",
+   "تستعيد قوات الاتحاد صباحًا خنادقها الضائعة على تل كلب. وفي نحو الواحدة يفتح ما بين مئة وخمسين ومئة وسبعين مدفعًا كونفدراليًا النار على قلب الاتحاد. ويمر كثير من القذائف عاليًا.",
+   "يسير نحو اثني عشر ألف وخمسمئة كونفدرالي عبر ثلاثة أرباع ميل من الحقول المكشوفة نحو السور الحجري. تمزق نيران المدافع والبنادق الصفوف. يعبر بضع مئات السور عند الزاوية ولا يبقى منهم أحد.",
+   "خسر كل جيش نحو ثلاثة وعشرين ألف رجل أو أكثر بين قتيل وجريح وأسير ومفقود. ينتظر لي يومًا تحت المطر ثم ينسحب إلى فرجينيا. ولن يغزو الشمال بمثل هذه القوة مرة أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.78
+   ],
+   [
+    17.38,
+    12.1
+   ],
+   [
+    30.28,
+    13.24
+   ],
+   [
+    44.32,
+    12.69
+   ],
+   [
+    57.81,
+    13.61
+   ],
+   [
+    72.22,
+    13.11
+   ],
+   [
+    86.13,
+    13.13
+   ]
+  ],
+  "lines": [
+   "Yıl bin sekiz yüz altmış üç. Konfederasyon piyadesi Gettysburg'a yürür ve kentin batısındaki sırtlarda Birlik süvarisiyle karşılaşır. Birliğin Birinci Kolordusu yardıma koşar, komutanı General Reynolds neredeyse hemen ölür.",
+   "Kuzeyden iki Konfederasyon tümeni daha gelip Birliğin yanına vurur. İki Birlik kolordusu sokaklardan Mezarlık Tepesi'ne sürülür. Ewell tepeye saldırmamaya karar verir.",
+   "Birlik ordusu artık sırtı tutar. General Sickles emre aykırı olarak kolordusunu Şeftali Bahçesi'ne çıkarır, Longstreet'in askerleri üstüne biner. Dövüş Buğday Tarlası'na ve Şeytan İni'ne yayılır.",
+   "Birlik tugayları Little Round Top'a tam zamanında ulaşıp tutar, sonuncusu süngü hücumuyla. Hattın öteki ucunda siperlerdeki New Yorklular Culp Tepesi'nin çoğunu karanlığa dek elde tutar.",
+   "Birlik askerleri sabah Culp Tepesi'nde yitirdikleri siperleri geri alır. Saat bir sularında yüz elli ila yüz yetmiş Konfederasyon topu Birliğin merkezine ateş açar. Çoğu fazla yüksek gider.",
+   "Yaklaşık on iki bin beş yüz Konfederasyon askeri, dörtte üç millik açık tarladan taş duvara yürür. Top ve tüfek ateşi hatları parçalar. Birkaç yüz kişi Angle'da duvarı aşar, hiçbiri kalamaz.",
+   "Her ordu ölü, yaralı, esir ve kayıp olarak yaklaşık yirmi üç bin ya da daha fazla kişi yitirmiştir. Lee yağmurda bir gün bekler, sonra Virginia'ya çekilir. Kuzey'e bir daha bu güçte girmez."
+  ]
+ }
 }

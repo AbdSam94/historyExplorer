@@ -28,5 +28,69 @@
   "Babur's riders gallop around both ends of the crowd, and shoot arrows into it from the sides, and from behind.",
   "Now the guns open fire from behind the carts, straight into the packed centre. The noise terrifies the elephants. They turn, and trample their own side.",
   "By noon, it is over. Sultan Ibrahim lies dead, among thousands of his men. Babur takes Delhi, and Agra. The empire that begins here is called Mughal. One day, his descendants will build the Taj Mahal."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    19.69
+   ],
+   [
+    21.29,
+    13.49
+   ],
+   [
+    35.57,
+    7.47
+   ],
+   [
+    43.84,
+    10.16
+   ],
+   [
+    54.8,
+    11.79
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة وستة وعشرين. ليس لدى بابر إلا نحو اثني عشر ألف رجل. يربط أمامهم سبعمئة عربة معًا مع فتحات للفرسان وسواتر للرماة بالبنادق. تحمي البلدة جانبًا، ويحمي الجانب الآخر خندق مليء بالأغصان.",
+   "يتقدم السلطان إبراهيم لودي مسرعًا بجيش ضخم ومئات الأفيال. الجبهة أضيق من أن تسعه. يبطئ من في الأمام ويندفع من في الخلف عليهم.",
+   "تلتف جماعات بابر السريعة حول الطرفين وترمي السهام على جوانب الحشد ومؤخرته.",
+   "من خلف العربات تطلق المدافع والبنادق على القلب المتراص. يفزع الضجيج الأفيال فتستدير وتدوس جانبها.",
+   "عند الظهر ينتهي كل شيء. يرقد إبراهيم قتيلًا بين رجاله. يأخذ بابر دلهي وأغرا ويؤسس إمبراطورية المغول في الهند."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.24
+   ],
+   [
+    18.84,
+    10.13
+   ],
+   [
+    29.77,
+    5.5
+   ],
+   [
+    36.07,
+    9.48
+   ],
+   [
+    46.35,
+    8.2
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz yirmi altı. Babür'ün yalnızca yaklaşık on iki bin askeri vardır. Önlerine yedi yüz arabayı birbirine bağlar; atlılar için boşluklar, tüfekçiler için siperler bırakır. Bir yanı kasaba, öteki yanı dallarla dolu bir hendek korur.",
+   "Sultan İbrahim Ludî dev bir ordu ve yüzlerce fille hızla gelir. Cephe ona dar kalır. Öndekiler yavaşlar, arkadakiler üstlerine yüklenir.",
+   "Babür'ün hızlı kolları iki uçtan dolanıp kalabalığın yanlarına ve arkasına ok atar.",
+   "Arabaların ardından toplar ve fitilli tüfekler sıkışık merkeze ateş eder. Gürültü filleri ürkütür, dönüp kendi taraflarını çiğnerler.",
+   "Öğlene her şey biter. İbrahim askerlerinin arasında ölü yatar. Babür Delhi ve Agra'yı alıp Babür İmparatorluğu'nu kurar."
+  ]
+ }
 }

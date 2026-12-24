@@ -38,5 +38,89 @@
   "The Zhao army digs in on the hills, and waits for help. The king of Qin sends every man over the age of fifteen to block the roads from the east. No help gets through. No food gets through. The days go by. Ten. Twenty. Forty. After forty-six days, the army is starving.",
   "Zhao Kuo leads his best men out, in one last charge, and is shot dead. His army lays down its weapons.",
   "Bai Qi has the prisoners killed. The old histories say four hundred thousand men died. Historians doubt the number. But Zhao never recovers."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.69
+   ],
+   [
+    18.29,
+    12.3
+   ],
+   [
+    31.38,
+    11.89
+   ],
+   [
+    44.07,
+    9.63
+   ],
+   [
+    54.5,
+    8.93
+   ],
+   [
+    64.22,
+    7.44
+   ],
+   [
+    72.46,
+    14.49
+   ]
+  ],
+  "lines": [
+   "عام مئتين واثنين وستين قبل الميلاد. تتقاتل تشين وتشاو على تلال شانغدانغ. يخسر ليان بو، قائد تشاو المسن، خطه الأول، ثم يعتصم خلف الأسوار شرق نهر دان. ولا تستطيع تشين تجاوزه.",
+   "ينشر عملاء تشين في بلاط تشاو أن الشاب تشاو كوه وحده هو من يُخشى. فيستبدل الملك به ليان بو. وفي السر ترسل تشين أفضل قادتها باي تشي.",
+   "يترك تشاو كوه الأسوار ويهاجم عبر النهر. تتراجع جبهة تشين كأنها هُزمت وتستدرجه إلى حصونها على التلال فلا يستطيع كسرها.",
+   "تتسلل قوة من تشين نحو الشمال وتأخذ الأسوار خلفه. ويشطر الفرسان جيش تشاو نصفين. انقطع طريق طعامه.",
+   "يتحصن جيش تشاو على التلال ويجوع. ويرسل ملك تشين كل رجل فوق الخامسة عشرة ليمنع النجدة من الشرق.",
+   "يخرج تشاو كوه على رأس خيرة رجاله فيُقتل رميًا بالسهام. ويلقي جيشه السلاح.",
+   "يأمر باي تشي بقتل الأسرى. يقول التاريخ القديم إن أربعمئة ألف ماتوا وإن مئتين وأربعين من أصغرهم أُعيدوا ليرووا ما جرى. لم تتعافَ تشاو أبدًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.59
+   ],
+   [
+    16.19,
+    10.37
+   ],
+   [
+    27.35,
+    8.62
+   ],
+   [
+    36.77,
+    8.72
+   ],
+   [
+    46.29,
+    8.71
+   ],
+   [
+    55.81,
+    5.95
+   ],
+   [
+    62.56,
+    12.62
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz altmış iki. Qin ve Zhao, Shangdang'ın tepelik ülkesi için savaşır. Zhao'nun yaşlı generali Lian Po ilk hattını yitirir, sonra Dan Nehri'nin doğusunda duvarların ardına kapanır. Qin onu geçemez.",
+   "Qin casusları Zhao sarayında, yalnız genç Zhao Kuo'dan korkulduğunu yayar. Kral Lian Po'nun yerine onu geçirir. Qin gizlice en iyi generali Bai Qi'yi yollar.",
+   "Zhao Kuo duvarları bırakıp nehrin karşısına saldırır. Qin cephesi yenilmiş gibi çekilir ve onu yaramadığı tepe kalelerine çeker.",
+   "Bir Qin kuvveti kuzeyden dolanıp arkasındaki duvarları alır. Atlılar Zhao ordusunu ikiye böler. Yiyecek yolu kesilmiştir.",
+   "Zhao ordusu tepelerde siper kazıp açlık çeker. Qin kralı doğudan gelecek yardımı kesmek için on beş yaşını geçmiş her erkeği yollar.",
+   "Zhao Kuo en iyi adamlarının başında çıkar ve okla vurulup ölür. Ordusu silah bırakır.",
+   "Bai Qi esirleri öldürtür. Eski tarih kitabı dört yüz bin kişinin öldüğünü, en genç iki yüz kırkının olanı anlatsın diye yurduna yollandığını söyler. Zhao bir daha toparlanamaz."
+  ]
+ }
 }

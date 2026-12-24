@@ -38,5 +38,89 @@
   "Battering rams are mounted on ships, and beat along the walls. Divers from Tyre cut the anchor ropes, until the Macedonians change them for chains. A sudden attack on the ships fails.",
   "It is July. After six months, the wall cracks, on the south side. Alexander's guards rush across bridges from the ships. At the same moment, his fleet breaks into both harbours.",
   "Thousands are killed in the city. Two thousand men are executed on the beach. As many as thirty thousand people are sold as slaves."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.92
+   ],
+   [
+    17.52,
+    13.88
+   ],
+   [
+    32.19,
+    10.16
+   ],
+   [
+    43.15,
+    10.75
+   ],
+   [
+    54.7,
+    12.37
+   ],
+   [
+    67.87,
+    11.2
+   ],
+   [
+    79.88,
+    12.15
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة واثنين وثلاثين قبل الميلاد. ترفض صور دخول الإسكندر وتقتل رسله. لا أسطول لديه، فيأمر ببناء ممر إلى الجزيرة من حجارة البلدة القديمة وأخشابها.",
+   "قرب الأسوار الماء عميق والسهام تنهمر على العمال. يدفع الإسكندر برجي حصار بارتفاع خمسين مترًا ومعهما المجانيق إلى طرف الممر.",
+   "يملأ أهل صور سفينة قديمة لنقل الخيل بالقار والكبريت ويدفعونها مشتعلة نحو الممر. فيحترق البرجان.",
+   "ترسل إليه صيدا وجبيل وأرواد وقبرص نحو مئتين وعشرين سفينة. الآن صور هي المحاصرة وميناءاها مغلقان.",
+   "تُركب الآلات على السفن وتضرب الأسوار. يقطع غواصو صور حبال المراسي حتى تُستبدل بها سلاسل. وتفشل غارة لصور على سفن الحصار.",
+   "بعد ستة أشهر يتصدع السور في الجهة الجنوبية. يندفع حرس الإسكندر على جسور من السفن بينما يقتحم أسطوله الميناءين.",
+   "يُقتل الآلاف، ويُعدم ألفا رجل على الشاطئ، ويُباع ما يصل إلى ثلاثين ألف شخص عبيدًا. ويُعفى عن الملك الذي لجأ إلى معبد ملقارت."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.82
+   ],
+   [
+    14.42,
+    9.44
+   ],
+   [
+    24.66,
+    7.42
+   ],
+   [
+    32.88,
+    8.57
+   ],
+   [
+    42.25,
+    12.83
+   ],
+   [
+    55.87,
+    9.54
+   ],
+   [
+    66.22,
+    10.17
+   ]
+  ],
+  "lines": [
+   "Milattan önce üç yüz otuz iki. Sur, İskender'i içeri almaz ve elçilerini öldürür. Donanması olmadığından, eski kentin taş ve keresteleriyle adaya bir set yol yapılmasını emreder.",
+   "Surların yakınında su derindir ve işçilere ok yağar. İskender elli metre yüksekliğinde, mancınıklı iki kuşatma kulesini setin ucuna sürer.",
+   "Surlular eski bir at taşıma gemisini zift ve kükürtle doldurup alevler içinde sete sürer. İki kule de yanar.",
+   "Sayda, Biblos, Arvad ve Kıbrıs ona yaklaşık iki yüz yirmi gemi yollar. Artık kapana kısılan Sur'dur, iki limanı da kapalıdır.",
+   "Makineler gemilere kurulur ve surlar boyunca döver. Surlu dalgıçlar çapa halatlarını keser, sonunda yerlerine zincir takılır. Surluların abluka gemilerine baskını başarısız olur.",
+   "Altı ay sonra sur güney yanında çatlar. İskender'in muhafızları gemilerden uzatılan köprülerle koşar, donanması iki limana birden girer.",
+   "Binlerce kişi ölür, iki bin erkek kumsalda idam edilir, otuz bine varan insan köle olarak satılır. Melkart tapınağına sığınan kral bağışlanır."
+  ]
+ }
 }

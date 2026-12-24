@@ -33,5 +33,79 @@
   "Then the infantry comes on. There is no room to step back, and form again. Only the old Praetorian Guard stands firm, and dies there.",
   "Thousands of men crowd onto the bridge of boats. It breaks. Maxentius falls into the Tiber, in his armour, and drowns.",
   "The next day, Constantine rides into Rome. Within months, he and his fellow emperor allow Christians to worship freely. The Roman world has begun to change."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.35
+   ],
+   [
+    16.95,
+    12.88
+   ],
+   [
+    30.64,
+    6.24
+   ],
+   [
+    37.68,
+    7.54
+   ],
+   [
+    46.01,
+    8.29
+   ],
+   [
+    55.11,
+    10.34
+   ]
+  ],
+  "lines": [
+   "عام ثلاثمئة واثني عشر. يتقاتل حاكمان على روما. يقول قسطنطين لاحقًا إنه رأى علامة في السماء وقيل له إنه سينتصر بها. ينزل رجاله على طريق فلامينيا.",
+   "كان بإمكان ماكسنتيوس أن ينتظر خلف أسوار روما. لكنه يعبر بجيشه التيبر على جسر من القوارب ويصفّه والنهر خلفه مباشرة.",
+   "يرسل قسطنطين فرسانه أولًا، فيكسرون فرسان ماكسنتيوس على الجناحين.",
+   "ثم يتقدم مشاته. لا متسع للتراجع وإعادة التشكيل. وحده الحرس البريتوري يثبت.",
+   "يتزاحم الآلاف على جسر القوارب فينهار. يسقط ماكسنتيوس في التيبر بدرعه ويغرق.",
+   "في اليوم التالي يدخل قسطنطين المدينة. وخلال أشهر يسمح هو وشريكه في الحكم ليسينيوس للمسيحيين بالعبادة بحرية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.95
+   ],
+   [
+    14.55,
+    10.45
+   ],
+   [
+    25.8,
+    5.54
+   ],
+   [
+    32.13,
+    7.13
+   ],
+   [
+    40.06,
+    6.19
+   ],
+   [
+    47.05,
+    9.31
+   ]
+  ],
+  "lines": [
+   "Yıl üç yüz on iki. İki hükümdar Roma için savaşır. Konstantin sonradan gökte bir işaret gördüğünü ve onunla kazanacağının söylendiğini anlatır. Askerleri Via Flaminia'dan iner.",
+   "Maxentius Roma'nın surları ardında bekleyebilirdi. Bunun yerine ordusunu tekne köprüsüyle Tiber'den geçirir ve nehir hemen arkasında kalacak biçimde dizer.",
+   "Konstantin önce atlılarını yollar. Kanatlarda Maxentius'un süvarisini bozarlar.",
+   "Sonra piyadesi gelir. Geri çekilip yeniden dizilecek yer yoktur. Yalnız Praetor Muhafızları direnir.",
+   "Binlercesi tekne köprüsüne doluşur ve köprü çöker. Maxentius zırhıyla Tiber'e düşüp boğulur.",
+   "Ertesi gün Konstantin kente girer. Birkaç ay içinde o ve ortak imparator Licinius Hristiyanların serbestçe ibadet etmesine izin verir."
+  ]
+ }
 }

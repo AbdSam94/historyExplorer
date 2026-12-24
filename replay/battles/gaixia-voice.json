@@ -28,5 +28,69 @@
   "Now rings of Han soldiers stand all around the camp. Food is running out. And in the night, the men of Chu hear singing. From every side come the songs of their own country. How can there be so many men of Chu among the enemy? They think their homeland has already been lost. In the dark, thousands of them slip away.",
   "Xiang Yu says goodbye to Lady Yu, his companion. Then he breaks out into the night, with eight hundred horsemen. Without him, his camp falls apart.",
   "They hunt him to the river Wu. A boatman offers to take him across. Xiang Yu will not go home alone. He fights on foot, and then takes his own life. The winner, Liu Bang, founds the Han dynasty."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.9
+   ],
+   [
+    16.5,
+    10.65
+   ],
+   [
+    27.96,
+    11.81
+   ],
+   [
+    40.57,
+    8.94
+   ],
+   [
+    50.31,
+    13.66
+   ]
+  ],
+  "lines": [
+   "عام مئتين وثلاثة قبل الميلاد. يتقاتل حليفان سابقان على إمبراطورية تشين الساقطة. يقود هان شين قلب هان ضد شيانغ يو، أفضل مقاتلي عصره، فيُدفع إلى الخلف.",
+   "بينما يتبعه شيانغ يو يضرب جناحا هان بقيادة الجنرالين كونغ وبي من الجهتين. يستدير هان شين ويُرد جيش تشو إلى معسكره.",
+   "يُحاط معسكر تشو بحلقات من جنود هان. وفي الليل ينشد جيش هان أغاني تشو. يظن الرجال أن وطنهم ضاع فيتسلل الآلاف هاربين.",
+   "يودع شيانغ يو رفيقته السيدة يو ويخترق الحصار مع ثمانمئة فارس. ومن دونه ينهار المعسكر.",
+   "يطارده فرسان غوان يينغ إلى نهر وو. يعرض عليه مراكبي أن ينقله. يرفض شيانغ يو ويقاتل راجلًا ثم يقطع عنقه بيده. ويؤسس ليو بانغ أسرة هان."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    12.2
+   ],
+   [
+    13.8,
+    9.69
+   ],
+   [
+    24.29,
+    11.38
+   ],
+   [
+    36.48,
+    6.71
+   ],
+   [
+    43.99,
+    12.41
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz üç. Eski iki müttefik yıkılan Qin imparatorluğu için savaşır. Han Xin, Han merkezini çağın en iyi savaşçısı Xiang Yu'ya karşı sürer. Geri itilir.",
+   "Xiang Yu izlerken General Kong ve Pi'nin yönettiği Han kanatları iki yandan vurur. Han Xin geri döner ve Chu ordusu kampına püskürtülür.",
+   "Chu kampı halka halka Han askerleriyle çevrilidir. Geceleyin Han ordusu Chu şarkıları söyler. Askerler yurtlarının elden gittiğini sanır ve binlercesi sıvışır.",
+   "Xiang Yu, yoldaşı Leydi Yu'ya veda eder ve sekiz yüz atlıyla çemberi yarar. O gidince kamp dağılır.",
+   "Guan Ying'in atlıları onu Wu Nehri'ne kadar kovalar. Bir kayıkçı karşıya geçirmeyi önerir. Xiang Yu reddeder, yaya dövüşür ve kendi boğazını keser. Liu Bang Han hanedanını kurar."
+  ]
+ }
 }

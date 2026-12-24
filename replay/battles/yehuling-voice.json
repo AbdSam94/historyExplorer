@@ -33,5 +33,79 @@
   "The centre breaks, and its commander is killed. The wings never come to help. The chronicles say that the dead lay along the road for more than a hundred miles.",
   "The general gathers what is left, at a small fort. The Mongols surround it. On the third day, Genghis Khan himself charges, with three thousand riders.",
   "The general gets away, with a few men. The best army of the Jin is gone. The capital will hold for four more years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.89
+   ],
+   [
+    20.49,
+    14.18
+   ],
+   [
+    35.48,
+    11.07
+   ],
+   [
+    47.34,
+    12.47
+   ],
+   [
+    60.61,
+    11.25
+   ],
+   [
+    72.66,
+    12.91
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئتين وأحد عشر. كان المغول يومًا يدفعون الجزية لأباطرة جين. والآن يأتي جنكيز خان بخمسة وستين ألف رجل وعشرة آلاف حليف. والقبائل التي عليها حراسة الحدود تفتحها له. وتسقط أولى الحصون.",
+   "يتخلى القائد وانيان تشنغيو عن ثلاث بلدات وينشر جيشه على الممرات حيث لا تنفع الخيل كثيرًا. لكن الأودية تفصل رجاله أيضًا بعضهم عن بعض. ولا تصل الرسائل.",
+   "الدرب شديد الانحدار فيترجل المغول. يقود موقالي الرجال الأوائل بالرماح مباشرة نحو القلب. ويتبعه جنكيز خان بحرسه.",
+   "ينكسر القلب ويُقتل وانيان جيوجين. ولا يأتي الجناحان للنجدة أبدًا. وتقول الحوليات إن القتلى امتدوا على الطريق أكثر من مئة ميل.",
+   "يجمع تشنغيو ما بقي عند حصن صغير. يطوقه المغول. وفي اليوم الثالث يهجم جنكيز خان بنفسه مع ثلاثة آلاف فارس.",
+   "ينجو تشنغيو مع قلة من الرجال. ضاع أفضل جيوش جين، وينتقل القائد شيمو مينغآن إلى الجانب الآخر. وتصمد العاصمة أربع سنوات أخرى."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.23
+   ],
+   [
+    16.83,
+    11.37
+   ],
+   [
+    29.0,
+    10.1
+   ],
+   [
+    39.9,
+    9.46
+   ],
+   [
+    50.16,
+    8.21
+   ],
+   [
+    59.17,
+    9.04
+   ]
+  ],
+  "lines": [
+   "Yıl bin iki yüz on bir. Moğollar bir zamanlar Jin imparatorlarına haraç öderdi. Şimdi Cengiz Han altmış beş bin asker ve on bin müttefik getirir. Sınırı koruması gereken boylar ona sınırı açar. İlk kaleler düşer.",
+   "General Wanyan Chengyu üç kenti bırakır ve ordusunu atların pek işe yaramadığı geçitlere yayar. Ama vadiler askerlerini birbirinden de ayırır. Haberler ulaşmaz.",
+   "Yol diktir, bu yüzden Moğollar atlarından iner. Mukali ilk askerleri mızraklarla doğruca merkeze götürür. Cengiz Han muhafızlarıyla izler.",
+   "Merkez kırılır ve Wanyan Jiujin ölür. Kanatlar hiç yardıma gelmez. Vakayinameler ölülerin yol boyunca yüz milden uzun yattığını söyler.",
+   "Chengyu kalanları küçük bir kalede toplar. Moğollar onu kuşatır. Üçüncü gün Cengiz Han üç bin atlıyla bizzat hücum eder.",
+   "Chengyu birkaç adamla kaçar. Jin'in en iyi ordusu yok olmuştur, general Shimo Ming'an taraf değiştirir. Başkent dört yıl daha dayanır."
+  ]
+ }
 }

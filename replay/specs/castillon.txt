@@ -13,15 +13,17 @@ place town 2053 2342 Castillon :: Held by a small English garrison.
 place camp -57 -1156 French camp :: A wall of earth and tree trunks with a ditch, about 600 m long.
 place hill 2043 752 The priory :: French archers slept here.
 wall 5 1072,-41 537,150 159,-228 -376,-150 -701,-604 -972,-1133 Camp wall :: Built in a zigzag, so that the guns could shoot along it.
+extra e_t
+land {"streams":[{"name":"Lidoire","width":36,"line":[[2313,-1644],[1778,-1703],[1266,-1806],[770,-1619],[402,-1420],[24,-1497],[-465,-1747],[-1009,-2004],[-1661,-1843],[-2390,-1328],[-2810,-647],[-3027,-28]]}]}
 phase 60 05:30 17 July 1453: a bad start for the archers :: The French besiege Castillon to win back the south-west. Old John Talbot rides through the night with 1,300 horsemen, surprises the archers in the priory and drives them out. :: attested=The night ride and the fight at the priory.
 phase 60 A cloud of dust :: Then somebody reports that the French are leaving, because dust rises behind the camp. It is only servants with the horses. Talbot does not wait for the rest of his army. :: attested=The dust that was taken for a retreat.
-phase 45 Three hundred guns :: He attacks the camp on foot. Jean Bureau, the king's master of artillery, has up to 300 guns behind the wall. One shot goes through several men. :: attested=The attack on the camp and its guns. ; disputed=The number of guns and their size.
+phase 45 Three hundred guns :: His men attack the camp on foot. He alone stays on his white horse. Jean Bureau, the king's master of artillery, has up to 300 guns behind the wall. One shot goes through several men. :: attested=The attack on the camp and its guns. ; disputed=The number of guns and their size.
 phase 60 More men, more guns :: The rest of the English come up in groups and run into the same fire. For more than an hour they try to climb the wall. :: attested=The attack in groups, for more than an hour.
 phase 45 The Bretons :: A thousand Breton horsemen charge the English from the side. Talbot's horse is hit and falls on him, and an archer kills him with an axe. His son dies beside him. :: attested=The Breton attack and the deaths of Talbot and his son. ; disputed=The details of Talbot's death.
 phase 45 The end of a long war :: The English run for the river. In October Bordeaux gives up. After 116 years the Hundred Years' War is over, and guns have decided its last battle. :: attested=The rout, and about 4,000 English killed or captured.
 unit f_b a gun 300 culverin@#3f5f9a@kettle:0.7,great-gun@#3f5f9a@kettle:0.3 -35,-409,0,1300,40 Jean Bureau's guns :: From big cannon to guns held by one man.
 . | . | !. | !. | !. | .
-unit f_c a foot 4200 crossbow,arquebusier 18,-530,0,1200,110 Men behind the wall :: Archers, crossbowmen and gunners.
+unit f_c a foot 4200 crossbow:.6,handgunner-1450:.4 18,-530,0,1200,110 Men behind the wall :: Archers, crossbowmen and gunners.
 . | . | !*0.9963 | !*0.9926 | !. | !109,303 @0.2-1
 unit f_m a foot 1700 plate-man -48,-848,0,700,90 Men-at-arms :: Under Jacques de Chabannes and Jean de Bueil.
 . | . | 276,-395 | !*0.989 | !*0.9853 | !379,605 @0.1-1
@@ -29,9 +31,13 @@ unit f_a a foot 800 crossbow 1936,790,60,240,80 Archers in the priory :: The fir
 !~1073,73,30 @0.3-1 *0.9632 | 469,-441,0 | . | . | . | .
 unit f_h a horse 1000 plate-rider 1271,-2504,0,360,100 Breton cavalry :: They waited in the hills to the north.
 . | . | . | 2030,-1294 | !1505,602,300 @0-0.7 *0.9853 | !488,908,0
-unit e_t b horse 1300 plate-rider,longbow 3654,1201,300,360,90 John Talbot :: Earl of Shrewsbury, nearly 70. He fought without armour, because he had promised the French king never to wear it against him.
-!2172,910,290 @0-0.6 *0.973 | 863,831,220 | !291,158,180,420,80 *0.775 | !*0.595 | !*0.2799 | ~221,1060,0 *0.2079
+unit e_t b horse 1300 plate-rider,longbow 3654,1201,300,360,90 Talbot's horsemen :: They rode through the night and got down from their horses to attack the camp.
+!2172,910,290 @0-0.6 *0.973 | 863,831,220 | - | - | - | -
+unit e_td b foot 1299 plate-man,longbow 863,831,220,420,80 Talbot's men on foot :: They attacked the camp without their horses.
+- | - | !291,158,180,420,80 *0.775 | !*0.595 | !*0.2799 | ~221,1060,0 *0.2079
+unit e_tj b horse 1 talbot 3600,1230,300,10,10 John Talbot :: Earl of Shrewsbury, nearly 70. He wore a cap and a red cloak and no armour, because he had promised the French king never to wear it against him.
+2110,930,290 @0-0.6 | 800,760,220 | 300,330,180 | . | !300,300,180 *0.02 | .
 unit e_l b foot 3000 longbow,plate-man 5139,1833,290,460,110 Viscount Lisle and the English foot :: Talbot's son had landed with them in spring.
 4280,1684 | 2153,1281,250 | 627,710,200 | !87,219,180,560,100 *0.73 | !*0.505 | ~-155,909,0 *0.4149
-unit e_g b foot 2700 swordsman,crossbow 5075,1924,290,460,110 Gascons :: People of the south-west who preferred the king of England.
+unit e_g b foot 2700 foot-1400,crossbow 5075,1924,290,460,110 Gascons :: People of the south-west who preferred the king of England.
 - | 3281,1505,260 | 1617,1359,220 | !842,861,190 *0.865 | !*0.658 | ~1406,1890,0 *0.55

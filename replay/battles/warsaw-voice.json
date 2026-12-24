@@ -33,5 +33,79 @@
   "In secret, Marshal Piłsudski has gathered his best divisions, in the south. On the sixteenth of August, they march north. There is almost nobody in front of them.",
   "In four days, they come up behind the whole Soviet front. The order to retreat comes too late. The cavalry that could have helped is far away.",
   "Some sixty-five thousand men are taken prisoner. People call it the miracle on the Vistula. Poland keeps its freedom, for nineteen years."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.59
+   ],
+   [
+    19.19,
+    17.11
+   ],
+   [
+    37.11,
+    13.73
+   ],
+   [
+    51.64,
+    11.67
+   ],
+   [
+    64.11,
+    15.24
+   ],
+   [
+    80.15,
+    10.93
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وعشرين. تريد روسيا نقل ثورتها إلى ألمانيا عبر بولندا. سارت جيوش المارشال توخاتشيفسكي ستمئة كيلومتر في ستة أسابيع. وارسو أمامها. ويحزم الدبلوماسيون الأجانب حقائبهم.",
+   "في الثالث عشر من أغسطس يأخذ الجيش الأحمر رادزيمين، وهي بلدة صغيرة على بعد خمسة وعشرين كيلومترًا من وارسو. يخرج عمال وطلاب لمساعدة الجنود. وبعد يومين من القتال تعود البلدة بولندية.",
+   "شمال المدينة يهاجم الجنرال سيكورسكي رغم قلة عدده. يحرق فرسان بولنديون محطة لاسلكي لجيش سوفيتي. وكان البولنديون قد فكوا الشيفرات السوفيتية أيضًا.",
+   "حشد المارشال بيوسودسكي سرًا أفضل فرقه خلف نهر فيبش. في السادس عشر من أغسطس تزحف شمالًا. ولا يكاد يقف أمامها أحد.",
+   "في أربعة أيام يصلون خلف الجبهة السوفيتية كلها. ويأتي أمر توخاتشيفسكي بالانسحاب متأخرًا. أما فرسان بوديوني، الذين كان يمكن أن يساعدوا، فبعيدون قرب لفوف.",
+   "يؤسر نحو خمسة وستين ألف رجل، ويعبر آخرون إلى ألمانيا حيث يُحتجزون. وتحتفظ بولندا بحريتها تسعة عشر عامًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.26
+   ],
+   [
+    17.86,
+    14.72
+   ],
+   [
+    33.37,
+    12.95
+   ],
+   [
+    47.13,
+    10.91
+   ],
+   [
+    58.83,
+    11.57
+   ],
+   [
+    71.2,
+    9.17
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz yirmi. Rusya devrimini Polonya üzerinden Almanya'ya taşımak ister. Mareşal Tuhaçevski'nin orduları altı haftada altı yüz kilometre yürümüştür. Varşova önlerindedir. Yabancı diplomatlar bavullarını toplar.",
+   "On üç Ağustos'ta Kızıl Ordu, Varşova'ya yirmi beş kilometre uzaktaki küçük Radzymin kasabasını alır. İşçiler ve öğrenciler askerlere yardıma çıkar. İki günlük dövüşten sonra kasaba yeniden Polonyalılarındır.",
+   "Kentin kuzeyinde General Sikorski sayıca az olmasına karşın saldırır. Polonyalı atlılar bir Sovyet ordusunun telsiz istasyonunu yakar. Polonyalılar Sovyet şifrelerini de çözmüştür.",
+   "Mareşal Piłsudski en iyi tümenlerini gizlice Wieprz Nehri'nin ardında toplamıştır. On altı Ağustos'ta kuzeye yürürler. Önlerinde neredeyse kimse yoktur.",
+   "Dört günde bütün Sovyet cephesinin arkasına çıkarlar. Tuhaçevski'nin çekilme emri çok geç gelir. Yardım edebilecek olan Budyonni'nin süvarisi uzakta, Lwów yakınındadır.",
+   "Altmış beş bin kadar kişi esir alınır, başkaları Almanya'ya geçer ve orada gözaltına alınır. Polonya özgürlüğünü on dokuz yıl korur."
+  ]
+ }
 }

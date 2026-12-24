@@ -53,5 +53,119 @@
   "Now come the men Hannibal brought home from Italy. They have not yet struck a blow. The two lines are evenly matched in numbers, in courage and in weapons. Neither gives way.",
   "Then the horsemen come back. Masinissa and Laelius strike Hannibal's line from behind. Most of his veterans die where they stand. On open ground, few who run get away.",
   "Hannibal escapes with a few riders, and tells Carthage to make peace. About twenty thousand of his men are dead. The Second Punic War is over."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    20.34
+   ],
+   [
+    21.94,
+    12.16
+   ],
+   [
+    34.89,
+    14.83
+   ],
+   [
+    50.52,
+    10.79
+   ],
+   [
+    62.12,
+    18.27
+   ],
+   [
+    81.19,
+    16.28
+   ],
+   [
+    98.27,
+    13.77
+   ],
+   [
+    112.84,
+    14.51
+   ],
+   [
+    128.15,
+    14.01
+   ],
+   [
+    142.96,
+    17.56
+   ]
+  ],
+  "lines": [
+   "عام مئتين واثنين قبل الميلاد. التقى سكيبيو وحنبعل ولم يتفقا. يشكل حنبعل ثلاثة صفوف منفصلة خلف ستار من ثمانين فيلًا. ويرتب سكيبيو وحداته واحدة خلف الأخرى تاركًا ممرات مستقيمة عبر جيشه ويخفيها بالقوات الخفيفة.",
+   "بعد مناوشات بين الفرسان النوميديين يرسل حنبعل الأفيال. تدوي الأبواق والقرون الرومانية على طول الصف فيفزع بعض الحيوانات على الفور.",
+   "تتراجع القوات الخفيفة عبر الممرات فتتبعها الأفيال تحت الرماح من الجانبين. وتنحرف أخرى يسارًا نحو نوميديي حنبعل أنفسهم، فيهجم ماسينيسا في خضم الفوضى.",
+   "يطرد ماسينيسا على جناح ولايليوس على الآخر فرسان حنبعل من الساحة ويلاحقونهم. ويبقى المشاة يقاتلون وحدهم.",
+   "يلاقي الليغوريون والغال وأهل جزر البليار والمور الصف الروماني الأول ويصمدون مدة. ثم يشعرون أن الصف خلفهم تخلى عنهم، فينكسرون وينقلبون على القرطاجيين الذين لا يسمحون لهم بالمرور.",
+   "يربك القرطاجيون والليبيون الصف الروماني الأول حتى يأتي ضباطه بالصف الثاني. يُقتل معظم صف حنبعل الثاني. ويرفض إدخال الناجين إلى صفه الثالث فيتدفقون إلى الجانبين.",
+   "الأرض بين الجيشين زلقة بالدم ومكدسة بالجثث. يستدعي سكيبيو المطاردين ويُخلي الجرحى ويمد صفيه الثاني والثالث إلى الطرفين ليصنع جبهة واحدة طويلة.",
+   "الصف الثالث لحنبعل، وهم الرجال الذين عاد بهم من إيطاليا، لم يضرب بعد ضربة واحدة. الصفان متقاربان عددًا وشجاعة وسلاحًا، ولا يتراجع أي منهما.",
+   "يعود ماسينيسا ولايليوس من المطاردة وينقضان على مؤخرة صف حنبعل. يموت معظم رجاله حيث وقفوا. وفي أرض مكشوفة مستوية قليل ممن يفرون ينجو.",
+   "قُتل نحو عشرين ألفًا من رجال حنبعل وأُسر عدد مقارب، مقابل نحو ألف وخمسمئة روماني. ينجو حنبعل إلى حضرموت مع بضعة فرسان وينصح قرطاج بالصلح. انتهت الحرب البونيقية الثانية."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.41
+   ],
+   [
+    20.01,
+    9.56
+   ],
+   [
+    30.37,
+    13.65
+   ],
+   [
+    44.82,
+    8.91
+   ],
+   [
+    54.53,
+    14.51
+   ],
+   [
+    69.84,
+    14.02
+   ],
+   [
+    84.65,
+    12.85
+   ],
+   [
+    98.3,
+    10.59
+   ],
+   [
+    109.69,
+    11.89
+   ],
+   [
+    122.38,
+    14.8
+   ]
+  ],
+  "lines": [
+   "Milattan önce iki yüz iki. Scipio ile Hannibal görüşmüş, anlaşamamıştır. Hannibal seksen fillik bir perdenin ardında üç ayrı hat kurar. Scipio birliklerini arka arkaya dizer, ordusunun içinde düz koridorlar bırakır ve bunları hafif birliklerle gizler.",
+   "Numidya atlıları arasında biraz çatışmadan sonra Hannibal filleri sürer. Bütün Roma hattında borular öter ve bazı hayvanlar hemen ürker.",
+   "Hafif birlikler koridorlardan çekilir, filler iki yandan yağan ciritlerin altında onları izler. Kimisi sola, Hannibal'ın kendi Numidyalılarına sapar; Masinissa karışıklığın içine hücum eder.",
+   "Bir kanatta Masinissa, ötekinde Laelius Hannibal'ın atlılarını alandan sürüp peşlerine düşer. Piyade tek başına dövüşmeye kalır.",
+   "Ligurlar, Galyalılar, Balearliler ve Mağribiler Roma ön hattını karşılar ve bir süre tutar. Sonra arkadaki hattın kendilerini bıraktığını düşünür, bozulur ve geçmelerine izin vermeyen Kartacalılara döner.",
+   "Kartacalılar ve Libyalılar Roma ön hattını karıştırır, ta ki subaylar ikinci hattı getirene dek. Hannibal'ın ikinci hattının çoğu biçilir. Hannibal sağ kalanları üçüncü hattına almaz, onlar da yanlara akar.",
+   "Ordular arasındaki yer kandan kaygan, cesetlerle doludur. Scipio kovalayanları geri çağırır, yaralıları taşıtır, ikinci ve üçüncü hatlarını uçlara çıkarıp tek uzun bir cephe yapar.",
+   "Hannibal'ın üçüncü hattı, İtalya'dan getirdiği adamlar, henüz tek vuruş yapmamıştır. İki hat sayı, cesaret ve silahça denktir ve hiçbiri geri adım atmaz.",
+   "Masinissa ve Laelius kovalamadan döner ve Hannibal'ın hattının arkasına çullanır. Askerlerinin çoğu durduğu yerde ölür. Açık, düz arazide kaçanların pek azı kurtulur.",
+   "Hannibal'ın yaklaşık yirmi bin askeri ölmüş, bir o kadarı esir düşmüştür; Roma'nın kaybı bin beş yüz kadardır. Hannibal birkaç atlıyla Hadrumetum'a kaçar ve Kartaca'ya barış yapmasını söyler. İkinci Pön Savaşı bitmiştir."
+  ]
+ }
 }

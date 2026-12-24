@@ -28,5 +28,69 @@
   "Then Yi's fleet turns round, and spreads out in a half circle, like a crane that opens its wings. Heavy ships, and turtle ships with covered decks, stand in the middle.",
   "The Japanese want to come close, and climb aboard. The Korean cannon keep them away, and break them up, one by one.",
   "Fourteen Japanese ships, which had stayed back, escape. Their commander, Wakizaka, gets away too. Two days later, Yi smashes another fleet."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.96
+   ],
+   [
+    18.56,
+    9.14
+   ],
+   [
+    28.5,
+    11.63
+   ],
+   [
+    40.93,
+    8.74
+   ],
+   [
+    50.47,
+    11.0
+   ]
+  ],
+  "lines": [
+   "عام ألف وخمسمئة واثنين وتسعين. لدى واكيزاكا ياسوهارو ثلاث وسبعين سفينة في المضيق الضيق. يعرف الأميرال يي سون سين أن الماء هناك أضيق من سفنه الثقيلة، فيرسل بضع سفن لتُطارَد.",
+   "تستدير السفن الكورية وتجدف مبتعدة. فيتبعها اليابانيون إلى خارج المضيق وإلى الخليج المفتوح.",
+   "يستدير أسطول يي وينتشر في نصف دائرة ككركي يفتح جناحيه. تقف سفن السلحفاة والسفن الثقيلة في الوسط والأخف عند الطرفين.",
+   "تريد السفن اليابانية الاقتراب والاقتحام. تبعدها المدافع الكورية وتحطمها واحدة بعد أخرى.",
+   "تنجو أربع عشرة سفينة يابانية بقيت في الخلف، وينجو واكيزاكا أيضًا. وبعد يومين يحطم يي أسطولًا آخر في أنغولبو."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.85
+   ],
+   [
+    15.45,
+    6.37
+   ],
+   [
+    22.62,
+    10.47
+   ],
+   [
+    33.88,
+    6.94
+   ],
+   [
+    41.63,
+    8.29
+   ]
+  ],
+  "lines": [
+   "Yıl bin beş yüz doksan iki. Wakizaka Yasuharu'nun dar boğazda yetmiş üç gemisi vardır. Amiral Yi Sun-sin oradaki suyun ağır gemilerine dar geldiğini bilir. Kovalansınlar diye birkaç gemi yollar.",
+   "Kore gemileri dönüp kürek çekerek uzaklaşır. Japonlar peşlerinden boğazdan açık körfeze çıkar.",
+   "Yi'nin donanması döner ve kanatlarını açan bir turna gibi yarım daireye yayılır. Ortada kaplumbağa gemileri ve ağır gemiler, uçlarda hafifler durur.",
+   "Japon gemileri yaklaşıp borda etmek ister. Kore topları onları uzak tutar ve birer birer parçalar.",
+   "Geride kalan on dört Japon gemisi kaçar. Wakizaka da kurtulur. İki gün sonra Yi, Angolpo'da başka bir donanmayı ezer."
+  ]
+ }
 }

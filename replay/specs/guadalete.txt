@@ -30,3 +30,4 @@ unit v_r b horse 2500 visigoth-rider 900,1000,180,460,80 Visigoth cavalry, left 
 900,400 | !850,260 *0.9527 | 1500,1000,60 | 2100,1500,60 *0.9053 | . | 2600,2100
 unit v_k b horse 2000 housecarl 0,1250,180,360,80 Roderic and his guard :: The king himself was in the middle.
 0,650 | . | . | !50,560 *0.7633 | !50,820 *0.1479 | *0.1006
+doubt disputed What is known :: The field, the numbers and the course of the battle are all uncertain. The replay follows modern reconstructions.

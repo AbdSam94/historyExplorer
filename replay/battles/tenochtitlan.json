@@ -294,15 +294,15 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
+     "spanish-1520",
      0.8
     ],
     [
-     "arquebusier",
+     "spanish-1520-gun",
      0.1
     ],
     [
-     "conquistador-crossbow",
+     "spanish-1520-crossbow",
      0.1
     ]
    ],
@@ -792,15 +792,15 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
+     "spanish-1520",
      0.8
     ],
     [
-     "arquebusier",
+     "spanish-1520-gun",
      0.1
     ],
     [
-     "conquistador-crossbow",
+     "spanish-1520-crossbow",
      0.1
     ]
    ],
@@ -1045,7 +1045,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador-rider",
+     "spanish-1520-rider",
      1.0
     ]
    ],
@@ -1717,15 +1717,15 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "conquistador",
+     "spanish-1520",
      0.8
     ],
     [
-     "arquebusier",
+     "spanish-1520-gun",
      0.1
     ],
     [
-     "conquistador-crossbow",
+     "spanish-1520-crossbow",
      0.1
     ]
    ],

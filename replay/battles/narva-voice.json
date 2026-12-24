@@ -33,5 +33,79 @@
   "The Russian cavalry swims away. The infantry runs for the only bridge, and it breaks under the weight. Hundreds drown.",
   "Two young guard regiments make a fort of wagons, and hold until dark. In the south, others stand too. But they cannot reach each other.",
   "In the night, the Russians give up. They may go home, but without their guns. Peter has learned his lesson. He builds a new army. Nine years later, it will meet Charles again, at Poltava."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    23.58
+   ],
+   [
+    25.18,
+    12.53
+   ],
+   [
+    38.5,
+    7.7
+   ],
+   [
+    47.0,
+    8.95
+   ],
+   [
+    56.75,
+    14.87
+   ],
+   [
+    72.42,
+    11.53
+   ]
+  ],
+  "lines": [
+   "عام ألف وسبعمئة. الملك كارل الثاني عشر عمره ثمانية عشر. سار أسبوعًا عبر أرض محروقة لينقذ نارفا. يقف نحو عشرة آلاف وخمسمئة رجل متعب أمام معسكر محصن فيه من الروس أكثر من ثلاثة أضعافهم. وكان القيصر بطرس قد رحل في اليوم السابق.",
+   "في الثانية بعد الظهر تبدأ عاصفة ثلجية تهب مباشرة في وجوه الروس فلا يرون ثلاثين خطوة. ويلقي السويديون حزم الأغصان في الخندق.",
+   "خلال ربع ساعة يصبح السويديون في الداخل في موضعين. يستديرون يمينًا ويسارًا ويطوون الصف.",
+   "يسبح الفرسان الروس مبتعدين. ويركض المشاة إلى الجسر الوحيد فينكسر تحت الثقل ويغرق المئات.",
+   "يصنع فوجان فتيان من الحرس حصنًا من العربات ويصمدان حتى الظلام. وفي الجنوب يثبت رجال الجنرال فايده أيضًا. لكنهم لا يستطيعون الوصول بعضهم إلى بعض.",
+   "في الليل يستسلم الروس. يُسمح لهم بالعودة لكن بلا مدافعهم. يبني بطرس جيشًا جديدًا يهزم كارل بعد تسع سنوات في بولتافا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.77
+   ],
+   [
+    20.37,
+    10.4
+   ],
+   [
+    31.58,
+    5.65
+   ],
+   [
+    38.03,
+    7.26
+   ],
+   [
+    46.09,
+    10.8
+   ],
+   [
+    57.68,
+    10.15
+   ]
+  ],
+  "lines": [
+   "Yıl bin yedi yüz. Kral On ikinci Karl on sekiz yaşındadır. Narva'yı kurtarmak için bir hafta yakılmış topraklardan yürümüştür. Yaklaşık on bin beş yüz yorgun asker, içinde üç katından fazla Rus bulunan tahkimli bir kampın önündedir. Çar Petro bir gün önce ayrılmıştır.",
+   "Öğleden sonra ikide kar fırtınası başlar ve doğruca Rusların yüzüne eser. Otuz adım öteyi göremezler. İsveçliler hendeğe çalı demetleri atar.",
+   "Çeyrek saat içinde İsveçliler iki yerden içeridedir. Sağa sola dönüp hattı dürerler.",
+   "Rus süvarisi yüzerek kaçar. Piyade tek köprüye koşar, köprü ağırlıktan kırılır. Yüzlercesi boğulur.",
+   "İki genç muhafız alayı arabalardan bir kale yapıp karanlığa dek dayanır. Güneyde General Weide'nin askerleri de direnir. Ama birbirlerine ulaşamazlar.",
+   "Geceleyin Ruslar teslim olur. Yurtlarına dönebilirler ama topları olmadan. Petro yeni bir ordu kurar ve o ordu dokuz yıl sonra Poltava'da Karl'ı yener."
+  ]
+ }
 }

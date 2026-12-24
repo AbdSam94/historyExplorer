@@ -38,5 +38,89 @@
   "An arrow hits Hardrada in the throat. Tostig fights on, and is killed too. The wall of shields breaks open.",
   "Fresh men come running, from the ships, twenty-six kilometres away. For a moment, their attack stops the English. Then their leader falls as well.",
   "About three hundred ships came to England. Twenty-four are enough, to take the survivors home. But King Harold has no time to rest. Three days later, William of Normandy lands in the south."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.25
+   ],
+   [
+    18.85,
+    9.24
+   ],
+   [
+    28.89,
+    9.69
+   ],
+   [
+    39.38,
+    12.56
+   ],
+   [
+    52.74,
+    7.94
+   ],
+   [
+    61.49,
+    12.25
+   ],
+   [
+    74.53,
+    12.36
+   ]
+  ],
+  "lines": [
+   "عام ألف وستة وستين. ينتظر هارالد هاردرادا ملك النرويج وتوستيغ، شقيق الملك الإنجليزي نفسه، رهائن من يورك هنا. وبدلًا منهم يصل هارولد ملك إنجلترا بجيش بعد مسير سريع من لندن.",
+   "يُعزل النرويجيون الذين على الجانب القريب من النهر. يُقتل بعضهم ويركض الباقون نحو الجسر.",
+   "يمسك نرويجي عملاق بفأس الجسر الضيق وحده. وأخيرًا يطفو أحدهم تحت الجسر ويطعنه من الأسفل.",
+   "يتدفق الإنجليز عبر النهر. على الأرض الأعلى يشبك النرويجيون تروسهم، لكن كثيرين تركوا دروعهم في السفن. ويتضارب الصفان ساعات.",
+   "يصيب سهم هاردرادا في الحلق. يواصل توستيغ القتال ويُقتل هو أيضًا. وينكسر الجدار.",
+   "يركض أوستين أوري ستة وعشرين كيلومترًا من السفن برجال لم يقاتلوا بعد. يوقف هجومه الإنجليز لحظة ثم يسقط هو أيضًا.",
+   "جاءت إلى إنجلترا نحو ثلاثمئة سفينة، وتكفي أربع وعشرون لإعادة الناجين. وبعد ثلاثة أيام ينزل ويليام النورماندي في الجنوب."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.97
+   ],
+   [
+    16.57,
+    5.25
+   ],
+   [
+    22.62,
+    8.83
+   ],
+   [
+    32.25,
+    10.76
+   ],
+   [
+    43.8,
+    6.12
+   ],
+   [
+    50.73,
+    8.94
+   ],
+   [
+    60.46,
+    10.07
+   ]
+  ],
+  "lines": [
+   "Yıl bin altmış altı. Norveç kralı Harald Hardrada ve İngiliz kralının öz kardeşi Tostig burada York'tan gelecek rehineleri bekler. Onların yerine İngiltere Kralı Harold, Londra'dan hızlı bir yürüyüşle ordusuyla gelir.",
+   "Nehrin yakın yanındaki Norveçliler yalıtılır. Kimi ölür, kalanı köprüye koşar.",
+   "Baltalı dev bir Norveçli dar köprüyü tek başına tutar. Sonunda biri köprünün altına süzülüp ona aşağıdan mızrak saplar.",
+   "İngilizler karşıya akar. Yüksek yerde Norveçliler kalkanlarını kenetler, ama birçoğu zırhını gemide bırakmıştır. İki hat saatlerce birbirini biçer.",
+   "Bir ok Hardrada'yı boğazından vurur. Tostig dövüşmeyi sürdürür, o da ölür. Duvar yarılır.",
+   "Eystein Orre dinç askerlerle gemilerden yirmi altı kilometre koşar. Saldırısı İngilizleri bir an durdurur, sonra o da düşer.",
+   "İngiltere'ye yaklaşık üç yüz gemi gelmişti. Kurtulanları götürmeye yirmi dördü yeter. Üç gün sonra Normandiyalı William güneyde karaya çıkar."
+  ]
+ }
 }

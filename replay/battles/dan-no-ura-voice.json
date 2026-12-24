@@ -33,5 +33,79 @@
   "One of their generals turns his ships against his own side, and tells the enemy which ship the emperor is on. Archers shoot the steersmen, and the Taira ships drift.",
   "The Taira see that it is over. Many jump into the sea. The emperor's grandmother takes the boy in her arms, and jumps too.",
   "Divers find the holy mirror, and the jewel. The sword stays lost. The winners set up Japan's first government of warriors, in Kamakura."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.7
+   ],
+   [
+    18.3,
+    11.79
+   ],
+   [
+    30.89,
+    11.93
+   ],
+   [
+    43.62,
+    13.12
+   ],
+   [
+    57.54,
+    10.89
+   ],
+   [
+    69.23,
+    12.65
+   ]
+  ],
+  "lines": [
+   "عام ألف ومئة وخمسة وثمانين. خسر التايرا كل شيء على البر. على سفنهم الإمبراطور أنتوكو، وعمره ست سنوات، وجدته والكنوز المقدسة. ويأتي يوشيتسونه من الشرق بسفن أكثر.",
+   "في الصباح يجري التيار شرقًا. يعرف التايرا هذه المياه، فينجرفون نحو العدو في ثلاثة أسراب ويرمون من الأمام والجانبين.",
+   "نحو الظهر تصبح السفن جنبًا إلى جنب ويتقاتل الرجال بالسيوف من سطح إلى سطح. ثم يتغير التيار ويدفع التايرا إلى الخلف.",
+   "يوجه تاغوتشي شيغيوشي سفنه ضد جانبه ويخبر الميناموتو في أي سفينة يوجد الإمبراطور. يرمي رماتهم موجهي الدفة فتنجرف سفن التايرا.",
+   "يرى التايرا أن الأمر انتهى. يقفز كثيرون في البحر. وتأخذ جدة الإمبراطور الصبي بين ذراعيها وتقفز أيضًا.",
+   "يعثر الغواصون على المرآة والجوهرة، لكن السيف المقدس يبقى مفقودًا. ويقيم المنتصرون في كاماكورا أول حكومة محاربين في اليابان."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.41
+   ],
+   [
+    15.01,
+    9.77
+   ],
+   [
+    25.57,
+    8.69
+   ],
+   [
+    35.07,
+    12.27
+   ],
+   [
+    48.14,
+    8.09
+   ],
+   [
+    57.03,
+    8.58
+   ]
+  ],
+  "lines": [
+   "Yıl bin yüz seksen beş. Tairalar karada her şeyi yitirmiştir. Gemilerinde altı yaşındaki imparator Antoku, büyükannesi ve kutsal hazineler vardır. Yoşitsune doğudan daha çok gemiyle gelir.",
+   "Sabah akıntı doğuya doğrudur. Tairalar bu suları bilir. Üç filo halinde düşmanın üzerine süzülür, önden ve yanlardan ok atarlar.",
+   "Öğleye doğru gemiler yan yanadır, askerler güverteden güverteye kılıçla dövüşür. Sonra akıntı değişir ve Tairaları geri iter.",
+   "Taguchi Shigeyoshi gemilerini kendi tarafına çevirir ve Minamotolara imparatorun hangi gemide olduğunu söyler. Okçuları dümencileri vurur, Taira gemileri sürüklenir.",
+   "Tairalar her şeyin bittiğini görür. Birçoğu denize atlar. İmparatorun büyükannesi de çocuğu kucağına alıp atlar.",
+   "Dalgıçlar aynayı ve mücevheri bulur, kutsal kılıç ise kayıp kalır. Kazananlar Kamakura'da Japonya'nın ilk savaşçı yönetimini kurar."
+  ]
+ }
 }

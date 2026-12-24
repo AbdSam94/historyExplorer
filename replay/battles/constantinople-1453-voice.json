@@ -38,5 +38,89 @@
   "Before dawn, Mehmed sends in his Janissaries. Giustiniani, the Genoese commander, is badly wounded, and carried away. His men lose heart. And the Janissaries climb the broken wall.",
   "Constantine the Eleventh, the last emperor, dies somewhere near the breach. Nobody is sure how. Ottoman troops pour through the streets, to the great church of Hagia Sophia. In the harbour, some of the ships escape.",
   "About four thousand five hundred of the defenders and citizens are dead. Thirty to fifty thousand are enslaved. Mehmed makes the city his capital. The Roman empire of the east, after more than a thousand years, is gone."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    21.63
+   ],
+   [
+    23.23,
+    14.96
+   ],
+   [
+    38.99,
+    17.26
+   ],
+   [
+    57.05,
+    13.93
+   ],
+   [
+    71.78,
+    13.05
+   ],
+   [
+    85.63,
+    15.49
+   ],
+   [
+    101.92,
+    13.16
+   ]
+  ],
+  "lines": [
+   "عام ألف وأربعمئة وثلاثة وخمسين. يصل محمد الثاني، وعمره إحدى وعشرون سنة، بنحو ثمانين ألف رجل وأكبر مدافع عُرفت حتى ذلك الحين. خلف الأسوار نحو سبعة آلاف مدافع، منهم ألفا أجنبي، على امتداد عشرين كيلومترًا من الأسوار.",
+   "تدك المدافع الضخمة وادي ليكوس أسبوعًا بعد أسبوع. يحتاج مدفع أوربان العملاق إلى نحو ثلاث ساعات للتلقيم. وكل ليلة يسد المدافعون الثغرات بالتراب والخشب والبراميل.",
+   "تمنع سلسلة الأسطول العثماني من دخول الميناء. فيأمر محمد بجر بعض سفنه على جذوع مشحمة فوق التل خلف غلطة وإنزالها في القرن الذهبي. وعلى المدافعين الآن حراسة ذلك السور أيضًا.",
+   "يبدأ الهجوم الأخير في الظلام. تتقدم القوات غير النظامية والمسيحية أولًا ثم أفواج الأناضول. تُرد عن المتراس، لكن المدافعين لا ينالون راحة.",
+   "يدفع محمد بالإنكشارية. يُصاب القائد الجنوي جوستنياني بجرح بليغ ويُحمل بعيدًا فتخور عزيمة رجاله. ويتسلق الإنكشارية السور المهدم.",
+   "يموت قسطنطين الحادي عشر في القتال قرب الثغرة ولا يعرف أحد كيف على وجه اليقين. تتدفق القوات العثمانية عبر الشوارع إلى آيا صوفيا. وتنجو بعض السفن في الميناء.",
+   "قُتل نحو أربعة آلاف وخمسمئة من المدافعين والأهالي واستُعبد ما بين ثلاثين ألفًا وخمسين ألفًا. ويجعل محمد المدينة عاصمته."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.98
+   ],
+   [
+    16.58,
+    11.99
+   ],
+   [
+    29.37,
+    14.95
+   ],
+   [
+    45.12,
+    12.16
+   ],
+   [
+    58.07,
+    10.79
+   ],
+   [
+    69.67,
+    12.61
+   ],
+   [
+    83.08,
+    9.22
+   ]
+  ],
+  "lines": [
+   "Yıl bin dört yüz elli üç. Yirmi bir yaşındaki İkinci Mehmed belki seksen bin asker ve o güne dek görülmüş en büyük toplarla gelir. Yirmi kilometrelik surların ardında iki bini yabancı, yaklaşık yedi bin savunmacı vardır.",
+   "Bombardlar Bayrampaşa vadisini haftalarca döver. Urban'ın dev topunu doldurmak yaklaşık üç saat sürer. Savunanlar her gece gedikleri toprak, kereste ve fıçılarla kapatır.",
+   "Bir zincir Osmanlı donanmasını limanın dışında tutar. Mehmed gemilerinin bir kısmını Galata'nın arkasındaki tepeden yağlı kütükler üstünde çektirip Haliç'e indirtir. Savunanlar artık o suru da tutmak zorundadır.",
+   "Son saldırı karanlıkta başlar. Önce başıbozuklar ve Hristiyan birlikler, sonra Anadolu alayları ilerler. Şarampolden geri atılırlar ama savunanlar hiç dinlenemez.",
+   "Mehmed yeniçerilerini sürer. Cenevizli komutan Giustiniani ağır yaralanıp taşınır, askerlerinin cesareti kırılır. Yeniçeriler yıkık sura tırmanır.",
+   "On birinci Konstantin gediğin yanındaki dövüşte ölür, nasıl öldüğünü kimse kesin bilmez. Osmanlı birlikleri sokaklardan Ayasofya'ya akar. Limandaki gemilerin bir kısmı kaçar.",
+   "Savunanlardan ve halktan yaklaşık dört bin beş yüz kişi ölmüş, otuz bin ila elli bin kişi köle edilmiştir. Mehmed kenti başkenti yapar."
+  ]
+ }
 }

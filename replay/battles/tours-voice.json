@@ -33,5 +33,79 @@
   "Then word spreads that Franks are robbing the camp. Part of the cavalry turns back, to save its loot. So, at least, say Arab writers of later times.",
   "Abd al-Rahman tries to stop his men, and he is killed. Darkness ends the fighting.",
   "At dawn, the Franks form up again. But nobody comes. The tents are standing, and they are empty. The army has gone in the night. Older books say that this battle saved Christian Europe. Others see the end of a large raid. Charles is remembered as Charles Martel, the hammer."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.15
+   ],
+   [
+    18.75,
+    7.92
+   ],
+   [
+    27.48,
+    12.72
+   ],
+   [
+    41.0,
+    8.48
+   ],
+   [
+    50.29,
+    5.76
+   ],
+   [
+    56.85,
+    7.18
+   ]
+  ],
+  "lines": [
+   "عام سبعمئة واثنين وثلاثين. توغل عبد الرحمن والي الأندلس بغاراته عميقًا في فرنسا. يسد شارل، أقوى رجال الفرنجة، الطريق بجيشه على أرض مرتفعة مشجرة. ولنحو أسبوع لا يهاجم أي طرف.",
+   "أخيرًا يهجم الفرسان الأمويون. يقف الفرنجة راجلين كتفًا إلى كتف بالتروس والفؤوس.",
+   "يعود الفرسان مرة بعد مرة. يخترق بعضهم المربع لكنه ينغلق ثانية. يكتب مؤرخ من ذلك الزمن أن أهل الشمال وقفوا ثابتين كالجدار.",
+   "ينتشر خبر أن الفرنجة ينهبون المعسكر. فيعود جزء من الفرسان لإنقاذ غنائمهم.",
+   "يحاول عبد الرحمن إيقاف رجاله فيُقتل. وينهي الظلام القتال.",
+   "عند الفجر يصطف الفرنجة ثانية لكن لا يأتي أحد. الخيام قائمة والجيش قد رحل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.94
+   ],
+   [
+    16.54,
+    6.51
+   ],
+   [
+    23.85,
+    10.81
+   ],
+   [
+    35.47,
+    6.79
+   ],
+   [
+    43.05,
+    5.66
+   ],
+   [
+    49.51,
+    5.91
+   ]
+  ],
+  "lines": [
+   "Yıl yedi yüz otuz iki. Endülüs valisi Abdurrahman Fransa'nın içlerine akın yapmıştır. Frankların en güçlü adamı Charles ağaçlı bir yükseltide ordusuyla yolu keser. Bir haftaya yakın iki taraf da saldırmaz.",
+   "Sonunda Emevî süvarisi hücum eder. Franklar yaya, omuz omuza, kalkan ve baltalarla durur.",
+   "Atlılar tekrar tekrar gelir. Kimi karenin içine dalar ama kare yeniden kapanır. Dönemin bir tarihçisi kuzeylilerin duvar gibi kıpırtısız durduğunu yazar.",
+   "Frankların kampı soyduğu haberi yayılır. Süvarinin bir bölümü ganimetini kurtarmak için geri döner.",
+   "Abdurrahman askerlerini durdurmaya çalışırken öldürülür. Dövüşü karanlık bitirir.",
+   "Şafakta Franklar yeniden dizilir ama gelen yoktur. Çadırlar durmaktadır, ordu gitmiştir."
+  ]
+ }
 }

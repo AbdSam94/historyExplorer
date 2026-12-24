@@ -33,5 +33,79 @@
   "As it gets dark, Romanos orders the army to turn back. The right wing does not understand the signal. And the man who leads the rear, Andronikos Doukas, hates the emperor. He simply marches away.",
   "The Turks charge. The right wing breaks first, and then the left. In the middle, the emperor is surrounded, with his Varangian guards.",
   "Romanos is wounded, and taken prisoner. Alp Arslan treats him well, and lets him go, for a ransom. But civil war breaks out in the empire. Within twenty years, most of Anatolia is Turkish."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    16.92
+   ],
+   [
+    18.52,
+    14.08
+   ],
+   [
+    33.39,
+    10.27
+   ],
+   [
+    44.47,
+    14.56
+   ],
+   [
+    59.82,
+    11.43
+   ],
+   [
+    72.06,
+    15.27
+   ]
+  ],
+  "lines": [
+   "عام ألف وواحد وسبعين. يريد الإمبراطور رومانوس طرد الأتراك من أرمينيا. أرسل نحو نصف جيشه إلى خلاط ولم يعد أبدًا. وغيّر فرسان أتراك في خدمته ولاءهم. ومع ذلك يهاجم.",
+   "يتقدم البيزنطيون في خط واحد طويل. يشكل فرسان ألب أرسلان هلالًا طوله نحو أربعة كيلومترات. يتراجع الوسط ببطء بينما يرمي الطرفان السهام على جانبي الخط.",
+   "في آخر العصر يصل الإمبراطور إلى المعسكر السلجوقي فلا يجد من يقاتله. وقد عانى الجناحان كثيرًا.",
+   "مع حلول الظلام يأمر رومانوس الجيش بالعودة. لا يفهم الجناح الأيمن الإشارة. وأندرونيكوس دوكاس، الذي يقود المؤخرة ويكره الإمبراطور، يرحل ببساطة.",
+   "يهجم السلاجقة. ينكسر الجناح الأيمن أولًا ثم الأيسر. ويُحاصر الوسط وفيه الإمبراطور وحرسه من الفارانجيين.",
+   "يقع رومانوس الجريح أسيرًا. يعامله ألب أرسلان معاملة حسنة ويطلقه بفدية. لكن حربًا أهلية تندلع في الإمبراطورية، وخلال عشرين عامًا يصبح معظم الأناضول تركيًا."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.35
+   ],
+   [
+    16.95,
+    11.86
+   ],
+   [
+    29.61,
+    7.34
+   ],
+   [
+    37.75,
+    10.96
+   ],
+   [
+    49.52,
+    8.67
+   ],
+   [
+    58.98,
+    12.15
+   ]
+  ],
+  "lines": [
+   "Yıl bin yetmiş bir. İmparator Romanos Türkleri Ermenistan'dan sürmek ister. Ordusunun yaklaşık yarısını Ahlat'a yollamıştır ve o birlik hiç dönmez. Ücretli Türk atlıları taraf değiştirmiştir. O yine de saldırır.",
+   "Bizanslılar tek uzun hat halinde ilerler. Alparslan'ın atlıları yaklaşık dört kilometrelik bir hilal kurar. Ortası yavaşça çekilirken uçları hattın iki yanını oka tutar.",
+   "İkindi sonu imparator Selçuklu kampına varır ama dövüşecek kimse yoktur. Kanatlar ağır kayıp vermiştir.",
+   "Hava kararırken Romanos orduya dönmesini emreder. Sağ kanat işareti anlamaz. Arkayı yöneten ve imparatordan nefret eden Andronikos Doukas çekip gider.",
+   "Selçuklular hücum eder. Önce sağ, sonra sol kanat bozulur. İmparator ve Vareg muhafızlarının bulunduğu merkez kuşatılır.",
+   "Yaralı Romanos esir düşer. Alparslan ona iyi davranır ve fidye karşılığı bırakır. Ama imparatorlukta iç savaş çıkar ve yirmi yıl içinde Anadolu'nun çoğu Türklerin olur."
+  ]
+ }
 }

@@ -300,7 +300,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.5
+    ],
+    [
+     "junk-guns",
+     0.5
     ]
    ],
    "fight": [
@@ -564,7 +568,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.5
+    ],
+    [
+     "junk-guns",
+     0.5
     ]
    ],
    "fight": [
@@ -828,7 +836,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.5
+    ],
+    [
+     "junk-guns",
+     0.5
     ]
    ],
    "fight": [
@@ -1752,7 +1764,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.6
+    ],
+    [
+     "junk-guns",
+     0.4
     ]
    ],
    "fight": [
@@ -2026,7 +2042,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.6
+    ],
+    [
+     "junk-guns",
+     0.4
     ]
    ],
    "fight": [
@@ -2300,7 +2320,11 @@
    "look": [
     [
      "junk",
-     1.0
+     0.6
+    ],
+    [
+     "junk-guns",
+     0.4
     ]
    ],
    "fight": [
@@ -2610,6 +2634,52 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "firepots",
+   "r": -1850,
+   "f": -650,
+   "width": 500,
+   "depth": 60,
+   "to": [
+    -2010,
+    0
+   ],
+   "count": 3,
+   "from": "08:30",
+   "until": "09:20",
+   "note": "Smoke, bombs and rockets between the ships are attested; the places are a guess."
+  },
+  {
+   "kind": "rockets",
+   "r": -280,
+   "f": -1250,
+   "width": 420,
+   "count": 3,
+   "to": [
+    -330,
+    -250
+   ],
+   "from": "08:30",
+   "until": "09:20",
+   "note": "Smoke, bombs and rockets between the ships are attested; the places are a guess."
+  },
+  {
+   "kind": "firepots",
+   "r": 1170,
+   "f": -700,
+   "width": 500,
+   "depth": 60,
+   "to": [
+    1170,
+    -80
+   ],
+   "count": 3,
+   "from": "08:30",
+   "until": "09:20",
+   "note": "Smoke, bombs and rockets between the ships are attested; the places are a guess."
+  }
  ],
  "sky": [
   {

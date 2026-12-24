@@ -33,5 +33,79 @@
   "The others come down, behind the left wing. The right wing gives way too.",
   "Only the guard is left, seven hundred men, in a half circle that grows smaller, and smaller. Genghis Khan wants the prince alive. Jalal al-Din takes a fresh horse, and charges once more, to win some room.",
   "Then he turns, throws off his armour, and rides off the bank, from about nine metres high, into the river. Genghis Khan stops his archers. A father, he is said to have told his sons, should wish for such a son. The prince reaches India, with some four thousand men."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.77
+   ],
+   [
+    19.37,
+    10.34
+   ],
+   [
+    30.51,
+    12.43
+   ],
+   [
+    43.74,
+    9.44
+   ],
+   [
+    53.98,
+    12.98
+   ],
+   [
+    67.76,
+    19.74
+   ]
+  ],
+  "lines": [
+   "بعد انتصار بروان ترك نصف الجيش الأمير جلال الدين. يريد العبور إلى الهند. لكن جنكيز خان سار ليلًا ونهارًا، وعند فجر الرابع والعشرين من نوفمبر ألف ومئتين وواحد وعشرين يقف بين الأمير والتلال.",
+   "النهر على يمين الخوارزميين وحافة جبلية على يسارهم. لا يستطيع أحد الالتفاف حولهم. ويُرد جناح أوقطاي.",
+   "يهجم جلال الدين على قلب المغول ويرده. وفي أثناء ذلك يقود بيلا نويان رجالًا مختارين فوق الحافة. ويسقط كثيرون إلى حتفهم.",
+   "ينزل رجال بيلا خلف الجناح الأيسر. وينهار الجناح الأيمن أيضًا، ويُقتل أمين ملك على طريق بيشاور.",
+   "لم يبقَ إلا الحرس في نصف دائرة تضيق. يريد جنكيز خان الأمير حيًا. يأخذ جلال الدين حصانًا نشيطًا ويهجم مرة أخرى ليكسب بعض المساحة.",
+   "ثم يستدير ويلقي درعه ويقفز بحصانه من ضفة ارتفاعها نحو تسعة أمتار إلى النهر. يوقف جنكيز خان رماته ويقول لأبنائه إن على الأب أن يتمنى ابنًا كهذا. ويصل الأمير إلى الهند مع نحو أربعة آلاف رجل."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    15.94
+   ],
+   [
+    17.54,
+    8.1
+   ],
+   [
+    26.43,
+    9.55
+   ],
+   [
+    36.78,
+    6.72
+   ],
+   [
+    44.3,
+    12.52
+   ],
+   [
+    57.62,
+    16.52
+   ]
+  ],
+  "lines": [
+   "Pervan'daki zaferinden sonra ordunun yarısı Şehzade Celaleddin'i bırakmıştır. Hindistan'a geçmek ister. Ama Cengiz Han gece gündüz at sürmüştür ve yirmi dört Kasım bin iki yüz yirmi bir şafağında şehzade ile tepelerin arasındadır.",
+   "Harezmlilerin sağında nehir, solunda bir sırt vardır. Kimse çevrelerinden dolanamaz. Ögeday'ın kanadı geri atılır.",
+   "Celaleddin Moğol merkezine hücum edip geri sürer. Bu sırada Bela Noyan seçme askerleri sırtın üstünden götürür. Birçoğu düşüp ölür.",
+   "Bela'nın askerleri sol kanadın arkasına iner. Sağ kanat da çöker, Emin Melik Peşaver yolunda ölür.",
+   "Yalnız muhafızlar kalmıştır, giderek küçülen bir yarım daire içinde. Cengiz Han şehzadeyi canlı ister. Celaleddin dinç bir at alır ve biraz yer kazanmak için bir kez daha hücum eder.",
+   "Sonra döner, zırhını atar ve atını yaklaşık dokuz metre yüksek kıyıdan nehre sürer. Cengiz Han okçularını durdurur ve oğullarına her babanın böyle bir oğul dilemesi gerektiğini söyler. Şehzade dört bin kadar adamla Hindistan'a ulaşır."
+  ]
+ }
 }

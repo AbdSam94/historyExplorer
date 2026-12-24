@@ -33,5 +33,79 @@
   "The old city of Hue is held for almost four weeks. Marines take it back, house by house, and most of it is destroyed. In those weeks, the attackers shoot thousands of people, and bury them in pits.",
   "Almost everywhere, the attackers are thrown back, within days, with terrible losses. The Viet Cong never quite recover.",
   "But many Americans no longer believe what they are told. In March, President Johnson says that he will not stand again. Five years later, the last American soldiers leave."
- ]
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    18.69
+   ],
+   [
+    20.29,
+    19.21
+   ],
+   [
+    40.3,
+    14.83
+   ],
+   [
+    55.93,
+    16.77
+   ],
+   [
+    73.5,
+    9.04
+   ],
+   [
+    83.34,
+    16.47
+   ]
+  ],
+  "lines": [
+   "عام ألف وتسعمئة وثمانية وستين. يقاتل نصف مليون أمريكي في فيتنام، ويقول جنرالهم إن النهاية بدأت تلوح. في الحادي والعشرين من يناير يبدأ حصار كه سان في أقصى الشمال. وإلى هناك ينظر الجميع.",
+   "تيت أكبر أعياد السنة، وقد وعد الطرفان بهدنة. ذهب كثير من الجنود الفيتناميين الجنوبيين إلى بيوتهم. وفي ليلة الحادي والثلاثين من يناير يهاجم نحو ثمانين ألف مقاتل كل المدن الكبيرة تقريبًا في وقت واحد.",
+   "يفتح تسعة عشر رجلًا ثغرة في سور السفارة الأمريكية ويقاتلون في حديقتها ست ساعات. ويرى الملايين ذلك على التلفاز. ولا تأتي الانتفاضة العامة التي أملها المهاجمون.",
+   "تبقى هوي محتلة نحو أربعة أسابيع. يستعيدها مشاة البحرية بيتًا بيتًا، ويُدمر معظم المدينة القديمة. وفي أسابيع الاحتلال يقتل المهاجمون آلاف الناس بالرصاص ويدفنونهم في حفر.",
+   "في كل مكان تقريبًا يُرد المهاجمون خلال أيام بخسائر فادحة. ولا يتعافى الفيت كونغ تمامًا أبدًا.",
+   "لكن الأمريكيين لم يعودوا يصدقون ما يقال لهم. في مارس يوقف الرئيس جونسون جزءًا من القصف ويقول إنه لن يترشح ثانية. ويغادر آخر الجنود الأمريكيين بعد خمس سنوات."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    13.74
+   ],
+   [
+    15.34,
+    15.15
+   ],
+   [
+    31.29,
+    13.03
+   ],
+   [
+    45.12,
+    13.16
+   ],
+   [
+    59.08,
+    8.03
+   ],
+   [
+    67.91,
+    14.13
+   ]
+  ],
+  "lines": [
+   "Yıl bin dokuz yüz altmış sekiz. Vietnam'da yarım milyon Amerikalı savaşmaktadır ve generalleri sonun göründüğünü söyler. Yirmi bir Ocak'ta uzak kuzeydeki Khe Sanh'da kuşatma başlar. Herkes oraya bakar.",
+   "Tet yılın en büyük bayramıdır ve iki taraf da ateşkes sözü vermiştir. Birçok Güney Vietnam askeri evine gitmiştir. Otuz bir Ocak gecesi seksen bin kadar savaşçı neredeyse bütün büyük kentlere aynı anda saldırır.",
+   "On dokuz kişi Amerikan büyükelçiliğinin duvarında delik açıp bahçesinde altı saat dövüşür. Milyonlarca kişi bunu televizyonda görür. Saldıranların umduğu genel ayaklanma gelmez.",
+   "Hue neredeyse dört hafta elde tutulur. Deniz piyadeleri kenti ev ev geri alır, eski kentin çoğu yıkılır. İşgal haftalarında saldıranlar binlerce insanı kurşuna dizip çukurlara gömer.",
+   "Saldıranlar neredeyse her yerde birkaç gün içinde korkunç kayıplarla geri atılır. Viet Cong bir daha tam toparlanamaz.",
+   "Ama Amerikalılar artık kendilerine söylenene inanmaz. Martta Başkan Johnson bombardımanın bir bölümünü durdurur ve yeniden aday olmayacağını söyler. Son Amerikan askerleri beş yıl sonra ayrılır."
+  ]
+ }
 }

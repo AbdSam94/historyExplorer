@@ -23,7 +23,7 @@
   ],
   [
    65.19,
-   16.77
+   18.24
   ]
  ],
  "lines": [
@@ -32,6 +32,80 @@
   "A letter arrives from an enemy officer, Huang Gai. He wants to change sides. Soon his boats come across, under full sail. They are packed with dry reeds, and oil.",
   "Close to the enemy, the crews light the boats, and jump. The wind drives the flames into the chained ships. They cannot get away from each other. The fire leaps to the camp on the shore.",
   "Then the southern general, Zhou Yu, brings his army across, and attacks through the smoke. Men and horses burn, or drown in the river. Everything that Cao Cao brought down the Yangtze is lost, or left behind.",
-  "Cao Cao flees to the west, on a road so deep in mud that the horses sink. Sick men carry straw to lay under them, and are trampled where they fall. He gets home. But he will never rule the south. China stays divided, and soon there will be three kingdoms."
- ]
+  "Heavy rain has fallen. Cao Cao flees to the west, on a road so deep in mud that the horses sink. Sick men carry straw to lay under them, and are trampled where they fall. He gets home. But he will never rule the south. China stays divided, and soon there will be three kingdoms."
+ ],
+ "ar": {
+  "voice": "صوت حاسوبي (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    17.66
+   ],
+   [
+    19.26,
+    12.2
+   ],
+   [
+    32.26,
+    10.75
+   ],
+   [
+    43.81,
+    11.97
+   ],
+   [
+    56.58,
+    6.78
+   ],
+   [
+    64.16,
+    16.44
+   ]
+  ],
+  "lines": [
+   "عام مئتين وثمانية. يحكم تساو تساو شمال الصين وينزل مع نهر اليانغتسي بجيش ضخم. يوحد سون تشوان وليو باي قواتهما ويبحران للقائه. وبعد قتال قصير يتراجع تساو تساو إلى الضفة الشمالية.",
+   "يمرض كثير من جنود تساو تساو الشماليين، وهم غير معتادين على القوارب. فيأمر بربط السفن بعضها ببعض ليوقف تأرجحها.",
+   "يكتب هوانغ غاي، أحد ضباط تشو يو، أنه يريد تغيير ولائه. تأتي قواربه بأشرعتها مليئة بالقصب الجاف والزيت.",
+   "قرب العدو يشعل البحارة القوارب ويقفزون منها. تدفعها الريح نحو الأسطول المقيد، وتمتد النار إلى المعسكر على الضفة.",
+   "ينزل الحلفاء ويهاجمون وسط الدخان. يحترق الرجال والخيول أو يغرقون.",
+   "هطل مطر غزير. يفر تساو تساو غربًا عبر طريق هوارونغ الغارق في الوحل، حتى إن المرضى يُداسون وهم يفرشون القش للخيول. تبقى الصين منقسمة، وسرعان ما تصبح ثلاث ممالك."
+  ]
+ },
+ "tr": {
+  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "at": [
+   [
+    0.8,
+    14.57
+   ],
+   [
+    16.17,
+    9.29
+   ],
+   [
+    26.26,
+    8.23
+   ],
+   [
+    35.3,
+    9.23
+   ],
+   [
+    45.33,
+    6.15
+   ],
+   [
+    52.28,
+    12.67
+   ]
+  ],
+  "lines": [
+   "Yıl iki yüz sekiz. Kuzey Çin'in hâkimi Cao Cao dev bir orduyla Yangtze'den aşağı iner. Sun Quan ve Liu Bei güçlerini birleştirip onu karşılamaya çıkar. Kısa bir dövüşten sonra Cao Cao kuzey kıyısına çekilir.",
+   "Cao Cao'nun kuzeyli askerlerinin çoğu hastalanır, gemilere de alışık değildirler. Sallantıyı kesmek için gemileri birbirine bağlatır.",
+   "Zhou Yu'nun subayı Huang Gai taraf değiştirmek istediğini yazar. Yelkenli kayıkları kuru saz ve yağla dolu olarak gelir.",
+   "Düşmana yaklaşınca mürettebat kayıkları tutuşturup atlar. Rüzgâr onları zincirli donanmaya sürer. Ateş kıyıdaki kampa sıçrar.",
+   "Müttefikler karaya çıkıp duman içinde saldırır. Askerler ve atlar yanar ya da boğulur.",
+   "Şiddetli yağmur yağmıştır. Cao Cao batıya, Huarong yolundan kaçar; çamur öyle derindir ki atlara saman seren hastalar çiğnenir. Çin bölünmüş kalır ve kısa sürede üç krallık olur."
+  ]
+ }
 }
