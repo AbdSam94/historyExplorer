@@ -1,3 +1,4 @@
+doubt disputed The men from the colonies :: About 3,600 came with the fleet, and the replay shows 3,000 on land. One account says that only 300 of them went ashore.
 at 10.3650 -75.5400
 bearing 0
 scale 2.5
@@ -18,6 +19,7 @@ place fort;size=150 -1850 -1960 San Luis :: The fort that guarded the entrance, 
 breach -1925,-1885,90 2 2.8
 place fort;size=90 -1640 -2170 San José ::
 place hill 657 2423 La Popa :: The hill with a monastery.
+chain;until=2.9 -1810,-2020 -1690,-2110 Boom :: A floating barrier across the narrow channel. Its exact line is approximate.
 side a #d9a51c
 side b #b8322c
 view 1 -2500,900,1500,-120,18
@@ -26,6 +28,7 @@ view 3 100,1700,2300,-30,28
 view 4 120,2350,800,-50,24
 view 5 550,1750,1300,30,24
 view 6 -200,1600,3000,-20,30
+put {"name":"Ladders","kind":"ladders","line":[[-20,2458],[116,2458]],"height":17,"lean":-1,"r":48,"f":2458,"from":"13:20","until":"15:00","note":"The ladders were carried by men from the American colonies. They were too short."}
 phase 110 07:00 The greatest fleet :: Britain and Spain are at war over trade. In March 1741 Admiral Vernon comes to Cartagena with 29 ships of the line, dozens of smaller ships and some 27,000 sailors and soldiers. In the city are perhaps 4,000 to 6,000 fighters. Blas de Lezo leads their ships. In earlier wars he lost a leg, an eye and the use of an arm. :: attested=The size of the fleet, the garrison and the wounds of Lezo.
 phase 130 The narrow entrance :: Only one channel leads into the bay. The British land beside Fort San Luis, drag up heavy guns and break its wall. On 5 April they storm it. Lezo sinks his own ships to block the way. :: attested=The landing, the breach and the sunken ships.
 phase 110 Victory, almost :: The fleet sails into the great bay. The Spanish give up the outer forts and gather in the city and on the hill of San Lázaro. Vernon is so sure of winning that he sends a ship home with the good news. :: attested=The empty forts and the message of victory. In London medals were sold.

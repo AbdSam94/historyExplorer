@@ -24,9 +24,9 @@ side a #2b4f9a
 side b #8a7a4a
 phase 90 05:30 The Cornfield :: On 17 September 1862 Robert E. Lee has carried the war into the North. At first light Hooker's corps attacks through a field of high corn. Both sides are cut down in rows. :: attested=The attack at dawn and the fight in the corn.
 phase 105 Back and forth :: Hood's Texans throw Hooker back and lose more than half their men. Mansfield's corps comes up. Mansfield is killed. In the West Woods, 2,200 of Sedgwick's men fall in less than half an hour. :: attested=Hood's attack, Mansfield's death and Sedgwick's losses.
-phase 195 Bloody Lane :: In the middle, Confederates under D. H. Hill hold a sunken road. For more than three hours wave after wave comes on. Then the lane is taken from the side, and the dead lie in it in heaps. :: attested=The time, from about 9:30 to 13:00, and about 5,600 losses here.
-phase 90 Burnside's bridge :: In the south a few hundred Georgians have held a narrow bridge all morning against a whole corps. At one o'clock they run out of bullets and the bridge is taken. :: attested=The defence by Toombs's Georgians and the fall of the bridge.
-phase 90 A. P. Hill arrives :: Burnside's 8,000 men climb to the edge of Sharpsburg. Lee is about to be cut off. Then A. P. Hill's division comes up after a march of 27 km and drives them back. :: attested=The attack at three, and Hill's arrival at about 15:40.
+phase 255 Bloody Lane :: In the middle, Confederates under D. H. Hill hold a sunken road. For more than three hours wave after wave comes on. Then the lane is taken from the side, and the dead lie in it in heaps. :: attested=The time, from about 9:30 to 13:00, and about 5,600 losses here.
+phase 120 Burnside's bridge :: In the south a few hundred Georgians have held a narrow bridge all morning against a whole corps. At one o'clock they run out of bullets and the bridge is taken. :: attested=The defence by Toombs's Georgians and the fall of the bridge.
+phase 120 A. P. Hill arrives :: Burnside's 8,000 men climb to the edge of Sharpsburg. Lee is about to be cut off. Then A. P. Hill's division comes up after a march of 27 km and drives them back. :: attested=The attack at three, and Hill's arrival at about 15:40.
 phase 60 The bloodiest day :: Nearly 23,000 men are dead, wounded or missing. McClellan never used his reserves. Lee goes home the next night, and Lincoln announces freedom for the slaves of the rebel states. :: attested=The losses, the unused corps, the retreat and the proclamation of 22 September.
 unit u_1 a foot 8600 union 1900,-50,315,700,250 Hooker's corps :: Joseph Hooker was shot in the foot.
 !950,250,290 *0.75 | ~1700,0,120 *0.7 | . | . | . | .
@@ -40,7 +40,7 @@ unit u_9 a foot 12500 union -1500,-1500,275,900,250 Burnside's corps ::
 . | !-1450,-900 | !. *0.97 | !-1450,-450 *0.95 | !-1150,120,290,1000,150 *0.82 | -1350,-400 *0.81
 unit u_r a foot 33000 union 100,-2200,270,1700,300 Two corps and other troops in reserve :: Porter's and Franklin's men. Most of them never fired a shot.
 . | . | . | . | . | .
-unit u_c a horse;dry 3500 union -200,-1700,270,500,120 Pleasonton's cavalry :: 
+unit u_c a horse;dry 3500 union-cavalry -200,-1700,270,500,120 Pleasonton's cavalry :: 
 . | . | -200,-900 | . | . | .
 unit u_g a gun 50 napoleon:0.6,parrott:0.4 200,-1350,270,2200,30 Union guns :: The heavy guns fired across the creek.
 !. | !. | !. | !. | !. | .
@@ -56,7 +56,7 @@ unit c_l b foot 6000 confederate -1000,60,95,900,100 Longstreet's right ::
 . | . | . | !-1050,80 | !-1000,230 *0.8 | -1000,100 *0.79
 unit c_t b foot;dry 450 confederate -1480,-480,90,200,50 Toombs's Georgians :: 
 . | !. *0.93 | !. *0.75 | ~-1300,150,280 *0.7 | . | .
-unit c_ap b foot 3300 confederate -3200,2700,60,250,300 A. P. Hill's division :: They marched from Harpers Ferry in seven hours.
+unit c_ap b foot 3300 confederate:.6,union:.4 -3200,2700,60,250,300 A. P. Hill's division :: They marched from Harpers Ferry in seven hours. Many wore blue coats captured there, which confused the Union soldiers.
 - | - | - | -2300,1500 | !-1500,300,70,600,120 *0.87 | !-1500,0
 unit c_gun b gun 40 napoleon@#8a8a80:0.7,parrott@#8a8a80:0.3 200,450,80,1800,30 Confederate guns :: 
 !. | !. | !. *0.85 | . | !. | *0.8

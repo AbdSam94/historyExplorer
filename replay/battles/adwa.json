@@ -2988,7 +2988,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "rifled-gun@#8a8468@steel",
+     "rifled-gun@#b8a577@pith",
      1.0
     ]
    ],
@@ -3217,8 +3217,8 @@
    "at": "04:00",
    "weather": "clear",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+   "sure": "attested",
+   "note": "The ground was dry and dusty."
   }
  ],
  "month": 3

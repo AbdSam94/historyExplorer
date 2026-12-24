@@ -29,15 +29,17 @@ unit c_s2 a foot 1050 sepoy 110,-190,0,260,50 Sepoys, right ::
 . | !. *0.985 | !50,-420 *0.98 | . | !150,480 *0.97 @0-0.6 | 300,1300
 unit c_g a gun 10 field-cannon@#2b3a5c@tricorne -230,-140,0,500,20 Company guns :: Eight cannon and two howitzers.
 . | !. | !-230,-390 | . | !-230,400 @0-0.6 | .
-unit n_g b gun 45 field-cannon@#e8dcc0@turban@#8f6242 200,680,180,1300,30 Nawab's guns :: Heavy cannon on platforms pulled by oxen.
+unit n_g b gun 45 field-cannon@#e8dcc0@turban@#8f6242:0.6,gun-platform:0.4 200,680,180,1300,30 Nawab's guns :: Heavy cannon on platforms pulled by oxen.
 . | !. | !. *0.9 | 200,1500 | *0.6 | .
+unit n_e b elephant 10 war-elephant 200,745,180,1100,40 Elephants :: They pushed the platforms with the heavy guns.
+. | . | . | 700,1570,180,700,40 | . | ~900,2700,0
 unit n_fr b gun 4 field-cannon@#d8d4c6@tricorne -250,560,180,120,20 French guns at the tank :: Served by about 50 Frenchmen under St. Frais.
 . | !. | !. | !. | !-300,1050 | *0.5
-unit n_m b foot 7000 afghan-foot,afghan-musket -150,900,180,700,140 Mir Madan's men :: The Nawab's loyal troops.
+unit n_m b foot 7000 afghan-foot:0.4,afghan-musket:0.3,nawab-bow:0.3 -150,900,180,700,140 Mir Madan's men :: The Nawab's loyal troops.
 . | . | !-200,250 *0.96 | ~-250,1100 *0.95 | !. *0.93 | ~-200,2800,0
 unit n_mc b horse 5000 afghan-rider 450,950,180,500,130 Mohan Lal's horsemen :: 
 . | . | !200,300 *0.97 | 350,1200 | . | ~200,3000,0
-unit n_r b foot 12000 afghan-foot 1100,850,200,800,200 Rai Durlabh's division :: 
+unit n_r b foot 12000 afghan-foot:0.6,nawab-bow:0.4 1100,850,200,800,200 Rai Durlabh's division :: 
 . | . | . | . | 1300,1500 | ~800,3200,0
 unit n_y b horse 9000 afghan-rider 1700,300,240,900,170 Yar Lutuf Khan's division :: He too was in the plot.
 . | . | . | . | . | 1900,900,30

@@ -14,6 +14,9 @@ city Vladivostok 43.115 131.886 Where the Russians wanted to go
 city Busan 35.180 129.076 The Japanese fleet had waited near here
 side a #b8322c
 side b #2f6f4f
+when 6 The next morning
+effect {"kind":"searchlights","r":700,"f":500,"face":285,"width":500,"count":2,"reach":1100,"from":"19:25","until":"20:45","note":"Russian ships used their searchlights in the night, which showed the torpedo boats where they were.","unit":"r_2"}
+effect {"kind":"searchlights","r":550,"f":-250,"face":250,"width":500,"count":2,"reach":1100,"from":"19:25","until":"20:45","note":"Russian ships used their searchlights in the night, which showed the torpedo boats where they were.","unit":"r_3"}
 phase 120 11:30 Half way round the world :: The Russian Baltic Fleet has sailed 33,000 kilometres in seven months to save Port Arthur, and Port Arthur has already fallen. On 27 May 1905 it tries to slip through to Vladivostok. A Japanese ship has seen its lights. :: attested=The long voyage and the sighting before dawn.
 phase 45 The turn :: At 13:55 Admiral Tōgō hoists a flag: the fate of the empire depends on this battle. Then his ships turn one after the other, under fire, to sail beside the Russians. :: attested=The signal and the turn in sequence at about 14:05. ; tradition=The story that he traced the turn with his right hand.
 phase 60 Crossing the T :: The Japanese ships are faster. They pull ahead and bend in front of the Russian line, so that all their guns can fire on the first ships. The battleship Oslyabya sinks at about ten past three. :: attested=The higher speed and the loss of the Oslyabya.
@@ -22,7 +25,7 @@ phase 90 Night :: When it gets dark, small torpedo boats come in from all sides,
 phase 120 The flag comes down :: The next morning Admiral Nebogatov has five ships left and is surrounded. He surrenders. Only three ships reach Vladivostok. In September Russia makes peace. An Asian power has beaten a great European one. :: attested=The surrender on 28 May, the three ships and the peace of Portsmouth.
 unit j_1 a ship 6 battleship -900,3800,160,250,1300 Tōgō's first division :: Mikasa, Shikishima, Fuji, Asahi, Kasuga and Nisshin.
 -1400,1300,190 | !-750,900,55 | !200,1300,95 | !900,2600,100 | 500,3300,30 | -200,4200,120
-unit j_2 a ship 6 battleship -1500,4300,165,250,1300 Kamimura's armoured cruisers :: 
+unit j_2 a ship 6 battleship -1500,3850,165,250,1300 Kamimura's armoured cruisers :: 
 -1700,2300,190 | !-1300,700,50 | !-500,1200,75 | !-100,2300,80 | -200,3000,30 | 1300,3800,-120
 unit j_c a ship 21 steam -2600,3500,165,700,900 Cruisers :: They attacked the end of the Russian line and the supply ships.
 -2600,500,175 | -2300,-1500,150 | !-1100,-1700,60 | !-700,-500,30 | -900,1200,20 | -900,3200,60

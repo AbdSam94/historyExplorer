@@ -1372,7 +1372,8 @@
  },
  "ironside": {
   "like": "cuirassier-1600",
-  "tunic": "#c9a46a"
+  "tunic": "#c9a46a",
+  "helmet": "lobster"
  },
  "cavalier": {
   "like": "cuirassier-1600",
@@ -1452,15 +1453,23 @@
   "cap": "#c77718"
  },
  "maratha-rider": {
-  "like": "afghan-rider",
+  "mount": true,
   "tunic": "#efe8d6",
-  "cap": "#c77718"
+  "trousers": "#efe8d6",
+  "skin": "#8a5d3f",
+  "moustache": true,
+  "helmet": "turban",
+  "cap": "#c77718",
+  "weapon": "sabre",
+  "shield": "round",
+  "shieldColor": "#3a2a20",
+  "coat": "#8a5a33"
  },
  "italian-1896": {
-  "tunic": "#d8d2be",
-  "trousers": "#d8d2be",
-  "helmet": "slouch",
-  "cap": "#e6e0cc",
+  "tunic": "#b8a577",
+  "trousers": "#b8a577",
+  "helmet": "pith",
+  "cap": "#d8cba4",
   "weapon": "rifle",
   "belts": "#2a2622",
   "pack": "#6b5b40"
@@ -1561,9 +1570,12 @@
  "persian-gunner": {
   "like": "qizilbash",
   "mount": false,
+  "armour": "none",
+  "robe": true,
   "weapon": "musket",
   "shield": "none",
-  "bayonet": false
+  "bayonet": false,
+  "fork": true
  },
  "zamburak": {
   "like": "qizilbash",
@@ -3151,5 +3163,319 @@
   "weapon": "spear",
   "cloth": "#23262b",
   "shieldColor": "#23262b"
+ },
+ "royal-pike": {
+  "like": "pikeman-tercio",
+  "tunic": "#3f5f9a"
+ },
+ "scots-lancer-1644": {
+  "like": "ironside",
+  "weapon": "lance"
+ },
+ "croat-foot-1757": {
+  "like": "croat-rider",
+  "mount": false,
+  "weapon": "musket"
+ },
+ "redcoat-grenadier-1700": {
+  "like": "redcoat-1700",
+  "helmet": "mitre",
+  "cap": "#a8322c",
+  "metal": "#8e2a26",
+  "plume": "#efe8d6"
+ },
+ "prussian-grenadier-1757": {
+  "like": "prussian-1700",
+  "helmet": "mitre",
+  "cap": "#a8322c",
+  "metal": "#d0a94c"
+ },
+ "hessian-grenadier-1776": {
+  "like": "prussian-1700",
+  "helmet": "mitre",
+  "cap": "#27395c",
+  "metal": "#d0a94c"
+ },
+ "prussian-dragoon-1757": {
+  "like": "prussian-horse-1700",
+  "tunic": "#8fb2d6"
+ },
+ "danish-horse-1706": {
+  "like": "horse-1700",
+  "tunic": "#a08c66"
+ },
+ "highlander-1759": {
+  "like": "highlander",
+  "helmet": "bonnet",
+  "cap": "#2f4f86"
+ },
+ "highlander-india": {
+  "like": "highlander",
+  "trousers": "#efe8d6",
+  "hem": null
+ },
+ "russian-1700-early": {
+  "tunic": "#4a6a4a",
+  "robe": true,
+  "trousers": "#5a4a3a",
+  "beard": true,
+  "helmet": "furcap",
+  "cap": "#8e2f2a",
+  "weapon": "musket",
+  "bayonet": false
+ },
+ "russian-1700-early-red": {
+  "like": "russian-1700-early",
+  "tunic": "#a03a30",
+  "cap": "#4a5a4a"
+ },
+ "russian-noble-1700": {
+  "mount": true,
+  "tunic": "#7a3a4a",
+  "trousers": "#5a4a3a",
+  "beard": true,
+  "helmet": "furcap",
+  "cap": "#c9a24a",
+  "fur": "#3a2a20",
+  "weapon": "sabre",
+  "coat": "#8a5a33",
+  "cloth": "#a8322c"
+ },
+ "russian-1700-blue": {
+  "like": "russian-1700",
+  "tunic": "#3f5f9a"
+ },
+ "russian-1700-red": {
+  "like": "russian-1700",
+  "tunic": "#a8322c"
+ },
+ "durrani-rider": {
+  "mount": true,
+  "tunic": "#8a6a4a",
+  "trousers": "#efe8d6",
+  "skin": "#b08058",
+  "beard": true,
+  "chest": "#6b4a2f",
+  "helmet": "turban",
+  "cap": "#e6dcc0",
+  "weapon": "sabre",
+  "shield": "round",
+  "shieldColor": "#5a3a2a",
+  "coat": "#6d4527"
+ },
+ "durrani-lancer": {
+  "like": "durrani-rider",
+  "tunic": "#5f6f5a",
+  "cap": "#5a6a86",
+  "weapon": "lance",
+  "coat": "#8a8078"
+ },
+ "ironside-scarf": {
+  "like": "ironside",
+  "sash": "#efe8d6"
+ },
+ "new-model-scarf": {
+  "like": "new-model",
+  "sash": "#efe8d6"
+ },
+ "new-model-pike-scarf": {
+  "like": "new-model-pike",
+  "sash": "#efe8d6"
+ },
+ "musketeer-1600-scarf": {
+  "like": "musketeer-1600",
+  "sash": "#efe8d6"
+ },
+ "scots-1644-scarf": {
+  "like": "scots-1644",
+  "sash": "#efe8d6"
+ },
+ "ming-strips": {
+  "like": "ming",
+  "strips": "#f4efe2"
+ },
+ "ming-gun-strips": {
+  "like": "ming-gun",
+  "strips": "#f4efe2"
+ },
+ "ming-rider-strips": {
+  "like": "ming-rider",
+  "strips": "#f4efe2"
+ },
+ "haitian": {
+  "tunic": "#efe8d6",
+  "trousers": "#d8cdb4",
+  "skin": "#5b3a28",
+  "shoes": "#5b3a28",
+  "helmet": "straw",
+  "weapon": "musket",
+  "hair": "#1a1410"
+ },
+ "haitian-coat": {
+  "like": "haitian",
+  "tunic": "#2b4478",
+  "chest": "#e9e2d2",
+  "sleeve": "#2b4478",
+  "helmet": "bicorne"
+ },
+ "haitian-blade": {
+  "like": "haitian",
+  "helmet": "none",
+  "weapon": "curved"
+ },
+ "continental-worn": {
+  "like": "continental",
+  "tunic": "#7a5a3c",
+  "trousers": "#9a8c70",
+  "helmet": "slouch",
+  "cap": "#4a3c30",
+  "belts": null
+ },
+ "continental-blanket": {
+  "like": "continental",
+  "tunic": "#77736a",
+  "trousers": "#6a5540",
+  "blanket": "#b8a98a",
+  "belts": null
+ },
+ "fire-camels": {
+  "model": "fire-camels"
+ },
+ "nawab-bow": {
+  "like": "afghan-foot",
+  "tunic": "#efe8d6",
+  "cap": "#c9b48a",
+  "beard": false,
+  "moustache": true,
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "cossack-1620": {
+  "mount": true,
+  "tunic": "#6a5a7a",
+  "trousers": "#7a3a2c",
+  "moustache": true,
+  "helmet": "furcap",
+  "cap": "#a8322c",
+  "fur": "#4a3524",
+  "weapon": "bow",
+  "coat": "#7a5230",
+  "cloth": "#3f5f4a"
+ },
+ "prussian-1866": {
+  "like": "prussian-1870",
+  "helmet": "fieldcap",
+  "cap": "#27395c",
+  "plume": "#a8322c"
+ },
+ "austrian-jager-1866": {
+  "like": "austrian-1866",
+  "tunic": "#8f979a",
+  "trousers": "#8f979a",
+  "helmet": "slouch",
+  "cap": "#22282a",
+  "plume": "#1f3a2c"
+ },
+ "bavarian-1870": {
+  "like": "prussian-1870",
+  "tunic": "#7fa6cf",
+  "trousers": "#7fa6cf",
+  "helmet": "crestedDragoon",
+  "metal": "#23262a",
+  "plume": "#15171a"
+ },
+ "mexican-lancer": {
+  "mount": true,
+  "tunic": "#9a6a3c",
+  "trousers": "#7a5232",
+  "skin": "#a8754f",
+  "moustache": true,
+  "helmet": "slouch",
+  "cap": "#d2b57a",
+  "weapon": "lance",
+  "coat": "#5a3a24",
+  "cloth": "#a8322c"
+ },
+ "french-marine-1862": {
+  "like": "french-line",
+  "tunic": "#22304c",
+  "chest": "#22304c",
+  "sleeve": "#22304c",
+  "trousers": "#22304c",
+  "helmet": "bonnet",
+  "cap": "#1c2740",
+  "plume": "#b8322c",
+  "weapon": "rifle"
+ },
+ "german-thin-1941": {
+  "like": "german-1944"
+ },
+ "german-captured-1941": {
+  "like": "german-1944",
+  "helmet": "ushanka",
+  "cap": "#7d6f5c",
+  "fur": "#8f8270",
+  "greatcoat": "#857a5a"
+ },
+ "soviet-winter-rifle": {
+  "like": "soviet-winter",
+  "weapon": "rifle"
+ },
+ "soviet-snow-rifle": {
+  "like": "soviet-snow",
+  "weapon": "rifle"
+ },
+ "soviet-1941": {
+  "like": "soviet",
+  "weapon": "rifle"
+ },
+ "soviet-cavalry-1941": {
+  "mount": true,
+  "tunic": "#857a5a",
+  "trousers": "#5b5640",
+  "helmet": "ushanka",
+  "cap": "#7d6f5c",
+  "fur": "#8f8270",
+  "cloak": "#4a443a",
+  "weapon": "sabre",
+  "coat": "#5a3a24",
+  "cloth": "#6b6547"
+ },
+ "chinese-cotton-1950": {
+  "like": "chinese-1950",
+  "helmet": "flatcap",
+  "cap": "#a09468"
+ },
+ "american-field-1950": {
+  "like": "american-1944",
+  "tunic": "#747150",
+  "trousers": "#6b6a4a",
+  "collar": "#8f8468"
+ },
+ "nva-1968": {
+  "tunic": "#5f6b45",
+  "trousers": "#5f6b45",
+  "skin": "#c99a70",
+  "helmet": "pith",
+  "cap": "#6b7548",
+  "weapon": "ak47",
+  "pack": "#5b533c"
+ },
+ "vietcong-1968": {
+  "tunic": "#26282b",
+  "trousers": "#26282b",
+  "skin": "#c99a70",
+  "helmet": "none",
+  "hair": "#1a1614",
+  "weapon": "ak47",
+  "sash": "#8a7a50"
+ },
+ "polish-barefoot-1920": {
+  "like": "polish-1920",
+  "shoes": "#c08f68"
+ },
+ "chinese-sword-1938": {
+  "like": "chinese-1944",
+  "weapon": "curved"
  }
 }

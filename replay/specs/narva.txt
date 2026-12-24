@@ -15,6 +15,8 @@ place hill 0 60 Goldenhof hill :: The strongest point of the Russian line.
 place bridge;style=wood;until=4.6 -1208 1801 The bridge :: The only bridge behind the Russian lines. It broke under the crowd. Position approximate.
 side a #1668a8
 side b #2f7d4f
+put {"name":"Bundles of sticks, right","kind":"heaps","style":"sticks","line":[[-780,-10],[-520,-35]],"r":-650,"f":-20,"from":"14:40","note":"The first Swedes carried bundles of sticks and threw them into the ditch."}
+put {"name":"Bundles of sticks, left","kind":"heaps","style":"sticks","line":[[530,-110],[770,-85]],"r":650,"f":-100,"from":"14:40","note":"The first Swedes carried bundles of sticks and threw them into the ditch."}
 phase 240 10:00 Ten thousand against a camp :: King Charles XII is 18. He has marched for a week through burnt country to save Narva. About 10,500 tired men stand in front of a fortified camp with more than three times as many Russians. Tsar Peter left the day before. :: attested=The numbers, the ramparts and Peter's departure.
 phase 60 The snow turns :: At two in the afternoon a snowstorm begins and blows straight into Russian faces. They cannot see thirty paces. The Swedes throw bundles of sticks into the ditch. :: attested=The storm, the hour and the bundles of sticks.
 phase 45 Two holes :: Within a quarter of an hour the Swedes are inside in two places. They turn left and right and roll up the line. :: attested=The two breakthroughs. ; approximate=The quarter of an hour.
@@ -31,13 +33,17 @@ unit s_h2 a horse 1200 swede-horse-1700 1500,-1500,0,350,80 Cavalry, left ::
 1700,-700 | . | 2000,-200 | . | . | .
 unit s_g a gun 37 field-cannon@#3f5f9a@tricorne 0,-1300,0,700,20 Swedish guns :: On a small rise in front of the camp.
 !0,-700 | !. | . | . | . | .
-unit r_n b foot 12000 russian-1700 1100,250,180,1000,90 Golovin's division :: The northern part of the line.
+unit r_n b foot 12000 russian-1700-early:0.6,russian-1700-early-red:0.4 1100,250,180,1000,90 Golovin's division :: The northern part of the line.
 !. | !1100,150 *0.97 | !~1300,600,10 *0.86 | !~1350,1000,10,500,250 *0.72 | *0.68 | .
-unit r_g b foot 3000 russian-1700 1000,650,180,350,80 Guard regiments :: Preobrazhensky and Semyonovsky, founded by Peter as a boy.
+unit r_g b foot 3000 russian-1700-early 1000,650,180,350,80 Guard regiments :: Preobrazhensky and Semyonovsky, founded by Peter as a boy.
 . | . | 1150,850,190 | !1150,1000,200 *0.96 | !1150,1000,200,250,200 *0.86 | *0.84
-unit r_t b foot 8000 russian-1700 0,130,180,1000,80 Trubetskoy's division :: The thinnest part of the line.
+unit r_t b foot 8000 russian-1700-early:0.6,russian-1700-early-red:0.4 0,130,180,1000,80 Trubetskoy's division :: The thinnest part of the line.
 !. | !. *0.95 | !~350,700,20 *0.82 | ~1000,1050,30,500,200 *0.68 | *0.62 | .
-unit r_w b foot 9000 russian-1700 -1100,500,200,800,90 Weide's division :: The southern part of the line.
+unit r_w b foot 9000 russian-1700-early:0.6,russian-1700-early-red:0.4 -1100,500,200,800,90 Weide's division :: The southern part of the line.
 !. | !-1050,450 *0.98 | !-1150,650,240 *0.93 | !-1200,800,230 *0.89 | !*0.86 | *0.84
-unit r_h b horse 5000 russian-horse-1700,rider -1500,1100,210,500,120 Sheremetev's cavalry :: They fled across the river, and many drowned.
+unit r_c1 b gun 80 culverin@#4f6b45@slouch 950,40,180,1100,20 Russian guns, north :: About 140 guns stood in the camp. The Swedes took all of them. The division into two groups is an estimate.
+!. | !. *0.9 | *0.3 | *0.1 | . | .
+unit r_c2 b gun 60 culverin@#4f6b45@slouch -650,130,190,900,20 Russian guns, south ::
+!. | !. *0.9 | *0.4 | *0.3 | . | *0.1
+unit r_h b horse 5000 russian-noble-1700 -1500,1100,210,500,120 Sheremetev's cavalry :: They fled across the river, and many drowned.
 . | . | ~-1700,1300,120 | ~-2100,2300,60 *0.86 | - | -

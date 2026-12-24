@@ -140,8 +140,58 @@
    "open": 3179,
    "hills": 601
   },
-  "water": 0,
-  "waterColor": "#3f7f92"
+  "lakes": [
+   {
+    "name": "Chosin Reservoir",
+    "ice": true,
+    "line": [
+     [
+      150,
+      800
+     ],
+     [
+      420,
+      850
+     ],
+     [
+      560,
+      1300
+     ],
+     [
+      480,
+      1900
+     ],
+     [
+      300,
+      2500
+     ],
+     [
+      380,
+      3200
+     ],
+     [
+      -50,
+      3100
+     ],
+     [
+      -150,
+      2400
+     ],
+     [
+      -500,
+      2100
+     ],
+     [
+      -300,
+      1800
+     ],
+     [
+      100,
+      1700
+     ]
+    ]
+   }
+  ]
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
  "phases": [
@@ -229,7 +279,7 @@
     "r": 424,
     "f": 784,
     "dist": 912,
-    "turn": -170,
+    "turn": 40,
     "tilt": 23
    }
   },
@@ -303,8 +353,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -495,8 +549,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -687,8 +745,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -879,8 +941,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -1076,8 +1142,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -1273,8 +1343,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -1489,8 +1563,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "chinese-cotton-1950",
+     0.75
+    ],
+    [
      "chinese-winter",
-     1.0
+     0.25
     ]
    ],
    "fight": [
@@ -2455,7 +2533,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "american-winter",
+     "american-field-1950",
      1.0
     ]
    ],
@@ -3278,7 +3356,7 @@
   [
    "approximate",
    "The ground",
-   "Hills are modern elevation data, shrunk 9 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
+   "Hills are modern elevation data, shrunk 9 to 1 so the whole area fits, drawn 1.2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
   ]
  ],
  "sources": [

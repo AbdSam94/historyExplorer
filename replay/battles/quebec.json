@@ -113,7 +113,7 @@
     "About 640 to 720 killed or wounded, 350 captured"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 4,400 and 4,904. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 4,401 and 4,904. Men who drop out include the wounded and captured, not only the dead."
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -130,7 +130,7 @@
    "oak": 0.9,
    "bush": 0.4,
    "groves": 50,
-   "open": 2514,
+   "open": 2503,
    "hills": 124
   },
   "woods": [
@@ -172,7 +172,7 @@
    ],
    "camera": {
     "r": 358,
-    "f": -1116,
+    "f": -1115,
     "dist": 900,
     "turn": -35,
     "tilt": 24
@@ -215,9 +215,9 @@
     ]
    ],
    "camera": {
-    "r": 292,
-    "f": 195,
-    "dist": 799,
+    "r": 288,
+    "f": 192,
+    "dist": 794,
     "turn": -55,
     "tilt": 20
    }
@@ -235,9 +235,9 @@
     ]
    ],
    "camera": {
-    "r": -190,
-    "f": 146,
-    "dist": 1160,
+    "r": -189,
+    "f": 145,
+    "dist": 1163,
     "turn": 40,
     "tilt": 23
    }
@@ -519,7 +519,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "highlander",
+     "highlander-1759",
      1.0
     ]
    ],
@@ -731,7 +731,11 @@
    "look": [
     [
      "redcoat-1700",
-     1.0
+     0.45
+    ],
+    [
+     "redcoat-grenadier-1700",
+     0.55
     ]
    ],
    "fight": [
@@ -1312,6 +1316,174 @@
      0,
      1.0,
      0.25
+    ]
+   ]
+  },
+  {
+   "id": "b_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "British gun",
+   "men": 1,
+   "led": "James Wolfe",
+   "about": "A light gun that sailors pulled up the cliff.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "field-cannon@#9c3b2e@tricorne",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "09:16",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:00",
+     "10:14",
+     "front"
+    ],
+    [
+     "10:15",
+     "10:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     480.0,
+     -2150.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:09",
+     480.0,
+     -2150.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:24",
+     400.0,
+     -980.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:00",
+     400.0,
+     -980.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:09",
+     400.0,
+     -980.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:24",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:00",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:15",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:30",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:00",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     60.0,
+     -10.0,
+     0.0,
+     30.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
     ]
    ]
   },

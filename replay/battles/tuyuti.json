@@ -4047,10 +4047,10 @@
  "sky": [
   {
    "at": "09:55",
-   "weather": "cloud",
+   "weather": "clear",
    "ground": "mud",
-   "sure": "assumed",
-   "note": "Muddy ground is recorded. The clouds are assumed."
+   "sure": "attested",
+   "note": "Muddy ground and a hot sun at noon are recorded."
   }
  ],
  "month": 5

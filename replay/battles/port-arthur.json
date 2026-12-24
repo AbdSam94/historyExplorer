@@ -2589,6 +2589,40 @@
    "r": 1700.0,
    "f": 500.0,
    "note": ""
+  },
+  {
+   "name": "Barbed wire",
+   "kind": "stakes",
+   "style": "wire",
+   "line": [
+    [
+     -1620,
+     60
+    ],
+    [
+     -1134,
+     -300
+    ],
+    [
+     -760,
+     -380
+    ],
+    [
+     -404,
+     -560
+    ],
+    [
+     1,
+     -600
+    ],
+    [
+     420,
+     -560
+    ]
+   ],
+   "r": -404,
+   "f": -560,
+   "note": "Belts of barbed wire before the forts."
   }
  ],
  "alternatives": [],
@@ -2621,6 +2655,20 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "searchlights",
+   "r": -700,
+   "f": -150,
+   "face": 180,
+   "width": 1900,
+   "count": 7,
+   "reach": 1300,
+   "from": "04:55",
+   "until": "06:05",
+   "note": "The forts lit up the night attacks. The hour is a guess."
+  }
+ ],
  "sky": [
   {
    "at": "04:00",
@@ -2628,6 +2676,15 @@
    "weather": "clear",
    "ground": "dry",
    "sure": "assumed"
+  },
+  {
+   "at": "04:20",
+   "light": "night",
+   "note": "Night attacks are recorded. The hour is assumed."
+  },
+  {
+   "at": "05:50",
+   "light": "day"
   },
   {
    "at": "06:00",

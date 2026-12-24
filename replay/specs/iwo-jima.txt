@@ -34,6 +34,7 @@ craft u_28 amtrac
 craft u_5 amtrac
 craft u_4 amtrac
 craft u_3 landing-boat
+put {"name":"Step of black ash","kind":"bank","line":[[-3600,-350],[-3200,-470],[-2800,-590],[-2400,-690],[-2000,-790],[-1600,-870],[-1200,-970],[-800,-1070],[-400,-1150]],"height":9,"width":70,"r":-3200,"f":-470,"note":"A steep step of loose black ash, about 15 feet high, behind the beach."}
 phase 180 06:00 19 February 1945: a clear morning :: The Americans want the airfields of Iwo Jima, halfway to Tokyo. General Kuribayashi knows that he cannot win. He has put 21,000 men into bunkers, caves and tunnels. At one minute before nine the first Marines land. :: attested=The minute, the clear weather and the tunnels.
 phase 120 Black ash :: For an hour almost nothing happens. The beach fills up with men and vehicles that sink into the loose ash. Then the Japanese open fire from everywhere. By evening 30,000 Marines are on land. At the Quarry one battalion has 150 of its 900 men left. :: attested=The hour of quiet, the ash and the losses at the Quarry.
 phase 90 The flag on Suribachi :: The 28th Marines cut off the volcano on the first day. On 23 February a patrol reaches the top and raises a flag on a water pipe. Later a bigger one goes up, and Joe Rosenthal takes the most famous picture of the war. Three of the six men in it are killed before the battle ends. :: attested=The date, the two flags and the fate of the six men.

@@ -15,6 +15,7 @@ place town 1950 -480 Autre-Église :: The northern end of the French line.
 place town -1520 -780 Taviers :: The southern end, beside the Mehaigne.
 place hill -900 450 Tomb of Ottomond :: An old burial mound from which the Danes charged.
 view 1 200,-600,3600,-30,34
+marsh 3300,-990 1900,-610 900,-320 400,-150 400,20 900,-140 1900,-430 3300,-810
 side a #b8232f
 side b #1668a8
 phase 120 11:00 A bent bow :: Marshal Villeroi has spread his army in a long curve behind the villages. Marlborough stands inside the curve, so he can move men from side to side faster. :: attested=The two lines and the villages at their ends. ; attested=Each side had about 60,000 men.
@@ -23,7 +24,7 @@ phase 60 Marlborough falls :: Overkirk's Dutch cavalry fights the French guards 
 phase 60 Behind the ridge :: Marlborough calls the redcoats back from the north. A fold in the ground hides them as they march to the centre. Villeroi notices nothing. :: attested=Orkney's recall. ; approximate=How the men moved behind the ridge.
 phase 60 The Danes on the hill :: Danish riders go round the end of the French line and appear on its flank. The whole French right breaks. Then Ramillies falls. :: attested=The Danish attack near the Tomb of Ottomond and the fall of the village.
 phase 90 No rest :: The retreat becomes a rout, and the British cavalry chases it until midnight. Brussels, Antwerp and Ghent open their gates within weeks. :: attested=The pursuit past midnight.
-unit a_o a foot 9000 redcoat-1700 1800,-1500,0,900,120 Orkney's redcoats :: British infantry on the right.
+unit a_o a foot 9000 redcoat-1700:0.85,redcoat-grenadier-1700:0.15 1800,-1500,0,900,120 Orkney's redcoats :: British infantry on the right.
 1700,-1150 | !1350,-330 *0.96 | !. *0.93 | 600,-1150,180 | !500,-250,0 *0.92 | 700,500
 unit a_oh a horse 5000 horse-1700 2300,-1700,0,800,100 British cavalry :: The Scots Greys were among them.
 2200,-1300 | 2050,-1000 | . | . | !1800,-350 *0.98 | !1000,1500
@@ -33,7 +34,7 @@ unit a_t a foot 3000 dutch-1700 -1450,-1800,0,350,90 Dutch guards :: They had tw
 -1450,-1350 | !-1500,-850 *0.94 | -1500,-700 | . | -1450,-300 | .
 unit a_d a horse;dry 9500 dutch-horse-1700 -800,-1700,0,1000,140 Overkirk's Dutch cavalry :: 
 -800,-1200 | -800,-700 | !-780,-250 *0.93 | !. *0.9 | !-700,300 *0.88 | -300,1700,20
-unit a_k a horse 4000 austrian-horse-1700 -1200,-1900,0,500,120 Danish cavalry :: Under the Duke of Württemberg.
+unit a_k a horse 4000 danish-horse-1706 -1200,-1900,0,500,120 Danish cavalry :: Under the Duke of Württemberg.
 -1200,-1450 | -1300,-1000 | -1250,-600 | !-1450,-100 *0.98 | !-900,700,60 *0.95 | 0,1900,30
 unit a_r a horse 8000 horse-1700 300,-1900,0,900,110 Cavalry of the right centre :: Brought across to the south during the battle.
 300,-1500 | . | -350,-900,-30 | !-450,-250,0 *0.97 | !-350,400 *0.95 | 100,1800
@@ -49,7 +50,7 @@ unit f_v b foot 7000 french-1700 200,900,180,900,110 Reserve infantry :: Sent no
 . | 1200,600,140 | . | . | 900,1100,200 | ~700,3200,0 *0.8
 unit f_r b horse 12500 french-horse-1700 -800,450,180,1300,150 Cavalry of the right :: With the king's own household troops.
 -800,250 | -800,150 | !-780,-60 *0.92 | !-780,20 *0.86 | !~-300,900,20 *0.68 | ~200,3300 *0.6
-unit f_t b foot 3500 french-1700 -1520,-650,180,400,80 Garrison of Taviers :: Swiss soldiers.
+unit f_t b foot 3500 redcoat-1700 -1520,-650,180,400,80 Garrison of Taviers :: Swiss soldiers in red coats.
 !. | !~-1400,-100,0 *0.7 | *0.55 | . | ~-900,900 *0.5 | ~0,3000
 unit f_g b gun 62 field-cannon@#8f8c84@tricorne 300,120,180,2400,20 French guns :: 
 !. | !. | !. | !. | *0.4 | *0.16

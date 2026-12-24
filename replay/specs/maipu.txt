@@ -49,7 +49,7 @@ unit r_m b foot 1200 royalist-1818 150,600,180,600,70 Morla ::
 . | . | !130,450 *0.95 | !100,330 *0.8 | !100,1500,180,250,170 *0.55 | !-350,2450 *0.15 @0-0.3
 unit r_o b foot 1200 royalist-1818 -600,700,180,600,70 Ordóñez :: José Ordóñez, the best officer of the royalists. He took command at the end.
 . | . | !-550,400 *0.95 | !-450,100 *0.8 | !-450,1600,180,250,170 *0.6 | !-500,2550,180,250,100 *0.12 @0-0.3
-unit r_b b foot 700 royalist-1818 -150,1100,180,450,60 Burgos and Arequipa :: Battalions sent to help Ordóñez.
+unit r_b b foot 700 spanish-line-1815 -150,1100,180,450,60 Burgos and Arequipa :: Battalions sent to help Ordóñez.
 . | . | -150,850 | !-200,150 *0.5 @0-0.45 | ~-300,1900 *0.35 | !-600,2350 *0.08 @0-0.4
 unit r_d b horse 450 royalist-rider 1650,750,185,260,60 Dragoons of the Frontier :: They watched the road to Valparaíso.
 . | 1650,600 | !1500,-250 *0.8 @0-0.4 | ~1600,1700,10 *0.7 | ~1600,3500 *0.6 | ~1900,5300 *0.5

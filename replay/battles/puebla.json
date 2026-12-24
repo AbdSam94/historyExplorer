@@ -1115,7 +1115,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "mexican-rider",
+     "mexican-lancer",
      1.0
     ]
    ],
@@ -1712,7 +1712,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-marine-1862",
      1.0
     ]
    ],
@@ -2474,7 +2474,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hussar-1860",
+     "chasseur-afrique",
      1.0
     ]
    ],
@@ -2992,6 +2992,19 @@
    "at": "14:30",
    "weather": "cloud",
    "ground": "dry",
+   "sure": "assumed"
+  },
+  {
+   "at": "14:57",
+   "weather": "storm",
+   "ground": "wet",
+   "sure": "attested",
+   "note": "Thunder, hail and rain broke over the last attack."
+  },
+  {
+   "at": "16:24",
+   "weather": "cloud",
+   "ground": "wet",
    "sure": "assumed"
   }
  ],

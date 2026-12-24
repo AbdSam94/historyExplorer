@@ -11,25 +11,25 @@
   ],
   [
    31.61,
-   11.73
+   10.82
   ],
   [
-   44.14,
+   43.22,
    8.02
   ],
   [
-   52.96,
+   52.04,
    8.87
   ],
   [
-   62.63,
+   61.72,
    9.15
   ]
  ],
  "lines": [
   "September, nineteen fifty. North Korea has overrun almost the whole south. General MacArthur wants to land far behind its army, at Incheon. His own staff thinks that it is mad. The tide there is ten metres high, and ships can come in for only a few hours a day.",
   "At half past six in the morning, Marines land, with tanks, on a small island. By noon, it is over. Then the water runs out. For the whole day, they sit alone, in a sea of mud.",
-  "With the evening tide, the others come. Men climb the sea wall, with ladders made of wood. Further south, swimming tanks crawl through the mud. By midnight, the town is almost surrounded.",
+  "With the evening tide, the others come. Men climb the sea wall, with ladders. Further south, swimming tanks crawl through the mud. By midnight, the town is almost surrounded.",
   "The Marines meet a few tanks, and burn them. On the third day after the landing, they hold the largest airfield in Korea.",
   "Every day, more men come ashore, and push on, to the river. For the North Korean army in the south, the road home is cut. It falls apart.",
   "Seoul is taken, house by house. MacArthur goes on, to the north, up to the border of China. That will bring a new enemy into the war."
@@ -39,33 +39,33 @@
   "at": [
    [
     0.8,
-    21.73
+    22.05
    ],
    [
-    23.33,
-    16.55
+    23.65,
+    16.74
    ],
    [
-    40.67,
-    16.14
+    41.19,
+    16.33
    ],
    [
-    57.61,
-    9.5
+    58.32,
+    9.67
    ],
    [
-    67.91,
-    10.7
+    68.79,
+    10.89
    ],
    [
-    79.41,
-    12.9
+    80.48,
+    13.06
    ]
   ],
   "lines": [
    "عام ألف وتسعمئة وخمسين. اجتاحت كوريا الشمالية الجنوب كله تقريبًا. يريد الجنرال ماك آرثر الإنزال بعيدًا خلف جيشها في إنتشون. أركانه نفسها تظنها فكرة مجنونة. يبلغ المد عشرة أمتار ولا تستطيع السفن الدخول إلا ساعات قليلة في اليوم.",
    "في السادسة والنصف صباحًا ينزل مشاة البحرية بالدبابات على جزيرة وولميدو الصغيرة. وينتهي الأمر قبل الظهر. ثم ينحسر الماء فيبقون طوال اليوم وحدهم في بحر من الوحل.",
-   "مع مد المساء يأتي الآخرون. عند الشاطئ الأحمر يتسلق الرجال جدار البحر بسلالم خشبية. وعند الشاطئ الأزرق تزحف دبابات عائمة عبر الوحل. وبحلول منتصف الليل تكاد البلدة تُحاصر.",
+   "مع مد المساء يأتي الآخرون. عند الشاطئ الأحمر يتسلق الرجال جدار البحر بالسلالم. وعند الشاطئ الأزرق تزحف دبابات عائمة عبر الوحل. وبحلول منتصف الليل تكاد البلدة تُحاصر.",
    "يلتقي مشاة البحرية ببضع دبابات ويحرقونها. وفي الثامن عشر يمسكون بكيمبو، أكبر مطار في كوريا.",
    "ينزل مزيد من الرجال كل يوم ويندفعون إلى نهر هان. قُطع طريق العودة على الجيش الكوري الشمالي في الجنوب فيتفكك.",
    "تؤخذ المدينة بيتًا بيتًا بحلول الثامن والعشرين من سبتمبر. يمضي ماك آرثر شمالًا حتى حدود الصين. وسيجلب ذلك عدوًا جديدًا إلى الحرب."
@@ -76,33 +76,33 @@
   "at": [
    [
     0.8,
-    16.94
+    17.13
    ],
    [
-    18.54,
-    12.2
+    18.73,
+    12.39
    ],
    [
-    31.54,
-    13.67
+    31.92,
+    13.32
    ],
    [
-    46.02,
-    7.48
+    46.04,
+    7.65
    ],
    [
-    54.29,
-    8.25
+    54.49,
+    8.44
    ],
    [
-    63.34,
-    9.09
+    63.73,
+    9.26
    ]
   ],
   "lines": [
    "Yıl bin dokuz yüz elli. Kuzey Kore neredeyse bütün güneyi ele geçirmiştir. General MacArthur ordusunun çok gerisine, Incheon'a çıkmak ister. Kendi kurmayları bunu çılgınlık sayar. Gelgit on metredir ve gemiler günde yalnız birkaç saat girebilir.",
    "Sabah altı buçukta deniz piyadeleri tanklarla küçük Wolmido adasına çıkar. Öğlene iş biter. Sonra sular çekilir ve bütün gün bir çamur denizinde tek başlarına kalırlar.",
-   "Akşam gelgitiyle ötekiler gelir. Kırmızı Kumsal'da askerler tahta merdivenlerle deniz duvarına tırmanır. Mavi Kumsal'da yüzen tanklar çamurda sürünür. Gece yarısına kent neredeyse kuşatılmıştır.",
+   "Akşam gelgitiyle ötekiler gelir. Kırmızı Kumsal'da askerler merdivenlerle deniz duvarına tırmanır. Mavi Kumsal'da yüzen tanklar çamurda sürünür. Gece yarısına kent neredeyse kuşatılmıştır.",
    "Deniz piyadeleri birkaç tankla karşılaşıp yakar. Ayın on sekizinde Kore'nin en büyük hava alanı Kimpo'yu tutarlar.",
    "Her gün daha çok asker karaya çıkıp Han Nehri'ne ilerler. Güneydeki Kuzey Kore ordusunun dönüş yolu kesilir ve ordu dağılır.",
    "Kent yirmi sekiz Eylül'e dek ev ev alınır. MacArthur kuzeye, Çin sınırına kadar ilerler. Bu, savaşa yeni bir düşman getirecektir."

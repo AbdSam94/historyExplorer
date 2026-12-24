@@ -113,7 +113,7 @@
     "About 174,000 reported; the real number was probably higher"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 1,371,600 and 1,201,360. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 1,371,640 and 1,201,360. Men who drop out include the wounded and captured, not only the dead."
  },
  "clock": "days",
  "lossWord": "lost",
@@ -219,8 +219,8 @@
     ]
    ],
    "camera": {
-    "r": 410,
-    "f": -503,
+    "r": 409,
+    "f": -499,
     "dist": 1500,
     "turn": 40,
     "tilt": 23
@@ -263,9 +263,9 @@
     ]
    ],
    "camera": {
-    "r": -956,
-    "f": -1517,
-    "dist": 1494,
+    "r": -954,
+    "f": -1518,
+    "dist": 1491,
     "turn": 55,
     "tilt": 26
    }
@@ -296,8 +296,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "soviet-1941",
+     0.85
+    ],
+    [
      "soviet",
-     1.0
+     0.15
     ]
    ],
    "fight": [
@@ -455,8 +459,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "soviet-1941",
+     0.85
+    ],
+    [
      "soviet",
-     1.0
+     0.15
     ]
    ],
    "fight": [
@@ -753,12 +761,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet-winter",
-     0.6
+     "soviet-winter-rifle",
+     0.45
     ],
     [
-     "soviet-snow",
-     0.4
+     "soviet-snow-rifle",
+     0.35
+    ],
+    [
+     "soviet-winter",
+     0.2
     ]
    ],
    "fight": [
@@ -1007,12 +1019,16 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet-winter",
-     0.6
+     "soviet-winter-rifle",
+     0.45
     ],
     [
-     "soviet-snow",
-     0.4
+     "soviet-snow-rifle",
+     0.35
+    ],
+    [
+     "soviet-winter",
+     0.2
     ]
    ],
    "fight": [
@@ -1225,19 +1241,23 @@
    "side": "a",
    "kind": "foot",
    "label": "Reserve armies",
-   "men": 330000,
+   "men": 300000,
    "led": "Georgy Zhukov",
    "about": "They came by train from the east.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "soviet-winter",
-     0.5
+     "soviet-winter-rifle",
+     0.45
     ],
     [
-     "soviet-snow",
-     0.5
+     "soviet-snow-rifle",
+     0.35
+    ],
+    [
+     "soviet-winter",
+     0.2
     ]
    ],
    "fight": [
@@ -1657,6 +1677,468 @@
    ]
   },
   {
+   "id": "s_k",
+   "side": "a",
+   "kind": "gun",
+   "label": "Rocket trucks",
+   "men": 40,
+   "led": "Georgy Zhukov",
+   "about": "The soldiers called them Katyushas. Their number here is an estimate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "katyusha",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "07:23",
+     "07:49",
+     "front"
+    ],
+    [
+     "10:58",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:39",
+     "front"
+    ],
+    [
+     "14:56",
+     "15:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     300.0,
+     600.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "04:06",
+     300.0,
+     600.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:36",
+     300.0,
+     100.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     300.0,
+     100.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:06",
+     300.0,
+     100.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:28",
+     300.0,
+     -300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "07:50",
+     300.0,
+     -300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "09:20",
+     300.0,
+     -300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:26",
+     300.0,
+     -300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:04",
+     300.0,
+     300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:30",
+     300.0,
+     300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:36",
+     300.0,
+     300.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:14",
+     300.0,
+     200.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:40",
+     300.0,
+     200.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "13:45",
+     300.0,
+     200.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     300.0,
+     -700.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:20",
+     300.0,
+     -700.0,
+     180.0,
+     1800.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ]
+   ]
+  },
+  {
+   "id": "s_c",
+   "side": "a",
+   "kind": "horse",
+   "label": "Soviet cavalry",
+   "men": 30000,
+   "led": "Georgy Zhukov",
+   "about": "Riders fought in the deep snow, above all south of Moscow. Their number here is an estimate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "soviet-cavalry-1941",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "10:58",
+     "11:29",
+     "front"
+    ],
+    [
+     "13:08",
+     "13:39",
+     "front"
+    ],
+    [
+     "14:56",
+     "15:19",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "04:00",
+     3700.0,
+     2600.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     3700.0,
+     2600.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:50",
+     3700.0,
+     2600.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:54",
+     3700.0,
+     2600.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:02",
+     3400.0,
+     1700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:20",
+     3400.0,
+     1700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:26",
+     3400.0,
+     1700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "11:04",
+     3150.0,
+     1650.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.9763,
+     0.25
+    ],
+    [
+     "11:30",
+     3150.0,
+     1650.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.921,
+     0.25
+    ],
+    [
+     "11:36",
+     3150.0,
+     1650.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.921,
+     0.25
+    ],
+    [
+     "13:14",
+     3300.0,
+     700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.877,
+     0.25
+    ],
+    [
+     "13:40",
+     3300.0,
+     700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.7743,
+     0.25
+    ],
+    [
+     "13:45",
+     3300.0,
+     700.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.7743,
+     0.25
+    ],
+    [
+     "15:00",
+     3100.0,
+     -300.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.7404,
+     0.25
+    ],
+    [
+     "15:20",
+     3100.0,
+     -300.0,
+     200.0,
+     900.0,
+     150.0,
+     0,
+     0,
+     0.6614,
+     0.25
+    ]
+   ],
+   "from": "07:50"
+  },
+  {
    "id": "s_p",
    "side": "a",
    "kind": "plane",
@@ -1891,7 +2373,15 @@
    "look": [
     [
      "german-winter",
-     1.0
+     0.45
+    ],
+    [
+     "german-thin-1941",
+     0.4
+    ],
+    [
+     "german-captured-1941",
+     0.15
     ]
    ],
    "fight": [
@@ -2165,7 +2655,15 @@
    "look": [
     [
      "german-winter",
-     1.0
+     0.45
+    ],
+    [
+     "german-thin-1941",
+     0.4
+    ],
+    [
+     "german-captured-1941",
+     0.15
     ]
    ],
    "fight": [
@@ -2405,7 +2903,15 @@
    "look": [
     [
      "german-winter",
-     1.0
+     0.45
+    ],
+    [
+     "german-thin-1941",
+     0.4
+    ],
+    [
+     "german-captured-1941",
+     0.15
     ]
    ],
    "fight": [
@@ -3430,7 +3936,7 @@
    "weather": "cloud",
    "ground": "snow",
    "sure": "attested",
-   "note": "Hard frost."
+   "note": "Hard frost, minus 13 degrees in the middle of November."
   },
   {
    "at": "11:30",

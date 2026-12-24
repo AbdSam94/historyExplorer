@@ -266,6 +266,7 @@
    "end": "21:30",
    "play": 16,
    "title": "Attila goes home",
+   "when": "The next day",
    "text": "Next day nobody attacks. Thorismund hurries home to secure his throne, and Aetius lets the Huns leave. A year later they invade Italy.",
    "sure": [
     [
@@ -2476,7 +2477,7 @@
   },
   {
    "at": "19:00",
-   "light": "night"
+   "light": "day"
   }
  ],
  "month": 6

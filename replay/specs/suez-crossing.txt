@@ -28,6 +28,13 @@ place bridge;style=wood;pontoon=1;from=3.7 2942 910 Pontoon bridge 4 :: Laid dur
 place bridge;style=wood;pontoon=1;from=3.7 4050 1007 Pontoon bridge 5 :: Laid during the first night.
 side a #b8322c
 side b #1668a8
+effect {"kind":"jets","r":-2830,"f":-690,"width":70,"count":4,"to":[-2830,-565],"from":"14:50","until":"17:20","note":"Pumps shot canal water at the sand wall and washed gaps into it."}
+effect {"kind":"jets","r":-1512,"f":-610,"width":70,"count":4,"to":[-1512,-485],"from":"14:50","until":"17:20","note":"Pumps shot canal water at the sand wall and washed gaps into it."}
+effect {"kind":"jets","r":-55,"f":-590,"width":70,"count":4,"to":[-55,-465],"from":"14:50","until":"17:20","note":"Pumps shot canal water at the sand wall and washed gaps into it."}
+effect {"kind":"jets","r":2942,"f":880,"width":70,"count":4,"to":[2942,940],"from":"14:50","until":"17:20","note":"Pumps shot canal water at the sand wall and washed gaps into it."}
+put {"name":"Rope ladders 1","kind":"ladders","line":[[-1700,-505],[-1590,-500]],"height":17,"lean":-1,"r":-1645,"f":-503,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
+put {"name":"Rope ladders 2","kind":"ladders","line":[[-300,-510],[-180,-492]],"height":17,"lean":-1,"r":-240,"f":-501,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
+put {"name":"Rope ladders 3","kind":"ladders","line":[[-2700,-568],[-2600,-563]],"height":17,"lean":-1,"r":-2650,"f":-566,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
 phase 90 13:00 6 October 1973 :: Since the war of 1967 Israel has held the Sinai, up to the canal. It is Yom Kippur, the quietest day of the Jewish year, and also Ramadan. At two in the afternoon 200 Egyptian aircraft fly over, and 2,000 guns open fire. :: attested=The date, the air attack and the guns.
 phase 90 Rubber boats :: Twenty minutes later the first 4,000 men row across, with ladders and rockets against tanks. In front of them stand some 450 Israeli reserve soldiers in a few small forts. By evening 32,000 men are over. :: attested=The first wave at 14:20 and the numbers.
 phase 120 Water against sand :: Nobody can blow a way through the sand wall fast enough. An Egyptian engineer had a simple idea: pumps. They wash some 60 gaps into the wall in a few hours. At night tanks roll over the first bridges. :: attested=The pumps and the bridges by about midnight. ; attested=The idea is credited to the officer Baki Zaki Yousef.
@@ -45,7 +52,7 @@ unit e_7 a foot;dry 14000 egyptian-1973 2750,200,20,600,200 7th Division ::
 unit e_19 a foot;dry 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
 4050,650 | !4050,1150 *0.99 @0-0.8 | . | !4050,1300 *0.98 | !4000,1550 *0.97 | .
 unit e_t a tank 500 t-55:0.6,t-62:0.4 -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
--1300,-1800 | -1300,-1100 | !-1300,-390,0,3300,120 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
+-1300,-1800 | -1300,-1100 | !-1300,-390,0,3300,120 @0.6-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
 unit e_t3 a tank 300 t-55:0.6,t-62:0.4 3400,-900,10,1700,250 Egyptian tanks of the Third Army :: 
 3400,-400 | 3400,300 | . | !3450,1330 @0-0.7 | !3500,1500 *0.98 | .
 unit e_g a gun 100 gun-122@#a8935f -300,-1700,0,7600,60 Egyptian guns :: 

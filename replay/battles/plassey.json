@@ -113,7 +113,7 @@
     "About 500 killed or wounded"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 3,060 and 46,049. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 3,060 and 46,059. Men who drop out include the wounded and captured, not only the dead."
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -130,7 +130,7 @@
    "oak": 1,
    "bush": 1,
    "groves": 160,
-   "open": 2026,
+   "open": 2019,
    "hills": 14
   },
   "woods": [
@@ -173,9 +173,9 @@
     ]
    ],
    "camera": {
-    "r": 806,
-    "f": 306,
-    "dist": 2543,
+    "r": 803,
+    "f": 308,
+    "dist": 2537,
     "turn": -35,
     "tilt": 24
    }
@@ -1008,7 +1008,11 @@
    "look": [
     [
      "field-cannon@#e8dcc0@turban@#8f6242",
-     1.0
+     0.6
+    ],
+    [
+     "gun-platform",
+     0.4
     ]
    ],
    "fight": [
@@ -1131,6 +1135,170 @@
      0,
      0.697,
      0.05
+    ]
+   ]
+  },
+  {
+   "id": "n_e",
+   "side": "b",
+   "kind": "elephant",
+   "label": "Elephants",
+   "men": 10,
+   "led": "Siraj ud-Daulah",
+   "about": "They pushed the platforms with the heavy guns.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "war-elephant",
+     1.0
+    ]
+   ],
+   "fight": [],
+   "track": [
+    [
+     "07:30",
+     200.0,
+     745.0,
+     180.0,
+     1100.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:30",
+     200.0,
+     745.0,
+     180.0,
+     1100.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     200.0,
+     745.0,
+     180.0,
+     1100.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     200.0,
+     745.0,
+     180.0,
+     1100.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:34",
+     200.0,
+     745.0,
+     180.0,
+     1100.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:42",
+     700.0,
+     1570.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "15:00",
+     700.0,
+     1570.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:00",
+     700.0,
+     1570.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:03",
+     700.0,
+     1570.0,
+     180.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "17:25",
+     700.0,
+     1570.0,
+     0.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "17:48",
+     900.0,
+     2700.0,
+     0.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.85
+    ],
+    [
+     "18:00",
+     900.0,
+     2700.0,
+     0.0,
+     700.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.85
     ]
    ]
   },
@@ -1296,11 +1464,15 @@
    "look": [
     [
      "afghan-foot",
-     1.0
+     0.4
     ],
     [
      "afghan-musket",
-     1.0
+     0.3
+    ],
+    [
+     "nawab-bow",
+     0.3
     ]
    ],
    "fight": [
@@ -1693,7 +1865,11 @@
    "look": [
     [
      "afghan-foot",
-     1.0
+     0.6
+    ],
+    [
+     "nawab-bow",
+     0.4
     ]
    ],
    "fight": [],

@@ -304,7 +304,15 @@
    "look": [
     [
      "continental",
-     1.0
+     0.3
+    ],
+    [
+     "continental-worn",
+     0.4
+    ],
+    [
+     "continental-blanket",
+     0.3
     ]
    ],
    "fight": [
@@ -549,7 +557,15 @@
    "look": [
     [
      "continental",
-     1.0
+     0.3
+    ],
+    [
+     "continental-worn",
+     0.4
+    ],
+    [
+     "continental-blanket",
+     0.3
     ]
    ],
    "fight": [
@@ -755,7 +771,15 @@
    "look": [
     [
      "continental",
-     1.0
+     0.3
+    ],
+    [
+     "continental-worn",
+     0.4
+    ],
+    [
+     "continental-blanket",
+     0.3
     ]
    ],
    "fight": [
@@ -1388,7 +1412,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "prussian-1700",
+     "hessian-grenadier-1776",
      1.0
     ]
    ],
@@ -1597,7 +1621,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "prussian-1700",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -1807,7 +1831,11 @@
    "look": [
     [
      "prussian-1700",
-     1.0
+     0.6
+    ],
+    [
+     "hessian-grenadier-1776",
+     0.4
     ]
    ],
    "fight": [

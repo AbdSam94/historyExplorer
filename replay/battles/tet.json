@@ -1672,7 +1672,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "nva-1968",
      1.0
     ]
    ],
@@ -1850,8 +1850,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
-     1.0
+     "nva-1968",
+     0.8
+    ],
+    [
+     "vietcong-1968",
+     0.2
     ]
    ],
    "fight": [
@@ -2054,7 +2058,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "nva-1968",
      1.0
     ]
    ],
@@ -2241,8 +2245,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
-     1.0
+     "nva-1968",
+     0.5
+    ],
+    [
+     "vietcong-1968",
+     0.5
     ]
    ],
    "fight": [
@@ -2404,7 +2412,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "vietcong-1968",
      1.0
     ]
    ],
@@ -2596,7 +2604,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "viet-minh",
+     "vietcong-1968",
      1.0
     ]
    ],
@@ -2933,8 +2941,8 @@
    "at": "10:00",
    "weather": "rain",
    "ground": "wet",
-   "sure": "assumed",
-   "note": "Cloud and drizzle are described at Hue."
+   "sure": "attested",
+   "note": "Cloud and rain at Hue."
   },
   {
    "at": "12:30",

@@ -19,19 +19,19 @@ phase 90 The centre nearly breaks :: Sadashivrao Bhau charges the Afghan vizier,
 phase 120 Fresh troops and camel guns :: Ahmad Shah has kept thousands of armoured riders back. In the early afternoon he sends them in, with small guns on camels. Weak horses and hungry men cannot stand it. :: attested=The reserves and the camel guns.
 phase 60 The prince is shot :: The Peshwa's young son, Vishwasrao, is killed by a bullet. Bhau gets off his elephant, and his men think he is dead. Holkar and Scindia's men ride away. :: attested=The death of Vishwasrao and the departure of the right wing.
 phase 90 One of the worst days :: Tens of thousands die on the field, and thousands of prisoners the next day. The Afghans go home. The gap that is left will soon be filled by the British. :: attested=The killing of prisoners. ; disputed=The total number of dead.
-unit d_rz a horse 6000 mughal-rider -1500,-600,0,800,120 Afghan left :: Shah Pasand Khan's armoured riders.
+unit d_rz a horse 6000 durrani-rider:0.6,durrani-lancer:0.4 -1500,-600,0,800,120 Afghan left :: Shah Pasand Khan's armoured riders.
 . | . | !-1450,150 *0.96 | !-1400,300 *0.92 | !-1200,900 *0.9 | -700,2300
 unit d_n a foot 12000 afghan-foot,afghan-musket -850,-600,0,800,130 Najib's Rohillas :: They dug small earth walls as they went.
 . | !-850,-150 *0.97 | !-850,150 *0.92 | !. *0.86 | !-700,700 *0.84 | -400,2100
-unit d_c a horse 17000 mughal-rider 0,-600,0,1100,170 Shah Wali's centre :: 
+unit d_c a horse 17000 durrani-rider:0.6,durrani-lancer:0.4 0,-600,0,1100,170 Shah Wali's centre :: 
 . | 0,-350 | !0,-250 *0.78 | !0,50 *0.68 | !0,500 *0.66 | 100,2300
 unit d_s a foot 3000 mughal -450,-650,0,250,100 Shuja-ud-Daula's men :: He held his ground and did little else.
 . | . | . | . | -400,100 | .
 unit d_r a foot 20000 afghan-foot,afghan-musket 1050,-600,0,1100,150 Rohillas of the right :: Under Hafiz Rahmat and Dundi Khan.
 . | !1050,-150 *0.72 | !1050,-250 *0.6 | !1050,0 *0.52 | !950,500 *0.5 | 800,2000
-unit d_v a horse 14000 mughal-rider 0,-1900,0,1500,150 Ahmad Shah's reserve :: The shah's own picked riders.
+unit d_v a horse 14000 durrani-rider:0.6,durrani-lancer:0.4 0,-1900,0,1500,150 Ahmad Shah's reserve :: The shah's own picked riders.
 . | . | 0,-1400 | !250,-50 *0.95 @0-0.6 | !200,600 *0.92 | 300,2700
-unit d_z a gun 1000 camel 0,-2150,0,1500,80 Camel guns :: Two men, one light gun and one camel.
+unit d_z a gun 1000 zamburak 0,-2150,0,1500,80 Camel guns :: Two men, one light gun and one camel.
 . | . | 0,-1650 | !250,-400 @0-0.6 | !200,200 | 300,1700
 unit m_g b foot 9000 sepoy 1050,600,180,1100,80 Ibrahim Gardi's infantry :: A Muslim commander who stayed true to the Marathas and died for it.
 . | !1050,50 *0.93 | !1050,-20 *0.82 | !1050,150 *0.5 | !*0.25 | *0.15

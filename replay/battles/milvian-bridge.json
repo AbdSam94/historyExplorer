@@ -141,6 +141,7 @@
    "end": "09:00",
    "play": 24,
    "title": "The night before",
+   "when": "The night before",
    "text": "Two rulers fight for Rome. Constantine later says that he saw a sign in the sky and was told that he would win under it. His men come down the Via Flaminia.",
    "sure": [
     [
@@ -249,6 +250,7 @@
    "end": "13:30",
    "play": 18,
    "title": "Rome opens its gates",
+   "when": "The next day",
    "text": "Next day Constantine rides into the city. Within months he and his fellow emperor Licinius let Christians worship freely.",
    "sure": [
     [
@@ -2564,6 +2566,10 @@
   {
    "at": "09:00",
    "light": "clock"
+  },
+  {
+   "at": "12:30",
+   "light": "day"
   }
  ],
  "month": 10

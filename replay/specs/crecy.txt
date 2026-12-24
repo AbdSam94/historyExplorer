@@ -12,6 +12,7 @@ place town 1664 -681 Crécy :: The English right rested on it.
 place town -1877 -228 Wadicourt :: The English left ended here.
 place camp -463 -1519 English wagons :: Set in a ring behind the hill.
 place hill -200 -683 The windmill :: Edward III watched from here, says tradition.
+when 6 That night and the next morning
 phase 90 14:00 26 August 1346: on the hill :: Edward III has burned his way across northern France. Now he stops and waits. His knights stand on foot. Archers stand at the sides, and small pits are dug in front. :: attested=The position, the dismounted knights and the pits. ; disputed=Army sizes and the number of guns.
 phase 60 Rain and crossbows :: Late in the afternoon Philip VI attacks, against advice, with men who have marched all day. After a shower of rain the Genoese crossbowmen go first. English arrows drive them back. :: attested=The late attack, the rain and the retreat of the crossbowmen. ; disputed=Whether rain spoiled the crossbows.
 phase 90 The charges :: The Count of Alençon's knights ride forward, over their own crossbowmen. Arrows hit the horses. The knights come back again and again, uphill and in mud. :: attested=The repeated charges. ; disputed=How many there were.

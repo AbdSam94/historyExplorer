@@ -189,7 +189,7 @@
    "end": "09:30",
    "play": 36,
    "title": "Ladders",
-   "text": "With the evening tide the others come. At Red Beach men climb the sea wall with ladders made of wood. At Blue Beach swimming tanks crawl through the mud. By midnight the town is almost surrounded.",
+   "text": "With the evening tide the others come. At Red Beach men climb the sea wall with ladders. At Blue Beach swimming tanks crawl through the mud. By midnight the town is almost surrounded.",
    "sure": [
     [
      "attested",
@@ -2636,8 +2636,8 @@
    "light": "dusk",
    "weather": "rain",
    "ground": "wet",
-   "sure": "assumed",
-   "note": "Smoke and showers are assumed for the evening landing."
+   "sure": "attested",
+   "note": "Rain and smoke lay over the evening landing."
   },
   {
    "at": "09:30",

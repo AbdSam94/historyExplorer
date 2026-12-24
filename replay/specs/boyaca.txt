@@ -26,7 +26,7 @@ unit p_g a horse 150 llanero -900,-2700,10,120,60 Riders and guides ::
 -800,-1700 | -900,-600 | -1000,-50 | -900,500 | !-250,650,60 *0.95 | 100,1300
 unit p_a a foot 1100 militia -500,-3400,20,350,130 Anzoátegui's infantry :: 
 -300,-2400 | 500,-1500 | !1150,-1150,30 *0.99 | !1250,-950 *0.97 | . | 1500,-800
-unit p_b a foot 250 redcoat -300,-3600,20,160,60 British Legion :: Volunteers from Britain and Ireland, many of them soldiers of the war against Napoleon.
+unit p_b a foot 250 redcoat:.6,militia:.4 -300,-3600,20,160,60 British Legion :: Volunteers from Britain and Ireland, many of them soldiers of the war against Napoleon.
 -100,-2600 | 300,-1700 | 900,-1250,40 | !1250,-830,45 *0.94 | . | 1400,-700
 unit p_l a horse 400 llanero -100,-3800,20,250,80 Lancers from the plains :: Riders of the llanos. Many had lost their horses in the mountains and got new ones.
 0,-2800 | 700,-1900 | 1500,-1500 | !1600,-850 *0.97 | . | 1800,-500
@@ -34,7 +34,7 @@ unit r_v b foot 900 royalist-1818,spanish-line-1815 1900,-900,265,120,300 Royali
 100,-650,265 | ~!0,160,180,280,70 *0.94 | !. *0.9 | !. *0.86 | ~200,900,20 *0.6 | *0.3
 unit r_m b foot 1350 royalist-1818,spanish-line-1815 3300,-900,270,150,450 Barreiro's main body :: Most were born in America, not in Spain.
 2300,-850 | 1500,-800,230 | !1350,-700,200,450,90 *0.94 | !1450,-600 *0.65 | *0.5 | *0.2
-unit r_c b horse 400 hussar 3700,-900,270,120,150 Royalist cavalry :: 
+unit r_c b horse 400 royalist-rider 3700,-900,270,120,150 Royalist cavalry :: 
 2800,-700 | 2000,-600 | !1900,-650,200 *0.95 | ~2700,-300 *0.85 | ~4200,-200 | .
 unit r_g b gun 3 field-cannon@#2b3a5c@shako 3400,-800,270,80,20 Three guns :: 
 2400,-800 | 1500,-750 | !1300,-730,200 | !*0.05 | . | .

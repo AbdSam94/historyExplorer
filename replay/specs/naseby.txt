@@ -10,8 +10,10 @@ city Leicester 52.637 -1.140 Taken by the king two weeks earlier
 city Oxford 51.752 -1.258 The king's capital in the war
 place town 700 -2000 Naseby :: The village behind Parliament's army.
 wood -1230,-600 -1130,-600 -1080,700 -1180,700
+marsh -1000,-60 -300,-80 300,-60 350,50 -300,90 -1000,80
 side a #b8232f
 side b #1668a8
+put {"name":"Bushes and rabbit holes","kind":"bushes","line":[[620,-150],[1120,-130]],"width":190,"count":70,"burrows":45,"r":870,"f":-140,"note":"Rough ground with rabbit holes in front of Cromwell's riders. The exact place is a guess."}
 phase 90 08:30 The New Model Army :: Parliament has built a new kind of army, paid, trained and led by officers chosen for skill. King Charles has about half as many men. Fairfax waits on one ridge, with Cromwell on his right. :: attested=The two ridges and the strength of both sides. ; approximate=The hour.
 phase 40 Rupert's charge :: Prince Rupert breaks part of Ireton's wing and rides on towards the baggage at Naseby. He is gone for an hour. Dragoons shoot from behind the hedge. :: attested=Rupert's charge, Ireton's capture and Okey's dragoons in the Sulby Hedges.
 phase 40 Push of pike :: In the middle the king's veterans fire once and then fight hand to hand. Parliament's first line gives way. Skippon is badly wounded but stays. :: attested=The single volley, the retreat of the first line and Skippon's wound.
@@ -26,11 +28,13 @@ unit p_f1 a foot 4500 new-model,new-model-pike -50,-450,0,1000,80 First line of 
 . | !-50,-350 *0.98 | !-50,-560 *0.95 | !. *0.94 | !-50,-150 *0.93 | -50,700
 unit p_f2 a foot 2500 new-model,new-model-pike -50,-800,0,900,70 Second line of foot :: 
 . | . | !-50,-640 *0.98 | !-50,-560 *0.96 | -50,-300 | -50,500
+unit p_g a gun 11 culverin@#a8322c@slouch -50,-385,0,900,20 Small guns :: They stood between the regiments and played little part.
+!. | !. | . | . | . | .
 unit p_c a horse 3000 ironside 850,-450,0,600,150 Cromwell's cavalry :: The right wing.
 . | 850,-430 | !850,-200 *0.98 | !450,50,-50 *0.98 | !350,150,-60 *0.97 | 200,1900,0
 unit k_r b horse 2200 cavalier -850,500,180,500,110 Rupert's cavalry :: The right wing.
 -850,300 | !-800,-150 *0.95 | -200,-1700,150 *0.93 @0-0.9 | . | 200,-1500,0 | -300,2400
-unit k_i b foot 3300 royal-foot,pikeman-tercio -50,500,180,900,90 The king's infantry :: Old soldiers, many of them from Wales.
+unit k_i b foot 3300 royal-foot:0.67,royal-pike:0.33 -50,500,180,900,90 The king's infantry :: Old soldiers, many of them from Wales.
 -50,250 | !-50,-260 *0.98 | !-50,-450 *0.93 | !-50,-420 *0.8 | !-50,-150 *0.35 | *0.12
 unit k_h b horse 400 cavalier 150,800,180,300,60 Howard's horse :: 
 . | 150,250 | !150,-250 *0.9 | !*0.8 | ~200,900,0 | ~100,2900

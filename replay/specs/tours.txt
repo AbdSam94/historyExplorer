@@ -11,6 +11,7 @@ city Poitiers 46.580 0.340 A church outside its walls had just been burned
 city Bordeaux 44.838 -0.579 Sacked by the raiders that summer
 place camp 200 2300 Umayyad camp :: Full of loot from the south.
 place hill 0 -500 Higher ground :: Charles chose it for his line.
+when 6 The next morning
 phase 120 08:00 Seven days of waiting :: Abd al-Rahman, governor of al-Andalus, has raided deep into France. Charles, the most powerful man among the Franks, blocks the road with his army on wooded high ground. For about a week neither side attacks. :: attested=The wait of about seven days with small fights. ; disputed=The year (732 or 733), the place and the size of both armies.
 phase 90 Horsemen uphill :: At last the Umayyad cavalry charges. The Franks stand on foot, shoulder to shoulder, with shields and axes. :: attested=The Frankish infantry in close order, and repeated cavalry charges.
 phase 90 Like a wall of ice :: Again and again the horsemen come back. Some break into the square, but it closes again. A chronicler of the time writes that the northerners stood as still as a wall. :: attested=The comparison with a wall is from the Chronicle of 754.

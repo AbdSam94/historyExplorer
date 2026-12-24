@@ -1,6 +1,6 @@
 // Guns, chariots, ships, tanks and planes, one simple model per type. Sizes are in body heights; the front is -z.
 {
-const { J, V, man, steed, wood, iron, steel } = Figures.kit, still = 99, wheel = 30, recoil = 31, oar = 32, prop = 33, thrower = 34, dark = '#3b4045';
+const { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel } = Figures.kit, still = 99, wheel = 30, recoil = 31, oar = 32, prop = 33, thrower = 34, dark = '#3b4045';
 
 // draws with k, moved by (dx, dy, dz); fixed pins every part to one joint
 const moved = (k, dx, dy, dz, fixed) => {
@@ -52,6 +52,20 @@ const siegeTower = (plank, hide, clad) => k => { // storeys on wheels, hides on 
 };
 Figures.model('siege-tower', 2, siegeTower('#8a6b45', '#6b4a35'));
 Figures.model('siege-tower-hides', 2, siegeTower('#6b5138', '#4a3226', true)); // covered all round with wet leather
+// two camels side by side with a burning platform of wood on their backs
+Figures.model('fire-camels', 1, k => {
+  for (const x of [-0.5, 0.5]) { const m = moved(k, x, 0, 0); dromedary(m, {}); }
+  k.at(J.horse).box(V(0, 1.2, 0.05), [1.7, 0.07, 1], '#5d4830'); for (const z of [-0.35, 0.05, 0.45]) k.box(V(0, 1.27, z), [1.6, 0.09, 0.12], '#3a2a1c');
+  for (const [x, z, h, c] of [[-0.6, -0.2, 0.7, '#ff8a2a'], [-0.25, 0.25, 0.95, '#ff6a1c'], [0.15, -0.15, 1.05, '#ffb03a'], [0.5, 0.2, 0.8, '#ff7a22'], [0.1, 0.4, 0.7, '#ffc85a'], [-0.45, 0.4, 0.55, '#ffb03a']]) k.limb(V(x, 1.28, z), V(x + 0.08, 1.28 + h, z + 0.12), 0.17, 0.01, c, 1, 5);
+});
+// a heavy gun with its crew on a big platform, oxen in front, an elephant pushing behind
+Figures.model('gun-platform', 2, k => {
+  for (const z of [-1.1, 0, 1.1]) wheels(k, 0.95, 0.24, z, 0.24); k.at(still).box(V(0, 0.52, 0), [2.1, 0.12, 3.2], wood); for (const x of [-1, 1]) k.box(V(x, 0.62, 0), [0.08, 0.12, 3.2], '#5d4830');
+  k.at(recoil, 0, 0, 0.3).limb(V(0, 0.95, 0.9), V(0, 1.05, -1.3), 0.17, 0.11, '#a08040'); k.at(still).box(V(0, 0.72, 0.35), [0.5, 0.3, 1.2], wood);
+  crew(k, { tunic: '#e8dcc0', trousers: '#e8dcc0', skin: '#8f6242', head: 'turban', cap: '#c77718' }, (k.hi ? [[-0.7, 0.2, 0.58], [0.7, -0.2, 0.58], [0.6, 1.1, 0.58], [-0.6, 1.2, 0.58]] : [[-0.7, 0.2, 0.58], [0.7, 0.6, 0.58]]));
+  for (const z of k.hi ? [-2.5, -3.9, -5.3] : [-2.5, -4.2]) for (const x of [-0.42, 0.42]) cow(moved(k, x, 0, z, still), { coat: x < 0 ? '#ddd3c0' : '#c9bda6' });
+  k.at(still).limb(V(0, 0.5, -1.6), V(0, 0.55, k.hi ? -5.5 : -4.4), 0.035, 0.03, wood, 1, 4); elephant(moved(k, 0, 0, 3.1, still), {});
+}, 5);
 Figures.model('machine-gun', 2, k => {
   k.at(still); for (const [x, z] of [[-0.25, 0.25], [0.25, 0.25], [0, -0.3]]) k.limb(V(0, 0.36, 0), V(x, 0, z), 0.022, 0.018, dark, 1, 4); k.at(recoil, 0, 0, 0.03).limb(V(0, 0.4, 0.2), V(0, 0.4, -0.45), 0.055, 0.05, dark);
   crew(k, { tunic: '#5e6650', trousers: '#5e6650', head: 'coal', metal: '#4d534b' }, [[-0.3, 0.55, -0.25], [0.35, 0.45, -0.25]]);

@@ -18,10 +18,12 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
    two single fighters in the part A-B (0 to 1) of phase K; the first faces H, the second faces him. LOOK;light shows only a light with the name,
    LOOK;horse a rider, LOOK;from=300 where he starts his run. Take the men out of a unit nearby, so that the totals stay right
  led ID,ID,... NAMES                     (who led these units, where the list of all leaders of the side would mislead)
+ when PHASE_NUMBER TEXT                  (shown instead of the clock in a phase that happens on another day, such as "The next morning"; give its light in sky.txt)
  play PHASE_NUMBER SECONDS               (shortest playing time of the phase)
  side a|b COLOR
  river WIDTH R,F R,F ... NAME :: NOTE    (WIDTH in viewer metres; two or more points where it matters; it is carried on to the edges and settles into the lowest ground within 200 m)
  flood R,F R,F R,F ...                   (outline that was water then and is land today)
+ level_ground R,F R,F R,F ...            (outline of a lake that lies high: flat ground at its own height; draw it with land {"lakes":[...]})
  island R,F R,F R,F ...                  (outline that was land then and is water today; applied after flood)
  calm R,F,RADIUS                         (levels a false spike in the elevation data)
  view PHASE_NUMBER R,F,DIST,TURN,TILT   (optional; the camera otherwise finds the fighting itself; later values may be left out)
@@ -61,12 +63,12 @@ COVER={'steppe':{'olive':.08,'oak':0,'bush':.35,'stone':.3,'groves':0},'mediterr
 SOIL={'steppe':('#b9a56b','#90915a','#a7a562'),'mediterranean':('#bfa266','#83854f','#a3a05c'),'woods':('#8f8a5c','#65744a','#7d9152'),'fields':('#a5985f','#6f7d4c','#8fa05a'),'desert':('#d3b680','#ab9866','#c2ab72'),'snow':('#e4e6e6','#a9aca4','#dfe3e2'),'tropical':('#8d7b50','#4f6f3d','#6f9148'),'sea':('#a5985f','#6f7d4c','#8fa05a')}
 MACHINES='cattle cattleBlack cattleWhite siege-tower catapult trebuchet field-gun siege-gun bombard machine-gun cannon howitzer chariot scythed-chariot galley canoe brigantine trireme round-ship carrack junk sail frigate steam ironclad battleship carrier tank tank-grey tank-sand tank-ww1 plane plane-blue plane-pale biplane bomber jet elephant'.split()
 NAMED=re.findall(r"[a-z0-9][a-z0-9-]*",re.search(r'^## Machines\n(.*?)^Plain names',open('README.md').read(),re.S|re.M)[1]) # the types of tanks, guns, aircraft and ships in machines.js
-NAMED+=['biplane', 'brigantine', 'canoe', 'carrier', 'catapult', 'cattleBlack', 'cattleWhite', 'culverin', 'galley', 'great-gun', 'junk', 'junk-guns', 'machine-gun', 'panzer-iii-sand', 'panzer-iv-sand', 'scythed-chariot', 'siege-tower', 'siege-tower-hides', 'steam'] # not in that list
+NAMED+=['bf-110', 'biplane', 'brigantine', 'canoe', 'carrier', 'catapult', 'cattleBlack', 'cattleWhite', 'culverin', 'do-17', 'galley', 'great-gun', 'gun-platform', 'junk', 'junk-guns', 'lorry-1920', 'machine-gun', 'panzer-iii-sand', 'panzer-iv-sand', 'renault-ft', 'scythed-chariot', 'siege-tower', 'siege-tower-hides', 'steam', 'tankette-94', 'volley-gun'] # not in that list
 NAMED+=['siege-tower-hides']
 KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(NAMED)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
 def parse(id):
-    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],calm=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
+    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],level_ground=[],calm=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
     L=[l.rstrip() for l in open(f'specs/{id}.txt') if l.strip() and not l.startswith('#')];i=0
     while i<len(L):
         k,_,v=L[i].strip().partition(' ');c=[x.strip() for x in v.split('::')]
@@ -99,11 +101,12 @@ def parse(id):
         elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
         elif k=='calm':S['calm'].append([float(x) for x in v.split(',')])
-        elif k in('flood','island'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
+        elif k in('flood','island','level_ground'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='river':
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['river']=dict(name=m[3],note=c[1] if len(c)>1 else '',width=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()])
         elif k=='ruin':S.setdefault('ruin',[]).append([c[0],[[float(y) for y in x.split('=')] for x in c[1].split()]])
         elif k=='led':a=v.split(None,1);S.setdefault('led',{}).update({x:a[1] for x in a[0].split(',')})
+        elif k=='when':a=v.split(None,1);S.setdefault('when',{})[int(a[0])-1]=a[1]
         elif k=='play':a=v.split();S.setdefault('play',{})[int(a[0])-1]=float(a[1])
         elif k=='duel':
             a=c[0].split();q=[]
@@ -224,7 +227,7 @@ def build(id,ground=True):
         cam=[cr,cf,min(3000,max(900,ext*1.7)) if k==0 else min(1500,max(600 if A[0][4] else 1250,ext*1.35)),[-35,28,-55,40,-20,55][k%6],[24,18,20,23,17,26][k%6]]
         cam[3:]=clear_view(id,S,cam)
         if k in S['views']:v=S['views'][k];cam=v+cam[len(v):]
-        phases.append(dict(start=hm(t[k]),end=hm(t[k+1]),play=round(max(need[k],10)),title=p['title'],text=p['text'],sure=p['sure'],camera=dict(zip(('r','f','dist','turn','tilt'),map(round,cam)))))
+        phases.append(dict(start=hm(t[k]),end=hm(t[k+1]),play=round(max(need[k],10)),title=p['title'],**({'when':S['when'][k]} if k in S.get('when',{}) else {}),text=p['text'],sure=p['sure'],camera=dict(zip(('r','f','dist','turn','tilt'),map(round,cam)))))
     im=json.load(open(f'meta/{id}.json'));w=S['where'];s=SOIL[S['cover']]
     lv=S['level'];tot={x:sum(u['men'] for u in units if u['side']==x and u['kind']!='cattle') for x in 'ab'}
     fig=max(1,round(max(tot.values())/2200));land=dict(soil=s[0],scrub=s[1],rock='#a39a80',damp=s[2],grass=s[2],base=0,fields=.3 if S['cover']=='fields' else 0,cover=dict(COVER[S['cover']],**{**S.get('trees',{}),**clearing(id,units)}))
@@ -260,7 +263,7 @@ def build(id,ground=True):
         elif kinds=={'plane'}:B['sides'][x]['countWord']='aircraft'
     if S.get('effect'):B['effects']=S['effect']
     for x,y in S.get('strength',{}).items():B['sides'][x]['strengthNote']=y
-    if S['river']:B['river']=dict(S['river'],width=max(60,S['river']['width']),line=course(id,S['river'],math.radians(S.get('bearing',0))),note=(S['river']['note']+' Its old course is approximate'+(', and it is drawn wider than life.' if S['river']['width']<60 else '.')).strip())
+    if S['river']:B['river']=dict(S['river'],width=max(60,S['river']['width']),line=course(id,dict(S['river'],exag=S['exag']),math.radians(S.get('bearing',0))),note=(S['river']['note']+' Its old course is approximate'+(', and it is drawn wider than life.' if S['river']['width']<60 else '.')).strip())
     for e,w in shore:settle(id,B,e,w)
     for e,w in shore:
         if e['kind']=='ship':sail(id,B,e)
@@ -428,15 +431,26 @@ def course(id,R,b):
     line=[[round(p[0]+q*p[2]),round(p[1]+q*p[3])] for p,q in zip(pts,o)]
     # a shallow valley floor along it, so that the water is not hidden by the coarse ground
     v=np.array([h(*p) for p in line]);v=np.convolve(np.pad(v,2,'edge'),[.2]*5,'valid')
-    g=(np.arange(n)-(n-1)/2)*T['spacing'];E,O=np.meshgrid(g,-g);G=H.copy();wide=R['width']/2+75
+    g=(np.arange(n)-(n-1)/2)*T['spacing'];E,O=np.meshgrid(g,-g);G=H.copy();wide=R['width']/2+75;D=np.full(G.shape,1e9)
     for (p,a),(q,z) in zip(zip(line,v),zip(line[1:],v[1:])):
         for t in np.linspace(0,1,7):
-            r,f_=p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t;d=np.hypot(E-(r*c+f_*s),O-(-r*s+f_*c));m=d<wide;G[m]=np.where(G[m]>0,np.maximum(np.minimum(G[m],a+(z-a)*t),.5),G[m])
+            r,f_=p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t;d=np.hypot(E-(r*c+f_*s),O-(-r*s+f_*c));m=d<wide;D=np.minimum(D,(a+(z-a)*t)+(np.maximum(d-wide,0)+20)*BANK/(R.get('exag') or 1));G[m]=np.where(G[m]>0,np.maximum(np.minimum(G[m],a+(z-a)*t),.5),G[m])
+    G=np.minimum(G,np.maximum(D,.5))
     T['heights']=base64.b64encode(np.round(G*10).astype('<i2').tobytes()).decode();json.dump(T,open(f'battles/{id}-terrain.json','w'),indent=0)
     return line
+BANK=.9 # steepest bank beside water, as drawn
+def filled(A):
+    # holes in the elevation data (zero in the middle of high ground) take the heights from their left and right
+    m=float(np.median(A));bad=A<m*.2
+    if m<300 or not bad.any() or bad.mean()>.2:return A
+    x=np.arange(A.shape[1])
+    for i in np.nonzero(bad.any(1))[0]:
+        k=~bad[i]
+        if k.sum()>1:A[i]=np.interp(x,x[k],A[i][k])
+    return A
 def ter(out,lat,lon,N,S,K,z,lake,spec):
     d=(N-1)/2*S*K*1.04;dl=d/111132;do=d/(111320*math.cos(math.radians(lat)))
-    A,x0,y0,n,_=grab(z,min(84,lat+dl),lon-do,lat-dl,lon+do);A=smooth(A.astype(float),2)
+    A,x0,y0,n,_=grab(z,min(84,lat+dl),lon-do,lat-dl,lon+do);A=smooth(filled(A.astype(float)),2)
     mpp=40075016.7/n/256*math.cos(math.radians(lat));cx,cy=f(lat,lon,n);cx=(cx-x0)*256;cy=(cy-y0)*256
     g=np.arange(N)-(N-1)/2;X=np.clip(cx+g*S*K/mpp,0,A.shape[1]-2);Y=np.clip(cy+g*S*K/mpp,0,A.shape[0]-2)[:,None];a=X.astype(int);b=Y.astype(int);u=X-a;v=Y-b
     H=(A[b,a]*(1-u)+A[b,a+1]*u)*(1-v)+(A[b+1,a]*(1-u)+A[b+1,a+1]*u)*v
@@ -445,11 +459,13 @@ def ter(out,lat,lon,N,S,K,z,lake,spec):
     if lake is not None:ponds(H)
     for r,f_,R in spec['calm']: # a false spike in the elevation data takes the height of the ground round it
         b_=math.radians(spec.get('bearing',0));E,O=np.meshgrid(g*S,-g*S);d=np.hypot(E-(r*math.cos(b_)+f_*math.sin(b_)),O-(-r*math.sin(b_)+f_*math.cos(b_)));H=np.where(d<R,np.median(H[(d>=R)&(d<R+90)]),H)
-    if spec['flood'] or spec['island']:
+    if spec['flood'] or spec['island'] or spec['level_ground']:
         E,O=np.meshgrid(g*S,-g*S);b_=math.radians(spec.get('bearing',0))
         for p in spec['flood']:
             # the shore slopes gently for 100 m on both sides of the outline; a sharp step would follow the 50 m grid like a staircase
-            M=inside(E,O,p,b_);d=edge(E,O,p,b_);H=np.where(M,-np.minimum(d*.03,3),np.where(d<100,np.minimum(np.maximum(H,0),.2+d*.06),np.maximum(H,0)))
+            M=inside(E,O,p,b_);d=edge(E,O,p,b_);H=np.where(M,-np.minimum(d*.03,3),np.where(d<100,np.minimum(np.maximum(H,0),.2+d*.06),np.minimum(np.maximum(H,0),6.2+(d-100)*BANK/spec['exag'])))
+        for p in spec['level_ground']: # a lake on high ground lies flat at its own height
+            M=inside(E,O,p,b_);d=edge(E,O,p,b_);v=float(np.median(H[M]));H=np.where(M,v,np.where(d<100,np.clip(H,v-2,v+1+d*.12),np.minimum(H,v+13+(d-100)*BANK/spec['exag'])))
         for p in spec['island']:M=inside(E,O,p,b_);H=np.where(M,np.maximum(H,2.2),H)
     H=np.minimum(H,3200);q=np.round(H*10).astype('<i2')
     json.dump({"about":"Heights in decimetres above the base, divided by the square root of the scale, little-endian int16, base64. Rows run north to south, columns west to east.","origin":[lat,lon],"base":round(base,1),"scale":K,"size":N,"spacing":S,"heights":base64.b64encode(q.tobytes()).decode()},open(out,'w'),indent=0)

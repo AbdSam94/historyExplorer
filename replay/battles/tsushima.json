@@ -249,6 +249,7 @@
    "end": "22:45",
    "play": 55,
    "title": "The flag comes down",
+   "when": "The next morning",
    "text": "The next morning Admiral Nebogatov has five ships left and is surrounded. He surrenders. Only three ships reach Vladivostok. In September Russia makes peace. An Asian power has beaten a great European one.",
    "sure": [
     [
@@ -591,7 +592,7 @@
     [
      "11:30",
      -1500.0,
-     4300.0,
+     3850.0,
      165.0,
      250.0,
      1300.0,
@@ -603,7 +604,7 @@
     [
      "11:36",
      -1500.0,
-     4300.0,
+     3850.0,
      165.0,
      250.0,
      1300.0,
@@ -2613,6 +2614,34 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "searchlights",
+   "r": 700,
+   "f": 500,
+   "face": 285,
+   "width": 500,
+   "count": 2,
+   "reach": 1100,
+   "from": "19:25",
+   "until": "20:45",
+   "note": "Russian ships used their searchlights in the night, which showed the torpedo boats where they were.",
+   "unit": "r_2"
+  },
+  {
+   "kind": "searchlights",
+   "r": 550,
+   "f": -250,
+   "face": 250,
+   "width": 500,
+   "count": 2,
+   "reach": 1100,
+   "from": "19:25",
+   "until": "20:45",
+   "note": "Russian ships used their searchlights in the night, which showed the torpedo boats where they were.",
+   "unit": "r_3"
+  }
+ ],
  "sky": [
   {
    "at": "11:30",
@@ -2620,6 +2649,10 @@
    "ground": "dry",
    "sure": "attested",
    "note": "Mist, poor visibility and high waves are recorded."
+  },
+  {
+   "at": "20:45",
+   "light": "day"
   }
  ],
  "month": 5

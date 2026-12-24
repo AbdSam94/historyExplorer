@@ -298,8 +298,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "mughal-rider",
-     1.0
+     "durrani-rider",
+     0.6
+    ],
+    [
+     "durrani-lancer",
+     0.4
     ]
    ],
    "fight": [
@@ -739,8 +743,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "mughal-rider",
-     1.0
+     "durrani-rider",
+     0.6
+    ],
+    [
+     "durrani-lancer",
+     0.4
     ]
    ],
    "fight": [
@@ -1356,8 +1364,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "mughal-rider",
-     1.0
+     "durrani-rider",
+     0.6
+    ],
+    [
+     "durrani-lancer",
+     0.4
     ]
    ],
    "fight": [
@@ -1555,7 +1567,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "camel",
+     "zamburak",
      1.0
     ]
    ],

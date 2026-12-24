@@ -19,6 +19,7 @@ side a #7a3fa0
 side b #d18a1c
 view 3 0,250,1300,-140,22
 view 6 -300,-2300,2600,-40,28
+effect {"kind":"fire","unit":"p_k","count":8,"r":0,"f":150,"width":300,"depth":20,"from":"13:50","until":"14:36","note":"Burning platforms on pairs of camels, sent against the elephants. Only one source tells this."}
 phase 180 07:00 A camp that cannot move :: Nader Shah rules Persia and wants the gold of India. On 24 February 1739 he rides round the great camp of Emperor Muhammad Shah and stands to the east of it, on open ground. :: attested=The walled camp and the ride round its eastern side.
 phase 180 The stolen baggage :: Saadat Khan has just brought fresh troops to the emperor. Then he hears that the Persians are robbing his baggage. Against all advice he rides out at once with a few thousand men. :: attested=The raid on the baggage and the advice he did not take. ; approximate=About 4,000 horsemen and 1,000 men on foot.
 phase 60 The curtain opens :: Shortly after one the Persian riders pretend to run. They shoot backwards from the saddle and draw him miles away from the camp. Then they move aside. Behind them are hundreds of small guns that had come on the backs of camels. :: attested=The false flight and the ambush by swivel guns.
@@ -31,6 +32,8 @@ unit p_z a gun 500 zamburak 0,2150,180,1200,30 Swivel guns :: Small guns fired f
 0,1200 | 0,560,180,1400,30 | !-50,380 *0.99 | !200,280 | . | 0,-500
 unit p_s a horse 4000 qizilbash -400,1700,180,900,120 The bait :: Riders who fled on purpose and shot backwards.
 -300,300 | !-300,-1100,180 | !-900,900,0 *0.98 @0-0.8 | -1100,600,150 | . | -900,-700
+unit p_k a cattle 20 fire-camels 30,2050,180,420,40 Fire camels :: Pairs of camels with a burning platform on their backs, sent to frighten the elephants. Only one source tells this.
+30,1150 | 30,420 | !30,-20 | . | - | -
 unit p_l a horse 15000 qizilbash -1700,2300,180,1400,200 Riders on the right :: 
 -1600,1200 | -1500,800 | !-950,-100,150 *0.995 | !-700,-200,130 *0.99 | -1100,-500,180 | -1300,-1000,170
 unit p_r a horse 15000 qizilbash 1700,2300,180,1400,200 Riders on the left :: 

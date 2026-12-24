@@ -1,3 +1,4 @@
+doubt disputed Tanks :: One count gives the Japanese 7 tanks and 39 small tankettes, as shown here. Another source speaks of about 100 tanks and armoured cars.
 at 34.5650 117.7350
 bearing 0
 scale 1.5
@@ -36,7 +37,7 @@ unit c_27 a foot 9000 chinese-1944 1500,-700,0,900,150 27th Division :: East of 
 . | !1500,-250 *0.92 | !1450,-450 *0.75 | !1400,-800 *0.6 | !1300,100,-20 *0.54 | 1200,1200
 unit c_30 a foot 9000 chinese-1944 -1700,-1200,0,900,150 30th Division :: 
 . | -1700,-500 | !-1600,-100,10 *0.88 | !-1500,0,20 *0.77 | !-1200,700,20 *0.7 | -900,1900
-unit c_n a foot 5000 chinese-1944 100,-1500,0,600,150 Fresh men from the south bank :: They came over the canal at night.
+unit c_n a foot 5000 chinese-1944:0.5,chinese-sword-1938:0.5 100,-1500,0,600,150 Fresh men from the south bank :: They came over the canal at night.
 . | . | !0,-480,10,500,80 *0.75 @0.3-0.8 | !50,-430,20,500,80 *0.45 | !200,-200,30 *0.4 | 300,500
 unit c_t1 a foot 25000 chinese-1944 4300,3900,-110,1500,250 Tang Enbo's army :: The best equipped Chinese troops here. Generals in the town complained that they came late.
 . | 4500,3700 | 4100,3500 *0.98 | !3000,3000,-110 *0.95 | !1600,2300,-120 *0.87 | !900,3300,-60 *0.85
@@ -54,8 +55,10 @@ unit j_s2 b foot 6000 japanese-1944 900,4000,180,800,200 Seya force, second regi
 1000,1900 | !1300,500,180 *0.93 | !1350,200 *0.82 | !1400,-250 *0.7 | !1000,500,40 *0.5 | ~500,3700,0 *0.42 @0-0.95
 unit j_k b foot 7000 japanese-1944 4900,1800,-60,700,150 Sakamoto force :: Sent by Seishiro Itagaki's 5th Division to help. It was drawn into the ring.
 - | - | . | !3200,1300,-80 *0.92 | !1900,900,30 *0.68 | ~1200,4500,-20 *0.6
-unit j_t b tank 80 chi-ha 200,3400,180,700,100 Tanks and armoured cars :: 
-300,1600 | !600,480 *0.95 | !750,50 *0.7 | !1000,-450,190 *0.55 | *0.3 | ~400,3500,0 *0.2 @0-0.95
+unit j_t b tank 7 chi-ha 200,3400,180,250,80 Tanks ::
+300,1600 | !600,480 | !750,50 *0.7 | !1000,-450,190 *0.55 | *0.3 | ~400,3500,0 *0.2 @0-0.95
+unit j_tk b tank 39 tankette-94 250,3550,180,700,100 Tankettes :: Small armoured vehicles for two men.
+350,1750 | !650,560 *0.95 | !800,130 *0.7 | !1050,-370,190 *0.55 | *0.3 | ~450,3650,0 *0.2 @0-0.95
 unit j_g b gun 60 gun-1900@#8a7a4c:0.6,howitzer-heavy@#8a7a4c:0.4 200,4200,180,1000,30 Japanese guns :: 
 200,2200 | !. | !. | !. | !*0.7 | ~100,4300,0 *0.4 @0-0.95
 doubt disputed How many soldiers :: Chinese numbers go from 100,000 to 288,000 for the whole campaign, Japanese ones from 17,000 to 60,000. The replay shows 90,000 and about 21,000 around the town.

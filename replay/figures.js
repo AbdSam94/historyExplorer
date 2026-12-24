@@ -60,6 +60,11 @@ const hats = {                          // later headgear; q is the middle of th
   phrygian(k, o, q) { const c = o.metal || bronze; k.dome(V(0, 0.885, 0), [0.18, 0.24, 0.2], c).ball(V(0, 1.02, -0.035), [0.06, 0.1, 0.1], c); if (o.plume) k.ball(V(0, 1.05, 0.05), [0.03, 0.09, 0.2], o.plume, -0.5); },
   kettle(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.905, 0), [0.17, 0.2, 0.18], c).limb(V(0, 0.9, 0), V(0, 0.92, 0), 0.135, 0.09, c); },
   great(k, o, q) { const c = o.metal || steel; k.ball(V(0, 0.9, 0), [0.19, 0.24, 0.21], c).limb(V(0, 0.78, 0), V(0, 0.86, 0), 0.115, 0.09, c).box(V(0, 0.9, -0.1), [0.12, 0.014, 0.02], '#1d2226'); if (o.plume) k.ball(V(0, 1.06, 0.04), [0.04, 0.1, 0.14], o.plume, -0.4); },
+  mitre(k, o, q) { const c = o.cap || '#a8322c', m = o.metal || '#c9a24a'; k.limb(V(0, 0.89, 0.005), V(0, 1.16, 0.0), 0.096, 0.02, c, 0.9).box(V(0, 0.99, -0.083), [0.15, 0.17, 0.014], m, -0.14).box(V(0, 1.115, -0.058), [0.08, 0.1, 0.014], m, -0.14).ball(V(0, 1.18, -0.02), [0.045, 0.05, 0.045], o.plume || '#efe8d6').limb(V(0, 0.885, 0.004), V(0, 0.925, 0.004), 0.102, 0.1, o.plume || '#efe8d6', 1.05); },
+  bonnet(k, o, q) { const c = o.cap || '#2f4f86'; k.limb(V(0, 0.915, 0), V(0, 0.94, 0), 0.09, 0.128, c, 1.05).limb(V(0, 0.94, 0), V(0, 0.975, 0.01), 0.128, 0.07, c, 1.05).ball(V(0, 0.985, 0.01), [0.04, 0.035, 0.04], o.plume || '#a8322c'); },
+  furcap(k, o, q) { const c = o.cap || '#8e2f2a'; k.dome(V(0, 0.93, 0.005), [0.18, 0.22, 0.19], c).limb(V(0, 0.9, 0), V(0, 0.955, 0), 0.112, 0.112, o.fur || '#5a4431', 1.05); },
+  lobster(k, o, q) { const c = o.metal || '#8f959a'; k.dome(V(0, 0.9, 0), [0.185, 0.22, 0.2], c).box(V(0, 0.93, -0.12), [0.14, 0.014, 0.07], c, 0.2); for (const x of [-1, 1]) k.box(V(x * 0.086, 0.85, -0.01), [0.016, 0.1, 0.09], c); for (let i = 0; i < 3; i++) k.box(V(0, 0.875 - i * 0.035, 0.1 + i * 0.022), [0.15 + i * 0.012, 0.045, 0.03], c, -0.5); if (k.hi) for (const x of [-0.045, 0, 0.045]) k.box(V(x, 0.875, -0.115), [0.007, 0.11, 0.007], c); },
+  fieldcap(k, o, q) { const c = o.cap || '#27395c'; k.limb(V(0, 0.91, 0), V(0, 0.945, 0), 0.09, 0.091, o.plume || c).limb(V(0, 0.945, 0), V(0, 0.985, 0.005), 0.092, 0.1, c); },
   quilted(k, o, q) { const c = o.cap || '#efe8d6', d = o.plume || '#a8322c'; k.dome(V(0, 0.895, 0), [0.2, 0.22, 0.215], c).limb(V(0, 0.885, 0), V(0, 0.93, 0), 0.108, 0.104, d, 1.05); if (k.hi) k.box(V(0, 0.955, 0), [0.015, 0.1, 0.2], d).box(V(0, 0.955, 0), [0.19, 0.1, 0.015], d).box(V(0, 0.82, 0.095), [0.15, 0.12, 0.03], c, -0.15); },
   burgonet(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.9, 0), [0.18, 0.22, 0.2], c).box(V(0, 1.0, 0.01), [0.014, 0.05, 0.18], c).box(V(0, 0.925, -0.115), [0.13, 0.014, 0.06], c, 0.25).box(V(0, 0.83, 0.095), [0.13, 0.05, 0.05], c, 0.5); for (const x of [-1, 1]) k.box(V(x * 0.082, 0.845, -0.02), [0.018, 0.1, 0.08], c); },
   morion(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.9, 0), [0.17, 0.22, 0.2], c).box(V(0, 1.0, 0), [0.014, 0.08, 0.17], c).ball(V(0, 0.915, 0), [0.23, 0.03, 0.32], c); },
@@ -74,7 +79,7 @@ const hats = {                          // later headgear; q is the middle of th
   bicorne(k, o, q) { const c = o.cap || '#1f2226'; k.dome(V(0, 0.91, 0), [0.16, 0.14, 0.17], c).box(V(0, 0.98, -0.03), [0.32, 0.13, 0.03], c).box(V(0, 0.98, 0.04), [0.3, 0.14, 0.03], c); },
   crestedDragoon(k, o, q) { const c = o.metal || '#c9a24a'; k.dome(V(0, 0.89, 0), [0.18, 0.23, 0.2], c).ball(V(0, 1.03, 0.02), [0.04, 0.12, 0.24], o.plume || '#1a1613', -0.2).box(V(0, 0.9, 0.13), [0.05, 0.2, 0.05], o.plume || '#1a1613'); },
   kepi(k, o, q) { const c = o.cap || '#2b3a5c'; k.limb(V(0, 0.92, 0), V(0, 1.0, -0.02), 0.087, 0.074, c).box(V(0, 0.92, -0.1), [0.12, 0.012, 0.055], '#15171a', 0.2); },
-  slouch(k, o, q) { const c = o.cap || '#8a7a5e'; k.limb(V(0, 0.92, 0), V(0, 0.935, 0), 0.155, 0.15, c).dome(V(0, 0.93, 0), [0.17, 0.17, 0.18], c); },
+  slouch(k, o, q) { const c = o.cap || '#8a7a5e'; k.limb(V(0, 0.92, 0), V(0, 0.935, 0), 0.155, 0.15, c).dome(V(0, 0.93, 0), [0.17, 0.17, 0.18], c); if (o.plume) k.ball(V(0.1, 1.01, 0.03), [0.035, 0.17, 0.12], o.plume, -0.5); },
   straw(k, o, q) { k.limb(V(0, 0.91, 0), V(0, 1.02, 0), 0.19, 0.01, o.cap || '#cdb271'); },
   spike(k, o, q) { const c = o.cap || '#23262a'; k.dome(V(0, 0.9, 0), [0.18, 0.2, 0.2], c).limb(V(0, 0.99, 0), V(0, 1.09, 0), 0.02, 0.006, '#c9a24a', 1, 4).box(V(0, 0.905, -0.105), [0.12, 0.012, 0.05], c, 0.2); },
   bascinet(k, o, q) { const c = o.metal || steel; k.dome(V(0, 0.885, 0.008), [0.185, 0.3, 0.205], c).limb(V(0, 0.77, 0), V(0, 0.86, 0.004), 0.125, 0.092, mail).limb(V(0, 0.885, -0.05), V(0, 0.868, -0.17), 0.072, 0.012, c, 1.05); if (k.hi) k.box(V(0, 0.915, -0.092), [0.11, 0.012, 0.03], '#1d2226').ball(V(-0.092, 0.92, -0.01), [0.02, 0.04, 0.04], '#8a8f94').ball(V(0.092, 0.92, -0.01), [0.02, 0.04, 0.04], '#8a8f94'); if (o.plume) k.ball(V(0, 1.06, 0.05), [0.03, 0.12, 0.1], o.plume, -0.4); }, // pointed skull, visor with a snout, mail at the neck
@@ -111,6 +116,12 @@ function man(k, o) {
   }
   if (o.belts) k.box(V(0, 0.665, -0.115), [0.034, 0.27, 0.012], o.belts, 0.1, 0, 0.55).box(V(0, 0.665, -0.118), [0.034, 0.27, 0.012], o.belts, 0.1, 0, -0.55);
   if (o.greatcoat) { const c = o.greatcoat; k.limb(V(0, 0.2, 0), V(0, 0.6, 0), 0.2, 0.135, c, 0.8).limb(V(0, 0.55, 0), V(0, 0.775, 0), 0.128, 0.168, c, 0.74).limb(V(0, 0.765, 0), V(0, 0.81, 0), 0.085, 0.09, o.collar || c); if (k.hi) k.limb(V(0, 0.545, 0), V(0, 0.575, 0), 0.146, 0.144, leather, 0.82); }
+  if (o.robe) k.limb(V(0, 0.17, 0), V(0, 0.6, 0), 0.19, 0.13, o.robe === true ? o.tunic : o.robe, 0.82); // a long coat
+  const wide = o.steel ? 0.016 : 0;
+  if (o.strips) for (const x of [-0.055, 0, 0.055]) k.box(V(x, 0.63, 0.108 + wide), [0.026, 0.24, 0.012], o.strips, -0.1); // strips of cloth on the back
+  if (o.sash) for (const z of [-1, 1]) k.box(V(0, 0.665, z * (0.112 + wide)), [0.05, 0.3, 0.014], o.sash, z * 0.1, 0, z * 0.75); // a scarf from shoulder to hip
+  if (o.blanket) k.limb(V(0.12, 0.8, -0.03), V(-0.14, 0.55, -0.07), 0.042, 0.042, o.blanket).limb(V(0.12, 0.8, 0.03), V(-0.14, 0.55, 0.07), 0.042, 0.042, o.blanket).ball(V(0.12, 0.81, 0), [0.1, 0.07, 0.12], o.blanket);
+  if (o.fork) k.limb(V(-0.2, 0, -0.24), V(-0.18, 0.5, -0.2), 0.012, 0.012, wood, 1, 4).limb(V(-0.18, 0.49, -0.2), V(-0.23, 0.6, -0.2), 0.009, 0.007, iron, 1, 4).limb(V(-0.18, 0.49, -0.2), V(-0.13, 0.6, -0.2), 0.009, 0.007, iron, 1, 4); // the forked rest of a long musket
   if (o.patches) o.patches.forEach((c, i) => { const [x, y, z] = [[-0.06, 0.68, -0.113], [0.07, 0.5, -0.125], [-0.07, 0.42, -0.13], [0.05, 0.7, 0.113], [-0.06, 0.48, 0.125]][i % 5]; k.box(V(x, y, z), [0.075, 0.075, 0.012], c); }); // cloth squares sewn on
   if (o.armband) k.limb(V(-0.172, 0.74 - 0.05, -0.004), V(-0.176, 0.655, -0.01), 0.064, 0.06, o.armband, 1);
   if (o.sash) k.limb(V(0, 0.545, 0), V(0, 0.59, 0), 0.136, 0.134, o.sash, 0.82);
@@ -149,6 +160,7 @@ function arms(k, o, s, y) {
   if (w === 'curved') k.box(V(h.x, h.y + 0.17, h.z - 0.03), [0.016, 0.3, 0.04], '#c3c8cc', 0.1).box(V(h.x, h.y + 0.39, h.z - 0.025), [0.016, 0.2, 0.036], '#c3c8cc', -0.28).box(V(h.x, h.y + 0.02, h.z), [0.03, 0.025, 0.09], '#c9a24a');
   if (w === 'musket' || w === 'rifle' || w === 'smg') { const L = w === 'musket' ? 0.62 : w === 'rifle' ? 0.45 : 0.22, at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16);
     k.limb(at(-0.26), at(-0.02), 0.03, 0.017, wood, 1, 4).limb(at(-0.02), at(L * 0.8), 0.017, 0.013, wood, 1, 4).limb(at(0), at(L), 0.009, 0.008, '#4a4f54', 1, 4); if (w !== 'smg' && o.bayonet !== false) k.limb(at(L), at(L + 0.2), 0.008, 0.002, '#c3c8cc', 1, 4); else if (w === 'smg') k.box(V(h.x - 0.01, h.y + 0.08, h.z - 0.08), [0.018, 0.04, 0.12], '#2d3033'); }
+  if (w === 'ak47') { const at = (d, e = 0) => V(h.x - 0.01, h.y + d, h.z - d * 0.16 - e); k.limb(at(-0.28), at(-0.04), 0.03, 0.018, '#8a4f2a', 1, 4).limb(at(-0.04), at(0.12), 0.02, 0.018, '#33373a', 1, 4).limb(at(0.12), at(0.24), 0.019, 0.016, '#8a4f2a', 1, 4).limb(at(0.24), at(0.4), 0.009, 0.008, '#33373a', 1, 4).limb(at(0.07), at(0.1, 0.09), 0.018, 0.017, '#33373a', 1.3, 4).limb(at(0.1, 0.09), at(0.17, 0.15), 0.017, 0.014, '#33373a', 1.3, 4); } // with the curved magazine
   if (w === 'handgun') { const at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16); k.limb(at(-0.42), at(0.3), 0.017, 0.017, wood, 1, 4).limb(at(0.26), at(0.52), 0.032, 0.027, o.barrel || '#4a4f54', 1, 6).limb(at(0.5), at(0.54), 0.034, 0.034, o.barrel || '#4a4f54', 1, 6); } // a short metal tube on a pole
   if (w === 'crossbow') k.limb(V(h.x, h.y - 0.1, h.z + 0.02), V(h.x, h.y + 0.32, h.z - 0.06), 0.02, 0.016, wood, 1, 4).limb(V(h.x - 0.17, h.y + 0.22, h.z), V(h.x, h.y + 0.3, h.z - 0.06), 0.009, 0.013, '#4a4f54', 1, 4).limb(V(h.x, h.y + 0.3, h.z - 0.06), V(h.x + 0.17, h.y + 0.22, h.z), 0.013, 0.009, '#4a4f54', 1, 4);
   if (w === 'panzerfaust') k.limb(V(h.x, h.y - 0.24, h.z + 0.06), V(h.x, h.y + 0.34, h.z - 0.08), 0.02, 0.02, '#6b6a4a', 1, 6).limb(V(h.x, h.y + 0.34, h.z - 0.08), V(h.x, h.y + 0.46, h.z - 0.11), 0.055, 0.05, '#6b6a4a', 1, 7).limb(V(h.x, h.y + 0.46, h.z - 0.11), V(h.x, h.y + 0.54, h.z - 0.13), 0.05, 0.012, '#6b6a4a', 1, 7);
@@ -342,7 +354,7 @@ window.Figures = {
   clock, get looks() { return Object.keys(looks); },
   smoke,
   // what a look sends at the enemy: arrow, javelin, sling, stone, shot (musket), bullet (rifle), shell (guns, tanks, warships), bomb (aircraft) or nothing
-  shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, wood, iron, steel },
+  shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
   model(name, kind, draw, puff = 0) { looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
   bombs(name) { throws[name] = 'bomb'; }, // an aircraft that drops bombs
@@ -352,7 +364,7 @@ window.Figures = {
     for (const name of Object.keys(outfits)) {
       const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
-      const fires = /musket|handgun|rifle|smg|panzerfaust/.test(o.weapon); smoke[name] = fires ? (/musket|handgun/.test(o.weapon) ? 1 : 0.4) : 0;
+      const fires = /musket|handgun|rifle|smg|ak47|panzerfaust/.test(o.weapon); smoke[name] = fires ? (/musket|handgun/.test(o.weapon) ? 1 : 0.4) : 0;
       throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
       style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }

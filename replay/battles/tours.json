@@ -258,6 +258,7 @@
    "end": "17:00",
    "play": 55,
    "title": "Empty tents",
+   "when": "The next morning",
    "text": "At dawn the Franks form up again, but nobody comes. The tents are standing and the army has gone.",
    "sure": [
     [
@@ -2243,6 +2244,10 @@
    "ground": "dry",
    "sure": "assumed",
    "note": "Cool autumn weather is assumed."
+  },
+  {
+   "at": "14:36",
+   "light": "dusk"
   },
   {
    "at": "15:00",

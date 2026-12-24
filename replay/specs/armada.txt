@@ -13,9 +13,10 @@ city Plymouth 50.371 -4.143 First fight in the Channel, a week earlier
 view 1 0,300,2600,-30,28
 side a #b8232f
 side b #c79a18
+when 6 The next day
 phase 40 00:00 At anchor off Calais :: The Spanish Armada has sailed up the Channel in good order. It waits for the army of the Duke of Parma, which is meant to cross to England under its protection. The English lie upwind with about 140 ships. :: attested=The tight anchorage off Calais and Seymour's arrival to join Howard. ; approximate=The replay puts Calais and Gravelines, about 20 km apart, in one place.
-phase 80 Fire ships :: Around midnight the English set eight of their own ships on fire and let wind and tide carry them in. Two or three are towed aside. The rest sail through, and most Spanish captains cut their anchor ropes. :: attested=The eight ships, the ones towed away and the lost anchors.
-phase 300 Five against a fleet :: At dawn the Armada is scattered. The Duke of Medina Sidonia and four other ships stand and fight so that the others can gather. :: attested=The flagship and four others faced the English at first light.
+phase 200 Fire ships :: Around midnight the English set eight of their own ships on fire and let wind and tide carry them in. Two or three are towed aside. The rest sail through, and most Spanish captains cut their anchor ropes. :: attested=The eight ships, the ones towed away and the lost anchors.
+phase 240 Five against a fleet :: At dawn the Armada is scattered. The Duke of Medina Sidonia and four other ships stand and fight so that the others can gather. :: attested=The flagship and four others faced the English at first light.
 phase 240 Close range :: The English have learned to come close before firing. They stay just out of reach of Spanish grappling hooks and shoot into the hulls. More Spanish ships form wings around their leader. :: attested=The close gunfire, the refusal to board and the wings on both sides of the flagship.
 phase 300 Out of shot :: The guns have fired for about eight hours. In the afternoon the English run out of ammunition. The Spanish ships are full of holes and drift towards the sandbanks. :: attested=The eight hours and the last shots at about four o'clock.
 phase 240 The long way home :: The next day the wind turns south and saves the Armada from the banks. It can only go home round Scotland and Ireland, and storms on the way sink many more ships than the English did. :: attested=The change of wind and the route home.

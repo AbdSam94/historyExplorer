@@ -23,6 +23,7 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 - `numbers`: `{table: rows of cells, first row is the heading, note}`. `dress`: a sentence on where the clothing comes from.
 - `sides.<id>.countWord` (optional): what the number counts, such as "ships". Sides that start below 3,000 are shown exactly, larger ones to the nearest hundred.
 - `clock: "days"` (optional): for sieges and long battles squeezed into one replay. Shows "Time shortened" instead of a clock time.
+- `when` on a phase (optional): a short text such as `"The next morning"`, shown instead of the clock time while that phase plays.
 - `month` (1 to 12, optional): with the latitude it gives the real path of the sun. Without `sky` the light just follows the clock.
 - `sky` (optional): `[{at, light, weather, ground, sure, note}]`, one entry per change. `light`: night, dawn, day, dusk, or `clock` to follow the clock again. `weather`: clear, cloud, haze, fog, rain, storm, snow, dust. `ground`: dry, wet, mud, snow, ice. `sure`: attested or assumed, about the weather. `note` appears under "How sure is this?". What an entry leaves out stays as it was. The 2D plan shows none of this.
 - `leaders.json`: `{name: {en, ar, tr}}` with Wikipedia addresses for all battles; leaders found there become links.
@@ -117,7 +118,17 @@ Each phase has a `camera`. The viewer moves it so that the nearest unit is in si
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.
 
 ## Streams, pits and later looks
+- `land.lakes`: `[{ "name", "ice": true, "line": [[r, f], …] }]`, lakes at any height. The line is the shore, smoothed and closed. With `ice` it is frozen, with blown snow and cracks, and men may walk on it; without, plain water in `land.waterColor`. The sheet lies 1 m above the middle height of the ground inside, so level that ground in the terrain file, a little beyond the shore, and leave out `land.water` unless there is also a sea. No trees, bushes or tufts grow on it. Drawn in 2D and 3D.
 - `land.streams`: `[{ "name", "width": 36, "line": [[r, f], …] }]`, small streams besides the one river. Troops walk through them. Drawn in 2D and 3D.
 - Place kind `pits`: `line` of two points, `width` across it and `count`: rows of small pits, some still hidden under branches.
 - Weapon `handgun`: a short metal tube on a pole, for guns before about 1500 (`barrel` sets the colour of the metal). Helmets `quilted` (`cap` cloth, `plume` band) and `burgonet` (open helmet of the 16th century).
 - Looks `elephant-armoured` (plates and two shooters), `siege-tower-hides` (leather on all sides) and `junk-guns` (a junk that also fires).
+- Helmets `mitre` (grenadiers from 1700: `cap` cloth, `metal` plate, `plume` rim), `bonnet` (flat Scottish bonnet), `furcap` (`cap`, `fur`), `lobster` (riders of the 1640s).
+- Clothes: `robe: true` (long coat, or a colour), `strips` (cloth strips on the back), `sash` (scarf from shoulder to hip), `blanket` (rolled over the shoulder), `fork: true` (forked rest for a long musket).
+- Place kind `ladders`: `line`, `height`, `lean` (1 or -1: to which side they lean). `heaps` with `style: "sticks"`: bundles of sticks. Both can have `from` and `until`.
+- Looks `fire-camels` (kind `cattle`, with a `fire` effect that names the unit) and `gun-platform` (a heavy gun on a platform with oxen and an elephant).
+- Place kind `bushes`: low bushes in a strip along `line` (`width`, `count`), with `burrows` rabbit holes between them.
+- Weapon `ak47` (curved magazine). Helmets `fieldcap` (flat cap without a peak; `plume` is its band); `slouch` takes a `plume` too.
+- Machines: `renault-ft`, `tankette-94`, `lorry-1920` (kind tank), `volley-gun` (kind gun, 25 barrels), `bf-110`, `do-17` (planes).
+- Effects: `smoke` (a white smoke screen), `jets` (`count` streams of water from `r`, `f` to `to`, `width`). `searchlights` with `unit`: the beams come from that unit's ships and move with them. Changes of light fade in over about 5% of the battle, so put a night a little before the beams.
+- `stakes` with `style: "wire"`: a belt of barbed wire. Place kind `bank`: a steep step in the ground along `line` (`height`, `width`, `color`), falling to the right of the line's direction.

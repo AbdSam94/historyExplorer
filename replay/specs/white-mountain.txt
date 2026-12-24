@@ -10,22 +10,26 @@ city Vienna 48.208 16.373 Seat of Emperor Ferdinand II
 wall 12 100,1050 900,900 1100,1600 Park wall :: The wall of the Star game park. Its line is approximate.
 place hill 0 450 White Mountain :: A plateau of chalky stone.
 wood 200,1150 900,1020 1050,1600 350,1700
+land {"streams":[{"name":"Šárka","width":8,"line":[[-800,-1700],[-730,-800],[-760,-500],[-700,-330],[-620,-50],[-610,250],[-610,550],[-560,800],[-560,1500]]}]}
+marsh -780,-480 -620,-480 -520,-50 -500,180 -700,180 -760,-250
 side a #c79a18
 side b #1668a8
-phase 90 10:00 A hill before Prague :: Bohemia has thrown the emperor's men out of a window and chosen its own king. Christian of Anhalt gets his tired, unpaid army on to the hill first, but has no time to dig in. Tilly and Bucquoy stand below. :: attested=Anhalt's arrival on the hill, the unfinished defences and the unpaid soldiers.
-phase 40 A probe that worked :: The imperial right goes up the slope to test the enemy. The Bohemian horsemen in front of it fall back almost at once, and Tilly sends more men. :: attested=The small probing attack and the Bohemian retreat. ; approximate=It was the imperial right, facing Thurn's wing.
-phase 30 Young Anhalt :: The commander's son charges with horse and foot. He breaks several imperial units, and only Verdugo's Walloons hold. :: attested=The charge of Christian the Younger and the stand of the Walloons.
-phase 30 One volley :: Tilly's cavalry drives the riders back. The Bohemian foot soldiers fire one volley from too far away and turn round. :: attested=The single volley at long range.
-phase 30 The Star Palace :: The last Protestants are pushed against the wall of the park. After about an hour the battle is over. :: attested=The end near the Star Palace and the length of the battle.
+phase 135 10:00 A hill before Prague :: Bohemia has thrown the emperor's men out of a window and chosen its own king. Christian of Anhalt gets his tired, unpaid army on to the hill first, but has no time to dig in. Tilly and Bucquoy stand below. :: attested=Anhalt's arrival on the hill, the unfinished defences and the unpaid soldiers.
+phase 20 A probe that worked :: The imperial right goes up the slope to test the enemy. The Bohemian horsemen in front of it fall back almost at once, and Tilly sends more men. :: attested=The small probing attack and the Bohemian retreat. ; approximate=It was the imperial right, facing Thurn's wing.
+phase 20 Young Anhalt :: The commander's son charges with horse and foot. He breaks several imperial units, and only Verdugo's Walloons hold. :: attested=The charge of Christian the Younger and the stand of the Walloons.
+phase 15 One volley :: Tilly's cavalry drives the riders back. The Bohemian foot soldiers fire one volley from too far away and turn round. :: attested=The single volley at long range.
+phase 20 The Star Palace :: The last Protestants are pushed against the wall of the park. After about an hour the battle is over. :: attested=The end near the Star Palace and the length of the battle.
 phase 60 Prague falls :: King Frederick flees the same night. Bohemia loses its rights for 300 years, and the war spreads over all of Germany. :: attested=The flight of the king, later called the Winter King.
-unit c_b1 a foot 8000 pikeman-tercio,arquebusier 500,-650,0,600,170 Bucquoy's infantry :: The emperor's regiments in large squares.
+unit c_b1 a foot 8000 pikeman-tercio,musketeer-1600 500,-650,0,600,170 Bucquoy's infantry :: The emperor's regiments in large squares.
 500,-450 | !480,80 *0.99 | !450,130 *0.96 | !400,420 *0.95 | !350,850 *0.95 | 300,1700
-unit c_v a foot 3500 pikeman-tercio,arquebusier 150,-700,0,250,140 Verdugo's Walloons :: Men from the Spanish Netherlands.
+unit c_v a foot 3500 pikeman-tercio,musketeer-1600 150,-700,0,250,140 Verdugo's Walloons :: Men from the Spanish Netherlands.
 150,-500 | 180,-50 | !200,120 *0.97 | !150,400 *0.96 | !100,850 | 100,1500
-unit c_t a foot 7500 pikeman-tercio,arquebusier -500,-700,0,650,170 Tilly's infantry :: The army of the Catholic League.
+unit c_t a foot 7500 pikeman-tercio,musketeer-1600 -500,-700,0,650,170 Tilly's infantry :: The army of the Catholic League.
 -500,-500 | -500,-150 | -450,100 | !-400,430 *0.985 | -300,900 | -200,1700
-unit c_h1 a horse 3000 cuirassier-1600 950,-700,0,400,90 Imperial cavalry, right :: 
+unit c_h1 a horse 2200 cuirassier-1600 950,-700,0,400,90 Imperial cavalry, right :: 
 950,-450 | !850,200 *0.98 | !900,150 *0.94 | !700,650,-20 *0.93 | !600,850,-60 | 600,1900,0
+unit c_k a horse 800 cossack-1620 1350,-750,0,200,70 Polish Cossacks :: Light riders in the emperor's pay. They went round the Bohemian left.
+1350,-500 | !1330,150 *0.99 | !1250,600,-30 *0.98 | !1050,1000,-50 *0.97 | 850,1350,-60 | 800,2100,0
 unit c_h2 a horse 2500 cuirassier-1600 -1050,-700,0,400,90 League cavalry, left :: 
 -1050,-500 | -1000,-150 | -900,100 | !-800,500 *0.97 | -500,1000,30 | -200,2100
 unit c_g a gun 12 culverin@#8a5a3a@slouch 0,-350,0,700,20 Imperial guns :: 

@@ -123,7 +123,7 @@
     "About 1,000 killed, 4,500 captured"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13,676 and 8,300. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 13,687 and 8,300. Men who drop out include the wounded and captured, not only the dead."
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -162,6 +162,34 @@
      700.0
     ]
    ]
+  ],
+  "marsh": [
+   [
+    [
+     -1000.0,
+     -60.0
+    ],
+    [
+     -300.0,
+     -80.0
+    ],
+    [
+     300.0,
+     -60.0
+    ],
+    [
+     350.0,
+     50.0
+    ],
+    [
+     -300.0,
+     90.0
+    ],
+    [
+     -1000.0,
+     80.0
+    ]
+   ]
   ]
  },
  "clockNote": "Clock times are estimates.",
@@ -183,9 +211,9 @@
     ]
    ],
    "camera": {
-    "r": -83,
-    "f": -46,
-    "dist": 2288,
+    "r": -82,
+    "f": -49,
+    "dist": 2293,
     "turn": -35,
     "tilt": 24
    }
@@ -204,7 +232,7 @@
    ],
    "camera": {
     "r": -50,
-    "f": -308,
+    "f": -310,
     "dist": 675,
     "turn": 28,
     "tilt": 18
@@ -1138,6 +1166,121 @@
    ]
   },
   {
+   "id": "p_g",
+   "side": "a",
+   "kind": "gun",
+   "label": "Small guns",
+   "men": 11,
+   "led": "Thomas Fairfax, Oliver Cromwell",
+   "about": "They stood between the regiments and played little part.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "culverin@#a8322c@slouch",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:34",
+     "09:59",
+     "front"
+    ],
+    [
+     "10:01",
+     "10:39",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "08:30",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "10:40",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "11:20",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:00",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:40",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:30",
+     -50.0,
+     -385.0,
+     0.0,
+     900.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ]
+  },
+  {
    "id": "p_c",
    "side": "a",
    "kind": "horse",
@@ -1620,11 +1763,11 @@
    "look": [
     [
      "royal-foot",
-     1.0
+     0.67
     ],
     [
-     "pikeman-tercio",
-     1.0
+     "royal-pike",
+     0.33
     ]
    ],
    "fight": [
@@ -2527,6 +2670,26 @@
    "r": 700.0,
    "f": -2000.0,
    "note": "The village behind Parliament's army."
+  },
+  {
+   "name": "Bushes and rabbit holes",
+   "kind": "bushes",
+   "line": [
+    [
+     620,
+     -150
+    ],
+    [
+     1120,
+     -130
+    ]
+   ],
+   "width": 190,
+   "count": 70,
+   "burrows": 45,
+   "r": 870,
+   "f": -140,
+   "note": "Rough ground with rabbit holes in front of Cromwell's riders. The exact place is a guess."
   }
  ],
  "alternatives": [],

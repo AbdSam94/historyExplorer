@@ -2397,10 +2397,54 @@
    "r": 657.0,
    "f": 2423.0,
    "note": "The hill with a monastery."
+  },
+  {
+   "name": "Boom",
+   "kind": "chain",
+   "until": "10:47",
+   "line": [
+    [
+     -1810.0,
+     -2020.0
+    ],
+    [
+     -1690.0,
+     -2110.0
+    ]
+   ],
+   "r": -1810.0,
+   "f": -2020.0,
+   "note": "A floating barrier across the narrow channel. Its exact line is approximate."
+  },
+  {
+   "name": "Ladders",
+   "kind": "ladders",
+   "line": [
+    [
+     -20,
+     2458
+    ],
+    [
+     116,
+     2458
+    ]
+   ],
+   "height": 17,
+   "lean": -1,
+   "r": 48,
+   "f": 2458,
+   "from": "13:20",
+   "until": "15:00",
+   "note": "The ladders were carried by men from the American colonies. They were too short."
   }
  ],
  "alternatives": [],
  "doubts": [
+  [
+   "disputed",
+   "The men from the colonies",
+   "About 3,600 came with the fleet, and the replay shows 3,000 on land. One account says that only 300 of them went ashore."
+  ],
   [
    "approximate",
    "Who is counted",

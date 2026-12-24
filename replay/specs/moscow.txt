@@ -26,25 +26,29 @@ phase 90 7 November: the parade :: On the day of the revolution soldiers march o
 phase 130 The last push :: The ground freezes, and the tanks roll again. One arm reaches the canal north of the city, about 30 km from the Kremlin. The other is stopped at Tula and Kashira. The Germans have no winter clothes. At minus 30 degrees their engines do not start. :: attested=The nearest points in the north, and Tula. ; approximate=The lowest temperatures, which differ from report to report.
 phase 130 5 December: the answer :: Fresh divisions, some from Siberia, have been kept hidden. At dawn on 5 December they attack through deep snow. Klin and Kalinin are free again in ten days. :: attested=The counterattack of 5 December and the freed towns. ; disputed=How many of the divisions came from Siberia.
 phase 100 The first defeat :: The German army is pushed back 100 to 250 km. Hitler dismisses his generals and takes command himself. The war will not be short. :: attested=The depth of the retreat and the dismissals.
-unit s_v a foot 420000 soviet 500,-4300,185,2400,200 Western and Reserve Fronts :: 
+unit s_v a foot 420000 soviet-1941:0.85,soviet:0.15 500,-4300,185,2400,200 Western and Reserve Fronts :: 
 !700,-3700 *0.3 | ~1000,-3300 *0.05 | - | - | - | -
-unit s_b a foot 180000 soviet 4300,-4200,185,1400,200 Bryansk Front :: 
+unit s_b a foot 180000 soviet-1941:0.85,soviet:0.15 4300,-4200,185,1400,200 Bryansk Front :: 
 !4500,-3500 *0.5 | ~3600,-1500,40 *0.4 | !3500,300,200 *0.36 | !3500,650 *0.3 | !3300,300,200 *0.27 | !3000,-600 *0.24
-unit s_z a foot 260000 soviet-winter:0.6,soviet-snow:0.4 300,-600,180,2800,180 Zhukov's Western Front :: 
+unit s_z a foot 260000 soviet-winter-rifle:0.45,soviet-snow-rifle:0.35,soviet-winter:0.2 300,-600,180,2800,180 Zhukov's Western Front :: 
 . | !400,-1150 *0.9 | !300,-900 *0.85 | !300,-300 *0.62 | !300,-450 *0.52 | !300,-1400 *0.4
-unit s_n a foot 180000 soviet-winter:0.6,soviet-snow:0.4 -2700,-900,190,1300,180 Kalinin Front, Konev :: 
+unit s_n a foot 180000 soviet-winter-rifle:0.45,soviet-snow-rifle:0.35,soviet-winter:0.2 -2700,-900,190,1300,180 Kalinin Front, Konev :: 
 . | !-2700,-1100 *0.88 | . | !-1900,200,190 *0.7 | !-2600,-1200 *0.6 | !-2500,-2500 *0.48
-unit s_r a foot 330000 soviet-winter:0.5,soviet-snow:0.5 -500,3900,180,2200,250 Reserve armies :: They came by train from the east.
+unit s_r a foot 300000 soviet-winter-rifle:0.45,soviet-snow-rifle:0.35,soviet-winter:0.2 -500,3900,180,2200,250 Reserve armies :: They came by train from the east.
 - | . | -500,3000 | -800,1500 | !-1100,-100,190,2000,200 *0.85 | !-1000,-1500 *0.7
 unit s_t a tank 900 t-34-white:0.6,kv-1:0.4 200,1700,180,1500,150 Soviet tanks :: The T-34 was better than any German tank of that winter.
 . | 500,300 | . | !-500,200 *0.7 | !-900,-200 *0.6 | !-700,-1500 *0.5
+unit s_k a gun 40 katyusha 300,600,180,1800,40 Rocket trucks :: The soldiers called them Katyushas. Their number here is an estimate.
+300,100 | !300,-300 | . | !300,300 | !300,200 | !300,-700
+unit s_c a horse 30000 soviet-cavalry-1941 3700,2600,200,900,150 Soviet cavalry :: Riders fought in the deep snow, above all south of Moscow. Their number here is an estimate.
+- | - | 3400,1700 | !3150,1650,200 *0.93 | !3300,700,200 *0.8 | !3100,-300 *0.7
 unit s_p a plane 700 il-2:0.4,yak-1:0.6 500,2400,180,900,400 Soviet aircraft :: They flew from good airfields near the city.
 - | - | 300,1500 | !0,-300 | !-400,-900 | !-300,-1900
-unit g_4 b foot 550000 german-winter 700,-5000,5,2600,250 German infantry armies :: 
+unit g_4 b foot 550000 german-winter:0.45,german-thin-1941:0.4,german-captured-1941:0.15 700,-5000,5,2600,250 German infantry armies :: 
 !800,-4300 *0.97 | !700,-1700 *0.93 | !600,-1350 *0.91 | !500,-650 *0.85 | !500,-1200 *0.79 | ~600,-2400 *0.73
-unit g_9 b foot 350000 german-winter -1700,-5000,5,1600,220 Ninth Army :: 
+unit g_9 b foot 350000 german-winter:0.45,german-thin-1941:0.4,german-captured-1941:0.15 -1700,-5000,5,1600,220 Ninth Army :: 
 -1700,-3700 | !-2100,-1900 *0.95 | . | !-1700,-900 *0.88 | !-2200,-2000 *0.8 | ~-2000,-3100 *0.74
-unit g_2 b foot 300000 german-winter 3600,-5200,5,1700,220 Second Army :: 
+unit g_2 b foot 300000 german-winter:0.45,german-thin-1941:0.4,german-captured-1941:0.15 3600,-5200,5,1700,220 Second Army :: 
 3900,-4700 | 3300,-1900 | . | !2700,-900 *0.94 | !3000,-1200 *0.88 | ~2700,-2000 *0.83
 unit g_t3 b tank 480 panzer-iii:0.6,panzer-iv:0.4 -300,-5100,10,700,200 Third and Fourth Panzer Groups :: 
 !600,-3300,40 *0.85 @0-1 | -700,-1900,-10 *0.7 | . | !-1150,300,30 *0.4 | ~-1300,-1000 *0.2 | ~-900,-2300 *0.12

@@ -132,7 +132,43 @@
    "groves": 50,
    "open": 2134,
    "hills": 59
-  }
+  },
+  "marsh": [
+   [
+    [
+     3300.0,
+     -990.0
+    ],
+    [
+     1900.0,
+     -610.0
+    ],
+    [
+     900.0,
+     -320.0
+    ],
+    [
+     400.0,
+     -150.0
+    ],
+    [
+     400.0,
+     20.0
+    ],
+    [
+     900.0,
+     -140.0
+    ],
+    [
+     1900.0,
+     -430.0
+    ],
+    [
+     3300.0,
+     -810.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -295,7 +331,11 @@
    "look": [
     [
      "redcoat-1700",
-     1.0
+     0.85
+    ],
+    [
+     "redcoat-grenadier-1700",
+     0.15
     ]
    ],
    "fight": [
@@ -1488,7 +1528,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "austrian-horse-1700",
+     "danish-horse-1706",
      1.0
     ]
    ],
@@ -3291,12 +3331,12 @@
    "label": "Garrison of Taviers",
    "men": 3500,
    "led": "Duke of Villeroi",
-   "about": "Swiss soldiers.",
+   "about": "Swiss soldiers in red coats.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-1700",
+     "redcoat-1700",
      1.0
     ]
    ],
@@ -3841,10 +3881,17 @@
  "sky": [
   {
    "at": "11:00",
+   "weather": "fog",
+   "ground": "dry",
+   "sure": "attested",
+   "note": "Mist in the morning."
+  },
+  {
+   "at": "11:48",
    "weather": "clear",
    "ground": "dry",
-   "sure": "assumed",
-   "note": "No source used here describes the weather. A clear sky and dry ground are assumed for the season."
+   "sure": "attested",
+   "note": "It cleared before the battle."
   }
  ],
  "month": 5

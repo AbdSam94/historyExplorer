@@ -22,25 +22,25 @@ phase 60 Capois :: François Capois leads his men up a ravine under the guns of 
 phase 75 Charrier hill :: Fresh men under Gabart take the height beside the fort. Rochambeau's guard attacks and is thrown back. :: attested=Gabart's reserves and the failed counterattack of the grenadiers.
 phase 60 Rain :: A sudden downpour ends the fighting. In the night Rochambeau leaves the forts and asks for terms. :: attested=The rain, the retreat and the talks the next morning.
 phase 60 Haiti :: The French sail away ten days later. On 1 January 1804 Haiti becomes the first country created by people who had freed themselves from slavery. :: attested=The ten days for leaving and the date of independence.
-unit h_c a foot 5000 french-line -300,-2200,0,350,250 Capois's half-brigade :: Many of these men had once served in the French army.
+unit h_c a foot 5000 haitian:0.5,haitian-coat:0.3,haitian-blade:0.2 -300,-2200,0,350,250 Capois's half-brigade :: Many of these men had once served in the French army.
 -200,-1500 | . | !150,-250,-5,250,250 *0.76 | !250,-100 *0.68 | . | 400,1500
-unit h_g a foot 6000 french-line 700,-2700,0,600,150 Gabart's reserve :: 
+unit h_g a foot 6000 haitian:0.5,haitian-coat:0.3,haitian-blade:0.2 700,-2700,0,600,150 Gabart's reserve :: 
 700,-1900 | . | 700,-1300 | !500,60,-5 *0.92 | !480,200 *0.91 | 900,1900
-unit h_v a foot 6000 french-line -900,-2300,10,700,150 Clervaux's men :: 
+unit h_v a foot 6000 haitian:0.5,haitian-coat:0.3,haitian-blade:0.2 -900,-2300,10,700,150 Clervaux's men :: 
 -800,-1400 | !-650,-1050 *0.96 | !-560,-700 *0.93 | !-450,-250 *0.9 | . | 100,1500
-unit h_d a foot 9000 french-line,militia 0,-3500,0,1200,200 Dessalines's main force :: Dessalines had been a slave himself.
+unit h_d a foot 9000 haitian:0.5,haitian-coat:0.3,haitian-blade:0.2 0,-3500,0,1200,200 Dessalines's main force :: Dessalines had been a slave himself.
 0,-2800 | . | . | 0,-2000 | . | 200,300
 unit h_k a gun 12 field-cannon@#2b3a5c@bicorne -500,-2400,0,300,30 Rebel guns :: 
 -600,-1450 | !. | !. | !-300,-1000 | !. | .
-unit f_v b foot 700 french-line 0,190,180,220,120 Garrison of Vertières :: 
+unit f_v b foot 700 french-1793 0,190,180,220,120 Garrison of Vertières :: 
 . | . | !. *0.93 | !. *0.86 | !. *0.84 | 900,3200,20
-unit f_b b foot 500 french-line -540,-810,180,150,100 Garrison of Bréda :: 
+unit f_b b foot 500 french-1793 -540,-810,180,150,100 Garrison of Bréda :: 
 . | !. *0.9 | !*0.8 | ~-200,700,20 *0.72 | . | 1000,3300
-unit f_c b foot 300 french-line 490,220,180,130,90 Garrison of Charrier :: 
+unit f_c b foot 300 french-1793 490,220,180,130,90 Garrison of Charrier :: 
 . | . | !. *0.95 | !*0.6 | ~500,1200,20 *0.55 | 1100,3400
-unit f_r b foot 900 imperial-guard,french-line 500,1700,190,350,80 Rochambeau's guard :: 
+unit f_r b foot 900 french-1793 500,1700,190,350,80 Rochambeau's guard :: 
 . | 100,700 | . | !400,350 *0.8 | 300,800 | 1200,3500,20
-unit f_o b foot 1600 french-line 900,2900,200,600,100 Garrison of the town :: Many were sick.
+unit f_o b foot 1600 french-1793 900,2900,200,600,100 Garrison of the town :: Many were sick.
 . | . | . | . | . | .
 unit f_g b gun 14 field-cannon@#2b3a5c@bicorne 100,120,180,700,20 French guns :: 
 . | !. | !. | !. | *0.5 | *0.1

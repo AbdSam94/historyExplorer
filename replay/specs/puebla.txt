@@ -37,19 +37,19 @@ unit m_a a foot 200 militia -950,-250,180,180,40 Men in the agaves :: Agaves are
 . | . | !-850,-330,200 *0.95 | !. *0.9 | . | .
 unit m_d a foot 850 mexican -900,1100,140,350,50 Porfirio Díaz :: From Oaxaca. He was 31.
 . | . | -1000,900,130 | !-1150,700,125 *0.95 | !-1700,250,130 *0.92 | -1300,600
-unit m_c a horse 550 mexican-rider 500,900,150,350,60 Cavalry of Álvarez :: 
+unit m_c a horse 550 mexican-lancer 500,900,150,350,60 Cavalry of Álvarez :: 
 . | . | -150,700,150 | -700,700,140 | !-1250,-250,150 *0.95 | -900,500
 unit m_f a gun 12 field-cannon@#2b3a5c@shako -150,-280,180,800,15 Mexican guns :: Many of them were very old.
 . | !. | !. | !. | . | .
 unit f_z b foot 1100 zouave -1700,-2300,0,350,60 Zouaves, two battalions :: Soldiers in baggy trousers, famous since the Crimean War.
 -900,-2200 | -700,-1700 | !-540,-280,0,220,70 *0.82 | !-450,-250 *0.62 | ~-1500,-2000,180 *0.6 | ~-3000,-1700,-100
-unit f_m b foot 1000 french-line -2100,-2300,0,350,60 Marines and sailors ::
+unit f_m b foot 1000 french-marine-1862 -2100,-2300,0,350,60 Marines and sailors ::
 -300,-2300 | -200,-1700 | -150,-1000 | !-100,-480 *0.8 | ~-1100,-2100,180 *0.77 | ~-2900,-2000,-100
 unit f_c b foot 550 french-1870 -2400,-2100,0,250,60 Light infantry :: Chasseurs. They formed the column on the plain.
 -1500,-2000 | -1500,-1500 | -1500,-900 | !-1350,350,-50 *0.85 | ~-2000,-1300,180 *0.8 | ~-3200,-1900,-100
 unit f_r b foot 2100 french-1870 -2700,-2500,0,600,70 Reserve and guard of the wagons :: Men of the 99th regiment and others.
 -1700,-2700 | . | -1300,-2200 | -1200,-1600 | !-1300,-1500 *0.97 | -3000,-2200
-unit f_h b horse 170 hussar-1860 -2500,-1700,0,200,40 Mounted hunters ::
+unit f_h b horse 170 chasseur-afrique -2500,-1700,0,200,40 Mounted hunters ::
 -2000,-1600 | . | . | -1700,-900 | !. *0.9 | -3100,-1600
 unit f_g b gun 10 napoleon@#26324f -2300,-2700,0,250,15 French guns :: 
 -1000,-2000 | !-950,-1900 | !-900,-1500 | !*0.9 | -1700,-2100 | -3000,-2400

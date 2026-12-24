@@ -37,7 +37,7 @@ unit r_vi b foot 1700 royalist-1818,spanish-line-1815 800,1700,180,600,120 Villa
 . | . | 800,1200 | !700,680 *0.65 | ~600,2000 *0.52 | *0.4
 unit r_c b foot 1200 royalist-1818 400,2300,180,500,120 Carratalá's reserve :: 
 . | . | 400,1800 | 400,1400 | !*0.8 | *0.5
-unit r_f b horse 1300 hussar 300,2000,180,500,90 Ferraz's cavalry :: 
+unit r_f b horse 1300 royalist-rider 300,2000,180,500,90 Ferraz's cavalry :: 
 . | . | 350,1600 | !300,600 *0.8 | ~300,2100 *0.65 | *0.5
 unit r_g b gun 14 field-cannon@#2b3a5c@shako 500,1500,180,600,20 Royalist guns :: 
 . | . | !. | !500,1000 | *0.1 | .

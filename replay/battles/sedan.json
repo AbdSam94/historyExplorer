@@ -301,6 +301,7 @@
    "end": "14:00",
    "play": 20,
    "title": "An emperor in captivity",
+   "when": "The next morning",
    "text": "The next morning the whole army surrenders, and the emperor with it: 104,000 men. In Paris a republic is declared. Four months later a German Empire is founded at Versailles.",
    "sure": [
     [
@@ -342,7 +343,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "prussian-1870",
+     "bavarian-1870",
      1.0
     ]
    ],
@@ -1234,7 +1235,7 @@
      1.0
     ],
     [
-     "cuirassier",
+     "prussian-cuirassier-1866",
      1.0
     ]
    ],
@@ -2870,17 +2871,17 @@
    "label": "Margueritte's cavalry",
    "men": 2500,
    "led": "Napoleon III, MacMahon",
-   "about": "",
+   "about": "Light riders: Chasseurs d'Afrique, chasseurs and hussars.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "hussar",
-     1.0
+     "chasseur-afrique",
+     0.6
     ],
     [
-     "cuirassier",
-     1.0
+     "hussar",
+     0.4
     ]
    ],
    "fight": [
@@ -3050,7 +3051,11 @@
    "look": [
     [
      "napoleon@#26324f",
-     1.0
+     0.8
+    ],
+    [
+     "volley-gun@#26324f",
+     0.2
     ]
    ],
    "fight": [
@@ -3454,6 +3459,10 @@
    "weather": "clear",
    "ground": "dry",
    "sure": "assumed"
+  },
+  {
+   "at": "13:00",
+   "light": "day"
   }
  ],
  "month": 9

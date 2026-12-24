@@ -1912,6 +1912,17 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "mine",
+   "r": 150,
+   "f": -240,
+   "width": 70,
+   "from": "14:00",
+   "until": "14:12",
+   "note": "A powder cart blew up in the French line at about two."
+  }
+ ],
  "sky": [
   {
    "at": "07:00",
@@ -1928,10 +1939,11 @@
    "note": "The fog lifted."
   },
   {
-   "at": "15:00",
-   "weather": "cloud",
+   "at": "16:00",
+   "weather": "rain",
    "ground": "mud",
-   "sure": "assumed"
+   "sure": "attested",
+   "note": "Rain and wind came back in the evening."
   }
  ],
  "month": 9

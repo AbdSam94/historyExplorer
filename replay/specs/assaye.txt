@@ -27,13 +27,13 @@ phase 45 The line turns :: Pohlmann, a German in Maratha service, swings his who
 phase 40 Too close to the village :: On the right one officer marches too far and leads his men straight at Assaye. Guns and horsemen cut them down. The last of the 74th stand in a square behind their own dead, until Maxwell's cavalry rides in. :: attested=Orrock's mistake, the square and Maxwell's charge.
 phase 55 The dead get up :: Gunners who had pretended to be dead go back to their guns and fire into the British backs. Wellesley leads the 78th and a cavalry regiment back to take them again. Pohlmann makes a last line by the Juah. Maxwell is killed in front of it. :: attested=The gunners, the second capture and the death of Maxwell.
 phase 60 The bloodiest for its numbers :: At about six the Marathas leave Assaye and cross the Juah. More than a third of Wellesley's men in the battle are dead or wounded, and nobody can follow. As an old man he calls Assaye his finest battle. :: attested=The losses, the missing pursuit and what Wellesley said.
-unit e_78 a foot 750 highlander -1950,-900,-90,180,40 78th Highlanders :: On the left, nearest to the river.
+unit e_78 a foot 750 highlander-india -1950,-900,-90,180,40 78th Highlanders :: On the left, nearest to the river.
 . | -800,-650,0,250,40 | !-620,560,0 *0.95 | -450,1000,20 | !-550,560,180 *0.9 | -100,1300,60
 unit e_m1 a foot 1000 sepoy -1950,-1250,-90,300,50 Madras battalions, left :: Indian soldiers of the Company: the 1st battalions of the 10th and 8th regiments.
 . | -470,-650,0,330,40 | !-300,560,0 *0.9 | !-150,1150,20 *0.85 | !150,1250,60 *0.8 | 350,1500,60
 unit e_m2 a foot 1000 sepoy -1950,-1600,-90,300,50 Madras battalions, right :: The 1st battalion of the 4th and the 2nd of the 12th.
 . | -110,-650,0,330,40 | !40,520,0 *0.9 | !200,900,30 *0.85 | !500,1200,50 *0.8 | 700,1700,50
-unit e_74 a foot 650 highlander,sepoy:.3 -1950,-1950,-90,200,50 74th Highlanders and pickets :: Under William Orrock on this day.
+unit e_74 a foot 650 highlander-india,sepoy:0.3 -1950,-1950,-90,200,50 74th Highlanders and pickets :: Under William Orrock on this day.
 . | 230,-650,0,250,40 | !480,150,20 *0.8 | !560,350,20,60,60 *0.35 | . | .
 unit e_c a horse 1200 light-dragoon:.3,madras-cavalry:.7 -2050,-450,-90,350,80 Maxwell's cavalry :: The 19th Light Dragoons and three regiments of Madras cavalry.
 . | 0,-1150,0,400,80 | 250,-650 | !700,300,20 *0.92 @0.1-0.6 | !650,1500,30 *0.82 | 500,1750

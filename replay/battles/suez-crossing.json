@@ -1552,7 +1552,7 @@
      0.05
     ],
     [
-     "16:36",
+     "17:12",
      -1300.0,
      -1100.0,
      0.0,
@@ -3552,6 +3552,66 @@
    "style": "wood",
    "pontoon": 1,
    "from": "17:24"
+  },
+  {
+   "name": "Rope ladders 1",
+   "kind": "ladders",
+   "line": [
+    [
+     -1700,
+     -505
+    ],
+    [
+     -1590,
+     -500
+    ]
+   ],
+   "height": 17,
+   "lean": -1,
+   "r": -1645,
+   "f": -503,
+   "from": "14:25",
+   "note": "Rope ladders with wooden steps, laid up the sand wall by the first men across."
+  },
+  {
+   "name": "Rope ladders 2",
+   "kind": "ladders",
+   "line": [
+    [
+     -300,
+     -510
+    ],
+    [
+     -180,
+     -492
+    ]
+   ],
+   "height": 17,
+   "lean": -1,
+   "r": -240,
+   "f": -501,
+   "from": "14:25",
+   "note": "Rope ladders with wooden steps, laid up the sand wall by the first men across."
+  },
+  {
+   "name": "Rope ladders 3",
+   "kind": "ladders",
+   "line": [
+    [
+     -2700,
+     -568
+    ],
+    [
+     -2600,
+     -563
+    ]
+   ],
+   "height": 17,
+   "lean": -1,
+   "r": -2650,
+   "f": -566,
+   "from": "14:25",
+   "note": "Rope ladders with wooden steps, laid up the sand wall by the first men across."
   }
  ],
  "alternatives": [],
@@ -3583,6 +3643,64 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "jets",
+   "r": -2830,
+   "f": -690,
+   "width": 70,
+   "count": 4,
+   "to": [
+    -2830,
+    -565
+   ],
+   "from": "14:50",
+   "until": "17:20",
+   "note": "Pumps shot canal water at the sand wall and washed gaps into it."
+  },
+  {
+   "kind": "jets",
+   "r": -1512,
+   "f": -610,
+   "width": 70,
+   "count": 4,
+   "to": [
+    -1512,
+    -485
+   ],
+   "from": "14:50",
+   "until": "17:20",
+   "note": "Pumps shot canal water at the sand wall and washed gaps into it."
+  },
+  {
+   "kind": "jets",
+   "r": -55,
+   "f": -590,
+   "width": 70,
+   "count": 4,
+   "to": [
+    -55,
+    -465
+   ],
+   "from": "14:50",
+   "until": "17:20",
+   "note": "Pumps shot canal water at the sand wall and washed gaps into it."
+  },
+  {
+   "kind": "jets",
+   "r": 2942,
+   "f": 880,
+   "width": 70,
+   "count": 4,
+   "to": [
+    2942,
+    940
+   ],
+   "from": "14:50",
+   "until": "17:20",
+   "note": "Pumps shot canal water at the sand wall and washed gaps into it."
+  }
  ],
  "river": {
   "name": "Suez Canal",

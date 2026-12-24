@@ -132,7 +132,27 @@
    "groves": 50,
    "open": 2024,
    "hills": 41
-  }
+  },
+  "roads": [
+   [
+    [
+     -980.0,
+     -2200.0
+    ],
+    [
+     -960.0,
+     -900.0
+    ],
+    [
+     -960.0,
+     100.0
+    ],
+    [
+     -1000.0,
+     900.0
+    ]
+   ]
+  ]
  },
  "clockNote": "Clock times are estimates.",
  "phases": [
@@ -153,9 +173,9 @@
     ]
    ],
    "camera": {
-    "r": -797,
-    "f": -545,
-    "dist": 2800,
+    "r": -791,
+    "f": -544,
+    "dist": 2789,
     "turn": -35,
     "tilt": 24
    }
@@ -1108,13 +1128,210 @@
    ]
   },
   {
+   "id": "s_lg",
+   "side": "a",
+   "kind": "gun",
+   "label": "Light Swedish guns",
+   "men": 42,
+   "led": "Gustavus Adolphus",
+   "about": "Light enough to be pulled by a few men. They stood in the gaps between the brigades. The division into light and heavy guns is an estimate.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "culverin@#3f6ba3@slouch",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "12:05",
+     "13:59",
+     "front"
+    ],
+    [
+     "16:45",
+     "16:59",
+     "front"
+    ],
+    [
+     "17:45",
+     "17:59",
+     "front"
+    ],
+    [
+     "19:08",
+     "19:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "12:00",
+     100.0,
+     -440.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:00",
+     100.0,
+     -440.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     100.0,
+     -440.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:00",
+     100.0,
+     -440.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:03",
+     100.0,
+     -440.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:48",
+     100.0,
+     -240.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "17:00",
+     100.0,
+     -240.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "17:03",
+     100.0,
+     -240.0,
+     0.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "17:48",
+     50.0,
+     265.0,
+     -20.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:00",
+     50.0,
+     265.0,
+     -20.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "18:04",
+     50.0,
+     265.0,
+     -20.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "19:12",
+     -100.0,
+     515.0,
+     -60.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "19:30",
+     -100.0,
+     515.0,
+     -60.0,
+     1000.0,
+     20.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ]
+   ]
+  },
+  {
    "id": "s_g",
    "side": "a",
    "kind": "gun",
-   "label": "Swedish guns",
-   "men": 60,
+   "label": "Heavy Swedish guns",
+   "men": 18,
    "led": "Gustavus Adolphus",
-   "about": "Many were light enough to be pulled by a few men.",
+   "about": "Under Lennart Torstensson.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1875,7 +2092,7 @@
      1.0
     ],
     [
-     "arquebusier",
+     "musketeer-1600",
      1.0
     ]
    ],
@@ -2076,7 +2293,7 @@
      1.0
     ],
     [
-     "arquebusier",
+     "musketeer-1600",
      1.0
     ]
    ],
@@ -2617,6 +2834,24 @@
    "r": 300.0,
    "f": 1700.0,
    "note": "The village behind the imperial army."
+  },
+  {
+   "name": "Düben road",
+   "kind": "trench",
+   "height": 2,
+   "line": [
+    [
+     -930.0,
+     -900.0
+    ],
+    [
+     -930.0,
+     100.0
+    ]
+   ],
+   "r": -930.0,
+   "f": -900.0,
+   "note": "A road with deep ditches. Horn used it as a line of defence. Its position here is approximate."
   }
  ],
  "alternatives": [],

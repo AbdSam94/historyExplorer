@@ -266,6 +266,7 @@
    "end": "21:30",
    "play": 52,
    "title": "Midnight and morning",
+   "when": "That night and the next morning",
    "text": "Philip, with an arrow wound in his face, leaves the field in the dark. In the morning fresh French troops arrive in the fog and are beaten too.",
    "sure": [
     [
@@ -2497,6 +2498,10 @@
    "ground": "wet",
    "sure": "assumed",
    "note": "Fog on the next morning is described in some accounts."
+  },
+  {
+   "at": "20:45",
+   "light": "dawn"
   }
  ],
  "month": 8

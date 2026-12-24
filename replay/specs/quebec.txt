@@ -23,14 +23,16 @@ phase 30 To the gates :: Highlanders chase the French with swords. Montcalm is s
 phase 60 Too late :: Bougainville arrives and turns round again. Québec surrenders five days later. Within four years France gives up Canada. :: attested=Bougainville's late arrival and the surrender on 18 September.
 unit b_c a foot 1900 redcoat-1700 500,-1900,0,250,500 British centre :: Among them the 43rd and 47th, whose volleys broke the attack.
 400,-900 | 150,0,0,900,30 | . | !. *0.88 | !150,250 *0.86 | 150,300
-unit b_h a foot 660 highlander 350,-2300,0,120,300 78th Highlanders :: Many had fought against the king thirteen years earlier.
+unit b_h a foot 660 highlander-1759 350,-2300,0,120,300 78th Highlanders :: Many had fought against the king thirteen years earlier.
 200,-1200 | -400,0,0,280,30 | . | !. *0.9 | !-300,900 *0.72 | -300,700
-unit b_r a foot 700 redcoat-1700 700,-2300,0,150,300 Louisbourg Grenadiers and 35th :: Wolfe stood here.
+unit b_r a foot 700 redcoat-1700:0.45,redcoat-grenadier-1700:0.55 700,-2300,0,150,300 Louisbourg Grenadiers and 35th :: Wolfe stood here.
 650,-1200 | 850,-20,-10,350,30 | . | !. *0.85 | !800,250 *0.83 | .
 unit b_l a foot 900 redcoat-1700 450,-2700,0,150,400 Townshend's men :: They watched the open side.
 100,-1500 | !-700,-250,-70,450,30 *0.95 | !. *0.93 | . | -600,-700,200 | !-300,-1000,200
 unit b_v a light 240 redcoat-1700 700,-1500,-20,60,60 Light infantry :: 
 500,-700 | 400,-500,180,300,30 | . | . | . | !400,-900,180
+unit b_g a gun 1 field-cannon@#9c3b2e@tricorne 480,-2150,0,30,20 British gun :: A light gun that sailors pulled up the cliff.
+400,-980 | !60,-10 | !. | !. | . | .
 unit f_r b foot 2000 french-1700 0,2100,180,800,80 French regulars :: The white-coated regiments of the line.
 . | 100,900 | !100,180 *0.95 @0-1 | !~100,300 *0.62 | ~100,1500,0 *0.52 | ~0,2300
 unit f_m b light 1000 militia,native-musket -900,1900,180,400,80 Militia and Indigenous warriors :: They covered the retreat from the bushes.

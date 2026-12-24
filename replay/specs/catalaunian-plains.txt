@@ -11,6 +11,7 @@ city Metz 49.119 6.176 Said to have been sacked by the Huns in April
 place hill 150 150 The ridge :: Whoever held it could strike downhill.
 place camp 0 3000 Attila's wagon camp :: Position approximate.
 place camp -300 -2400 Aetius's camp :: Position approximate.
+when 6 The next day
 phase 120 11:30 Waiting for the afternoon :: Attila has turned back from Orléans, with the Romans and Visigoths behind him. His seers have told him that he will lose. He waits until mid-afternoon, so that darkness can cover a retreat. :: attested=The start at the ninth hour, about 2:30 in the afternoon. ; disputed=Nearly everything comes from Jordanes, who wrote a century later.
 phase 60 The race for the ridge :: Both armies run for the high ground. Thorismund, the Visigoth king's son, and Aetius get there first and push the Huns back down. :: attested=The fight for the ridge, as told by Jordanes.
 phase 90 Attila in the centre :: Attila's own Huns charge the Alans in the middle, whom Aetius does not trust. On the left, Romans and Franks hold off the Gepids. :: attested=The Alans in the centre and the Gepids against the Romans. ; approximate=The place of each people in the line.

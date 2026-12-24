@@ -1,3 +1,4 @@
+doubt disputed The hour of the storm :: The replay follows the historian Frederic Wakeman, who puts the sandstorm late in the afternoon. A weaker source puts it in the morning.
 at 39.9900 119.7150
 bearing 270
 scale 2
@@ -13,14 +14,14 @@ river 60 4000,700 1800,300 0,150 -1500,250 -3500,500 Sha River :: A shallow, sto
 side a #c79a18
 side b #1668a8
 phase 90 05:00 A gate is opened :: Rebels under Li Zicheng have taken Beijing, and the last Ming emperor is dead. General Wu Sangui stands between them and the Manchus. He chooses the Manchus. Prince Dorgon has marched through the night to the gate. :: attested=Wu's surrender at dawn, and the white cloths his men tied on so that the Manchus would know them.
-phase 120 Wu goes first :: Wu's army attacks the rebels along the river. Again and again it is thrown back. The Manchus only watch. :: attested=Wu's heavy losses while the Manchus waited.
-phase 90 Nearly beaten :: By the afternoon Wu's men are close to collapse. :: attested=One account says that he was near defeat. ; disputed=How near.
+phase 240 Wu goes first :: Wu's army attacks the rebels along the river. Again and again it is thrown back. The Manchus only watch. :: attested=Wu's heavy losses while the Manchus waited.
+phase 330 Nearly beaten :: By the afternoon Wu's men are close to collapse. :: attested=One account says that he was near defeat. ; disputed=How near.
 phase 45 Out of the sandstorm :: A sandstorm sweeps over the field. When it clears, horsemen with shaved foreheads ride round Wu's right side and into the rebel flank. :: attested=The attack of Dorgon's cavalry on Li's left. ; approximate=The sandstorm, which comes from one historian's account.
 phase 60 "The Tartars!" :: The rebels had not known that the Manchus were there. The line breaks, and thousands die in the flight. :: attested=The panic and the losses in the retreat.
 phase 90 A new dynasty :: Li gives up Beijing a few days later. The Qing enter it and rule China until 1912. :: attested=The loss of Beijing and the length of Qing rule.
-unit q_w a foot;dry 30000 ming,ming-gun 0,-1500,0,1700,130 Wu Sangui's army :: The best troops of the fallen Ming.
+unit q_w a foot;dry 30000 ming-strips:0.6,ming-gun-strips:0.4 0,-1500,0,1700,130 Wu Sangui's army :: The best troops of the fallen Ming.
 0,-700 | !0,-20 *0.86 | !0,-120 *0.7 | !. *0.66 | !0,300 *0.64 | 0,1200
-unit q_wr a horse 10000 ming-rider -1100,-1500,0,700,120 Wu's cavalry :: 
+unit q_wr a horse 10000 ming-rider-strips -1100,-1500,0,700,120 Wu's cavalry :: 
 -1100,-700 | !-1050,-20 *0.88 | !-1050,-120 *0.74 | !. *0.7 | !-1000,400 *0.68 | -800,1500
 unit q_m a foot 25000 levy 200,-1950,0,900,150 Town militia :: They guarded the walls and the camp.
 . | . | 200,-1100 | !100,-500 *0.95 | . | .

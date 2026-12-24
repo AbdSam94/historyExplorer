@@ -158,7 +158,7 @@
    "oak": 0.9,
    "bush": 0.4,
    "groves": 50,
-   "open": 2871,
+   "open": 2669,
    "hills": 12
   },
   "woods": [
@@ -1066,6 +1066,189 @@
      0.05
     ]
    ]
+  },
+  {
+   "id": "p_k",
+   "side": "a",
+   "kind": "cattle",
+   "label": "Fire camels",
+   "men": 20,
+   "led": "Nader Shah, Nasrollah Mirza",
+   "about": "Pairs of camels with a burning platform on their backs, sent to frighten the elephants. Only one source tells this.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fire-camels",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "13:45",
+     "13:59",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "07:00",
+     30.0,
+     2050.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "07:09",
+     30.0,
+     2050.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "09:24",
+     30.0,
+     1150.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:00",
+     30.0,
+     1150.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "10:09",
+     30.0,
+     1150.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:24",
+     30.0,
+     420.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:00",
+     30.0,
+     420.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:03",
+     30.0,
+     420.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:48",
+     30.0,
+     -20.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "14:00",
+     30.0,
+     -20.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.25
+    ],
+    [
+     "15:00",
+     30.0,
+     -20.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "16:30",
+     30.0,
+     -20.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "18:00",
+     30.0,
+     -20.0,
+     180.0,
+     420.0,
+     40.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ]
+   ],
+   "until": "15:00"
   },
   {
    "id": "p_l",
@@ -3245,6 +3428,20 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "fire",
+   "unit": "p_k",
+   "count": 8,
+   "r": 0,
+   "f": 150,
+   "width": 300,
+   "depth": 20,
+   "from": "13:50",
+   "until": "14:36",
+   "note": "Burning platforms on pairs of camels, sent against the elephants. Only one source tells this."
+  }
  ],
  "river": {
   "name": "Ali Mardan canal",

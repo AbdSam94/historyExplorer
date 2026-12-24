@@ -22,6 +22,8 @@ trench 3 -2100,900 -1700,300 -1134,-190 -760,-280 -404,-470 1,-500 500,-300 1100
 trench 2 1700,500 2071,700 2450,600 Trenches on 203 Metre Hill :: 
 side a #b8322c
 side b #2f6f4f
+effect {"kind":"searchlights","r":-700,"f":-150,"face":180,"width":1900,"count":7,"reach":1300,"from":"04:55","until":"06:05","note":"The forts lit up the night attacks. The hour is a guess."}
+put {"name":"Barbed wire","kind":"stakes","style":"wire","line":[[-1620,60],[-1134,-300],[-760,-380],[-404,-560],[1,-600],[420,-560]],"r":-404,"f":-560,"note":"Belts of barbed wire before the forts."}
 phase 120 04:00 August 1904: the first assault :: Japan and Russia fight over Manchuria and Korea. General Nogi, who took this town in one day ten years before, storms the forts. In six days about 16,000 of his men fall. :: attested=The assault of 19 to 24 August and its cost.
 phase 120 Autumn: digging :: Nogi's men dig towards the forts, as in old sieges. Guns are brought from Japan that throw shells of 220 kilograms. Machine guns, searchlights and barbed wire make every attack a slaughter. :: attested=The trenches and the 11-inch howitzers from October.
 phase 150 203 Metre Hill :: On 27 November the attack turns to a bare hill in the west. For nine days it is taken, lost and taken again. About 8,000 Japanese die or are wounded there. One of the dead is Nogi's second son. :: attested=The nine days, the hill and the death of Nogi's son. ; estimated=The losses.
