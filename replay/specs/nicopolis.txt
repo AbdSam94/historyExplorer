@@ -18,18 +18,21 @@ phase 90 A fence of stakes :: Behind them stand rows of sharpened stakes, and be
 phase 60 Over the hill :: Tired and mostly on foot, they climb the hill to finish the job. On the other side waits the sultan with fresh horsemen. :: attested=The uphill fight and the fresh sipahis.
 phase 90 The Serbs decide :: Sigismund's men come forward and hold for a while. Then 1,500 Serbian knights under Stefan Lazarević, now the sultan's vassal, hit them. :: attested=The attack by the Serbs that broke Sigismund's men.
 phase 60 Boats on the Danube :: Sigismund escapes by boat. The next day Bayezid has a great many prisoners killed. Rich lords are kept for ransom. No such crusade comes again for nearly fifty years. :: attested=Sigismund's escape and the killing on 26 September. ; disputed=The number killed, 300 to 3,000.
+play 4 42
 unit o_l a light 4000 azap 0,-600,0,1500,110 Light troops :: Young men told to run when the knights came.
 . | !~-100,-950,180 *0.6158 @0.4-1 | ~-1200,-1300,180 *0.5133 | . | -1100,-700,20 | .
 unit o_j a foot 5000 janissary-bow 0,-1080,0,1300,130 Archers behind the stakes :: Janissaries and other foot soldiers.
 !. | !. | !0,-1130 *0.6158 | ~-700,-1500 *0.5133 | 0,-900,0 | .
-unit o_s a horse 6500 sipahi 0,-2500,0,1200,200 Sipahis :: Horsemen who held land in return for service.
-. | . | . | !0,-1900 *0.8975 | !0,-300 @0.3-1 *0.7951 | 0,900
+unit o_s a horse 5300 sipahi 0,-2500,0,1200,200 Sipahis :: Horsemen who held land in return for service.
+. | . | . | !0,-1740 @0-0.5 *0.8975 | !0,-300 @0-0.6 *0.7951 | 0,900
+unit o_f a horse 1200 sipahi 850,-2500,0,400,120 Sipahis on the flank :: They came down beside the hill while the French climbed it.
+. | . | . | !425,-1180,280 @0.1-0.6 | 900,-400,0 @0.3-1 | 900,700
 unit o_b a horse 1200 sipahi 0,-2850,0,400,120 Bayezid's guard :: The sultan was called the Thunderbolt.
 . | . | . | 0,-2250 | 0,-900 @0.3-1 | 0,300
 unit o_v a horse 1500 plate-rider 900,-2700,0,400,110 Stefan Lazarević's Serbs :: Son of Prince Lazar, who died at Kosovo.
 . | . | . | 900,-2000 | !500,50,330 @0.2-1 *0.8079 | 400,900
 unit c_f b horse 3500 plate-rider,man-at-arms-1350-rider 0,900,180,800,130 French knights :: Led by John of Nevers, 25 years old, and the Count of Eu.
-0,500 | !0,-520 @0.1-1 *0.9413 | !0,-1000 *0.7063 | !0,-1720 @0.1-1 *0.2365 | *0.02 | .
+0,500 | !0,-520 @0.1-1 *0.9413 | !0,-1112 @0-0.6 *0.7063 | !0,-1720 @0-0.5 *0.2365 | *0.02 | .
 unit c_a b foot 3000 crossbow,foot-1400 0,1200,180,800,110 French foot and archers :: They could not keep up with the riders.
 0,900 | 0,300 | 0,-500 | !0,-1100 *0.6476 | ~100,300,0 *0.2365 | ~100,1400,0 *0.119
 unit c_h b horse 6000 plate-rider:.4,light-spear-rider:.6 0,1700,180,1100,160 Sigismund's Hungarians :: The king later became emperor in Germany.

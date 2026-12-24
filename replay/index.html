@@ -49,7 +49,7 @@ button,select{font:inherit;color:inherit;background:var(--tint);border:0;border-
 .pill{min-height:40px;font-size:15px;font-weight:500;text-align:start;background:none;padding:0 12px}
 .pill[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .turn{display:grid;grid-template-columns:1fr 1fr;gap:4px}.turn button{min-height:40px;padding:0;font-size:15px}
-.bare #over,.bare #bar,.bare #cap,.bare #tags,.bare #info,.bare #menu,.bare #mapcap{display:none!important}
+.bare #marks button{font-size:0;min-height:12px;padding:0}.bare #over,.bare #bar,.bare #cap,.bare #tags,.bare #info,.bare #menu,.bare #mapcap{display:none!important}
 #forces{padding:2px 0;min-height:0;display:grid;gap:2px;text-align:start;font-weight:400;background:none;border-radius:4px;width:100%}
 #forces div{display:grid;grid-template-columns:78px minmax(62px,auto) minmax(0,1fr) auto;gap:0 8px;align-items:center;font-size:15px;line-height:1.25}
 #forces em{font-style:normal;font-weight:400;font-size:14px}#forces b{font-size:20px;text-align:end;font-variant-numeric:tabular-nums lining-nums}#forces span{color:var(--soft);text-align:end;font-variant-numeric:tabular-nums lining-nums}
@@ -60,11 +60,11 @@ button,select{font:inherit;color:inherit;background:var(--tint);border:0;border-
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums lining-nums}th,td{text-align:end;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}th:first-child{text-align:start}th{font-weight:700}tr:first-child th{border-bottom:2px solid var(--ink)}
 #dock{left:0;right:0;bottom:0;border-radius:0;padding:2px 14px 6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 14px;align-items:center}
 #play{width:92px;background:#b8232f;color:#fff;font-weight:700}
-#marks{display:flex;gap:2px}
-#marks button{font-size:0;flex:1;min-height:24px;padding:0;border-radius:0;background:none;border-top:5px solid var(--line)}
-#marks button.done{border-color:var(--ink)}#marks button[aria-current=true]{border-color:#b8232f}
-#scrub{width:100%;margin:-6px 0 0;height:26px;accent-color:#b8232f;cursor:pointer}
-#cap{grid-column:1/-1;border-bottom:1px solid var(--line);margin-bottom:6px;padding-bottom:4px}
+#marks{grid-column:1/-1;position:relative;display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;margin-bottom:2px}#marks::-webkit-scrollbar{display:none}
+#marks button{flex:1;display:flex;align-items:flex-start;min-height:26px;padding:3px 4px 2px 0;border-radius:0;background:none;border-top:5px solid var(--line);color:var(--soft);font-size:var(--letters,14px);line-height:1.15;text-align:left}#marks.single button{white-space:nowrap}#marks button:hover{color:var(--ink)}
+#marks button.done{border-color:var(--ink)}#marks button[aria-current=true]{border-color:#b8232f;color:var(--ink);font-weight:700}
+#scrub{display:block;width:100%;margin:0;height:26px;accent-color:#b8232f;cursor:pointer}
+#cap{grid-column:1/-1;padding-bottom:6px}
 #capline{display:flex;align-items:center;gap:2px 12px;min-height:44px}#cap h2{font-size:20px;flex:1}#clock{font-weight:700;color:var(--red);font-size:15px;white-space:nowrap}
 #air{color:var(--soft);font-size:15px;white-space:nowrap}#air:empty{display:none}
 #follow{min-height:36px;font-size:15px;white-space:nowrap;padding:0 12px}
@@ -136,7 +136,8 @@ html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Alegreya Sans",system-ui,
 <footer id="dock" class="card">
 <section id="cap"><div id="capline"><span id="clock"></span><span id="air"></span><h2 id="ptitle"></h2><button id="follow" hidden>Follow the story</button><button id="foldcap" class="fold"></button></div>
 <div id="captext"><p id="ptext"></p><button id="how" class="link" aria-expanded="false">How sure is this?</button><button id="about" class="link">Sources</button><ul class="sure" id="psure" hidden></ul></div></section>
-<button id="play">Play</button><div><div id="marks"></div><input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Time in the battle"></div>
+<div id="marks"></div>
+<button id="play">Play</button><div id="line"><input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Time in the battle"></div>
 <select id="speed" aria-label="Speed"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option><option value="4">4x</option></select>
 </footer>
 <section id="mapcap" class="card" hidden><div id="mhead"><h2 id="mtitle"></h2><button id="foldmap" class="fold"></button></div><div id="mbody"><p id="mtext"></p><small id="mnote"></small></div><button id="open3d">See the battle</button></section>
@@ -146,5 +147,5 @@ html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Alegreya Sans",system-ui,
 <dialog id="sheet" aria-label="Sources and what is uncertain"><div><button id="shut" class="shut">Close</button><h2>How sure is this?</h2>
 <ul class="sure"><li><b class="attested">Attested</b> a written source says so.</li><li><b class="approximate">Approximate</b> roughly right, or a modern estimate.</li><li><b class="disputed">Disputed</b> the sources or historians disagree.</li><li><b class="guess">Guess</b> filled in so the replay can run.</li><li><b class="assumed">Assumed</b> weather or light worked out from the season and the hour.</li></ul>
 <p id="scale"></p><h3>What is uncertain</h3><ul class="sure" id="doubts"></ul><h3>Sources</h3><ol id="sources"></ol><p id="clocknote"></p></div></dialog>
-<script src="lang/lang.js" data-load="ui #"></script><script src="lib/three.min.js"></script><script src="lib/OrbitControls.js"></script><script src="figures.js"></script><script src="models.js"></script><script src="machines.js"></script><script src="map.js"></script><script src="sound.js"></script><script src="towns.js"></script><script src="weather.js"></script><script src="march.js"></script><script src="strike.js"></script><script src="ground.js"></script><script src="plan.js"></script><script src="viewer.js"></script><script src="phone.js"></script>
+<script src="lang/lang.js" data-load="ui #"></script><script src="lib/three.min.js"></script><script src="lib/OrbitControls.js"></script><script src="figures.js"></script><script src="models.js"></script><script src="machines.js"></script><script src="map.js"></script><script src="sound.js"></script><script src="towns.js"></script><script src="weather.js"></script><script src="march.js"></script><script src="strike.js"></script><script src="ground.js"></script><script src="plan.js"></script><script src="viewer.js"></script><script src="phone.js"></script><script src="titles.js"></script>
 </body></html>

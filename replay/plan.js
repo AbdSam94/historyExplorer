@@ -2,10 +2,10 @@
 // Everything is drawn in the battle frame: r to the right, f up the page.
 {
 const RAD = Math.PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
-window.makePlan = ({ B, T, units, mins, stateAt, march, losses }) => {
+window.makePlan = ({ B, T, units, mins, stateAt, march, losses, photo }) => {
   const turn = B.frame.bearing * RAD, sn = Math.sin(turn), cs = Math.cos(turn), L = B.land;
   const frame = (x, z) => [x * cs + z * sn, x * sn - z * cs]; // world to battle frame
-  const ground = window.makeRelief({ B, T, sn, cs });
+  const ground = window.makeRelief({ B, T, sn, cs, photo });
   // One block is a round number of men. Guns, ships and the like count separately, in their own round number.
   const sort = u => ['gun', 'ship', 'tank', 'plane', 'elephant', 'cattle', 'chariot'].includes(u.d.kind) ? u.d.kind : 'men', sum = {}; for (const u of [...units].sort((a, b) => (sort(b) === 'men') - (sort(a) === 'men'))) sum[sort(u)] = (sum[sort(u)] || 0) + u.d.men;
   const all = Object.values(sum).reduce((a, b) => a + b, 0), round = v => { const e = 10 ** Math.floor(Math.log10(Math.max(1, v))); return Math.max(1, [1, 2, 5, 10].find(m => m * e >= v * 0.75) * e); };
@@ -115,16 +115,14 @@ window.makePlan = ({ B, T, units, mins, stateAt, march, losses }) => {
     march.apart(herd); for (const { o, pr, pf } of herd) if (o) { const e = o.fresh ? 1 : ease; o.pr += (pr - o.pr) * e; o.pf += (pf - o.pf) * e; o.fresh = false; }
     for (const [u, K] of kept) { if (K.here === sec) { K.sec = K.last = sec; K.at = K.one.map(o => [o.r + o.pr + o.er, o.f + o.pf + o.ef]); } else K.at = []; }
   }
-  function draw(canvas, view, t, { small = false, eye = null, air = null, now = 0, sec = 0 } = {}) {
+  function draw(canvas, view, t, { small = false, eye = null, air = null, now = 0, sec = 0, stamp = 0 } = {}) {
     const W = canvas.clientWidth, H = canvas.clientHeight, D = Math.min(devicePixelRatio || 1, 2); if (!W || !H) return [];
     if (canvas.width !== Math.round(W * D) || canvas.height !== Math.round(H * D)) { canvas.width = Math.round(W * D); canvas.height = Math.round(H * D); }
     const g = canvas.getContext('2d'), { k } = view, X = r => W / 2 + (r - view.r) * k, Y = f => H / 2 - (f - view.f) * k, P = q => [X(q[0]), Y(q[1])], shapes = [];
-    ground.draw(canvas, g, view, W, H, D, small);
-    if (air) { wash(g, W, H, '#8b7a66', air.wet * 0.14 + air.mud * 0.08); wash(g, W, H, '#e6edf3', air.white * 0.72, 'source-over'); }
+    ground.draw(canvas, g, view, W, H, D, small, stamp);
     g.lineJoin = g.lineCap = 'round';
-    if (T.flow?.length) { line(g, T.flow.map(p => P(frame(...p)))); const wide = Math.max(small ? 1.5 : 3.5, B.river.width * k); g.strokeStyle = '#3b6f86'; g.lineWidth = wide + (small ? 0 : 2); g.stroke(); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#6fb0c9'; g.lineWidth = wide; g.stroke(); }
-    for (const s of B.land.lakes || []) { const q = s.line.map(P), n = q.length, mid = i => [(q[i % n][0] + q[(i + 1) % n][0]) / 2, (q[i % n][1] + q[(i + 1) % n][1]) / 2]; g.beginPath(); g.moveTo(...mid(0)); for (let i = 1; i <= n; i++) g.quadraticCurveTo(...q[i % n], ...mid(i)); g.closePath(); g.fillStyle = s.ice ? '#c4dbe6' : '#6fb0c9'; g.fill(); g.strokeStyle = s.ice ? '#7fa3b5' : '#3b6f86'; g.lineWidth = small ? 1 : 1.8; g.stroke(); if (s.ice && !small) { g.save(); g.clip(); const xs = q.map(p => p[0]), ys = q.map(p => p[1]), x0 = Math.min(...xs), y0 = Math.min(...ys), w = Math.max(...xs) - x0, h = Math.max(...ys) - y0, hop = i => { const v = Math.sin(i * 127.1) * 43758.5453; return v - Math.floor(v); }; g.strokeStyle = '#ffffffb0'; g.lineWidth = 1.2; g.beginPath(); for (let i = 0; i < 26; i++) { const x = x0 + hop(i) * w, y = y0 + hop(i + 50) * h, l = 8 + 16 * hop(i + 90); g.moveTo(x, y); g.lineTo(x + l, y - l * 0.35); g.lineTo(x + l * 1.5, y - l * 0.1); } g.stroke(); g.restore(); } }
-    for (const s of B.land.streams || []) { const q = s.line.map(P), wide = Math.max(small ? 1 : 2.5, (s.width || 40) * k); g.beginPath(); g.moveTo(...q[0]); for (let i = 1; i < q.length - 1; i++) g.quadraticCurveTo(...q[i], (q[i][0] + q[i + 1][0]) / 2, (q[i][1] + q[i + 1][1]) / 2); g.lineTo(...q[q.length - 1]); g.strokeStyle = '#3b6f86'; g.lineWidth = wide + (small ? 0 : 1.5); g.stroke(); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : '#6fb0c9'; g.lineWidth = wide; g.stroke(); }
+    if (T.flow?.length && B.river.width * k < 3) { line(g, T.flow.map(p => P(frame(...p)))); const wide = small ? 1.5 : 3; g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : L.waterColor || '#5f8f99'; g.lineWidth = wide; g.stroke(); }
+    for (const s of B.land.streams || []) { if ((s.width || 40) * k >= 2.5) continue; const q = s.line.map(P), wide = Math.max(small ? 1 : 2.5, (s.width || 40) * k); g.beginPath(); g.moveTo(...q[0]); for (let i = 1; i < q.length - 1; i++) g.quadraticCurveTo(...q[i], (q[i][0] + q[i + 1][0]) / 2, (q[i][1] + q[i + 1][1]) / 2); g.lineTo(...q[q.length - 1]); g.strokeStyle = air?.ice > 0.5 ? '#c4dbe6' : L.waterColor || '#5f8f99'; g.lineWidth = wide; g.stroke(); }
     for (const F of B.land.flood || []) if (t >= mins(F.from)) { line(g, F.line.map(P)); g.closePath(); g.fillStyle = '#6fb0c9b0'; g.fill(); }
     // 0: the wall stands, up to 1: it is down
     const broken = (p, r, f) => Math.max(0, ...(p.breaches || []).map(b => { const from = mins(b.from), end = b.open || b.until ? mins(b.open || b.until) : from + 2; return Math.hypot(b.r - r, b.f - f) < (b.width || 80) / 2 ? clamp((t - from) / (end - from), 0, 1) : 0; }));
@@ -152,13 +150,12 @@ window.makePlan = ({ B, T, units, mins, stateAt, march, losses }) => {
         for (const [x, z] of few === 1 ? [T.world(p.r, p.f)] : all.filter((_, i) => i % every === 0)) { const [a, b] = P(frame(x, z)); line(g, [[a - w * 0.55, b + w * 0.4], [a, b - w * 0.5], [a + w * 0.55, b + w * 0.4]], true); g.fillStyle = '#fffaf0'; g.fill(); g.strokeStyle = '#5a4226'; g.lineWidth = small ? 0.6 : 1.1; g.stroke(); if (!small) { line(g, [[a - w * 0.12, b + w * 0.4], [a, b], [a + w * 0.12, b + w * 0.4]], true); g.fillStyle = '#5a4226'; g.fill(); } } }
 if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.strokeStyle = '#4a4034'; g.lineWidth = 1; for (const [m, l] of gone ? [[-0.42, 0.16], [0.42, 0.16]] : p.boats ? [...Array(Math.min(p.boats, small ? 3 : 9))].map((_, i, q) => [(i + 0.5) / q.length - 0.5, 0.75 / q.length]) : [[0, 1]]) { line(g, quad(x + Math.cos(turn) * a * m, z - Math.sin(turn) * a * m, a * l, Math.max(b, 5 / k), turn, P), true); g.fill(); g.stroke(); } }
       if (p.homes?.length) { // the houses themselves, spread a little when they would be too small to see
-        const [cx, cz] = p.stand, grow = Math.max(1, (small ? 7 : 30) / (k * (p.size || (p.kind === 'city' ? 840 : 230)))), least = Math.max(1, (small ? 1.6 : 4.5) / (k * 28)); g.fillStyle = p.roof; g.strokeStyle = '#3b3128'; g.lineWidth = 0.6;
+        const [cx, cz] = p.stand, grow = Math.max(1, (small ? 7 : 30) / (k * (p.size || (p.kind === 'city' ? 840 : 230)))); if (grow === 1) continue; const least = Math.max(1, (small ? 1.6 : 4.5) / (k * 28)); g.fillStyle = p.roof; g.strokeStyle = '#3b3128'; g.lineWidth = 0.6;
         const downAt = new Map(); if (p.built && p.down > 0) for (const h of p.built) if (h.at <= p.down + 0.005) downAt.set(p.homes[h.home], h);
         for (const home of small || grow > 1.5 ? p.homes.filter((_, i, l) => i % Math.ceil(l.length / (small ? 12 : 16)) === 0 || l[i][5]) : p.homes) { const [x, z, w, d, turn, mark] = home; line(g, quad(cx + (x - cx) * grow, cz + (z - cz) * grow, w * least * (mark ? 1.3 : 1), d * least * (mark ? 1.3 : 1), turn, P), true); g.fillStyle = mark ? '#4a4034' : p.roof; if (downAt.has(home)) { g.fillStyle = '#8d8276'; g.fill(); if (!small) { const [a, b] = P(frame(cx + (x - cx) * grow, cz + (z - cz) * grow)), e = clamp(w * least * k * 0.5, 2, 6); g.strokeStyle = '#2e2824'; g.lineWidth = 1.3; line(g, [[a - e, b - e * 0.7], [a + e, b + e * 0.7]]); g.stroke(); line(g, [[a + e, b - e * 0.7], [a - e, b + e * 0.7]]); g.stroke(); g.lineWidth = 0.6; g.strokeStyle = '#3b3128'; } continue; } g.fill(); if (!small && w * least * k > 7) g.stroke(); }
       }
     }
-    if (air) { // light first, then what hangs in the air; the blocks go on top and keep their colours
-      wash(g, W, H, '#aab4bc', air.cloud * air.cloud * 0.15 * (1 - air.night)); wash(g, W, H, '#f0b877', clamp((30 - air.up) / 26, 0, 1) * 0.36 * (1 - air.night) * (1 - air.cloud * 0.7)); wash(g, W, H, '#465a8c', air.night * 0.88);
+    if (air) { // what hangs in the air; the light is already on the ground, and the blocks keep their colours
       const thick = air.fog * (1 - 0.45 * air.night); if (thick > 0.02) { wash(g, W, H, air.dust > 0.3 ? '#e0c898' : '#e6eaeb', thick * 0.38, 'source-over'); if (!small) mistOver(g, W, H, view, Math.min(0.85, thick * 1.2), air.dust > 0.3 ? DUST : FOG, now); }
     }
     const here = [], end = mins(B.phases[view.phase || 0].end);
@@ -173,7 +170,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
     if (!small) for (const { u, s, color } of here) { // where each unit goes before this part of the story ends
       const way = []; for (let i = 0; i <= 14; i++) { const q = stateAt(u.track, t + (end - t) * i / 14); way.push(P([q[1], q[2]])); }
       const b = way[14], a = way.findLast(p => Math.hypot(p[0] - b[0], p[1] - b[1]) > 9); if (!a || Math.hypot(b[0] - way[0][0], b[1] - way[0][1]) < 26) continue;
-      const n = Math.atan2(b[1] - a[1], b[0] - a[0]); g.strokeStyle = g.fillStyle = color; g.globalAlpha = 0.75; g.lineWidth = 2.5; g.setLineDash([7, 6]); line(g, way); g.stroke(); g.setLineDash([]);
+      const n = Math.atan2(b[1] - a[1], b[0] - a[0]); g.strokeStyle = '#ffffff'; g.globalAlpha = 0.6; g.lineWidth = 5; line(g, way); g.stroke(); g.strokeStyle = g.fillStyle = color; g.globalAlpha = 0.9; g.lineWidth = 2.5; g.setLineDash([7, 6]); line(g, way); g.stroke(); g.setLineDash([]);
       line(g, [[b[0] + 5 * Math.cos(n), b[1] + 5 * Math.sin(n)], ...[2.5, -2.5].map(e => [b[0] + 11 * Math.cos(n + e), b[1] + 11 * Math.sin(n + e)])], true); g.fill(); g.globalAlpha = 1;
     }
     if (!small) moveBlocks(here, sec);
@@ -191,7 +188,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
       g.lineWidth = 1; let tip = [0, 0], tips = 0;
       for (let i = 0; i < n; i++) {
         const o = one[i], r = o.r + o.pr + o.er, f = o.f + o.pf + o.ef, a = (o.lie + o.turn) * RAD, c = Math.cos(a), q = Math.sin(a), at = (x, y) => P([r + x * c + y * q, f - x * q + y * c]), box = v => [at(-bw, bh), at(-bw + 2 * bw * v, bh), at(-bw + 2 * bw * v, -bh), at(-bw, -bh)], full = clamp(up - i, 0, 1), P4 = box(1);
-        line(g, P4, true); g.fillStyle = color; g.globalAlpha = 0.16; g.fill(); g.globalAlpha = 1; if (full > 0.04) { line(g, box(full), true); g.fill(); all.push(...P4); }
+        line(g, P4, true); g.fillStyle = color; g.globalAlpha = 0.16; g.fill(); g.globalAlpha = 1; if (full > 0.04) { line(g, box(full), true); g.fill(); if (bw * k > 2.5) { g.strokeStyle = '#1a1410a0'; g.stroke(); } all.push(...P4); }
         if (full > 0.5 && bw * k > 3 && !u.how.up) { const arm = arms.get(u).reduce((a, q) => q[1] > (a?.[1] || 0.45) ? q : a, null)?.[0], e = Math.min(bw, bh); if (arm === 'arrow') { g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.3; line(g, [[-0.75, -0.15], [-0.5, 0.25], [0, 0.45], [0.5, 0.25], [0.75, -0.15]].map(([x, y]) => at(x * e, y * e))); g.stroke(); line(g, [at(-0.75 * e, -0.15 * e), at(0.75 * e, -0.15 * e)]); g.lineWidth = 0.7; g.stroke(); line(g, [at(0, -0.55 * e), at(0, 0.8 * e)]); g.lineWidth = 1.1; g.stroke(); g.lineWidth = 1; } else if (arm === 'javelin') { g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.2; line(g, [at(0, -0.7 * e), at(0, 0.75 * e)]); g.stroke(); line(g, [at(-0.28 * e, 0.4 * e), at(0, 0.75 * e), at(0.28 * e, 0.4 * e)]); g.stroke(); g.lineWidth = 1; } } // a bow for archers, a javelin for those who throw
         if (u.how.horse && full > 0.5) { line(g, [P4[3], P4[1]]); g.strokeStyle = '#ffffffd9'; g.stroke(); } // the usual sign for cavalry
         if (u.how.up && full > 0.5) { line(g, [at(-bw * 0.6, -bh * 0.3), at(0, bh * 0.75), at(bw * 0.6, -bh * 0.3)]); g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.6; g.stroke(); g.lineWidth = 1; } // aircraft: which way each group flies
@@ -204,6 +201,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
     if (eye) { // what the 3D view is showing
       line(g, eye.map(p => P(frame(...p))), true); g.fillStyle = '#ffffff4d'; g.fill(); g.strokeStyle = '#14272e'; g.lineWidth = 1.5; g.stroke();
     }
+    if (small) { g.strokeStyle = '#ffffffd9'; g.lineWidth = 3; g.strokeRect(1.5, 1.5, W - 3, H - 3); } // the overview stands out from the same ground behind it
     if (!small) compass(g, ...(view.north || [W - 40, H - 40]));
     return shapes;
   }

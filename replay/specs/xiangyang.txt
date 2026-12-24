@@ -30,7 +30,7 @@ unit y_w a horse 20000 mongol 3398,167,270,1000,220 Aju's horsemen, west :: Aju 
 unit y_s a horse 18000 mongol -378,4337,180,1000,220 Forts in the south :: On the roads through the hills.
 -378,2391 | !*0.9622 | . *0.9496 | . | . | -378,1835
 unit y_e a foot 26960 korean,chinese-crossbow -4153,723,90,900,220 Forts in the east :: Built on both sides of the river.
--2737,778 | !*0.9496 | !*0.9243 | . | . | .
+-2737,778 | !-3000,1800,330 @0-0.6 *0.9496 | !-2737,778,90 *0.9243 | . | . | .
 unit y_f a ship;wet 5000 junk -1840,1557,150,300,900 The river fleet :: Built in a few years, with chains across the stream.
 . | !*0.937 | !*0.8991 | . | . | .
 unit y_t a gun 40 trebuchet 566,-1779,0,500,60 Counterweight machines :: Later called Muslim trebuchets in Chinese.
@@ -39,8 +39,8 @@ unit s_x b foot 18000 chinese-crossbow,song-foot -330,723,0,800,500 Garrison of 
 . | . *0.9202 | . *0.8632 | . *0.8175 | . *0.7947 | . *0.7719
 unit s_f b foot 7000 chinese-crossbow,song-foot 94,-834,180,800,240 Garrison of Fancheng :: The smaller city on the northern bank.
 . | . *0.9316 | . *0.886 | !*0.7149 | !*0.02 | .
-unit s_r b foot 12000 song-foot -4153,4337,320,700,200 Relief army :: Several armies in different years.
-- | !-3020,2335,320 @0-0.6 *0.3728 | ~-4153,4337,140 *0.3386 | - | - | -
+unit s_r b foot 12000 song-foot -4153,4337,150,700,200 Relief army :: Several armies in different years.
+- | !-3015,1822,150 @0-0.6 *0.3728 | ~-4153,4337,140 *0.3386 | - | - | -
 unit s_v b ship 100 junk -2548,4003,0,140,400 The volunteers' boats :: Boats with paddle wheels, tied three together.
 - | . | !-1321,-56,320,140,300 @0-0.8 *0.4298 | *0.02 | . | .
 doubt guess How many Song soldiers :: No total was found for the two garrisons. One summary says 8,000, but in March 1270 a commander went out with 10,000 men, so there were more. The 25,000 in the cities and the 12,000 of the relief are guesses.

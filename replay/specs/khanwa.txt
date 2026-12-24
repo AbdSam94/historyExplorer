@@ -28,7 +28,7 @@ unit m_g a gun 20 great-gun@#b5683a@turban@#a8754f 0,-720,0,1500,40 Guns of Usta
 unit m_m a foot 4000 mughal-gun 0,-780,0,2200,60 Men with muskets :: They shoot from behind the carts.
 . | !. *0.994 | !. *0.976 | !. | !0,-200 *0.9401 | 0,100
 unit m_f a foot 8000 mughal 0,-1050,0,1800,160 Foot soldiers :: Among them Indian allies.
-. | . | . | . | !0,50 @0.1-0.9 *0.8202 | 0,350
+. | . | . | . | !0,600 @0.1-0.9 *0.8202 | 0,850
 unit m_r a horse 5000 mughal-rider 2100,-1000,0,900,200 Right wing, Humayun :: Son of Babur and the next emperor.
 . | . | !2100,-620 *0.7603 | !. *0.7003 | !1900,350 *0.6164 | 1900,700
 unit m_l a horse 5000 mughal-rider -2100,-1000,0,900,200 Left wing :: It took the heaviest blows.

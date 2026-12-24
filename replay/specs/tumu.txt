@@ -21,9 +21,9 @@ phase 60 1 September: down to the water :: Esen offers to talk. Wang Zhen does n
 phase 90 Twenty thousand riders :: The Mongols attack from all sides. They are only 20,000, and Esen himself does not even take part. But the thirsty soldiers can hardly fight. Nearly half of the army is lost. :: attested=The attack and the 20,000 riders. ; disputed=The size of the Ming army.
 phase 60 An emperor in Mongol hands :: One of his own officers kills Wang Zhen. The emperor is caught and led away. But Beijing puts his brother on the throne, closes its gates and holds out. A year later the Mongols send Yingzong home. :: attested=The capture, the new emperor and the return in 1450.
 unit o_e a horse 4000 mongol -3977,2988,90,600,160 Esen Taishi :: Leader of the Oirats. He watched from the west.
--3181,2919 | . | -2333,2363 | . | . | -1856,1877
+-3181,2919 | . | -600,3700,150 | 1500,2600,200 | !1190,420,280 @0-0.6 | 1500,-800,280
 unit o_n a horse 5000 horse-archer -3446,4309,120,700,180 Riders from the north :: They had followed the army for days.
--2333,3822 | -1591,3336,130 | 265,3266,180 | 265,2780,180 | !318,1807,180 *0.9227 | 424,1320
+-2333,3822 | -1591,3336,130 | 265,3266,180 | 265,2780,180 | !760,1520,180 *0.9227 | 424,1320
 unit o_w a horse 5000 mongol -4242,2224,90,700,180 Riders from the west :: Archers on small, tough horses.
 -3075,1877 | -2651,1598 | -1909,1181 | -1591,764 | !-795,209,90 *0.9072 | -530,-348
 unit o_s a horse 6000 mongol-lancer -4507,1181,100,700,180 Riders at the river :: They closed the way to the water.
@@ -44,3 +44,4 @@ unit d_r b horse 10000 ming-rider -795,2015,90,900,200 Cavalry :: Hungry riders 
 265,1668 | 318,1181,180 | . *0.9909 | 530,-417,180 | !477,-417 *0.5923 | ~2545,-278 *0.5289 @0-1 
 doubt disputed How many fought :: Many books give the emperor 500,000 men. The real number was probably much smaller. This replay shows 130,000, which is a guess.
 doubt approximate The road and the river :: The river of that time and the town of Huailai lie partly under a modern lake. They are placed approximately.
+doubt approximate Who closed the ring :: The camp was surrounded by the morning of 1 September. Which group of riders closed the east side is a guess.

@@ -11,6 +11,7 @@ city Yinchuan 38.466 106.278 Zhongxing, capital of the Western Xia
 city Khara-Khoto 41.765 101.143 The first city to fall in 1226
 city Zhangye 38.926 100.450 Ganzhou, taken in the summer
 wall 9 1809,-2045 2139,-2951 1355,-3236 1026,-2331 1809,-2045 Walls of Lingwu :: Called Lingzhou at that time. The line is approximate.
+breach 1700,-3110,240 5 5.2
 place town 1556 -2650 Lingwu :: 30 km from the capital.
 place opencamp 1237 -4212 Mongol camp :: The place is a guess.
 phase 90 06:00 1226: an old debt :: The Western Xia once promised soldiers to Genghis Khan. When he asked for them, they laughed at him. Now, after his victories in the west, he comes back with a great army and takes city after city. :: attested=The refusal and the campaign of 1226.
@@ -20,13 +21,13 @@ phase 120 The last battle of Genghis Khan :: The two armies meet on the frozen p
 phase 90 Nothing left to send :: The Western Xia army is destroyed. It was the last one. Lingwu falls, and the road to the capital lies open. :: attested=The destruction of the relief army.
 phase 60 August 1227: a secret death :: Genghis Khan does not live to see the end. He dies in August 1227 while his men besiege the capital. They keep his death secret. A few days later the city surrenders and is wiped out. :: attested=His death in August 1227 and the end of the Western Xia. ; disputed=The cause: a fall from his horse, a sickness or a wound.
 unit m_g a horse 22000 mongol 1237,-4412,0,1200,260 Genghis Khan :: He was more than 60 years old and had been hurt in a fall.
-1065,-3575 | 667,-2321 | -127,187,0 | !-450,1561,0 *0.9521 | !-265,3167,0 *0.9441 | 522,190,180
+1065,-3575 | 667,-2321 | -127,187,0 | !-315,2394,355 @0-0.75 *0.9521 | !68,3858,13 *0.9441 | 400,1500,180
 unit m_l a horse 14000 mongol-lancer -249,-4519,10,1000,220 Left wing :: Lancers in armour of leather plates.
-154,-3674 | 459,-3050,60 | -1463,-532,0 | !-1899,1966,20 *0.9521 | !-1304,3581,30 *0.9361 | -1233,950
+154,-3674 | 459,-3050,60 | -1463,-532,0 | !-1772,2836,355 @0-0.75 *0.9521 | !-1193,4280,20 *0.9361 | -1233,950
 unit m_r a horse 14000 horse-archer 3216,-3958,350,1000,220 Right wing :: Archers who could shoot at full gallop.
-2841,-2929 | 2392,-2346,270 | 1688,-85,0 | !1163,1682,340 *0.9521 | !1452,3326,320 *0.9361 | 1492,776
+2841,-2929 | 2392,-2346,270 | 1688,-85,0 | !1086,2710,348 @0-0.75 *0.9521 | !2072,4542,26 *0.9361 | 1492,776
 unit m_f a foot 6000 jin-foot 1991,-4170,0,600,160 Engineers and foot :: They stay with their machines at the walls.
-1834,-3575 | !1770,-3318 *0.968 | . | . | !1706,-3062 *0.9201 | .
+1834,-3575 | !1770,-3318 *0.968 | . | . | !1690,-2960,0 @0-0.3 *0.9201 | .
 unit m_t a gun 30 traction-trebuchet 1708,-4367,0,500,50 Stone throwers :: The number is a guess.
 1614,-3702 | !. | !. | !. | !. | .
 unit x_c b foot 28000 jin-foot 547,5001,160,1600,300 Relief army, centre :: Foot soldiers from every town that was left.
@@ -38,6 +39,6 @@ unit x_l b horse 9000 cataphract 1786,4846,170,900,180 Iron Hawks :: The famous 
 unit x_r b horse 9000 horse-archer -1342,4500,150,900,180 Tangut riders :: Light horsemen on the southern side.
 - | -1319,3949,150 | -1691,3021,160 | !-1751,2859 *0.6409 | !~-1155,4474,0 *0.3537 | ~-588,4867 *0.2998
 unit x_g b foot 6000 chinese-crossbow 1436,-2321,0,700,300 Garrison of Lingwu :: Shut in since November.
-. | !*0.9282 | !*0.8923 | !*0.8653 | !*0.2818 | *0.1921
+. | !*0.9282 | !*0.8923 | !*0.8653 | !1650,-2850,165 @0-0.4 *0.2818 | *0.1921
 doubt disputed How many fought :: Persian and Mongol writers speak of more than 300,000 Tangut soldiers and as many dead. That is far too many for so small a country. The numbers here are guesses.
 doubt disputed The date :: Books give November or December 1226, some 4 December.

@@ -498,7 +498,7 @@ let strikes = null, losses = null; // strike.js
 // how a man falls: see "ways of falling" in figures.js. It follows from what hit him, and from whether he was running
 const gaps = new Uint16Array(4096), TAKES = [1.3, 0.9, 1, 1.7, 1.1, 1, 2.6, 0.9, 1.4], RIDERS = [1.1, 1.1, 1.3, 1.4], WAYS = { blow: [0, 0, 1, 2, 2, 3, 4, 6], arrow: [0, 1, 1, 2, 3, 3, 4, 6], blast: [5, 5, 5, 1, 2, 4], none: [8] };
 function wayToFall(u, i, speed) {
-  const q = u.seat[i * 6 + 5], cause = u.cause[i]; if (u.how.horse) { const w = Math.min(7, q * 8 | 0); return Figures.mounted(u.d.look[u.look[i]][0]) ? [0, 1, 0, 1, 2, 2, 3, 3][w] : w & 1; }
+  const q = u.seat[i * 6 + 5], cause = u.cause[i]; if (u.how.horse) { const w = Math.min(7, q * 8 | 0); return Figures.mounted(u.d.look[u.look[i]][0]) ? [0, 1, 0, 1, 2, 2, 0, 1][w] : w & 1; }
   if (speed > 0.75 && cause !== 'none') return q < 0.7 ? 7 : 4; const list = /shell|bomb|stone/.test(cause) ? WAYS.blast : WAYS[/bullet|shot|sling|javelin/.test(cause) ? 'arrow' : cause] || (cause === 'burn' ? WAYS.arrow : WAYS.blow); return list[Math.min(list.length - 1, q * list.length | 0)];
 }
 function poseUnits(s, dt) {
@@ -1033,9 +1033,17 @@ function glideFlat(dt) {
   if (still) { if (!guided) flatGoal = null; return; }
   const m = Math.abs(flatGoal.k - v.k) > 1e-6 ? (1 / v.k - 1 / k) / (1 / v.k - 1 / flatGoal.k) : q; flatView = { k, r: lerp(v.r, flatGoal.r, m), f: lerp(v.f, flatGoal.f, m) }; dirty = true; // keeps the spot under the pointer in place
 }
+// The ground for the plan: the scene without armies, sky and smoke, seen from straight above, copied into the canvas g. The next 3D picture draws over it.
+let above = null;
+function photo(g, view, W, H, D) {
+  above ||= new THREE.OrthographicCamera(-1, 1, 1, -1, 10, 16000); const w = W / view.k / 2, h = H / view.k / 2, [x, z] = plan.world(view.r, view.f), a = B.frame.bearing * RAD, F = scene.fog, { near, far } = F, hid = [];
+  Object.assign(above, { left: -w, right: w, top: h, bottom: -h }); above.position.set(x, 9000, z); above.up.set(Math.sin(a), 0, -Math.cos(a)); above.lookAt(x, 0, z); above.updateProjectionMatrix(); F.near = 1e7; F.far = 2e7;
+  for (const m of scene.children) if (!m.userData.ground && !m.isLight && m.visible) { m.visible = false; hid.push(m); }
+  renderer.shadowMap.needsUpdate = true; renderer.render(scene, above); for (const m of hid) m.visible = true; F.near = near; F.far = far; renderer.shadowMap.needsUpdate = true; g.drawImage(renderer.domElement, 0, 0, W * D, H * D); photo.taken = true;
+}
 const airNow = () => ({ ...sky3, night, fog: mist });
 function drawFlat() { document.body.classList.toggle('dark', night > 0.5); const { low, x1: W } = cover(), y = $('stage').clientHeight - low - 40, t = $('tools'), under = t.offsetWidth && t.offsetLeft > W / 2 && t.offsetTop + t.offsetHeight > y - 25; // in a low window the compass moves out from under the buttons
-  shapes = plan.draw($('plan'), { ...flatView, phase: phaseNow, north: [under ? t.offsetLeft - 30 : W - 40, y] }, clockAt(sec), { air: airNow(), now: calm ? 0 : sec, sec }); }
+  shapes = plan.draw($('plan'), { ...flatView, phase: phaseNow, north: [under ? t.offsetLeft - 30 : W - 40, y] }, clockAt(sec), { air: airNow(), now: calm ? 0 : sec, sec, stamp: Math.floor(sec) }); }
 function dragFlat() {                   // drag moves the plan, two fingers zoom it, a click opens the unit
   const on = new Map(), c = $('plan'); let from = null;
   const press = e => { if (!flat || e.button) return; on.set(e.pointerId, [e.clientX, e.clientY]); from = [e.clientX, e.clientY]; };
@@ -1066,7 +1074,7 @@ function drawOver() {                   // the overview: every unit, and the pie
   const c = $('overmap'); if (flat || !c.offsetWidth) return;
   const p = B.phases[phaseNow], v = plan.fit(c.clientWidth, c.clientHeight, mins(B.phases[0].start), mins(B.phases[B.phases.length - 1].end), 6), t = controls.target, o = camera.position, reach = o.distanceTo(t) * 2.2; camera.updateMatrixWorld();
   const H = $('stage').clientHeight, y0 = -1 + 2 * cover().low / H, eye = [[-1, y0], [1, y0], [1, 0.75], [-1, 0.75]].map(([x, y]) => { ray.setFromCamera({ x, y }, camera); const d = ray.ray.direction, far = d.y < 0 ? Math.min(reach, (t.y - o.y) / d.y) : reach; return [o.x + d.x * far, o.z + d.z * far]; });
-  overView = v; plan.draw(c, { ...v, phase: phaseNow }, clockAt(sec), { small: true, eye, air: airNow(), sec });
+  overView = v; photo.taken = false; plan.draw(c, { ...v, phase: phaseNow }, clockAt(sec), { small: true, eye, air: airNow(), sec, stamp: Math.floor(sec / 12) }); if (photo.taken) renderer.render(scene, camera); // the small ground was drawn on the same canvas
 }
 let overView = null;
 function useOver() {
@@ -1078,15 +1086,14 @@ function useOver() {
 // ---------- dust kicked up by moving feet and hooves, drifting on the wind ----------
 const puffs = []; let puffNext = 0;
 function buildDust() {
-  const N = 420, geo = new THREE.BufferGeometry();
+  const N = PHONE ? 420 : 900, geo = new THREE.BufferGeometry();
   geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 3)); geo.setAttribute('puff', new THREE.BufferAttribute(new Float32Array(N * 3), 3));
   for (let i = 0; i < N; i++) puffs.push({ age: 9, life: 1, x: 0, y: 0, z: 0, size: 0 });
   dust = new THREE.Points(geo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { tint: { value: new THREE.Color('#e6cf9f') }, px: { value: 600 } },
     vertexShader: 'attribute vec3 puff; varying float a, w; uniform float px; void main(){ a = puff.y; w = puff.z; vec4 v = modelViewMatrix * vec4(position, 1.); gl_PointSize = min(puff.x * px / -v.z, 160.); gl_Position = projectionMatrix * v; }',
-    fragmentShader: 'uniform vec3 tint; varying float a, w; void main(){ float d = length(gl_PointCoord - .5) * 2.; float k = a * smoothstep(1., .0, d); if (k < .004) discard; gl_FragColor = vec4(w > 3.5 ? vec3(.8, .86, .3) : w > 2.5 ? vec3(1., .72, .3) : w > 1.5 ? vec3(.2, .185, .175) : mix(tint, vec3(.93, .93, .91), w), k); }' }));
+    fragmentShader: 'uniform vec3 tint; varying float a, w; void main(){ float d = length(gl_PointCoord - .5) * 2.; float k = a * smoothstep(1., .0, d); if (k < .004) discard; gl_FragColor = vec4(w > 3.5 ? vec3(.8, .86, .3) : w > 2.5 ? mix(vec3(1., .97, .78), vec3(1., .55, .16), smoothstep(.15, .7, d)) : w > 1.5 ? vec3(.2, .185, .175) : mix(tint, vec3(.93, .93, .91), w), k); }' }));
   dust.frustumCulled = false; dust.visible = false; scene.add(dust);
 }
-let PACE = [1, 1, 0.3];                 // seconds of the film between two shots of the same gun, musket and rifle. Old guns were slow to load
 function puff(x, y, z, more) { const p = puffs[puffNext = (puffNext + 1) % puffs.length]; Object.assign(p, { age: 0, smoke: 0, life: 1.5, size: 40, rise: 5, vx: 0, vz: 0, x, y, z }, more); }
 // single events that the sources name: "effects" in the battle file (see README.md)
 const rockets = [];
@@ -1154,13 +1161,6 @@ function blowDust(dt) {
   }
   for (const { b } of rubble) { const k = fallen(b, clockAt(sec)); if (k > 0 && k < 1) for (let q = 0; q < 2; q++) { const p = puffs[puffNext = (puffNext + 1) % puffs.length], a = (Math.random() * 2 - 1) * b.half; Object.assign(p, { age: 0, rise: 5, smoke: 0.4, life: 1.5 + Math.random() * 1.5, x: b.at.x + b.dir[0] * a, y: b.at.y + 6 + Math.random() * 10, z: b.at.z + b.dir[1] * a, size: 40 + Math.random() * 30 }); } } // dust of a falling wall
   stepEffects(dt, clockAt(sec)); dropBombs(dt); for (const p of B.places) if (p.fires?.length) for (let k = 0; k < 2; k++) if (Math.random() < dt * 14) { const [x, y, z] = p.fires[(Math.random() * p.fires.length) | 0]; puff(x, y + 14, z, { smoke: 2, life: 3 + Math.random() * 3, size: 60 + Math.random() * 50, rise: 26 }); } // burning houses
-  // powder smoke, from the muzzles of whoever is firing
-  for (let k = 0, made = 0; k < 60 && made < 5; k++) {
-    const u = units[(Math.random() * units.length) | 0], i = (Math.random() * u.n) | 0, big = u.smoke[u.look[i]]; if (!big || u.gone || u.down[i] || u.move[i * 4 + 2] < 0.5 || u.bombs) continue;
-    const clock = Figures.clock.value; if ((u.loaded ||= new Float32Array(u.n))[i] > clock) continue; u.loaded[i] = clock + PACE[big > 2 ? 0 : big >= 1 ? 1 : 2] * (0.8 + 0.5 * Math.random()); // nobody fires again before he has loaded
-    const p = puffs[puffNext = (puffNext + 1) % puffs.length], a = u.yaw[i] * RAD, h = u.size[i], reach = h * (big > 2 ? 1.6 : 0.9); made++;
-    Object.assign(p, { age: 0, rise: 5, smoke: 1, life: 1.6 + Math.random() * 1.6, x: u.pos[i * 3] + Math.sin(a) * reach, y: u.pos[i * 3 + 1] + u.up + h * 0.75, z: u.pos[i * 3 + 2] - Math.cos(a) * reach, size: h * (1.1 + big * 0.55) });
-  }
   const P = dust.geometry.attributes.position, Q = dust.geometry.attributes.puff;
   puffs.forEach((p, i) => { p.age += dt; const k = p.age / p.life; p.x += ((B.wind || [0, 0])[0] + (p.vx || 0)) * dt; p.z -= ((B.wind || [0, 0])[1] - (p.vz || 0)) * dt; p.y += (p.rise || 5) * dt; P.setXYZ(i, p.x, p.y, p.z); Q.setXYZ(i, p.size * (0.6 + 1.5 * k), k < 1 ? (p.smoke > 3.5 ? 0.75 : p.smoke > 2.5 ? 0.95 : p.smoke ? 0.62 : 0.34) * Math.sin(Math.PI * Math.min(1, k * 0.85 + 0.12)) : 0, p.smoke || 0); });
   P.needsUpdate = Q.needsUpdate = true;
@@ -1232,8 +1232,8 @@ async function start() {
       }` }));
   sky.renderOrder = -1; sky.frustumCulled = false; scene.add(sky);
   GROUND.haze.value = new THREE.Color(); weather = window.makeWeather({ B, mins }); falling = window.makeFalling(scene, B.wind || [6, 4]);
-  { const y = +(String(B.title).match(/(\d+)(?!.*\d)/) || [])[1] || 1800; PACE = [y < 1650 ? 12 : y < 1860 ? 6 : 1.5, y < 1700 ? 6 : 3.5, 0.3]; B.pace = [y < 1650 ? 2.6 : y < 1860 ? 1.6 : 1, y < 1700 ? 1.6 : 1]; }
-  buildLand(); buildPlaces(); march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); losses = window.makeLosses({ B, T, units, mins, stateAt, march, hash }); window.oddLosses = losses.odd; plan = window.makePlan({ B, T, units, mins, stateAt, march, losses }); buildTags(); buildDust(); buildEffects();
+  { const y = +(String(B.title).match(/(\d+)(?!.*\d)/) || [])[1] || 1800; B.year = y; B.pace = [y < 1650 ? 2.6 : y < 1860 ? 1.6 : 1, y < 1700 ? 1.6 : 1]; Figures.pace.value = y < 1650 ? 0.13 : y < 1860 ? 0.2 : 0.36; } // old guns were slow to load
+  buildLand(); buildPlaces(); for (const m of scene.children) m.userData.ground = m !== sky && m !== tufts; march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); losses = window.makeLosses({ B, T, units, mins, stateAt, march, hash }); window.oddLosses = losses.odd; plan = window.makePlan({ B, T, units, mins, stateAt, march, losses, photo }); buildTags(); buildDust(); buildEffects();
 
   renderer.domElement.addEventListener('webglcontextrestored', () => { dirty = true; }); // phones drop the picture of a page left in the background
   controls = new THREE.OrbitControls(camera, renderer.domElement);
@@ -1247,7 +1247,7 @@ async function start() {
   });
 
   for (const p of B.phases) { starts.push(total === 1 && !starts.length ? 0 : starts[starts.length - 1] + B.phases[starts.length - 1].play); }
-  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, state: { puff } });
+  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, year: B.year, state: { puff } });
   sound = window.makeSound?.(B, { starts, total, bar: $('menu'), speed: () => speed }) || null;
   $('marks').replaceChildren(...B.phases.map((p, i) => { const b = el('button', '', p.title); b.style.flex = `${p.play} 1 0`; b.title = p.title; b.setAttribute('aria-label', p.title); b.onclick = () => { setTime(starts[i]); setPlaying(playing); }; return b; }));
   $('doubts').replaceChildren(...B.doubts.map(sureLine), ...airNotes(-1e9, 1e9));

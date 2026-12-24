@@ -20,14 +20,15 @@ phase 90 A deserter with a secret :: Xu You, an adviser of Yuan Shao, changes si
 phase 90 Fire at Wuchao :: The raiders set the grain on fire and beat Chunyu Qiong, its guard. Yuan Shao sends only a small force to help him. He sends his main force against Cao Cao's camp instead. :: attested=The burning of Wuchao and the attack on the camp at Guandu.
 phase 90 The camp holds :: Cao Hong holds the camp. When the attackers hear that the grain is gone, their generals Zhang He and Gao Lan give up and join Cao Cao. :: attested=The surrender of Zhang He and Gao Lan.
 phase 120 Eight hundred riders :: Yuan Shao's army falls apart. He escapes over the river with about 800 horsemen. Cao Cao goes on to unite the north of China. :: attested=The flight with 800 riders. ; disputed=The 70,000 to 80,000 dead. Many of them were prisoners killed afterwards.
+dead 7999 75002
 unit c_m a foot 22000 chinese-ancient 0,-420,0,1500,120 Cao Hong's camp guard :: They held the walls while Cao Cao was away.
 !0,-380 *0.9796 | !. *0.8638 | . | !. *0.7821 | !0,-250 *0.7277 | 0,900,0
 unit c_b a light 8000 chinese-crossbow 0,-560,0,1300,60 Crossbowmen :: Behind the camp walls.
-. | !. *0.9319 | . | !. *0.8638 | . | 200,700
+. | !. *0.9319 | . | !. | . | 200,700
 unit c_r a horse 5000 han-rider -400,-1000,0,400,150 Cao Cao's raiders :: Picked men, foot and horse, with enemy flags. Each carried a bundle of firewood.
 . | . | 2100,900,50 @0-1 | !3000,2150,20 *0.9319 | 1700,1400,280 *0.9183 | !500,2100,0
 unit c_x a foot 5000 han-foot 1150,-650,0,500,100 Flank guard :: Under Cao Cao's trusted officers.
-. | !. *0.9319 | . | !. *0.8979 | !950,-100 | 900,1200
+. | . | . | !. *0.8979 | !950,-100 | 900,1200
 unit y_1 b foot 32000 chinese-ancient:0.83,chinese-crossbow:0.17 -950,2100,180,1100,200 Yuan Shao's right :: Men from the northern plain.
 -850,450 | !-850,-60 *0.9599 | -850,250 | . | . | ~-1200,2300,350 *0.4481
 unit y_2 b foot 30000 zhao-foot:0.83,chinese-crossbow:0.17 850,2100,180,1100,200 Yuan Shao's left :: Behind them stood the mounds for the archers.

@@ -21,6 +21,7 @@ phase 60 The right wing breaks :: The bishops on the right chase them too far. A
 phase 90 Hunyadi holds :: On the left the Hungarians beat back every attack. Their general, John Hunyadi, rides to where help is needed. He tells the king to wait. :: attested=The Ottoman attacks on the left that were beaten back. ; approximate=Hunyadi's advice.
 phase 60 The king's charge :: The king does not wait. With about 500 Polish knights he rides straight at the sultan. He almost reaches the tent. Then his horse goes down among the Janissaries. :: attested=The charge of about 500 knights and the king's fall.
 phase 60 An army without a king :: Without him the army falls apart. Hunyadi escapes in the dark. Nine years later Constantinople falls. :: attested=The collapse of the army. ; disputed=The king's body was never found, and some believed that he lived.
+play 6 54
 unit o_j a foot 9000 janissary-bow 0,-900,0,700,150 Janissaries, Murad II :: Behind a ditch and two fences.
 . | . | . | . | !0,-880 *0.9061 | 0,-700 *0.9061
 unit o_l a foot 8000 azap 0,-1200,0,1200,140 Foot soldiers from the Balkans :: Called up from the villages.
@@ -28,7 +29,7 @@ unit o_l a foot 8000 azap 0,-1200,0,1200,140 Foot soldiers from the Balkans :: C
 unit o_r a horse 14000 sipahi 1050,-650,0,1100,200 Right wing, European provinces :: On the side of the lake.
 . | 1050,-450 | !900,-100 *0.9624 | !850,60 *0.8122 | !800,40 *0.7558 | !500,900,340 *0.737
 unit o_a a horse 14000 sipahi -1100,-650,0,1100,200 Left wing, Anatolia :: Led by Karaca Pasha, who was killed.
-. | . | !-1000,350,30 *0.9061 | -900,300,40 *0.8685 | !-850,300,60 *0.8122 | !-300,1000,20 *0.7934
+. | . | !-960,940,30 *0.9061 | !-900,300,40 @0-0.5 *0.8685 | !-560,320,80 @0-0.6 *0.8122 | !0,1580,0 @0-0.7 *0.7934
 unit o_k a horse 5000 horse-archer -2000,-350,20,800,140 Light riders on the plateau :: Hidden in the woods.
 . | !-1500,220,30 *0.9343 | ~-1700,-200 *0.8873 | !-1500,900,60 | !-1100,1500,80 *0.8591 | -700,2400,80
 unit c_r b horse 6500 man-at-arms-1350-rider,light-spear-rider -1100,450,180,1200,130 Right wing :: Bishops with their own soldiers, and Cardinal Cesarini.
@@ -36,10 +37,10 @@ unit c_r b horse 6500 man-at-arms-1350-rider,light-spear-rider -1100,450,180,120
 unit c_k b horse 2500 plate-rider 0,750,180,500,120 Hungarian royal troops :: The king's paid soldiers.
 . | . | 0,650 | !200,450 *0.8588 | !100,100 *0.5292 | ~300,2600,30 *0.2939
 unit c_p b horse 500 plate-rider,man-at-arms-1350-rider 0,950,180,200,80 King Władysław and his Polish guard :: King of Poland and of Hungary.
-. | . | . | . | !0,-760 @0.1-0.8 *0.0585 | *0.02
+. | . | . | . | !0,-862 @0.1-0.7 *0.0585 | *0.02
 unit c_l b horse 5000 light-spear-rider,plate-rider 1000,500,180,1000,130 Left wing, Szilágyi :: Hungarians and Transylvanians.
 . | . | !900,250 *0.9412 | !850,330 *0.7882 | !800,320 *0.5999 | ~900,1900,20 *0.3174
 unit c_w b horse 4000 horse-archer 100,1300,180,700,120 Wallachians :: In reserve. Some rode off to plunder.
-. | . | -300,1200 | !-500,800,210 *0.8823 | !-200,300 *0.7646 | ~300,3000,30 *0.6234
+. | . | -300,1200 | !-880,325,220 @0-0.7 *0.8823 | !-200,300 *0.7646 | ~300,3000,30 *0.6234
 unit c_h b foot 600 hussite 0,1600,180,500,100 Wagon fort :: Czechs and Ruthenians with hand guns.
 . | . | . | . | . | !*0.02

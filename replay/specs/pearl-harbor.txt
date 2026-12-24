@@ -34,9 +34,9 @@ unit j_t a plane 40 kate -600,-5200,5,500,300 Torpedo bombers :: Their torpedoes
 unit j_l a plane 49 kate -300,-5500,0,600,300 High-level bombers :: Led by Mitsuo Fuchida.
 -300,-3000 | -400,-1700 | !-450,500 | ~-1800,-4000,-160 | - | -
 unit j_d a plane 51 val 900,-5300,0,600,300 Dive bombers :: They went for the airfields.
-800,-2800 | !100,-450 @0-0.6 | !-500,1000 | ~1500,-4000,170 *0.95 | - | -
+800,-2800 | !100,-450 @0-0.6 | !-450,1350 | ~1500,-4000,170 *0.95 | - | -
 unit j_z a plane 43 zero 200,-4700,0,700,200 Zero fighters :: 
-200,-2300 | !500,500 @0-0.6 | !-600,900,-60 | ~1800,-4300,170 *0.8 | - | -
+200,-2300 | !-300,1300 @0-0.6 | !-500,1250,-60 | ~1800,-4300,170 *0.8 | - | -
 unit j_2 a plane 170 val:0.48,kate:0.31,zero:0.21 800,-5400,0,1100,600 Second wave :: Led by Shigekazu Shimazaki.
 - | - | 800,-3500 | !-200,100 *0.9 @0-0.6 | ~!-700,-1500,-150 *0.88 | ~-900,-5300,-170
 unit u_b b ship 6 battleship -240,-150,43,110,620 Battleship Row :: Arizona, Oklahoma, West Virginia, California, Maryland and Tennessee. The Pennsylvania was in dry dock.

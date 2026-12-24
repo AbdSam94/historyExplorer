@@ -16,16 +16,17 @@ phase 90 One wing breaks :: The wedge smashes into the wing of Yakub, the sultan
 phase 60 The sultan is killed :: A Serbian knight gets close to Murad and stabs him. Later songs call the knight Miloš Obilić. :: attested=Murad's death on the day of the battle. ; disputed=Who did it, how, and at what moment.
 phase 90 Bayezid strikes back :: Bayezid, called the Thunderbolt, leads a counterattack. The Serbian foot soldiers break. Vuk Branković leaves the field with his men. :: attested=The Ottoman counterattack. ; disputed=Later songs call Branković a traitor. Historians doubt it.
 phase 60 No winner :: Prince Lazar is captured and killed. Bayezid has his brother Yakub strangled and becomes sultan. Both armies are ruined, but the Ottomans have another one. :: attested=The deaths of Lazar and Yakub. ; disputed=Whether the battle was a draw.
+dead 9500 10500
 unit s_l a horse 3500 plate-rider,man-at-arms-1350-rider 0,-1000,0,700,120 Prince Lazar's knights :: Heavy horsemen, the pride of Serbia.
 0,-600 | !0,350 *0.9446 | !-250,700,350 *0.7783 | !-150,850,0 *0.6231 | !~0,200,0 *0.3571 | ~0,-1500,180 *0.224
 unit s_f a foot 4500 levy,foot-1400 0,-1300,0,1000,120 Foot soldiers :: Farmers and townsmen behind the riders.
-0,-950 | 0,-450 | !0,150 *0.9113 | !0,350 *0.7783 | !~0,-300,180 *0.4457 | ~0,-2000,180 *0.3349
+0,-950 | 0,-450 | !-60,520 *0.9113 | !0,350 *0.7783 | !~0,-300,180 *0.4457 | ~0,-2000,180 *0.3349
 unit s_v a horse 3500 plate-rider 1150,-1000,0,700,120 Right wing, Vuk Branković :: Lazar's son-in-law.
-1150,-600 | !1100,420 *0.9446 | !1050,1050 *0.8005 | !1000,1250 *0.7118 | ~1100,-500,180 *0.6674 | ~1100,-2300,180
+1150,-600 | !1100,420 *0.9446 | !1080,1600 *0.8005 | !1000,1250 *0.7118 | ~1100,-500,180 *0.6674 | ~1100,-2300,180
 unit s_b a foot 4000 foot-1400,plate-man -1200,-1000,0,900,130 Left wing, Bosnians :: Sent by King Tvrtko, under Vlatko Vuković.
 -1200,-600 | -1200,-50 | !-1200,330 *0.867 | !-1200,300 *0.7229 | !~-1200,-300,180 *0.5344 | ~-1200,-2000,180 *0.4679
 unit s_a a horse 1500 horse-archer 1750,-900,0,400,110 Light riders :: With bows, on the ends of the line.
-1750,-500 | !1700,300 *0.9446 | !1550,900 *0.8337 | 1500,1000 *0.7783 | ~1500,-600,180 *0.6674 | ~1500,-2300,180
+1750,-500 | !1700,300 *0.9446 | !1550,900 *0.8337 | !1500,1100 *0.7783 | ~1500,-600,180 *0.6674 | ~1500,-2300,180
 unit o_j b foot 2000 janissary-bow 0,950,180,700,90 Janissaries :: Still a small, new corps.
 . | !*0.9241 | !0,1100 *0.7833 | !0,1250 *0.6533 | !0,800 *0.5666 | 0,200
 unit o_a b foot 1000 azap 0,780,180,2600,60 Archers :: In front of the whole line.
@@ -37,4 +38,4 @@ unit o_y b horse 8000 sipahi,horse-archer 1250,1000,180,1100,180 Left wing, Yaku
 unit o_b b horse 9000 sipahi -1250,1000,180,1100,180 Right wing, Bayezid :: Horsemen from the European provinces.
 . | -1250,800 | !-1230,560 *0.8916 | !-1230,540 *0.805 | !-1000,-50,200 *0.6966 | -900,-700
 unit o_k b horse 5000 horse-archer 1700,1700,180,700,130 Light cavalry :: Raiders without armour.
-. | . | !1500,1500,200 *0.87 | !1450,1500 *0.7616 | !1400,700,190 *0.6749 | 1300,-300
+. | . | !1500,1500,200 *0.87 | !1450,1500 *0.7616 | 1400,700,190 | 1300,-300

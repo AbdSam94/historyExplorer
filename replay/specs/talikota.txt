@@ -34,11 +34,11 @@ unit s_l a horse 13000 deccan-rider -2800,-3200,0,900,260 Ibrahim Qutb Shah, lef
 unit s_m a foot 9000 deccan-foot -2800,-3500,0,1000,180 Foot soldiers of Golconda :: Behind their riders.
 100,-3600 @0-1 | -1900,-1500 @0-1 | . | !-1900,-1650 *0.9461 | . | -1700,-200
 unit s_c a horse 1000 saracen-rider -1000,-3500,0,350,100 The riders who took Rama Raya :: A small troop from the centre.
-1000,-3500 @0-1 | 500,-1600 @0-1 | . | . | 450,-1000 | !250,900 @0-0.5 *0.7844
+1000,-3500 @0-1 | 500,-1600 @0-1 | . | . | 450,-1000 | !150,1100 @0-0.8 *0.7844
 unit v_r b foot 38000 vijaya-foot 0,-1500,180,1900,320 Centre :: The mass of the army under Rama Raya.
-1000,-1500 | 0,700 @0-1 | 0,300 | !0,-420 *0.8492 | !0,-430 *0.6783 | ~0,2000 *0.4974
+1000,-1500 | 0,700 @0-1 | 0,300 | !0,-420 *0.8492 | !0,-850 *0.6783 | ~0,2000 *0.4974
 unit v_k b horse 4000 vijaya-rider 0,-1000,180,700,180 Rama Raya :: The real ruler of the empire, and already old.
-800,-1000 | 0,1500 @0-1 | . | 0,1100 | . | !~-200,1900 *0.3969
+800,-1000 | 0,1500 @0-1 | . | 0,1100 | . | !0,1180 *0.3969
 unit v_e b elephant 100 war-elephant 0,-1250,180,1200,120 War elephants :: The number is a guess.
 800,-1250 | 0,1000 @0-1 | . | !0,250 *0.6984 | . *0.5979 | ~100,2300
 unit v_g b gun 40 culverin@#e8dcc0@turban@#8f6242 0,-1700,180,1600,50 Cannons :: The number is a guess.

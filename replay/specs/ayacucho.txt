@@ -20,7 +20,7 @@ phase 60 At the pace of victors :: The rest of the royalists come down the slope
 phase 60 The viceroy falls :: Miller's cavalry charges in the middle. The viceroy is wounded and captured. By one o'clock the royalists are running back up the mountain. :: attested=The capture of the viceroy and the end at about one.
 phase 60 The end of an empire :: General Canterac signs the surrender. After three hundred years, Spanish rule on the mainland of South America is over, except for a few forts. :: attested=The surrender signed by Canterac.
 unit p_c a foot 2300 french-line 700,-900,0,700,110 Córdova's Colombians :: The right wing.
-. | . | . | !650,450 *0.93 | !600,1000 *0.9 | 500,1500
+. | . | . | !650,450 *0.93 | !444,1273,347 *0.9 | 500,1500
 unit p_l a foot 1580 militia,french-line -900,-900,-10,600,110 La Mar's Peruvians :: The left wing.
 . | . | !-900,-950 *0.87 | !. *0.84 | !-1000,-300 *0.83 | -900,400
 unit p_r a foot 1700 french-line -100,-1700,0,600,110 Lara's reserve :: 

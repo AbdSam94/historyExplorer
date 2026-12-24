@@ -22,18 +22,19 @@ phase 120 August: two fleets, one bay :: At last the huge fleet from southern Ch
 phase 90 15 August: the storm :: A typhoon hits the bay. Ships crash into each other and onto the rocks. Most of the fleet is destroyed in one night. The Japanese call it kamikaze, the wind of the gods. :: attested=The typhoon of 15 August and the loss of most of the fleet.
 phase 90 Left on the island :: The commanders get away in the ships that still float. Tens of thousands of soldiers stay behind on Takashima without food or boats. :: attested=The stranded army. The page read gives about 100,000 men.
 phase 120 22 August: the last attack :: The samurai land on the island. They kill most of the men and take 20,000 to 30,000 prisoners. The Mongols never come back. :: attested=The attacks of 20 and 22 August and the prisoners.
+view 4 200,0,1500,25,22
 unit j_b a ship 300 japan-boat 1033,2269,180,400,140 Small boats :: Each with ten to fifteen men.
 . | !495,1032,180 @0-0.6 *0.8994 | 1013,2215 | . *0.7126 | . | 668,338,180
 unit j_1 a foot 15000 samurai -26,3115,180,700,160 Men of Hizen :: Local clans, the Matsura and the Ryuzoji.
 . | . *0.9713 | . | . | . | !1259,127,180 @0-0.9 *0.8851
 unit j_2 a foot 14700 samurai -1283,2657,180,700,160 Men of Kyushu :: Among them Takezaki Suenaga, who had his deeds painted on a scroll.
-. | . *0.9713 | . | . | . | !822,-411,180 @0-0.9 *0.8851
+. | . *0.9713 | . | . | . | !714,-825,151 @0-0.8 *0.8851
 unit j_r a horse 10000 samurai-rider -837,3387,180,800,160 Mounted samurai :: Sent from all over the south.
 . | . | . | . | . | -655,2886
 unit m_e b ship 900 junk 1199,1052,20,700,360 Fleet from Korea :: Korean ships with Mongol, Korean and Chinese soldiers.
-1215,1010 | !*0.9414 | . | !*0.365 | ~2423,408,200 *0.3161 | -
+1215,1010 | !*0.9414 | . | *0.365 | ~2423,408,200 *0.3161 | -
 unit m_s b ship 3500 junk 3008,-657,20,1500,900 Fleet from southern China :: Many were river boats, weak in the open sea.
-- | . | -301,175,20,1300,420 @0-0.8 | !*0.2184 | ~1177,570,200,900,400 *0.1403 | -
+- | . | -301,175,20,1300,420 @0-0.8 | *0.2184 | ~1177,570,200,900,400 *0.1403 | -
 unit m_k b foot;dry 35600 mongol,korean 1256,-300,20,640,240 Soldiers of the eastern army :: They had already fought for two months.
 . | . *0.9609 | . | . *0.7558 | . *0.7069 | !*0.238
 unit m_c b foot;dry 100000 song-foot 791,-2173,20,1500,500 Soldiers of the southern army :: Former Song soldiers. Some brought seeds and tools, to settle here.

@@ -18,12 +18,13 @@ phase 150 The shield wall :: The English pour across. On the higher ground the N
 phase 60 Two leaders fall :: An arrow hits Hardrada in the throat. Tostig fights on and is killed too. The wall breaks open. :: attested=The deaths of Hardrada and Tostig. ; disputed=The arrow, told in the sagas.
 phase 60 Too late from the ships :: Eystein Orre runs 26 km from the ships with fresh men. His attack stops the English for a moment, then he falls as well. :: attested=The late counterattack from the ships.
 phase 60 Twenty-four ships :: About 300 ships came to England. Twenty-four are enough to take the survivors home. Three days later William of Normandy lands in the south. :: attested=The 24 ships and William's landing on 28 September.
+dead 5000 6500
 unit e_h a foot 3000 housecarl 251,-2246,0,420,120 King Harold and his housecarls :: The best soldiers in England, with long axes.
 -60,-1225 | !-222,-774 *0.9793 | . | !-77,416 @0-0.4 *0.71 | !-60,612 *0.6479 | !-80,787 *0.6065 | .
 unit e_1 a foot 5200 fyrd:0.93,norman-archer:0.07 -173,-2388,0,520,130 Men of the south and Midlands :: Local men who joined on the march.
--590,-1135 | !-666,-612 *0.9793 | . | !-659,461 @0-0.5 *0.7514 | !-578,689 *0.6893 | !-603,935 *0.6479 | .
+-590,-1135 | !-666,-612 *0.9793 | . | !-659,461 @0-0.5 *0.7514 | !-578,689 *0.6893 | !-603,935 | .
 unit e_2 a foot 4800 fyrd:0.93,norman-archer:0.07 728,-2166,0,520,130 Men of the north :: Some had lost to Hardrada at Fulford five days earlier.
-522,-1271 | !340,-729 *0.9793 | . | !505,371 @0.1-0.6 *0.7307 | !491,540 *0.6479 | !460,706 *0.5857 | .
+522,-1271 | !340,-729 *0.9793 | . | !400,480,-25 @0.1-0.6 *0.7307 | !491,540 *0.6479 | !460,706 *0.5857 | .
 unit n_w b foot 999 viking -244,-899,180,360,60 Men on the west bank :: Resting in the sun with the cattle.
 . | !~-293,-299 *0.4091 | -209,465,180,200,60 | !-76,523 *0.3636 | *0.3273 | !~9,1503 *0.2727 | *0.2
 unit n_x b foot 1 viking -240,-255,180,8,8 The man with the axe :: No source gives his name.

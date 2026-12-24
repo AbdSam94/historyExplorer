@@ -22,7 +22,7 @@ phase 60 A lost banner :: The knights press the Polish side from two directions.
 phase 60 The Grand Master attacks :: Ulrich von Jungingen leads his last 16 banners round the Polish line. One knight almost reaches the king. Then the Lithuanians come back and hit the knights from behind. :: attested=The 16 banners, the danger to the king and the Lithuanian return.
 phase 60 The end of an army :: The Grand Master is killed with most of the leaders of the Order. The rest run to the wagons and are caught there. The Order never gets its old power back. :: attested=The death of von Jungingen and more than 200 of the 270 brothers. ; disputed=The total of dead, 8,000 to 18,000.
 unit p_1 a horse 7000 plate-rider,man-at-arms-1350-rider -750,-750,0,1100,130 Polish knights, first line :: 50 banners, each from one town or family.
--700,-500 | -700,-250 | !-650,80 *0.947 | !-600,20 *0.8676 | !-600,60 *0.8279 | !-500,700 *0.808
+-700,-500 | -700,-250 | !-650,80 *0.947 | !-600,20 *0.8676 | !-600,60 *0.8279 | !-450,1560 *0.808
 unit p_2 a horse 5500 plate-rider,light-spear-rider -750,-1050,0,1100,130 Polish knights, second line :: They fought in turns, says the chronicler Długosz.
 -700,-850 | . | -700,-350 | !-700,-150 *0.9338 | !-300,-50 *0.8808 | !-200,600 *0.861
 unit p_r a horse 2500 plate-rider 0,-1350,0,500,120 The king's reserve :: Jagiełło watched from a hill.
@@ -30,7 +30,7 @@ unit p_r a horse 2500 plate-rider 0,-1350,0,500,120 The king's reserve :: Jagie�
 unit p_m a foot 3000 crossbow,foot-1400 100,-800,0,500,110 Mercenaries and foot :: From Bohemia and Moravia.
 100,-550 | 100,-350 | !80,60 *0.9537 | !60,-20 *0.9007 | !60,0 *0.8676 | !0,650 *0.8477
 unit l_1 a horse 7500 light-spear-rider,horse-archer 1000,-700,0,1100,150 Lithuanian horsemen :: Light riders from as far as Kyiv.
-1000,-450 | !1000,420 *0.9603 | !~1400,-900,180 @0.45-1 *0.8676 | ~1550,-1550,180 | !750,150,300 @0.15-1 *0.8477 | !500,900,320 *0.8345
+1000,-450 | !1000,420 *0.9603 | !~1400,-900,180 @0.45-1 *0.8676 | ~1550,-1550,180 | !750,150,300 @0.15-1 *0.8477 | !640,1800,290 *0.8345
 unit l_t a horse 1500 horse-archer 1650,-700,0,400,110 Tatars :: Led by a prince who had fled to Lithuania.
 1600,-450 | !1550,420 *0.9338 | ~2000,-1500,170 *0.8676 | . | 1200,300,300 | 900,1000,300
 unit l_s a horse 1500 man-at-arms-1350-rider 420,-700,0,350,110 Smolensk banners :: They stayed when the others left.

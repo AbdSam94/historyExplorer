@@ -41,7 +41,7 @@ unit c_k a foot 25000 austrian 1900,-3300,-15,900,200 Klenau's corps ::
 unit c_gy a foot 19000 austrian -3600,900,85,800,200 Gyulay's corps :: Sent to cut the western road. They did not manage it.
 !-2350,1050 *0.95 | . | . | . | -2600,700 | .
 unit c_bl a foot 54000 prussian,russian -1600,4200,170,1300,250 Blücher's army :: 
--1500,3600 | . | !-1200,2650 *0.84 | . | !-700,1800,165 *0.8 | !-750,1250 *0.77
+-1500,3600 | . | !-1200,2530 *0.84 | . | !-700,1800,165 *0.8 | !-750,1250 *0.77
 unit c_be a foot 58000 swede-1813,russian,prussian 3600,3200,230,1700,200 Bernadotte's army :: Swedes, Russians and Prussians. Their leader had once been one of Napoleon's marshals.
 - | - | - | 2600,2100 | !1000,1250,240 *0.93 | !-300,1000,250 *0.91
 unit c_ro a gun 6 rocket-stand-1813 3000,2800,230,250,60 British rocket company :: Captain Bogue's company of the Rocket Brigade fought beside the Swedes.

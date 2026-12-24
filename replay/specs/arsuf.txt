@@ -34,9 +34,9 @@ unit c_t a horse 250 templar,turk-bow-rider:.2 300,-1500,90,380,60 Knights Templ
 unit c_r a horse 350 knight -250,-1450,90,480,60 Richard's own knights :: Angevins, Poitevins, English and Normans, with the great banner on its wagon.
 350,-1550 | 650,-1550 | 850,-1500 | 850,-1250,10 | !750,-150,0 *0.97 | !700,1400,10 *0.94
 unit c_f a horse 350 knight,norman-knight:.3 -900,-1400,90,480,60 French and Flemings :: Hugh of Burgundy and James of Avesnes rode here.
--300,-1450 | 0,-1450 | !200,-1450 *0.98 | !150,-500,0 *0.95 | !0,350,0 *0.88 | !-200,1500,0 *0.83
+-300,-1450 | 0,-1450 | !200,-1450 *0.98 | !-100,-20,0 *0.95 | !0,350,0 *0.88 | !-200,1500,0 *0.83
 unit c_h a horse 250 hospitaller -1650,-1330,90,240,90 Knights Hospitaller :: The rearguard, under Garnier de Nablus.
--1050,-1350,90,360,60 | !-750,-1350 *0.98 | !-600,-1350 *0.93 | !-600,-350,-5 *0.88 | !-700,450,0 *0.84 | !-900,1400,0 *0.8
+-1050,-1350,90,360,60 | !-750,-1350 *0.98 | !-600,-1350 *0.93 | !-830,-225,-10 *0.88 | !-700,450,0 *0.84 | !-900,1400,0 *0.8
 unit c_1 a foot 2500 crusader-foot,crusader-crossbow 350,-1250,70,650,60 Foot of the vanguard :: Spearmen and crossbowmen on the land side.
 950,-1350 | !1200,-1350,40 *0.995 | !1350,-1300,30 *0.99 | . | 1350,-1100 | 1350,-1450,60
 unit c_2 a foot 3000 crusader-foot,crusader-crossbow -350,-1200,75,700,60 Foot of the middle ::
@@ -58,7 +58,7 @@ unit s_f b light 5000 sudanese-bow,saracen:.3 -600,1100,180,1900,130 Sudanese an
 unit s_l b horse 6000 turk-bow-rider 700,1500,180,1500,150 Left wing :: Turkish riders with bows.
 600,1000 | !750,-450,180,1300,130 *0.985 | !650,-300 *0.975 | !750,150 *0.96 | ~900,2100 *0.9 | ~1400,4900 *0.85
 unit s_c b horse 6000 turk-bow-rider,saracen-rider:.4 -700,1700,180,1500,150 Centre :: Saladin directed the battle from here, with his drummers.
--600,1200 | !-500,-250,180,1300,130 *0.985 | !-450,-250 *0.97 | !-350,250 *0.9 | ~-300,2300 *0.8 | ~100,4900 *0.76
+-600,1200 | !-500,-250,180,1300,130 *0.985 | !-450,-250 *0.97 | !-350,250 | ~-300,2300 *0.8 | ~100,4900 *0.76
 unit s_r b horse 7300 turk-bow-rider,saracen-rider:.5 -2300,1500,180,1500,150 Right wing :: It pressed the Hospitallers hardest.
 -2100,900 | !-1750,-400,165,1200,140 *0.98 | !-1250,-750,150,1100,140 *0.95 | !-1100,-250,170 *0.7 | ~-1500,1900 *0.55 | ~-1700,4700 *0.52
 unit s_g b horse 700 mamluk -300,2400,180,350,60 Guard of the sultan :: Taqi al-Din, Saladin's nephew, led it back into the fight.

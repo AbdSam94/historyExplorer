@@ -21,20 +21,20 @@ phase 120 A long summer :: Emperor Xiangzong keeps his men on the walls. He asks
 phase 120 Autumn: a dike against the walls :: If the walls cannot be climbed, perhaps water can break them. The Mongols build a dike and turn the river water of the canals against the city. Slowly the walls begin to soften. :: attested=The dike and the flooding. ; guess=Where the dike stood.
 phase 90 January 1210: the water turns round :: The walls are close to falling when the dike breaks. The water pours into the Mongol camp, and the besiegers run for higher ground. :: attested=The broken dike and the flooded camp.
 phase 90 Peace and a princess :: Both sides have had enough. Xiangzong becomes a vassal. He gives Genghis Khan his daughter Chaka, with camels, falcons and cloth. The road into China is open. :: attested=The submission, the marriage and the tribute.
-unit m_c a horse 25000 mongol 148,-3428,0,1500,260 Genghis Khan :: Three years earlier he had united all the Mongols.
-148,-1917,0 | 148,-1685 | . | . | ~593,-2847,180 *0.9695 | 222,-1685,0
+unit m_c a horse 25000 mongol 148,-2900,0,1500,260 Genghis Khan :: Three years earlier he had united all the Mongols.
+!148,-1645,0 @0-0.35 | !148,-760 | !148,-745 | 148,-1685 | ~593,-2847,180 *0.9695 | 222,-1685,0
 unit m_l a horse 25000 mongol-lancer -2076,-3138,20,1300,240 Left wing :: Lancers and archers, each man with several horses.
 !-1260,-1046,40 *0.9949 | -1260,755,90,1500,220 | . | -1631,1046,90 | ~-2298,1395 *0.9797 | -1483,755,90
 unit m_r a horse 20000 horse-archer 2076,-3138,340,1300,240 Right wing :: They burn the villages and feed their horses on the fields.
-1779,-1395,330 | 1557,581,270,1500,220 | !. *0.9949 | . | ~2372,1046 *0.9898 | 1631,581,270
+1779,-1395,330 | 1557,581,270,1500,220 | !1080,581 *0.9949 | 1557,581,270 | ~2372,1046 *0.9898 | 1631,581,270
 unit m_d a foot 5000 citizen -2002,-2150,0,700,140 Men with spades :: Prisoners and herders. The number is a guess.
 - | - | - | -1557,-581,90,900,80 @0-0.5 | ~-2446,-232 *0.6949 | .
-unit x_h b horse 8000 cataphract -74,-1627,0,900,160 Weiming Linggong's riders :: Armoured horsemen, all that is left of the mountain garrison.
-!~74,-116,0,600,160 *0.4921 | 74,465,180,600,140 | . | . | . | .
+unit x_h b horse 8000 cataphract -74,-1627,180,900,160 Weiming Linggong's riders :: Armoured horsemen, all that is left of the mountain garrison.
+!. @0-0.42 *0.5 > ~74,-116,0,600,160 @0.44-1 *0.4921 | 74,465,180,600,140 | . | . | . | .
 unit x_w b foot 9000 chinese-crossbow 89,-261,180,1000,60 Western wall :: Crossbowmen behind the battlements.
 . | !*0.9391 | !*0.8578 | . | . *0.7968 | .
 unit x_n b foot 9000 jin-foot -408,494,270,1300,60 Northern wall :: This side faced the dike.
-. | . | !*0.9187 | *0.8375 | *0.7359 | .
+. | . | . | *0.8375 | *0.7359 | .
 unit x_s b foot 9000 chinese-crossbow 593,494,90,1300,60 Southern wall :: Soldiers and townsmen.
 . | . | !*0.9187 | . | . | .
 unit x_g b foot 5000 jin-foot 89,668,180,500,160 Palace guard :: They stayed with the emperor.

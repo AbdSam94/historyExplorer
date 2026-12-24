@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -109,7 +109,7 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 - `gas` (yellow-green cloud), `fire` (burning grass with smoke), `steam` (hot springs), `flame` (`count` flamethrowers that point to `face`), `mine` (one explosion at `from`, `width` of the crater), `searchlights` (`count` beams with `reach`, seen only at night), `rockets` (`count` a second, `to: [r, f]`).
 
 ## Ground in 2D
-`ground.js` paints it from the same terrain as 3D: colour by height, shade, height lines, fields, trees, rivers, coasts. `land.woods: [[[r, f], ...]]` are wood outlines. `land.marsh: [[[r, f], ...]]` (outlines) and `land.roads: [[[r, f], ...]]` (lines) are drawn in both views when the sources give them. `land.fields` from 0 to 1 says how much farmland there is; use 0 in deserts.
+It is the 3D ground seen from above (see "The ground in 2D"). `land.woods: [[[r, f], ...]]` are wood outlines. `land.marsh: [[[r, f], ...]]` (outlines) and `land.roads: [[[r, f], ...]]` (lines) are drawn in both views when the sources give them. `land.fields` from 0 to 1 says how much farmland there is; use 0 in deserts.
 
 ## Story camera
 Each phase has a `camera`. The viewer moves it so that the nearest unit is in sight. While a unit near it fights, the nearest enemy comes into the picture too, beside or below the card: the camera slides first and then moves back, at most to 2.6 times `dist` or 3 km.
@@ -144,6 +144,10 @@ Touch, on every touch screen: one finger moves the ground; two fingers zoom and 
 
 `cover()` tells what `#dock` hides: a strip along the bottom, or, when it is narrower than 70% of `#stage`, a column at one side. The layout itself is in `phone.css` and `phone.js`.
 
+## Progress bar
+
+`#marks` has one button per phase with its title; `viewer.js` fills it and sets `done` and `aria-current`. `titles.js` gives each section the width its title needs: one line where all fit, else two lines (14 down to 12 px letters), on a phone one line that scrolls with the story. In the Hide view only the coloured lines stay. A phase title should stay short: two lines in a window of 760 px are enough for ten phases of about 25 letters.
+
 ## Losses, deaths and missiles (strike.js)
 - The keyframes say how many of a unit are left. `strike.js` decides when between two keyframes men fall, who falls, and by what: a blow (an enemy in reach), an arrow, javelin, sling stone, bullet or shell (an enemy in his `fight` time and in range), gas or fire (`effects`). A man hit by an arrow falls when the arrow lands. Losses with no enemy near move to the unit's nearest fight, except when more than a fifth of the unit is lost at once: these men sink to their knees, as men who gave up. So the number shown at a keyframe can differ a little from the file; the number at the end does not.
 - Two units that fight hand to hand at the same time (`fight` on both) close a gap of up to 400 m by themselves, unless water or a wall lies between. Put them in contact in the file where you can.
@@ -153,3 +157,9 @@ Touch, on every touch screen: one finger moves the ground; two fingers zoom and 
 - New looks: riders `mamluk-bow`, `qizilbash-bow`, `mughal-bow`, `afghan-bow`, `byzantine-bow`, `samurai-bow-rider`, `persian-javelin-rider`; on foot `byzantine-foot-bow`, `samurai-bow`, `zhou-bow`, `shang-bow`, `ming-bow`, `german-javelin`, `zulu-javelin`, `zulu-veteran-javelin`, `ligurian-javelin`, `spaniard-javelin`, `gaul-javelin`, `libyan-javelin`.
 - In 2D archers carry a small bow on their blocks and javelin men a small javelin.
 - `window.oddLosses` lists the losses for which no enemy is near.
+- Guns, muskets, rifles, machine guns, tanks and warships fire during `fight`, in 3D too (strike.js, `fire`): flash and smoke at the muzzle, in time with the recoil, shells that fly and burst, bright lines for bullets, bursts for machine guns. Rate, smoke and bursts follow from the year in the title. A gun without `fight` never fires. A look fires when its model has a `puff` value or Figures.guns / bombs / arrows names it; fighters have machine guns, bombers also gunners.
+- The number in the bar is counted from the fallen on the field, so the two always agree. Between two keyframes it can differ from an even line through the file, because losses fall in the time of the fighting.
+
+
+## The ground in 2D
+- Since 24 December 2026 the plan shows the 3D ground itself from straight above (`photo` in viewer.js): same colours, water, trees, roads, houses, light and weather. ground.js adds stronger shade on slopes, contour lines, the shore line and standing corn. The picture is taken again when the view moves and once a second while playing. Whatever buildLand and buildPlaces add to the scene appears in 2D by itself; things added later do not.

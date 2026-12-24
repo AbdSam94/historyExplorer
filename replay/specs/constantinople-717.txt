@@ -26,18 +26,19 @@ phase 120 Spring 718: crews change sides :: New fleets come from Egypt and Afric
 phase 120 The Bulgars :: Leo's ally Tervel, khan of the Bulgars, falls on the camp from the north-west. The army that besieges the city is now besieged itself. :: attested=The Bulgar attacks and a heavy Arab defeat. ; approximate=When the main attack came.
 phase 120 15 August 718: they leave :: After a year the caliph calls the army home. Storms wreck most of the ships on the way. Constantinople stays Christian for seven more centuries. :: attested=The withdrawal on 15 August 718 and the losses at sea. ; disputed=The dead: 150,000 to 300,000 in old books.
 flood 150,-1750 420,-1750 520,-1200 400,-1000 150,-1000
+shoots b_w arrow
 unit b_w a foot 9000 byzantine-early 0,605,0,1700,40 Men on the walls :: Soldiers and townspeople.
-. | . | *0.9611 | . | !. *0.9351 | .
+!. | . | *0.9611 | . | !. *0.9351 | .
 unit b_r a foot 5900 byzantine-early 44,101,0,700,70 Reserve :: Inside the city, with grain for a year in store.
 . | . | *0.9611 | . | . | .
 unit b_s a ship 100 galley 285,-1247,205,240,120 Leo's fire ships :: They blew burning liquid from tubes on the bow.
 . | !-489,-1714,230,240,140 *0.9611 | 262,-1253,202,160,160 | !-2535,-3024,240,300,160 @0.2-0.9 *0.9222 | . | -311,-2117,270
 unit b_b a horse 12000 horse-archer 2980,3696,240,900,160 Tervel's Bulgars :: Horsemen from north of the Balkans.
-. | . | . | 2091,3360,240 | !845,2856,230,900,160 *0.8184 | 1423,3192
+. | . | . | 2091,3360,240 | !575,2710,222,900,160 @0-0.8 *0.8184 | 1423,3192
 unit a_1 b foot 36000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 400,1882,190,1100,200 Maslama's army, north :: Syrians, the best troops of the caliphate.
-!356,1310 *0.966 | 400,1882 | . *0.6825 | . *0.5691 | !445,2251,30 *0.3877 | ~-356,4032,350 *0.3423
+!356,1000 *0.966 | 400,1882 | . *0.6825 | . *0.5691 | !445,2560,35 *0.3877 | ~-356,4032,350 *0.3423
 unit a_2 b foot 34000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -623,2016,180,1000,200 Maslama's army, south :: Close to the shore and the supply ships.
-!-578,1378 *0.966 | -623,2016 | . *0.6825 | . *0.5691 | . *0.4897 | ~-934,4200,350 *0.433
+!-578,1060 *0.966 | -623,2016 | . *0.6825 | . *0.5691 | . *0.4897 | ~-934,4200,350 *0.433
 unit a_c b horse 10000 arab-rider:0.75,arab-mail-rider:0.25 -133,2688,180,1000,120 Arab cavalry :: Most of the horses were eaten in the winter.
 . | . | . *0.433 | . *0.3764 | !445,2789,40 *0.2063 | ~-667,4368,350 *0.1723
 unit a_f b ship 700 galley -2180,1512,190,900,500 The Arab fleet :: Large transports and warships.

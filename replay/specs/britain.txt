@@ -34,7 +34,7 @@ phase 90 The few :: Two days later Hitler puts off the invasion. The bombing goe
 unit r_11 a plane 700 hurricane:0.6,spitfire:0.4 700,700,160,1300,300 11 Group, Park :: Hurricanes and Spitfires round London. Keith Park came from New Zealand.
 !1400,-900,155 *0.9 | !1100,-500,155 *0.74 | !200,700,155 *0.45 | !300,900,155 *0.35 | !700,300,155 *0.22 | 0,1200 *0.2
 unit r_12 a plane 400 hurricane:0.6,spitfire:0.4 1100,4600,175,900,300 12 Group, Leigh-Mallory :: The wing from Duxford was led by Douglas Bader, who had lost both legs.
-. | . | !700,2600 *0.75 | !200,2300,160 *0.6 | !-200,1900,150 *0.42 | 1000,4000 *0.4
+. | . | !300,1750 *0.75 | !200,2300,160 *0.6 | !-200,1900,150 *0.42 | 1000,4000 *0.4
 unit r_10 a plane 450 hurricane:0.6,spitfire:0.4 -4300,1500,150,900,300 10 Group, Brand :: 
 . | !-3900,-300,160 *0.8 | !-3500,300 *0.6 | -3300,900 | !-3500,-200 *0.45 | -4000,1200 *0.42
 unit r_13 a plane 413 hurricane:0.6,spitfire:0.4 3400,4800,150,900,300 Squadrons from the north :: Tired squadrons went north to rest, and fresh ones came south.

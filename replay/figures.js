@@ -313,7 +313,7 @@ const style = { legionary: 1, legionaryMail: 1, veles: 3, velesPlain: 3, eques: 
 // Riders and beasts: 0 and 1 over to one side, the rider thrown off to the other; 2 the forelegs give way first; 3 only the rider falls and the horse stays
 const DRAW = 0.4, LOOSE = 0.76; // an archer looses 0.4 arrows in a second, at this point of his round
 const glsl = `
-attribute vec4 part; attribute vec4 move; uniform float uT, uHorse, uStyle;
+attribute vec4 part; attribute vec4 move; uniform float uT, uHorse, uStyle, uShot;
 void turnX(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.yz -= o; p.yz = vec2(c*p.y - s*p.z, s*p.y + c*p.z) + o; n.yz = vec2(c*n.y - s*n.z, s*n.y + c*n.z); }
 void turnY(inout vec3 p, inout vec3 n, float a){ float c = cos(a), s = sin(a); p.xz = vec2(c*p.x + s*p.z, -s*p.x + c*p.z); n.xz = vec2(c*n.x + s*n.z, -s*n.x + c*n.z); }
 void turnZ(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.xy -= o; p.xy = vec2(c*p.x - s*p.y, s*p.x + c*p.y) + o; n.xy = vec2(c*n.x - s*n.y, s*n.x + c*n.y); }
@@ -339,7 +339,7 @@ void bows(inout vec3 p, inout vec3 n, float t, float ph, float g, float f){
 void live(inout vec3 p, inout vec3 n, float ph, float g, float f){
   float t = part.x, sd = move.w * 6.2832, H = step(.5, uHorse);
   if (uHorse > 1.5) {                              // guns, vehicles, ships and aircraft: wheels, recoil, oars and swell
-    float shot = fract(uT * .23 + move.w * 7.), kick = f * smoothstep(.0, .015, shot) * (1. - smoothstep(.03, .3, shot));
+    float shot = fract(uT * (t == 31. ? uShot : .23) + move.w * 7.), kick = f * smoothstep(.0, .015, shot) * (1. - smoothstep(.03, .3, shot));
     if (t == 30.) turnX(p, n, -ph, part.yz);
     if (t == 31.) p.z += part.w * kick;
     if (t == 34.) turnX(p, n, -part.w * f * (smoothstep(.0, .06, shot) * (1. - smoothstep(.35, .9, shot))), part.yz); // throwing arm: quick up, slow back
@@ -358,10 +358,12 @@ void live(inout vec3 p, inout vec3 n, float ph, float g, float f){
   if (t >= 11. && t <= 24. && t != 15. && t != 16.) { // a horse's legs
     float leg = t > 20. ? t - 21. : t - 11., q = ph + (leg < .5 ? 0. : leg < 1.5 ? .7 : leg < 2.5 ? 3.3 : 4.);
     if (t > 20.) turnX(p, n, (leg < 1.5 ? -1. : -.75) * 1.2 * min(g, 1.2) * max(0., cos(q)), vec2(part.w, part.z));
-    turnX(p, n, sin(q) * .62 * g, part.yz);
+    float still = 1. - min(g, 1.), step = pow(max(0., sin(uT * (.7 + 3.6 * f) + sd * 3. + leg * 2.4)), 6. - 4. * f) * still * (.35 + .4 * f); // on the spot he paws the ground, in a fight he dances
+    if (t > 20.) turnX(p, n, -1.5 * step, vec2(part.w, part.z));
+    turnX(p, n, sin(q) * .62 * g + (leg < 1.5 ? .8 : .35) * step, part.yz);
   }
-  if (t == 15.) turnX(p, n, .1 * g * sin(ph + 1.) + .07 * sin(uT * 1.3 + sd) - .16 * max(0., g - .6), part.yz);
-  if (t == 16.) turnX(p, n, -.75 * g + .12 * sin(uT * 2. + sd), part.yz);
+  if (t == 15.) turnX(p, n, .1 * g * sin(ph + 1.) + .07 * sin(uT * 1.3 + sd) - .16 * max(0., g - .6) + (1. - min(g, 1.)) * (.13 * sin(uT * .8 + sd * 5.) + f * .24 * sin(uT * 3.3 + sd * 3.)), part.yz);
+  if (t == 16.) turnX(p, n, -.75 * g + (.12 + .2 * (1. - min(g, 1.))) * sin(uT * 2. + sd), part.yz);
   bool bow = uStyle == 6. && (t < 7. || t > 40.);
   if (bow) bows(p, n, t, ph, g, f);
   else if (t == 5. || t == 46.) {
@@ -373,7 +375,7 @@ void live(inout vec3 p, inout vec3 n, float ph, float g, float f){
     else { turnX(p, n, a + f * 2.8, part.yz); turnZ(p, n, f * .45 * sin(uT * 13. + sd), vec2(.17, part.y)); }
   }
   else if (t == 6.) turnX(p, n, sin(ph) * .16 * min(g, 1.) * (1. - H) + f * (.22 + .1 * sin(uT * 4. + sd)), part.yz);
-  if (H > .5) { if (t < 11. || t == 15. || t == 16. || t > 40.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
+  if (H > .5) { if (t < 11. || t == 15. || t == 16. || t > 40.) { turnX(p, n, .075 * g * sin(ph + 2.2) + .07 * f * (1. - min(g, 1.)) * sin(uT * 2.6 + sd * 3.), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
   else { turnX(p, n, -(.13 * g + (bow ? 0. : .14) * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
 }
 float drop(float k, float a, float b){ float x = clamp((k - a) / (b - a), 0., 1.); return x * x * (2.2 - 1.2 * x); }  // slow at first, then with his whole weight
@@ -419,12 +421,12 @@ void act(inout vec3 p, inout vec3 n){
   float q = -move.z - 1., way = floor(q), k = clamp((q - way) / .98, 0., 1.); live(p, n, 0., 0., move.y * (1. - smoothstep(0., .3, k))); if (uHorse < 1.5) fallen(p, n, way, k);
 }`;
 const made = new Set(); // names taken by machines and ships
-const clock = { value: 0 }, rig = { elephant: 1, elephantPlates: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = { elephantPlates: 1 }, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
+const clock = { value: 0 }, pace = { value: 0.23 },  rig = { elephant: 1, elephantPlates: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = { elephantPlates: 1 }, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone', 'traction-trebuchet': 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
 const first = new Set(['legionary', 'legionaryMail']), wide = { elephant: 0.4, elephantPlates: 0.4, cattle: 0.2, cattleBlack: 0.2, cattleWhite: 0.2 }; // half the width of a beast or chariot, for how it lies
 for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
 function animate(material, horse, st) {
   material.onBeforeCompile = s => {
-    Object.assign(s.uniforms, { uT: clock, uHorse: { value: horse }, uStyle: { value: st } });
+    Object.assign(s.uniforms, { uT: clock, uShot: pace, uHorse: { value: horse }, uStyle: { value: st } });
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + glsl)
       .replace('#include <beginnormal_vertex>', 'vec3 aP = position, aN = normal; act(aP, aN); vec3 objectNormal = aN;')
       .replace('#include <begin_vertex>', s.vertexShader.includes('#include <beginnormal_vertex>') && !s.vertexShader.includes('vHighPrecisionZW') ? 'vec3 transformed = aP;' : 'vec3 dP = position, dN = vec3(0.); act(dP, dN); vec3 transformed = dP;');
@@ -447,14 +449,14 @@ function plain(o) {
 }
 window.Figures = {
   clock, get looks() { return Object.keys(looks); },
-  smoke,
+  smoke, pace, // pace: shots a second of a gun
   // what a look sends at the enemy: arrow, javelin, sling, stone, shot (musket), bullet (rifle), shell (guns, tanks, warships), bomb (aircraft) or nothing
   loose: [DRAW, LOOSE], bow: look => style[look] === 6, mounted: look => rig[look] === 1 && !wide[look],
   throwsFirst: look => first.has(look), // carries a pilum: one throw just before contact
   shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
   model(name, kind, draw, puff = 0) { made.add(name); looks[name] = draw; rig[name] = kind; if (kind === 1) wide[name] = 0.4; style[name] = 1; smoke[name] = puff; },
-  bombs(name) { throws[name] = 'bomb'; }, arrows(name) { throws[name] = 'arrow'; }, // an aircraft that drops bombs
+  bombs(name) { throws[name] = 'bomb'; }, guns(name) { throws[name] = 'bullet'; }, arrows(name) { throws[name] = 'arrow'; }, // an aircraft that drops bombs
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {
     const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };

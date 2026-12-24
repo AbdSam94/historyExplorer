@@ -11,6 +11,7 @@ city Bukhara 39.775 64.415 The next goal of Genghis Khan
 city Karakorum 47.197 102.824 Later capital of the Mongols, 2,700 km away
 wall 9 -326,778 408,723 775,222 653,-500 0,-778 -612,-556 -775,56 -326,778 Outer wall :: Mud brick, with a ditch in front.
 wall 14 -245,300 212,300 343,-56 147,-278 -261,-245 -245,300 Citadel :: On the mound in the middle.
+breach -252,60,110 4.6 5
 place town 0 22 Citadel :: The seat of the governor.
 place town -82 500 Outer town :: Markets, workshops and baths on the road to China.
 place opencamp -1143 1835 Camp of the brothers :: Chagatai and Ogedei. The place is a guess.
@@ -22,14 +23,15 @@ phase 120 A winter at the walls :: The city is well armed, and the shah has sent
 phase 90 February 1220: a gate opens :: General Qaracha loses hope. He leaves through a gate with his men and gives himself up. The brothers despise a man who betrays his master and have him killed. Their riders pour in through the same gate. :: attested=The desertion of Qaracha. ; approximate=His death and the gate, from the Persian writer Juvayni.
 phase 120 The last tower :: Inalchuq holds the citadel with his last men. Juvayni writes that he fought on from a roof when his arrows were gone, throwing bricks that women handed him. :: attested=The defence of the citadel after the town was lost. ; approximate=The bricks, from Juvayni.
 phase 60 The end of the governor :: Inalchuq is taken alive and executed. A famous story says that molten silver was poured into his eyes and ears. Otrar is destroyed, and the war that began here goes on to the Caspian Sea. :: attested=The capture and execution. ; disputed=The molten silver, probably a legend.
+play 4 35
 unit m_g a horse 30000 mongol -2693,2836,140,1500,260 Genghis Khan and the main army :: He soon leaves for Bukhara.
 -1632,1724,140 | -3346,-1612,220 | - | - | - | -
 unit m_c a horse 12000 mongol-lancer 163,3280,180,1000,200 Chagatai :: The second son, strict and feared.
-163,1724,180 | 163,1390 | !163,1112,180,1000,140 *0.9379 | !204,612,180,500,140 @0.3-1 *0.929 | !41,411,180,500,90 *0.9112 | 163,834
+163,1724,180 | 163,1390 | !163,1112,180,1000,140 *0.9379 | !204,612,180,500,140 @0.1-0.6 *0.929 | !41,411,180,500,90 *0.9112 | 163,834
 unit m_o a horse 12000 mongol 2367,834,260,1000,200 Ogedei :: The third son. Nine years later he became Great Khan.
-1632,389,265 | 1306,167,270 | !1061,0,270,900,140 *0.9467 | !612,0,270,450,140 @0.3-1 *0.9379 | !449,0,270,400,90 *0.9201 | 1143,56,270
+1632,389,265 | 1306,167,270 | !1061,0,270,900,140 *0.9467 | !612,0,270,450,140 @0.1-0.6 *0.9379 | !449,0,270,400,90 *0.9201 | 1143,56,270
 unit m_f a foot 5000 jin-foot -898,2613,160,600,160 Foot soldiers and engineers :: Chinese experts with ladders and machines.
--775,1446,150 | -775,1112 | !-775,723,140,600,90 *0.8669 | !-326,500,140,400,120 @0.4-1 *0.8491 | !-367,222,110,350,90 *0.8047 | .
+-775,1446,150 | -775,1112 | !-775,723,140,600,90 *0.8669 | !-326,500,140,400,120 @0.2-0.7 *0.8491 | !-190,80,100,200,90 @0-0.4 *0.8047 | .
 unit m_t a gun 20 traction-trebuchet -408,2836,180,400,40 Stone throwers :: The number is a guess.
 -326,1279,180 | . | !. | !. | !-163,834 @0-0.4 | .
 unit k_n b foot 2500 archer 41,667,0,700,50 Northern wall :: Archers from the town.
@@ -37,7 +39,7 @@ unit k_n b foot 2500 archer 41,667,0,700,50 Northern wall :: Archers from the to
 unit k_e b foot 2000 saracen 669,111,90,700,50 Eastern wall :: Soldiers in mail with spears.
 . | . | !*0.8558 | !~245,0,270,300,90 *0.4232 | !*0.1829 | *0.0579
 unit k_w b foot 1500 archer -669,56,270,700,50 Western wall :: Archers from the town.
-. | . | !*0.8846 | ~-204,56,90,250,90 *0.5674 | !*0.279 | *0.0675
+. | . | !*0.8846 | ~-150,56,270,250,90 *0.5674 | !*0.279 | *0.0675
 unit k_q b horse 3000 saracen-rider 0,-500,180,500,120 Qaracha :: The shah had sent him with new men.
 . | . | . | ~0,-1334,180 @0-0.35 *0.4232 | - | -
 unit k_i b foot 2500 mamluk 41,22,0,350,120 Inalchuq and the citadel :: A relative of the shah's mother, governor of Otrar.

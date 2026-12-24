@@ -251,7 +251,7 @@
   {
    "start": "12:45",
    "end": "13:45",
-   "play": 26,
+   "play": 34,
    "title": "The thin centre",
    "text": "Babur sees that the middle of the Rajput army has grown thin. He orders everyone forward, guns and all. The Rajput leaders rush to the front, and many die there.",
    "sure": [
@@ -262,7 +262,7 @@
    ],
    "camera": {
     "r": 0,
-    "f": 304,
+    "f": 444,
     "dist": 1485,
     "turn": -20,
     "tilt": 17
@@ -869,7 +869,7 @@
     [
      "13:39",
      0.0,
-     50.0,
+     600.0,
      0.0,
      1800.0,
      160.0,
@@ -881,7 +881,7 @@
     [
      "13:45",
      0.0,
-     50.0,
+     600.0,
      0.0,
      1800.0,
      160.0,
@@ -893,7 +893,7 @@
     [
      "13:47",
      0.0,
-     50.0,
+     600.0,
      0.0,
      1800.0,
      160.0,
@@ -905,7 +905,7 @@
     [
      "14:21",
      0.0,
-     350.0,
+     850.0,
      0.0,
      1800.0,
      160.0,
@@ -917,7 +917,7 @@
     [
      "14:30",
      0.0,
-     350.0,
+     850.0,
      0.0,
      1800.0,
      160.0,

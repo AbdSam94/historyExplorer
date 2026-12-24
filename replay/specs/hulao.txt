@@ -42,7 +42,7 @@ unit x_2 b foot 24000 xia-foot -304,2027,180,1200,200 Xia centre :: From eight o
 unit x_3 b foot 22000 xia-foot 902,2057,180,1200,200 Xia left wing :: The Tang came round this end.
 . | 1127,382,180 | . | !*0.9978 | !~1229,793 *0.9785 @0-1 | ~1382,1850 *0.9623 @0-1 
 unit x_b b light 9000 xia-bow -315,1884,180,2600,80 Crossbowmen :: In front, near the water.
-. | -60,53,180 | . | *0.9989 | ~34,907 *0.9839 @0-1 | ~187,1963 *0.9731 @0-1 
+. | -60,53,180 | . | !*0.9989 | ~34,907 *0.9839 @0-1 | ~187,1963 *0.9731 @0-1
 unit x_h b horse 300 xia-rider -82,1232,180,220,70 The 300 of the duel :: They crossed the stream to draw the Tang out.
 . | -352,25,180 | !-321,-497,180 @0-0.4 *0.9892 | -335,240,180 | ~-232,1127 @0-1 | .
 unit x_r b foot 22000 xia-foot -2,3189,180,2400,260 The rest of the army :: On the plain above the cliff, with the baggage.

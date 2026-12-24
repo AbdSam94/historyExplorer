@@ -30,27 +30,27 @@ phase 100 At the tents :: Alfonso breaks through to the Almoravid camp and cross
 phase 100 The camp behind them :: Yusuf leads his reserve round the battle and falls on the Castilian camp. The horses of the Christians are afraid of the camels. Alfonso must turn round to save his tents. Now Al-Mu'tamid's men attack again too. :: attested=The attack on the camp, the camels and Alfonso's turn.
 phase 120 Slippery ground :: Yusuf sends in his black guard. One of them stabs Alfonso in the thigh, and the king limps for the rest of his life. In the dark he escapes with a small group of men. The Arabs call the place az-Zallaqah, the slippery ground, because of the blood. :: attested=The wound, the flight in the dark and the name.
 unit m_s a horse 1200 andalusi-rider 200,-400,0,480,90 Al-Mu'tamid of Seville :: King of Seville.
-. | 200,-250 | !*0.75 | !-300,-1450,10 *0.55 | !-150,-500,0 *0.52 | !-100,700,0 *0.5
+. | 200,-250 | !*0.75 | !-300,-1450,10 *0.55 | !89,485,11 *0.52 | !-100,700,0 *0.5
 unit m_t a horse 700 andalusi-rider 900,-600,0,380,90 Riders of Badajoz and Granada :: From the small kingdoms called taifas.
-. | . | !~-200,-4300,200 *0.7 @0-1 | -500,-4600,0 | 100,-2300 | !300,300 *0.65
+. | . | !. @0-0.3 *0.7 > ~-200,-3400,200 @0.32-1 | -500,-4600,0 | 100,-2300 | !300,300 *0.65
 unit m_f a foot 900 andalusi-foot -500,-600,0,450,80 Andalusian foot soldiers ::
-. | . | !~-1000,-4000,200 *0.6 @0.2-1 | -900,-4300,0 | -500,-2700 | -200,-500
+. | . | ~-1000,-4000,200 @0.2-1 | -900,-4300,0 | -500,-2700 | -200,-500
 unit m_d a horse 1200 almoravid-rider -200,-900,0,480,90 Dawud ibn Aisha :: Leader of the first Almoravid horsemen.
 . | !-100,500 *0.85 @0-0.6 | !-300,-350 *0.65 | !-900,-1950 *0.45 | !-700,-800 *0.42 | !-600,500 *0.4
 unit m_b a foot 700 almoravid-bow -200,-1100,0,480,60 Archers :: They stopped the first attack.
-. | !-100,250 *0.95 | !-400,-700 *0.75 | !-900,-2150 *0.55 | -700,-1100 | .
+. | !-100,250 *0.95 | !-400,-700 *0.93 | !-900,-2150 | -700,-1100 | .
 unit m_a a horse 900 almoravid-rider -1300,-2900,0,380,90 Sir ibn Abi Bakr :: Yusuf's best commander, sent to help Seville.
-. | . | !-500,-500 *0.95 @0.2-0.95 | !-1200,-1700 *0.8 | !-700,-300,20 *0.75 | !-500,900 *0.7
+. | . | !-500,-500 *0.95 @0.2-0.95 | !-1200,-1700 *0.8 | !-512,287,19 *0.75 | !-500,900 *0.7
 unit m_y a horse 1300 almoravid-rider,camel:.35 -2300,-3000,0,480,110 Yusuf ibn Tashfin :: Leader of the Almoravids, who ruled Morocco and the desert.
-. | . | . | -2600,-1700 | !-500,3150,120 *0.93 @0-1 | !-300,2150,180 *0.85
+. | . | . | -2600,-1700 | !-500,3150,120 *0.93 @0-1 | !-300,1420,180 *0.85
 unit m_g a horse 500 takrur-rider -2700,-3200,0,260,90 Black guard :: Horsemen from the lands south of the Sahara.
 . | . | . | -3000,-1900 | -1500,2600,110 @0-1 | !-250,1700,170 *0.85
 unit c_1 b horse 800 leon-knight 100,2500,180,420,90 Count García's men :: The first division.
 . | !0,750 *0.85 @0-0.6 | !100,20 *0.7 | !-700,-1450,190 *0.55 | !-500,300,190 *0.4 | !-300,1300,180 *0.1
 unit c_a b horse 500 leon-knight 900,2700,180,300,80 Sancho Ramírez of Aragon :: King of Aragon and Navarre.
-. | 700,1400 | !600,-30 *0.88 | !-200,-1100 *0.75 | !100,500 *0.5 | ~900,3300,10 *0.35
+. | 850,300 | !880,-575,180 @0-0.25 *0.88 | !-200,-1100 *0.75 | !100,500 *0.5 | ~900,3300,10 *0.35
 unit c_k b horse 800 leon-knight -500,2900,180,420,90 Alfonso VI :: King of León and Castile.
-. | -400,1600 | !-250,150 *0.92 | !-900,-1550 *0.8 | !-400,1500,0 *0.5 @0-0.7 | ~400,4300,20 *0.3
+. | -400,1600 | !-250,-325 *0.92 | !-900,-1930 *0.8 | !-560,2900,20 *0.5 @0-1 | ~400,4300,20 *0.3
 unit c_c b foot 400 leon-foot -300,3250,180,300,80 Guard of the camp ::
 . | . | . | . | !*0.25 | *0.1
 doubt disputed The numbers :: Old writers speak of tens of thousands on both sides. Modern estimates are about 2,500 for Alfonso and three times as many against him.

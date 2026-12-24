@@ -19,6 +19,7 @@ phase 90 The charges :: The Count of Alençon's knights ride forward, over their
 phase 60 The prince on his knees :: The king's son Edward, 16 years old, leads the front line. He is beaten to his knees, and men come to help him. :: attested=The danger to the prince and the help sent to him.
 phase 60 The blind king :: King John of Bohemia is blind. He has his horse tied to those of his knights and rides into the fight. All are found dead the next day. :: attested=The death of John of Bohemia, his horse tied to the others.
 phase 90 Midnight and morning :: Philip, with an arrow wound in his face, leaves the field in the dark. In the morning fresh French troops arrive in the fog and are beaten too. :: attested=Philip's wound and the fight next morning. ; approximate=The fog. ; disputed=The total of French dead. Heralds counted 1,542 knights and squires.
+dead 300 9000
 unit e_p a foot 1800 man-at-arms-1350 420,100,0,420,60 The Prince of Wales :: 800 knights on foot with Welsh spearmen behind them.
 . | . | !*0.9868 | !*0.9342 | !*0.9211 | .
 unit e_a a foot 2000 longbow 780,170,350,380,60 The prince's archers :: A trained man could shoot ten arrows a minute.
@@ -27,8 +28,10 @@ unit e_l a foot 800 man-at-arms-1350 -480,60,0,300,50 Left division, Arundel :: 
 . | . | !*0.9934 | !*0.9737 | !*0.9671 | .
 unit e_b a foot 1200 longbow -780,120,10,320,60 Arundel's archers :: They shot across the front of the line.
 . | !. | !*0.9934 | !*0.9868 | !*0.9803 | .
-unit e_k a foot 4200 man-at-arms-1350:0.3,longbow:0.4,levy:0.3 0,-420,0,620,90 King Edward III and the reserve :: He refused to send more help too soon, says Froissart.
+unit e_k a foot 3800 man-at-arms-1350:0.3,longbow:0.4,levy:0.3 0,-420,0,620,90 King Edward III and the reserve :: He refused to send more help too soon, says Froissart.
 . | . | . | 100,-250 *0.9868 | . | .
+unit e_m a horse 400 man-at-arms-1350-rider 100,-400,0,500,60 Men-at-arms on horseback :: They mounted again for the fight next morning.
+- | - | - | - | . | !0,1480,0 @0-0.6 *0.97
 unit e_g a gun 5 culverin@#7a5a3a@kettle 60,190,0,240,20 Small cannon :: Among the first used in a battle in Europe. The number is a guess.
 . | !. | !. | !. | . | .
 unit f_x b foot 5000 crossbow 200,2100,180,1000,80 Genoese crossbowmen :: Their big shields were still on the wagons.
@@ -42,4 +45,4 @@ unit f_j b horse 300 man-at-arms-1350-rider:0.5,knight:0.5 500,2700,180,180,60 J
 unit f_k b horse 2700 man-at-arms-1350-rider 100,3500,180,700,90 King Philip VI :: Two horses were killed under him.
 100,2700 | 100,2100 | 100,1500 | 100,1200 | !200,300 @0-0.6 *0.6691 | ~300,2900,0 *0.6081
 unit f_f b foot 12000 levy 0,4300,180,1800,140 Foot soldiers from the towns :: Many arrived after dark.
-0,3800 | 0,3300 | 0,2900 | . | . *0.9565 | !0,2700 *0.7388
+0,3800 | 0,3300 | 0,2900 | . | . *0.9565 | !0,1500 @0-0.5 *0.7388

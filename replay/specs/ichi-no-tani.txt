@@ -26,7 +26,7 @@ unit m_f a foot 1700 samurai:0.5,samurai-bow:0.5 1601,-2637,0,420,120 Noriyori's
 unit m_w a foot 600 samurai:0.5,samurai-bow:0.5 -1290,2783,180,260,100 The western attack :: Led by Doi Sanehira.
 -1179,2344 | . | !-1045,1868 *0.8558 | !*0.8077 | !-890,1428 *0.7788 | -756,1135
 unit m_y a horse 100 samurai-rider 1156,1282,270,140,80 Yoshitsune :: He was 25. Four years later he would be hunted down by his own brother.
-. | 712,1318 | 178,1300 | !-534,1099 @0.2-1 *0.9327 | !-667,916,250 *0.9038 | .
+. | 712,1318 | 178,1300 | !-440,760,200 @0.2-0.8 *0.9327 | !-667,916,250 *0.9038 | .
 unit t_e b foot 2400 samurai:0.5,samurai-bow:0.5 1223,-1721,180,520,120 Taira at Ikuta :: Under Tomomori and Shigehira.
 . | !*0.9647 | !*0.9364 | !1156,-1630 *0.887 | ~623,-1172,90 *0.8164 | ~178,-916,90,300,120 *0.7881
 unit t_c b foot 1400 samurai:0.5,samurai-bow:0.5 -311,403,160,460,120 Taira in the middle :: Families, servants and boatmen were camped here too.

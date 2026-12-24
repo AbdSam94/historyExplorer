@@ -32,22 +32,22 @@ phase 120 The Antonia is taken :: In early summer the fortress falls after a fig
 phase 120 The Temple burns :: The gates are set alight, and in August the Temple goes up in flames. Jews still mourn its loss every year on the Ninth of Av. :: attested=The burning of the Temple in August 70. ; disputed=Josephus says it burned against Titus's orders. Other writers say he ordered it.
 phase 120 The last quarter :: Simon's men hold the Upper City for another month. In September it falls too. Survivors are sold as slaves, and the Temple's treasures are carried through Rome. :: attested=The final assault in September. ; approximate=The dead are put at 20,000 to 30,000 by some modern historians.
 unit r_5 a foot 9000 legionary 135,-1827,0,900,90 Fifth and Fifteenth Legions :: They came from the camp on Mount Scopus.
-406,-1144,0,700,90 | !297,-874,0,560,80 *0.9674 | !203,-508,-20,420,90 *0.9239 | !27,-397,-10,300,120 *0.8913 | !-68,-238,-15,300,120 *0.8587 | !203,286,20,420,100 *0.8261
+406,-1144,0,700,90 | !297,-874,0,560,80 *0.9674 | !203,-508,-20,420,90 *0.9239 | !27,-397,-10,300,120 *0.8913 | !-100,60,0,220,120 @0.1-0.6 *0.8587 | !250,940,10,350,100 @0-0.6 *0.8261
 unit r_pk a foot 1000 legionary 250,-1700,0,220,50 Picked men with Titus :: They went in through the second wall by a narrow gap, were driven out again, and came back four days later when the gap was wider.
-250,-1050 | 230,-520 *0.98 | !210,-20,0,90,80 @0.05-0.2 *0.95 > ~215,-400,0 @0.24-0.36 *0.9 > !190,-10,10,150,60 @0.47-0.62 *0.88 | . | . | !150,250 *0.82
+250,-1050 | 230,-520 *0.98 | !210,-20,0,90,80 @0.05-0.2 *0.95 > ~215,-400,0 @0.24-0.36 *0.9 > !190,-10,10,150,60 @0.47-0.62 *0.88 | !-60,-215,0,110,50 @0-0.3 | !-190,200,0,110,50 @0.1-0.6 | !-135,770,0 @0-0.6 *0.82
 unit r_12 a foot 5000 legionary 946,-1827,0,500,90 Twelfth Legion :: Beaten by the rebels four years earlier, and keen to make up for it.
-1054,-1144,-20,420,90 | !771,-874,-20,360,80 *0.9674 | 541,-238,0,300,90 *0.9457 | . | . | !676,286,0,320,90 *0.8913
+1054,-1144,-20,420,90 | !771,-874,-20,360,80 *0.9674 | 541,-238,0,300,90 *0.9457 | . | . | !600,940,-20,320,90 @0-0.6 *0.8913
 unit r_10 a foot 5000 legionary -1419,79,90,600,80 Tenth Legion :: On the Mount of Olives. It stayed on as the garrison.
 !. *0.9783 | . | . | . | . | .
 unit r_au a foot 14000 roman-imperial:.67,archer:.2,slinger:.13 541,-2224,0,1000,90 Auxiliaries :: Archers, slingers and light foot from many provinces.
 541,-1509 | !406,-1144,0,800,80 *0.9783 | 406,-953 | 270,-715,0,600,80 | !68,-508,-10,420,90 *0.9565 | 406,-159,0,500,90
 unit r_al a foot 10200 persian-archer 1690,-159,270,900,90 Allied kings' men :: Sent by Agrippa II and other kings under Rome.
-. | . | . | . | . | 1149,349,270,420,90
+. | . | !1120,-100,270 | !. | . | 1149,349,270,420,90
 unit r_cv a horse 4000 eques -135,-2383,0,700,100 Cavalry :: They hunted people who left the city to look for food.
 . | . | -676,-1430,30 | . | . | .
 unit j_s b foot 15000 judean:0.48,citizen:0.2,judean-captured:0.12,judean-bow:0.1,judean-sling:0.1 406,-604,180,700,90 Simon bar Giora's men :: The largest rebel group, in the Upper and Lower City.
 . | !406,-635 *0.9012 | !500,32,180,460,90 *0.753 | 541,604,180,460,110 *0.6542 | . *0.6047 | !~406,1080 *0.1107
 unit j_j b foot 6000 judean:0.48,citizen:0.16,judean-captured:0.16,judean-bow:0.1,judean-sling:0.1 -108,-286,170,260,80 John of Gischala's men :: They held the Temple Mount.
-. | !. *0.9506 | !-81,-254 *0.8024 | !-162,-79 *0.5553 | !~-216,286 *0.2589 | !~-135,874 *0.1107
+. | . *0.9506 | !-81,-254 *0.8024 | !-162,-79 *0.5553 | !~-216,286 *0.2589 | !~-135,874 *0.1107
 unit j_e b foot 2400 judean:0.48,citizen:0.16,judean-captured:0.16,judean-bow:0.1,judean-sling:0.1 -189,159,180,160,80 Eleazar ben Simon's men :: They held the inner Temple.
 . | . | -216,0 *0.8518 | !-270,32 *0.5553 | !-270,238 *0.0613 | *0.0316

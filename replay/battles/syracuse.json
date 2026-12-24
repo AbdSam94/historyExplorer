@@ -264,7 +264,7 @@
   {
    "start": "16:00",
    "end": "17:30",
-   "play": 33,
+   "play": 39,
    "title": "A gate is opened",
    "text": "After eight more months a Spanish officer, Moeriscus, lets the Romans in. The city is sacked. A soldier kills Archimedes, against the orders of Marcellus.",
    "sure": [
@@ -274,9 +274,9 @@
     ]
    ],
    "camera": {
-    "r": -665,
-    "f": 748,
-    "dist": 830,
+    "r": -684,
+    "f": 762,
+    "dist": 855,
     "turn": 55,
     "tilt": 26
    }
@@ -1201,9 +1201,9 @@
     ],
     [
      "17:12",
-     -650.0,
-     900.0,
-     -10.0,
+     -860.0,
+     1060.0,
+     -30.0,
      200.0,
      30.0,
      0,
@@ -1213,9 +1213,9 @@
     ],
     [
      "17:30",
-     -650.0,
-     900.0,
-     -10.0,
+     -860.0,
+     1060.0,
+     -30.0,
      200.0,
      30.0,
      0,

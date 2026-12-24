@@ -47,6 +47,7 @@ phase 90 Thirty days :: The fort falls on 23 June, after almost a month. Some 1,
 phase 90 Boats over the hill :: The Ottomans drag 100 small boats over the hill into the inner harbour. On 15 July a thousand Janissaries row towards Senglea. Five hidden guns at the water wait until they are close. After two salvos nearly all the boats are gone, and 800 men are dead. :: attested=The boats, the hidden guns and the 800 dead.
 phase 120 Through the wall :: On 7 August the walls of Birgu are broken and the town seems lost. Then the attackers suddenly turn back. Horsemen from Mdina have raided their camp, and they think that a relief army has come. Later in August old de Valette himself leads men to the broken wall, by one account. :: attested=The breach, the raid and the retreat. ; disputed=What exactly happened between 19 and 21 August.
 phase 90 The great relief :: On 7 September about 8,000 men from Sicily land in the north. The Ottomans, tired and sick, go back to their ships and lose one more fight. Perhaps 25,000 of them are dead. On the bare hill the Knights build a new city and call it Valletta. :: attested=The landing, the last fight and the new city. ; disputed=The dead: from 25,000 to 35,000.
+play 5 55
 unit k_e a foot 1500 malta-knight:.1,arquebusier:.5,maltese:.4 60,-2320,0,190,110 Garrison of St Elmo :: Spanish soldiers, Maltese and about 100 knights, with everybody who was sent over later.
 . | !*0.5 | !*0.02 | - | - | -
 unit k_b a foot 2400 arquebusier:.4,maltese:.4,malta-knight:.2 -780,330,0,560,60 Birgu :: De Valette led the defence from here.
@@ -56,17 +57,17 @@ unit k_s a foot 1500 arquebusier:.45,maltese:.4,malta-knight:.15 0,500,0,380,50 
 unit k_g a gun;dry 5 culverin@#8e2430@morion -120,-520,90,130,20 The hidden battery :: Five guns at the foot of Fort St Angelo.
 . | . | . | !. | . | .
 unit k_m a horse 150 light-spear-rider 5200,400,-90,120,60 Riders from Mdina :: Captain Vincenzo Anastagi's horsemen.
-. | . | . | . | !3500,1700,120 @0-0.7 | 4800,600
+. | . | . | . | !3600,2640,0,120,60 @0-0.6 | 4800,600
 unit k_r a foot 8000 arquebusier,pikeman-tercio:.5,malta-knight:.05 5400,-2400,150,700,260 Relief from Sicily :: Sent by García de Toledo. Not counted in the 6,100 defenders.
-- | - | - | - | - | !4300,900,120 *0.985 @0-0.7
+- | - | - | - | - | !4250,1950,340 *0.985 @0-1
 unit o_j b foot 6000 janissary 3000,1700,180,650,160 Janissaries :: The sultan's best soldiers.
 2100,-600,160 | !600,-1950,115,420,140 *0.7 | !260,-2230,115,320,140 *0.48 | 1000,1400,180 | !0,820,180,380,140 *0.4 | ~3600,3600,120 *0.38
 unit o_1 b foot 9000 azap,janissary-bow:.3 3800,1700,180,900,200 Siege troops on Sciberras ::
-1900,-900,120 | !750,-1700,110,700,200 *0.85 | !600,-2000,110,500,200 *0.75 | 1700,900,200 | !-650,1050,185,800,180 *0.5 | ~2700,3300,120 *0.38 @0-1
+1900,-900,120 | !500,-1800,110,700,200 @0-0.6 *0.85 | !600,-2000,110,500,200 *0.75 | 1700,900,200 | !-420,700,180,500,180 @0-0.7 *0.5 | ~2700,3300,120 *0.38 @0-1
 unit o_2 b foot 9000 azap,janissary-bow:.3 2800,2700,180,900,200 Troops on Santa Margherita ::
 600,1600,190 | -300,1300,180 | . *0.97 | !-600,1000 *0.85 | !-850,850 *0.45 | ~1700,3900,110 *0.36 @0-1
 unit o_s b foot 7000 azap 3700,2700,180,800,200 Sick and reserve in the camp ::
-. | . *0.93 | . *0.85 | . *0.75 | !*0.5 | !~3900,3300,120 *0.35
+. | . *0.93 | . *0.85 | . *0.75 | !*0.5 | !~4050,2450,120 *0.35
 unit o_c b foot 1500 azap,saracen:.5 4200,1500,170,350,120 Corsairs from Algiers and Tripoli :: Dragut, the most feared captain of his time, brought some of them.
 . | !1900,-1300,90 *0.9 @0-0.95 | . *0.85 | !30,850,180 *0.6 | 900,1300 *0.45 | ~3700,3600 *0.4 @0-1
 unit o_b b ship;hauled 100 canoe 2300,1150,-90,150,300 Boats with 1,000 Janissaries :: Pulled over the hill to get past the guns of St Angelo.

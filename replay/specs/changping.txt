@@ -18,12 +18,13 @@ phase 120 The trap closes :: A Qin force slips round to the north and takes the 
 phase 180 Forty-six days :: The Zhao army digs in on the hills and starves. The king of Qin sends every man over fifteen to block help from the east. :: attested=46 days without food, and the call-up. ; disputed=Reports of cannibalism.
 phase 120 September 260 BC: the last charge :: Zhao Kuo leads his best men out and is shot dead. His army lays down its weapons. :: attested=Zhao Kuo's death and the surrender.
 phase 120 The prisoners :: Bai Qi has the prisoners killed. The old history says 400,000 died and 240 of the youngest were sent home to tell. Zhao never recovers. :: disputed=The number, and whether they were buried alive. Pits with bones have been found near Gaoping.
+play 3 33
 unit q_c a foot 200000 qin-foot:.7,chinese-crossbow:.3 0,-700,0,1300,200 Qin centre :: Crossbowmen, spearmen and men with halberds.
-!0,-250 *0.9015 | 0,-450 | !0,-1050 *0.7635 | !0,-650 *0.6847 | !0,-250 *0.6058 | !0,-150 *0.4088 | 0,100 *0.4088
+!0,520,0 @0-0.35 *0.9015 > 0,-250 @0.7-1 | 0,-450 | !0,-1050 *0.7635 | !0,-650 *0.6847 | !0,-250 *0.6058 | !0,-150 *0.4088 | 0,100 *0.4088
 unit q_l a foot 110000 qin-foot:.7,chinese-crossbow:.3 -1200,-800,10,800,200 Qin left :: On the northern side.
-!-1150,-300,0 *0.9015 | -1150,-450 | -1200,-900,20 *0.8818 | !-950,-300,40 *0.7635 | !-850,150,60 *0.6453 | !-750,250,70 *0.4482 | .
+!-1150,480,0 @0-0.35 *0.9015 > -1150,-300 @0.7-1 | -1150,-450 | !-1200,-900,20 *0.8818 | !-800,-280,40 *0.7635 | !-850,150,60 *0.6453 | !-750,250,70 *0.4482 | .
 unit q_r a foot 110000 qin-foot:.7,chinese-crossbow:.3 1200,-800,-10,800,200 Qin right :: On the southern side.
-!1150,-300,0 *0.9015 | 1150,-450 | 1200,-900,-20 *0.8818 | !950,-300,-40 *0.7635 | !850,150,-60 *0.6453 | !750,250,-70 *0.4482 | .
+!1150,480,0 @0-0.35 *0.9015 > 1150,-300 @0.7-1 | 1150,-450 | 1200,-900,-20 *0.8818 | !800,-280,-40 *0.7635 | !740,200,-60 *0.6453 | !750,250,-70 *0.4482 | .
 unit q_fl a foot 25000 qin-foot -2300,-1300,20,300,150 Flanking force :: 25,000 men sent round behind the enemy.
 . | . | -2300,-200 | !-300,1300,180,900,120 @0-0.9 *0.9409 | !*0.8029 | !*0.6058 | .
 unit q_cv a horse 5000 qin-rider 1900,-1500,-20,200,120 Qin cavalry :: 5,000 riders. They came round by the south, crossed the Dan and cut the Zhao camp off from its supplies.
@@ -31,10 +32,10 @@ unit q_cv a horse 5000 qin-rider 1900,-1500,-20,200,120 Qin cavalry :: 5,000 rid
 unit q_new a foot 100000 qin-foot -400,-2700,0,1200,150 New levies :: Every man over fifteen from the nearest province.
 . | . | . | . | 0,1900,0,2000,120 @0-1 | . | .
 unit z_a b foot;dry 230000 zhao-foot 0,650,180,1500,250 Zhao main army :: Zhao Kuo's attack force. It struck the Qin left, which had been made weak on purpose.
-!. *0.9608 | . | !-950,-520 *0.8529 | !0,-100,180,900,300 *0.7843 | !0,60,180,750,350 *0.6078 | !0,0 *0.4608 | ~0,150 *0.049
+!. *0.9608 | . | !-550,-700 *0.8529 | !0,-100,180,900,300 *0.7843 | !0,60,180,750,350 *0.6078 | !0,0 *0.4608 | ~0,150 *0.049
 unit z_b b foot 150000 zhao-foot 0,1050,180,2200,200 Zhao second line :: The men holding the walls.
 . *0.9804 | . | -500,450 *0.9706 | !0,650,180,1100,300 *0.8824 | !0,560,0,900,300 *0.6569 | !*0.5098 | ~0,450 *0.049
 unit z_g b foot 50000 zhao-foot 100,2300,180,1400,120 Garrison of the walls :: Left behind to guard the road home.
-. | . | 0,1300 | !~300,2100 *0.7549 | ~600,3000 *0.6078 | . | .
+. | . | 0,1300 | !~300,1800 *0.7549 | ~600,3000 *0.6078 | . | .
 unit z_cv b horse 20000 zhao-rider -900,1200,180,500,120 Zhao cavalry :: Zhao was famous for its riders.
 . | . | !150,-560 *0.8529 | !-350,150 *0.6078 | !-250,250 *0.4118 | !-200,-150 *0.2157 | *0.049

@@ -29,11 +29,11 @@ phase 120 The miracle on the Vistula :: Some 65,000 men are taken prisoner, and 
 unit p_1 a foot 42000 polish-1920:0.75,polish-barefoot-1920:0.25 -650,300,80,1700,130 First Army, Latinik :: It held the bridgehead before Warsaw.
 . | !-850,500 *0.85 | !-750,600 *0.78 | -650,600 | 300,900 *0.76 | 900,1300
 unit p_5 a foot 32000 polish-1920:0.75,polish-barefoot-1920:0.25 -2700,1700,20,1100,130 Fifth Army, Sikorski :: 
-. | !-2600,1800 *0.95 | !-2300,2300 *0.83 | !-2100,2700 *0.77 | !-1900,3500 *0.72 | -1700,4300
+. | !-2600,1800 *0.95 | !-2300,2300 *0.83 | !-2100,2700 *0.77 | !-1350,3750,60 *0.77 | -700,4200,30
 unit p_2 a foot 11000 polish-1920 500,-2400,70,1100,110 Second Army, Roja :: 
 . | . | . | 900,-1800 | 1400,-800 | .
 unit p_s a foot 32000 polish-1920:0.75,polish-barefoot-1920:0.25 2400,-4600,15,1700,150 Assault group, Piłsudski :: Józef Piłsudski led it himself.
-. | . | . | !2800,-1900 *0.95 @0-1 | !3200,1300 *0.88 @0-1 | 3700,3300
+. | . | . | !2800,-1900 *0.95 @0-0.8 | !3200,1300 *0.88 @0-1 | 3700,3300
 unit p_t a tank 12 renault-ft 2400,-4450,15,500,60 French light tanks :: Twelve Renault tanks with the assault group.
 . | . | . | !2800,-1750 *0.95 @0-1 | !3200,1450 @0-1 | 3700,3450
 unit p_a a plane 10 biplane 1500,-4800,15,400,200 Polish aircraft :: Polish and American pilots. Their number here is an estimate.
@@ -41,7 +41,7 @@ unit p_a a plane 10 biplane 1500,-4800,15,400,200 Polish aircraft :: Polish and 
 unit p_3 a foot 18000 polish-1920 5000,-4500,20,1200,120 Third Army :: 
 . | . | . | 5000,-3200 | 5200,-1000 | .
 unit p_c a horse 3000 uhlan-1920 -3100,2500,20,300,100 Uhlans :: Polish cavalry.
-. | . | !-2900,3600 *0.93 | . | !-2100,4200,60 *0.88 | -1200,4700
+. | . | !-2900,3600 *0.93 | . | !-3950,4450,70 *0.88 | -1200,4700
 unit p_g a gun 25 gun-75@#7a8060 -900,300,80,2000,40 Polish guns :: 
 . | !. | !. | . | 0,700 | .
 unit r_16 b foot 30000 russian-1914 1900,300,265,1700,140 Sixteenth Army :: 
@@ -49,7 +49,7 @@ unit r_16 b foot 30000 russian-1914 1900,300,265,1700,140 Sixteenth Army ::
 unit r_3 b foot 25000 russian-1914 1500,2100,250,1100,140 Third Army :: 
 300,1500 | !-550,1100 *0.88 | !-500,1200 *0.78 | 0,1500 *0.75 | ~!1900,2300,70 *0.4 @0-1 | *0.3
 unit r_15 b foot 28000 russian-1914 300,3700,230,1100,140 Fifteenth Army :: 
--1200,2700 | !-1700,2300 *0.93 | !-1600,2500 *0.78 | !-1200,3000 *0.65 | ~!700,3600,70 *0.42 | *0.32
+-1200,2700 | !-1700,2300 *0.93 | !-1600,2500 *0.78 | !-1200,3000 *0.65 | ~!0,3500,70 *0.42 | *0.32
 unit r_4 b foot 25000 russian-1914 -1300,4800,250,1100,140 Fourth Army :: 
 -3000,4000 | -4200,3000 | -4500,2900 *0.95 | -4600,3000 | ~!-2700,4300,70 *0.45 @0-1 | ~-1300,5300 *0.1
 unit r_k b horse 7000 red-rider-1920 -2600,5000,250,600,140 Gai's cavalry corps :: 

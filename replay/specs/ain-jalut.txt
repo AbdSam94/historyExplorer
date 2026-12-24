@@ -18,20 +18,20 @@ phase 90 The left wing bends :: The Mongols do not break. They hit the Mamluk le
 phase 60 Kitbuqa falls :: The Mongol general is killed. His men ride east along the valley. :: attested=The death of Kitbuqa and the flight towards Beisan.
 phase 60 A last stand at Beisan :: Near Beisan they turn once more and are beaten again. The Mongols never take Egypt. On the way home Qutuz is murdered, and Baybars becomes sultan. :: attested=The second stand near Beisan. ; disputed=What Baybars had to do with the murder.
 unit q_b a horse 4000 mamluk:0.5,mamluk-bow:0.5 188,-1983,0,700,160 Vanguard, Baybars :: He knew this country from earlier years.
-75,-862 | !146,-139 *0.92 | !306,-2411 @0-0.6 *0.8629 | !243,-1750 *0.7714 | !120,-82 *0.7257 | 217,2517
+75,-862 | !146,-139 *0.92 | !306,-2411 @0-0.6 *0.8629 | !243,-1750 *0.7714 | !302,1258,1 *0.7257 | !950,4743,10
 unit q_c a horse 6000 mamluk:0.5,mamluk-bow:0.5 432,-3733,0,800,180 Qutuz and the centre :: Slave soldiers trained since they were boys.
-. | . | !424,-2839 @0.4-1 *0.9543 | !-308,-2145 *0.8286 | !-84,-522 *0.7714 | -13,2133
+. | . | !424,-2600 @0.4-1 *0.9543 | !-308,-2145 *0.8286 | !-84,900 *0.7714 | -13,2133
 unit q_l a horse 4500 saracen-rider:0.5,turk-bow-rider:0.5 -1556,-2451,40,700,150 Left wing :: Hidden on the northern slopes.
-. | . | !-630,-2157,50 @0.4-1 *0.92 | !-699,-2535,30 *0.6343 | !-593,-483 *0.5886 | -577,1939
+. | . | !-630,-2157,50 @0.4-1 *0.92 | !-699,-2535,30 *0.6343 | !-429,1088,5 *0.5886 | !268,4661,11
 unit q_r a horse 3500 saracen-rider:0.5,turk-bow-rider:0.5 2135,-1420,310,600,150 Right wing :: Hidden at the foot of Gilboa.
-. | . | !1115,-1689,300 @0.4-1 *0.9429 | !942,-1493,310 *0.8514 | !737,-1,340 *0.8057 | 805,2308
+. | . | !1180,-1720,290 @0.4-1 *0.9429 | !720,-1400,330 *0.8514 | !737,-1,340 *0.8057 | 805,2308
 unit k_c b horse 6000 mongol 261,1019,180,900,180 Kitbuqa :: Hulegu had left for the east with most of the army.
-271,471 | !196,195 *0.9493 | !337,-1775 @0.1-0.9 *0.8174 | !313,-1372 *0.5943 | !~304,1453,0 *0.3508 | !~969,4938,0 *0.2494
+271,471 | !196,195 *0.9493 | !337,-2100 @0-1 *0.8174 | !313,-1372 *0.5943 | !~304,1453,0 *0.3508 | !~969,4938,0 *0.2494
 unit k_r b horse 3000 horse-archer -435,1108,180,600,150 Right wing :: Turkish and Mongol archers.
 -372,448 | !-401,158 *0.9493 | !-493,-1748,190 @0.1-0.9 *0.8377 | !-589,-2069,200 *0.6551 | !~-421,1253,0 *0.4117 | !~285,4826,0 *0.3103
 unit k_l b horse 2000 saracen-rider 678,1352,180,500,130 Syrian allies :: Some writers say that they changed sides.
-741,691 | 780,433 | !649,-1216 @0.1-0.9 *0.8783 | !610,-958 *0.6957 | ~467,1805,0 *0.4421 | ~1382,4578,0 *0.3914
+741,691 | 780,433 | !800,-1650 @0.1-0.9 *0.8783 | !690,-1130 *0.6957 | ~467,1805,0 *0.4421 | ~1382,4578,0 *0.3914
 unit k_g b horse 1000 byzantine-rider 251,1566,180,300,110 Georgians and Armenians :: Christian kingdoms under Mongol rule.
-302,1107 | . | !289,-970 @0.1-0.9 *0.8479 | !329,-882 *0.6146 | !~333,1742,0 *0.3407 | ~1089,4856,0 *0.29
+302,1107 | . | !289,-1650 @0.1-0.9 *0.8479 | !380,-1100 *0.6146 | !~333,1742,0 *0.3407 | ~1089,4856,0 *0.29
 doubt disputed The date :: The battle is usually dated to 3 September 1260. The medieval account read for this replay gives 8 September.
 doubt disputed How Kitbuqa died :: He was killed in the fight, or his horse fell, he was captured and then beheaded.

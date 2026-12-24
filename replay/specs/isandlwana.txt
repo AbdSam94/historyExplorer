@@ -22,9 +22,9 @@ phase 45 The line breaks :: Durnford's riders hold a stream bed against the left
 phase 45 In the camp :: The right horn has already come round behind the rock. Men fight back to back among the tents. At this hour the sun goes dark in an eclipse. :: attested=The way back cut off, the last stands and the eclipse at about half past two.
 phase 60 News for London :: Some 1,300 of the soldiers and their African allies are dead. It is the worst defeat of the empire by an African army. The British come back with more men, and by July they burn Ulundi. :: attested=The losses and the end of the war in July.
 unit z_ch a foot 8000 zulu:.45,zulu-javelin:.45,zulu-gunner:.1 -300,-4200,0,1200,200 The chest :: Several regiments, led by Ntshingwayo kaMahole.
-. | -300,-2300,0,1700,180 | !-150,-1150,0,1400,150 *0.93 | !0,-330 *0.87 | !200,0,0,900,250 *0.84 | .
+. | -300,-2300,0,1700,180 | !-150,-760,0,1400,150 *0.93 | !0,-330 *0.87 | !200,0,0,900,250 *0.84 | .
 unit z_l a foot 5000 zulu:.45,zulu-javelin:.45,zulu-gunner:.1 -1300,-4200,0,700,200 The left horn :: Young men of the iNgobamakhosi and others.
-. | -1700,-2300,0,800,150 | !-1950,300,60,800,130 *0.95 | !-1100,650,70 *0.9 | !0,450,80 *0.86 | .
+. | -1700,-2300,0,800,150 | !-1560,520,80,800,130 *0.95 | !-1100,650,70 *0.9 | !0,450,80 *0.86 | .
 unit z_r a foot 4000 zulu:.45,zulu-javelin:.45,zulu-gunner:.1 700,-4300,0,600,180 The right horn :: They ran round behind the hill.
 . | 900,-2700,10 | 1500,-900,0 | 1350,500,-30 | !750,500,-90 *0.94 | .
 unit z_re a foot 3500 zulu:.45,zulu-javelin:.45,zulu-gunner:.1 200,-4700,0,800,180 The reserve :: The older men. They went on to attack Rorke's Drift.

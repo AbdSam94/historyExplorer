@@ -28,11 +28,11 @@ phase 120 June 1215: the gates open :: The governor of the city takes poison. Th
 unit m_g a horse 20000 mongol -555,3169,180,1400,260 Genghis Khan :: He left before the second siege and waited in the cool north.
 !-555,2446 *0.9463 | -555,3114,0 | - | - | - | -
 unit m_s a horse 15000 mongol-lancer -3331,667,90,1100,240 Samuqa's riders :: A Mongol general of the Salji'ut clan.
-!-2563,389 *0.9463 | -2862,2335,0 *0.9104 | -2734,111,90 @0.4-1 | . *0.8925 | !-1196,-2280,150 *0.8567 | -1495,-723,90
+!-2563,389 *0.9463 | -2862,2335,0 *0.9104 | -2734,111,90 @0.4-1 | . *0.8925 | !-1000,-2600,120 @0-0.6 *0.8567 | -1495,-723,90
 unit m_j a foot 15000 jin-foot 2221,2613,220,1100,240 Shimo Ming'an's northern Chinese :: Khitan and Chinese soldiers who had left the Jin.
-!1708,1946,225 *0.9284 | 2093,2446,0 *0.8925 | 2007,1390,225 @0.2-1 | *0.8746 | . | 1495,667,250
+!1430,1330,225 @0-0.7 *0.9284 | 2093,2446,0 *0.8925 | 2007,1390,225 @0.2-1 | *0.8746 | . | 1495,667,250
 unit m_e a horse 10000 horse-archer 2648,-1835,270,900,220 Riders on the southern roads :: They let no wagon through.
-!2136,-1279,300 *0.9642 | 2862,389,0 | 1837,-1724,250 @0.4-1 | . | !427,-2446,180 *0.9104 | 726,-1390,0
+!2136,-1279,300 *0.9642 | 2862,389,0 | 1837,-1724,250 @0.4-1 | . | !330,-2560,235 @0-0.6 *0.9104 | 726,-1390,0
 unit m_t a gun 30 traction-trebuchet 214,2780,180,700,50 Stone throwers :: Built by Chinese engineers. The number is a guess.
 !214,2224 | 214,3058 | - | - | - | -
 unit j_n b foot 6000 chinese-crossbow 0,973,0,2200,60 Northern wall :: Crossbows, stone throwers and pots of burning oil.

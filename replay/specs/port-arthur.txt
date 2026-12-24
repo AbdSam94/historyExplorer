@@ -35,7 +35,7 @@ unit j_11 a foot 32000 japanese-1904 -1900,-2300,10,900,250 11th Division :: Fro
 unit j_9 a foot 32000 japanese-1904 -600,-2400,5,900,250 9th Division :: From Kanazawa.
 !-650,-600,5 *0.78 | -550,-750 | !-450,-620 *0.72 | . | !-420,-450 *0.66 | -300,300
 unit j_1 a foot 32000 japanese-1904 1500,-2300,0,1000,250 1st Division :: From Tokyo.
-!1900,-300,0 *0.86 | 1950,-150 | !2050,500,0,800,250 *0.62 | 2050,700 | . | 1200,1100
+!1900,0,0 *0.86 | 1950,-150 | !2050,500,0,800,250 *0.62 | 2050,700 | . | 1200,1100
 unit j_7 a foot 18000 japanese-1904 2600,-3400,0,700,250 7th Division :: From Hokkaido, sent in November.
 - | - | !2300,450,-10 *0.66 | 2250,650 | . | 1700,1200
 unit j_re a foot 34000 japanese-1904 200,-2900,0,1200,250 Reserve brigades :: 

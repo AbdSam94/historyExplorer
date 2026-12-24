@@ -21,13 +21,13 @@ phase 60 Music at noon :: Then music starts on the Yuan ships. The Song think th
 phase 90 The chain becomes a trap :: A horn sounds and arrows fly. Ship after ship is taken, and the chained fleet cannot move. Zhang Shijie cuts loose with about a dozen ships. :: attested=The horn, the attack and the breakout of about a dozen ships. ; disputed=What happened to Zhang Shijie later.
 phase 60 Into the sea :: Minister Lu Xiufu takes the emperor on his back and jumps. Both drown, and thousands follow. For the first time all of China has a foreign ruler. :: attested=The death of Lu Xiufu and the emperor. ; disputed=The toll of 100,000 dead.
 unit y_m a ship 110 junk -137,-2817,0,700,200 Zhang Hongfan :: A Chinese general in Kublai's service.
--137,-2224 | -137,-1927 | . | -69,-1260 | !0,-667 *0.9203 | .
+-137,-2224 | -137,-1927 | . | -69,-1260 | !0,-480 *0.9203 | !0,-190
 unit y_s a ship 70 junk -1237,-2965,10,460,200 Southern group :: Sailors who had served the Song before.
--1237,-2372 | -1168,-2002 | . | -1099,-1334 | !-893,-741 *0.9303 | .
+-1237,-2372 | -1168,-2002 | . | -1099,-1334 | !-960,-520 *0.9303 | !-1000,-230,0
 unit y_e a ship 60 junk 1237,-2521,330,440,200 Eastern group :: It closed the way along the coast.
-1237,-1927 | 1168,-1557 | . | 1031,-1112 | !893,-667,320 *0.9303 | .
+1237,-1927 | 1168,-1557 | . | 1031,-1112 | !930,-520,345 *0.9303 | !950,-230,0
 unit y_n a ship 60 junk -790,4300,180,200,400 Northern group, Li Heng :: It came down through the gap with the falling tide.
--632,3336 | . | !-344,741,180,500,180 *0.9004 | -481,1186 | !-275,667 *0.8805 | .
+-632,3336 | . | !-344,420,180,500,180 @0-0.6 *0.9004 > -344,900 @0.7-1 | -481,1186 | !-275,400 *0.8805 | !-275,155
 unit s_c b ship 400 junk 0,-148,180,900,260 Centre, with the emperor's ship :: Palace, ministries and army on the water.
 . | . *0.9899 | !*0.9799 | . | !*0.4461 | !*0.0432
 unit s_w b ship 300 junk -1031,-185,180,800,260 Western end :: Families lived on the ships.

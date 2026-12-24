@@ -143,7 +143,7 @@
   {
    "start": "04:00",
    "end": "06:00",
-   "play": 45,
+   "play": 52,
    "title": "August 1904: the first assault",
    "text": "Japan and Russia fight over Manchuria and Korea. General Nogi, who took this town in one day ten years before, storms the forts. In six days about 16,000 of his men fall.",
    "sure": [
@@ -765,7 +765,7 @@
     [
      "05:36",
      1900.0,
-     -300.0,
+     0.0,
      0.0,
      1000.0,
      250.0,
@@ -777,7 +777,7 @@
     [
      "06:00",
      1900.0,
-     -300.0,
+     0.0,
      0.0,
      1000.0,
      250.0,
@@ -789,7 +789,7 @@
     [
      "06:06",
      1900.0,
-     -300.0,
+     0.0,
      0.0,
      1000.0,
      250.0,

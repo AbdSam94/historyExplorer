@@ -35,7 +35,7 @@ unit u_big a ship 2 carrier 3500,2700,-120,300,200 Enterprise and Hornet :: Two 
 unit u_york a ship 1 carrier 3300,3150,-120,100,150 Yorktown :: Frank Jack Fletcher's flagship. She had been patched up at Pearl Harbor in three days.
 3200,3050 | 3050,2900 | 2950,2800 | . | . | . | *0.02
 unit u_esc a ship 23 steam 3450,2900,-120,1000,700 American cruisers and destroyers :: They guarded the three carriers.
-3330,2820 | 3180,2700 | 3050,2600 | . | . | . | . *0.96
+3330,2820 | 3180,2700 | 3050,2600 | . | ! | . | . *0.96
 unit u_isl a plane 52 flying-fortress:0.35,dauntless:0.65 1140,-4300,-30,500,300 Aircraft from Midway :: Torpedo planes, dive bombers and B-17s that flew from the island.
 - | !-2300,1500 @0-0.7 *0.67 | 900,-4200,150 @0-1 *0.67 | - | - | - | -
 unit u_tor a plane 41 devastator 3000,2500,-115,400,200 Torpedo squadrons :: Devastator aircraft, slow and out of date.
@@ -51,7 +51,7 @@ unit j_three b ship 3 carrier -3000,2500,140,500,300 Akagi, Kaga and Sōryū :: 
 unit j_hir b ship 1 carrier -2700,2700,140,100,150 Hiryū :: The fourth carrier, a little apart from the others. It escaped the first attack.
 -2350,2250 | -1900,1850 | -1550,1750,40 @0-1 | . | -1450,1900 | !. | *0.02
 unit j_esc b ship 17 steam -2900,2550,140,1300,900 Japanese battleships, cruisers and destroyers :: The escort of the carriers.
--2550,2080 | -2100,1600 | -1720,1400,40 @0-1 | . | -1600,1600 | -1550,1700 | -2700,1900,-90
+-2550,2080 | !-2100,1600 | !-1720,1400,40 @0-1 | ! | -1600,1600 | !-1550,1700 | -2700,1900,-90
 unit j_mid b plane 108 val:0.33,kate:0.33,zero:0.33 -2500,1900,150,700,400 First strike on Midway :: Bombers, torpedo planes and fighters in about equal numbers.
 !1140,-4250 @0-0.68 *0.9 | -2100,1500,-30 @0-0.95 | - | - | - | - | -
 unit j_h1 b plane 24 val -1500,1800,80,300,200 Hiryū's dive bombers :: 18 dive bombers and 6 fighters.

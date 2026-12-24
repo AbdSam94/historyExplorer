@@ -23,14 +23,16 @@ phase 120 Wood from the ships :: On 17 June ships reach Jaffa with timber and to
 phase 90 14 July: two sides at once :: Godfrey attacks from the north, Raymond from the south. The garrison answers with stones and fire. Raymond's tower gets stuck and burns. :: attested=The double attack. ; disputed=How Raymond's tower was lost.
 phase 60 15 July: over the wall :: Godfrey's tower reaches the northern wall. Around midday two brothers from Tournai are the first to cross. The gates are opened, and the defenders run. :: attested=The crossing in the north, with Ludolf of Tournai first.
 phase 90 The massacre :: The crusaders kill people in the streets, houses and holy places, Muslims and Jews together. The governor gives up the Tower of David and may leave. :: attested=The massacre and the surrender of the tower. ; disputed=The number of dead: from 3,000 in modern studies to 70,000 in later Arab books.
+shoots f_s arrow
+play 6 37
 unit j_g a foot 4200 norman-foot:0.83,norman-archer:0.1,crusader-crossbow:0.07 662,-1824,0,560,140 Godfrey of Bouillon :: Four days before the end he moved his tower to a weaker part of the wall.
-. | !284,-1156 *0.9576 | -662,-1824,0 *0.9364 | !-511,-1245 *0.8728 | !-379,-556 @0.4-1 *0.8198 | -189,-111 *0.8092
+. | !284,-1156 *0.9576 | -662,-1824,0 *0.9364 | !-511,-1245 *0.8728 | !-470,-170,0,400,140 @0.3-0.9 *0.8198 | -189,-111 *0.8092
 unit j_f a foot 3800 norman-foot:0.83,norman-archer:0.1,crusader-crossbow:0.07 0,-1779,0,520,140 Robert of Flanders and Robert of Normandy :: Before the northern gate.
 . | !-246,-1201 *0.9576 | 132,-1890,0 *0.9364 | !57,-1201 *0.8728 | !132,-623 @0.5-1 *0.8304 | 246,-44 *0.8092
 unit j_t a horse 700 norman-knight 1703,-1223,310,260,100 Tancred :: A young Norman, camped in the north-west.
 . | 1609,-1112 *0.9788 | . | !1192,-778 *0.9258 | -95,-934,0,120,120 @0.5-0.8 | -700,-111,0,160,100 @0-0.4 *0.9152
 unit j_r a foot 4300 norman-foot:0.83,norman-archer:0.1,crusader-crossbow:0.07 1893,334,270,520,140 Raymond of Toulouse :: The richest leader, with the men of southern France.
-662,2002,180 | !606,1690 *0.9576 | 662,2002 *0.9364 | !606,1646 *0.735 | . @0-0.1 *0.682 | 473,778 @0-0.4 *0.6714
+662,2002,180 | !400,1390,200 @0-0.5 *0.9576 | 662,2002 *0.9364 | !400,1390,200 @0-0.4 *0.735 | . @0-0.1 *0.682 | 473,778 @0-0.4 *0.6714
 unit j_n a gun 1 siege-tower -568,-1557,0,30,30 Godfrey's tower :: Three floors high, covered with hides.
 - | - | . | -511,-1156 | -492,-1068 | .
 unit j_s a gun 1 siege-tower 549,1846,180,30,30 Raymond's tower :: Built by sailors from Genoa.
