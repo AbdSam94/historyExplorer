@@ -36,7 +36,7 @@
 .phone #play[data-now=on]::before{width:15px;height:17px;border:solid #fff;border-width:0 5px;margin:0}
 .phone #play[data-now=again]::before{width:17px;height:17px;border:3px solid #fff;border-right-color:transparent;border-radius:50%;margin:0;transform:rotate(45deg)}
 .phone #scrub{height:32px;margin-top:-10px}.phone #marks button{min-height:26px}
-.phone #speed{width:58px;padding:0 4px;min-height:44px}.phone #say{padding:0 11px}.phone #say span{display:none}
+.phone #speed{width:58px;padding:0 4px;min-height:44px}.phone #say{flex-direction:column;justify-content:center;gap:0;min-width:60px;padding:3px 6px;font-size:12px;line-height:1.15;font-weight:500;white-space:normal}.phone #say:not([aria-pressed=true]){background:var(--tint)}.phone #say span{display:block;max-width:76px}.phone #say[hidden],.phone #say2[hidden]{display:none}.phone #say2{display:block}
 /* cards and pages over the picture */
 .phone #info{width:calc(100% - 2*var(--gap))}
 .phone dialog{width:100%;max-width:100%;max-height:min(88dvh,calc(100% - 32px));margin:auto 0 0;border-radius:16px 16px 0 0;overscroll-behavior:contain}.phone dialog>div{padding:18px 16px 28px}.phone .shut{margin-bottom:-44px}
@@ -53,7 +53,7 @@
 .phone :is(#over,#info,#unitkey){bottom:var(--gap)}.phone #unitkey,.phone #info{inset-inline-start:calc(var(--side-w) + var(--gap))}.phone #info{width:min(320px,calc(100% - var(--side-w) - 90px))}
 .phone #over{inset-inline-end:calc(var(--gap) + 56px)}
 .phone #menu{max-height:calc(100% - 2*var(--gap))}
-.phone #dock>div{grid-area:2/1/3/-1}.phone #play{grid-area:3/1}.phone #say{grid-area:3/3}.phone #speed{grid-area:3/4}
+.phone #dock>div{grid-area:2/1/3/-1}.phone #play{grid-area:3/1}.phone #say{grid-area:3/3}.phone #speed{grid-area:3/4}.phone #say{flex-direction:row;gap:6px;font-size:15px;padding:0 12px}.phone #say span{max-width:none}
 .phone #mapcap{width:var(--side-w);inset-inline:0 auto;inset-block:0;border-radius:0;padding-top:58px;overflow-y:auto;align-content:start}.phone #mhead .fold{display:none}.phone #mbody[hidden]{display:grid!important}
 .phone dialog{width:min(640px,calc(100% - 24px));margin:auto auto 0}
 }

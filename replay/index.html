@@ -38,7 +38,7 @@ button,select{font:inherit;color:inherit;background:var(--tint);border:0;border-
 .seg button{min-height:36px;padding:0 12px;font-size:15px;white-space:nowrap;font-weight:500}.seg [aria-pressed=true]{display:none}
 #tools{position:absolute;inset-inline-end:var(--gap);top:var(--gap);display:grid;width:54px;overflow:hidden;gap:1px;background:var(--line)}
 #tools button{min-height:44px;padding:0;background:var(--bg);border-radius:0;font-size:14px;font-weight:500}#zin,#zout{font-size:26px!important;line-height:1}
-#tools button[aria-pressed=true],#tools button[aria-pressed=true]:hover{background:#14272e;color:#fff}
+#tools button[aria-pressed=true],#tools button[aria-pressed=true]:hover{background:var(--ink);color:var(--bg)}
 #plan{display:none!important}.flat #plan{display:block!important;width:100%;height:100%}.flat #tags button:not(.place){font-size:12px;min-height:20px;padding:1px 5px}.flat #tags .place{font-size:15px}.flat.dark #tags .place{color:#eef3fa;text-shadow:0 0 3px #101a30,0 0 6px #101a30,0 0 10px #101a30}.flat #bar:has(#cardbody[hidden]){width:auto;max-width:calc(100% - 2*var(--gap) - 66px)}.flat #over,.flat #top,.flat .turn,body:not(.flat) #key,body:not(.flat) #tags em{display:none}
 #tags em{font-style:normal;font-weight:400;margin-inline-start:6px;font-variant-numeric:tabular-nums lining-nums}html[dir=rtl] #tags em{margin-inline:0 6px}#key{font-size:14px;color:var(--soft);padding:4px 6px;line-height:1.35}
 #over{inset-inline-end:var(--gap);bottom:calc(var(--dock) + var(--gap));overflow:hidden}#overmap{display:block;width:210px;height:150px;touch-action:none;cursor:pointer}#over .fold{position:absolute;inset-inline-end:0;top:0;z-index:1}#over .fold::before{box-shadow:0 1px 4px #0003}#overmap[hidden]+*{display:none}
@@ -47,7 +47,7 @@ button,select{font:inherit;color:inherit;background:var(--tint);border:0;border-
 #menu{inset-inline-end:calc(var(--gap) + 62px);top:var(--gap);width:190px;padding:8px;display:grid;gap:6px;z-index:2;max-height:calc(100% - var(--dock) - 2*var(--gap));overflow-y:auto}
 .pills{display:grid;gap:4px}.pills+.pills:not([hidden]){border-top:1px solid var(--line);padding-top:6px}
 .pill{min-height:40px;font-size:15px;font-weight:500;text-align:start;background:none;padding:0 12px}
-.pill[aria-pressed=true]{background:#14272e;color:#fff}
+.pill[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .turn{display:grid;grid-template-columns:1fr 1fr;gap:4px}.turn button{min-height:40px;padding:0;font-size:15px}
 .bare #over,.bare #bar,.bare #cap,.bare #tags,.bare #info,.bare #menu,.bare #mapcap{display:none!important}
 #forces{padding:2px 0;min-height:0;display:grid;gap:2px;text-align:start;font-weight:400;background:none;border-radius:4px;width:100%}

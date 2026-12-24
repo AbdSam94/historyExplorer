@@ -1730,7 +1730,7 @@
      0.1
     ]
    ],
-   "marker": "light",
+   "faceless": true,
    "from": "05:31",
    "until": "06:15"
   },
@@ -1909,7 +1909,7 @@
      0.1
     ]
    ],
-   "marker": "light",
+   "faceless": true,
    "from": "05:31",
    "until": "06:15"
   },
@@ -2088,7 +2088,7 @@
      0.1
     ]
    ],
-   "marker": "light",
+   "faceless": true,
    "from": "05:31",
    "until": "06:15"
   },

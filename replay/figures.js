@@ -129,12 +129,14 @@ function man(k, o) {
   if (o.spots && o.cloak) for (let i = 0; i < 7; i++) k.box(V(-0.1 + 0.1 * (i % 3), 0.47 + 0.095 * ((i / 2) | 0), 0.137 - 0.016 * ((i / 2) | 0)), [0.034, 0.045, 0.02], o.spots, -0.16); // the skin of a leopard or wolf
   if (o.cloak) k.box(V(0, 0.6, 0.118), [0.29, 0.36, 0.028], o.cloak, -0.16).limb(V(-0.13, 0.76, 0.02), V(0.13, 0.76, 0.02), 0.06, 0.06, o.cloak, 1);
   k.limb(V(0, 0.75, 0), V(0, 0.83, 0), 0.05, 0.045, s, 1).ball(V(0, 0.88, 0), [0.135, 0.17, 0.155], s);
-  if (k.hi) k.box(V(0, 0.872, -0.08), [0.026, 0.045, 0.03], s).box(V(-0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12').box(V(0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12');
-  if (o.moustache && k.hi) k.box(V(0, 0.848, -0.08), [0.085, 0.02, 0.018], o.hair);
-  if (o.beard) k.ball(V(0, 0.835, -0.04), [0.115, 0.1, 0.1], o.hair);
+  const veil = o.faceless || k.faceless; // a religious figure: plain white cloth in place of a face
+  if (veil) o.head === 'conical' ? k.ball(V(0, 0.848, -0.048), [0.135, 0.115, 0.13], '#f4f0e6') : k.ball(V(0, 0.872, -0.022), [0.15, 0.2, 0.15], '#f4f0e6');
+  else if (k.hi) k.box(V(0, 0.872, -0.08), [0.026, 0.045, 0.03], s).box(V(-0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12').box(V(0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12');
+  if (o.moustache && k.hi && !veil) k.box(V(0, 0.848, -0.08), [0.085, 0.02, 0.018], o.hair);
+  if (o.beard && !veil) k.ball(V(0, 0.835, -0.04), [0.115, 0.1, 0.1], o.hair);
   if (hats[o.head]) hats[o.head](k, o, V(0, 0.9, 0));
   else if (o.head === 'conical') { // riveted iron cone with a nose guard
-    k.limb(V(0, 0.885, 0.005), V(0, 1.025, 0.005), 0.094, 0.018, o.metal || iron, 1.1).box(V(0, 0.875, -0.1), [0.022, 0.085, 0.014], o.metal || iron);
+    k.limb(V(0, 0.885, 0.005), V(0, 1.025, 0.005), 0.094, 0.018, o.metal || iron, 1.1); if (!veil) k.box(V(0, 0.875, -0.1), [0.022, 0.085, 0.014], o.metal || iron);
   } else if (o.head === 'helmet') { // Montefortino: a bronze bowl with a top knob, neck guard and cheek pieces
     k.dome(V(0, 0.895, 0), [0.175, 0.21, 0.195], o.metal || bronze).ball(V(0, 1.005, 0), [0.032, 0.035, 0.032], o.metal || bronze);
     if (k.hi) k.box(V(0, 0.895, 0.1), [0.13, 0.014, 0.05], o.metal || bronze, 0.4).box(V(-0.072, 0.86, -0.025), [0.014, 0.085, 0.06], o.metal || bronze).box(V(0.072, 0.86, -0.025), [0.014, 0.085, 0.06], o.metal || bronze);
@@ -372,10 +374,10 @@ window.Figures = {
     }
   },
   // two InstancedMeshes per look: detailed for soldiers near the camera, plain for the rest
-  make(look, count) {
+  make(look, count, faceless = false) {
     const horse = rig[look] || 0;
     return [true, false].map(hi => {
-      const k = builder(hi); (looks[look] || looks.spearman)(k); // an outfit nobody has described yet gets a plain spearman
+      const k = builder(hi); k.faceless = faceless; (looks[look] || looks.spearman)(k); // an outfit nobody has described yet gets a plain spearman
       const g = k.done(), move = new THREE.InstancedBufferAttribute(new Float32Array(count * 4), 4); move.setUsage(THREE.DynamicDrawUsage); g.setAttribute('move', move);
       const m = new THREE.InstancedMesh(g, animate(new THREE.MeshLambertMaterial({ vertexColors: true }), horse, style[look] || 1), count);
       m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(count * 3), 3); m.instanceColor.setUsage(THREE.DynamicDrawUsage); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);

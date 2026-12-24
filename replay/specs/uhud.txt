@@ -11,8 +11,8 @@ place hill 402 570 Archers' hill :: Fifty archers were told to stay here, whatev
 place hill -790 2127 Mount Uhud :: It covered the Muslims from behind.
 place camp -300 -1900 Meccan camp :: Position approximate.
 place camp -108 1148 Muslim camp :: Muhammad is not shown as a figure in this replay.
-duel 2 0.02-0.4 30,-85,180 :: b d_al arab-foot;light Ali lives :: a d_ta arab-foot Talha ibn Abi Talha dies :: Talha carried the standard of Mecca and called for a duel.
-duel 2 0.36-0.76 110,-85,180 :: b d_ha arab-foot;light Hamza lives :: a d_ut arab-foot Uthman ibn Abi Talha dies :: Uthman took up the standard when his brother Talha fell.
+duel 2 0.02-0.4 30,-85,180 :: b d_al arab-foot;noface Ali lives :: a d_ta arab-foot Talha ibn Abi Talha dies :: Talha carried the standard of Mecca and called for a duel.
+duel 2 0.36-0.76 110,-85,180 :: b d_ha arab-foot;noface Hamza lives :: a d_ut arab-foot Uthman ibn Abi Talha dies :: Uthman took up the standard when his brother Talha fell.
 play 2 34
 view 2 70,-85,240,-60,16
 phase 90 06:30 Seven hundred against three thousand :: A year after Badr the Meccans are back with 3,000 men. On the way out of Medina, 300 of Muhammad's 1,000 men turn round and go home. :: attested=The 300 who left with Ibn Ubayy.

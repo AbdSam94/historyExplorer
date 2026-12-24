@@ -17,7 +17,7 @@ place opencamp -250 -120 Muslim camp :: Muhammad led the defence from here. He i
 place opencamp;size=420 -950 2150 Camp of the Quraysh :: Position approximate.
 place opencamp;size=420 1000 2350 Camp of the Ghatafan :: Position approximate.
 place town;size=500;style=desert;landmark=null 200 -1750 Medina :: The town was a group of villages between palm gardens.
-duel 4 0.32-0.9 80,265,0 :: a d_al arab-foot;light Ali lives :: b d_am arab-foot Amr ibn Abd al-Wudd dies :: Amr was an old and famous fighter. He called for a duel, and Ali met him.
+duel 4 0.32-0.9 80,265,0 :: a d_al arab-foot;noface Ali lives :: b d_am arab-foot Amr ibn Abd al-Wudd dies :: Amr was an old and famous fighter. He called for a duel, and Ali met him.
 play 4 30
 view 4 80,265,240,-60,16
 change Camp of the Quraysh :: {"wrecked":"13:00"}

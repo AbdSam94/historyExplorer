@@ -422,7 +422,8 @@ function moveCompanies(s, dt) {
 // how each kind of unit behaves: horse = strides like one; ratio = length over width of its space; machines never fall over like men
 const KINDS = { foot: {}, light: {}, horse: { horse: true, ratio: 1.7 }, elephant: { horse: true, ratio: 6 }, cattle: { horse: true, ratio: 1.7, few: 250, loose: 3 }, chariot: { horse: true, ratio: 2, few: 40 }, gun: { machine: 'wreck', ratio: 1.5, few: 24 }, tank: { machine: 'wreck', ratio: 2, few: 40, dust: true }, ship: { machine: 'sink', ratio: 2.5, few: 36 }, plane: { machine: 'crash', ratio: 1, few: 24, up: 260 } };
 function buildUnit(d) {
-  if (d.duel || d.marker) d.size ??= 3; // single fighters are drawn three times as large as the men round them
+  if (d.marker) d.faceless = true; if (d.duel || d.marker) d.size ??= 3; // "faceless": religious figures. "marker" is the old name
+  // single fighters are drawn three times as large as the men round them
   const how = KINDS[d.kind] || KINDS.foot;
   const track = smoothTrack(d.track); if (d.lanes) track.lanes = { ...d.lanes, until: mins(d.lanes.until) }; const each = d.each || (how.few ? Math.max(1, Math.ceil(d.men / how.few)) : B.figure.men), n = Math.max(1, Math.round(d.men / each)), form = stateAt(track, mins(B.phases[1].end));
   const files = Math.max(1, Math.round(Math.sqrt(n * form[4] / form[5] * (how.ratio || 1)))), ranks = Math.ceil(n / files);
@@ -439,7 +440,7 @@ function buildUnit(d) {
   // From far away fewer, larger figures stand for the unit. This is the order in which they give way: every fourth man of every fourth rank stays longest.
   const stay = new Float32Array(n); for (let i = 0; i < n; i++) { const a = i % files, b = (i / files) | 0, h = hash(i * 9.7 + seed); stay[i] = a % 4 === 1 % files && b % 4 === 0 ? h / 16 : a % 2 === 1 % files && b % 2 === 0 ? 1 / 16 + h * 3 / 16 : 1 / 4 + h * 3 / 4; }
   const order = [...stay.keys()].sort((a, b) => stay[a] - stay[b]); order.forEach((i, q) => { stay[i] = (q + 0.5) / n; });
-  const meshes = d.look.map(([name], l) => Figures.make(Figures.dressed(name), look.reduce((a, v) => a + (v === l), 0)));
+  const meshes = d.look.map(([name], l) => Figures.make(Figures.dressed(name), look.reduce((a, v) => a + (v === l), 0), d.faceless));
   const hauled = d.kind === 'ship' && d.hauled ? meshes.push(Figures.make('hauled-ship', n)) - 1 : 0; // the same ships without sail and oars, for the way over land
   // the way over the sea: tanks stand on landing craft, and "craft" names the boat that carries other troops, one for many figures
   const boat = d.craft || (d.kind === 'tank' ? 'landing-craft' : ''), few = d.craft ? clamp(Math.round(Math.min(n / 14, form[4] * form[5] / 2500)), 2, 16) : n;
@@ -468,7 +469,7 @@ function poseUnits(s, dt) {
   const ease = dt ? 1 - Math.exp(-dt * 7) : 1; drift = dt ? 1 - Math.exp(-dt * 1.5) : 1;
   moveCompanies(s, dt);
   for (const u of units) {
-    if (t < u.from || t >= u.until) { u.gone = true; u.shown = false; if (u.d.marker) shine(u, t); u.yaw.fill(NaN); continue; }
+    if (t < u.from || t >= u.until) { u.gone = true; u.shown = false; u.yaw.fill(NaN); continue; }
     u.shore = shoreOf(u, t, pace);
     const horse = u.how.horse, { pos, yaw, move, seat } = u; let sx = 0, sz = 0, live = 0, fell = 0;
     let front = 0, edges = 0, rear = 0, all = 0; for (const [a, b, who] of u.fights) { const w = clamp(Math.min(t - a, b - t) / 2 + 0.5, 0, 1); if (who === 'front') front = Math.max(front, w); if (who === 'edges') edges = Math.max(edges, w); if (who === 'rear') rear = Math.max(rear, w); if (who === 'all') all = Math.max(all, w); }
@@ -494,18 +495,9 @@ function poseUnits(s, dt) {
       move[m + 2] += (fight - move[m + 2]) * ease; if (move[m + 2] < 0) move[m + 2] = 0;
       pos[p] = x; pos[p + 1] = groundY(x, z); pos[p + 2] = z; sx += x; sz += z;
     }
-    if (live) { sx /= live; sz /= live; } else if (u.n === 1) { sx = pos[0]; sz = pos[2]; } u.fell = fell; u.mid.set(sx, groundY(sx, sz) + u.up + B.figure.height * (u.how.machine === 'sink' ? 4 : u.d.duel || u.d.marker ? 1.35 * u.d.size : 2.3), sz); if (u.d.marker) shine(u, t);
+    if (live) { sx /= live; sz /= live; } else if (u.n === 1) { sx = pos[0]; sz = pos[2]; } u.fell = fell; u.mid.set(sx, groundY(sx, sz) + u.up + B.figure.height * (u.how.machine === 'sink' ? 4 : u.d.duel || u.d.marker ? 1.35 * u.d.size : 2.3), sz);
     u.gone = t < u.from || t >= u.until;  u.shown = !u.gone && (live > u.n * 0.06 || !!(u.d.duel || u.d.marker)) && Math.abs(sx) < T.half && Math.abs(sz) < T.half && !(u.d.labelFrom && t < mins(u.d.labelFrom));
   }
-}
-// "marker": "light" stands for a person who is not shown: a soft column of light on the ground, and the name
-function shine(u, t) {
-  const H = B.figure.height * u.d.size; if (!u.beam) {
-    u.beam = new THREE.Group(); const glow = (geo, shade) => { const n = geo.attributes.position, c = new Float32Array(n.count * 3); for (let i = 0; i < n.count; i++) { const v = shade(n.getX(i), n.getY(i), n.getZ(i)); c.set([v, v * 0.93, v * 0.74], i * 3); } geo.setAttribute('color', new THREE.BufferAttribute(c, 3)); const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); m.renderOrder = 5; u.beam.add(m); };
-    for (const [r, v] of [[0.34, 0.1], [0.25, 0.1], [0.16, 0.12]]) glow(new THREE.CylinderGeometry(r * 0.8, r, 1.9, 28, 8, true).translate(0, 0.95, 0), (x, y) => v * Math.max(0, 1 - y / 1.9) ** 1.5);
-    glow(new THREE.RingGeometry(0.01, 0.75, 36, 6).rotateX(-Math.PI / 2).translate(0, 0.03, 0), (x, y, z) => 0.5 * Math.max(0, 1 - Math.hypot(x, z) / 0.75) ** 1.4); scene.add(u.beam);
-  }
-  u.beam.visible = !u.gone; u.beam.position.set(u.pos[0], u.pos[1], u.pos[2]); u.beam.scale.setScalar(H * (u.died[0] <= t ? 0.55 : 1));
 }
 // "flag": a colour or a list of colours: some men of the unit carry flags
 function fly(u, H) {
@@ -522,7 +514,7 @@ function fillMeshes() {                 // write the figures into the detailed o
     if (u.d.tied) tieShips(u, clockAt(sec));
     const fill = u.meshes.map(() => [0, 0]), H = B.figure.height * (u.d.size || 1), most = u.how.machine ? 2.2 : 4.5, few = Math.min(1, 6 / u.n);
     const grow = q => clamp(q * least / H, 1, most); u.big = grow(u.mid.distanceTo(camera.position));
-    for (let i = 0; i < u.n && !u.gone && !u.d.marker; i++) {
+    for (let i = 0; i < u.n && !u.gone; i++) {
       const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : crowd > 1 ? Math.max(grow(away), lerp(1, crowd, clamp((away - 240) / 500, 0, 1))) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
       if (!come) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible

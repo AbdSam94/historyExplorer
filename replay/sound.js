@@ -18,17 +18,19 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   const fx = pill('Battle sounds', async () => { soundsOn = !soundsOn; keep(); fx.setAttribute('aria-pressed', soundsOn); if (soundsOn) await openMixer(); });
   fx.setAttribute('aria-pressed', soundsOn);
   // Narration has its place in the play bar, where it is seen; on a small screen only its picture shows
-  const say = pill('', () => { voiceOn = !voiceOn; keep(); say.setAttribute('aria-pressed', voiceOn); spoken = -1; if (voiceOn) unlock(); else voice.pause(); }), dock = document.getElementById('dock');
+  const say = pill('', () => { voiceOn = !voiceOn; keep(); told(); spoken = -1; if (voiceOn) unlock(); else voice.pause(); }), dock = document.getElementById('dock');
   say.id = 'say'; say.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9zM14.5 8.2v7.6a4.2 4.2 0 0 0 0-7.6zM14.5 4.6v2.2a5.6 5.6 0 0 1 0 10.4v2.2a7.7 7.7 0 0 0 0-14.8z"/></svg><span>Narration</span>';
-  const word = say.lastChild; say.setAttribute('aria-pressed', voiceOn); say.setAttribute('aria-label', 'Narration'); say.hidden = true;
+  const word = say.lastChild; say.setAttribute('aria-label', 'Narration'); say.hidden = true;
+  const also = pill('Narration', () => say.click()); also.id = 'say2'; also.hidden = true; // the same switch once more beside the battle sounds, shown on phones only (phone.css)
+  function told() { for (const b of [say, also]) b.setAttribute('aria-pressed', voiceOn); } told();
   if (dock) {
-    const look = document.createElement('style'); look.textContent = '#dock{grid-template-columns:auto minmax(0,1fr) auto auto}#say{display:flex;align-items:center;gap:6px;width:auto;min-height:44px;white-space:nowrap}#say[hidden]{display:none}@media(max-width:600px){#say{padding:0 10px}#say span{display:none}}';
+    const look = document.createElement('style'); look.textContent = '#say2{display:none}#dock{grid-template-columns:auto minmax(0,1fr) auto auto}#say{display:flex;align-items:center;gap:6px;width:auto;min-height:44px;white-space:nowrap}#say[hidden]{display:none}@media(max-width:600px){#say{padding:0 10px}#say span{display:none}}';
     document.head.append(look); document.getElementById('speed').before(say);
   }
   const named = () => { word.textContent = window.lang && window.lang.now !== 'en' && !lines?.from.code ? 'Narration in English' : 'Narration'; };
   function choose() { // the recording in the chosen language, or the English one
     const own = takes?.[window.lang?.now], v = own?.at?.length === B.phases.length ? { ...own, code: window.lang.now } : takes; if (v?.at?.length !== B.phases.length) return;
-    const other = lines && v !== lines.from && v.code !== lines.from.code; lines = Object.assign(v.at, { from: v }); say.hidden = false; say.title = v.voice || ''; named();
+    const other = lines && v !== lines.from && v.code !== lines.from.code; lines = Object.assign(v.at, { from: v }); say.hidden = also.hidden = false; say.title = v.voice || ''; named();
     if (other) { voice.pause(); voice.loaded = false; ready = null; spoken = -1; if (voiceOn) unlock(); }
   }
   (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { takes = v; choose(); }).catch(() => {});
@@ -49,7 +51,7 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
     const mine = ready = fetch(`audio/${name}`).then(r => { if (!r.ok) throw new Error('narration answered ' + r.status); return r.blob(); })
       .then(b => part ? b.slice(...part, name.endsWith('webm') ? 'audio/webm' : 'audio/mpeg') : b).then(b => { if (mine !== ready) throw new Error('another language was chosen'); return b; }).then(b => new Promise((ok, no) => { voice.onloadedmetadata = ok; voice.onerror = part || !name.endsWith('webm') ? no : () => { voice.onerror = no; voice.src = `audio/${name}`; }; voice.src = URL.createObjectURL(b); })) // Safari before 17.5 plays WebM only from its own address
       .then(() => { if (mine === ready) voice.loaded = true; })
-      .catch(e => { if (mine !== ready) return; console.error(e); ready = null; voiceOn = false; say.setAttribute('aria-pressed', false); word.textContent = say.title = 'Narration failed, try again'; });
+      .catch(e => { if (mine !== ready) return; console.error(e); ready = null; voiceOn = false; told(); word.textContent = say.title = 'Narration failed, try again'; });
   }
   function speak(i, into) { const [at, long] = lines[i]; spoken = i; waited = heard = 0; over = into >= long; voice.currentTime = at + (into < 1.5 ? 0 : Math.min(into, long)); }
   const checkEnd = () => { if (spoken >= 0 && lines && voice.loaded && voice.currentTime >= lines[spoken][0] + lines[spoken][1] + 0.1) { over = true; voice.pause(); } };

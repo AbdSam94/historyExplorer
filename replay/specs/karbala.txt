@@ -12,6 +12,7 @@ place camp 0 630 Husayn's tents :: Tied together, with a burning ditch behind th
 place camp -200 -1300 Umayyad camp :: Position approximate.
 place water 900 -1500 To the Euphrates :: The way to the water was closed for three days.
 extra h_rh,h_lh
+faceless h_c
 phase 120 06:30 Seventy-two :: Husayn, grandson of the Prophet Muhammad, has refused to accept Yazid as caliph. With his family and a few dozen companions he is stopped at Karbala by some 4,000 men and kept from the water. :: attested=The numbers in most accounts and the closed way to the river. ; disputed=Shia tradition gives an army of up to 30,000.
 phase 60 Al-Hurr changes sides :: Husayn speaks to the men in front of him. Al-Hurr, who had first stopped him on the road, comes over and dies on his side. :: attested=The speech and al-Hurr's choice.
 phase 120 Arrows and duels :: Volleys of arrows are followed by single fights. Attacks on both wings are beaten back. Husayn's horses are shot down, and the riders fight on foot. :: attested=The arrows, the duels and the failed attacks on the wings.

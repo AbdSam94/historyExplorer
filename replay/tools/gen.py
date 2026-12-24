@@ -15,7 +15,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  breach R,F,WIDTH FROM OPEN               (in the wall named just before: damaged from phase FROM on, open from phase OPEN on; 4.5 is the middle of phase 4)
  ruin NAME :: PHASE=SHARE PHASE=SHARE ... (share of the houses of this town that are destroyed at that time, even steps in between; the end of the last phase is its number + 1)
  duel K A-B R,F,H :: SIDE ID LOOK NAME dies|lives :: SIDE ID LOOK NAME dies|lives :: ABOUT
-   two single fighters in the part A-B (0 to 1) of phase K; the first faces H, the second faces him. LOOK;light shows only a light with the name,
+   two single fighters in the part A-B (0 to 1) of phase K; the first faces H, the second faces him. LOOK;noface draws him without a face (religious figures; the Prophet Muhammad is never drawn),
    LOOK;horse a rider, LOOK;from=300 where he starts his run. Take the men out of a unit nearby, so that the totals stay right
  led ID,ID,... NAMES                     (who led these units, where the list of all leaders of the side would mislead)
  when PHASE_NUMBER TEXT                  (shown instead of the clock in a phase that happens on another day, such as "The next morning"; give its light in sky.txt)
@@ -35,6 +35,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  craft UNIT BOAT                         (the boat that carries the unit while it is on the sea)
  tied UNIT FROM [UNTIL]                  (ropes and planks between the ships of the unit, clock times)
  flag UNIT #COLOUR ...                  (flags carried by some of its men)
+ faceless ID,ID,...                     (units of religious figures: drawn without faces)
  extra ID,ID,...                        (units that are left out of the side's total: fled before the fight, came at the end, drawn twice)
  strength a|b TEXT                      (short words beside the side's total)
  trees KIND=SHARE ...                   (overrides the tree cover: olive, oak, poplar, bush, stone 0 to 1; groves a count)
@@ -97,6 +98,7 @@ def parse(id):
         elif k=='craft':a=v.split();S.setdefault('craft',{})[a[0]]=a[1]
         elif k=='flag':a=v.split();S.setdefault('flag',{})[a[0]]=a[1:] if len(a)>2 else a[1]
         elif k=='extra':S['extra']=set(v.split(','))
+        elif k=='faceless':S['faceless']=set(v.split(','))
         elif k=='strength':a=v.split(None,1);S.setdefault('strength',{})[a[0]]=a[1]
         elif k=='trees':S['trees']={a:float(x) for a,x in(y.split('=') for y in v.split())}
         elif k in('marsh','road'):S.setdefault(k,[]).append([[float(y) for y in x.split(',')] for x in v.split()])
@@ -186,6 +188,7 @@ def build(id,ground=True):
         e=dict(id=u['id'],side=u['side'],kind=u['kind'],label=u['label'],men=u['men'],led=S.get('led',{}).get(u['id'],F[u['side']]['led']),about=u['about'],sure='approximate',source='Unit sizes split a modern total; positions are a reconstruction.',look=u['look'],fight=fight,track=[[hm(q[0])]+q[1:] for q in out])
         if u['kind']=='plane':e['altitude']=130
         if u.get('hauled'):e['hauled']=True
+        if u['id'] in S.get('faceless',()):e['faceless']=True
         if u.get('bombs'):e['sortie']={'radius':u['bombs'],'bombs':True}
         if u.get('shore') or u['kind']=='ship' and not u.get('hauled'):shore.append((e,u.get('shore') or 'sea'))
         if on[0]:e['from']=hm(t[on[0]])
@@ -209,7 +212,7 @@ def build(id,ground=True):
             tr=[[hm(A)]+v(g*(1+go/14))+[hh,4,4,0,0,1,.1],[hm(M)]+v(g)+[hh,4,4,0,0,1,.1],[hm(Z-1)]+v(g)+[hh,4,4,0,0,1,.1],[hm(Z)]+v(g)+[hh,4,4,0,0,0 if w['dies'] else 1,.1]]
             if last-1>Z:tr.append([hm(last-1)]+tr[-1][1:])
             e=dict(id=w['id'],side=w['side'],kind='horse' if 'horse' in w['o'] else 'foot',label=w['label'],men=1,led=F[w['side']]['led'],about=d['about'],sure='approximate',source='The accounts name the fighters. The place on the field is a reconstruction.',look=[[w['look'],1.0]],duel=d['who'][1-i]['id'],fight=[[hm(M),hm(Z),'all']],track=tr)
-            if 'light' in w['o']:e['marker']='light'
+            if 'noface' in w['o']:e['faceless']=True
             e['from']=hm(A);e['until']=hm(last);units.append(e)
     for k,x in S.get('play',{}).items():need[k]=max(need[k],x)
     la,lo=S['at'];K=S['scale'];N=221;SP=50

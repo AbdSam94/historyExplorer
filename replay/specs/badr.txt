@@ -10,9 +10,9 @@ city Mecca 21.423 39.826 Home of the Quraysh
 place water -180 -330 The well :: The Muslims held this one and filled in the others.
 place camp 150 -900 The shelter :: Muhammad led the battle from here. He is not shown as a figure in this replay.
 place hill 100 1500 Far dune :: The Quraysh came over it.
-duel 3 0.03-0.5 -110,85,0 :: a d_ha arab-foot;light Hamza lives :: b d_sh arab-foot Shayba ibn Rabia dies :: Hamza was Muhammad's uncle. Shayba was one of the leading men of Mecca.
-duel 3 0.03-0.6 20,85,0 :: a d_al arab-foot;light Ali lives :: b d_wa arab-foot Al-Walid ibn Utba dies :: Ali was Muhammad's young cousin. Al-Walid was the son of Utba.
-duel 3 0.03-0.9 150,85,0 :: a d_ub arab-foot;light Ubayda ibn al-Harith lives :: b d_ut arab-foot Utba ibn Rabia dies :: They wounded each other. Hamza and Ali then came to help. Ubayda died of the wound on the way home.
+duel 3 0.03-0.5 -110,85,0 :: a d_ha arab-foot;noface Hamza lives :: b d_sh arab-foot Shayba ibn Rabia dies :: Hamza was Muhammad's uncle. Shayba was one of the leading men of Mecca.
+duel 3 0.03-0.6 20,85,0 :: a d_al arab-foot;noface Ali lives :: b d_wa arab-foot Al-Walid ibn Utba dies :: Ali was Muhammad's young cousin. Al-Walid was the son of Utba.
+duel 3 0.03-0.9 150,85,0 :: a d_ub arab-foot;noface Ubayda ibn al-Harith lives :: b d_ut arab-foot Utba ibn Rabia dies :: They wounded each other. Hamza and Ali then came to help. Ubayda died of the wound on the way home.
 play 3 34
 view 3 25,85,300,-50,17
 put {"kind":"camels","r":20,"f":-620,"width":320,"depth":70,"count":70,"note":"The seventy camels of the Muslim army, resting behind the line."}
