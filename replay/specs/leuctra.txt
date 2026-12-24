@@ -26,8 +26,8 @@ unit t_cv a horse 700 greek-rider -250,150,0,280,40 Boeotian cavalry :: Trained 
 . | !-200,480 *0.9854 | -650,500 | -700,750 *0.978 | -600,1300
 unit t_lt a light 800 light-greek 300,-420,0,400,40 Light troops :: Javelin men and camp servants.
 . | . | . | 350,-100 | 330,350
-unit s_sp b foot 2300 spartan -350,640,180,260,14 Spartans and Lacedaemonians :: 700 full citizens and their neighbours, twelve ranks deep, with the king.
-. | . | !. *0.9074 | !-330,800,180,250,20 *0.6759 | ~-250,1600 *0.6018
+unit s_sp b foot 2300 spartan -350,640,180,260,14 Spartans and Lacedaemonians :: 700 full citizens and their neighbours, twelve ranks deep, with the king. He was stretching his line to go round the Theban left when his own horsemen rode into it.
+. | -500,630,180,300,13 @0.1-0.7 | !-440,620,180 *0.9074 | !-330,800,180,250,20 *0.6759 | ~-250,1600 *0.6018
 unit s_al b foot 7700 hoplite 260,640,180,850,14 Allies of Sparta :: Men of the Peloponnese who had little wish to be there.
 . | . | . | 260,760 *0.9981 | ~150,1750 *0.9963
 unit s_cv b horse 1000 greek-rider -300,560,180,300,50 Spartan cavalry :: Weak and badly mounted.

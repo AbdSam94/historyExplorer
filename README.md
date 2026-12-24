@@ -14,6 +14,7 @@ A world map of history you can watch. Pick a century, a war or a campaign, press
 - **Search** over all of it, in three languages, with other names and small spelling mistakes.
 - **Campaigns**: 11 routes to follow stop by stop, such as those of Hannibal, Alexander, Saladin and Napoleon.
 - **Languages**: English, Arabic and Turkish. The narration follows the language you choose.
+- **Phones**: the app has its own layout on a phone, upright and sideways.
 
 ## How far to trust it
 
@@ -44,7 +45,7 @@ Plain JavaScript, HTML and CSS, with no framework and no build step. The 3D repl
 | Where | What |
 |---|---|
 | `index.html`, `app.js`, `map.js` | The world map, search, centuries and wars |
-| `borders.js`, `campaigns.js`, `events.js`, `search.js` | Borders, campaigns, event layers and search |
+| `borders.js`, `campaigns.js`, `events.js`, `search.js`, `sheet.js` | Borders, campaigns, event layers, search, and the list as a sheet on phones |
 | `data/` | Battles, wars, events, campaigns and reading lists |
 | `lang/`, `replay/lang/` | Arabic and Turkish. [`lang/README.md`](lang/README.md) explains how to add or correct texts |
 | `map/`, `borders/` | Relief images and border maps |

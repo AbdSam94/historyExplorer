@@ -12,7 +12,8 @@ wall 13 865,397 784,1239 270,1541 -203,1350 -419,508 First Wall :: The oldest li
 wall 13 865,397 1027,-79 649,-842 -68,-747 -351,-349 Third Wall :: Built in a hurry against the Romans.
 breach 307,-797,120 2 2.8
 wall 11 744,397 379,-79 27,-254 Second Wall :: Its exact line is not known.
-breach 200,-165,110 3 3.6
+breach 200,-165,36 3 3.05
+breach 200,-165,120 3.36 3.46
 wall 16 27,-254 -324,-318 -419,508 -135,508 27,-254 Temple Mount :: Herod's great platform.
 breach -62,-270,100 4.5 5.6
 place town;landmark=temple -189 159 The Temple :: Rebuilt by Herod and still new.
@@ -30,8 +31,10 @@ phase 150 Ramps and hunger :: The Romans raise ramps against the Antonia fortres
 phase 120 The Antonia is taken :: In early summer the fortress falls after a fight in the night. The daily sacrifice in the Temple stops. The front is now the Temple itself. :: attested=The fall of the Antonia and the end of the daily sacrifice in the summer.
 phase 120 The Temple burns :: The gates are set alight, and in August the Temple goes up in flames. Jews still mourn its loss every year on the Ninth of Av. :: attested=The burning of the Temple in August 70. ; disputed=Josephus says it burned against Titus's orders. Other writers say he ordered it.
 phase 120 The last quarter :: Simon's men hold the Upper City for another month. In September it falls too. Survivors are sold as slaves, and the Temple's treasures are carried through Rome. :: attested=The final assault in September. ; approximate=The dead are put at 20,000 to 30,000 by some modern historians.
-unit r_5 a foot 10000 legionary 135,-1827,0,900,90 Fifth and Fifteenth Legions :: They came from the camp on Mount Scopus.
+unit r_5 a foot 9000 legionary 135,-1827,0,900,90 Fifth and Fifteenth Legions :: They came from the camp on Mount Scopus.
 406,-1144,0,700,90 | !297,-874,0,560,80 *0.9674 | !203,-508,-20,420,90 *0.9239 | !27,-397,-10,300,120 *0.8913 | !-68,-238,-15,300,120 *0.8587 | !203,286,20,420,100 *0.8261
+unit r_pk a foot 1000 legionary 250,-1700,0,220,50 Picked men with Titus :: They went in through the second wall by a narrow gap, were driven out again, and came back four days later when the gap was wider.
+250,-1050 | 230,-520 *0.98 | !210,-20,0,90,80 @0.05-0.2 *0.95 > ~215,-400,0 @0.24-0.36 *0.9 > !190,-10,10,150,60 @0.47-0.62 *0.88 | . | . | !150,250 *0.82
 unit r_12 a foot 5000 legionary 946,-1827,0,500,90 Twelfth Legion :: Beaten by the rebels four years earlier, and keen to make up for it.
 1054,-1144,-20,420,90 | !771,-874,-20,360,80 *0.9674 | 541,-238,0,300,90 *0.9457 | . | . | !676,286,0,320,90 *0.8913
 unit r_10 a foot 5000 legionary -1419,79,90,600,80 Tenth Legion :: On the Mount of Olives. It stayed on as the garrison.

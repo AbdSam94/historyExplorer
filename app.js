@@ -44,7 +44,9 @@ function index() { // what the search knows; again after a change of language, b
 // ---------- panels ----------
 // Each panel folds to its name. The choice is kept in the browser, next to the replay's own panels (same key, other names).
 const saved = () => { try { return JSON.parse(localStorage.getItem('panels')) || {}; } catch { return {}; } };
-const shut = { mapList: !!saved().mapList, mapTime: !!saved().mapTime }, room = { list: 0, time: 0 };
+const shut = { mapList: !!saved().mapList, mapTime: !!saved().mapTime }, room = { list: 0, time: 0, top: 0, sheet: 0 };
+const wide = () => innerWidth >= 900 || innerWidth > 600 && innerHeight <= 500; // the list stands at the side: a large window, or a phone held sideways
+const sheet = window.makeSheet({ panel: $('panel'), head: $('head'), view: $('view'), find: $('find'), folded: () => shut.mapList, fold: off => fold({ mapList: off }), changed: () => { if (map) measure(); } });
 function fold(change) { Object.assign(shut, change); try { localStorage.setItem('panels', JSON.stringify({ ...saved(), ...shut })); } catch { /* private window: the choice lasts until the page closes */ } folds(); }
 function folds() {
   const all = shut.mapList && shut.mapTime, view = $('view'); document.body.classList.toggle('nolist', shut.mapList); document.body.classList.toggle('notime', shut.mapTime);
@@ -54,9 +56,16 @@ function folds() {
   const on = $('bars').querySelector('[aria-pressed=true]'), c = on && age(+on.dataset.c), y = borders.state.said; $('nowtime').textContent = (c ? c[0].toUpperCase() + c.slice(1) : 'All centuries') + (y ? `, borders of ${y}` : ''); $('nowtime').ariaLabel = `Show the centuries. Now: ${$('nowtime').textContent}`;
   measure();
 }
-function measure() { const wide = innerWidth >= 900; room.list = wide && shut.mapList ? $('panel').offsetHeight + 16 : 0; room.time = wide ? $('time').offsetHeight + 20 : 0; map.ask(); }
-// the part of the map not covered by panels; strip is the height of the folded list, kept clear when fitting but still drawn on
-const free = () => { const m = $('map').getBoundingClientRect(), side = innerWidth >= 900 && !shut.mapList ? 396 : 0, strip = room.list; return { x: window.lang?.rtl ? 0 : side, y: strip, strip, w: m.width - side, h: m.height - strip - room.time }; };
+function measure() {
+  const side = wide(), up = sheet.on(), css = document.documentElement.style; room.list = side && shut.mapList ? $('panel').offsetHeight + 16 : 0; room.time = side ? $('time').offsetHeight + 20 : 0;
+  room.top = up ? $('time').offsetTop + $('time').offsetHeight : 0; room.sheet = up ? sheet.room() : 0; if (up) { css.setProperty('--under', `${room.top + 8}px`); css.setProperty('--lift', `${room.sheet}px`); } map.ask();
+}
+// the part of the map not covered by panels; strip is the height of what floats above it, kept clear when fitting but still drawn on.
+// On a phone the sheet moves up and down over the map: tall is the height the scale is worked out from, so that the map does not grow and shrink with it.
+const free = () => {
+  const m = $('map').getBoundingClientRect(); if (sheet.on()) return { x: 0, y: room.top, strip: room.top, w: m.width, h: m.height - room.top - room.sheet, tall: m.height * 0.46 };
+  const side = wide() && !shut.mapList ? $('panel').offsetWidth + 24 : 0, strip = room.list; return { x: window.lang?.rtl ? 0 : side, y: strip, strip, w: m.width - side, h: m.height - strip - room.time };
+};
 
 // ---------- moving between views ----------
 const level = () => at.replay ? 3 : at.battle || at.event ? 2 : at.war || at.campaign ? 1 : 0, page = () => at.battle || at.event || at.war || at.campaign || `list ${at.q} ${at.century} ${at.kind}`;
@@ -202,7 +211,7 @@ function showBorders() {
   if (b) mapped(b.year) ? borders.battle(b.year, b.century, !!b.layer) : borders.off(); else if (w) borders.span(w.start, w.end); else if (at.century && !at.q) { const of = l => l.filter(b => b.century === at.century).map(b => b.year), ys = of(battles).length ? of(battles) : of(events), y = ys[ys.length >> 1]; mapped(y) ? borders.century(at.century, y) : borders.off(); } else borders.off();
 }
 function show(keep) {
-  const now = { level: level(), page: page() }; tops.set(shown.page, $('view').scrollTop); const up = now.level < shown.level; if (!keep) $('view').scrollTop = 0; showReplay();
+  const now = { level: level(), page: page() }, other = now.page !== shown.page; tops.set(shown.page, $('view').scrollTop); const up = now.level < shown.level; if (!keep) $('view').scrollTop = 0; showReplay(); map.rest(at.replay); document.body.classList.toggle('home', !now.level); if (other && sheet.tall && document.activeElement !== $('find')) sheet.set('half');
   if (!at.campaign) trips.leave(); if (!at.event) past.leave();
   $('layers').hidden = !!(at.war || at.campaign); for (const b of $('layers').children) b.setAttribute('aria-pressed', whole() ? b.dataset.layer === 'all' : at.layers.has(b.dataset.layer)); $('layers').classList.toggle('some', !whole());
   if (at.battle) showBattle(); else if (at.event) past.show(at.event, everything().filter(o => o.century === past.of[at.event].century && at.layers.has(layerOf(o))), $('view')); else if (at.campaign) trips.show(at.campaign, at.stop); else if (at.war) showWar(); else showList(); showBorders();
@@ -210,7 +219,7 @@ function show(keep) {
   $('every').setAttribute('aria-pressed', !at.battle && !at.event && !at.war && !at.campaign && !at.century && !at.q);
   const w = !at.battle && (at.war ? warOf[at.war] : trips.of[at.campaign]), cent = y => y < 0 ? -Math.ceil(-y / 100) : Math.ceil(y / 100); let first = null;
   for (const b of $('bars').children) { const n = +b.dataset.c, on = n === c, spans = !!w && n >= cent(w.start) && n <= cent(w.end); b.setAttribute('aria-pressed', on); b.classList.toggle('in', spans); if (on || spans) first ||= b; }
-  first?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  const centre = () => first?.scrollIntoView({ inline: 'center', block: 'nearest' }); centre(); if (window.lang && lang.now !== 'en') setTimeout(centre, 60); // again once the names are translated, which changes their width
   if (up && tops.get(now.page)) $('view').scrollTop = tops.get(now.page); shown = now;
   folds();
 }
@@ -234,7 +243,7 @@ async function start() {
   let soon = 0; const look = () => { clearTimeout(soon); soon = 0; const q = $('find').value.trim(); if (q === at.q && !at.battle && !at.event && !at.war && !at.campaign) return; for (const k of at.wide) if (k.startsWith('found ')) at.wide.delete(k); at.q = q; if (q) { at.century = null; if (at.kind) { at.kind = null; bars(); } } open({}); };
   $('find').oninput = () => { clearTimeout(soon); soon = setTimeout(look, 110); };
   const results = () => [...$('view').querySelectorAll('.row, .link, .warname:not(.still)')].filter(b => b.offsetParent);
-  $('find').onkeydown = e => { if (e.key === 'Enter') { look(); $('view').querySelector('.row')?.click(); } else if (e.key === 'ArrowDown') { if (soon) look(); results()[0]?.focus(); e.preventDefault(); } };
+  $('find').onkeydown = e => { if (e.key === 'Enter') { look(); if (sheet.on()) $('find').blur(); else $('view').querySelector('.row')?.click(); } else if (e.key === 'ArrowDown') { if (soon) look(); results()[0]?.focus(); e.preventDefault(); } };
   $('view').onkeydown = e => { const d = { ArrowDown: 1, ArrowUp: -1 }[e.key], all = d ? results() : [], i = all.indexOf(document.activeElement); if (i < 0) return; e.preventDefault(); (all[i + d] || (d < 0 ? $('find') : all[i])).focus(); };
   $('back').onclick = leaveReplay;
   $('in').onclick = () => map.zoom(1.7); $('out').onclick = () => map.zoom(1 / 1.7);

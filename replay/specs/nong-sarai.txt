@@ -19,7 +19,7 @@ phase 60 The fronts meet :: The front of the Siamese army runs into the Burmese 
 phase 45 Two elephants run ahead :: The king's elephant is wild and hard to hold. It runs straight at the enemy, and his brother follows. Suddenly they stand almost alone among the Burmese. :: approximate=The wild elephant is part of the Siamese story.
 phase 30 The duel :: In the Siamese story Naresuan calls the prince to a duel in front of all, and his blade kills Mingyi Swa. The Burmese chronicles say that both men fought on their elephants, but that a shot killed the prince. :: disputed=Duel or gunshot. Both sides agree that Mingyi Swa died on his elephant.
 phase 60 The army without a prince :: The Siamese army comes up behind its king. The Burmese have lost their leader and turn back. :: attested=The Burmese retreat after his death.
-phase 90 Siam is free :: The Siamese follow them, and many Burmese die on the way home. Burma does not invade Siam again for twelve years. 18 January is now the day of the Royal Thai Army. :: attested=The heavy losses in the retreat. ; approximate=The Burmese chronicles give 8 January.
+phase 90 Siam is free :: The Siamese follow them, and many Burmese die on the way home. Burma does not invade Siam again for twelve years. 18 January is now the day of the Royal Thai Army. :: disputed=The heavy losses in the retreat, which only the Siamese accounts tell. ; approximate=The Burmese chronicles give 8 January.
 unit s_n a elephant 2 war-elephant 0,-1700,0,70,30 Naresuan and Ekathotsarot :: The king of Siam and his younger brother, each on a war elephant.
 0,-1300 | . | !20,150 @0.2-0.9 | !40,240 | !. | 0,1400
 unit s_v a foot 3500 siam-foot 0,-900,0,900,110 The front :: Sent ahead to meet the enemy.
@@ -49,5 +49,6 @@ unit b_r b foot 4000 burma-foot -1300,2000,180,700,170 Right wing ::
 unit b_h b horse 1000 burma-rider 2000,1900,180,500,90 Riders :: 
 1850,1300 | 1750,600 | 1650,300 | . | !~1800,2000,0 *0.88 | ~2100,4000 *0.78 @0-1
 doubt disputed Where and when :: The battle is placed near Don Chedi in Suphan Buri or in Kanchanaburi, on 8 or on 18 January 1593.
+doubt disputed The end of the battle :: Siamese accounts tell of a pursuit in which many Burmese died. The Burmese chronicle says that the Siamese fell back to Ayutthaya and the Burmese went home by themselves.
 doubt guess The Siamese army :: The old texts give fantastic numbers. One Portuguese writer speaks of 50,000 men on foot and 10,000 riders. The replay shows about 20,000.
 source Burmese–Siamese War (1584–1593), Wikipedia :: The campaigns before it and both versions of the battle :: https://en.wikipedia.org/wiki/Burmese%E2%80%93Siamese_War_(1584%E2%80%931593)

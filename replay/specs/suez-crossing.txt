@@ -67,8 +67,8 @@ unit i_1 b tank 290 patton-sand 200,3300,180,5200,200 Mandler's tanks :: Avraham
 . | !300,900 *0.85 | !300,400 *0.55 | !300,600 *0.32 | 500,2300 | .
 unit i_a b tank 180 centurion:0.7,patton-sand:0.3 -3300,5300,190,1500,200 Adan's division :: 
 - | - | - | -2600,3300 | !-1900,600,195 *0.55 | -1900,2300 *0.52
-unit i_s b tank 200 patton-sand:0.7,super-sherman:0.3 900,5400,185,1300,200 Sharon's division :: 
-- | - | - | 900,3700 | !500,1500 *0.93 | 600,1900
+unit i_s b tank 200 patton-sand:0.7,super-sherman:0.3 900,5400,185,1300,200 Sharon's division :: On 8 October it was sent south towards Suez and then called back, so it hardly fought that day.
+- | - | - | 900,3700 | 3300,3500,100 @0.05-0.6 | 600,1900,185
 unit i_x b foot 18000 israeli 500,4700,180,5600,250 Israeli soldiers in the Sinai :: Behind the forts, and called up in a hurry.
 . | 500,3700 | !500,1900 *0.96 | !500,1400 *0.92 | !500,1200 *0.86 | 500,2000 *0.85
 unit i_p b plane;bombs=600 120 phantom-israel:0.4,skyhawk:0.4,mirage:0.2 500,5400,180,2500,500 Israeli aircraft :: Egyptian missiles kept them away from the canal.

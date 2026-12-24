@@ -274,8 +274,8 @@
    "text": "The Siamese follow them, and many Burmese die on the way home. Burma does not invade Siam again for twelve years. 18 January is now the day of the Royal Thai Army.",
    "sure": [
     [
-     "attested",
-     "The heavy losses in the retreat."
+     "disputed",
+     "The heavy losses in the retreat, which only the Siamese accounts tell."
     ],
     [
      "approximate",
@@ -1834,7 +1834,8 @@
      0.95,
      0.05
     ]
-   ]
+   ],
+   "each": 10
   },
   {
    "id": "b_s",
@@ -3370,6 +3371,11 @@
    "disputed",
    "Where and when",
    "The battle is placed near Don Chedi in Suphan Buri or in Kanchanaburi, on 8 or on 18 January 1593."
+  ],
+  [
+   "disputed",
+   "The end of the battle",
+   "Siamese accounts tell of a pursuit in which many Burmese died. The Burmese chronicle says that the Siamese fell back to Ayutthaya and the Burmese went home by themselves."
   ],
   [
    "guess",

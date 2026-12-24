@@ -275,7 +275,7 @@
   {
    "start": "14:00",
    "end": "15:30",
-   "play": 40,
+   "play": 43,
    "title": "The end of the shah's empire",
    "text": "About 3,000 soldiers are executed, although they had surrendered. Craftsmen are sent to Mongolia. The elephants are let go and starve on the plain. The shah flees to an island in the Caspian Sea and dies there.",
    "sure": [
@@ -1721,7 +1721,8 @@
      0.6161,
      0.85
     ]
-   ]
+   ],
+   "each": 4
   },
   {
    "id": "k_t",
@@ -2564,7 +2565,7 @@
      0.25
     ],
     [
-     "14:04",
+     "14:02",
      -428.0,
      1390.0,
      330.0,
@@ -2576,10 +2577,10 @@
      0.25
     ],
     [
-     "15:12",
-     -2571.0,
-     2873.0,
-     330.0,
+     "14:08",
+     -428.0,
+     1390.0,
+     200.0,
      250.0,
      90.0,
      0,
@@ -2589,9 +2590,9 @@
     ],
     [
      "15:30",
-     -2571.0,
-     2873.0,
-     330.0,
+     -3300.0,
+     -900.0,
+     200.0,
      250.0,
      90.0,
      0,
@@ -2708,7 +2709,7 @@
   [
    "approximate",
    "The night escape",
-   "Juvayni gives 1,000 men under Alp Er Khan. Their route is a guess."
+   "Juvayni gives 1,000 men under Alp Er Khan. They got away over the Amu Darya, far to the south. Which way they left the city is a guess."
   ],
   [
    "guess",

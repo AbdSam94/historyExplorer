@@ -7,28 +7,28 @@
   ],
   [
    15.27,
-   11.65
+   13.42
   ],
   [
-   27.72,
+   29.49,
    9.22
   ],
   [
-   37.74,
+   39.51,
    9.75
   ],
   [
-   48.29,
+   50.06,
    7.89
   ],
   [
-   56.98,
+   58.75,
    13.38
   ]
  ],
  "lines": [
   "May, eighteen sixty-three. Ulysses S. Grant has crossed the Mississippi, and won five battles in three weeks. He has driven General Pemberton back into Vicksburg. It is the last great fortress on the river.",
-  "On the twenty-second of May, Grant's whole army storms the town. Men with ladders reach the ditches, and are shot down. A few flags stand on the walls. But nobody gets in.",
+  "On the twenty-second of May, Grant's whole army storms the town. Men with ladders reach the ditches, and are shot down. A few flags stand on the walls. A dozen men get into one fort, but no further.",
   "So the soldiers dig. Every night, the trenches creep closer. Gunboats and heavy guns fire, day and night. The townspeople move into caves.",
   "Miners dig a tunnel under a fort, and light a ton of gunpowder. The hill flies into the air. For a day, men fight in the crater, and get no further.",
   "In the town, there is almost nothing left to eat. People eat mules. Half of the soldiers are sick. No army comes to help.",
@@ -39,32 +39,32 @@
   "at": [
    [
     0.8,
-    16.56
+    16.73
    ],
    [
-    18.16,
-    16.47
+    18.33,
+    20.57
    ],
    [
-    35.43,
-    12.87
+    39.7,
+    13.04
    ],
    [
-    49.09,
-    12.3
+    53.53,
+    12.46
    ],
    [
-    62.19,
-    8.54
+    66.8,
+    8.73
    ],
    [
-    71.54,
-    14.97
+    76.32,
+    15.14
    ]
   ],
   "lines": [
    "عام ألف وثمانمئة وثلاثة وستين. عبر يوليسيس غرانت المسيسيبي وانتصر في خمس معارك في ثلاثة أسابيع ودفع الجنرال بيمبرتون إلى داخل فيكسبيرغ. إنها آخر حصن كبير على النهر.",
-   "يفشل هجومان. في الثاني والعشرين من مايو يقتحم جيش غرانت كله جبهة طولها خمسة كيلومترات. يصل رجال بالسلالم إلى الخنادق فيُقتلون. تقف بضعة أعلام على الأسوار لكن لا يدخل أحد.",
+   "يفشل هجومان. في الثاني والعشرين من مايو يقتحم جيش غرانت كله جبهة طولها خمسة كيلومترات. يصل رجال بالسلالم إلى الخنادق فيُقتلون. تقف بضعة أعلام على الأسوار. ويدخل نحو اثني عشر رجلًا أحد الحصون، لكنهم لا يتقدمون أكثر.",
    "الآن يحفر الجنود. تزحف الخنادق أقرب كل ليلة. وتطلق الزوارق والمدافع الثقيلة ليلًا ونهارًا، وينتقل أهل البلدة إلى الكهوف.",
    "يحفر عمال المناجم نفقًا تحت حصن ويشعلون طنًا من البارود. يطير التل في الهواء. ويتقاتل الرجال في الحفرة يومًا دون أن يتقدموا.",
    "لم يبقَ في البلدة ما يؤكل تقريبًا. نصف الجنود مرضى أو في المستشفى. ولا يأتي جيش للنجدة.",
@@ -76,32 +76,32 @@
   "at": [
    [
     0.8,
-    11.8
+    11.97
    ],
    [
-    13.4,
-    14.83
+    13.57,
+    18.39
    ],
    [
-    29.03,
-    9.7
+    32.76,
+    9.87
    ],
    [
-    39.53,
-    9.53
+    43.44,
+    9.71
    ],
    [
-    49.86,
-    7.67
+    53.94,
+    7.82
    ],
    [
-    58.33,
-    11.59
+    62.57,
+    11.76
    ]
   ],
   "lines": [
    "Yıl bin sekiz yüz altmış üç. Ulysses S. Grant Mississippi'yi geçmiş, üç haftada beş savaş kazanmış ve General Pemberton'ı Vicksburg'a sürmüştür. Nehirdeki son büyük kaledir.",
-   "İki saldırı başarısız olur. Yirmi iki Mayıs'ta Grant'in bütün ordusu beş kilometrelik cephede hücum eder. Merdivenli askerler hendeklere varır ve vurulur. Duvarlarda birkaç bayrak durur, ama kimse içeri giremez.",
+   "İki saldırı başarısız olur. Yirmi iki Mayıs'ta Grant'in bütün ordusu beş kilometrelik cephede hücum eder. Merdivenli askerler hendeklere varır ve vurulur. Duvarlarda birkaç bayrak durur. On iki kadar asker bir tabyaya girer, ama daha ileri gidemez.",
    "Artık askerler kazar. Siperler her gece biraz daha yaklaşır. Gambotlar ve ağır toplar gece gündüz ateş eder, kent halkı mağaralara taşınır.",
    "Madenciler bir kalenin altına tünel açıp bir ton barut ateşler. Tepe havaya uçar. Askerler çukurda bir gün dövüşür, daha ileri gidemez.",
    "Kentte yiyecek neredeyse hiçbir şey kalmamıştır. Askerlerin yarısı hasta ya da hastanededir. Yardıma ordu gelmez.",

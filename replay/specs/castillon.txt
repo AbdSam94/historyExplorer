@@ -29,8 +29,8 @@ unit f_m a foot 1700 plate-man -48,-848,0,700,90 Men-at-arms :: Under Jacques de
 . | . | 276,-395 | !*0.989 | !*0.9853 | !379,605 @0.1-1
 unit f_a a foot 800 crossbow 1936,790,60,240,80 Archers in the priory :: The first to be attacked.
 !~1073,73,30 @0.3-1 *0.9632 | 469,-441,0 | . | . | . | .
-unit f_h a horse 1000 plate-rider 1271,-2504,0,360,100 Breton cavalry :: They waited in the hills to the north.
-. | . | . | 2030,-1294 | !1505,602,300 @0-0.7 *0.9853 | !488,908,0
+unit f_h a horse 1000 plate-rider 300,-2700,0,360,100 Breton cavalry :: They waited in the hills to the north.
+. | . | . | -1500,-1250,0 | !-270,340,80 @0-0.7 *0.9853 | !30,740,15
 unit e_t b horse 1300 plate-rider,longbow 3654,1201,300,360,90 Talbot's horsemen :: They rode through the night and got down from their horses to attack the camp.
 !2172,910,290 @0-0.6 *0.973 | 863,831,220 | - | - | - | -
 unit e_td b foot 1299 plate-man,longbow 863,831,220,420,80 Talbot's men on foot :: They attacked the camp without their horses.

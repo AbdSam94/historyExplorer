@@ -8,6 +8,8 @@ where Near Harran, south-eastern Turkey :: Flat, open, dry country without shade
 city Carrhae 36.863 39.031 Modern Harran, where the survivors fled
 city Zeugma 37.058 37.866 Where Crassus crossed the Euphrates, position approximate
 place town 1700 900 Towards Carrhae :: The walled town where the Romans hid that night.
+place hill -1000 -1100 Sand hill :: Where Publius and his last men stood. Plutarch names a sandy rise. Its place is a guess.
+mound -1000,-1100,300,24
 view 1 0,300,900,-35,22
 view 2 0,-150,600,28,18
 view 3 0,330,800,-55,20

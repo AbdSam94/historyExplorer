@@ -216,7 +216,7 @@
   {
    "start": "12:00",
    "end": "13:00",
-   "play": 22,
+   "play": 31,
    "title": "A general changes sides",
    "text": "Taguchi Shigeyoshi turns his ships against his own side, and tells the Minamoto on which ship the emperor is. Their archers shoot the steersmen, and the Taira ships drift.",
    "sure": [
@@ -226,8 +226,8 @@
     ]
    ],
    "camera": {
-    "r": -32,
-    "f": 412,
+    "r": -26,
+    "f": 442,
     "dist": 600,
     "turn": 40,
     "tilt": 23
@@ -236,7 +236,7 @@
   {
    "start": "13:00",
    "end": "14:00",
-   "play": 16,
+   "play": 18,
    "title": "Under the waves",
    "text": "The Taira see that it is over. Many jump into the sea. The emperor's grandmother takes the boy in her arms and jumps too.",
    "sure": [
@@ -1287,7 +1287,7 @@
    "label": "Taguchi Shigeyoshi",
    "men": 110,
    "led": "Taira no Munemori, Taira no Tomomori",
-   "about": "From Shikoku. His son was a prisoner of the Minamoto.",
+   "about": "From Shikoku. His son was a prisoner of the Minamoto. He turned and struck the Taira from behind.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1298,8 +1298,13 @@
    ],
    "fight": [
     [
-     "12:45",
+     "12:22",
      "12:59",
+     "front"
+    ],
+    [
+     "13:45",
+     "13:59",
      "front"
     ]
    ],
@@ -1461,22 +1466,10 @@
      0.05
     ],
     [
-     "12:22",
-     126.0,
-     70.0,
-     0.0,
-     200.0,
-     260.0,
-     0,
-     0,
-     0.7423,
-     0.25
-    ],
-    [
-     "12:48",
-     -75.0,
-     612.0,
-     0.0,
+     "12:24",
+     -60.0,
+     690.0,
+     180.0,
      200.0,
      260.0,
      0,
@@ -1486,9 +1479,9 @@
     ],
     [
      "13:00",
-     -75.0,
-     612.0,
-     0.0,
+     -60.0,
+     690.0,
+     180.0,
      200.0,
      260.0,
      0,
@@ -1498,8 +1491,20 @@
     ],
     [
      "13:03",
-     -75.0,
-     612.0,
+     -60.0,
+     690.0,
+     180.0,
+     200.0,
+     260.0,
+     0,
+     0,
+     0.6564,
+     0.25
+    ],
+    [
+     "13:25",
+     -60.0,
+     690.0,
      0.0,
      200.0,
      260.0,
@@ -1511,31 +1516,31 @@
     [
      "13:48",
      -211.0,
-     1117.0,
+     1080.0,
      0.0,
      200.0,
      260.0,
      0,
      0,
      0.6564,
-     0.05
+     0.25
     ],
     [
      "14:00",
      -211.0,
-     1117.0,
+     1080.0,
      0.0,
      200.0,
      260.0,
      0,
      0,
      0.6564,
-     0.05
+     0.25
     ],
     [
      "15:00",
      -211.0,
-     1117.0,
+     1080.0,
      0.0,
      200.0,
      260.0,

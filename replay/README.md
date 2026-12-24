@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`: the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -132,3 +132,11 @@ Each phase has a `camera`. The viewer moves it so that the nearest unit is in si
 - Machines: `renault-ft`, `tankette-94`, `lorry-1920` (kind tank), `volley-gun` (kind gun, 25 barrels), `bf-110`, `do-17` (planes).
 - Effects: `smoke` (a white smoke screen), `jets` (`count` streams of water from `r`, `f` to `to`, `width`). `searchlights` with `unit`: the beams come from that unit's ships and move with them. Changes of light fade in over about 5% of the battle, so put a night a little before the beams.
 - `stakes` with `style: "wire"`: a belt of barbed wire. Place kind `bank`: a steep step in the ground along `line` (`height`, `width`, `color`), falling to the right of the line's direction.
+
+## Phones
+
+`viewer.js` calls a screen a phone when it is touched with a finger and its short side is under 600 px, and gives the `html` element the class `phone`. On a phone there are no shadows and no grass tufts, fewer and simpler trees, very fine ground is halved, and at most about 3,500 men are drawn, a little larger. The sharpness falls in steps (2, 1.5, 1.25, 1) when pictures come too slowly. Only the most important names are shown: who fights now and large units first. In an upright picture the story camera turns so that one side stands behind the other.
+
+Touch, on every touch screen: one finger moves the ground; two fingers zoom and turn round the spot between them; two fingers up or down together tilt; a double tap zooms in.
+
+`cover()` tells what `#dock` hides: a strip along the bottom, or, when it is narrower than 70% of `#stage`, a column at one side. The layout itself is in `phone.css` and `phone.js`.

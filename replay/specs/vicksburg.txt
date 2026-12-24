@@ -23,34 +23,36 @@ ruin Vicksburg :: 3=0 6=.12
 side a #2b4f9a
 side b #8a7a4a
 phase 120 06:00 18 May 1863: the ring :: Ulysses S. Grant has crossed the Mississippi, won five battles in three weeks and driven General Pemberton back into Vicksburg. It is the last great fortress on the river. :: attested=The campaign and the arrival on 18 May.
-phase 90 22 May: the assault :: Two attacks fail. On 22 May Grant's whole army storms a front of five kilometres. Men with ladders reach the ditches and are shot down. A few flags stand on the walls, but nobody gets in. :: attested=The assaults of 19 and 22 May, and their failure.
+phase 90 22 May: the assault :: Two attacks fail. On 22 May Grant's whole army storms a front of five kilometres. Men with ladders reach the ditches and are shot down. A few flags stand on the walls. A dozen men get into one fort, but no further. :: attested=The assaults of 19 and 22 May, their failure, and the men of the 22nd Iowa inside the Railroad Redoubt.
 phase 150 The siege :: Now the soldiers dig. Trenches creep closer every night. Gunboats and heavy guns fire day and night, and the townspeople move into caves. :: attested=The siege from 25 May, the caves and the bombardment.
 phase 90 25 June: the mine :: Miners dig a tunnel under a fort and light a ton of gunpowder. The hill flies into the air. Men fight in the crater for a day and get no further. :: attested=The mine under the Third Louisiana Redan, and the fight in the crater.
 phase 120 Mule meat :: In the town there is almost nothing left to eat. Half the soldiers are sick or in hospital. No army comes to help. :: attested=The hunger and the sickness.
 phase 90 4 July: surrender :: On 3 July, the day Lee loses at Gettysburg, Pemberton asks for terms. On Independence Day 29,500 men lay down their arms. The Confederacy is cut in two. :: attested=The date and the number who surrendered.
-unit u_sh a foot 20000 union 2900,-1900,290,1100,200 Sherman's corps :: On the northern side.
-2300,-300,270 | !1750,-260,290 *0.93 | 1850,-300 | . | . | 1650,300
-unit u_mp a foot 18000 union 1000,-3400,270,1000,200 McPherson's corps :: 
-850,-1500 | !800,-860,275 *0.94 | 800,-960 | !760,-800 *0.92 | . | 600,300
-unit u_mc a foot 18000 union -500,-3700,270,1000,200 McClernand's corps :: McClernand boasted in the newspapers and was sent home in June. Edward Ord took his place.
--450,-1700 | !-420,-960,275 *0.93 | -450,-1050 | . | . | -300,200
-unit u_he a foot 16000 union -3600,-1800,300,900,200 Later arrivals :: Troops under Herron and others closed the southern side in June.
-- | - | -1900,-650,300 | . | . | -1500,800
-unit u_g a gun 60 parrott:0.7,siege-mortar:0.3 600,-2000,270,3400,30 Siege guns :: 
+unit u_sh a foot 20000 union 2900,-1900,310,1100,200 Sherman's corps :: On the northern side.
+2300,-750,315 | !1840,-330,320 *0.93 | 1950,-450 | . | . | 1650,300
+unit u_mp a foot 18000 union 1000,-3400,0,1000,200 McPherson's corps :: 
+850,-1500,350 | !810,-830,340 *0.94 | 850,-960 | !790,-800 *0.92 | . | 600,300
+unit u_mc a foot 17988 union -500,-3700,0,1000,200 McClernand's corps :: McClernand boasted in the newspapers and was sent home in June. Edward Ord took his place.
+-450,-1700 | !-420,-970,0 *0.93 | -450,-1060 | . | . | -300,200
+unit u_ia a foot 12 union -392,-1000,0,30,12 Men of the 22nd Iowa :: More than a dozen got into the Railroad Redoubt and pushed the defenders back. Nobody came to help them.
+- | !-392,-850,0 @0.15-0.45 *0.3 | - | - | - | -
+unit u_he a foot 16000 union -3600,-1800,50,900,200 Later arrivals :: Troops under Herron and others closed the southern side in June.
+- | - | -1950,-650,55 | . | . | -1500,800
+unit u_g a gun 60 parrott:0.7,siege-mortar:0.3 600,-2000,0,3000,30 Siege guns :: 
 600,-1500 | !500,-1300 | !500,-1200 | !. | !. | .
 unit u_n a ship;wet 9 river-ironclad -1700,3100,20,900,300 Porter's gunboats :: David Porter's fleet had run past the guns of the town by night in April.
 !. | !-1300,2350,20 | !. *0.99 | !. | !. | .
 unit c_sm b foot 6000 confederate 1550,150,80,900,70 Smith's division :: 
 . | !. *0.96 | !. *0.93 | . *0.92 | *0.88 | *0
-unit c_fo b foot 7000 confederate 900,-450,100,1000,70 Forney's division :: 
+unit c_fo b foot 7000 confederate 880,-470,155,900,70 Forney's division :: 
 . | !. *0.95 | !. *0.91 | !*0.88 | *0.84 | *0
-unit c_st b foot 10000 confederate -900,-550,90,1400,70 Stevenson's division :: 
+unit c_st b foot 10000 confederate -680,-620,182,1100,70 Stevenson's division :: 
 . | !. *0.96 | !. *0.93 | . | *0.88 | *0
-unit c_bo b foot 5000 confederate 500,100,90,700,100 Bowen's reserve :: 
+unit c_bo b foot 5000 confederate 500,100,170,700,100 Bowen's reserve :: 
 . | !200,-500 *0.95 | 400,-100 | !650,-500 *0.88 | *0.84 | *0
-unit c_ri b foot 5000 confederate 300,900,270,1200,100 River batteries and garrison :: 
+unit c_ri b foot 5000 confederate 300,900,0,1200,100 River batteries and garrison :: 
 . | !. | !. *0.97 | . | *0.93 | *0
-unit c_g b gun 40 napoleon@#8a8a80 100,-550,90,2800,30 Confederate guns :: 172 guns fell into Union hands.
+unit c_g b gun 40 napoleon@#8a8a80 100,-600,175,2000,30 Confederate guns :: 172 guns fell into Union hands.
 . | !. | !. *0.9 | !. | *0.8 | *0
 view 1 300,-800,4200,-20,28
 view 3 300,-500,3600,20,28

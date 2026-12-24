@@ -26,6 +26,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  level_ground R,F R,F R,F ...            (outline of a lake that lies high: flat ground at its own height; draw it with land {"lakes":[...]})
  island R,F R,F R,F ...                  (outline that was land then and is water today; applied after flood)
  calm R,F,RADIUS                         (levels a false spike in the elevation data)
+ mound R,F,RADIUS,HEIGHT                 (a small hill that a source names and today's ground does not show; height in drawn metres before exag)
  view PHASE_NUMBER R,F,DIST,TURN,TILT   (optional; the camera otherwise finds the fighting itself; later values may be left out)
  count a|b WORD                        (what the strength bar counts, when it is not men)
  wood R,F R,F R,F ...                   (optional; outline of a wood)
@@ -50,6 +51,7 @@ lossword WORD                          (optional; killed or lost, when the usual
    *0.8         share of the unit still alive at the end   !  fights in this phase   ~  loose, routing (faces the way it runs)
    -            not on the field in this phase (only at the start or the end of a unit's life)
    @0.3-0.6     moves only in this part of the phase
+   A > B > C    several moves in one phase, each with its own @from-to, in the order of time (an attack, a retreat, a second attack)
  doubt KIND TITLE :: TEXT
  source TITLE :: USE :: URL
 """
@@ -68,7 +70,7 @@ NAMED+=['siege-tower-hides']
 KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(NAMED)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
 def parse(id):
-    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],level_ground=[],calm=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
+    S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],level_ground=[],calm=[],mound=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
     L=[l.rstrip() for l in open(f'specs/{id}.txt') if l.strip() and not l.startswith('#')];i=0
     while i<len(L):
         k,_,v=L[i].strip().partition(' ');c=[x.strip() for x in v.split('::')]
@@ -100,7 +102,7 @@ def parse(id):
         elif k in('marsh','road'):S.setdefault(k,[]).append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
-        elif k=='calm':S['calm'].append([float(x) for x in v.split(',')])
+        elif k in('calm','mound'):S[k].append([float(x) for x in v.split(',')])
         elif k in('flood','island','level_ground'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='river':
             m=re.match(r'(\d+) (\S+(?: [-\d.,]+)*) (.+)',c[0]);S['river']=dict(name=m[3],note=c[1] if len(c)>1 else '',width=int(m[1]),line=[[float(y) for y in x.split(',')] for x in m[2].split()])
@@ -150,27 +152,29 @@ def build(id,ground=True):
         on=[k for k,c in enumerate(u['cells']) if c!='-']
         for k,cell in enumerate(u['cells']):
             if cell=='-':cell='.'
-            m=re.search(r'@([\d.]+)-([\d.]+)',cell);a,b=(float(m[1]),float(m[2])) if m else (.05,.8);cell=re.sub(r'@\S+','',cell)
-            rout='~' in cell;hit='!' in cell;m=re.search(r'\*([\d.]+)',cell);end=float(m[1]) if m else al;cell=re.sub(r'[~!]|\*[\d.]+','',cell).strip()
-            v=[float(x) for x in cell.split(',')] if cell and cell!='.' else [];nr,nf=(v+[r,f])[:2] if len(v)>1 else (r,f);nh=v[2] if len(v)>2 else h;nw,nd=v[3:5] if len(v)>4 else (w,d)
-            dist=math.hypot(nr-r,nf-f)
-            if rout and dist>60 and len(v)<3:
-                go=math.degrees(math.atan2(nr-r,nf-f))
-                # a broad block does not wheel round to run: it keeps its shape and the viewer turns each man the way he moves
-                if abs((go-h+540)%360-180)<60 or max(w,d)<160:nh=go
-            nl=.85 if rout else .25 if hit else base
-            T=t[k+1]-t[k];ta,tb=t[k]+a*T,t[k]+b*T
-            if dist>1 or nh!=h or nw!=w or nd!=d:
-                lim=230 if u['kind']=='plane' else 95 if u['kind'] in('horse','cattle','chariot','elephant','tank','plane') else 60
-                turn=abs((nh-h+540)%360-180)*math.pi/180*max(nw,nd,w,d)/2
-                need[k]=max(need[k],min(55,(dist+turn)/(b-a)/lim))
-                mid=al+(end-al)*(.3 if hit else .15)
-                tr.append([ta,r,f,h,w,d,0,0,al,tr[-1][9]]);
-                if abs((nh-h+540)%360-180)>100 and dist>60:tr.append([ta+(tb-ta)*min(.5,turn/(turn+dist)),r,f,nh,min(w,nw),max(d,nd),0,0,al,nl])
-                tr.append([tb,nr,nf,nh,nw,nd,0,0,mid,nl])
-            old=(r,f);r,f,h,w,d=nr,nf,nh,nw,nd;al=end;tr.append([t[k+1],r,f,h,w,d,0,0,al,nl])
-            if hit:fight.append([hm(t[k]+(b if dist>40 else .05)*T*.95),hm(t[k+1]-1),'front']);act[k].append([r,f,w,u['men'],1])
-            elif dist>40:act[k].append([r*.75+old[0]*.25,f*.75+old[1]*.25,w,u['men'],0])
+            parts=cell.split('>')
+            for part,cell in enumerate(parts):
+                m=re.search(r'@([\d.]+)-([\d.]+)',cell);a,b=(float(m[1]),float(m[2])) if m else (.05,.8);cell=re.sub(r'@\S+','',cell)
+                rout='~' in cell;hit='!' in cell;m=re.search(r'\*([\d.]+)',cell);end=float(m[1]) if m else al;cell=re.sub(r'[~!]|\*[\d.]+','',cell).strip()
+                v=[float(x) for x in cell.split(',')] if cell and cell!='.' else [];nr,nf=(v+[r,f])[:2] if len(v)>1 else (r,f);nh=v[2] if len(v)>2 else h;nw,nd=v[3:5] if len(v)>4 else (w,d)
+                dist=math.hypot(nr-r,nf-f)
+                if rout and dist>60 and len(v)<3:
+                    go=math.degrees(math.atan2(nr-r,nf-f))
+                    # a broad block does not wheel round to run: it keeps its shape and the viewer turns each man the way he moves
+                    if abs((go-h+540)%360-180)<60 or max(w,d)<160:nh=go
+                nl=.85 if rout else .25 if hit else base
+                T=t[k+1]-t[k];ta,tb=t[k]+a*T,t[k]+b*T
+                if dist>1 or nh!=h or nw!=w or nd!=d:
+                    lim=230 if u['kind']=='plane' else 95 if u['kind'] in('horse','cattle','chariot','elephant','tank','plane') else 60
+                    turn=abs((nh-h+540)%360-180)*math.pi/180*max(nw,nd,w,d)/2
+                    need[k]=max(need[k],min(55,(dist+turn)/(b-a)/lim))
+                    mid=al+(end-al)*(.3 if hit else .15)
+                    tr.append([ta,r,f,h,w,d,0,0,al,tr[-1][9]]);
+                    if abs((nh-h+540)%360-180)>100 and dist>60:tr.append([ta+(tb-ta)*min(.5,turn/(turn+dist)),r,f,nh,min(w,nw),max(d,nd),0,0,al,nl])
+                    tr.append([tb,nr,nf,nh,nw,nd,0,0,mid,nl])
+                old=(r,f);r,f,h,w,d=nr,nf,nh,nw,nd;al=end;last=part==len(parts)-1;tr.append([t[k+1] if last else tb+1,r,f,h,w,d,0,0,al,nl])
+                if hit:fight.append([hm(t[k]+(b if dist>40 else .05)*T*.95),hm(t[k+1]-1 if last else t[k]+float(re.search(r'@([\d.]+)',parts[part+1])[1])*T),'front']);act[k].append([r,f,w,u['men'],1])
+                elif dist>40:act[k].append([r*.75+old[0]*.25,f*.75+old[1]*.25,w,u['men'],0])
         out=[]
         for q in tr:
             q=[round(q[0])]+[round(x,1) for x in q[1:8]]+[round(q[8],4),round(q[9],2)]
@@ -267,6 +271,9 @@ def build(id,ground=True):
     for e,w in shore:settle(id,B,e,w)
     for e,w in shore:
         if e['kind']=='ship':sail(id,B,e)
+    for u in units: # small units keep enough figures to be seen: elephants 6, others 5
+        k={'elephant':6,'foot':5,'horse':5,'light':5}.get(u['kind'],0)
+        if u['men']>=4 and not u.get('duel') and round(u['men']/fig)<k:u['each']=max(1,math.ceil(u['men']/k))
     if id in sky.table():sky.add(B,F['date'])
     else:print(id,'has no line in sky.txt')
     json.dump(B,open(f'battles/{id}.json','w'),ensure_ascii=False,indent=1);print(id,lv,tot,'seconds',sum(p['play'] for p in phases),'figures',sum(round(u['men']/fig) for u in units))
@@ -459,6 +466,8 @@ def ter(out,lat,lon,N,S,K,z,lake,spec):
     if lake is not None:ponds(H)
     for r,f_,R in spec['calm']: # a false spike in the elevation data takes the height of the ground round it
         b_=math.radians(spec.get('bearing',0));E,O=np.meshgrid(g*S,-g*S);d=np.hypot(E-(r*math.cos(b_)+f_*math.sin(b_)),O-(-r*math.sin(b_)+f_*math.cos(b_)));H=np.where(d<R,np.median(H[(d>=R)&(d<R+90)]),H)
+    for r,f_,R,h in spec['mound']:
+        b_=math.radians(spec.get('bearing',0));E,O=np.meshgrid(g*S,-g*S);d=np.hypot(E-(r*math.cos(b_)+f_*math.sin(b_)),O-(-r*math.sin(b_)+f_*math.cos(b_)));H=H+np.where(d<R,h*(1+np.cos(math.pi*np.minimum(d/R,1)))/2,0)
     if spec['flood'] or spec['island'] or spec['level_ground']:
         E,O=np.meshgrid(g*S,-g*S);b_=math.radians(spec.get('bearing',0))
         for p in spec['flood']:

@@ -10,6 +10,8 @@ where Near Tunis, Tunisia :: A great port on a headland, joined to Africa by a n
 city Utica 37.057 10.062 Roman base for the war
 city Nepheris 36.600 10.370 Camp of the Carthaginian field army, position approximate
 wall 14 -2200,-1500 -900,-1600 700,-1500 1250,-900 Land wall :: Up to 20 m high and 9 m thick, with a ditch in front.
+breach 100,-1537,110 1.35 1.6
+wall;from=2 13 35,-1541 165,-1533 Repaired stretch :: Rams broke this part in 149 BC. The people began to repair it by night. At dawn Romans went in through the gap and were driven out. Its place is a guess.
 place city;style=ancient;size=700 420 330 Streets below the Byrsa :: Three streets of tall houses led from the harbour up to the citadel.
 place city;style=ancient;size=700 -650 250 Houses of Carthage :: Several hundred thousand people may have lived here.
 ruin Streets below the Byrsa :: 5=0 6=.55 7=.9
@@ -33,7 +35,7 @@ phase 120 The end :: 50,000 people come out and are sold as slaves. Hasdrubal su
 unit r_l1 a foot 14000 legionaryMail -900,-2500,0,1000,90 Roman legions, north :: Against the land wall.
 !-900,-1750 *0.9331 | -900,-2200 *0.9064 | -900,-2000,0,1300,60 | . | !-700,-1400 *0.8663 | -400,-300 *0.8395
 unit r_l2 a foot;dry 14000 legionaryMail 100,-2500,0,900,90 Roman legions, south :: Later moved to the harbour side.
-!100,-1750 *0.9331 | 100,-2200 *0.9064 | 150,-2000,0,900,60 | !1150,-100,-20,350,150 @0-0.95 *0.8663 | !560,300,-50,350,150 *0.7325 | !250,450,-80 *0.679
+!100,-1660 @0.1-0.6 *0.96 > !100,-1800 @0.8-0.95 *0.9331 | 100,-2200 *0.9064 | 150,-2000,0,900,60 | !1150,-100,-20,350,150 @0-0.95 *0.8663 | !560,300,-50,350,150 *0.7325 | !250,450,-80 *0.679
 unit r_l3 a foot 12000 legionaryMail -200,-3000,0,1100,90 Scipio's reserve :: Fresh men sent in by turns during the street fighting.
 . | . | . | . | !900,250,-50,300,200 @0-0.9 *0.8663 | !80,250,-20,400,120 *0.8261
 unit r_cv a horse 4000 eques,numidian -600,-3100,0,500,80 Cavalry :: Roman riders and Numidians of old King Masinissa.

@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="History"><meta name="theme-color" content="#2f7f97">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <title>History explorer</title>
 <meta name="description" content="A world map of history: battles, wars, campaigns, borders and events, with 3D battle replays on real terrain.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Marcellus&display=swap">
@@ -8,7 +10,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#12262e);--ink:light-dark(#14272e,#eef3f2);--soft:light-dark(#50636a,#a9bcc0);--line:light-dark(#d5dcdd,#2d454e);--tint:light-dark(#eaf1f2,#1c353f);--red:light-dark(#b8232f,#ff8f8c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html,body{height:100%;overscroll-behavior:none;-webkit-text-size-adjust:100%}@supports(height:100dvh){html,body{height:100dvh}}html{touch-action:pan-x pan-y}button,select,label{-webkit-tap-highlight-color:transparent}
 body{margin:0;background:#2f7f97;color:var(--ink);font:17px/1.42 "Alegreya Sans",system-ui,sans-serif;overflow:hidden;position:relative}
 h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
 h1{font-size:27px}h2{font-size:29px}h3{font-size:18px}p{margin:0}
@@ -126,7 +128,7 @@ dl{margin:0;display:grid;gap:10px}dt{font-size:14px;color:var(--soft)}dd{margin:
 #borders .flip{color:var(--soft)}#borders p{font-size:13px;color:var(--soft);padding:0 8px;margin-inline-start:auto;flex:none}#borders a{color:inherit}
 #load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#2f7f97;color:#fff;padding:24px}
 #load[hidden]{display:none}
-@media(max-width:899px){
+@media(min-width:601px) and (max-width:899px) and (min-height:501px){
 body{display:flex;flex-direction:column}
 #map{position:relative;inset:auto;flex:1;min-height:0}#credit{top:auto;bottom:6px;inset-inline-end:10px}
 #time,.nolist #time{position:relative;inset:auto;border-radius:0;box-shadow:none;border-bottom:1px solid var(--line);padding:4px 10px}.notime #time{padding:0 6px}.notime #nowtime{width:100%;justify-content:space-between}
@@ -136,7 +138,38 @@ body{display:flex;flex-direction:column}
 #layers{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px -6px;padding:2px 16px}#layers button{min-height:44px}
 .rows{columns:2;column-gap:32px}.rows .row{break-inside:avoid}
 }
-@media(max-width:560px){.rows{columns:1}h1{font-size:19px;max-width:130px}#ages>button:not(.fold){padding:0 6px}}
+/* phone held upright: the map fills the screen, the centuries are one line at the top and the list is a sheet that is pulled up and down (sheet.js) */
+#grip{display:none}
+@media(max-width:600px){
+#time,.nolist #time{inset:calc(8px + env(safe-area-inset-top)) 8px auto;padding:4px;display:flex;flex-direction:column}.notime #time{inset-inline-end:auto;padding:0}
+#ages{grid-template-columns:auto minmax(0,1fr) 40px;gap:2px}#ages .fold{width:40px;height:44px}#ages .fold::before{transform:translateY(3px) rotate(225deg)}#nowtime::after{transform:translateY(-6px) rotate(45deg)}#prev,#next,#hide,#bars u,.notime #borders{display:none!important}#ages>button:not(.fold){padding:0 12px;min-height:44px}
+#bars{scrollbar-width:none;overscroll-behavior-x:contain}#bars::-webkit-scrollbar,#borders::-webkit-scrollbar,#layers::-webkit-scrollbar{display:none}#bars button{flex:none;height:44px;padding:0 10px;display:flex;align-items:center;gap:4px;font-size:15px;font-weight:500}
+#borders{order:2;border:0;border-top:1px solid var(--line);margin:4px 0 -4px;padding:0;overscroll-behavior-x:contain}#borders p{margin-inline-start:0}
+#zoom{top:var(--under,68px);inset-inline-end:8px;gap:0;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px #0a171c40}#zoom button,#zoom .lang{border-radius:0;box-shadow:none;border-bottom:1px solid var(--line)}#zoom>:last-child{border:0}
+#credit{top:auto;bottom:calc(var(--lift,300px) + 6px);inset-inline:auto 8px;font-size:12px}
+#panel,.nolist #panel{inset:auto 0 0;width:auto;height:var(--sheet,300px);max-height:none;border-radius:16px 16px 0 0;box-shadow:0 -2px 16px #0a171c4d;transition:height .24s cubic-bezier(.2,.8,.3,1);z-index:12}#panel.held{transition:none}.nolist #panel{height:auto;min-height:0;padding-bottom:env(safe-area-inset-bottom)}
+#head,.nolist #head{position:relative;grid-template:"grip grip" 18px "find fold" auto "layers layers" auto/minmax(0,1fr) 44px;gap:0 4px;padding-block:0 8px;padding-inline:16px 6px;touch-action:none}#name{display:none}#head>#find{width:100%;grid-area:find}#layers{margin-top:8px}.fold[data-fold=mapList]::before{transform:translateY(-3px) rotate(45deg)}.fold[data-fold=mapList][aria-expanded=false]::before{transform:translateY(3px) rotate(225deg)}
+#grip{display:block;grid-area:grip;margin-inline:-16px -6px;cursor:grab}#grip::before{content:"";display:block;width:38px;height:5px;margin:7px auto 0;border-radius:3px;background:var(--line)}
+#layers{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px -6px;padding:2px 16px;touch-action:pan-x;overscroll-behavior-x:contain}#layers button{min-height:44px}
+.home.nolist #find{display:block}.home.nolist #head{padding-inline:16px 6px;padding-block:0 12px}
+/* one battle, war, event or campaign is open: no search row, the way back stands beside the arrow */
+body:not(.home) #head{grid-template:"grip grip" 18px/minmax(0,1fr) 44px;padding-block:0;border:0}body:not(.home) :is(#find,#layers){display:none}body:not(.home) .fold[data-fold=mapList]{position:absolute;inset-inline-end:6px;top:16px;z-index:3;background:var(--bg)}
+body:not(.home).nolist #head{grid-template:"grip grip" 18px "name fold" auto/minmax(0,1fr) 44px;padding-block:0 8px}body:not(.home).nolist #name{display:block}body:not(.home).nolist .fold[data-fold=mapList]{position:static}
+#view{padding:0 16px calc(24px + env(safe-area-inset-bottom));overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.nolist #view{padding:0 16px 12px}#view>.back{margin-inline-end:50px}.walk{top:0}
+.rows{columns:1}h2{font-size:26px}
+#film{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+}
+/* phone held sideways: the list stands at the side, all bars are one line high */
+@media(min-width:601px) and (max-height:500px){
+#panel{inset-inline-start:calc(8px + env(safe-area-inset-left));top:8px;bottom:8px;width:min(320px,40%)}.nolist #panel{bottom:auto;max-height:calc(100% - 16px)}
+#head{padding-block:4px 8px;padding-inline:14px 4px;gap:4px;grid-template:"find fold" auto "layers layers" auto/minmax(0,1fr) 44px}#name{display:none}.nolist #name{display:block}.nolist #head{grid-template:"name fold" auto/minmax(0,1fr) 44px}#layers{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-14px -4px;padding:2px 14px}
+#view{padding:2px 14px 16px}h2{font-size:24px}
+#time{inset-inline:calc(min(320px,40%) + 16px + env(safe-area-inset-left)) calc(8px + env(safe-area-inset-right));bottom:8px;padding:4px;display:flex;flex-direction:column}.nolist #time{inset-inline-start:calc(8px + env(safe-area-inset-left))}
+#bars button{flex:none;height:44px;padding:0 10px;display:flex;align-items:center;gap:4px}#bars u,#prev,#next{display:none}#bars{scrollbar-width:none}#ages{grid-template-columns:auto minmax(0,1fr) 44px}
+#borders{margin:0 0 2px;padding:0}#borders button{min-height:40px}
+#zoom{top:8px;inset-inline-end:calc(8px + env(safe-area-inset-right));gap:4px}#hide,body:not(.home) :is(#find,#layers){display:none}body:not(.home):not(.nolist) #head{grid-template:auto/1fr;padding:0;border:0}body:not(.home):not(.nolist) .fold[data-fold=mapList]{position:absolute;inset-inline-end:4px;top:4px;z-index:3;background:var(--bg)}#view>.back{margin-inline-end:50px}#film{padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#credit{top:8px;inset-inline-end:calc(60px + env(safe-area-inset-right))}
+.rows{columns:1}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* languages: lang/lang.js sets lang and dir on the page. The map itself is never mirrored */
 #map{direction:ltr}.pin span,.land,#credit{unicode-bidi:plaintext}#view p,#view dd,#view h2,#view h3,#view li,#title,#sub{unicode-bidi:plaintext;text-align:start}
@@ -150,8 +183,8 @@ html[lang=ar] body{font-family:"IBM Plex Sans Arabic","Alegreya Sans",system-ui,
 <nav id="ages" aria-label="Century"><button id="every" aria-pressed="true">All</button><button id="prev" aria-label="Previous century">‹</button><div id="bars"></div><button id="next" aria-label="Next century">›</button><button class="fold" data-fold="mapTime"></button></nav>
 <button id="nowtime"></button>
 </section>
-<aside id="panel"><div id="head"><div id="name"><h1 id="title">History explorer</h1><p id="sub"></p></div><button class="fold" data-fold="mapList"></button><input id="find" type="search" placeholder="Search battle, war, person, place, year" aria-label="Search"><div id="layers" role="group" aria-label="Map layers"></div></div><div id="view"></div></aside>
+<aside id="panel"><div id="head"><div id="grip" aria-hidden="true"></div><div id="name"><h1 id="title">History explorer</h1><p id="sub"></p></div><button class="fold" data-fold="mapList"></button><input id="find" type="search" placeholder="Search battle, war, person, place, year" aria-label="Search"><div id="layers" role="group" aria-label="Map layers"></div></div><div id="view"></div></aside>
 <section id="film" aria-label="3D replay" hidden><header><button id="back">‹ World map</button><b id="filmname"></b></header><div id="stage"></div><div id="after" role="status" hidden></div></section>
 <div id="load"><h2>History explorer</h2><p id="loadp">Loading the map</p></div>
-<script src="lang/lang.js" data-load="ui battles wars engagements events campaigns borders"></script><script src="map.js"></script><script src="borders.js"></script><script src="campaigns.js"></script><script src="events.js"></script><script src="search.js"></script><script src="app.js"></script>
+<script src="lang/lang.js" data-load="ui battles wars engagements events campaigns borders"></script><script src="map.js"></script><script src="borders.js"></script><script src="campaigns.js"></script><script src="events.js"></script><script src="search.js"></script><script src="sheet.js"></script><script src="app.js"></script>
 </body></html>

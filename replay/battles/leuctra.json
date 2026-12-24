@@ -135,8 +135,8 @@
    "oak": 0.9,
    "bush": 0.4,
    "groves": 50,
-   "open": 1260,
-   "hills": 249
+   "open": 1231,
+   "hills": 248
   }
  },
  "clockNote": "Clock times are estimates.",
@@ -202,8 +202,8 @@
     ]
    ],
    "camera": {
-    "r": -381,
-    "f": 595,
+    "r": -415,
+    "f": 588,
     "dist": 600,
     "turn": -55,
     "tilt": 20
@@ -1270,7 +1270,7 @@
    "label": "Spartans and Lacedaemonians",
    "men": 2300,
    "led": "Cleombrotus I",
-   "about": "700 full citizens and their neighbours, twelve ranks deep, with the king.",
+   "about": "700 full citizens and their neighbours, twelve ranks deep, with the king. He was stretching his line to go round the Theban left when his own horsemen rode into it.",
    "sure": "approximate",
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
@@ -1281,7 +1281,7 @@
    ],
    "fight": [
     [
-     "12:26",
+     "12:47",
      "12:54",
      "front"
     ],
@@ -1317,7 +1317,7 @@
      0.05
     ],
     [
-     "12:25",
+     "12:02",
      -350.0,
      640.0,
      180.0,
@@ -1329,12 +1329,60 @@
      0.05
     ],
     [
-     "12:55",
-     -350.0,
-     640.0,
+     "12:18",
+     -500.0,
+     630.0,
      180.0,
-     260.0,
-     14.0,
+     300.0,
+     13.0,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:25",
+     -500.0,
+     630.0,
+     180.0,
+     300.0,
+     13.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:26",
+     -500.0,
+     630.0,
+     180.0,
+     300.0,
+     13.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:49",
+     -440.0,
+     620.0,
+     180.0,
+     300.0,
+     13.0,
+     0,
+     0,
+     0.9722,
+     0.25
+    ],
+    [
+     "12:55",
+     -440.0,
+     620.0,
+     180.0,
+     300.0,
+     13.0,
      0,
      0,
      0.9074,
@@ -1342,11 +1390,11 @@
     ],
     [
      "12:57",
-     -350.0,
-     640.0,
+     -440.0,
+     620.0,
      180.0,
-     260.0,
-     14.0,
+     300.0,
+     13.0,
      0,
      0,
      0.9074,

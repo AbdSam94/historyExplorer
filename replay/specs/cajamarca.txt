@@ -10,6 +10,7 @@ city Cusco -13.517 -71.978 The Inca capital
 city Quito -0.220 -78.512 Atahualpa's northern base
 wall 26 -520,-430 520,-430 Halls, east side :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
 wall 26 -520,430 -120,430 Halls, west side :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
+breach -230,430,32 4.3 4.55
 wall 26 120,430 520,430 Halls, west side, north part :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
 wall 22 -520,-430 -520,430 South wall :: The square was closed on this side.
 wall 22 520,430 520,-430 North wall :: The square was closed on this side.
@@ -49,4 +50,5 @@ unit i_e1 b foot 3000 inca-unarmed 0,2500,180,120,700 Escort :: People of the ho
 unit i_e2 b foot 2400 inca-unarmed 0,3300,180,120,600 Rear of the escort :: Some of them were still outside the gate.
 0,2500 | 0,700,180,200,500 @0-0.95 | . | . *0.95 | ~200,2200,0,500,500 *0.93
 doubt approximate What is left out :: The main Inca army, said to be up to 80,000 men, was camped outside the town and never fought.
+doubt approximate The broken wall :: The crowd broke through a wall, but its place in this replay is a guess.
 doubt disputed Battle or massacre :: Many historians prefer the word massacre, because the people in the square were hardly armed.

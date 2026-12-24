@@ -7,7 +7,7 @@ cover fields
 where North of Edirne, in European Turkey :: Rolling, open farmland. The Goths had put their wagons in a ring on a hill. :: The battle was about 13 km from the city. The exact hill is not known, so this field is a choice.
 city Adrianople 41.677 26.556 Now Edirne. Valens left his treasure here
 city Constantinople 41.008 28.978 The eastern capital
-place camp 0 -900 Gothic wagon ring :: Families and belongings inside, warriors in front.
+place camp 0 -900 Gothic wagon ring :: On the top of a hill, with families and belongings inside and warriors in front.
 place town -500 3000 Road to Adrianople :: About 13 km to the city.
 phase 90 11:30 A hot march :: The emperor Valens will not wait for help from the west. His men march about 13 km under the August sun and find the Goths behind their wagons. They are thirsty and have not eaten. :: attested=The march in the heat and the arrival around midday. ; disputed=Roman numbers: from 15,000 to 30,000 in modern estimates.
 phase 90 Smoke and talks :: Fritigern plays for time, because his horsemen are away looking for food. He sends envoys and sets the dry fields on fire. :: attested=The talks, the fires and the missing cavalry.

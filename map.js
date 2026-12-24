@@ -9,7 +9,7 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
   // goal: a flight to a place. aim: a zoom still going on round a point. slide: the map still moving after a drag
   let s = 1, x = 0.5, y = 0.4, goal = null, aim = null, slide = null, raf = 0, last = 0, pins = []; const world = { layers: [], plain: false }; // layers: { z, draw(g, view) } drawn on the canvas; plain hides today's country names
   const lands = names.map(([n, lat, lon, from]) => { const e = document.createElement('div'); e.className = 'land'; e.textContent = n; nameLayer.append(e); return { e, p: merc(lat, lon), from }; });
-  const base = () => { const f = free(); return Math.max(f.w, f.h / (END - TOP)); };   // world width in px at zoom 1
+  const base = () => { const f = free(); return Math.max(f.w, (f.tall ?? f.h) / (END - TOP)); };   // world width in px at zoom 1
   const mid = () => { const f = free(); return [f.x + f.w / 2, f.y + f.h / 2]; };
   const wrap = d => d - Math.round(d);
   function tile(z, i, j) {
@@ -23,7 +23,9 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
       const a = Math.floor((i / n - x0) * k), b = Math.floor((j / n - y0) * k); g.drawImage(t, a, b, Math.ceil(size) + 1, Math.ceil(size) + 1);
     }
   }
+  let resting = false; // under a replay nothing is drawn or loaded
   function draw() {
+    if (resting) return;
     const k = base() * s, [mx, my] = mid(), f = free(), W = box.clientWidth, H = box.clientHeight, r = Math.min(devicePixelRatio || 1, 2);
     if (canvas.width !== Math.round(W * r) || canvas.height !== Math.round(H * r)) { canvas.width = Math.round(W * r); canvas.height = Math.round(H * r); }
     y = clamp(y, Math.min(TOP + my / k, 0.44), Math.max(END - (f.y + f.h - my) / k, 0.44)); x -= Math.floor(x);
@@ -76,7 +78,7 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
     pins = list.map(b => {
       const e = document.createElement('button'), n =  document.createElement('i'), t = document.createElement('span'), d = document.createElement('small');
       e.tabIndex = -1; e.className = 'pin' + (b.num ? ' num' : ''); n.className = `n ${b.kind || ''} ${b.top ? 'top' : ''}`; n.style.fontStyle = 'normal'; n.textContent = b.num || ''; d.textContent = ' ' + b.short; t.append(b.name, d); e.append(n, t);
-      e.setAttribute('aria-label', `${b.name}, ${b.short}`); e.onclick = () => { if (!moved) onPick(b); };
+      e.setAttribute('aria-label', `${b.name}, ${b.short}`); e.onclick = () => { if (moved) return; if (finger && crowd(e)) zoom(3, ...start); else onPick(b); };
       return { b, e, num: b.num, p: merc(b.lat, b.lon), rank: b.rank, off: null };
     });
     pins.forEach((p, i) => { // events of the same town stand in a ring around the first pin there, so that each can be pressed
@@ -88,24 +90,28 @@ window.makeWorld = (box, tiles, free, names, onPick) => {
   function mark(key) { for (const p of pins) { const on = p.b.key === key; p.e.classList.toggle('on', on); p.rank = on ? 9 : p.b.rank; p.e.style.zIndex = on ? 8 : p.b.top ? 2 : 1; } ask(); }
 
   // drag, pinch, wheel: all work with the pointer over a pin or label too
+  // a finger on a heap of pins cannot choose one: the map comes closer there first, unless the pin carries its name
+  const crowd = e => s < MAX * 0.8 && !e.classList.contains('lab') && !e.classList.contains('on') && pins.filter(p => { if (p.e.style.display) return false; const m = new DOMMatrix(p.e.style.transform); return Math.hypot(m.e - start[0], m.f - start[1]) < 17; }).length > 2;
+  let finger = false, tapped = { t: -1e9 };
   const held = new Map(); let apart = 0, moved = false, start = null, pace = [0, 0], at = 0; // pace: px per ms at the end of a drag
   const spot = e => { const b = box.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
-  box.addEventListener('pointerdown', e => { held.set(e.pointerId, spot(e)); start = spot(e); moved = false; apart = 0; aim = slide = null; pace = [0, 0]; at = performance.now(); });
+  box.addEventListener('pointerdown', e => { held.set(e.pointerId, spot(e)); start = spot(e); if (!held.size || held.size === 1) moved = false; else moved = true; finger = e.pointerType === 'touch'; apart = 0; aim = slide = null; pace = [0, 0]; at = performance.now(); });
   addEventListener('pointermove', e => {
     const was = held.get(e.pointerId); if (!was) return; const now = spot(e);
-    if (!moved && Math.hypot(now[0] - start[0], now[1] - start[1]) < 5) return;
+    if (!moved && held.size < 2 && Math.hypot(now[0] - start[0], now[1] - start[1]) < (finger ? 9 : 5)) return;
     moved = true; goal = null; box.classList.add('drag'); const k = base() * s;
     x -= (now[0] - was[0]) / k / held.size; y -= (now[1] - was[1]) / k / held.size; held.set(e.pointerId, now);
     const t = performance.now(), dt = Math.max(1, t - at), mix = Math.min(1, dt / 60); at = t; pace = pace.map((v, i) => v + ((now[i] - was[i]) / dt - v) * mix);
     if (held.size === 2) { const [a, c] = [...held.values()], d = Math.hypot(a[0] - c[0], a[1] - c[1]); if (apart) zoom(d / apart, (a[0] + c[0]) / 2, (a[1] + c[1]) / 2, true); apart = d; }
     ask();
   });
-  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { const one = held.size === 1 && held.delete(e.pointerId); held.delete(e.pointerId); if (one && moved && performance.now() - at < 60 && Math.hypot(...pace) > 0.15 && !calm()) { slide = pace; ask(); } apart = 0; if (!held.size) box.classList.remove('drag'); });
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { const one = held.size === 1 && held.delete(e.pointerId); held.delete(e.pointerId); if (one && moved && performance.now() - at < 60 && Math.hypot(...pace) > 0.15 && !calm()) { slide = pace; ask(); } apart = 0; if (!held.size) box.classList.remove('drag');
+    if (one && finger && !moved && t === 'pointerup' && !e.target.closest?.('.pin')) { const n = performance.now(); if (n - tapped.t < 320 && Math.hypot(start[0] - tapped.x, start[1] - tapped.y) < 30) { zoom(2.4, ...start); tapped.t = -1e9; } else tapped = { t: n, x: start[0], y: start[1] }; } });
   box.addEventListener('wheel', e => { e.preventDefault(); const d = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY; zoom(Math.exp(-clamp(d, -160, 160) * (e.ctrlKey ? 0.012 : 0.0035)), ...spot(e), e.ctrlKey); }, { passive: false });
-  box.addEventListener('dblclick', e => { if (!e.target.closest('.pin')) zoom(2, ...spot(e)); });
+  box.addEventListener('dblclick', e => { if (!finger && !e.target.closest('.pin')) zoom(2, ...spot(e)); });
   const watch = new ResizeObserver(() => ask()); watch.observe(box);
   const relabel = () => { pins.forEach(p => p.w = 0); lands.forEach(p => p.w = 0); ask(); }; // after a change of font or language
   document.fonts?.ready.then(relabel); document.fonts?.addEventListener('loadingdone', relabel);
-  return Object.defineProperties(Object.assign(world, { setPins, mark, fit, go, zoom, pan, draw, ask, relabel }), { state: { get: () => ({ s, x, y, pins: pins.length, labels: pins.filter(p => p.e.classList.contains('lab')).length }) } });
+  return Object.defineProperties(Object.assign(world, { setPins, mark, fit, go, zoom, pan, draw, ask, relabel, rest: on => { const was = resting; resting = !!on; if (was && !on) ask(); } }), { state: { get: () => ({ s, x, y, pins: pins.length, labels: pins.filter(p => p.e.classList.contains('lab')).length }) } });
 };
 }

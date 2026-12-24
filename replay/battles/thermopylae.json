@@ -2866,7 +2866,16 @@
    ],
    "r": -160.0,
    "f": 0.0,
-   "note": "An old wall across the pass, repaired by the Greeks."
+   "note": "An old wall across the pass, repaired by the Greeks. Xerxes had part of it torn down on the last day.",
+   "breaches": [
+    {
+     "r": -20.0,
+     "f": 13.0,
+     "width": 90.0,
+     "from": "20:42",
+     "open": "21:09"
+    }
+   ]
   }
  ],
  "alternatives": [],

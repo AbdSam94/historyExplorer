@@ -41,7 +41,7 @@ unit t_l a foot 24000 turk-1921 -1050,-50,0,1300,130 Turkish left wing :: It had
 unit t_x a foot 18000 turk-1921 200,-2000,0,900,160 New recruits and reserves :: Fresh men kept coming from Ankara during the battle.
 . | . | 100,-1500 | !-2400,-1250,10 *0.88 | !-2200,-900 *0.8 | -1300,300
 unit t_h a horse 9000 turk-1921-rider -3300,-700,20,600,110 Turkish cavalry :: It rode behind the Greek army and attacked its columns.
-. | -3400,300 | !-3200,1100,40 *0.96 | -2900,2200,70 | !-1300,3500,100 *0.9 @0-0.6 | !300,3700,30 *0.88
+. | -3400,300 | !-3200,1100,40 *0.96 | -2900,2200,70 | !-1300,3500,100 *0.9 @0-0.6 | -2900,3000,60 *0.9
 unit t_g a gun 196 gun-1900 200,-900,0,2600,30 Turkish guns :: 196 against 386.
 . | . | !200,-1100 | !100,-1700 *0.95 | !. | 200,-600
 unit g_1 b foot 36000 greek-1921 3000,3900,215,1000,180 Greek left ::

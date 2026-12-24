@@ -40,8 +40,10 @@ unit u_isl a plane 52 flying-fortress:0.35,dauntless:0.65 1140,-4300,-30,500,300
 - | !-2300,1500 @0-0.7 *0.67 | 900,-4200,150 @0-1 *0.67 | - | - | - | -
 unit u_tor a plane 41 devastator 3000,2500,-115,400,200 Torpedo squadrons :: Devastator aircraft, slow and out of date.
 - | . | !-1700,1450 @0.1-0.75 *0.17 | ~600,2100,70 | - | - | -
-unit u_div a plane 47 dauntless 2950,2650,-115,500,250 Dive bombers :: Dauntless aircraft from Enterprise and Yorktown.
-- | - | -900,1900,-125 @0.2-1 | !-1800,1300,-130 @0-0.35 *0.7 | 2900,2500,70 @0-0.4 | - | -
+unit u_div a plane 30 dauntless 3400,2550,-115,400,200 Dive bombers of the Enterprise :: Two Dauntless squadrons. They had searched for a long time and came from the south-west.
+- | - | -2700,450,-100 @0.05-1 | !-1880,1230,40 @0-0.35 *0.6 | 3000,2450,70 @0-0.4 | - | -
+unit u_divy a plane 17 dauntless 3000,2950,-115,300,150 Dive bombers of the Yorktown :: One Dauntless squadron. It came from the north-east at the same moment, although nobody had planned it.
+- | - | -300,2300,-125 @0.3-1 | !-1650,1450,-125 @0-0.35 *0.88 | 2950,2750,70 @0-0.4 | - | -
 unit u_div2 a plane 24 dauntless 3000,2500,-105,300,200 Second strike :: Dive bombers from the Enterprise, some of them from the lost Yorktown's group.
 - | - | - | - | - | !-1500,2000 @0.2-0.8 *0.88 | 2900,2500,80
 unit j_three b ship 3 carrier -3000,2500,140,500,300 Akagi, Kaga and Sōryū :: Three of Nagumo's four fleet carriers.

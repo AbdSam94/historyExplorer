@@ -949,7 +949,8 @@
      1,
      0.25
     ]
-   ]
+   ],
+   "each": 3
   },
   {
    "id": "i_at",
@@ -1596,6 +1597,15 @@
    "r": -520.0,
    "f": 430.0,
    "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate.",
+   "breaches": [
+    {
+     "r": -230.0,
+     "f": 430.0,
+     "width": 32.0,
+     "from": "18:12",
+     "open": "18:22"
+    }
+   ],
    "style": "plain"
   },
   {
@@ -1662,6 +1672,11 @@
    "approximate",
    "What is left out",
    "The main Inca army, said to be up to 80,000 men, was camped outside the town and never fought."
+  ],
+  [
+   "approximate",
+   "The broken wall",
+   "The crowd broke through a wall, but its place in this replay is a guess."
   ],
   [
    "disputed",

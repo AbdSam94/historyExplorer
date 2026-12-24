@@ -35,7 +35,7 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   const sheet = document.getElementById('sheet'); // the credit stands with the sources
   if (sheet) { const p = document.createElement('p'); p.id = 'voices'; p.textContent = 'The narration is spoken by computer voices. English: Kokoro 82M. Arabic and Turkish: Supertonic 3 by Supertone.'; (sheet.firstElementChild || sheet).append(p); }
   addEventListener('language', choose);
-  for (const t of ['click', 'keydown']) addEventListener(t, () => { if (voiceOn && lines && !ready) unlock(); }, true); // narration kept on from the last battle: the first press lets it start
+  for (const t of ['click', 'keydown']) addEventListener(t, () => { if (voiceOn && lines && !ready) unlock(); if (soundsOn) wake(); }, true); // narration kept on from the last battle: the first press lets it start
 
   // ---------- narration ----------
   const voice = new Audio(); let ready = null, over = false;            // over: the current line has been said
@@ -59,8 +59,9 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
 
   // ---------- battle sounds ----------
   let ctx, gains, master, loading;
+  const wake = () => { ctx ||= new AudioContext(); if (ctx.state !== 'running') ctx.resume().catch(() => {}); }; // Safari lets sound start only inside a press, and stops it after a call or a locked screen
   async function openMixer() {
-    ctx ||= new AudioContext(); ctx.resume();
+    wake();
     loading ||= (async () => {
       master = ctx.createGain(); master.gain.value = 0; master.connect(ctx.destination); gains = {};
       await Promise.all(loops.map(async name => {
@@ -159,7 +160,7 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
       }
       lastSec = s.sec;
       if (soundsOn && s.playing && !loading) openMixer();       // the press on Play is what lets the browser start sound
-      if (soundsOn && s.playing && ctx?.state === 'suspended') ctx.resume();
+      if (soundsOn && s.playing && ctx && ctx.state !== 'running') wake();
       if (gains && ctx.state !== 'closed') {
         const now = ctx.currentTime, on = soundsOn && s.playing && !s.onMap, near = clamp(1.25 - s.dist / 6000, 0.35, 1);
         master.gain.setTargetAtTime(on ? near * (talking() && !voice.paused ? 0.4 : 0.9) : 0, now, on ? 0.4 : 0.12);

@@ -24,12 +24,14 @@ unit c_al a foot 10500 spaniard,libyan -700,-1750,0,620,50 Africans and Spaniard
 . | -700,-420 | -700,-370 | !-680,-250,8 *0.9853 | !-600,150,15 *0.9707 | -450,900
 unit c_ar a foot 10500 libyan,spaniard 700,-1750,0,620,50 Africans and Spaniards, right :: Hannibal's old soldiers.
 . | 700,-420 | 700,-370 | !680,-250,-8 *0.9853 | !600,150,-15 *0.9707 | 450,900
-unit c_el a elephant 30 elephant 0,-1650,0,2200,20 Elephants :: About 30, split between the two wings. Most died of cold afterwards.
-. | 0,-330,0,2300,20 | . | !0,-260 *0.9511 | !0,-100 *0.8044 | 0,300
-unit c_cl a horse 4500 celtRider,spanishRider -1450,-1750,0,520,80 Heavy cavalry, left :: Spanish and Gallic horsemen.
-. | -1350,-420 | !-1300,150 *0.9951 | !-900,350,60 *0.9902 | !-700,900,40 *0.9853 | -500,1300
-unit c_cr a horse 4500 spanishRider,celtRider 1450,-1750,0,520,80 Heavy cavalry, right :: Spanish and Gallic horsemen.
-. | 1350,-420 | !1300,150 *0.9951 | !900,350,-60 *0.9902 | !700,900,-40 *0.9853 | 500,1300
+unit c_el a elephant 15 elephant -1130,-1750,0,200,20 Elephants, left :: Half of about 30, between the foot soldiers and the riders. Most died of cold afterwards.
+. | -1130,-400,0 | . | !-1090,-260 *0.9511 | !-1010,-100 *0.8044 | -900,500
+unit c_e2 a elephant 15 elephant 1130,-1750,0,200,20 Elephants, right :: The other half, between the foot soldiers and the riders.
+. | 1130,-400,0 | . | !1090,-260 *0.9511 | !1010,-100 *0.8044 | 900,500
+unit c_cl a horse 4500 celtRider,spanishRider -1520,-1750,0,520,80 Heavy cavalry, left :: Spanish and Gallic horsemen.
+. | -1520,-420 | !-1420,150 *0.9951 | !-900,350,60 *0.9902 | !-700,900,40 *0.9853 | -500,1300
+unit c_cr a horse 4500 spanishRider,celtRider 1520,-1750,0,520,80 Heavy cavalry, right :: Spanish and Gallic horsemen.
+. | 1520,-420 | !1420,150 *0.9951 | !900,350,-60 *0.9902 | !700,900,-40 *0.9853 | 500,1300
 unit c_nu a horse 2000 numidian -500,-900,0,500,90 Numidians :: Light riders who fought by circling and coming back.
 !300,2000 @0-0.95 *0.9951 | -1800,-300,0 | !-1500,300 | !-650,650,150 *0.9902 | !-300,1100,60 *0.9853 | 0,1400
 unit c_mag a horse 1000 numidian 1250,-250,0,120,60 Mago's horsemen :: Hidden before dawn.

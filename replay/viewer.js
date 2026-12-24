@@ -5,6 +5,8 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 let EXAG = 3;                        // vertical exaggeration of the ground
 const RAD = Math.PI / 180;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// a phone, upright or sideways: less scenery, no shadows, fewer names. phone.css uses the class
+const PHONE = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600; document.documentElement.classList.toggle('phone', PHONE);
 const mins = s => { const [h, m] = s.split(':'); return h * 60 + +m; };
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, k) => a + (b - a) * k;
@@ -31,9 +33,10 @@ async function getJSON(url, label) {
 
 // ---------- ground ----------
 function makeGround(t) {
-  const bytes = Uint8Array.from(atob(t.heights), c => c.charCodeAt(0));
+  const bytes = Uint8Array.from(atob(t.heights), c => c.charCodeAt(0)); let grid = new Int16Array(bytes.buffer);
+  if (PHONE && t.size > 400) { const m = (t.size + 1) >> 1, g = new Int16Array(m * m); for (let j = 0; j < m; j++) for (let i = 0; i < m; i++) g[j * m + i] = grid[j * 2 * t.size + i * 2]; grid = g; t = { ...t, size: m, spacing: t.spacing * 2 }; } // very fine ground: every second height
   const base = B.land.base || 0, water = B.land.water ?? -1e4, bearing = B.frame.bearing * RAD, world = (r, f) => [f * Math.sin(bearing) + r * Math.cos(bearing), -(f * Math.cos(bearing) - r * Math.sin(bearing))];
-  const { h, n, core, level, rim } = widen(new Int16Array(bytes.buffer), t.size, t.spacing, (water + base) * 10, world), half = (n - 1) / 2;
+  const { h, n, core, level, rim } = widen(grid, t.size, t.spacing, (water + base) * 10, world), half = (n - 1) / 2;
   if (B.land.water !== undefined) softCoast(h, n, (water + base) * 10);
   return {
     n, half: half * t.spacing, core, level: level / 10 - base, rim, spacing: t.spacing, water,
@@ -182,7 +185,7 @@ function buildLand() {
   });
   // trees, bushes and stones are decoration: riverside, slopes and hills, never on the fighting ground
   const lump = (parts) => { const pos = [], col = [], c = new THREE.Color(); parts.forEach(([kind, sx, sy, sz, x, y, z, color], n) => {
-    const raw = (kind === 'leaf' ? new THREE.IcosahedronGeometry(0.5, 1) : kind === 'stone' ? new THREE.IcosahedronGeometry(0.5, 1) : new THREE.CylinderGeometry(0.3, 0.5, 1, 6)), g = raw.index ? raw.toNonIndexed() : raw, q = g.attributes.position;
+    const raw = (kind !== 'trunk' ? new THREE.IcosahedronGeometry(0.5, PHONE ? 0 : 1) : new THREE.CylinderGeometry(0.3, 0.5, 1, 6)), g = raw.index ? raw.toNonIndexed() : raw, q = g.attributes.position;
     for (let i = 0; i < q.count; i++) { const a = q.getX(i), b = q.getY(i), e = q.getZ(i), w = kind === 'trunk' ? 1 : 0.8 + 0.4 * hash(Math.round(a * 97) + Math.round(b * 89) * 3 + Math.round(e * 83) * 7 + n); pos.push(a * w * sx + x, b * w * sy + y, e * w * sz + z); c.set(color).multiplyScalar(kind === 'trunk' ? 1 : 0.62 + 0.55 * (b + 0.5)); col.push(c.r, c.g, c.b); } });
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g; };
   const kinds = {
@@ -227,7 +230,7 @@ function buildLand() {
   T.trees = spots;                      // the plan shows the same trees
   const mm = new THREE.Matrix4(), qq = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), leaf = leafy = new THREE.MeshLambertMaterial({ vertexColors: true });
   for (const [name, every] of Object.entries(spots)) for (const close of [true, false]) { // only trees close to the fighting cast shadows
-    const list = every.filter(([x, z]) => Math.hypot(x, z) < 1900 === close); if (!list.length) continue;
+    const list = every.filter(([x, z], i) => Math.hypot(x, z) < 1900 === close && !(PHONE && i % 5 > 2)); if (!list.length) continue;
     const mesh = new THREE.InstancedMesh(kinds[name], leaf, list.length);
     list.forEach(([x, z, h], i) => { mesh.setMatrixAt(i, mm.compose(new THREE.Vector3(x, groundY(x, z) - 0.5, z), qq.setFromAxisAngle(Y, hash(i) * 6.28), new THREE.Vector3(h, h * (0.85 + 0.3 * hash(i + 4)), h))); mesh.setColorAt(i, new THREE.Color().setScalar(0.85 + 0.35 * hash(i + 2))); });
     mesh.castShadow = close; mesh.receiveShadow = close; scene.add(mesh);
@@ -237,7 +240,7 @@ function buildLand() {
   const blades = [], bc = [], c1 = new THREE.Color(L.grass), c2 = c1.clone().multiplyScalar(1.35);
   for (let i = 0; i < 9; i++) { const a = i * 0.7 + hash(i), w = 0.09, h = 0.6 + 0.5 * hash(i + 3), ox = (hash(i + 20) - 0.5) * 0.7, oz = (hash(i + 30) - 0.5) * 0.7, lx = (hash(i + 40) - 0.5) * 0.7, lz = (hash(i + 50) - 0.5) * 0.7; blades.push(ox - Math.cos(a) * w, 0, oz - Math.sin(a) * w, ox + Math.cos(a) * w, 0, oz + Math.sin(a) * w, ox + lx, h, oz + lz); bc.push(c1.r, c1.g, c1.b, c1.r, c1.g, c1.b, c2.r, c2.g, c2.b); }
   const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(blades, 3)); tg.setAttribute('color', new THREE.Float32BufferAttribute(bc, 3)); tg.setAttribute('normal', new THREE.Float32BufferAttribute(blades.map((_, i) => i % 3 === 1 ? 1 : 0), 3));
-  tufts = new THREE.InstancedMesh(tg, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), 9000); tufts.frustumCulled = false; tufts.receiveShadow = true; tufts.visible = false; tufts.toRiver = toRiver; scene.add(tufts);
+  tufts = new THREE.InstancedMesh(tg, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), PHONE ? 1 : 9000); tufts.frustumCulled = false; tufts.receiveShadow = true; tufts.visible = false; tufts.toRiver = toRiver; scene.add(tufts);
 }
 // "cleared": trees inside a circle are cut down at a clock time
 const felled = [];
@@ -265,7 +268,7 @@ function trample(t) { // lay down what has been walked on by now
   crops.down = a; mesh.instanceMatrix.needsUpdate = true;
 }
 function growGrass() { const RW = B.river ? B.river.width : 0;
-  const t = controls.target, near = camera.position.distanceTo(t) < 900; tufts.visible = near && innerWidth > 600 && !(sky3?.white > 0.4); if (!tufts.visible) return;
+  const t = controls.target, near = camera.position.distanceTo(t) < 900; tufts.visible = near && !PHONE && innerWidth > 600 && !(sky3?.white > 0.4); if (!tufts.visible) return;
   const S = 5, R = 52, ci = Math.round(t.x / S), cj = Math.round(t.z / S); if (tufts.ci !== undefined && Math.hypot(ci - tufts.ci, cj - tufts.cj) < 5) return;
   tufts.ci = ci; tufts.cj = cj; const m = new THREE.Matrix4(); let n = 0;
   for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) {
@@ -511,15 +514,16 @@ function fly(u, H) {
   const M = new THREE.Matrix4(), P = new THREE.Vector3(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), E = new THREE.Vector3(), near = camera.position, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2));
   u.flags.men.forEach((from, i) => { let k = from; for (let q = 0; q < 30 && u.down[k] > 0; q++) k = (k + 1) % u.n; P.set(u.pos[k * 3], u.pos[k * 3 + 1], u.pos[k * 3 + 2]); const size = u.gone || u.down[k] > 0 ? 0 : H * clamp(P.distanceTo(near) * SEEN / tall / H, 1, 4.5); P.x += Math.cos(u.yaw[k] * RAD) * size * 0.2; P.z += Math.sin(u.yaw[k] * RAD) * size * 0.2; M.compose(P, Q.setFromAxisAngle(Y, Math.atan2(-(B.wind?.[1] || 3), B.wind?.[0] || 6) + Math.sin(Figures.clock.value * 1.7 + i) * 0.2), E.setScalar(size)); for (const m of u.flags.meshes) m.setMatrixAt(i, M); }); for (const m of u.flags.meshes) m.instanceMatrix.needsUpdate = true;
 }
-const SEEN = 15;                         // how tall, in pixels, a figure should at least look
+const SEEN = PHONE ? 19 : 15;                         // how tall, in pixels, a figure should at least look
 function fillMeshes() {                 // write the figures into the detailed or the plain mesh, by distance from the camera
-  const near = innerWidth > 600 ? 520 : 300, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2)), least = SEEN / tall, cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
+  const near = PHONE ? 240 : innerWidth > 600 ? 520 : 300, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2)), least = SEEN / tall, cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
+  const crowd = PHONE ? clamp(Math.sqrt(units.reduce((a, u) => a + (u.gone || u.how.machine ? 0 : u.n), 0) / 3500), 1, 2) : 1; // a phone draws at most about 3,500 men, a little larger
   for (const u of units) {
     if (u.d.tied) tieShips(u, clockAt(sec));
     const fill = u.meshes.map(() => [0, 0]), H = B.figure.height * (u.d.size || 1), most = u.how.machine ? 2.2 : 4.5, few = Math.min(1, 6 / u.n);
     const grow = q => clamp(q * least / H, 1, most); u.big = grow(u.mid.distanceTo(camera.position));
     for (let i = 0; i < u.n && !u.gone && !u.d.marker; i++) {
-      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
+      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : crowd > 1 ? Math.max(grow(away), lerp(1, crowd, clamp((away - 240) / 500, 0, 1))) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
       if (!come) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible
       const M = mesh.instanceMatrix.array, o = k * 16, h = u.size[i] * big * show, a = -u.yaw[i] * RAD, sn = Math.sin(a), cs = Math.cos(a), d = u.down[i];
@@ -709,9 +713,12 @@ function info(title, lines, small) {
 const v3 = new THREE.Vector3();
 const solidAreas = () => ['bar', 'tools', 'menu', 'info', 'over', 'unitkey'].map(i => $(i)).filter(e => !e.hidden && e.offsetWidth).map(e => [e.offsetLeft, e.offsetTop, e.offsetWidth, e.offsetHeight]);
 function placeTags() {
-  const W = $('stage').clientWidth, H = $('stage').clientHeight, used = solidAreas(), top = 4, low = H - $('dock').offsetHeight;
-  for (const t of [...tags].sort((a, b) => b.rank - a.rank)) {
-    let ok = t.show();
+  const W = $('stage').clientWidth, H = $('stage').clientHeight, used = solidAreas(), top = 4, free = cover(), low = H - free.low, left = free.x0 + 2, right = free.x1 - 2;
+  // on a phone only the most important names: who fights now, large units, and whoever already has a name, so that names do not flicker
+  const t0 = clockAt(sec), big = Math.max(...units.map(u => u.d.men)), worth = t => !PHONE ? t.rank : t.u ? 10 + (t.u.d.duel || t.u.d.marker ? 20 : 0) + (t.u.fights.some(([a, b]) => t0 >= a && t0 < b) ? 6 : 0) + 5 * Math.sqrt(t.u.d.men / big) + (t.on ? 2 : 0) : t.rank;
+  let room = PHONE ? clamp(Math.round((right - left) * low / (flat ? 21000 : 30000)), 3, 9) : 1e9, spare = PHONE ? 2 : 1e9;
+  for (const t of [...tags].map(t => [worth(t), t]).sort((a, b) => b[0] - a[0]).map(q => q[1])) {
+    let ok = t.show() && (t.u ? room : spare) > 0; t.on = false;
     if (ok) {
       let x, y;
       if (flat) {
@@ -721,7 +728,7 @@ function placeTags() {
         if (near) { // beside its rectangle where there is room, covering as little of the other units as possible
           const [a, b, c, d] = near.box, mx = (a + c) / 2 - t.w / 2, my = (b + d) / 2 - 10, spots = [[mx, b - 27], [mx, d + 6], [c + 8, my], [a - t.w - 8, my], [c + 4, b - 22], [a - t.w - 4, b - 22], [c + 4, d + 4], [a - t.w - 4, d + 4], [mx, b - 50], [mx, d + 29]]; let best = 1e9, pick = -1;
           spots.forEach(([px, py], i) => {
-            if (px < 4 || px + t.w > W - 4 || py < top || py + 21 > low - 4 || used.some(q => px < q[0] + q[2] + 3 && px + t.w + 3 > q[0] && py < q[1] + q[3] + 2 && py + 23 > q[1])) return;
+            if (px < left + 2 || px + t.w > right - 2 || py < top || py + 21 > low - 4 || used.some(q => px < q[0] + q[2] + 3 && px + t.w + 3 > q[0] && py < q[1] + q[3] + 2 && py + 23 > q[1])) return;
             let cost = i * 60 - (t.at === i ? 260 : 0); for (const o of shapes) { const [e, f, g, h] = o.box; cost += 1.5 * Math.max(0, Math.min(px + t.w, g) - Math.max(px, e)) * Math.max(0, Math.min(py + 21, h) - Math.max(py, f)); } if (cost < best) { best = cost; pick = i; }
           });
           if (!s && best > 1000) pick = -1; // a place name gives way to the blocks
@@ -731,12 +738,13 @@ function placeTags() {
         v3.copy(t.pos()); if (t.u) v3.y += B.figure.height * (t.u.d.size || 1) * ((t.u.big || 1) - 1); v3.project(camera); t.w ||= t.b.offsetWidth;
         x = (v3.x + 1) / 2 * W - t.w / 2; y = (1 - v3.y) / 2 * H - 34;
       }
-      const tall = flat ? 21 : 24; ok = v3.z < 1 && x > 2 && x + t.w < W - 2 && y > top && y < low - tall - 2;
+      if (PHONE && !flat && x + t.w / 2 > left && x + t.w / 2 < right) x = clamp(x, left + 1, right - t.w - 1); // at the edge of a small picture
+      const tall = flat ? 21 : 24; ok = v3.z < 1 && x > left && x + t.w < right && y > top && y < low - tall - 2;
       if (ok) {
         let yy = y; const hit = () => used.find(q => x < q[0] + q[2] + 4 && x + t.w + 4 > q[0] && yy < q[1] + q[3] + 3 && yy + tall + 1 > q[1]);
         for (let k = 0, q; k < 4 && (q = hit()); k++) yy = q[1] - 28;
-        ok = !hit() && y - yy < 90 && yy > top;
-        if (ok) { used.push([x, yy, t.w, tall]); t.b.style.transform = `translate(${x.toFixed(1)}px,${yy.toFixed(1)}px)`; }
+        ok = !hit() && y - yy < (PHONE ? 34 : 90) && yy > top;
+        if (ok) { t.on = true; if (t.u) room--; else spare--; used.push([x, yy, t.w, tall]); t.b.style.transform = `translate(${x.toFixed(1)}px,${yy.toFixed(1)}px)`; }
       }
     }
     t.b.style.visibility = ok ? 'visible' : 'hidden';
@@ -784,14 +792,15 @@ function light(t) {                    // sun, sky, haze and ground at clock tim
 
 // ---------- camera ----------
 function shot(c) {
-  const fit = Math.max(1, 1.45 / camera.aspect), b = (B.frame.bearing + c.turn) * RAD, e = c.tilt * RAD, target = field(c.r, c.f), d = c.dist * fit;
+  const free = cover(), fit = Math.max(1, 1.45 / Math.max(0.1, (free.x1 - free.x0) / ($('stage').clientHeight || 1))) ** (PHONE ? 0.6 : 1), // a narrow picture needs more distance
+     b = (B.frame.bearing + c.turn) * RAD, e = c.tilt * RAD, target = field(c.r, c.f), d = c.dist * fit;
   return { target, pos: new THREE.Vector3(target.x - Math.sin(b) * Math.cos(e) * d, target.y + Math.sin(e) * d, target.z + Math.cos(b) * Math.cos(e) * d) };
 }
 // The story camera of a phase, moved just far enough that the nearest unit is well inside the picture. Armies on a long march would otherwise be out of sight.
 function withTroops(c) {
   const [x, z] = T.world(c.r, c.f), fight = withFoe(c, x, z); if (fight) return fight;
   let near = 1e9, to = null; for (const u of units) if (u.shown) { const d = Math.hypot(u.mid.x - x, u.mid.z - z); if (d < near) { near = d; to = u.mid; } }
-  const room = c.dist * 0.3; if (!to) return c; if (near <= room) return besideCard(c, to);
+  const room = c.dist * (PHONE && camera.aspect < 0.9 ? 0.12 : 0.3); if (!to) return c; if (near <= room) return besideCard(c, to);
   const k = 1 - room / near, [r, f] = plan.frame(x + (to.x - x) * k, z + (to.z - z) * k); return besideCard({ ...c, r, f }, to);
 }
 // While a unit near the story camera fights, the nearest enemy belongs in the picture too: first the camera slides towards the two, then it moves back.
@@ -799,23 +808,28 @@ let foes = null;
 function withFoe(c, x, z) {
   const t = clockAt(sec), busy = u => u.shown && u.fights.some(([a, b]) => t >= a && t < b), off = u => Math.hypot(u.mid.x - x, u.mid.z - z), gap = (a, b) => Math.hypot(a.mid.x - b.mid.x, a.mid.z - b.mid.z);
   if (!foes || foes.phase !== phaseNow || foes.calm || !busy(foes.a) || !foes.b.shown) {
-    const old = foes, wide = Math.max(c.dist * 1.2, 1500); let best = 1e9; foes = null; const near = Math.min(...units.filter(u => u.shown).map(off));
+    const old = foes, wide = Math.max(c.dist * (PHONE ? 1.7 : 1.2), 1500); let best = 1e9; foes = null; const near = Math.min(...units.filter(u => u.shown).map(off));
     for (const a of units) if (busy(a) && off(a) < near + Math.max(c.dist * 0.6, 900)) for (const b of units) if (b.shown && b.d.side !== a.d.side) { const g = gap(a, b), far = off(a) * 0.5 + g; if (g < wide && far < best) { best = far; foes = { a, b, phase: phaseNow }; } }
     if (!foes && old && old.phase === phaseNow && old.a.shown && old.b.shown && gap(old.a, old.b) < wide) foes = { ...old, calm: true }; // stay with the same two, so that the camera does not wander
     // nobody fights here at this moment: riders on their way to the enemy still need that enemy in the picture
     if (!foes) { const a = units.filter(u => u.shown).sort((p, q) => off(p) - off(q))[0], b = a && units.filter(u => u.shown && u.d.side !== a.d.side).sort((p, q) => gap(a, p) - gap(a, q))[0]; if (b && gap(a, b) < Math.max(c.dist * 1.2, 1000)) foes = { a, b, phase: phaseNow, calm: true }; }
     if (!foes) return null;
   }
-  const s = $('stage').getBoundingClientRect(), dock = $('dock').getBoundingClientRect(), b = $('cardbody').parentElement.getBoundingClientRect(), tools = $('tools').getBoundingClientRect(), pad = 26, ltr = tools.left > s.left + s.width / 2;
-  const x0 = ltr ? s.left + pad : tools.right + pad, x1 = ltr ? tools.left - pad : s.right - pad, y0 = s.top + pad, y1 = (dock.height ? dock.top : s.bottom) - pad * 1.5;
+  if (PHONE && camera.aspect < 0.9) { // in a tall picture one side stands behind the other: turn until the line between them runs into the depth
+    const [ar, af] = plan.frame(foes.a.mid.x, foes.a.mid.z), [br, bf] = plan.frame(foes.b.mid.x, foes.b.mid.z), line = Math.atan2(br - ar, bf - af) / RAD; let off = turnTo(0, line - c.turn, 1); if (off > 90) off -= 180; if (off < -90) off += 180;
+    c = { ...c, turn: c.turn + Math.sign(off) * Math.max(0, Math.abs(off) - 30) };
+  }
+  const s = $('stage').getBoundingClientRect(), free0 = cover(), b = $('cardbody').parentElement.getBoundingClientRect(), tools = $('tools').getBoundingClientRect(), pad = PHONE ? 14 : 26, ltr = tools.left > s.left + s.width / 2;
+  const x0 = Math.max(s.left + free0.x0 + pad, ltr ? 0 : tools.right + pad), x1 = Math.min(s.left + free0.x1 - pad, ltr && tools.width ? tools.left - pad : 1e9), y0 = s.top + pad, y1 = s.bottom - free0.low - pad * 1.5;
   // the free part of the picture: beside the card or below it
   const free = b.width ? [ltr ? [b.right + pad, y0, x1, y1] : [x0, y0, b.left - pad, y1], [x0, b.bottom + pad, x1, y1]].reduce((p, q) => { const w = v => Math.min(v[2] - v[0], (v[3] - v[1]) * 1.6); return w(q) > w(p) ? q : p; }) : [x0, y0, x1, y1];
   if (free[2] - free[0] < 90 || free[3] - free[1] < 60) return null;
   const mid = foes.a.mid.clone().add(foes.b.mid).multiplyScalar(0.5), both = [foes.a.mid, foes.b.mid], aim = q => { const g = shot(q); probe.copy(camera); probe.position.copy(g.pos); probe.lookAt(g.target); probe.updateMatrixWorld(); };
   const fits = (q, box) => { aim(q); return both.every(m => { const v = m.clone().project(probe), px = s.left + (v.x + 1) / 2 * s.width, py = s.top + (1 - v.y) / 2 * s.height; return v.z < 1 && (box ? px >= box[0] && px <= box[2] && py >= box[1] && py <= box[3] : px >= x0 && px <= x1 && py >= y0 && py <= y1 && !(b.width && px > b.left - pad && px < b.right + pad && py < b.bottom + pad)); }); };
-  if (fits(c)) return c;
+  if (!PHONE && fits(c)) return c;
   const centred = dist => { let q = { ...c, dist }; for (let i = 0; i < 2; i++) { aim(q); ray.setFromCamera({ x: ((free[0] + free[2]) / 2 - s.left) / s.width * 2 - 1, y: 1 - ((free[1] + free[3]) / 2 - s.top) / s.height * 2 }, probe); const d = ray.ray.direction, o = ray.ray.origin, k = d.y < -0.02 ? (mid.y - o.y) / d.y : 0; if (k <= 0) return q; const [wx, wz] = T.world(q.r, q.f), [r, f] = plan.frame(wx + mid.x - o.x - d.x * k, wz + mid.z - o.z - d.z * k); q = { ...q, r, f }; } return q; };
   const least = (from, to, make, box) => { for (let i = 0; i < 9; i++) { const m = (from + to) / 2; if (fits(make(m), box)) to = m; else from = m; } return make(to); };
+  if (PHONE) { const lo = c.dist * 0.8, hi = clamp(c.dist * 2.6, 3000, 9000); return fits(centred(lo), free) ? centred(lo) : fits(centred(hi), free) ? least(lo, hi, centred, free) : null; } // small picture: always the two in the middle, as near as possible
   const here = centred(c.dist); if (fits(here, free)) return least(0, 1, k => ({ ...c, r: lerp(c.r, here.r, k), f: lerp(c.f, here.f, k) }));
   const most = clamp(c.dist * 2.6, 3000, 9000); return fits(centred(most), free) ? least(c.dist, most, centred, free) : null;
 }
@@ -872,14 +886,14 @@ function applyZoom(dt) {
 function dragGround(canvas) {
   let hold = null; const at = e => { const b = $('stage').getBoundingClientRect(); camera.updateMatrixWorld(); ray.setFromCamera({ x: (e.clientX - b.left) / b.width * 2 - 1, y: 1 - (e.clientY - b.top) / b.height * 2 }, camera); return ray.ray; };
   const press = e => { if (flat) return; // starts on the ground or on a label; a label still opens when the pointer does not move
-    if ((e.pointerType === 'touch' && e.target === canvas) || e.button === 1 || hold) return; setGuided(false); zoomLeft = 0; reseat();
+    if (e.button === 1 || hold || fingers.size > 1) return; setGuided(false); zoomLeft = 0; reseat();
     const r = at(e), d = camera.position.distanceTo(controls.target), p = groundHit(camera.position, r.direction, d * 4);
     hold = { id: e.pointerId, turn: e.button === 2 || e.shiftKey || e.ctrlKey || e.metaKey, p: p || controls.target.clone(), sky: !p, x: e.clientX, y: e.clientY, still: true };
   };
   canvas.addEventListener('pointerdown', press); $('tags').addEventListener('pointerdown', press); $('tags').addEventListener('contextmenu', e => e.preventDefault());
   addEventListener('pointermove', e => {
-    if (!hold || e.pointerId !== hold.id) return;
-    if (hold.still) { if (Math.hypot(e.clientX - hold.x, e.clientY - hold.y) < 4) return; hold.still = false; try { canvas.setPointerCapture(e.pointerId); } catch {} $('stage').classList.add('drag'); } const o = camera.position, t = controls.target, dx = e.clientX - hold.x, dy = e.clientY - hold.y; hold.x = e.clientX; hold.y = e.clientY;
+    if (!hold || e.pointerId !== hold.id) return; if (fingers.size > 1) { hold = null; return; } // a second finger: touchGround
+    if (hold.still) { if (Math.hypot(e.clientX - hold.x, e.clientY - hold.y) < (e.pointerType === 'touch' ? 8 : 4)) return; hold.still = false; try { canvas.setPointerCapture(e.pointerId); } catch {} $('stage').classList.add('drag'); } const o = camera.position, t = controls.target, dx = e.clientX - hold.x, dy = e.clientY - hold.y; hold.x = e.clientX; hold.y = e.clientY;
     if (hold.turn) {
       const k = Math.PI * 1.6 / $('stage').clientHeight, arm = o.clone().sub(t), was = Math.acos(clamp(arm.y / arm.length(), -1, 1)), tip = clamp(was - dy * k, 0.03, controls.maxPolarAngle) - was, side = new THREE.Vector3(arm.z, 0, -arm.x).normalize(), up = new THREE.Vector3(0, 1, 0);
       for (const v of [o, t]) v.sub(hold.p).applyAxisAngle(side, tip).applyAxisAngle(up, -dx * k).add(hold.p);
@@ -894,14 +908,56 @@ function dragGround(canvas) {
   const drop = e => { if (hold && e.pointerId === hold.id) { hold = null; $('stage').classList.remove('drag'); reseat(); } };
   for (const n of ['pointerup', 'pointercancel']) addEventListener(n, drop);
 }
+// Two fingers on the ground: apart or together zooms and a twist turns, both round the spot between the fingers, which stays under them. Both up or both down tilts.
+const fingers = new Map(); // finger: [x, y] now
+function touchGround(canvas) {
+  let g = null; const stage = $('stage'), clear = e => { if (!fingers.delete(e.pointerId)) return; if (g) { g = null; stage.classList.remove('drag'); reseat(); } };
+  const both = () => { const [a, b] = [...fingers.values()]; return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, gap: Math.max(20, Math.hypot(b[0] - a[0], b[1] - a[1])), way: Math.atan2(b[1] - a[1], b[0] - a[0]) }; };
+  const beam = (x, y) => { const b = stage.getBoundingClientRect(); camera.updateMatrixWorld(); ray.setFromCamera({ x: (x - b.left) / b.width * 2 - 1, y: 1 - (y - b.top) / b.height * 2 }, camera); return ray.ray; };
+  const press = e => { if (e.pointerType !== 'touch') return; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (flat || fingers.size !== 2) return;
+    setGuided(false); zoomLeft = 0; reseat(); const m = both(), o = camera.position; g = { from: m, m, starts: new Map([...fingers].map(([id, p]) => [id, [...p]])), p: groundHit(o, beam(m.x, m.y).direction, o.distanceTo(controls.target) * 4) || controls.target.clone(), kind: null }; };
+  canvas.addEventListener('pointerdown', press); $('tags').addEventListener('pointerdown', press); $('plan').addEventListener('pointerdown', press);
+  addEventListener('pointermove', e => {
+    if (!fingers.has(e.pointerId)) return; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (!g || flat || fingers.size !== 2) return;
+    const m = both(), o = camera.position, t = controls.target, Y = new THREE.Vector3(0, 1, 0);
+    if (!g.kind) { // wait until it is clear which of the two it is
+      const [a, b] = [...fingers].map(([id, p]) => { const q = g.starts.get(id) || p; return [p[0] - q[0], p[1] - q[1]]; }), up = q => Math.abs(q[1]) > 7 && Math.abs(q[1]) > 1.5 * Math.abs(q[0]);
+      if (up(a) && up(b) && a[1] * b[1] > 0) g.kind = 'tilt'; else if (Math.abs(m.gap - g.from.gap) > 10 || Math.abs(m.way - g.from.way) > 0.12 || Math.hypot(m.x - g.from.x, m.y - g.from.y) > 18) g.kind = 'pinch'; else return;
+      g.m = m; stage.classList.add('drag'); return;
+    }
+    if (g.kind === 'tilt') {
+      const arm = o.clone().sub(t), was = Math.acos(clamp(arm.y / arm.length(), -1, 1)), tip = clamp(was - (m.y - g.m.y) * Math.PI / stage.clientHeight, 0.03, controls.maxPolarAngle) - was; o.copy(arm.applyAxisAngle(new THREE.Vector3(arm.z, 0, -arm.x).normalize(), tip).add(t));
+    } else {
+      const twist = Math.atan2(Math.sin(m.way - g.m.way), Math.cos(m.way - g.m.way)), d = o.distanceTo(t), k = clamp(g.m.gap / m.gap, controls.minDistance / d, controls.maxDistance / d);
+      for (const v of [o, t]) v.sub(g.p).multiplyScalar(k).applyAxisAngle(Y, twist).add(g.p);
+      const r = beam(m.x, m.y), down = (g.p.y - o.y) / r.direction.y; if (down > 0 && down < o.distanceTo(g.p) * 3) { const step = g.p.clone().sub(o).addScaledVector(r.direction, -down).setY(0); o.add(step); t.add(step); }
+    }
+    g.m = m; dirty = true;
+  });
+  for (const n of ['pointerup', 'pointercancel']) addEventListener(n, clear);
+}
+let tapped = 0; // when a finger last tapped twice, so that the browser's own double click is not counted again
+function doubleTap() {
+  let down = null, last = null;
+  addEventListener('pointerdown', e => { down = e.pointerType === 'touch' && fingers.size < 2 && !onMap && e.target.closest('#stage') ? { id: e.pointerId, x: e.clientX, y: e.clientY, at: e.timeStamp } : null; });
+  addEventListener('pointerup', e => {
+    if (!down || e.pointerId !== down.id || e.timeStamp - down.at > 260 || Math.hypot(e.clientX - down.x, e.clientY - down.y) > 12) { last = null; return; }
+    if (last && e.timeStamp - last.at < 340 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 34) { last = null; tapped = performance.now(); $('info').hidden = true; zoomBy(-0.8, e.clientX, e.clientY); } else last = { x: e.clientX, y: e.clientY, at: e.timeStamp };
+  });
+}
 function turnBy(angle) {                // the two turn buttons: a steady swing round the middle of the view
   const from = goal || { target: controls.target.clone(), pos: camera.position.clone() }, was = guided; setGuided(false); if (!goal && !was) reseat();
   const t = was ? controls.target.clone() : from.target, p = was ? camera.position.clone() : from.pos; goal = { target: t.clone(), pos: p.clone().sub(t).applyAxisAngle(new THREE.Vector3(0, 1, 0), angle).add(t) };
 }
+// what the story and play bar cover: a strip along the bottom, or on a phone held sideways a column at one side
+function cover() {
+  const s = $('stage').getBoundingClientRect(), d = $('dock').getBoundingClientRect(), side = d.width && d.width < s.width * 0.7; if (!side) return { low: d.height, x0: 0, x1: s.width };
+  return d.left - s.left < s.right - d.right ? { low: 0, x0: d.right - s.left, x1: s.width } : { low: 0, x0: 0, x1: d.left - s.left };
+}
 function aim() {                        // put the subject in the part of the window that the panels leave free
-  const W = $('stage').clientWidth, H = $('stage').clientHeight, low = $('dock').offsetHeight;
+  const W = $('stage').clientWidth, H = $('stage').clientHeight, { low, x0, x1 } = cover();
   document.documentElement.style.setProperty('--dock', low + 'px');
-  camera.setViewOffset(W, H, 0, low / 2 - Math.min(40, H * 0.05), W, H); dirty = true;
+  camera.setViewOffset(W, H, (W - x0 - x1) / 2, low / 2 - Math.min(40, H * 0.05), W, H); dirty = true;
 }
 function moveCamera(dt) {
   applyZoom(dt);
@@ -919,9 +975,9 @@ function moveCamera(dt) {
 const pxPerM = d => $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2) * d); // at distance d
 let flatGoal = null;
 function fitFlat(all) {                  // the whole battle in the part of the window that the panels leave free
-  const W = $('stage').clientWidth, H = $('stage').clientHeight, low = H - $('dock').offsetHeight, bare = document.body.classList.contains('bare'), card = $('bar'), flip = $('tools').offsetLeft < W / 2, left = flip ? 78 : 10, right = flip ? W - 10 : W - 78, p = B.phases[phaseNow], from = mins(p.start), to = mins(p.end);
+  const W = $('stage').clientWidth, H = $('stage').clientHeight, free = cover(), low = H - free.low, bare = document.body.classList.contains('bare'), card = $('bar'), flip = $('tools').offsetLeft < W / 2, left = free.x0 + (flip ? 78 : 10), right = free.x1 - (flip ? 10 : 78), p = B.phases[phaseNow], from = mins(p.start), to = mins(p.end);
   const areas = bare ? [[left, 10, right, low]] : [[left, card.offsetTop + card.offsetHeight + 8, right, low], flip ? [left, 10, card.offsetLeft - 8, low] : [card.offsetLeft + card.offsetWidth + 8, 10, right, low]];
-  return areas.filter(a => a[2] - a[0] > 120).map(([x0, y0, x1, y1]) => { const v = plan.fit(x1 - x0, Math.max(80, y1 - y0 - 34), from, to, 66, !all); return { k: v.k, r: v.r - ((x0 + x1) / 2 - W / 2) / v.k, f: v.f + ((y0 + y1) / 2 + 12 - H / 2) / v.k }; }).reduce((a, b) => b.k > a.k * 1.25 ? b : a); // the wide part below the card, unless the part beside it shows the battle much larger
+  return areas.filter(a => a[2] - a[0] > 120).map(([x0, y0, x1, y1]) => { const v = plan.fit(x1 - x0, Math.max(80, y1 - y0 - 34), from, to, PHONE ? 34 : 66, !all); return { k: v.k, r: v.r - ((x0 + x1) / 2 - W / 2) / v.k, f: v.f + ((y0 + y1) / 2 + 12 - H / 2) / v.k }; }).reduce((a, b) => b.k > a.k * 1.25 ? b : a); // the wide part below the card, unless the part beside it shows the battle much larger
 }
 function zoomFlat(amount, cx, cy) {
   setGuided(false); const v = flatGoal || flatView, b = $('stage').getBoundingClientRect(), x = cx == null ? 0 : cx - b.left - b.width / 2, y = cx == null ? 0 : cy - b.top - b.height / 2, k = clamp(v.k * Math.exp(-amount), 0.03, 3);
@@ -934,14 +990,14 @@ function glideFlat(dt) {
   const m = Math.abs(flatGoal.k - v.k) > 1e-6 ? (1 / v.k - 1 / k) / (1 / v.k - 1 / flatGoal.k) : q; flatView = { k, r: lerp(v.r, flatGoal.r, m), f: lerp(v.f, flatGoal.f, m) }; dirty = true; // keeps the spot under the pointer in place
 }
 const airNow = () => ({ ...sky3, night, fog: mist });
-function drawFlat() { document.body.classList.toggle('dark', night > 0.5); const W = $('stage').clientWidth, y = $('stage').clientHeight - $('dock').offsetHeight - 40, t = $('tools'), under = t.offsetWidth && t.offsetLeft > W / 2 && t.offsetTop + t.offsetHeight > y - 25; // in a low window the compass moves out from under the buttons
+function drawFlat() { document.body.classList.toggle('dark', night > 0.5); const { low, x1: W } = cover(), y = $('stage').clientHeight - low - 40, t = $('tools'), under = t.offsetWidth && t.offsetLeft > W / 2 && t.offsetTop + t.offsetHeight > y - 25; // in a low window the compass moves out from under the buttons
   shapes = plan.draw($('plan'), { ...flatView, phase: phaseNow, north: [under ? t.offsetLeft - 30 : W - 40, y] }, clockAt(sec), { air: airNow(), now: calm ? 0 : sec, sec }); }
 function dragFlat() {                   // drag moves the plan, two fingers zoom it, a click opens the unit
   const on = new Map(), c = $('plan'); let from = null;
   const press = e => { if (!flat || e.button) return; on.set(e.pointerId, [e.clientX, e.clientY]); from = [e.clientX, e.clientY]; };
   c.addEventListener('pointerdown', press); $('tags').addEventListener('pointerdown', press);
   addEventListener('pointermove', e => {
-    const was = on.get(e.pointerId); if (!flat || !was) return; if (from && Math.hypot(e.clientX - from[0], e.clientY - from[1]) < 4) return;
+    const was = on.get(e.pointerId); if (!flat || !was) return; if (from && Math.hypot(e.clientX - from[0], e.clientY - from[1]) < (e.pointerType === 'touch' ? 8 : 4)) return;
     if (from) { from = null; try { c.setPointerCapture(e.pointerId); } catch {} $('stage').classList.add('drag'); setGuided(false); flatGoal = null; }
     const other = [...on].find(([id]) => id !== e.pointerId)?.[1], n = on.size, v = flatView;
     flatView = { k: v.k, r: v.r - (e.clientX - was[0]) / v.k / n, f: v.f + (e.clientY - was[1]) / v.k / n };
@@ -954,10 +1010,10 @@ function dragFlat() {                   // drag moves the plan, two fingers zoom
 function setFlat(on, quiet) {           // 2D or 3D, at the same moment and the same place
   if (on === flat && !quiet) return; flat = on; document.body.classList.toggle('flat', on); $('to3d').setAttribute('aria-pressed', !on); $('to2d').setAttribute('aria-pressed', on); cardFor();
   if (on) {
-    zoomLeft = 0; const t = controls.target, [r, f] = plan.frame(t.x, t.z), low = $('dock').offsetHeight / 2, k = clamp(pxPerM(camera.position.distanceTo(t)), 0.03, 3);
-    flatGoal = null; flatView = guided ? fitFlat() : { k, r, f: f - low / k };
+    zoomLeft = 0; const t = controls.target, [r, f] = plan.frame(t.x, t.z), { low, x0, x1 } = cover(), k = clamp(pxPerM(camera.position.distanceTo(t)), 0.03, 3);
+    flatGoal = null; flatView = guided ? fitFlat() : { k, r: r - ((x0 + x1) / 2 - $('stage').clientWidth / 2) / k, f: f - low / 2 / k };
   } else if (!guided) {
-    const t = controls.target, [x, z] = plan.world(flatView.r, flatView.f + $('dock').offsetHeight / 2 / flatView.k), arm = camera.position.clone().sub(t).setLength(clamp(pxPerM(1) / flatView.k, controls.minDistance * 2, controls.maxDistance));
+    const t = controls.target, { low, x0, x1 } = cover(), [x, z] = plan.world(flatView.r + ((x0 + x1) / 2 - $('stage').clientWidth / 2) / flatView.k, flatView.f + low / 2 / flatView.k), arm = camera.position.clone().sub(t).setLength(clamp(pxPerM(1) / flatView.k, controls.minDistance * 2, controls.maxDistance));
     goal = null; t.set(clamp(x, -T.half, T.half), 0, clamp(z, -T.half, T.half)); t.y = groundY(t.x, t.z); camera.position.copy(t).add(arm); controls.update();
   }
   $('info').hidden = true; tags.forEach(t => t.w = 0); dirty = true; if (!quiet) try { localStorage.setItem('replayMode', on ? '2d' : '3d'); } catch {}
@@ -965,7 +1021,7 @@ function setFlat(on, quiet) {           // 2D or 3D, at the same moment and the 
 function drawOver() {                   // the overview: every unit, and the piece of ground that the 3D view shows
   const c = $('overmap'); if (flat || !c.offsetWidth) return;
   const p = B.phases[phaseNow], v = plan.fit(c.clientWidth, c.clientHeight, mins(B.phases[0].start), mins(B.phases[B.phases.length - 1].end), 6), t = controls.target, o = camera.position, reach = o.distanceTo(t) * 2.2; camera.updateMatrixWorld();
-  const H = $('stage').clientHeight, y0 = -1 + 2 * $('dock').offsetHeight / H, eye = [[-1, y0], [1, y0], [1, 0.75], [-1, 0.75]].map(([x, y]) => { ray.setFromCamera({ x, y }, camera); const d = ray.ray.direction, far = d.y < 0 ? Math.min(reach, (t.y - o.y) / d.y) : reach; return [o.x + d.x * far, o.z + d.z * far]; });
+  const H = $('stage').clientHeight, y0 = -1 + 2 * cover().low / H, eye = [[-1, y0], [1, y0], [1, 0.75], [-1, 0.75]].map(([x, y]) => { ray.setFromCamera({ x, y }, camera); const d = ray.ray.direction, far = d.y < 0 ? Math.min(reach, (t.y - o.y) / d.y) : reach; return [o.x + d.x * far, o.z + d.z * far]; });
   overView = v; plan.draw(c, { ...v, phase: phaseNow }, clockAt(sec), { small: true, eye, air: airNow(), sec });
 }
 let overView = null;
@@ -1069,7 +1125,7 @@ function blowDust(dt) {
 function resize() { const s = $('stage'); renderer.setSize(s.clientWidth, s.clientHeight); camera.aspect = s.clientWidth / s.clientHeight; aim(); tags.forEach(t => t.w = 0); dirty = true; }
 let last = 0;
 function frame(now) {
-  if (playing && now - last < 400) { slow = slow * 0.97 + (now - last) * 0.03; if (slow > 42) { slow = 16; if (renderer.getPixelRatio() > 1) renderer.setPixelRatio(1); else if (sun.castShadow) sun.castShadow = false; } } // ease off on slower computers
+  if (playing && now - last < 400) { slow = slow * 0.97 + (now - last) * 0.03; if (slow > 42) { slow = 16; const now = renderer.getPixelRatio(), less = [1.5, 1.25, 1].find(r => r < now - 0.01); if (less) { renderer.setPixelRatio(less); dirty = true; } else if (sun.castShadow) sun.castShadow = false; } } // ease off on slower computers
   requestAnimationFrame(frame); step(Math.min(0.1, (now - last) / 1000), now); last = now;
 }
 function step(dt, now) {
@@ -1083,14 +1139,14 @@ let cardFor = () => {};
 // ---------- panels: each folds to its title, and one button hides them all. The choice is remembered under "panels", shared with the world map ----------
 function panels(changed) {
   const read = () => { try { return JSON.parse(localStorage.getItem('panels')) || {}; } catch { return {}; } }, keep = (k, v) => { try { localStorage.setItem('panels', JSON.stringify({ ...read(), [k]: v })); } catch {} };
-  const saved = read(), small = innerWidth < 760;
+  const saved = read(), small = PHONE || innerWidth < 760;
   for (const [button, body, key, name, open] of [['foldbar', 'cardbody', 'replayCard', 'the armies', !small], ['foldcap', 'captext', 'replayStory', 'the story', true], ['foldmap', 'mbody', 'replayMap', 'the notes', !small], ['foldover', 'overmap', 'replayOverview', 'the overview', !small]]) {
     const b = $(button), set = on => { $(body).hidden = !on; b.setAttribute('aria-expanded', on); b.setAttribute('aria-label', `${on ? 'Hide' : 'Show'} ${name}`); b.title = b.getAttribute('aria-label'); changed(); };
     set(typeof saved[key] === 'boolean' ? saved[key] : open); b.onclick = () => { const on = $(body).hidden; set(on); keep(key, on); };
   }
   // the 2D plan needs the room: there the card starts folded unless the window is wide, and remembers its own state
   const card = on => { $('cardbody').hidden = !on; const b = $('foldbar'); b.setAttribute('aria-expanded', on); b.title = `${on ? 'Hide' : 'Show'} the armies`; b.setAttribute('aria-label', b.title); changed(); }, slot = () => flat ? 'replayCard2d' : 'replayCard';
-  cardFor = () => { const v = read()[slot()]; card(typeof v === 'boolean' ? v : innerWidth >= (flat ? 1100 : 760)); };
+  cardFor = () => { const v = read()[slot()]; card(typeof v === 'boolean' ? v : !PHONE && innerWidth >= (flat ? 1100 : 760)); };
   $('foldbar').onclick = () => { const on = $('cardbody').hidden; card(on); keep(slot(), on); };
   const bare = on => { document.body.classList.toggle('bare', on); $('bare').textContent = on ? 'Show' : 'Hide'; $('bare').setAttribute('aria-label', on ? 'Show panels' : 'Hide panels'); if (on) menu(false); changed(); };
   const menu = on => { $('menu').hidden = !on; $('more').setAttribute('aria-expanded', on); dirty = true; };
@@ -1114,7 +1170,7 @@ async function start() {
 
   try { renderer = new THREE.WebGLRenderer({ antialias: true }); } catch { throw new Error('This browser has 3D graphics (WebGL) turned off, and the map needs it.'); }
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0; THREE.ColorManagement.legacyMode = false;
-  renderer.shadowMap.enabled = innerWidth > 600; renderer.shadowMap.autoUpdate = false; renderer.shadowMap.type = THREE.PCFSoftShadowMap; $('stage').prepend(renderer.domElement);
+  renderer.shadowMap.enabled = !PHONE && innerWidth > 600; renderer.shadowMap.autoUpdate = false; renderer.shadowMap.type = THREE.PCFSoftShadowMap; $('stage').prepend(renderer.domElement);
   scene = new THREE.Scene(); scene.fog = new THREE.Fog('#fff', 9000, 24000);
   camera = new THREE.PerspectiveCamera(42, 1, 15, 120000);
   hemi = new THREE.HemisphereLight('#f4fbff', '#b59a6a', 0.6); sun = new THREE.DirectionalLight('#fff', 1); sun.castShadow = true;
@@ -1134,9 +1190,10 @@ async function start() {
   { const y = +(String(B.title).match(/(\d+)(?!.*\d)/) || [])[1] || 1800; PACE = [y < 1650 ? 12 : y < 1860 ? 6 : 1.5, y < 1700 ? 6 : 3.5, 0.3]; B.pace = [y < 1650 ? 2.6 : y < 1860 ? 1.6 : 1, y < 1700 ? 1.6 : 1]; }
   buildLand(); buildPlaces(); march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); plan = window.makePlan({ B, T, units, mins, stateAt, march }); buildTags(); buildDust(); buildEffects();
 
+  renderer.domElement.addEventListener('webglcontextrestored', () => { dirty = true; }); // phones drop the picture of a page left in the background
   controls = new THREE.OrbitControls(camera, renderer.domElement);
-  Object.assign(controls, { enableDamping: !calm, dampingFactor: 0.12, minDistance: 45, maxDistance: 13000, maxPolarAngle: 86 * RAD, zoomSpeed: 1, screenSpacePanning: false, mouseButtons: { LEFT: -1, MIDDLE: -1, RIGHT: -1 }, touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE } });
-  dragGround(renderer.domElement); dragFlat(); useOver();
+  Object.assign(controls, { enableDamping: !calm, dampingFactor: 0.12, minDistance: 45, maxDistance: 13000, maxPolarAngle: 86 * RAD, zoomSpeed: 1, screenSpacePanning: false, mouseButtons: { LEFT: -1, MIDDLE: -1, RIGHT: -1 }, touches: { ONE: -1, TWO: -1 } }); // dragGround does it all
+  dragGround(renderer.domElement); touchGround(renderer.domElement); doubleTap(); dragFlat(); useOver();
   $('to3d').onclick = () => setFlat(false); $('to2d').onclick = () => setFlat(true);
   controls.addEventListener('start', () => { setGuided(false); reseat(); });
   controls.addEventListener('change', () => { // keep the target on the map and the camera above the ground
@@ -1170,7 +1227,7 @@ async function start() {
     onMap ? map.zoom(Math.exp(-a * 1.3), e.clientX, e.clientY) : zoomBy(a, e.clientX, e.clientY);
   };
   for (const id of ['stage', 'map', 'tools', 'bar']) $(id).addEventListener('wheel', wheel, { passive: false, capture: true });
-  $('stage').addEventListener('dblclick', e => { if (!e.target.closest('button')) zoomBy(-0.8, e.clientX, e.clientY); });
+  $('stage').addEventListener('dblclick', e => { if (performance.now() - tapped > 700 && !e.target.closest('button')) zoomBy(-0.8, e.clientX, e.clientY); });
   $('how').onclick = () => { const open = $('psure').hidden; $('psure').hidden = !open; $('how').setAttribute('aria-expanded', open); dirty = true; };
 
   const links = await fetch('leaders.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), wiki = v => { const url = typeof v === 'string' ? v : v?.[document.documentElement.lang] || v?.en; return /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(url) ? url : null; }, named = name => { const link = links[`${B.id}:${name}`] || links[name], url = wiki(link); if (!url) return el('span', '', name); const a = el('a', '', name); a.href = url; addEventListener('language', () => { a.href = wiki(link); }); a.target = '_blank'; a.rel = 'noopener'; a.title = 'Read about this leader on Wikipedia'; return a; };
@@ -1218,7 +1275,7 @@ async function start() {
   goal = shot(B.phases[0].camera); camera.position.copy(goal.pos); controls.target.copy(goal.target); controls.update();
   if (mode === '2d') setFlat(true, true);
   $('load').hidden = true; document.fonts?.ready.then(() => { tags.forEach(t => t.w = 0); dirty = true; });
-  window.explorer = { relabel() { tags.forEach(t => t.w = 0); map.relabel(); dirty = true; }, look(c) { setGuided(false); const g = shot(c); camera.position.copy(g.pos); controls.target.copy(g.target); controls.update(); dirty = true; step(0, 0); }, step, settle(quiet) { for (let i = 0; i < 60; i++) { if (flat) { glideFlat(0.1); continue; } applyZoom(0.1); moveCamera(0.1); controls.update(); } dirty = true; if (!quiet) step(0, 0); }, setTime, setPlaying, setFlat, get flat() { return flat && flatView; }, get map() { return map.state; }, get seen() { camera.updateMatrixWorld(); const low = -1 + 2 * $('dock').offsetHeight / $('stage').clientHeight; return units.filter(u => { if (!u.shown) return false; for (let i = 0; i < u.n; i += Math.max(1, u.n >> 5)) { if (u.down[i]) continue; v3.set(u.pos[i * 3], u.pos[i * 3 + 1], u.pos[i * 3 + 2]).project(camera); if (v3.z < 1 && Math.abs(v3.x) < 0.95 && v3.y > low && v3.y < 0.95) return true; } return false; }).length; }, get places() { const RW = B.river?.width || 0; return B.places.map(p => ({ name: p.name, kind: p.kind, homes: p.homes?.length, wet: p.homes?.filter(q => T.at(q[0], q[1]) <= T.water || (RW && T.river.some((r, i) => i && segDist(q[0], q[1], T.river[i - 1], r) < RW * 0.72 + 9))).length, moved: p.stand && p.homes ? Math.round(Math.hypot(...T.world(p.r, p.f).map((n, i) => n - p.stand[i]))) : 0 })); }, get state() { return { sec, total, playing, guided, phase: phaseNow, camera: camera.position.toArray(), target: controls.target.toArray(), units: Object.fromEntries(units.map(u => [u.d.id, { mid: u.mid.toArray(), fallen: u.fell * u.each, gait: +(u.move.filter((v, i) => i % 4 === 1 && !u.down[i >> 2]).reduce((a, b) => a + b, 0) / Math.max(1, u.n - u.fell)).toFixed(2) }])) }; } };
+  window.explorer = { relabel() { tags.forEach(t => t.w = 0); map.relabel(); dirty = true; }, look(c) { setGuided(false); const g = shot(c); camera.position.copy(g.pos); controls.target.copy(g.target); controls.update(); dirty = true; step(0, 0); }, step, settle(quiet) { for (let i = 0; i < 60; i++) { if (flat) { glideFlat(0.1); continue; } applyZoom(0.1); moveCamera(0.1); controls.update(); } dirty = true; if (!quiet) step(0, 0); }, setTime, setPlaying, setFlat, get flat() { return flat && flatView; }, get map() { return map.state; }, get seen() { camera.updateMatrixWorld(); const low = -1 + 2 * cover().low / $('stage').clientHeight; return units.filter(u => { if (!u.shown) return false; for (let i = 0; i < u.n; i += Math.max(1, u.n >> 5)) { if (u.down[i]) continue; v3.set(u.pos[i * 3], u.pos[i * 3 + 1], u.pos[i * 3 + 2]).project(camera); if (v3.z < 1 && Math.abs(v3.x) < 0.95 && v3.y > low && v3.y < 0.95) return true; } return false; }).length; }, get places() { const RW = B.river?.width || 0; return B.places.map(p => ({ name: p.name, kind: p.kind, homes: p.homes?.length, wet: p.homes?.filter(q => T.at(q[0], q[1]) <= T.water || (RW && T.river.some((r, i) => i && segDist(q[0], q[1], T.river[i - 1], r) < RW * 0.72 + 9))).length, moved: p.stand && p.homes ? Math.round(Math.hypot(...T.world(p.r, p.f).map((n, i) => n - p.stand[i]))) : 0 })); }, get state() { return { sec, total, playing, guided, phase: phaseNow, camera: camera.position.toArray(), target: controls.target.toArray(), units: Object.fromEntries(units.map(u => [u.d.id, { mid: u.mid.toArray(), fallen: u.fell * u.each, gait: +(u.move.filter((v, i) => i % 4 === 1 && !u.down[i >> 2]).reduce((a, b) => a + b, 0) / Math.max(1, u.n - u.fell)).toFixed(2) }])) }; } };
   requestAnimationFrame(t => { last = t; frame(t); });
 }
 start().catch(e => { console.error(e); $('load').hidden = false; $('loadh').textContent = 'The map could not open'; $('loadp').textContent = e.message; });

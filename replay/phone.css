@@ -1,0 +1,60 @@
+/* The replay on a phone. viewer.js puts the class phone on <html> on touch screens whose short side is under 600 px. */
+.phone{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;--gap:8px}
+.phone body{overscroll-behavior:none}
+.phone :is(button,select,label,canvas){-webkit-tap-highlight-color:transparent}
+.phone :is(#stage,#tags,#map,#tools,#head,#capline,#play){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.phone select{font-size:16px}
+/* top card: one line for the battle and one for the size of both armies, which stays when the card is folded */
+.phone #bar{width:calc(100% - 2*var(--gap) - 62px);padding-block:2px;padding-inline:6px 2px}
+.phone #head{gap:4px;min-height:44px}.phone #head h1{font-size:clamp(14px,4.1vw,16px);line-height:1.15;overflow-wrap:anywhere}.phone #back{padding:0;margin:0;width:32px;min-height:44px;font-size:22px;background:none}.phone #back span{display:none}
+.phone .seg button{min-height:36px;padding:0 10px}.phone .fold{width:40px}
+.phone #cardbody{padding-inline:8px 10px}
+.phone #cardbody[hidden]{display:block!important;padding-block:0 6px}
+.phone #cardbody[hidden] :is(.where,.unit,small,i,span){display:none}
+.phone #cardbody[hidden] #forces{display:flex;gap:2px 12px;flex-wrap:wrap;padding:0}
+.phone #cardbody[hidden] #forces>div{display:flex;align-items:baseline;gap:5px;font-size:13.5px;line-height:1.25;border-inline-start:4px solid var(--side);padding-inline-start:6px;min-width:0}
+.phone #cardbody[hidden] #forces strong{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:140px}
+.phone #cardbody[hidden] #forces b{font-size:15px}.phone #cardbody[hidden] #forces em{font-size:13px}
+.phone #forces div{grid-template-columns:minmax(0,1fr) auto auto;font-size:14px}.phone #forces b{font-size:16px}.phone #forces i{grid-column:1/-1;grid-row:2}
+.phone #cardbody:not([hidden]){max-height:calc(100dvh - var(--dock) - 90px);overflow-y:auto}
+/* buttons: two fingers and a double tap zoom, and one button changes between 3D and 2D */
+.phone #tools{width:48px}.phone :is(#zin,#zout),.phone #tools :is(#to3d,#to2d)[aria-pressed=true]{display:none}.phone .lang select{font-size:16px}
+.phone #menu{inset-inline-end:calc(var(--gap) + 56px);width:min(230px,calc(100% - 80px))}.phone .pill,.phone .turn button{min-height:44px}
+.phone #unitkey{font-size:12px;line-height:1.3;padding:3px 8px;border-radius:6px}.phone #unitkey br,.phone #unitkey br+span{display:none}
+.phone #over .fold{width:44px}
+/* story and play bar */
+.phone #dock{padding:0 10px 8px;gap:0 8px;grid-template-columns:auto minmax(0,1fr) auto auto}
+.phone #cap{margin-bottom:4px;padding-bottom:4px;touch-action:none}.phone #captext{touch-action:pan-y}
+.phone #capline{position:relative;flex-wrap:wrap;gap:0 8px;min-height:0;padding-block:8px 2px;padding-inline:0 48px}
+.phone #capline .fold{position:absolute;inset-inline-end:-4px;top:2px;width:44px}
+.phone #clock{flex:none;font-size:14px;line-height:1.3}.phone #air{flex:1;font-size:14px;line-height:1.3}.phone #cap h2{flex:1 1 100%;font-size:18px;line-height:1.25}
+.phone #follow{order:5;min-height:36px;margin-block:4px}
+.phone #captext{max-height:26vh;overscroll-behavior:contain;padding-bottom:0}.phone #ptext{font-size:15px;line-height:1.36}
+.phone #cap .link{min-height:34px;font-size:14px;margin-block:4px 0}
+.phone #play{width:48px;padding:0;font-size:0;display:flex;align-items:center;justify-content:center;border-radius:50%;min-height:48px}
+.phone #play::before{content:"";width:0;height:0;border:solid transparent;border-width:9px 0 9px 15px;border-left-color:#fff;margin-left:4px}
+.phone #play[data-now=on]::before{width:15px;height:17px;border:solid #fff;border-width:0 5px;margin:0}
+.phone #play[data-now=again]::before{width:17px;height:17px;border:3px solid #fff;border-right-color:transparent;border-radius:50%;margin:0;transform:rotate(45deg)}
+.phone #scrub{height:32px;margin-top:-10px}.phone #marks button{min-height:26px}
+.phone #speed{width:58px;padding:0 4px;min-height:44px}.phone #say{padding:0 11px}.phone #say span{display:none}
+/* cards and pages over the picture */
+.phone #info{width:calc(100% - 2*var(--gap))}
+.phone dialog{width:100%;max-width:100%;max-height:min(88dvh,calc(100% - 32px));margin:auto 0 0;border-radius:16px 16px 0 0;overscroll-behavior:contain}.phone dialog>div{padding:18px 16px 28px}.phone .shut{margin-bottom:-44px}
+.phone table{font-size:14px}.phone th,.phone td{padding:7px 4px}
+.phone #mapcap{width:calc(100% - 2*var(--gap))}.phone #open3d{margin-inline-end:10px}
+/* held sideways: story and play bar stand in a column at the side, the field has the rest */
+@media(min-width:601px){
+.phone{--side-w:min(300px,38%)}.phone #head h1{font-size:15px}
+.phone #bar{width:calc(var(--side-w) - 2*var(--gap));box-shadow:none;border:0;z-index:2;background:none}
+.phone #dock{inset-block:0;inset-inline:0 auto;width:var(--side-w);padding:var(--bar,80px) 10px 8px;display:grid;grid-template-rows:minmax(0,1fr) auto auto;align-items:center;box-shadow:2px 0 14px #0a171c38}
+.phone #cap{align-self:stretch;display:flex;flex-direction:column;min-height:0}.phone #captext{max-height:none;flex:1;min-height:0}.phone #foldcap{display:none}.phone #capline{padding-inline-end:0;padding-top:2px}
+.phone #cardbody[hidden]{padding:0 4px}
+.phone #cardbody:not([hidden]){background:var(--bg);border-radius:10px;box-shadow:0 2px 14px #0a171c38;padding:8px 10px;max-height:calc(100dvh - 66px)}
+.phone :is(#over,#info,#unitkey){bottom:var(--gap)}.phone #unitkey,.phone #info{inset-inline-start:calc(var(--side-w) + var(--gap))}.phone #info{width:min(320px,calc(100% - var(--side-w) - 90px))}
+.phone #over{inset-inline-end:calc(var(--gap) + 56px)}
+.phone #menu{max-height:calc(100% - 2*var(--gap))}
+.phone #dock>div{grid-area:2/1/3/-1}.phone #play{grid-area:3/1}.phone #say{grid-area:3/3}.phone #speed{grid-area:3/4}
+.phone #mapcap{width:var(--side-w);inset-inline:0 auto;inset-block:0;border-radius:0;padding-top:58px;overflow-y:auto;align-content:start}.phone #mhead .fold{display:none}.phone #mbody[hidden]{display:grid!important}
+.phone dialog{width:min(640px,calc(100% - 24px));margin:auto auto 0}
+}
+@media(min-width:601px) and (max-width:760px){.phone #head h1{font-size:13.5px}.phone .seg button{padding:0 7px}}

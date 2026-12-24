@@ -25,6 +25,7 @@ wood -1700,-1400 -500,-1300 -400,-500 -900,-400 -1700,-350
 wood -1800,1200 600,1300 500,2300 -1900,2200
 side a #2f7d4f
 side b #1668a8
+play 4 25
 phase 90 02:30 Before dawn :: Charles XII has invaded Russia, and the worst winter in memory has halved his army. He is wounded and is carried on a litter. His men have little powder left. In the dark they form up in front of a row of small Russian forts. :: attested=The night march, the king's wound and the line of redoubts.
 phase 75 The redoubts :: The plan is to rush past the forts without stopping. Most columns do. General Roos stays behind and attacks one fort again and again. :: attested=Roos took the first two forts and stuck at the third.
 phase 120 Roos is lost :: The Swedes gather in the open beyond the forts and wait for Roos. A third of their infantry is missing. Russian troops surround him in the woods, and he surrenders. :: attested=The two hours of waiting and Roos's surrender at half past nine.
@@ -39,12 +40,12 @@ unit r_r a foot 2800 russian-1700:0.7,russian-1700-blue:0.15,russian-1700-red:0.
 !. *0.98 | !. *0.86 | !. *0.85 | . | . | .
 unit r_f a foot 1200 russian-1700:.7,russian-1700-blue:.15,russian-1700-red:.15 -1725,270,270,80,540 Men in the forward redoubts :: The first two forts fell. The third held.
 !. *0.95 | !. *0.6 | . | . | . | .
-unit r_h1 a horse 9000 russian-horse-1700 -750,250,270,1200,110 Menshikov's cavalry :: 
-. | !-300,250,90 *0.95 | 1100,-500,20,900,110 | 1450,-650,0,800,110 | !1150,150,-60 *0.93 | 500,1500,-40
+unit r_h1 a horse 6000 russian-horse-1700 -750,250,270,1200,110 Menshikov's cavalry :: Sent to the left wing after the fight at the forts. It rode round the Swedish right.
+. | !-300,250,90 *0.95 | -950,-820,0,700,110 | -850,-720,0 | !-720,-20,40 *0.93 | -300,1300,20
 unit r_d a foot 5500 russian-1700:0.7,russian-1700-blue:0.15,russian-1700-red:0.15 100,-1600,0,400,120 Rentzel's detachment :: Sent to hunt down Roos.
 . | . | !-1250,-450,200,500,90 *0.96 | -1000,-500 | . | .
-unit r_h2 a horse 6000 russian-horse-1700 -200,-1500,0,600,110 Bauer's dragoons :: 
-. | 900,-1200 | . | -800,-750,0 | !-600,-150,30 *0.96 | -200,1300,40
+unit r_h2 a horse 9000 russian-horse-1700 -200,-1500,0,700,110 Bauer's dragoons :: On the Russian right, in the north.
+. | 900,-1200 | 1100,-500,0,900,110 | 1450,-650,0,800,110 | !1150,150,-60 *0.96 | 500,1500,-40
 unit r_g a gun 86 field-cannon@#9c3b2e@tricorne 350,-960,0,700,20 Russian guns :: 
 . | . | !. | 300,-650,0,1700,20 | !. | .
 unit s_r b foot 2600 swede-1700 -2300,300,90,350,90 Roos's column :: 

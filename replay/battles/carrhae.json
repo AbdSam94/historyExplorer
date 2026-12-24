@@ -133,7 +133,7 @@
    "stone": 0.7,
    "groves": 0,
    "open": 1463,
-   "hills": 13
+   "hills": 14
   }
  },
  "clockNote": "Clock times are estimates.",
@@ -2742,6 +2742,13 @@
    "r": 1700.0,
    "f": 900.0,
    "note": "The walled town where the Romans hid that night."
+  },
+  {
+   "name": "Sand hill",
+   "kind": "hill",
+   "r": -1000.0,
+   "f": -1100.0,
+   "note": "Where Publius and his last men stood. Plutarch names a sandy rise. Its place is a guess."
   }
  ],
  "alternatives": [],

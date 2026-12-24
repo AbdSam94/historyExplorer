@@ -20,7 +20,7 @@ window.makeMap = (loc, frame, alternatives, open3d) => {
   const pin = el('button', '', loc.label); pin.id = 'pin'; pin.onclick = open3d; pins.append(pin);
   const at = put(...loc.at), fieldSize = 2600 / (40075016 * Math.cos(lat0 * Math.PI / 180)) * WORLD;
 
-  let s = 1, x = 500, y = 500, goal = null, raf = 0;   // s: zoom, x and y: sheet point in the middle of the free area
+  let s = 1, [x, y] = at, goal = null, raf = 0;        // s: zoom, x and y: sheet point in the middle of the free area; the battle first, so that a narrow screen shows it
   const base = () => Math.max(box.clientWidth / size[0], box.clientHeight / size[1]) ;
   const mid = () => [box.clientWidth / 2, box.clientHeight / 2];
   function draw() {
@@ -48,7 +48,12 @@ window.makeMap = (loc, frame, alternatives, open3d) => {
     const s2 = s * Math.exp(ds * k), share = Math.abs(ds) > 0.02 ? 1 - (1 / s2 - 1 / goal.s) / (1 / s - 1 / goal.s) : k;
     x += (goal.x - x) * clamp(share, 0, 1); y += (goal.y - y) * clamp(share, 0, 1); s = s2; draw(); raf = requestAnimationFrame(glide);
   }
-  const go = (lat, lon, z) => { const [a, c] = put(lat, lon); goal = { s: z, x: a, y: c }; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { ({ s, x, y } = goal); goal = null; } raf ||= requestAnimationFrame(glide); };
+  const go = (lat, lon, z) => { let [a, c] = put(lat, lon);
+    if (box.clientWidth < 600) { // a narrow picture shows less at the sides: come nearer and move over until the battle is well inside it
+      const m = mid()[0] / base(); z = Math.max(z, Math.min(2, 0.6 * m / Math.min(at[0], size[0] - at[0])));
+      a = clamp(a, at[0] - 0.4 * m / z, at[0] + 0.4 * m / z);
+    }
+    goal = { s: z, x: a, y: c }; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { ({ s, x, y } = goal); goal = null; } raf ||= requestAnimationFrame(glide); };
   function zoom(f, cx = box.clientWidth / 2, cy = box.clientHeight / 2) { // keep the point under the cursor still
     goal = null; const k = base() * s, [mx, my] = mid(), px = x + (cx - mx) / k, py = y + (cy - my) / k;
     s = clamp(s * f, 1, 150); const k2 = base() * s; x = px - (cx - mx) / k2; y = py - (cy - my) / k2; draw();
