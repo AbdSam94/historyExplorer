@@ -34,7 +34,7 @@ unit u_1 a foot 8600 union 1900,-50,315,700,250 Hooker's corps :: Joseph Hooker 
 unit u_12 a foot 7200 union 2100,-800,300,500,300 Mansfield's corps :: 
 1700,-450 | !700,150,280,700,120 *0.78 | !500,150 *0.75 | . | . | .
 unit u_s a foot 5400 union 900,-1500,280,500,200 Sedgwick's division :: 
-600,-1000 | !600,400,270,500,140 *0.6 | ~1000,-300,90 *0.59 | . | . | .
+600,-1000 | !850,330,270,500,140 *0.6 | ~1000,-300,90 *0.59 | . | . | .
 unit u_2 a foot 10000 union 500,-1800,270,900,200 French's and Richardson's divisions :: The Irish Brigade fought here.
 300,-1300 | 100,-700 | !-20,-150 *0.72 | . | . | .
 unit u_9 a foot 12500 union -1500,-1500,275,900,250 Burnside's corps :: 
@@ -62,3 +62,5 @@ unit c_ap b foot 3300 confederate:.6,union:.4 -3200,2700,60,250,300 A. P. Hill's
 unit c_gun b gun 40 napoleon@#8a8a80:0.7,parrott@#8a8a80:0.3 200,450,80,1800,30 Confederate guns :: 
 !. | !. | !. *0.85 | . | !. | *0.8
 doubt disputed Who won? :: Neither army left the field that day. Lee went back to Virginia, so the North called it a victory.
+play 3 35
+quiet 6:u_9 6:c_l

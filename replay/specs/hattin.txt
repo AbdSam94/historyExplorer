@@ -41,3 +41,4 @@ unit f_m b foot 4500 levy 581,4767,180,400,300 Rear foot :: Pilgrims and townsme
 179,2524 | !-72,1022 *0.9226 | . *0.9032 | !-181,315 *0.7096 | !~-285,-1191,180,300,160 @0-0.7 *0.3224 | *0.0804
 unit f_r b horse 1000 templar:.4,hospitaller:.4,knight-1187:.2 667,5085,180,320,120 Rearguard: Balian, Templars, Hospitallers :: They took the worst of the arrows.
 249,2797 | !-18,1251,0 *0.8064 | . | !-127,544 *0.6128 | !-332,-1074 *0.3708 | *0.1481
+through 4:f_v

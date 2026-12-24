@@ -26,8 +26,8 @@ phase 40 The alarm :: They are seen, and drums sound from the temples. Hundreds 
 phase 50 The bridge sticks :: The bridge gets stuck at the first gap. The people behind have to cross the next ones over fallen horses, baggage and bodies. :: attested=The loss of the bridge and the crowding at the gaps.
 phase 60 The rear is cut off :: Mexica warriors attack from the city and climb up from the canoes. Whole groups at the back never get out. :: attested=The heaviest losses were in the rear, under Alvarado.
 phase 60 Tlacopan :: The front reaches the shore at dawn. Cortés rides back and finds Alvarado on foot and wounded. A year later the Spanish come back, with many more allies. :: attested=The meeting with Alvarado and the return. ; disputed=The tree under which Cortés is said to have wept.
-unit m_w a foot 9000 aztec:0.6,aztec-bow:0.2,aztec-sling:0.2 0,-1900,0,900,200 Warriors from the city :: Eagle and jaguar warriors led the attack.
-. | 0,-1450,0,500,200 | !0,-850,0,130,400 *0.99 | !0,-350,0,130,600 *0.97 | 0,500
+unit m_w a foot 9000 aztec:0.6,aztec-bow:0.2,aztec-sling:0.2 0,-2400,0,900,200 Warriors from the city :: Eagle and jaguar warriors led the attack.
+0,-1600,0,500,200 | 0,-1450,0,500,200 | !0,-850,0,130,400 *0.99 | !0,-350,0,130,600 *0.97 | 0,500
 unit m_s a foot 5000 aztec:0.6,aztec-bow:0.2,aztec-sling:0.2 700,2350,200,500,150 Men of Tlacopan :: They waited on the shore.
 . | . | . | !450,2150,220 *0.99 | !350,2050,220 *0.97
 unit m_c1 a ship 200 canoe -900,-900,60,900,300 Canoes, south side :: 
@@ -41,7 +41,7 @@ unit s_h b horse 90 spanish-1520-rider 0,-1520,0,60,120 Horsemen :: Horses were 
 unit s_c b foot 400 spanish-1520 0,-1660,0,90,160 Centre with Cortés :: With the treasure, the guns and the captives.
 0,-860 | !0,-200 *0.9 | !0,450 *0.6 | !0,1350 *0.45 | 0,2100,0,200,100
 unit s_t b foot 8000 tlaxcalan 0,-1850,0,110,500 Tlaxcalan allies :: 
-0,-1050 | !0,-420 *0.95 | !0,200 *0.75 | !0,1000 *0.5 | ~0,1900,0,200,300 *0.42
+0,-1050 | !0,-420 *0.97 | !0,200 *0.84 | !0,1000 *0.68 | ~0,1900,0,200,300 *0.625
 unit s_r b foot 300 spanish-1520 0,-2380,0,90,150 Rearguard :: Under Pedro de Alvarado.
 0,-1580 | !0,-950 *0.9 | !0,-350 *0.45 | !~0,450 *0.15 | ~0,1500 *0.1
 doubt disputed Losses :: Early writers give between 150 and 1,170 Spanish dead and between 1,000 and 4,000 allies.

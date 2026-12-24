@@ -42,3 +42,4 @@ unit c_g b foot 1500 hospitaller-1400:.6,plate-man:.4 -700,1500,180,500,110 Hosp
 -700,1300 | -700,1000 | -700,700 | -700,300 | !-600,-150 *0.4714 | ~-400,1400,0 *0.2717
 unit c_w b horse 3000 rider:.6,light-spear-rider:.4 900,1700,180,700,120 Wallachians and Transylvanians :: They knew how the Ottomans fought, but nobody asked them.
 900,1500 | 900,1200 | 900,900 | ~1400,1600,60 *0.9648 | ~2600,2000,60 | ~3400,2400,60
+through 4:c_f

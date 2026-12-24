@@ -37,7 +37,7 @@ unit s_k a foot 1699 levy:.38,scots-spear:.37,longbow:.25 -302,-1712,0,300,100 K
 unit s_h a horse 500 light-spear-rider -1451,-1825,0,200,60 Robert Keith's horsemen :: On light horses.
 . | . | -1443,-817 | . | !-958,1575,11 @0-0.9 *0.9495 | -1129,640
 unit e_v b horse 700 knight 1874,-898,290,240,80 Van, Gloucester and Hereford :: Two earls who quarrelled over who should lead.
-!813,-1152,240 @0-0.5 *0.9662 | 1115,560,190 | -242,547,180,240,80 | !-312,150,180 *0.6194 | *0.4926 | !*0.3234
+!813,-1152,240 @0-0.5 *0.9662 | 1115,560,190 | -242,547,180,240,80 | !-312,150,180 *0.6194 | *0.4926 | !~-312,1000,0 *0.3234 @0-0.5
 unit e_f b horse 300 knight 1883,-206,260,200,70 Clifford and Beaumont :: They wanted to reach the castle.
 230,23,270 | !-984,-457,230 @0-0.5 *0.7463 | -747,888,180 | . | !-746,573 *0.5772 | ~-1154,1780,340 *0.4503
 unit e_k b horse 1000 knight 2817,-1316,290,320,90 Edward II and his knights :: He fought well, and had to be pulled away.

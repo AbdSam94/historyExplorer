@@ -18,11 +18,11 @@ phase 60 The Danes break :: The Danish line gives way, and the Saxons chase the 
 phase 90 Two weeks of hunger :: Alfred takes the cattle outside the stronghold and waits. After 14 days, cold and hungry, the Danes give up. :: attested=The siege of two weeks.
 phase 90 A godfather :: Guthrum is baptised, and Alfred stands as his godfather. The Danes settle in the east. From Wessex, Alfred's family goes on to make one England. :: attested=The baptism at Aller, three weeks after the battle.
 unit w_s a foot 1500 fyrd:0.9,norman-archer:0.1 -420,-1500,0,380,50 Men of Somerset :: They had fed and hidden the king.
--400,-500 | !-370,-30 *0.9636 | !-370,-10 *0.9 | !-300,900 *0.8818 | -100,2150,0 | .
+-400,-500 | !-370,-30 *0.9636 | !-370,-10 *0.9 | !-300,900 *0.8818 @0.4-1 | -100,2150,0 | .
 unit w_k a foot 1000 housecarl 0,-1450,0,240,60 Alfred and his household :: Trained warriors in mail.
-0,-450 | !0,0 *0.9545 | !0,30 *0.8727 | !0,950 *0.8545 | 250,2200 | 250,2350
+0,-450 | !0,0 *0.9545 | !0,30 *0.8727 | !0,950 *0.8545 @0.4-1 | 250,2200 | 250,2350
 unit w_w a foot 1500 fyrd:0.9,norman-archer:0.1 420,-1500,0,380,50 Men of Wiltshire and Hampshire :: Some of their neighbours had fled overseas.
-400,-500 | !370,-30 *0.9636 | !370,-10 *0.9 | !350,900 *0.8818 | 700,2150 | .
+400,-500 | !370,-30 *0.9636 | !370,-10 *0.9 | !350,900 *0.8818 @0.4-1 | 700,2150 | .
 unit g_l b foot 1300 viking:0.9,norman-archer:0.1 -380,900,180,360,50 Danes, right :: Men of the Great Army, 13 years in England.
 -370,350 | !-370,60 *0.9311 | !-370,90 *0.7129 | !~-150,1700,0 *0.4488 | 300,2750,180,200,80 *0.3684 | .
 unit g_k b foot 1200 viking 0,950,180,260,60 Guthrum's own men :: One of three kings who had led the army.

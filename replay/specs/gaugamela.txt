@@ -65,7 +65,7 @@ unit p_ma b light 2000 persian-archer 0,190,180,468,30 Mardian archers :: In the
 unit p_gre b foot 8000 hoplite 0,130,180,620,40 Greek mercenaries :: Hired Greek spearmen on both sides of the king, facing the phalanx.
 . | . | . | !20,150 *.88 | !-20,420 *.75 | ~0,1500 *.65 | ~50,2700 *.6
 unit p_brk b horse 1500 indian-rider,persian-rider -300,240,180,200,60 Persian and Indian horsemen who broke through :: They rode through the phalanx to the baggage.
-. | . | . | . | !-190,-1500,180 *.95 | !-250,60,0 @0.05-0.6 *.55 | ~-200,1700 *.45
+. | . | . | . | !-205,-300,180,60,200 @0-0.4 > !-205,-1000,180,60,200 @0.4-0.7 > !-190,-1500,180,200,60 *.95 @0.7-1 | !-250,60,0 @0.05-0.6 *.55 | ~-200,1700 *.45
 unit p_maz b horse 10000 persian-rider -1150,240,180,900,140 Mazaeus's cavalry :: Syrians, Medes, Parthians, Armenians and Cappadocians on the Persian right.
 . | -1000,0 | !-850,-500,165 *.98 | !-880,-640,150 *.95 | !-840,-720,140,800,170 *.9 | ~-1050,500 *.8 | ~-1200,2300 *.75
 unit p_levy b foot 44000 persian-foot 0,700,180,2600,260 Levies from the provinces :: Infantry from across the empire, drawn up deep behind the front.
@@ -76,3 +76,4 @@ source The Battle of Gaugamela and the question of visibility on the battlefield
 
 doubt disputed Who left first :: The Babylonian diary says that the troops left their king, not that he ran first.
 doubt disputed The elephants :: Fifteen elephants stood in the Persian line on paper, but nobody describes them fighting.
+lanes 5:p_brk

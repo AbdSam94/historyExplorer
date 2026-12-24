@@ -27,7 +27,7 @@ unit c_m a foot 22000 chinese-ancient 0,-420,0,1500,120 Cao Hong's camp guard ::
 unit c_b a light 8000 chinese-crossbow 0,-560,0,1300,60 Crossbowmen :: Behind the camp walls.
 . | !. *0.9319 | . | !. | . | 200,700
 unit c_r a horse 5000 han-rider -400,-1000,0,400,150 Cao Cao's raiders :: Picked men, foot and horse, with enemy flags. Each carried a bundle of firewood.
-. | . | 2100,900,50 @0-1 | !3000,2150,20 *0.9319 | 1700,1400,280 *0.9183 | !500,2100,0
+. | . | 1700,-800,60 @0-0.45 > 2600,200,30 @0.45-0.75 > 2900,1000,20 @0.75-1 | !3000,2150,20 *0.9319 | 1700,1400,280 *0.9183 | !500,2100,0
 unit c_x a foot 5000 han-foot 1150,-650,0,500,100 Flank guard :: Under Cao Cao's trusted officers.
 . | . | . | !. *0.8979 | !950,-100 | 900,1200
 unit y_1 b foot 32000 chinese-ancient:0.83,chinese-crossbow:0.17 -950,2100,180,1100,200 Yuan Shao's right :: Men from the northern plain.

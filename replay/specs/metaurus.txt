@@ -30,16 +30,17 @@ unit r_ner2 a foot 3500 legionaryMail 850,-1580,0,360,40 Nero's flank march :: P
 unit r_cv a horse;dry 4000 eques,allyRider -950,-1500,0,280,70 Roman cavalry :: By the river.
 . | -930,-420 | !-920,-20 *0.9677 | !-900,350 *0.9515 | !-600,650,100 *0.9354 | -200,1200,0
 unit c_sp b foot 9000 spaniard:0.44,libyan:0.44,spaniard-javelin:0.12 -480,1000,180,600,70 Spaniards and Africans :: Hasdrubal's veterans, on the right.
-. | -480,220 | !-480,20 *0.956 | !. *0.8679 | !-420,300 *0.5155 | *0.4715
+. | -480,220 | !-480,20 *0.956 | !. *0.8679 | !-420,300 *0.5155 | ~*0.4715
 unit c_li b foot 7000 ligurian:0.67,ligurian-javelin:0.33 180,1000,180,560,60 Ligurians :: Mountain men from the north-west of Italy.
 . | 180,220 | !180,20 *0.956 | !. *0.9119 | !~150,400 *0.6036 | ~0,1500 *0.5595
 unit c_ga b foot 9000 gaul,gaulPlaid 900,900,180,500,80 Gauls :: New allies. Livy says many lay drunk or asleep.
 . | 1050,420 | . | . | 1050,480 *0.956 | ~1100,1600 *0.8679
 unit c_el b elephant 10 elephant 150,900,180,400,20 Elephants :: Ten of them, in front of the centre.
-. | 150,120 | !150,-80 *0.9119 | !*0.6476 | *0.4715 | .
+. | 150,120 | !150,-80 *0.9119 | !*0.6476 | ~*0.4715 | .
 unit c_cv b horse;dry 3000 spanishRider,numidian -930,1050,180,260,60 Hasdrubal's cavalry :: Fewer than the Roman horsemen.
 . | -920,240 | !-920,100 *0.9119 | ~-850,1000 *0.7798 | ~-800,2000 *0.7357 | ~-700,3000
 unit c_hd b horse 200 celtRider 0,1200,180,80,30 Hasdrubal and his guard :: He rode wherever his men were giving way.
 . | 0,420 | . | . | !0,480 *0.6476 | !0,300 *0.1367
 doubt disputed Where it was fought :: The river is certain, the exact field is not. The replay shows one likely place.
 doubt disputed Archers and slingers :: Livy says that some writers told of 4,000 archers and slingers sent from Sicily before the campaign. Their place in the battle is an estimate.
+through 5:c_el

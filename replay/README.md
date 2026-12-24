@@ -178,6 +178,9 @@ crews.js works these out for every battle, nothing has to be marked.
 - Where a source says something else, on the gun unit: `"taken": "15:20"` (when), `"crew": "run"`, `"fall"`, `"surrender"` or `"stay"` (they never leave).
 - Bridges (place of kind `bridge`): units on foot and on horse whose way crosses the river within about 100 m of a bridge go over it in a narrow column. The bridge is drawn at the point of the river nearest to its `r`, `f`. Elsewhere men wade.
 - At `until` the bridge breaks: the deck falls in pieces and whoever is on it falls with it. They are taken from the losses which the same unit has after that time, so the totals stay. To show a disaster give a unit a narrow, deep formation on the bridge at `until`, and a loss after it.
+- `"free": 1` on a bridge: it stands exactly at its `r`, `f` instead of at the nearest point of the river. `turn` is then the direction in which it runs, like the heading of a unit, and `length` its length (the drawbridge of Orléans).
+- `"breaks": "15:19"` on a lake with ice (`land.lakes`): holes open in the ice where units stand on it, and the men there go under, taken from their unit's later losses as on a bridge.
+- `"yields": "13:39"` on a unit: from then on it no longer fights or shoots, men on foot kneel, and its blocks in 2D turn pale.
 
 ## Losses, deaths and missiles (strike.js)
 - The keyframes say how many of a unit are left. `strike.js` decides when between two keyframes men fall, who falls, and by what: a blow (an enemy in reach), an arrow, javelin, sling stone, bullet or shell (an enemy in his `fight` time and in range), gas or fire (`effects`). A man hit by an arrow falls when the arrow lands. Losses with no enemy near move to the unit's nearest fight, except when more than a fifth of the unit is lost at once: these men sink to their knees, as men who gave up. So the number shown at a keyframe can differ a little from the file; the number at the end does not.

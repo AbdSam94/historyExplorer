@@ -83,3 +83,5 @@ unit i_p b plane;bombs=600 120 phantom-israel:0.4,skyhawk:0.4,mirage:0.2 500,540
 view 2 -1300,-450,1700,-25,22
 view 3 -1350,-450,1100,30,20
 doubt disputed Egyptian losses :: Egypt gives 280 dead for the crossing itself. The replay also counts wounded men and the next two days, and that number is an estimate.
+lanes 2:e_2 2:e_16 2:e_18 2:e_t 2:e_t3 3:e_2 3:e_16 3:e_18 3:e_t 3:e_t3 4:e_2 4:e_16 4:e_18 4:e_t 4:e_t3 5:e_2 5:e_16 5:e_18 5:e_t 5:e_t3 6:e_2 6:e_16 6:e_18 6:e_t 6:e_t3
+quiet 6:e_7 6:e_t3

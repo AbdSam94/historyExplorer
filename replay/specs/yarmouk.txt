@@ -26,7 +26,7 @@ unit m_ab a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.1
 unit m_ya a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -1100,-200,0,640,50 Yazid's corps, left :: His father Abu Sufyan fought here as an old man.
 !-1100,-120 *0.987 | !-1100,-450 *0.9348 | !-1100,-300 *0.9087 | !-1100,-380 *0.8174 | -1100,-200 | !-1080,200 *0.7783
 unit m_k a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 0,-700,0,560,90 Khalid's mobile guard :: The cavalry reserve that decided the battle.
-. | !950,-120,-10 *0.9609 | !800,-80,-20 *0.9217 | !500,-150,-10 *0.8826 | 1500,-350,0,560,130 | !1250,800,250 *0.8435
+. | !950,-340,-10 *0.9609 | !800,-310,-20 *0.9217 | !500,-290,-10 *0.8826 | 1500,-350,0,560,130 | !1250,800,250 *0.8435
 unit b_q b foot 9000 byzantine-early:0.75,byzantine-foot-bow:0.25 1100,300,180,700,60 Qanatir's army, left :: Mostly Slavs.
 !1100,0 *0.9783 | !1080,-300 *0.924 | !1070,-230 *0.8698 | !1090,-130 *0.8155 | 1090,250 | !~973,1357,100,400,150 *0.2403
 unit b_v b foot 9000 byzantine-early:0.75,byzantine-foot-bow:0.25 380,300,180,700,60 Vahan's Armenians, left centre :: Vahan himself commanded the whole army.

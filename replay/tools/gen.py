@@ -14,6 +14,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  logroad R,F R,F ... NAME :: NOTE         (a road of logs)
  open KIND R,F,WIDTH [FROM [UNTIL]] [for=ID,ID]   (a way through the wall named just before, KIND gate, ladders, tower, ramp or over; for= only these units use it, and nothing else in that wall;
                                         through.py leads every unit that would cross the wall to an open one. `nowall ID` leaves a unit alone)
+ through 6:ID | lanes 6:ID          (a unit that breaks through the enemy in that phase, because a source says so: his ranks open then; lanes: it passes gaps he left on purpose)
  keep ID ID                               (these units keep their own losses when `dead` stretches the rest; aircraft and ships beside men do so anyway)
  crew stay|run|fall|surrender ID ID          (what the crew of a gun does when the enemy reaches it; without a line the viewer decides)
  quiet 6:ID 5:ID | yield 6:ID        (units that touch the enemy without a fight in that phase; yield: they give up then. All others fight on touch, see meet.py)
@@ -64,7 +65,7 @@ lossword WORD                          (optional; killed or lost, when the usual
 """
 import sys,re,json,math,os
 from mk import *
-import sky,through,meet
+import sky,through,meet,around
 D=json.load(open('../data/battles.json'));D=D if isinstance(D,list) else D['battles'];D={x['id']:x for x in D}
 if os.path.exists('extra.json'):D={**json.load(open('extra.json')),**D} # facts of battles that are not in the directory yet, for trials only
 # tree cover: olive, oak, poplar, bush, stone are shares 0 to 1, groves is a count; open (radius) and hills (height) are metres and come from the battle itself
@@ -111,6 +112,7 @@ def parse(id):
         elif k=='trees':S['trees']={a:float(x) for a,x in(y.split('=') for y in v.split())}
         elif k in('marsh','road'):S.setdefault(k,[]).append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
+        elif k in('through','lanes'):S[k]=S.get(k,[])+v.split()
         elif k=='keep':S['keep']=S.get('keep',[])+v.split()
         elif k=='crew':a=v.split();S.setdefault('crew',{}).update({x:a[0] for x in a[1:]})
         elif k in('quiet','yield'):S[k]=S.get(k,[])+v.split()
@@ -304,7 +306,8 @@ def build(id,ground=True):
     else:print(id,'has no line in sky.txt')
     for u in units:
         if u['id'] in S.get('crew',{}):u['crew']=S['crew'][u['id']]
-    through.route(B,wetcells(id,B),S.get('nowall',()));meet.meet(B,S.get('quiet',()),S.get('yield',()))
+    through.route(B,wetcells(id,B),S.get('nowall',()));around.around(B,wetcells(id,B),S.get('through',()),S.get('lanes',()));meet.meet(B,S.get('quiet',()),S.get('yield',()))
+    if S.get('quiet'):B['quiet']=S['quiet']
     json.dump(B,open(f'battles/{id}.json','w'),ensure_ascii=False,indent=1);print(id,lv,tot,'seconds',sum(p['play'] for p in phases),'figures',sum(round(u['men']/fig) for u in units))
 def wetcells(id,B):
     # cells of 60 m (r,f) that lie in water, for through.py

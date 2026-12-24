@@ -154,7 +154,8 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
   // a bridge crosses the river at the point nearest to its place
   for (const p of B.places) if (p.kind === 'bridge') {
     let [x, z] = T.world(p.r, p.f), a = (B.frame.bearing + (p.turn || 0)) * Math.PI / 180, len = p.length || 120;
-    if (river.length > 1) { let d = 1e9, q = 1; river.forEach(([rx, rz], i) => { const e = Math.hypot(rx - x, rz - z); if (i && e < d) { d = e; q = i; } }); [x, z] = river[q]; const u = [river[q][0] - river[q - 1][0], river[q][1] - river[q - 1][1]]; a = Math.atan2(u[1], -u[0]) + Math.PI; a = Math.atan2(-u[1], u[0]) + Math.PI / 2; len = p.length || RW * 1.44 + 50; }
+    if (p.free) a = (90 - B.frame.bearing - (p.turn || 0)) * Math.PI / 180; // exactly at its r, f; "turn" is the direction in which it runs, like the heading of a unit
+    else if (river.length > 1) { let d = 1e9, q = 1; river.forEach(([rx, rz], i) => { const e = Math.hypot(rx - x, rz - z); if (i && e < d) { d = e; q = i; } }); [x, z] = river[q]; const u = [river[q][0] - river[q - 1][0], river[q][1] - river[q - 1][1]]; a = Math.atan2(u[1], -u[0]) + Math.PI; a = Math.atan2(-u[1], u[0]) + Math.PI / 2; len = p.length || RW * 1.44 + 50; }
     const paintIt = k => new THREE.Mesh(k.done(), new THREE.MeshLambertMaterial({ vertexColors: true })), top = Math.max(...[-1, 1].map(s => groundY(x + Math.cos(a) * s * len / 2, z - Math.sin(a) * s * len / 2)));
     const place = (m, y) => { m.position.set(x, y, z); m.rotation.y = a; m.castShadow = m.receiveShadow = true; scene.add(m); return m; };
     if (p.pontoon) { // a row of boats with planks across

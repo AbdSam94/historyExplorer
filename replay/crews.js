@@ -93,6 +93,15 @@ window.makeDrowned = ({ B, T, units, mins, march, decks }) => {
       later.sort((i, j) => u.died[i] - u.died[j]); let free = 0;
       for (const i of on) { const was = u.died[i], j = was < 1e9 ? -1 : later[free++]; if (j === undefined) break; if (j >= 0) { u.died[i] = u.died[j]; u.died[j] = 1e9; } u.died[i] = t + 0.0001 * (n % 7); u.cause[i] = 'drown'; u.killer[i] = null; n++; } }
     out.push({ p, n }); }
-  return out;
+  // the ice of a lake gives way where men stand on it: "breaks" on a lake of land.lakes
+  const holes = [], rnd = n => { const x = Math.sin(n * 57.3 + 1.7) * 43758.5453; return x - Math.floor(x); };
+  for (const [k, L] of (B.land.lakes || []).entries()) { if (!L.breaks) continue; const t = mins(L.breaks);
+    for (const u of units) { if (u.up || !/^(foot|light|horse|cattle|elephant|chariot|gun)$/.test(u.d.kind || 'foot') || t < u.from || t >= u.until) continue; march.pose(u, t, pose); const on = [], later = [];
+      for (let i = 0; i < u.n; i++) { if (u.died[i] <= t) continue; const [x, z] = T.world(...march.seat(pose, u.seat[i * 6], u.seat[i * 6 + 1], null, null, at)); if (T.inLake(x, z, k)) on.push([i, x, z]); if (u.died[i] < 1e9) later.push(i); }
+      if (!on.length) continue; later.sort((i, j) => u.died[i] - u.died[j]); const own = [], many = Math.min(6, Math.max(2, Math.round(on.length / 45)));
+      for (let q = 0; q < 40 && own.length < many; q++) { const [, x, z] = on[rnd(q + u.n) * on.length | 0]; if (own.every(h => Math.hypot(h.x - x, h.z - z) > 60)) own.push({ x, z, r: 17 + 13 * rnd(q * 3.1), t, at: q }); }
+      const near = on.map(([i, x, z]) => [i, Math.min(...own.map(h => Math.hypot(h.x - x, h.z - z) - h.r))]).filter(v => v[1] < 6).sort((a, b) => a[1] - b[1]).slice(0, later.length), set = new Set(near.map(v => v[0])), free = later.filter(i => !set.has(i));
+      for (const [i] of near) { if (u.died[i] >= 1e9) { const j = free.shift(); if (j === undefined) break; u.died[i] = u.died[j]; u.died[j] = 1e9; } u.died[i] = t + 0.4 * rnd(i); u.cause[i] = 'drown'; u.killer[i] = null; } holes.push(...own); } }
+  out.holes = holes; return out;
 };
 }

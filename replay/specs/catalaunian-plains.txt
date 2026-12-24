@@ -29,7 +29,7 @@ unit a_v a foot 12000 german 1050,-1500,0,900,70 Visigoths :: Under the old king
 unit a_t a horse 6000 visigoth-rider 450,-1400,0,500,90 Thorismund's horsemen :: The king's son, king himself by nightfall.
 450,-550 | !450,180 *0.964 | !500,300 *0.9041 | !550,900,-10 *0.8322 | !350,1900,-10 *0.7843 | 400,1500
 unit h_h b horse 14000 hun,horse-archer 0,2300,180,1100,120 Attila's Huns :: Horse archers and lancers, the core of the army.
-0,1100 | !50,450 *0.9423 | !0,-180 *0.8501 | !50,500 *0.7694 | ~0,2350,180,700,200 *0.7002 | .
+0,1100 | !50,450 *0.9423 | !-60,-180,180,640,180 *0.8501 | !50,500 *0.7694 | ~0,2350,180,700,200 *0.7002 | .
 unit h_g b foot 12000 german -1300,2300,180,1000,80 Gepids :: Under King Ardaric. They fought Franks through the night before.
 -1350,1100 | -1350,650 | !-1300,400 *0.8847 | !-1250,620 *0.804 | -700,2250 *0.7694 | .
 unit h_o b foot 14000 german 1250,2300,180,1000,80 Ostrogoths :: Under three brothers of the Amal family. They fought against their Visigoth cousins.

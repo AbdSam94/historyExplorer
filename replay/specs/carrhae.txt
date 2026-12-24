@@ -17,6 +17,7 @@ view 4 -950,-1020,480,40,22
 view 5 0,250,750,-20,18
 view 6 1000,680,700,55,24
 lossword lost
+play 3 40
 phase 90 11:00 The square :: Crassus, the richest man in Rome, wants a victory of his own. He marches 42,000 men into the plain. When scouts report the enemy, he forms a hollow square, twelve cohorts on each side. :: attested=The square of twelve cohorts a side (Plutarch).
 phase 60 Drums and shining iron :: Surena hides his real numbers. Then drums roar, the riders drop their covers, and the sun flashes on a thousand horsemen in armour. The square is too deep to charge, so they pull back and ride around it. :: attested=The drums, the covered armour and the drawn-back charge.
 phase 90 Arrows without end :: Nine thousand horse archers shoot into the packed square from every side. Romans hope the quivers will soon be empty. Then they see camels bringing more arrows. :: attested=The camel train with spare arrows (Plutarch).
@@ -24,13 +25,13 @@ phase 75 The ride of young Crassus :: Publius, the general's son, charges with 1
 phase 90 Until dark :: Armoured lancers now drive the Romans together while the arrows go on. Only night ends it, because the Parthians do not fight in the dark. :: attested=The attacks lasted until nightfall.
 phase 75 Leaving the wounded :: Crassus slips away to Carrhae and leaves 4,000 wounded, who are killed. Days later he is cut down at a meeting to talk about a truce. Seven eagles are lost. :: attested=The wounded left behind, and his death at the truce talks. ; approximate=20,000 dead and 10,000 captured, from Plutarch.
 unit p_ca a horse 1000 cataphract 0,-900,0,300,50 Cataphracts :: Man and horse covered in scale armour, with long lances.
-. | !0,-250 | 0,-650 | !-900,-1250,-60 *0.9739 | !0,-230,0 *0.9087 | 200,300 *0.8957
+. | !0,-250 | 0,-650 | !-720,-1270,-60 *0.9739 | !0,-230,0 *0.9087 | 200,150 *0.8957 @0.5-1
 unit p_h1 a horse 3000 horse-archer -500,-1050,0,600,80 Horse archers :: They could shoot backwards while riding away.
-. | -700,-350,20 | !-750,100,70 | !-700,-900,-30 *0.987 | !-600,50,75 *0.9804 | -200,700,20
+. | -700,-350,20 | !-620,150,75 | !-1350,-1000,95,500,80 *0.987 @0-0.5 | !-600,100,75,600,80 *0.9804 | -300,600,60 @0.4-1
 unit p_h2 a horse 3000 horse-archer 500,-1050,0,600,80 Horse archers :: Each man had a bow of horn and wood.
-. | 700,-350,-20 | !750,100,-70 | !760,150 *0.9935 | !600,50,-75 *0.9804 | 600,700,10
+. | 700,-350,-20 | !620,150,-75 | !. *0.9935 | !600,120,-75 *0.9804 | 750,-450,20 @0-0.35
 unit p_h3 a horse 3000 horse-archer 0,-1250,0,700,80 Horse archers :: Hidden behind the front at first.
-. | 0,-550 | !0,950,180 @0-0.7 | !-1100,-1000,60 *0.9804 | !0,800,180 *0.9739 | 700,1000,30
+. | 0,-550 | 1050,-150,40,200,200 @0-0.3 > 900,750,-30,200,200 @0.3-0.52 > !0,930,180,700,80 @0.52-0.76 | -1000,650,250,200,200 @0-0.32 > !-1050,-600,185,700,80 *0.9804 @0.32-0.75 | -1000,450,20,200,200 @0-0.36 > !0,850,180,700,80 *0.9739 @0.36-0.7 | 300,1250,110 @0.2-1
 unit p_cm a horse 1000 camel -900,-1900,0,400,200 Camels with arrows :: A thousand camels in all, says Plutarch.
 . | . | -500,-900 | -300,-850 | -200,-700 | .
 unit r_n b foot 8500 legionaryMail:.75,legionaryOverhead:.25 0,120,180,440,40 Legions, front of the square :: Twelve cohorts.

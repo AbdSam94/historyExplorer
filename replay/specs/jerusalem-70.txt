@@ -55,3 +55,4 @@ unit j_j b foot 6000 judean:0.48,citizen:0.16,judean-captured:0.16,judean-bow:0.
 . | . *0.9506 | !-81,-254 *0.8024 | !-162,-79 *0.5553 | !~-216,286 *0.2589 | !~-135,874 *0.1107
 unit j_e b foot 2400 judean:0.48,citizen:0.16,judean-captured:0.16,judean-bow:0.1,judean-sling:0.1 -189,159,180,160,80 Eleazar ben Simon's men :: They held the inner Temple.
 . | . | -216,0 *0.8518 | !-270,32 *0.5553 | !-270,238 *0.0613 | *0.0316
+lanes 2:r_pk 3:r_pk

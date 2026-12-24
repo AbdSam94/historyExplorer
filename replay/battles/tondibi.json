@@ -125,8 +125,8 @@
    ],
    [
     "Losses",
-    "44 killed",
-    "3,670 to 8,000 killed (estimates)"
+    "44 killed by their own count; perhaps 200 to 300",
+    "2,000 to 8,000 killed (estimates)"
    ]
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 4,008 and 27,700. Men who drop out include the wounded and captured, not only the dead."
@@ -1135,7 +1135,7 @@
      "front"
     ],
     [
-     "09:38",
+     "09:36",
      "09:44",
      "front"
     ]
@@ -1319,6 +1319,18 @@
      0,
      0,
      0.9874,
+     0.05
+    ],
+    [
+     "09:39",
+     1260,
+     1560,
+     355.3,
+     150,
+     260,
+     0,
+     0,
+     0.9857,
      0.05
     ],
     [
@@ -2337,6 +2349,11 @@
    "fight": [
     [
      "08:56",
+     "09:24",
+     "front"
+    ],
+    [
+     "09:25",
      "09:44",
      "front"
     ]

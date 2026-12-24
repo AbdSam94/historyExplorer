@@ -19,7 +19,7 @@ phase 60 Like a king :: Porus fights on from his elephant until he is worn out. 
 unit m_ha a horse 1000 horse-archer 700,-2600,0,260,60 Horse archers :: Dahae from the steppe.
 700,-1700 | !650,-900 *0.9909 | 750,-700 | !900,150 *0.9726 | 700,350 | !500,900,-60 *0.9634 | 300,1500
 unit m_comp a horse 3000 companion 450,-2750,0,400,70 Companion cavalry :: Led by Alexander.
-450,-1850 | !450,-900 *0.9909 | 850,-850 | !900,420,-10 *0.9543 | !650,600,-50 *0.936 | !450,850,-90 *0.9269 | 200,1500,-20
+450,-1850 | !450,-900 *0.9909 | 850,-850 | !1100,420,-10 *0.9543 | 1150,800,-40 @0-0.3 > !650,800,-140 *0.936 @0.3-0.6 | !450,850,-90 *0.9269 | 200,1500,-20
 unit m_coe a horse 1000 companion 0,-2850,0,240,60 Horsemen of Coenus :: Sent round the enemy line.
 0,-1950 | 0,-1100 | -300,-900 | !1150,950,190 @0.05-0.9 *0.9634 | !500,1150,180 *0.9452 | !0,1100,180 *0.936 | 0,1500,0
 unit m_ph a foot 6000 phalangite 0,-3100,0,560,60 Phalanx :: Pikemen who came over on boats and rafts stuffed with hay.
@@ -37,13 +37,14 @@ unit p_sch b chariot 120 indian-chariot 100,350,180,300,60 First chariots :: Hea
 unit p_ele b elephant 130 war-elephant 0,1900,180,1700,40 Elephants :: The front line of Porus.
 . | 0,1500 | 0,350 | . | !0,-40 *0.7614 | !~0,350 *0.5229 | ~-100,700 *0.4433
 unit p_inf b foot 28000 indian-foot 0,2000,180,2000,120 Indian infantry :: Archers with bows as tall as a man, and swordsmen.
-. | 0,1600 | 0,430 | . *0.992 | !0,250 *0.9205 | !0,520,180,1200,250 *0.7614 | ~-100,1100,180,700,300 *0.6819
+. | 0,1600 | 0,430,180,1700,140 | . *0.992 | !0,250 *0.9205 | !0,520,180,1200,250 *0.7614 | ~-100,1100,180,700,300 *0.6819
 unit p_cl b horse 1500 indian-rider 1200,1950,180,300,80 Indian cavalry, left :: On the side by the river.
 . | 1200,1550 | 1150,400 | !1050,500 *0.7614 | !~600,650 *0.5626 | *0.4831 | *0.4433
 unit p_cr b horse 1500 indian-rider -1200,1950,180,300,80 Indian cavalry, right :: Called over to help the other wing.
 . | -1200,1550 | -1150,400 | !700,800 *0.8807 | !~200,750 *0.6024 | *0.5229 | *0.4831
 unit p_ch b chariot 300 indian-chariot 0,1750,180,1900,30 Chariots :: Placed in front of the horsemen.
-. | 0,1350 | 0,250 | !*0.6819 | *0.4433 | *0.3638 | *0.3241
+. | 0,1350 | 0,250 | !*0.6819 | ~0,900,0,1700,60 *0.4433 @0-0.6 | *0.3638 | *0.3241
 unit p_king b elephant 10 war-elephant 0,2150,180,120,60 Porus :: A very tall man on the tallest elephant.
 . | 0,1750 | 0,600 | . | !0,300 | !0,450 *0.841 | *0.6024
 doubt approximate Alexander's men :: He had more than 45,000 men in all. Those left in the camp and at the other fords are not all shown.
+yield 4:p_sch 5:p_sch

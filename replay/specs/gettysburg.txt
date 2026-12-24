@@ -38,7 +38,7 @@ unit u_buf a foot 2700 union-dismounted 1450,900,0,600,40 Buford's cavalry :: Th
 unit u_1 a foot 9500 union 1000,-300,30,300,120 First Corps :: Reynolds's corps, the first Union infantry to arrive.
 !1420,600,0,650,50 *.8 | !~480,-300 *.45 | 450,-330,60 | !*.44 | . | . | .
 unit u_11 a foot 9000 union 300,-900,60,300,150 Eleventh Corps :: Howard's corps, broken north of the town.
-900,-350,80 | !1500,-250,90,700,50 *.8 @0-0.35 | 560,-230,70,300,60 *.62 | !*.58 | . | . | .
+900,-350,80 | !1500,-250,90,700,50 *.9 @0-0.3 > ~750,-240,70,300,100 *.8 @0.45-0.85 | 560,-230,70,300,60 *.62 | !*.58 | . | . | .
 unit u_12 a foot 9700 union 0,-2500,90,200,200 Twelfth Corps :: Slocum's corps, on Culp's Hill.
 . | 200,-1300,60 | 400,-650,120,450,50 | !. *.93 | !. *.89 | . | .
 unit u_2 a foot 11300 union -300,-2600,45,300,200 Second Corps :: Hancock's corps, in the centre on Cemetery Ridge.
@@ -56,7 +56,7 @@ unit u_cv a horse 8000 union-cavalry 1200,-2700,40,300,200 Union cavalry :: Greg
 unit c_heth b foot 14000 confederate 1500,1900,180,300,300 Heth's and Pender's divisions :: Hill's corps, which opened the battle.
 !1430,760,180,700,90 *.86 | !1000,150,180 *.68 | 400,850,180,700,70 | . | . | !130,60,190,520,90 *.52 @0-0.7 | ~250,900 *.47
 unit c_ewl b foot 15000 confederate 2600,200,270,400,250 Rodes's and Early's divisions :: Ewell's corps, arriving from the north.
-. | !1150,-250,255,900,80 *.85 | 1000,-350,250 | !640,-300,250 *.78 | . | . | 1100,300
+. | !1150,-250,255,900,80 *.85 @0.4-1 | 1000,-350,250 | !640,-300,250 *.78 | . | . | 1100,300
 unit c_joh b foot 6400 confederate 2700,1500,200,300,150 Johnson's division :: They attacked Culp's Hill twice.
 . | 1500,-300,250 | 800,-1000,290 | !480,-790,300,450,50 *.8 | !. *.69 | 800,-1000 | 1200,300
 unit c_long b foot 14500 confederate -300,3500,180,300,300 Hood's and McLaws's divisions :: Longstreet's men, who attacked the Union left.

@@ -30,7 +30,7 @@ phase 60 The bloodiest for its numbers :: At about six the Marathas leave Assaye
 unit e_78 a foot 750 highlander-india -1950,-900,-90,180,40 78th Highlanders :: On the left, nearest to the river.
 . | -800,-650,0,250,40 | !-620,560,0 *0.95 | -450,1000,20 | !-550,560,180 *0.9 | -100,1300,60
 unit e_m1 a foot 1000 sepoy -1950,-1250,-90,300,50 Madras battalions, left :: Indian soldiers of the Company: the 1st battalions of the 10th and 8th regiments.
-. | -470,-650,0,330,40 | !-300,560,0 *0.9 | !-150,1150,20 *0.85 | !150,1250,60 *0.8 | 350,1500,60
+. | -470,-650,0,330,40 | !-300,560,0 *0.9 | !-150,1000,20 *0.85 | !100,1150,20 *0.8 | 350,1500,60
 unit e_m2 a foot 1000 sepoy -1950,-1600,-90,300,50 Madras battalions, right :: The 1st battalion of the 4th and the 2nd of the 12th.
 . | -110,-650,0,330,40 | !40,520,0 *0.9 | !200,900,30 *0.85 | !500,1200,50 *0.8 | 700,1700,50
 unit e_74 a foot 650 highlander-india,sepoy:0.3 -1950,-1950,-90,200,50 74th Highlanders and pickets :: Under William Orrock on this day.
@@ -42,7 +42,7 @@ unit e_g a gun 17 field-cannon@#2b3a5c@shako -1950,-2250,-90,200,30 British guns
 unit e_a a horse 5000 maratha-rider -2700,400,-20,900,200 Mysore and Maratha allies :: Horsemen on the Company's side. They stayed south of the river, because in the fight nobody could have told them from the enemy.
 . | -2350,900,30 | . | . | . | .
 unit m_p b foot 5000 sepoy-maratha 200,1400,-90,900,70 Pohlmann's brigade :: Eight battalions, trained and led by Europeans.
-. | -300,1000,220 | !-600,700,180,600,80 *0.85 | !~-150,1500,20 *0.75 | !250,1950,180 *0.6 | ~900,2900,20 *0.55
+. | -300,1000,220 | !-600,700,180,600,80 *0.85 | !~0,1650,20 *0.75 | !250,1950,180 *0.6 | ~900,2900,20 *0.55
 unit m_s b foot 3500 sepoy-maratha -50,2300,-90,700,70 Saleur's brigade :: Five battalions of Begum Samru, a woman who ruled her own state.
 . | 0,1150,200 | !0,720,180,500,80 *0.9 | !300,1400,200 *0.8 | !550,1900,190 *0.7 | ~1300,2900,20 *0.62
 unit m_d b foot 2300 sepoy-maratha 350,600,-90,500,70 Dupont's brigade :: Four battalions.
@@ -55,3 +55,4 @@ unit m_h b horse 15000 maratha-rider 0,4000,-90,1800,300 Maratha cavalry :: They
 . | 900,2900,-140 | . | !1000,700,200,700,200 @0-0.6 *0.99 | 1400,2200,200 *0.985 | ~2900,3400,20
 doubt disputed How many Marathas :: Wellesley's side counted 10,800 trained foot soldiers, 10,000 to 20,000 others and 30,000 to 40,000 horsemen. The replay shows all the trained men, 10,000 of the others and 15,000 of the horsemen.
 doubt disputed Maratha losses :: The first British reports speak of 1,200 killed. Modern historians estimate 6,000 killed and wounded.
+play 5 32

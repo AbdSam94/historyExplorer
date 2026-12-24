@@ -39,3 +39,4 @@ unit o_b b horse 9000 sipahi -1250,1000,180,1100,180 Right wing, Bayezid :: Hors
 . | -1250,800 | !-1230,560 *0.8916 | !-1230,540 *0.805 | !-1000,-50,200 *0.6966 | -900,-700
 unit o_k b horse 5000 horse-archer 1700,1700,180,700,130 Light cavalry :: Raiders without armour.
 . | . | !1500,1500,200 *0.87 | !1450,1500 *0.7616 | 1400,700,190 | 1300,-300
+through 3:s_v

@@ -20,7 +20,7 @@ phase 40 A king who is sorry :: Then Ashoka does something rare. He has his regr
 unit m_a a elephant 60 war-elephant 0,-2100,0,500,120 Ashoka :: The king with his guard of elephants.
 0,-1500 | 0,-1100 | . | 0,-350 @0.3-1 | 0,300 | 200,700
 unit m_e a elephant 240 war-elephant 0,-1700,0,1500,120 War elephants :: The number is a guess.
-0,-1000 | 0,-600 | !0,150 *0.9322 | !80,850 @0-0.5 *0.8547 | . | .
+0,-1000 | 0,-600 | !0,150 *0.9322 | !80,770 @0-0.5 *0.8547 | . | .
 unit m_c a chariot 200 indian-chariot 1900,-1800,0,500,160 Chariots :: Indian armies still used them in this time.
 1700,-1200 | 1600,-800 | . | 1500,-200 @0.4-1 | . | .
 unit m_b a light;dry 12000 indian-foot 0,-1500,0,2200,100 Archers :: Long bows as tall as a man, shot from the ground.

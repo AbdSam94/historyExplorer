@@ -35,7 +35,7 @@ unit c_cl a horse 4500 celtRider,spanishRider -1520,-1750,0,520,80 Heavy cavalry
 unit c_cr a horse 4500 spanishRider,celtRider 1520,-1750,0,520,80 Heavy cavalry, right :: Spanish and Gallic horsemen.
 . | 1520,-420 | !1420,150 *0.9951 | !900,350,-60 *0.9902 | !700,900,-40 *0.9853 | 500,1300
 unit c_nu a horse 2000 numidian -500,-900,0,500,90 Numidians :: Light riders who fought by circling and coming back.
-!300,2000 @0-0.95 *0.9951 | -1800,-300,0 | !-1500,300 | !-650,650,150 *0.9902 | !-300,1100,60 *0.9853 | 0,1400
+!300,2000 @0-0.95 *0.9951 | -1500,2100,270 @0-0.4 > -1800,-300,180 @0.4-1 | !-1500,300 | !-650,650,150 *0.9902 | !-300,1100,60 *0.9853 | 0,1400
 unit c_mag a horse 1000 numidian 1250,-250,0,120,60 Mago's horsemen :: Hidden before dawn.
 . | . | . | !450,500,200,300,40 *0.9804 | !300,600,190 *0.9609 | .
 unit c_maf a foot 1000 spaniard 1180,-300,0,100,60 Mago's infantry :: Picked men, hidden before dawn.
@@ -50,3 +50,4 @@ unit r_vel b light 6000 veles,velesPlain 0,2200,180,1400,60 Velites :: Light tro
 !0,900 | !0,-60 *0.9497 | 0,350 *0.9195 | !0,450 *0.7988 | ~0,1000 *0.5976 | ~0,1900 *0.497
 unit r_cv b horse 4000 eques,allyRider 0,2300,180,1200,60 Roman and allied cavalry :: Split between the two wings, shown together here as they rode out.
 !0,700 | 0,250,180,2700,30 | !~0,700,180,2700,60 *0.8491 | ~0,1500 *0.7787 | ~0,2300 *0.7183 | ~200,3000 *0.6982
+through 5:r_leg

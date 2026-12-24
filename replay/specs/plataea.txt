@@ -25,7 +25,7 @@ unit g_sp a foot 10000 spartan 1300,-1650,0,520,60 Spartans :: Under the regent 
 unit g_he a light 30000 light-greek 1300,-1780,0,900,120 Helots :: Seven servants to each Spartan, by Herodotus.
 . | 1200,-420 | 900,-1420 | !. *0.9921 | 800,-50 *0.9882 | 500,1900
 unit g_te a foot 1500 hoplite 1750,-1650,0,160,50 Tegeans :: From Arcadia, always beside the Spartans.
-. | 1650,-250 | 1330,-1230 | !. *0.9843 | !1230,200 *0.9686 | !620,2330 *0.9528
+. | 1650,-250 | 1330,-1230 @0-0.4 | !. *0.9843 | !1230,200 *0.9686 | !620,2330 *0.9528
 unit g_ce a foot 14000 hoplite 250,-1700,0,1000,50 Allied centre :: Corinth, Sicyon and some twenty other towns.
 . | 330,-350 | -900,-1550,0,900,60 | . | -700,-1150 *0.9921 | 0,1300 *0.9882
 unit g_mg a foot 4000 hoplite -430,-1700,0,300,50 Megarians and Phliasians :: They hurried down to the plain out of order. Theban horsemen rode into them and killed 600.
@@ -47,4 +47,4 @@ unit p_gr b foot 12000 hoplite -1100,1900,180,700,80 Thebans and other Greek all
 unit p_thc b horse 1000 greek-rider -1500,2050,180,300,60 Theban horsemen :: Under Asopodorus. Their number is a guess.
 . | -1550,950 | . | -300,-250 | !-100,-600,170 @0.1-0.4 > !-150,-1180,190 @0.6-0.95 *0.97 | -900,3000,0 *0.95
 unit p_cav b horse 5000 persian-rider 700,300,180,900,120 Persian cavalry :: It could hurt an army that stood still, but not break it.
-!300,-1450 *0.9674 | !1950,-620,220,500,120 | 300,300 | !1700,-900,220 *0.9566 | 900,1300,180 | ~-500,3300 *0.8914
+!300,-1450 *0.9674 | !1950,-620,220,500,120 | 300,300 @0.4-1 | !1700,-650,205,400,120 *0.9566 | 900,1300,180 | ~-500,3300 *0.8914
