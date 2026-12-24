@@ -277,7 +277,11 @@
    "look": [
     [
      "han-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [
@@ -505,7 +509,11 @@
    "look": [
     [
      "han-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [
@@ -728,7 +736,11 @@
    "look": [
     [
      "han-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [
@@ -951,7 +963,11 @@
    "look": [
     [
      "han-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [],
@@ -1314,7 +1330,11 @@
    "look": [
     [
      "chu-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [
@@ -1518,7 +1538,11 @@
    "look": [
     [
      "chu-foot",
-     1.0
+     0.8
+    ],
+    [
+     "chinese-crossbow",
+     0.2
     ]
    ],
    "fight": [

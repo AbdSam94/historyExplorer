@@ -1205,7 +1205,15 @@
    "look": [
     [
      "roman-imperial",
-     1.0
+     0.67
+    ],
+    [
+     "archer",
+     0.2
+    ],
+    [
+     "slinger",
+     0.13
     ]
    ],
    "fight": [
@@ -1720,15 +1728,23 @@
    "look": [
     [
      "judean",
-     0.6
+     0.48
     ],
     [
      "citizen",
-     0.25
+     0.2
     ],
     [
      "judean-captured",
-     0.15
+     0.12
+    ],
+    [
+     "judean-bow",
+     0.1
+    ],
+    [
+     "judean-sling",
+     0.1
     ]
    ],
    "fight": [
@@ -1944,15 +1960,23 @@
    "look": [
     [
      "judean",
-     0.6
+     0.48
     ],
     [
      "citizen",
-     0.2
+     0.16
     ],
     [
      "judean-captured",
-     0.2
+     0.16
+    ],
+    [
+     "judean-bow",
+     0.1
+    ],
+    [
+     "judean-sling",
+     0.1
     ]
    ],
    "fight": [
@@ -2178,15 +2202,23 @@
    "look": [
     [
      "judean",
-     0.6
+     0.48
     ],
     [
      "citizen",
-     0.2
+     0.16
     ],
     [
      "judean-captured",
-     0.2
+     0.16
+    ],
+    [
+     "judean-bow",
+     0.1
+    ],
+    [
+     "judean-sling",
+     0.1
     ]
    ],
    "fight": [

@@ -24,7 +24,7 @@ unit m_ph a foot 9000 phalangite 60,-2350,0,720,60 Phalanx :: Six brigades of pi
 . | 60,-300 | !60,170 *0.9913 | !60,60 *0.9855 | !50,430 *0.9798 | 50,1700
 unit m_all a foot 12000 hoplite 0,-2700,0,1100,60 Greek allies and mercenaries :: The second line.
 . | 0,-650 | 0,-300 | . | 0,150 | 0,1100
-unit m_lt a light 5000 peltast 1300,-2300,10,350,60 Agrianians, archers and light troops :: They chased the Persians off the foothills.
+unit m_lt a light 5000 peltast:.6,archer:.33,slinger:.07 1300,-2300,10,350,60 Agrianians, archers and light troops :: They chased the Persians off the foothills.
 . | !1500,-150 *0.9942 | !1500,100 | 1250,400 | 1000,900 | 900,1900
 unit m_th a horse 1800 thessalian -560,-2350,0,320,70 Thessalian cavalry :: Parmenion's best horsemen, sent to the left at the last moment.
 . | -680,-300 | !-690,-280 *0.9826 | !-690,-420 *0.9653 | !-690,-100 *0.9537 | -500,2200
@@ -34,8 +34,10 @@ unit p_car b horse 11000 persian-cataphract -800,1500,180,560,250 Persian heavy 
 . | -800,600 | !-810,-160,180,520,280 *0.9726 | !-800,-280 *0.9453 | ~-750,900 *0.8358 | ~-500,3300 *0.7445
 unit p_gr b foot 10000 hoplite 50,1200,180,760,60 Greek mercenaries :: Hired spearmen in front of the king.
 . | 50,420 | !50,280 *0.9818 | !. *0.9544 | !~200,700 *0.7719 | ~900,3000 *0.6807
-unit p_cd b foot 20000 kardakes 760,1200,185,640,130 Kardakes :: Young Persians trained as heavier infantry. They opened their line to let their archers back through, and Alexander charged into them.
+unit p_cd b foot 17000 kardakes 760,1200,185,640,130 Kardakes :: Young Persians trained as heavier infantry. They opened their line to let their archers back through, and Alexander charged into them.
 . | 760,420 | . | !~780,650 *0.8905 | ~800,1700 *0.7719 | ~1000,3600 *0.6807
+unit p_ca b light 3000 persian-archer 756,1150,185,576,30 Persian archers :: They stood in front of the Kardakes, shot, and fell back through them.
+. | 756,370,185 | !750,310,185 @0.02-0.2 > 775,589,185 @0.45-0.75 | ~795,819,185 *0.8905 | ~815,1869,185 *0.7719 | ~1015,3769,185 *0.6807
 unit p_dk b horse 3000 persian-guard 50,1450,180,260,70 Darius and his guard :: The king in his chariot, with his household horsemen.
 . | 50,620 | . | !. *0.9726 | ~300,1900 @0-1 *0.8631 | ~900,4000 *0.8175
 unit p_hl b light 6000 persian-archer 1800,300,200,300,80 Troops on the foothills :: Meant to come round Alexander's flank.

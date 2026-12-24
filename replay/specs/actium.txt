@@ -13,6 +13,7 @@ place camp -3336 1429 Octavian's camp :: His army under Taurus watched from the 
 place camp -430 2935 Antony's camp :: On the Actium side.
 effect {"kind":"fire","r":-1000,"f":620,"width":160,"depth":60,"from":"16:00","until":"18:00","note":"Antony's big ships, set alight by burning missiles.","unit":"a_r","count":3}
 effect {"kind":"fire","r":780,"f":640,"width":160,"depth":60,"from":"16:15","until":"18:15","note":"Antony's big ships, set alight by burning missiles.","unit":"a_l","count":3}
+shoots o_l,o_c,o_r,a_r,a_c,a_l arrow
 phase 120 06:00 Antony comes out :: Antony has been shut inside the gulf for months and his men are short of food. His big galleys row out through the strait. Octavian's lighter ships wait in a long line at sea. :: attested=Antony's fleet left the gulf in the morning. ; disputed=Antony had perhaps 140 to 230 warships besides Cleopatra's; older totals reach 500.
 phase 240 Hours of waiting :: Around noon the fleets face each other. Octavian stays out of range, because Antony's heavy ships are safest near the shore. Agrippa commands on the left, against Antony himself. :: attested=The pause at noon and who faced whom.
 phase 120 Ramming and boarding :: Antony's left moves first, and Agrippa stretches his line to get round Antony's right. Small ships swarm round the big ones. Neither side is winning. :: attested=The fighting was undecided through the afternoon. ; approximate=The stretching of the lines to the north.

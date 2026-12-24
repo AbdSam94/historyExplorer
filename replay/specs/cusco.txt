@@ -27,9 +27,9 @@ unit e_j a horse 50 spanish-1520-rider -216,-1223,0,150,70 Juan Pizarro :: Broth
 . | . | !-541,-845,320 | !-974,1712,170 @0-0.8 *0.9385 | -974,1446,170 *0.918 | -216,-334,180
 unit e_f a foot 110 spanish-1520 325,-956,0,140,50 Spanish foot soldiers :: Between the two halls.
 . | !*0.9693 | !390,-778 *0.9488 | . | !-498,934,350 @0-0.8 *0.918 | 108,-778
-unit e_a a foot 5000 andean-ally 216,-1334,0,500,140 Allies in the city :: Huanca, Cañari and Chachapoya, old enemies of the Incas.
+unit e_a a foot 5000 andean-ally:0.75,inca:0.25 216,-1334,0,500,140 Allies in the city :: Huanca, Cañari and Chachapoya, old enemies of the Incas.
 . | !260,-1179 *0.918 | !*0.877 | . | . *0.8463 | !325,-890 *0.8258
-unit e_b a foot 3000 andean-ally -325,-1446,0,350,120 Allies with Juan Pizarro :: Led by Pascac, a relative of Manco.
+unit e_b a foot 3000 andean-ally:0.75,inca:0.25 -325,-1446,0,350,120 Allies with Juan Pizarro :: Led by Pascac, a relative of Manco.
 . | !-325,-1223 *0.9488 | . | !-758,1490,170 @0-0.85 *0.877 | !-693,1045,170 *0.795 | .
 unit i_m b foot 9000 inca-spear:0.7,inca-quilted:0.2,inca-sword:0.1 1515,2780,180,700,220 Manco Inca Yupanqui :: The Inca, crowned by the Spanish and betrayed by them.
 . | 1082,2113 | . | . | 1948,2335 | 216,3670 @0-1

@@ -30,29 +30,29 @@ unit p_g a foot 6000 persian-gunner -100,2300,180,900,80 Nader's musketeers :: J
 -100,1300 | -100,700 | !-150,450 *0.99 | !200,350 *0.985 | -100,300 | -100,-300
 unit p_z a gun 500 zamburak 0,2150,180,1200,30 Swivel guns :: Small guns fired from kneeling camels or from the ground.
 0,1200 | 0,560,180,1400,30 | !-50,380 *0.99 | !200,280 | . | 0,-500
-unit p_s a horse 4000 qizilbash -400,1700,180,900,120 The bait :: Riders who fled on purpose and shot backwards.
+unit p_s a horse 4000 qizilbash:0.8,qizilbash-bow:0.2 -400,1700,180,900,120 The bait :: Riders who fled on purpose and shot backwards.
 -300,300 | !-300,-1100,180 | !-900,900,0 *0.98 @0-0.8 | -1100,600,150 | . | -900,-700
 unit p_k a cattle 20 fire-camels 30,2050,180,420,40 Fire camels :: Pairs of camels with a burning platform on their backs, sent to frighten the elephants. Only one source tells this.
 30,1150 | 30,420 | !30,-20 | . | - | -
-unit p_l a horse 15000 qizilbash -1700,2300,180,1400,200 Riders on the right :: 
+unit p_l a horse 15000 qizilbash:0.8,qizilbash-bow:0.2 -1700,2300,180,1400,200 Riders on the right :: 
 -1600,1200 | -1500,800 | !-950,-100,150 *0.995 | !-700,-200,130 *0.99 | -1100,-500,180 | -1300,-1000,170
-unit p_r a horse 15000 qizilbash 1700,2300,180,1400,200 Riders on the left :: 
+unit p_r a horse 15000 qizilbash:0.8,qizilbash-bow:0.2 1700,2300,180,1400,200 Riders on the left :: 
 1600,1200 | 1500,800 | 1300,300 | !1100,-300,210 *0.99 | 1200,-600,190 | 1300,-1000,190
-unit p_c a horse 15000 qizilbash -200,3000,180,1300,250 Main body, Prince Nasrullah :: The shah's younger son commanded the centre.
+unit p_c a horse 15000 qizilbash:0.8,qizilbash-bow:0.2 -200,3000,180,1300,250 Main body, Prince Nasrullah :: The shah's younger son commanded the centre.
 -200,1900 | -200,1300 | . | . | -100,900 | -100,150
-unit i_s b horse 4000 mughal-rider 400,-1700,0,500,120 Saadat Khan :: Born in Persia himself. He governed the rich land of Awadh.
+unit i_s b horse 4000 mughal-rider:0.67,mughal-bow:0.33 400,-1700,0,500,120 Saadat Khan :: Born in Persia himself. He governed the rich land of Awadh.
 . | 200,-700 | !-150,150 *0.6 @0-0.5 | !*0.25 | *0.2 | -
 unit i_f b foot 1000 mughal 400,-1850,0,300,60 Saadat Khan's men on foot ::
 . | 250,-1100 | !-50,-250 *0.7 | !*0.4 | ~200,-1850,180 *0.35 | .
-unit i_k b horse 8000 mughal-rider 600,-2500,0,700,150 Khan Dauran :: Commander of the imperial army.
+unit i_k b horse 8000 mughal-rider:0.67,mughal-bow:0.33 600,-2500,0,700,150 Khan Dauran :: Commander of the imperial army.
 . | 600,-1700 | 500,-700 | !250,-30 *0.35 @0-0.5 | ~500,-1800,180 *0.3 | 300,-2700,0
 unit i_e b elephant 60 war-elephant 500,-2300,0,500,60 Elephants of the generals :: 
 . | 450,-1500 | !200,-450 | !150,-130 *0.4 @0-0.5 | ~450,-1900,180 *0.35 | .
-unit i_m b horse 7000 mughal-rider 200,-2650,0,900,150 Riders who followed :: They rushed out of the camp in small groups, without a plan.
+unit i_m b horse 7000 mughal-rider:0.67,mughal-bow:0.33 200,-2650,0,900,150 Riders who followed :: They rushed out of the camp in small groups, without a plan.
 . | . | 100,-1100 | !-200,-350 *0.6 | ~-100,-2250,180 *0.45 | .
-unit i_c b foot 35000 mughal -300,-3100,0,1800,250 The emperor's centre :: Muhammad Shah and the wazir, with the heavy guns.
+unit i_c b foot 35000 mughal:0.67,nawab-bow:0.33 -300,-3100,0,1800,250 The emperor's centre :: Muhammad Shah and the wazir, with the heavy guns.
 . | . | . | -300,-2300,0,2200,200 | . | -300,-2900
-unit i_n b horse 20000 mughal-rider -1700,-3100,0,1300,250 Nizam-ul-Mulk :: The most experienced Mughal general. He did nothing all day, and people wondered why.
+unit i_n b horse 20000 mughal-rider:0.67,mughal-bow:0.33 -1700,-3100,0,1300,250 Nizam-ul-Mulk :: The most experienced Mughal general. He did nothing all day, and people wondered why.
 . | . | . | -1700,-2300 | . | -1500,-2900
 unit i_g b gun 300 culverin@#e8dcc0@turban@#8f6242 -300,-2350,0,2600,30 Heavy guns :: Oxen needed hours to move them, so they stayed by the camp.
 . | . | . | . | . | .

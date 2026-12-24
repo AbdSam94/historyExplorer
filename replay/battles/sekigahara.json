@@ -299,15 +299,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -528,15 +532,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -757,11 +765,15 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.475
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.475
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -994,15 +1006,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1223,15 +1239,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1452,15 +1472,19 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.317
     ],
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1750,15 +1774,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1979,11 +2007,15 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.475
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.475
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2117,11 +2149,15 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.475
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.475
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2342,15 +2378,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2571,11 +2611,15 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.475
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.475
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2772,11 +2816,15 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.475
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.475
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2975,15 +3023,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.317
     ],
     [
      "ashigaru-gun",
-     1.0
+     0.317
     ],
     [
      "samurai",
-     1.0
+     0.317
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [

@@ -15,6 +15,7 @@ island 3886,-2308 1287,-551 1487,1324 1158,2284 3355,6088 7388,3760
 island -3381,-295 -2084,561 -1049,1312 65,2338 1128,2302 3355,6088 -1341,8800 -5928,855
 place town 1096 2385 Sluys :: The harbour town.
 place town -2469 591 Cadzand :: Then on an island.
+shoots e_k,e_l,e_r,f_1,f_2,f_3 arrow
 phase 90 10:00 24 June 1340: a wall of ships :: Philip VI of France has gathered more than 200 ships to invade England. They lie across the inlet in three lines, chained together like a row of castles. The Genoese captain Barbavera wants to sail out. The admirals say no. :: attested=The three chained lines and Barbavera's advice.
 phase 90 Sun, wind and tide :: Edward III comes with 120 to 150 ships. He waits until the tide is high and the wind and the sun are behind him. The French ships drift into each other. :: attested=The attack at high tide with wind and sun behind the English. ; disputed=The time of day.
 phase 90 Arrows first :: The English attack in groups of three: two ships full of archers, and between them one with armoured men. Longbows shoot far faster than crossbows. The French decks empty. :: attested=The groups of three ships and the work of the archers.

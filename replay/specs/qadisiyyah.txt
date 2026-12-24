@@ -13,6 +13,7 @@ place town;count=1 -100 -1150 Old palace :: Sa'd was ill and led the battle from
 place pass 0 1150 Causeway :: The Persians filled in the canal here to cross.
 duel 2 0.05-0.4 -120,90,0 :: a d_qa arab-foot Al-Qa'qa ibn Amr lives :: b d_ba persian-cataphract Bahman Jaduya dies :: Al-Qa'qa is said to have killed the Persian commander Bahman in a duel on the second day.
 play 2 30
+shoots s_e arrow
 phase 120 09:00 Day one: elephants :: Rostam, the Persian commander, brings 33 elephants to the front. Arab horses will not go near them, and the right begins to break. Archers cut the straps of the saddles, and the towers fall. :: attested=The elephant attack and the cut girths. ; disputed=Persian numbers. Modern estimates go down to 30,000 for each side.
 phase 120 Day two: men from Syria :: Al-Qa'qa arrives at noon with the first riders from Syria. He sends them in by small groups, so that they look like many. Camels in strange covers frighten the Persian horses. :: attested=The arrival from Syria and the camels.
 phase 150 Day three: blinding the elephants :: Rostam attacks along the whole front. The Muslims go for the eyes and trunks of the elephants, which turn and trample a way out through their own army. :: attested=The flight of the elephants.
@@ -33,13 +34,13 @@ unit m_q a horse 999 arab-rider:0.75,arab-mail-rider:0.25 -400,-2600,0,300,60 Al
 . | !-150,-220 *0.9423 | !-350,-120 *0.8846 | . | !-100,700,10 *0.8269 | !-100,1750 *0.7981
 unit s_e b elephant 33 war-elephant 0,420,180,2100,40 Elephants :: Each carried a tower with archers.
 !0,30 *0.8162 | . | !0,-60 *0.6325 | ~100,1500,0 *0.3568 | *0.1272 | .
-unit s_r b foot 13000 persian-foot -900,560,180,540,90 Hormuzan's division, right :: From Khuzestan in the south-west.
+unit s_r b foot 13000 persian-foot:0.75,persian-archer:0.25 -900,560,180,540,90 Hormuzan's division, right :: From Khuzestan in the south-west.
 !-880,80 *0.9541 | !. *0.9265 | !-880,20 *0.8714 | !-880,140 *0.8162 | ~-900,650,0 *0.7244 | ~-700,1700 *0.6325
-unit s_rc b foot 12000 persian-foot -300,560,180,540,90 Jalinus's division, right centre :: He later held the crossing.
+unit s_rc b foot 12000 persian-foot:0.75,persian-archer:0.25 -300,560,180,540,90 Jalinus's division, right centre :: He later held the crossing.
 !-300,90 *0.9541 | !. *0.9265 | !-300,20 *0.8622 | !-300,160 *0.7979 | !-150,900,180,300,90 *0.6784 | !~-100,1900,0 *0.5406
-unit s_lc b foot 12000 persian-foot 300,560,180,540,90 Piruzan's division, left centre :: Regular infantry with heavy armour.
+unit s_lc b foot 12000 persian-foot:0.75,persian-archer:0.25 300,560,180,540,90 Piruzan's division, left centre :: Regular infantry with heavy armour.
 !300,80 *0.9541 | !. *0.9265 | !300,20 *0.8622 | !300,150 *0.7979 | !~350,650,0 *0.6325 | ~400,1800 *0.5222
-unit s_l b foot 12000 persian-foot 900,560,180,540,90 Mihran's division, left :: From the region of Rayy, near today's Tehran.
+unit s_l b foot 12000 persian-foot:0.75,persian-archer:0.25 900,560,180,540,90 Mihran's division, left :: From the region of Rayy, near today's Tehran.
 !880,60 *0.9541 | !. *0.9265 | !880,20 *0.8714 | !880,140 *0.8162 | ~900,600,0 *0.7244 | ~800,1700 *0.6325
 unit s_c b horse 10999 persian-cataphract 0,820,180,1800,80 Persian cavalry :: Heavy horsemen in armour, from noble families.
 !0,260 *0.9541 | !0,220 *0.9265 | !-200,200 *0.8806 | . *0.853 | ~0,1000,0 *0.7703 | ~0,2100 *0.6784

@@ -11,6 +11,7 @@ city Yashima 34.360 134.100 The Taira had just lost their base here
 city Kamakura 35.319 139.547 Seat of Minamoto no Yoritomo
 place town 668 -30 Dan-no-ura beach :: A shrine for the child emperor stands near here.
 place camp -628 3064 Hikoshima :: The last Taira base.
+shoots m_c,m_l,m_r,t_1,t_2,t_3 arrow
 phase 90 08:00 The last fleet :: The Taira have lost everything on land. On their ships are the emperor Antoku, six years old, his grandmother and the holy treasures. Yoshitsune comes from the east with more ships. :: attested=The child emperor and the treasures on board. ; disputed=The fleets: 800 against 500 ships in one source, 3,000 against 1,000 in another.
 phase 90 The tide helps the Taira :: In the morning the current runs east. The Taira know these waters. They drift down on the enemy in three squadrons and shoot from the front and the sides. :: attested=The three squadrons and the tide in their favour at first.
 phase 60 The tide turns :: Around noon the ships are side by side, and men fight with swords from deck to deck. Then the current changes and pushes the Taira back. :: attested=The change of the tide. ; disputed=How much it decided. The time is an estimate.

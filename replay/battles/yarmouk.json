@@ -143,7 +143,7 @@
    "stone": 0.3,
    "groves": 0,
    "open": 1430,
-   "hills": 214
+   "hills": 198
   }
  },
  "clockNote": "The clock is compressed: the real events took far longer than shown.",
@@ -1612,7 +1612,11 @@
    "look": [
     [
      "byzantine-early",
-     1.0
+     0.75
+    ],
+    [
+     "byzantine-foot-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -1886,7 +1890,11 @@
    "look": [
     [
      "byzantine-early",
-     1.0
+     0.75
+    ],
+    [
+     "byzantine-foot-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -2160,7 +2168,11 @@
    "look": [
     [
      "byzantine-early",
-     1.0
+     0.75
+    ],
+    [
+     "byzantine-foot-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -2434,7 +2446,11 @@
    "look": [
     [
      "byzantine-early",
-     1.0
+     0.75
+    ],
+    [
+     "byzantine-foot-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -2708,7 +2724,11 @@
    "look": [
     [
      "byzantine-rider",
-     1.0
+     0.5
+    ],
+    [
+     "byzantine-bow",
+     0.5
     ]
    ],
    "fight": [

@@ -22,19 +22,19 @@ phase 60 Ibrahim attacks :: Sultan Ibrahim Lodi comes on fast with a huge army a
 phase 60 Horsemen round the back :: Babur's flying parties ride round both ends and shoot arrows into the sides and rear of the crowd. :: attested=The flanking horse archers.
 phase 75 The guns :: From behind the carts cannon and matchlocks fire into the packed centre. The noise frightens the elephants, which turn and trample their own side. :: attested=The gunfire and the elephants' panic.
 phase 60 A new empire :: By noon it is over. Ibrahim lies dead among his men. Babur takes Delhi and Agra and founds the Mughal Empire. :: attested=Ibrahim's death. ; approximate=The 15,000 to 20,000 dead.
-unit m_c a foot 3000 mughal 0,-60,0,900,50 Matchlock men and foot soldiers :: Behind the carts, with rests for their guns.
+unit m_c a foot 3000 mughal:0.5,mughal-gun:0.5 0,-60,0,900,50 Matchlock men and foot soldiers :: Behind the carts, with rests for their guns.
 . | !. | !. | !. *0.99 | 0,250
 unit m_g a gun 18 culverin@#b5683a@turban@#a8754f 0,-25,0,1000,20 Guns :: Between 15 and 20 cannon under Ustad Ali and Mustafa.
 . | !. | !. | !. | .
-unit m_l a horse 2500 mughal-rider -700,-250,0,420,80 Left wing :: Horsemen behind the carts.
+unit m_l a horse 2500 mughal-rider:0.5,mughal-bow:0.5 -700,-250,0,420,80 Left wing :: Horsemen behind the carts.
 . | . | !-650,130 *0.98 | !-600,200 *0.96 | -400,1000
-unit m_r a horse 2500 mughal-rider 700,-250,0,420,80 Right wing :: Horsemen beside the town.
+unit m_r a horse 2500 mughal-rider:0.5,mughal-bow:0.5 700,-250,0,420,80 Right wing :: Horsemen beside the town.
 . | . | !650,130 *0.98 | !600,200 *0.96 | 400,1000
-unit m_fl a horse 1000 mughal-rider -1350,-250,0,200,80 Flanking party, left :: Horse archers sent round the enemy.
+unit m_fl a horse 1000 mughal-rider:0.5,mughal-bow:0.5 -1350,-250,0,200,80 Flanking party, left :: Horse archers sent round the enemy.
 . | -1450,300 | !-950,900,110 | !-650,900,110 *0.98 | -500,1700,0
-unit m_fr a horse 1000 mughal-rider 1250,-450,0,200,80 Flanking party, right :: Horse archers sent round the enemy.
+unit m_fr a horse 1000 mughal-rider:0.5,mughal-bow:0.5 1250,-450,0,200,80 Flanking party, right :: Horse archers sent round the enemy.
 . | 1500,500 | !950,900,-110 | !650,900,-110 *0.98 | 500,1700,0
-unit m_b a horse 2000 mughal-rider 0,-450,0,400,80 Babur and the reserve :: He sent help to wherever it was needed.
+unit m_b a horse 2000 mughal-rider:0.5,mughal-bow:0.5 0,-450,0,400,80 Babur and the reserve :: He sent help to wherever it was needed.
 . | . | . | !0,-250 | 0,500
 unit l_e b elephant 400 war-elephant 0,1500,180,1200,60 War elephants :: The exact number is not known.
 . | !0,260 *0.97 | !0,190 *0.92 | !~0,600 *0.7 | ~0,1800 *0.6

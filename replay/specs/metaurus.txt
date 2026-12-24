@@ -15,19 +15,23 @@ phase 75 Hard fighting by the river :: The consul Livius leads the Roman left fo
 phase 45 Nero goes round :: On the Roman right, Nero cannot climb up to the Gauls. So he takes some of his men, marches behind the whole army and falls on the end of the Spanish line. :: attested=Nero's march behind the Roman line (Polybius and Livy).
 phase 45 The line rolls up :: Attacked from front, side and rear, the Spaniards and then the Ligurians go down. Six elephants are killed by their own drivers. :: attested=The collapse from the right. ; disputed=The dead: 10,000 in Polybius, 56,000 in Livy.
 phase 60 The last of Hasdrubal :: Hasdrubal sees that all is lost and rides into a Roman cohort to die. Nero throws his head into Hannibal's camp. That is how Hannibal learns that no help will come. :: attested=Hasdrubal's death (Livy).
-unit r_liv a foot 14000 legionary,legionaryMail -480,-1500,0,650,70 Roman left :: Two legions and allies under the consul Livius.
+unit r_liv a foot 10000 legionary,legionaryMail -480,-1500,0,650,70 Roman left :: Two legions and allies under the consul Livius.
 . | -480,-420 | !-480,-60 *0.9192 | !-480,-40 *0.8708 | !-450,200 *0.8061 | -400,700
-unit r_por a foot 9000 legionary 180,-1500,0,560,60 Roman centre :: Under Porcius Licinius.
+unit r_ar a light 4000 archer,slinger -480,-1450,0,585,30 Archers and slingers :: Sent from Sicily, say some writers. Their place in this battle is an estimate.
+. | -480,-370,0 | !-480,-170,0 @0.02-0.2 > -480,-170,0 @0.45-0.75 *0.9192 | -480,-150,0 *0.8708 | -450,90,0 *0.8061 | -400,590,0
+unit r_por a foot 6000 legionary 180,-1500,0,560,60 Roman centre :: Under Porcius Licinius.
 . | 180,-420 | !180,-60 *0.9192 | !180,-40 *0.8708 | !150,200 *0.8223 | 100,700
+unit r_vel a light 3000 veles,velesPlain 180,-1450,0,504,30 Velites :: Light troops with javelins. They harried the tired column before the heavy foot soldiers came up (Livy).
+. | 180,-370,0 | !180,-140,0 @0.02-0.2 > 180,-160,0 @0.45-0.75 *0.9192 | 180,-140,0 *0.8708 | 150,100,0 *0.8223 | 100,600,0
 unit r_ner1 a foot 3000 legionary 850,-1500,0,360,40 Nero's men, left facing the hill :: They kept the Gauls busy.
 . | 850,-420 | !850,-150 *0.9838 | . | 900,150 | !1000,480 *0.9515
 unit r_ner2 a foot 3500 legionaryMail 850,-1580,0,360,40 Nero's flank march :: Picked men who had marched the length of Italy in a week.
 . | 850,-500 | 850,-260 | !-850,150,60,300,40 @0-0.9 *0.9677 | !-650,420,120 *0.9192 | -200,900,0
 unit r_cv a horse;dry 4000 eques,allyRider -950,-1500,0,280,70 Roman cavalry :: By the river.
 . | -930,-420 | !-920,-20 *0.9677 | !-900,350 *0.9515 | !-600,650,100 *0.9354 | -200,1200,0
-unit c_sp b foot 9000 spaniard,libyan -480,1000,180,600,70 Spaniards and Africans :: Hasdrubal's veterans, on the right.
+unit c_sp b foot 9000 spaniard:0.44,libyan:0.44,spaniard-javelin:0.12 -480,1000,180,600,70 Spaniards and Africans :: Hasdrubal's veterans, on the right.
 . | -480,220 | !-480,20 *0.956 | !. *0.8679 | !-420,300 *0.5155 | *0.4715
-unit c_li b foot 7000 ligurian 180,1000,180,560,60 Ligurians :: Mountain men from the north-west of Italy.
+unit c_li b foot 7000 ligurian:0.67,ligurian-javelin:0.33 180,1000,180,560,60 Ligurians :: Mountain men from the north-west of Italy.
 . | 180,220 | !180,20 *0.956 | !. *0.9119 | !~150,400 *0.6036 | ~0,1500 *0.5595
 unit c_ga b foot 9000 gaul,gaulPlaid 900,900,180,500,80 Gauls :: New allies. Livy says many lay drunk or asleep.
 . | 1050,420 | . | . | 1050,480 *0.956 | ~1100,1600 *0.8679
@@ -38,3 +42,4 @@ unit c_cv b horse;dry 3000 spanishRider,numidian -930,1050,180,260,60 Hasdrubal'
 unit c_hd b horse 200 celtRider 0,1200,180,80,30 Hasdrubal and his guard :: He rode wherever his men were giving way.
 . | 0,420 | . | . | !0,480 *0.6476 | !0,300 *0.1367
 doubt disputed Where it was fought :: The river is certain, the exact field is not. The replay shows one likely place.
+doubt disputed Archers and slingers :: Livy says that some writers told of 4,000 archers and slingers sent from Sicily before the campaign. Their place in the battle is an estimate.

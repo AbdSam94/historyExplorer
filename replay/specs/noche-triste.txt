@@ -19,14 +19,16 @@ view 4 0,300,1000,35,24
 view 5 0,1500,1600,-30,28
 side a #2f8f6a
 side b #a8322c
+shoots m_c1 arrow
+shoots m_c2 sling
 phase 60 00:00 Out in the rain :: After the death of Moctezuma the Spanish are trapped in the city. On a dark, rainy night Cortés tries to slip away along the western causeway. His men carry a wooden bridge for the gaps, and as much gold as they can. :: attested=The rain, the causeway and the portable bridge. ; disputed=The date: the night of 30 June or of 1 July.
 phase 40 The alarm :: They are seen, and drums sound from the temples. Hundreds of canoes close in on both sides. :: attested=The alarm and the canoes.
 phase 50 The bridge sticks :: The bridge gets stuck at the first gap. The people behind have to cross the next ones over fallen horses, baggage and bodies. :: attested=The loss of the bridge and the crowding at the gaps.
 phase 60 The rear is cut off :: Mexica warriors attack from the city and climb up from the canoes. Whole groups at the back never get out. :: attested=The heaviest losses were in the rear, under Alvarado.
 phase 60 Tlacopan :: The front reaches the shore at dawn. Cortés rides back and finds Alvarado on foot and wounded. A year later the Spanish come back, with many more allies. :: attested=The meeting with Alvarado and the return. ; disputed=The tree under which Cortés is said to have wept.
-unit m_w a foot 9000 aztec 0,-1900,0,900,200 Warriors from the city :: Eagle and jaguar warriors led the attack.
+unit m_w a foot 9000 aztec:0.6,aztec-bow:0.2,aztec-sling:0.2 0,-1900,0,900,200 Warriors from the city :: Eagle and jaguar warriors led the attack.
 . | 0,-1450,0,500,200 | !0,-850,0,130,400 *0.99 | !0,-350,0,130,600 *0.97 | 0,500
-unit m_s a foot 5000 aztec 700,2350,200,500,150 Men of Tlacopan :: They waited on the shore.
+unit m_s a foot 5000 aztec:0.6,aztec-bow:0.2,aztec-sling:0.2 700,2350,200,500,150 Men of Tlacopan :: They waited on the shore.
 . | . | . | !450,2150,220 *0.99 | !350,2050,220 *0.97
 unit m_c1 a ship 200 canoe -900,-900,60,900,300 Canoes, south side :: 
 . | !-280,-300,90,1500,150 | !-200,0,90,1700,120 | !-190,350,90 *0.95 | -200,900

@@ -28,15 +28,15 @@ phase 120 The night attack :: Gauls attack the plain from outside in the dark wh
 phase 120 The weak camp :: At noon a picked force attacks the camp under Mont Réa from above, while others press everywhere at once. Labienus is sent to help. The rampart begins to give way. :: attested=The attack at noon on the northern camp. ; approximate=60,000 men, Caesar's figure.
 phase 90 The red cloak :: Caesar rides in himself, and the men know him by his cloak. His horsemen go round outside and strike the Gauls from behind. The relief army breaks. :: attested=Caesar's arrival and the cavalry attack from the rear.
 phase 90 Surrender :: Vercingetorix gives himself up to save his people. He is kept in prison for six years and killed after Caesar's triumph. Gaul is Roman. :: attested=The surrender and the later execution.
-unit r_n a foot 10000 legionaryMail 200,1080,0,1000,60 Legions, north side :: Camps between the two lines.
+unit r_n a foot 10000 legionaryMail:0.9,slinger:0.1 200,1080,0,1000,60 Legions, north side :: Camps between the two lines.
 . | . | . | . | !*0.9769 | . | .
-unit r_e a foot 9000 legionaryMail 1330,0,90,1200,60 Legions, east side :: The quieter side.
+unit r_e a foot 9000 legionaryMail:0.9,slinger:0.1 1330,0,90,1200,60 Legions, east side :: The quieter side.
 . | . | . | . | . | . | .
-unit r_s a foot 10000 legionaryMail 100,-960,180,1200,60 Legions, south side :: Caesar watched from this side.
+unit r_s a foot 10000 legionaryMail:0.9,slinger:0.1 100,-960,180,1200,60 Legions, south side :: Caesar watched from this side.
 . | . | . | . | !*0.9769 | . | .
-unit r_w a foot 14000 legionaryMail -1270,-50,270,760,80 Legions in the plain :: Under Antony and Trebonius.
+unit r_w a foot 14000 legionaryMail:0.9,slinger:0.1 -1270,-50,270,760,80 Legions in the plain :: Under Antony and Trebonius.
 . | . | . | !*0.9193 | !*0.8963 | . | .
-unit r_nw a foot 10000 legionaryMail -900,820,315,560,60 The two legions under Mont Réa :: Under Reginus and Rebilus.
+unit r_nw a foot 10000 legionaryMail:0.9,slinger:0.1 -900,820,315,560,60 The two legions under Mont Réa :: Under Reginus and Rebilus.
 . | . | . | . | !*0.7464 | !*0.6772 | .
 unit r_lab a foot 3000 legionaryMail 300,980,0,240,50 Labienus with six cohorts :: Caesar's best officer.
 . | . | . | . | !-780,700,315 @0-0.7 *0.8847 | !-800,760 *0.8386 | .
@@ -48,7 +48,9 @@ unit g_v b foot 45000 gaul,gaulPlaid 0,-60,270,900,300 Vercingetorix's army :: S
 . | . | *0.9773 | !-820,0,270,700,380 @0.05-0.8 *0.9204 | !-640,370,330,700,250 *0.8521 | 0,0 *0.8294 | -300,-250,200
 unit g_cv b horse 10000 celtRider -1500,60,90,420,100 Gallic horsemen :: Sent away before the ring closed.
 !. *0.909 | -3200,1300,280 @0-1 | !-1990,0,90 @0-0.45 *0.8635 | -2150,150 @0-0.3 | . | ~-3000,-900,250 *0.7725 | ~-3700,-1500
-unit g_r1 b foot 45000 gaul,gaulPlaid -3600,-900,90,900,250 Relief army :: Men from some forty tribes.
+unit g_lf b light 3000 archer:.5,gaul-javelin:.5 -2750,40,90,400,60 Archers and light foot :: Placed among the horsemen. When the riders fled, they were left behind and cut down (Caesar). The number is an estimate.
+- | - | !-2060,10,90 @0-0.45 *0.75 | ~-2500,-250,250 *0.7 | . | ~-3000,-950,250 *0.65 | ~-3700,-1450 *0.545
+unit g_r1 b foot 42000 gaul:0.42,gaulPlaid:0.42,archer:0.08,slinger:0.08 -3600,-900,90,900,250 Relief army :: Men from some forty tribes.
 . | . | -2650,-20,90,680,320 | !-1650,0 *0.8635 | !-1680,20 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
-unit g_r2 b foot 40000 gaul,gaulPlaid -3700,500,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
+unit g_r2 b foot 40000 gaul:0.42,gaulPlaid:0.42,archer:0.08,slinger:0.08 -3700,500,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
 . | . | -2650,900 | -1250,1800,150 @0-1 | !-1020,980,135,600,200 *0.8294 | !~-1600,1900,310 *0.4313 | ~-2700,2400,280 *0.2607

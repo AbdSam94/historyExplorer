@@ -38,15 +38,15 @@ unit m_ally a horse 1400 greek-rider -800,-960,-20,200,60 Allied Greek cavalry :
 . | -640,-840,-35 | !. *.99 | !-620,-880,-50 *.95 | !-600,-920,-60 *.91 | !-760,-560,-20 *.88 | -1100,900,0
 unit m_sec a foot 14000 hoplite 50,-1250,0,900,70 Second line :: Greek allies and mercenaries, ready to face about if the army was surrounded.
 . | 300,-960 | . | . | !250,-900 *.995 | 250,-1000 | 300,-500,0
-unit m_lr a light 5000 peltast 850,-830,5,350,60 Agrianians, archers and javelin men :: Light troops in front of the Companions, who dealt with the chariots.
+unit m_lr a light 5000 peltast:0.75,archer:0.25 850,-830,5,350,60 Agrianians, archers and javelin men :: Light troops in front of the Companions, who dealt with the chariots.
 . | 1050,-430 | !1000,-330 *.985 | 900,-250 | . | . | 700,300
-unit m_ll a light 3000 peltast -600,-1080,-20,350,60 Thracians :: Light infantry covering the left and the camp.
+unit m_ll a light 3000 peltast:0.75,archer:0.25 -600,-1080,-20,350,60 Thracians :: Light infantry covering the left and the camp.
 . | -420,-920 | . | . | !-420,-960,-60 *.98 | . | .
 unit m_fl a horse 1500 greek-rider,prodromoi 1000,-980,20,220,60 Flank guard cavalry :: Menidas, Aretes and Ariston, sent in one after another against Bessus.
 . | !1500,-540,45 *.97 | !1520,-500 *.94 | !1500,-380 *.92 | 1500,0 | . | 1500,600,20
 unit m_vet a foot 3000 hoplite 1000,-1080,25,200,60 Veteran mercenaries :: Cleander's old soldiers on the right flank.
 . | 1330,-680,40 | !. *.99 | . | . | . | .
-unit p_bac b horse 9000 bactrian 1450,250,180,750,130 Bactrian and Scythian cavalry :: Bessus's wing, facing Alexander.
+unit p_bac b horse 9000 bactrian:0.5,saka:0.5 1450,250,180,750,130 Bactrian and Scythian cavalry :: Bessus's wing, facing Alexander.
 . | !1720,-330,205,600,170 *.98 | !1700,-330,215 *.94 | !1720,-200,215 *.9 | ~1800,900 *.88 | ~1900,2200 | ~2000,3600 *.85
 unit p_left b foot 6000 persian-foot,persian-rider 900,280,180,350,130 Persians, Susians and Cadusians :: Mixed horse and foot between the wing and the centre.
 . | 1150,200 | 1250,120 | !1200,250 *.9 | ~1150,1100 *.8 | ~1200,2300 *.72 | ~1300,3500 *.68
@@ -58,8 +58,10 @@ unit p_ch3 b chariot 50 scythed-chariot -900,60,180,260,30 Scythed chariots, rig
 . | . | !-420,-420,180 *.3 | ~-250,-1000 *.1 | *.05 | . | .
 unit p_dar b horse 1000 persian-guard 0,330,180,160,60 Darius and his kinsmen :: The king in his chariot, with his household horsemen.
 . | . | . | !. *.8 | ~-60,1900 @0-0.95 *.7 | ~-100,3300 | ~-100,4500
-unit p_imm b foot 10000 immortal 0,240,180,520,90 Apple-bearers and royal foot :: The king's foot guards, named for the golden apples on their spear butts.
+unit p_imm b foot 8000 immortal 0,240,180,520,90 Apple-bearers and royal foot :: The king's foot guards, named for the golden apples on their spear butts.
 . | . | . | !30,260 *.88 | ~0,1000 *.7 | ~0,2200 *.6 | ~0,3400 *.55
+unit p_ma b light 2000 persian-archer 0,190,180,468,30 Mardian archers :: In the centre, in front of the king.
+. | . | . | !0,40,180 @0.02-0.2 > 30,390,180 @0.45-0.75 *.88 | ~0,1130,180 *.7 | ~0,2330,180 *.6 | ~0,3530,180 *.55
 unit p_gre b foot 8000 hoplite 0,130,180,620,40 Greek mercenaries :: Hired Greek spearmen on both sides of the king, facing the phalanx.
 . | . | . | !20,150 *.88 | !-20,420 *.75 | ~0,1500 *.65 | ~50,2700 *.6
 unit p_brk b horse 1500 indian-rider,persian-rider -300,240,180,200,60 Persian and Indian horsemen who broke through :: They rode through the phalanx to the baggage.

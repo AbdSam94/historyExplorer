@@ -472,11 +472,15 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.792
     ],
     [
      "samurai",
-     0.2
+     0.158
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1062,15 +1066,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.655
     ],
     [
      "samurai",
-     0.25
+     0.164
     ],
     [
      "ashigaru-gun",
-     0.2
+     0.131
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1262,15 +1270,19 @@
    "look": [
     [
      "ashigaru",
-     1.0
+     0.669
     ],
     [
      "samurai",
-     0.3
+     0.201
     ],
     [
      "ashigaru-gun",
-     0.12
+     0.08
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1486,11 +1498,15 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.679
     ],
     [
      "ashigaru-gun",
-     0.4
+     0.271
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1624,15 +1640,19 @@
    "look": [
     [
      "samurai",
-     0.3
+     0.285
     ],
     [
      "ashigaru",
-     0.6
+     0.57
     ],
     [
      "samurai-rider",
-     0.1
+     0.095
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -1831,15 +1851,19 @@
    "look": [
     [
      "samurai",
-     0.3
+     0.285
     ],
     [
      "ashigaru",
-     0.6
+     0.57
     ],
     [
      "samurai-rider",
-     0.1
+     0.095
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2026,15 +2050,19 @@
    "look": [
     [
      "samurai",
-     0.3
+     0.285
     ],
     [
      "ashigaru",
-     0.6
+     0.57
     ],
     [
      "samurai-rider",
-     0.1
+     0.095
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [
@@ -2441,15 +2469,19 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.559
     ],
     [
      "ashigaru",
-     0.5
+     0.279
     ],
     [
      "samurai-rider",
-     0.2
+     0.112
+    ],
+    [
+     "samurai-bow",
+     0.05
     ]
    ],
    "fight": [

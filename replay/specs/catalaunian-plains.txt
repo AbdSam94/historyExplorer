@@ -18,11 +18,11 @@ phase 90 Attila in the centre :: Attila's own Huns charge the Alans in the middl
 phase 90 The death of a king :: Old Theodoric rides along his line to cheer his men. He falls and is trampled, or is killed by a spear. The Visigoths charge on in anger. :: attested=The death of Theodoric. ; disputed=How he died.
 phase 90 Behind the wagons :: The Visigoths nearly reach Attila himself. He falls back behind his ring of wagons. In the dark, Thorismund and Aetius both lose their way among the enemy. :: attested=The retreat to the wagon camp and the confusion at night.
 phase 150 Attila goes home :: Next day nobody attacks. Thorismund hurries home to secure his throne, and Aetius lets the Huns leave. A year later they invade Italy. :: attested=The departure of the Visigoths and Attila's retreat. ; disputed=The ancient count of 165,000 dead.
-unit a_r a foot 14000 late-roman -1000,-1500,0,900,70 Romans :: Aetius with what was left of the army of the west.
+unit a_r a foot 14000 late-roman:0.83,archer:0.17 -1000,-1500,0,900,70 Romans :: Aetius with what was left of the army of the west.
 -1000,-650 | -950,0 | !-930,200 *0.9161 | !-900,350 *0.8682 | -850,650 | .
 unit a_f a foot 9000 german -1900,-1500,0,700,70 Franks, Burgundians and Saxons :: Settlers inside the empire, fighting for their new homes.
 -1850,-700 | -1750,50 | !-1700,250 *0.9041 | !-1650,400 *0.8442 | -1500,750 | .
-unit a_a a horse 6000 cataphract 0,-1600,0,600,100 Alans :: Under their king Sangiban, whose loyalty was in doubt.
+unit a_a a horse 6000 cataphract:0.5,horse-archer:0.5 0,-1600,0,600,100 Alans :: Under their king Sangiban, whose loyalty was in doubt.
 0,-700 | 0,-250 | !0,-550 *0.8202 | !0,-350 *0.7603 | 0,300 | .
 unit a_v a foot 12000 german 1050,-1500,0,900,70 Visigoths :: Under the old king Theodoric.
 1050,-650 | 1050,-50 | !1050,250 *0.9041 | !950,850,-15 *0.8083 | !700,1700,-20 *0.7483 | 700,1500

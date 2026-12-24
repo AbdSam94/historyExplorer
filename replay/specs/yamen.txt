@@ -13,6 +13,7 @@ city Dadu 39.904 116.407 Kublai Khan's capital
 flood -1099,1779 -2336,519 -3092,-1334 -3436,-4300 -3436,-5782 4123,-5782 3092,-2076 1718,148 344,1260
 place hill -481 2595 The gap :: Yamen means cliff gate.
 place camp 825 1038 Island camp :: Huts for the court and the army, burned before the battle.
+shoots y_m,y_s,y_e,y_n,s_c,s_w,s_e arrow
 phase 120 06:00 The last Song court :: The Song have ruled China for 300 years. Now their court lives on ships: about 200,000 people with a boy of seven as emperor. Zhang Shijie chains 1,000 ships together so that nobody can run. :: attested=The chained line of ships and the child emperor. ; approximate=The Yuan ships. The page used gives soldiers, about 20,000, and not ships.
 phase 120 No water to drink :: Fire ships do not work, because the Song have covered their hulls with mud. So the Yuan general, Zhang Hongfan, closes the bay and cuts them off from fresh water and wood. :: attested=The mud, the failed fire ships and the blockade.
 phase 90 19 March 1279: from the north :: Hongfan splits his fleet into four. The northern group attacks first and is thrown back. :: attested=The four groups and the failed first attack.

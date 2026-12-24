@@ -309,7 +309,11 @@
    "look": [
     [
      "mamluk",
-     1.0
+     0.5
+    ],
+    [
+     "mamluk-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -566,7 +570,11 @@
    "look": [
     [
      "mamluk",
-     1.0
+     0.5
+    ],
+    [
+     "mamluk-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -770,7 +778,11 @@
    "look": [
     [
      "saracen-rider",
-     1.0
+     0.5
+    ],
+    [
+     "turk-bow-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -974,7 +986,11 @@
    "look": [
     [
      "saracen-rider",
-     1.0
+     0.5
+    ],
+    [
+     "turk-bow-rider",
+     0.5
     ]
    ],
    "fight": [

@@ -2011,7 +2011,11 @@
    "look": [
     [
      "persian-rider",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -2246,7 +2250,11 @@
    "look": [
     [
      "persian-rider",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -2481,7 +2489,11 @@
    "look": [
     [
      "persian-rider",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -2687,7 +2699,11 @@
    "look": [
     [
      "persian-rider",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -2869,7 +2885,11 @@
    "look": [
     [
      "bactrian",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -3051,7 +3071,11 @@
    "look": [
     [
      "persian-rider",
-     1.0
+     0.5
+    ],
+    [
+     "persian-javelin-rider",
+     0.5
     ]
    ],
    "fight": [

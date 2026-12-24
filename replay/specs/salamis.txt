@@ -11,6 +11,7 @@ city Phalerum 37.930 23.695 Harbour where the Persian fleet lay
 place town 900 -1550 Salamis town :: Where the Athenian families had fled.
 place hill -1500 500 Xerxes' throne :: The king watched from the slope of Mount Aigaleo. Position approximate.
 place water 1430 850 Psyttaleia :: The small island where Persian soldiers were landed.
+shoots g_at,g_ce,g_sp,g_ae,p_ph,p_ce,p_io arrow
 phase 120 00:30 The trick :: The Greek captains want to leave. Themistocles sends his servant Sicinnus to tell Xerxes that they are about to run. Xerxes orders his fleet to close the straits, and his crews row all night. :: attested=The message carried by Sicinnus (Herodotus). ; disputed=Whether the Persians rowed in by night or at dawn.
 phase 240 Dawn in the narrows :: The Persian fleet comes in from the east. Phoenicians lead on the side of the mainland, Ionian Greeks on the side of the island. Athenians face the Phoenicians, and Spartans and Aeginetans hold the other end. :: attested=Who faced whom (Herodotus). ; disputed=The number of Persian ships. Herodotus says 1,207; modern estimates run from 400 to 800.
 phase 60 Backing water :: The Greeks row slowly backwards and draw the crowded Persian ships further into the channel. Then one ship shoots forward and rams, and the whole line follows. :: attested=The Greeks first backed water (Herodotus).

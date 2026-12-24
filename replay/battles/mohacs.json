@@ -649,7 +649,11 @@
    "look": [
     [
      "janissary",
-     1.0
+     0.5
+    ],
+    [
+     "janissary-bow",
+     0.5
     ]
    ],
    "fight": [

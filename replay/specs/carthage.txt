@@ -42,9 +42,9 @@ unit r_cv a horse 4000 eques,numidian -600,-3100,0,500,80 Cavalry :: Roman rider
 . | !-900,-3600,180 *0.9599 | -200,-3500 | . | . | .
 unit r_fl a ship 60 quinquereme 2000,1200,300,500,250 Roman fleet :: It watched the coast, but not well enough.
 . | . | 1500,1100,310 | !1350,1300,320 *0.7994 | 1500,1300 | .
-unit c_wl b foot 18000 libyan,carthaginian -600,-1400,180,2200,40 Men on the wall :: Soldiers who had to be rearmed after the surrender of weapons.
+unit c_wl b foot 18000 libyan:0.44,carthaginian:0.44,archer:0.06,slinger:0.06 -600,-1400,180,2200,40 Men on the wall :: Soldiers who had to be rearmed after the surrender of weapons.
 !. *0.9727 | . | . *0.9454 | *0.909 | !~-300,-300,180,1200,100 *0.6359 | !~0,480,180,300,150 *0.2262
-unit c_ci b foot 50000 citizen,carthaginian 100,200,180,900,300 Armed citizens :: Men and women made weapons, and women cut their hair for catapult ropes.
+unit c_ci b foot 50000 citizen:0.46,carthaginian:0.46,slinger:0.08 100,200,180,900,300 Armed citizens :: Men and women made weapons, and women cut their hair for catapult ropes.
 . | . | . *0.9818 | *0.9545 | !200,350 *0.6814 | !50,560,180,300,200 *0.2717
 unit c_ha b foot;dry 12000 libyan,spaniard -1200,-4300,0,700,120 Hasdrubal's field army :: Based at Nepheris to the south.
 . | !-1000,-3900 *0.9545 | 600,900,180,400,150 @0-1 *0.7269 | !600,650 *0.6359 | !400,500 *0.3627 | *0.1989

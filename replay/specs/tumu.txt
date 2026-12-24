@@ -30,13 +30,13 @@ unit o_s a horse 6000 mongol-lancer -4507,1181,100,700,180 Riders at the river :
 -3287,486 | -2333,-209 | -265,-1390,0,1500,130 | . | !-212,-626,0 *0.8918 | 636,-209
 unit d_k b horse 5000 ming-rider -3446,2780,90,500,180 Emperor Yingzong :: 21 years old, with his bodyguard.
 -1856,2363 | -159,1737,180 | . | -106,903,180 | !-53,486 *0.3658 | *0.1846
-unit d_w b foot 15000 ming -2916,2988,90,600,300 Wang Zhen and the baggage :: He would not leave his carts behind.
+unit d_w b foot 15000 ming:0.8,ming-bow:0.2 -2916,2988,90,600,300 Wang Zhen and the baggage :: He would not leave his carts behind.
 -1326,2571 | 53,2154,180 | . | 53,1460 | !0,1320 *0.547 | ~795,1668 *0.4564 @0-1 
-unit d_1 b foot 28000 ming -1856,2571,90,900,320 Foot soldiers, front :: Called up in a few days, without enough food.
+unit d_1 b foot 28000 ming:0.8,ming-bow:0.2 -1856,2571,90,900,320 Foot soldiers, front :: Called up in a few days, without enough food.
 -530,2085 | 0,1460,180 | . *0.9909 | -159,0,180,1200,260 | !-106,-209 *0.5017 | ~1750,278 *0.4201 @0-1 
-unit d_2 b foot 28000 ming -2651,2085,90,900,320 Foot soldiers, west :: They saw the first arrows.
+unit d_2 b foot 28000 ming:0.8,ming-bow:0.2 -2651,2085,90,900,320 Foot soldiers, west :: They saw the first arrows.
 -1379,1877 | -795,1668,270 | . *0.9909 | -848,556,200 | !-689,486 *0.5017 | ~1591,1112 *0.4383 @0-1 
-unit d_3 b foot 28000 ming -1485,3197,90,900,320 Foot soldiers, east :: Many of them got away to the mountains.
+unit d_3 b foot 28000 ming:0.8,ming-bow:0.2 -1485,3197,90,900,320 Foot soldiers, east :: Many of them got away to the mountains.
 53,2571 | 848,1807,90 | . *0.9909 | 689,486,170 | !689,486 *0.6376 | ~2227,1737 *0.547 @0-1 
 unit d_g b foot 16000 ming-handgun -795,2988,90,900,120 Men with firearms :: Thousands of guns were found on the field later.
 636,2571 | 424,2085,0 | . *0.9909 | 424,1043,180 | !477,1043 *0.547 | ~1591,1877 *0.4745 @0-1 

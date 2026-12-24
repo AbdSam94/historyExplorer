@@ -1298,7 +1298,11 @@
    "look": [
     [
      "qizilbash",
-     1.0
+     0.67
+    ],
+    [
+     "qizilbash-bow",
+     0.33
     ]
    ],
    "fight": [
@@ -1533,7 +1537,11 @@
    "look": [
     [
      "qizilbash",
-     1.0
+     0.67
+    ],
+    [
+     "qizilbash-bow",
+     0.33
     ]
    ],
    "fight": [
@@ -1768,7 +1776,11 @@
    "look": [
     [
      "qizilbash",
-     1.0
+     0.67
+    ],
+    [
+     "qizilbash-bow",
+     0.33
     ]
    ],
    "fight": [

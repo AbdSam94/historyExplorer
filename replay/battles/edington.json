@@ -295,7 +295,11 @@
    "look": [
     [
      "fyrd",
-     1.0
+     0.9
+    ],
+    [
+     "norman-archer",
+     0.1
     ]
    ],
    "fight": [
@@ -799,7 +803,11 @@
    "look": [
     [
      "fyrd",
-     1.0
+     0.9
+    ],
+    [
+     "norman-archer",
+     0.1
     ]
    ],
    "fight": [
@@ -1039,7 +1047,11 @@
    "look": [
     [
      "viking",
-     1.0
+     0.9
+    ],
+    [
+     "norman-archer",
+     0.1
     ]
    ],
    "fight": [
@@ -1567,7 +1579,11 @@
    "look": [
     [
      "viking",
-     1.0
+     0.9
+    ],
+    [
+     "norman-archer",
+     0.1
     ]
    ],
    "fight": [

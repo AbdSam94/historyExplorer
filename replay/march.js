@@ -89,8 +89,8 @@ window.makeMarch = ({ mins, stateAt, clockAt }) => {
     let cell = 1; for (const p of all) { p.pr = p.pf = 0; cell = Math.max(cell, p.rad * 2); } const grid = new Map(), key = (i, j) => i * 4099 + j;
     all.forEach((p, i) => { p.i = i; const q = key(Math.floor(p.r / cell), Math.floor(p.f / cell)); if (!grid.has(q)) grid.set(q, []); grid.get(q).push(p); });
     for (const p of all) { const ci = Math.floor(p.r / cell), cj = Math.floor(p.f / cell); for (let i = ci - 1; i <= ci + 1; i++) for (let j = cj - 1; j <= cj + 1; j++) for (const o of grid.get(key(i, j)) || []) {
-      if (o.i <= p.i || o.u === p.u) continue; const dr = p.r - o.r, df = p.f - o.f, d = Math.hypot(dr, df), reach = p.rad + o.rad, over = reach - d; if (over <= 0) continue;
-      let nr, nf; const foe = p.u.d.side !== o.u.d.side; if (d > 1e-3) { nr = dr / d; nf = df / d; } else { nr = 1; nf = 0; }
+      if (o.i <= p.i || o.u === p.u) continue; const dr = p.r - o.r, df = p.f - o.f, d = Math.hypot(dr, df), foe = p.u.d.side !== o.u.d.side, reach = foe && p.half && o.half ? Math.min(p.rad + o.rad, p.half + o.half + 3) : p.rad + o.rad, over = reach - d; if (over <= 0) continue; // half: half the depth of a company that fights hand to hand, so that two fronts can touch
+      let nr, nf; if (d > 1e-3) { nr = dr / d; nf = df / d; } else { nr = 1; nf = 0; }
       if (!foe) { const vr = p.vr - o.vr, vf = p.vf - o.vf, v = Math.hypot(vr, vf), k = smooth(4, 25, v); if (k > 0) { const sr = -vf / v, sf = vr / v, side = dr * sr + df * sf, to = clamp(side / (reach * 0.12), -1, 1) || 1; nr = lerp(nr, sr * to, k); nf = lerp(nf, sf * to, k); const l = Math.hypot(nr, nf) || 1; nr /= l; nf /= l; } }
       const mp = p.heavy ? 0 : o.heavy ? 1 : 0.5, step = over * 0.9; p.pr += nr * step * mp; p.pf += nf * step * mp; const mo = o.heavy ? 0 : p.heavy ? 1 : 0.5; o.pr -= nr * step * mo; o.pf -= nf * step * mo;
     } }

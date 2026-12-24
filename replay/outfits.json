@@ -3477,5 +3477,125 @@
  "chinese-sword-1938": {
   "like": "chinese-1944",
   "weapon": "curved"
+ },
+ "mamluk-bow": {
+  "like": "mamluk",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "qizilbash-bow": {
+  "like": "qizilbash",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "mughal-bow": {
+  "like": "mughal-rider",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "afghan-bow": {
+  "like": "afghan-rider",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "byzantine-bow": {
+  "like": "byzantine-rider",
+  "cloak": "",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "byzantine-foot-bow": {
+  "like": "byzantine",
+  "armour": "none",
+  "cloak": "",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "samurai-bow": {
+  "like": "samurai",
+  "weapon": "yumi",
+  "fletch": "#e9dcc0"
+ },
+ "samurai-bow-rider": {
+  "like": "samurai",
+  "mount": true,
+  "weapon": "yumi",
+  "fletch": "#e9dcc0"
+ },
+ "zhou-bow": {
+  "like": "zhou-spear",
+  "weapon": "bow",
+  "shield": "none"
+ },
+ "shang-bow": {
+  "like": "shang-spear",
+  "weapon": "bow"
+ },
+ "ming-bow": {
+  "like": "ming",
+  "weapon": "bow"
+ },
+ "persian-javelin-rider": {
+  "like": "persian-rider",
+  "weapon": "javelin"
+ },
+ "german-javelin": {
+  "like": "german",
+  "weapon": "javelin"
+ },
+ "zulu-javelin": {
+  "like": "zulu",
+  "weapon": "javelin"
+ },
+ "zulu-veteran-javelin": {
+  "like": "zulu-veteran",
+  "weapon": "javelin"
+ },
+ "ligurian-javelin": {
+  "tunic": "#8c7a58",
+  "hem": "#24486a",
+  "hair": "#5a3b22",
+  "long": true,
+  "beard": true,
+  "helmet": "bare",
+  "weapon": "javelin",
+  "shield": "oval",
+  "shieldColor": "#3a78ad",
+  "shieldRim": "#7a5a36"
+ },
+ "spaniard-javelin": {
+  "tunic": "#f1ecdf",
+  "hem": "#6d2a78",
+  "helmet": "cap",
+  "cap": "#6f5a3c",
+  "hair": "#2d2018",
+  "weapon": "javelin",
+  "shield": "round",
+  "shieldColor": "#3a78ad",
+  "shieldRim": "#e6d8a8"
+ },
+ "gaul-javelin": {
+  "trousers": "#2c5f8c",
+  "check": "#d0b36a",
+  "helmet": "bare",
+  "hair": "#c08a3c",
+  "long": true,
+  "moustache": true,
+  "skin": "#d9a884",
+  "weapon": "javelin",
+  "shield": "oval",
+  "shieldColor": "#3a78ad",
+  "shieldRim": "#7a5a36"
+ },
+ "libyan-javelin": {
+  "tunic": "#c9a878",
+  "helmet": "bare",
+  "hair": "#231811",
+  "skin": "#a8754f",
+  "beard": true,
+  "weapon": "javelin",
+  "shield": "round",
+  "shieldColor": "#e9dfc6",
+  "shieldRim": "#6a4527"
  }
 }

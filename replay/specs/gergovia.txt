@@ -18,7 +18,7 @@ phase 40 Too good to stop :: Three legions climb the slope, jump the wall and ta
 phase 45 At the gates :: The soldiers reach the town wall without ladders. A centurion, Fabius, is lifted up on to it and thrown down dead. Then the Gauls come running back, on foot and on horse. :: attested=The centurion on the wall and the return of the Gauls.
 phase 40 Friends taken for foes :: Caesar's allies, the Aedui, climb up on the right to help. The tired legionaries take them for the enemy and panic. They are driven down the hill. :: attested=The mistake about the Aedui.
 phase 45 The Tenth holds the bottom :: The Tenth Legion stops the pursuit in the plain. Caesar admits 746 dead, his worst day in Gaul. He gives up the siege, and most of the tribes now join Vercingetorix. :: attested=700 legionaries and 46 centurions, by Caesar's own count. ; disputed=Modern writers suspect several thousand.
-unit g_m a foot 14000 gaul,gaulPlaid 150,-50,180,1100,80 Gallic army :: Men of the Arverni and their allies, camped by tribes.
+unit g_m a foot 12800 gaul:0.44,gaulPlaid:0.44,archer:0.12 150,-50,180,1100,80 Gallic army :: Men of the Arverni and their allies, camped by tribes.
 0,0,0 | 1500,-500,-90,500,200 | . | !300,-330,20,900,100 @0-0.8 *0.9865 | !200,250,0 *0.9797 | 150,600 *0.973
 unit g_t a foot 6000 gaul -100,-420,0,900,30 People and guards of the town :: Women on the wall begged for mercy, then cheered their men on.
 . | . | . | !. *0.9865 | . | .
@@ -26,6 +26,8 @@ unit g_s a foot 5000 gaulPlaid -500,60,0,500,60 Tribes in the lower camps :: Kin
 . | . | !~-450,-330 *0.9527 | !-450,-340 *0.9324 | !-350,200 *0.9257 | -300,550 *0.9189
 unit g_cv a horse 5000 celtRider 1200,-700,0,350,100 Vercingetorix's cavalry :: The first to come back.
 . | 1700,-700 | . | !350,-100,-20 @0-0.7 *0.9865 | !200,400,0 *0.9797 | 200,800 *0.973
+unit g_ca a light 1200 archer 1200,-650,0,315,30 Archers with the horsemen :: Caesar says that archers stood among the Gallic riders. The number is an estimate.
+. | 1700,-650,0 | . | !1700,-590,0 @0.02-0.2 > 398,-232,-20 @0.45-0.75 *0.9865 | 200,260,0 *0.9797 | 200,660,0 *0.973
 unit r_8 b foot 9000 legionaryMail -250,1600,180,500,100 Three attacking legions :: The Eighth among them, whose centurion died on the wall.
 . | . | !-250,150 | !-150,-300 *0.9038 | !~-200,700 *0.7306 | -200,1700 *0.7113
 unit r_10 b foot 4500 legionaryMail -250,1750,180,400,60 Tenth Legion :: Caesar's favourite, with him in the middle.

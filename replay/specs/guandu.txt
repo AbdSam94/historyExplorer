@@ -28,9 +28,9 @@ unit c_r a horse 5000 han-rider -400,-1000,0,400,150 Cao Cao's raiders :: Picked
 . | . | 2100,900,50 @0-1 | !3000,2150,20 *0.9319 | 1700,1400,280 *0.9183 | !500,2100,0
 unit c_x a foot 5000 han-foot 1150,-650,0,500,100 Flank guard :: Under Cao Cao's trusted officers.
 . | !. *0.9319 | . | !. *0.8979 | !950,-100 | 900,1200
-unit y_1 b foot 32000 chinese-ancient -950,2100,180,1100,200 Yuan Shao's right :: Men from the northern plain.
+unit y_1 b foot 32000 chinese-ancient:0.83,chinese-crossbow:0.17 -950,2100,180,1100,200 Yuan Shao's right :: Men from the northern plain.
 -850,450 | !-850,-60 *0.9599 | -850,250 | . | . | ~-1200,2300,350 *0.4481
-unit y_2 b foot 30000 zhao-foot 850,2100,180,1100,200 Yuan Shao's left :: Behind them stood the mounds for the archers.
+unit y_2 b foot 30000 zhao-foot:0.83,chinese-crossbow:0.17 850,2100,180,1100,200 Yuan Shao's left :: Behind them stood the mounds for the archers.
 850,450 | !850,-60 *0.9599 | 850,250 | . | !700,-40 *0.9298 | ~1200,2200,10 *0.4481
 unit y_3 b foot 22000 chinese-ancient 0,2600,180,900,200 Zhang He and Gao Lan :: Sent against the camp, they changed sides.
 0,1150 | . | . | !0,-60 @0.2-1 *0.8997 | !. *0.8495 | *0.02

@@ -27,15 +27,15 @@ unit m_ya a foot 5000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.1
 !-1100,-120 *0.987 | !-1100,-450 *0.9348 | !-1100,-300 *0.9087 | !-1100,-380 *0.8174 | -1100,-200 | !-1080,200 *0.7783
 unit m_k a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 0,-700,0,560,90 Khalid's mobile guard :: The cavalry reserve that decided the battle.
 . | !950,-120,-10 *0.9609 | !800,-80,-20 *0.9217 | !500,-150,-10 *0.8826 | 1500,-350,0,560,130 | !1250,800,250 *0.8435
-unit b_q b foot 9000 byzantine-early 1100,300,180,700,60 Qanatir's army, left :: Mostly Slavs.
+unit b_q b foot 9000 byzantine-early:0.75,byzantine-foot-bow:0.25 1100,300,180,700,60 Qanatir's army, left :: Mostly Slavs.
 !1100,0 *0.9783 | !1080,-300 *0.924 | !1070,-230 *0.8698 | !1090,-130 *0.8155 | 1090,250 | !~973,1357,100,400,150 *0.2403
-unit b_v b foot 9000 byzantine-early 380,300,180,700,60 Vahan's Armenians, left centre :: Vahan himself commanded the whole army.
+unit b_v b foot 9000 byzantine-early:0.75,byzantine-foot-bow:0.25 380,300,180,700,60 Vahan's Armenians, left centre :: Vahan himself commanded the whole army.
 !380,0 *0.9783 | !380,-60 *0.9457 | !380,-260 *0.8915 | !390,-180 *0.8264 | 380,250 | !~556,1544,90,400,150 *0.2403
-unit b_d b foot 9000 byzantine-early -380,300,180,700,60 Dairjan's army, right centre :: Its commander was killed on the second day.
+unit b_d b foot 9000 byzantine-early:0.75,byzantine-foot-bow:0.25 -380,300,180,700,60 Dairjan's army, right centre :: Its commander was killed on the second day.
 !-380,0 *0.9783 | !-380,-70 *0.9349 | !-380,-60 *0.9132 | !-380,-160 *0.8589 | -380,250 | !~0,1427,80,400,150 *0.2403
-unit b_g b foot 7000 byzantine-early -1100,300,180,640,60 Gregory's army, right :: Said to have been linked by chains, to show that they would not run.
+unit b_g b foot 7000 byzantine-early:0.75,byzantine-foot-bow:0.25 -1100,300,180,640,60 Gregory's army, right :: Said to have been linked by chains, to show that they would not run.
 !-1100,0 *0.9783 | !-1100,-330 *0.924 | !-1100,-170 *0.8915 | !-1100,-260 *0.8264 | -1100,250 | !~-528,1216,80,400,150 *0.2403
-unit b_c b horse 4000 byzantine-rider 0,700,180,1500,60 Roman cavalry :: Split up among the four armies until the last day.
+unit b_c b horse 4000 byzantine-rider:0.5,byzantine-bow:0.5 0,700,180,1500,60 Roman cavalry :: Split up among the four armies until the last day.
 . | !-200,120,180 *0.9457 | !400,60 *0.8915 | !300,60 *0.8372 | 1300,400,180,700,90 | ~2419,819,30 @0-1 *0.6744
 unit b_j b horse 2000 camel 700,-60,180,900,50 Ghassanids :: Christian Arabs under Jabala, scouting ahead of the army.
 !700,40 *0.9674 | 800,400 | !750,60 *0.9132 | !760,20 *0.8589 | 700,420 | ~2141,1053,30 *0.5659

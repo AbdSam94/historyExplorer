@@ -17,13 +17,13 @@ phase 50 The ravine :: The Mughal centre stands behind a deep ravine that elepha
 phase 50 Round the back :: Ali Quli Khan leads horsemen round and strikes the Afghan centre from behind. Two of Hemu's best officers fall. He still seems close to winning. :: attested=The attack from the rear and the death of Shadi Khan and Bhagwan Das.
 phase 30 The arrow :: Hemu rides high on his elephant Hawai, where every man can see him. An arrow hits him in the eye and he collapses. :: attested=The arrow, and that Hemu was leading from his elephant.
 phase 60 Flight :: Without a leader the army runs. Hemu is captured and beheaded. The Mughals hold northern India again. :: attested=The flight and the execution. ; disputed=Whether the young Akbar struck the blow himself.
-unit m_c a horse 3500 mughal-rider 0,-60,0,900,90 Centre :: Under Ali Quli Khan Shaibani.
+unit m_c a horse 3500 mughal-rider:0.5,mughal-bow:0.5 0,-60,0,900,90 Centre :: Under Ali Quli Khan Shaibani.
 . | . | !. *0.96 | !0,-40 *0.93 | !. *0.9 | 0,1300
-unit m_l a horse 2300 mughal-rider -1050,150,0,500,80 Left wing :: Under Abdulla Khan Uzbak.
+unit m_l a horse 2300 mughal-rider:0.5,mughal-bow:0.5 -1050,150,0,500,80 Left wing :: Under Abdulla Khan Uzbak.
 . | !-1250,-150,20 *0.9 | !-1350,300,70 *0.86 | !-1050,700,90 *0.82 | !. *0.8 | -500,1500,0
-unit m_r a horse 2300 mughal-rider 1050,150,0,500,80 Right wing :: Under Sikandar Khan Uzbak.
+unit m_r a horse 2300 mughal-rider:0.5,mughal-bow:0.5 1050,150,0,500,80 Right wing :: Under Sikandar Khan Uzbak.
 . | !1250,-150,-20 *0.9 | !1350,300,-70 *0.86 | !1050,700,-90 *0.82 | !. *0.8 | 500,1500,0
-unit m_v a horse 1500 mughal-rider 0,350,0,500,60 Vanguard :: Picked riders under Husain Quli Beg and Shah Quli Mahram.
+unit m_v a horse 1500 mughal-rider:0.5,mughal-bow:0.5 0,350,0,500,60 Vanguard :: Picked riders under Husain Quli Beg and Shah Quli Mahram.
 . | !-1150,650,30 *0.96 | -900,1500,100 | !-250,1450,170 *0.9 | !. *0.87 | 0,1900,0
 unit m_f a foot 400 mughal 0,-20,0,700,30 Matchlock men :: Few in number. Most of the shooting was done with bows.
 . | . | !. | !. | !. | .
@@ -33,10 +33,10 @@ unit h_er b elephant 200 elephant-armoured 900,1050,180,500,60 Elephants, left :
 900,900 | !1050,300 *0.93 | !1050,450,160 *0.86 | !700,600 *0.8 | . *0.78 | ~600,2300 *0.7
 unit h_ec b elephant 100 elephant-armoured 0,1000,180,600,50 Hemu's elephants :: The general himself rode the elephant Hawai.
 0,900 | 0,600 | !0,280 *0.93 | !0,330 *0.86 | !. *0.8 | ~0,2300 *0.6
-unit h_c b horse 12000 afghan-rider 0,1250,180,1000,180 Centre :: Afghan and Rajput horsemen.
+unit h_c b horse 12000 afghan-rider:0.9,afghan-bow:0.1 0,1250,180,1000,180 Centre :: Afghan and Rajput horsemen.
 0,1100 | 0,780 | !0,420 *0.97 | !0,480 *0.93 | . *0.91 | ~0,2700 *0.82
-unit h_l b horse 9000 afghan-rider 950,1350,180,600,160 Left wing :: 
+unit h_l b horse 9000 afghan-rider:0.9,afghan-bow:0.1 950,1350,180,600,160 Left wing :: 
 950,1150 | 900,700 | !880,560 *0.97 | !750,850 *0.93 | . *0.91 | ~900,2800 *0.83
-unit h_r b horse 9000 afghan-rider -950,1350,180,600,160 Right wing :: Under Shadi Khan Kakar, who was killed.
+unit h_r b horse 9000 afghan-rider:0.9,afghan-bow:0.1 -950,1350,180,600,160 Right wing :: Under Shadi Khan Kakar, who was killed.
 -950,1150 | -900,700 | !-880,560 *0.97 | !-750,850 *0.92 | . *0.9 | ~-900,2800 *0.83
 doubt disputed Mughal numbers :: Some modern accounts give the Mughals about 10,000 horsemen in all, others that many in the centre alone.

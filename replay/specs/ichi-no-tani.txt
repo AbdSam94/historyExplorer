@@ -19,17 +19,17 @@ phase 60 The western gate :: At the other end another group attacks along the be
 phase 60 Down the cliff :: Yoshitsune, half-brother of the Minamoto leader, has gone round through the hills with a small group of horsemen. They ride down a slope that nobody guards, into the middle of the camp. :: attested=The attack from the hills behind the camp. ; disputed=How steep the slope was, and how many rode down it.
 phase 60 To the ships :: Fire and shouting spread. The Taira run for the boats, and some boats sink because too many climb in. :: attested=The flight to the ships.
 phase 60 The boy with the flute :: Taira no Tadanori is killed and Shigehira is captured. A famous tale tells how an old warrior had to kill Atsumori, a boy of about sixteen. Some 3,000 escape to the island of Shikoku. :: attested=Tadanori's death, Shigehira's capture and the escape. ; disputed=The story of Atsumori comes from the Tale of the Heike.
-unit m_n a horse 600 samurai-rider 1512,-2417,0,300,100 Noriyori's horsemen :: Warriors from the eastern provinces.
+unit m_n a horse 600 samurai-rider:0.5,samurai-bow-rider:0.5 1512,-2417,0,300,100 Noriyori's horsemen :: Warriors from the eastern provinces.
 . | !1357,-1978 *0.9038 | !*0.8558 | !1268,-1758 *0.8077 | !979,-1428 *0.7788 | 623,-1062
-unit m_f a foot 1700 samurai 1601,-2637,0,420,120 Noriyori's main force :: Servants and foot soldiers fought beside the riders.
+unit m_f a foot 1700 samurai:0.5,samurai-bow:0.5 1601,-2637,0,420,120 Noriyori's main force :: Servants and foot soldiers fought beside the riders.
 1557,-2527 | !1446,-2069 *0.8846 | !*0.8269 | !1357,-1850 *0.7788 | !1068,-1520 *0.75 | 756,-1172
-unit m_w a foot 600 samurai -1290,2783,180,260,100 The western attack :: Led by Doi Sanehira.
+unit m_w a foot 600 samurai:0.5,samurai-bow:0.5 -1290,2783,180,260,100 The western attack :: Led by Doi Sanehira.
 -1179,2344 | . | !-1045,1868 *0.8558 | !*0.8077 | !-890,1428 *0.7788 | -756,1135
 unit m_y a horse 100 samurai-rider 1156,1282,270,140,80 Yoshitsune :: He was 25. Four years later he would be hunted down by his own brother.
 . | 712,1318 | 178,1300 | !-534,1099 @0.2-1 *0.9327 | !-667,916,250 *0.9038 | .
-unit t_e b foot 2400 samurai 1223,-1721,180,520,120 Taira at Ikuta :: Under Tomomori and Shigehira.
+unit t_e b foot 2400 samurai:0.5,samurai-bow:0.5 1223,-1721,180,520,120 Taira at Ikuta :: Under Tomomori and Shigehira.
 . | !*0.9647 | !*0.9364 | !1156,-1630 *0.887 | ~623,-1172,90 *0.8164 | ~178,-916,90,300,120 *0.7881
-unit t_c b foot 1400 samurai -311,403,160,460,120 Taira in the middle :: Families, servants and boatmen were camped here too.
+unit t_c b foot 1400 samurai:0.5,samurai-bow:0.5 -311,403,160,460,120 Taira in the middle :: Families, servants and boatmen were camped here too.
 . | . | . | !-423,623,20 *0.9294 | ~-578,330,90,300,100 *0.8446 | ~-623,293,90 *0.8305
-unit t_w b foot 1200 samurai -956,1611,0,300,120 Taira at the western gate :: Tadanori, a poet and a warrior, commanded here.
+unit t_w b foot 1200 samurai:0.5,samurai-bow:0.5 -956,1611,0,300,120 Taira at the western gate :: Tadanori, a poet and a warrior, commanded here.
 . | . | !*0.9435 | !-934,1520 *0.9011 | !~-823,1172,90 *0.8164 | ~-756,806,90 *0.7881

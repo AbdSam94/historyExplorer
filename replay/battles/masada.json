@@ -998,11 +998,15 @@
    "look": [
     [
      "judean",
-     0.6
+     0.3
     ],
     [
      "citizen",
-     0.4
+     0.2
+    ],
+    [
+     "judean-bow",
+     0.5
     ]
    ],
    "fight": [

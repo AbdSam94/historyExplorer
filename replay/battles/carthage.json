@@ -1334,11 +1334,19 @@
    "look": [
     [
      "libyan",
-     1.0
+     0.44
     ],
     [
      "carthaginian",
-     1.0
+     0.44
+    ],
+    [
+     "archer",
+     0.06
+    ],
+    [
+     "slinger",
+     0.06
     ]
    ],
    "fight": [
@@ -1506,11 +1514,15 @@
    "look": [
     [
      "citizen",
-     1.0
+     0.46
     ],
     [
      "carthaginian",
-     1.0
+     0.46
+    ],
+    [
+     "slinger",
+     0.08
     ]
    ],
    "fight": [

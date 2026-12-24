@@ -27,7 +27,7 @@ phase 120 Alexander finds a fleet :: Sidon, Byblos, Arwad and Cyprus send him so
 phase 120 Rams on ships :: Machines are mounted on ships and beat along the walls. Tyrian divers cut the anchor ropes until chains replace them. A Tyrian raid on the blockading ships fails. :: attested=The ship-borne rams, the divers and the chains.
 phase 90 July: the wall falls :: After six months the wall cracks on the south side. Alexander's guards rush over bridges from the ships while his fleet breaks into both harbours. :: attested=The breach in the south wall. ; disputed=One writer, Polyaenus, tells it quite differently.
 phase 90 The end of Tyre :: Thousands are killed, 2,000 men are executed on the beach and up to 30,000 people sold as slaves. The king, who had fled to the temple of Melqart, is spared. :: disputed=The numbers differ between Arrian, Diodorus and Curtius.
-unit m_hyp a foot 3000 hypaspist -100,-1250,0,240,50 Hypaspists :: The guards who went in first.
+unit m_hyp a foot 3000 hypaspist:0.83,archer:0.17 -100,-1250,0,240,50 Hypaspists :: The guards who went in first.
 . | . | . | . | -500,-650 | !-350,470,0,120,50 @0.1-0.8 *0.9736 | !-60,800,0,240,60 *0.9649
 unit m_ph a foot 14000 phalangite 250,-1700,0,520,80 Phalanx infantry :: Soldiers who also dug and carried stone.
 150,-900,0,160,220 | 20,-330,0,60,420 | . *0.9956 | 20,-250 | 20,-60 | !0,300,0,60,420 *0.9868 | !150,720,0,300,120 *0.9824
@@ -41,7 +41,7 @@ unit m_fl2 a ship 120 trireme-battle 2600,-300,250,500,200 Ships of Cyprus :: Se
 - | - | - | 1350,800,250,260,320 | !1120,800,240 | !1020,760,230 *0.9736 | .
 unit m_rs a ship 23 ram-ship -1300,3500,170,200,120 Ram ships :: Old galleys lashed together to carry rams.
 - | - | - | -900,250,30,220,60 | !-860,420,60 | !-840,470,60 *0.9123 | .
-unit t_inf b foot 8000 phoenician 0,600,180,760,60 Tyrian soldiers :: On the walls facing the causeway.
+unit t_inf b foot 8000 phoenician:0.83,archer:0.17 0,600,180,760,60 Tyrian soldiers :: On the walls facing the causeway.
 . | !*0.9909 | . | . | !*0.9727 | !-120,640 *0.8177 | !~0,950,180,400,200 *0.3164
 unit t_cit b foot 6000 levy 0,1000,180,500,250 Citizens :: The people of the city, who all helped.
 . | . | . | . | . *0.9909 | !*0.9544 | !~50,1050 *0.5898

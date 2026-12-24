@@ -311,7 +311,15 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.83
+    ],
+    [
+     "norman-archer",
+     0.1
+    ],
+    [
+     "crusader-crossbow",
+     0.07
     ]
    ],
    "fight": [
@@ -539,7 +547,15 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.83
+    ],
+    [
+     "norman-archer",
+     0.1
+    ],
+    [
+     "crusader-crossbow",
+     0.07
     ]
    ],
    "fight": [
@@ -961,7 +977,15 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.83
+    ],
+    [
+     "norman-archer",
+     0.1
+    ],
+    [
+     "crusader-crossbow",
+     0.07
     ]
    ],
    "fight": [

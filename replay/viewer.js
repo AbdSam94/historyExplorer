@@ -339,10 +339,11 @@ function smoothTrack(keys) {            // monotone curves through the keyframes
   }));
   return t;
 }
+const spread = (F, k) => { const x = k * (F.length - 1), i = Math.min(F.length - 2, x | 0); return lerp(F[i], F[i + 1], x - i); }; // how much of the losses of a stretch has happened by then (strike.js)
 function stateAt(track, t, out = []) {
   let i = 1; while (i < track.length - 1 && track[i][0] < t) i++;
   const a = track[i - 1], b = track[i], ma = track.slope[i - 1], mb = track.slope[i], w = b[0] - a[0], k = clamp((t - a[0]) / w, 0, 1), k2 = k * k, k3 = k2 * k;
-  for (let c = 1; c < a.length; c++) out[c] = c === COL.alive ? lerp(a[c], b[c], k) : (2 * k3 - 3 * k2 + 1) * a[c] + (k3 - 2 * k2 + k) * w * ma[c] + (3 * k2 - 2 * k3) * b[c] + (k3 - k2) * w * mb[c];
+  for (let c = 1; c < a.length; c++) out[c] = c === COL.alive ? lerp(a[c], b[c], track.fate?.[i] ? spread(track.fate[i], k) : k) : (2 * k3 - 3 * k2 + 1) * a[c] + (k3 - 2 * k2 + k) * w * ma[c] + (3 * k2 - 2 * k3) * b[c] + (k3 - k2) * w * mb[c];
   out[10] = track.lanes ? clamp((track.lanes.until + 3 - t) / 3, 0, 1) : 0; // 1 while the unit still stands in blocks with lanes between
   return out;
 }
@@ -400,21 +401,39 @@ const seatA = [0, 0];
 function spotOf(u, i, p, c, out) {
   const o = i * 6, q = u.seat, s = p.s, play = s[9] * 26 + 1.2; let across = q[o];
   if (s[10]) { const L = u.track.lanes, a = (across + 1) / 2 * L.count, b = Math.min(L.count - 1, Math.floor(a)); across = lerp(across, (b + 0.5 + (a - b - 0.5) * (1 - L.share)) / L.count * 2 - 1, s[10]); }
-  march.seat(p, across, q[o + 1], null, null, seatA); let r = q[o + 2] * play, f = q[o + 3] * play;
+  march.seat(p, across, Math.max(0, q[o + 1] - (c && u.step[i] ? u.step[i] / (u.ranks - 1) : 0)), null, null, seatA); let r = q[o + 2] * play, f = q[o + 3] * play;
   if (!c) { out[0] = seatA[0] + r; out[1] = seatA[1] + f; return out; }
   r += seatA[0] - c.r0; f += seatA[1] - c.f0; const [sn, cs] = c.spin, w = q[o + 4];
   out[0] = lerp(c.r, c.r2, w) + r * cs + f * sn + c.pr; out[1] = lerp(c.f, c.f2, w) - r * sn + f * cs + c.pf; return out;
 }
+// A blow can only fall on a man who has an enemy in reach. If the one whose turn it is has none, somebody of his unit who does takes his place
+const inReach = (u, i, d) => { if (d < u.size[i] * (u.how.horse ? 2.6 : 2)) u.touch.push(i); };
+function tradePlaces(u, i) {
+  if (!u.touch?.length || u.touch.includes(i)) return false; for (let q = 0; q < 6; q++) { const j = u.touch[(Math.random() * u.touch.length) | 0]; if (u.down[j] > 0 || u.died[j] <= u.died[i] || u.cause[j] && u.cause[j] !== 'blow') continue; for (const a of [u.died, u.cause, u.killer]) [a[i], a[j]] = [a[j], a[i]]; return true; } return false;
+}
+// Hand to hand: whoever fights goes up to the enemy nearest to him, and those behind him follow part of the way
+const REACHES = 80; let closeAt = 0;
+function closeUp(dt) {
+  if (!dt) for (const u of units) u.lean.fill(0); closeAt -= dt; if (dt && closeAt > 0) return; closeAt = 0.2; for (const u of units) u.touch = []; const grid = new Map(), hot = units.filter(u => u.melee && !u.skirmish && !u.gone && u.d.kind !== 'cattle' && u.fights.length), sides = new Set(hot.map(u => u.d.side)); if (sides.size < 1) return;
+  const key = (x, z) => Math.floor(x / 40) * 8191 + Math.floor(z / 40); let some = false; for (const u of hot) { u.near = false; for (let i = 0; i < u.n && !u.near; i += 7) if (u.move[i * 4 + 2] > 0.4) u.near = some = true; } if (!some) { for (const u of hot) u.goal.fill(0); return; }
+  units.forEach((u, q) => { if (u.gone || u.up || u.how.machine || u.skirmish) return; for (let i = 0; i < u.n; i++) { if (u.down[i]) continue; const k = key(u.pos[i * 3], u.pos[i * 3 + 2]); let l = grid.get(k); if (!l) grid.set(k, l = []); l.push(q, i); } });
+  for (const u of hot) for (let i = 0; i < u.n; i++) {
+    const g = u.goal, a = i * 2, ahead = i - u.files; if (u.down[i]) continue; let far = REACHES, foe = null, who = 0; const x = u.pos[i * 3], z = u.pos[i * 3 + 2];
+    if (u.near && u.move[i * 4 + 2] > 0.4) for (let p = -2; p <= 2; p++) for (let q = -2; q <= 2; q++) { const l = grid.get(key(x + p * 40, z + q * 40)); if (l) for (let k = 0; k < l.length; k += 2) { const e = units[l[k]]; if (e.d.side === u.d.side) continue; const j = l[k + 1], d = Math.hypot(e.pos[j * 3] - x, e.pos[j * 3 + 2] - z); if (d < far) { far = d; foe = e; who = j; } } }
+    if (foe) { inReach(u, i, far); inReach(foe, who, far); const touch = (u.size[i] + foe.size[who]) * (u.how.horse || foe.how.horse ? 0.62 : 0.42), k = (far - touch) / Math.max(far, 1) * (foe.melee ? 0.5 : 0.9); g[a] = u.lean[a] + (foe.pos[who * 3] - x) * k; g[a + 1] = u.lean[a + 1] + (foe.pos[who * 3 + 2] - z) * k; const l = Math.hypot(g[a], g[a + 1]); if (l > 55) { g[a] *= 55 / l; g[a + 1] *= 55 / l; } }
+    else if (ahead >= 0 && u.near) { g[a] = g[ahead * 2] * 0.7; g[a + 1] = g[ahead * 2 + 1] * 0.7; } else g[a] = g[a + 1] = 0;
+  }
+}
 // The companies of every unit at playback second s, kept from walking through each other
 let march = null; const herd = [];
 function moveCompanies(s, dt) {
-  herd.length = 0; const ease = dt ? 1 - Math.exp(-dt * 3) : 1;
+  herd.length = 0; const ease = dt ? 1 - Math.exp(-dt * 3) : 1; losses.meet(s, clockAt(s), dt, clockAt(s + 2.4)); closeUp(dt);
   for (const u of units) {
     const C = u.companies, t = clockAt(s); if (t < u.from || t >= u.until) { C.fresh = true; continue; }
     march.parts(u, C.spots, s, C.one, { keep: true }); march.parts(u, C.spots, s, C.two, { late: u.up ? 0 : 0.4 }); const alive = stateAt(u.track, t, C.state)[COL.alive];
-    C.one.forEach((c, k) => { const d = C.two[k], S = c.pose.s, turn = c.turn * (u.up ? 1 : 0.75) * RAD; march.seat(c.pose, c.a, c.b, null, null, seatA); c.r0 = seatA[0]; c.f0 = seatA[1]; c.spin = [Math.sin(turn), Math.cos(turn)]; c.r2 = d.r; c.f2 = d.f; if (C.fresh || !dt) c.fresh = true;
+    C.one.forEach((c, k) => { const d = C.two[k]; c.r += u.drawn[0]; c.f += u.drawn[1]; d.r += u.drawn[0]; d.f += u.drawn[1]; const S = c.pose.s, turn = c.turn * (u.up ? 1 : 0.75) * RAD; march.seat(c.pose, c.a, c.b, null, null, seatA); c.r0 = seatA[0]; c.f0 = seatA[1]; c.spin = [Math.sin(turn), Math.cos(turn)]; c.r2 = d.r; c.f2 = d.f; if (C.fresh || !dt) c.fresh = true;
       if (u.up || u.d.marker || alive < 0.06) { c.pr = c.pf = 0; return; }
-      herd.push({ u, c, r: c.r, f: c.f, vr: c.vr, vf: c.vf, heavy: !!u.d.duel, rad: Math.sqrt(S[4] / C.cx * S[5] / C.cy) * 0.46 * Math.sqrt(clamp(alive, 0.2, 1)) }); });
+      herd.push({ u, c, r: c.r, f: c.f, vr: c.vr, vf: c.vf, heavy: !!u.d.duel, half: u.melee ? S[5] / C.cy / 2 : 0, rad: Math.sqrt(S[4] / C.cx * S[5] / C.cy) * 0.46 * Math.sqrt(clamp(alive, 0.2, 1)) }); });
     C.fresh = false;
   }
   march.apart(herd); for (const h of herd) { const c = h.c, e = c.fresh ? 1 : h.u.how.machine === 'sink' ? ease * 0.25 : ease; c.pr = lerp(c.pr || 0, h.pr, e); c.pf = lerp(c.pf || 0, h.pf, e); c.fresh = false; }
@@ -432,8 +451,6 @@ function buildUnit(d) {
   for (let i = 0; i < n; i++) {
     const file = i % files, rank = (i / files) | 0, inRank = Math.min(files, n - rank * files);
     seat.set([inRank > 1 ? ((file + 0.5) / inRank) * 2 - 1 : 0, ranks > 1 ? rank / (ranks - 1) : 0, (hash(i + seed) - 0.5) * 2 * (how.loose || 1), (hash(i * 1.7 + seed + 9) - 0.5) * 2 * (how.loose || 1), hash(i * 2.3 + seed), hash(i * 3.1 + seed + 5)], i * 6);
-    const fate = seat[i * 6 + 5];
-    for (let k = 1; k < track.length; k++) if (1 - track[k][8] > fate) { const a = 1 - track[k - 1][8], b = 1 - track[k][8]; died[i] = lerp(track[k - 1][0], track[k][0], clamp((fate - a) / (b - a), 0, 1)); break; }
     // "companies" puts whole blocks of files in one dress, otherwise men are mixed
     let pick = (d.companies ? hash(((file / d.companies) | 0) * 3.7 + seed) : hash(i * 5.3 + seed)) * parts, l = 0; while (pick >= d.look[l][1]) pick -= d.look[l++][1]; look[i] = l;
   }
@@ -446,7 +463,7 @@ function buildUnit(d) {
   const boat = d.craft || (d.kind === 'tank' ? 'landing-craft' : ''), few = d.craft ? clamp(Math.round(Math.min(n / 14, form[4] * form[5] / 2500)), 2, 16) : n;
   const afloat = boat && B.land.water !== undefined && (d.craft || d.track.some(q => inSea(...T.world(q[1], q[2])))) ? meshes.push(Figures.make(boat, n)) - 1 : 0;
   meshes.flat().forEach(m => scene.add(m));
-  const u = { d, hauled, afloat, ferry: afloat && d.craft ? few / n : 0, wades: /^(foot|light|horse)$/.test(d.kind || 'foot') && B.land.water !== undefined, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
+  const u = { d, hauled, afloat, ferry: afloat && d.craft ? few / n : 0, wades: /^(foot|light|horse)$/.test(d.kind || 'foot') && B.land.water !== undefined, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), arms: d.look.map(l => Figures.shoots(l[0])), throws: d.look.map(l => /arrow|javelin|sling/.test(Figures.shoots(l[0]))), files, ranks, step: new Float32Array(n), lean: new Float32Array(n * 2), goal: new Float32Array(n * 2), drawn: [0, 0], fall: new Uint8Array(n), hill: new Float32Array(n * 2), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
     down: new Float32Array(n), pos: new Float32Array(n * 3), yaw: new Float32Array(n).fill(NaN), move: new Float32Array(n * 4), size: new Float32Array(n), fell: 0, mid: new THREE.Vector3() };
   for (let i = 0; i < n; i++) { u.move[i * 4] = seat[i * 6 + 4] * 6.28; u.move[i * 4 + 3] = seat[i * 6 + 4]; u.size[i] = B.figure.height * (d.size || 1) * (how.machine === 'sink' && n > 1 ? 0.93 + 0.14 * hash(i * 7.7 + seed) : how.machine ? 1 : 0.94 + 0.13 * hash(i * 7.7 + seed)); }
   u.oars = d.look.some(l => /trireme|galley|galleass|liburnian|quinquereme|panokseon|turtle|bune|ram-ship|canoe|boat|brigantine/.test(l[0])); // ships that can row backwards
@@ -477,6 +494,13 @@ function steer(u, i, x, z, face, c, dt) { // follows its place in the fleet like
   return [nx, nz];
 }
 // Places every figure at playback second s. dt is the time since the last call, or 0 after a jump on the timeline.
+let strikes = null, losses = null; // strike.js
+// how a man falls: see "ways of falling" in figures.js. It follows from what hit him, and from whether he was running
+const gaps = new Uint16Array(4096), TAKES = [1.3, 0.9, 1, 1.7, 1.1, 1, 2.6, 0.9, 1.4], RIDERS = [1.1, 1.1, 1.3, 1.4], WAYS = { blow: [0, 0, 1, 2, 2, 3, 4, 6], arrow: [0, 1, 1, 2, 3, 3, 4, 6], blast: [5, 5, 5, 1, 2, 4], none: [8] };
+function wayToFall(u, i, speed) {
+  const q = u.seat[i * 6 + 5], cause = u.cause[i]; if (u.how.horse) { const w = Math.min(7, q * 8 | 0); return Figures.mounted(u.d.look[u.look[i]][0]) ? [0, 1, 0, 1, 2, 2, 3, 3][w] : w & 1; }
+  if (speed > 0.75 && cause !== 'none') return q < 0.7 ? 7 : 4; const list = /shell|bomb|stone/.test(cause) ? WAYS.blast : WAYS[/bullet|shot|sling|javelin/.test(cause) ? 'arrow' : cause] || (cause === 'burn' ? WAYS.arrow : WAYS.blow); return list[Math.min(list.length - 1, q * list.length | 0)];
+}
 function poseUnits(s, dt) {
   const t = clockAt(s), pace = (clockAt(s + 0.05) - clockAt(s - 0.05)) / (Math.min(total, s + 0.05) - Math.max(0, s - 0.05) || 1); // battle minutes per second
   const ease = dt ? 1 - Math.exp(-dt * 7) : 1; drift = dt ? 1 - Math.exp(-dt * 1.5) : 1;
@@ -486,16 +510,19 @@ function poseUnits(s, dt) {
     u.shore = shoreOf(u, t, pace);
     const horse = u.how.horse, { pos, yaw, move, seat } = u; let sx = 0, sz = 0, live = 0, fell = 0;
     let front = 0, edges = 0, rear = 0, all = 0; for (const [a, b, who] of u.fights) { const w = clamp(Math.min(t - a, b - t) / 2 + 0.5, 0, 1); if (who === 'front') front = Math.max(front, w); if (who === 'edges') edges = Math.max(edges, w); if (who === 'rear') rear = Math.max(rear, w); if (who === 'all') all = Math.max(all, w); }
+    gaps.fill(0, 0, u.files); const closes = !u.how.machine && !u.up && u.ranks > 1 && !u.d.duel;
     for (let i = 0; i < u.n; i++) {
-      const o = i * 6, p = i * 3, m = i * 4, dead = u.died[i] <= t;
+      const o = i * 6, p = i * 3, m = i * 4; let dead = u.died[i] <= t; if (dead && dt && u.cause[i] === 'blow' && !(u.down[i] > 0) && tradePlaces(u, i)) dead = false;
       if (dead) {
-        fell++; const k = clamp((t - u.died[i]) / (pace * 0.75), 0, 1); if (u.down[i] === 1 && k === 1) continue;
-        if (!(u.down[i] > 0) || !dt) { const at = march.pose(u, u.died[i], fallPose), st = at.s, w = standAt(u, i, at); if (!(u.down[i] > 0) && dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); }
-        u.down[i] = Math.max(k, 0.001); move[m + 1] *= 0.8; move[m + 2] = k > 0.25 && !u.how.machine ? -1 : 0; continue;
+        if (dt > 0 && u.down[i] === 1) { fell++; gaps[i % u.files]++; continue; } // he lies where he fell
+        fell++; gaps[i % u.files]++; const fresh = !(u.down[i] > 0) || !dt, k0 = (t - u.died[i]) / pace; if (fresh) { u.fall[i] = wayToFall(u, i, dt ? move[m + 1] : 0); if (!u.how.machine) { move[m + 1] = dt ? Math.max(0, move[m + 2]) : 0; } } const k = clamp(k0 / (u.how.machine ? 0.75 : (u.how.horse ? RIDERS : TAKES)[u.fall[i]] * (0.85 + 0.3 * seat[o + 4])), 0, 1); if (u.down[i] === 1 && k === 1) continue;
+        if (fresh) { const at = march.pose(u, u.died[i], fallPose), st = at.s, w = standAt(u, i, at); if (dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); u.hill[i * 2] = (groundY(w[0] + 5, w[1]) - groundY(w[0] - 5, w[1])) / 10; u.hill[i * 2 + 1] = (groundY(w[0], w[1] + 5) - groundY(w[0], w[1] - 5)) / 10; }
+        u.down[i] = Math.max(k, 0.001); move[m + 2] = u.how.machine ? 0 : -(1 + u.fall[i] + 0.98 * k); if (u.how.machine) move[m + 1] *= 0.8; continue;
       }
       u.down[i] = 0; live++;
-      const c = u.companies.one[u.companyOf[i]], st = c.pose.s, back0 = march.front(c.pose, seat[o + 1]), at0 = standAt(u, i, c.pose, c), face = B.frame.bearing + (u.up ? c.face : st[3]) + seat[o + 2] * (4 + st[9] * 22), helm = steers(u), [x, z] = helm ? steer(u, i, at0[0], at0[1], face, c, dt) : at0;
-      const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (back0 < 0.12), edges * (a > 0.86), rear * (back0 > 0.86), all) - (seat[o + 4] > 0.88 && u.n > 1 ? 0.7 : 0), 0, 1);
+      const c = u.companies.one[u.companyOf[i]], st = c.pose.s; if (closes) { const want = c.pose.odd ? 0 : Math.min(gaps[i % u.files], (i / u.files) | 0) * clamp(1.6 - st[9] * 2, 0, 1); u.step[i] = dt ? u.step[i] + clamp(want - u.step[i], -dt * 1.2, dt * 1.2) : want; } // whoever stands behind a fallen man steps up
+      const back0 = march.front(c.pose, Math.max(0, seat[o + 1] - u.step[i] / Math.max(1, u.ranks - 1))), at0 = standAt(u, i, c.pose, c), face = B.frame.bearing + (u.up ? c.face : st[3]) + seat[o + 2] * (4 + st[9] * 22), helm = steers(u); let [x, z] = helm ? steer(u, i, at0[0], at0[1], face, c, dt) : at0; if (u.melee) { const a = i * 2, gx = u.goal[a] - u.lean[a], gz = u.goal[a + 1] - u.lean[a + 1], l = Math.hypot(gx, gz), q = l > 0.4 ? Math.min(1, 34 * dt / l, dt * 3) : 0; u.lean[a] += gx * q; u.lean[a + 1] += gz * q; x += u.lean[a]; z += u.lean[a + 1]; }
+      const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (back0 < 0.12), edges * (a > 0.86), rear * (back0 > 0.86), all, u.throws[u.look[i]] ? Math.max(front, edges, rear) : 0) - (seat[o + 4] > 0.88 && u.n > 1 ? 0.7 : 0), 0, 1);
       // speed over the ground drives the stride, so feet push off instead of sliding
       let dx = 0, dz = 0; if (dt) { dx = (x - pos[p]) / dt; dz = (z - pos[p + 2]) / dt; }
       const v = Math.hypot(dx, dz), unit = horse ? 95 : 48, want = v < 1.5 ? 0 : clamp(Math.sqrt(v / unit) * 1.08, 0.22, 1.45);
@@ -541,11 +568,12 @@ function fillMeshes() {                 // write the figures into the detailed o
       if (!come) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible
       const M = mesh.instanceMatrix.array, o = k * 16, h = u.size[i] * big * show, a = -u.yaw[i] * RAD, sn = Math.sin(a), cs = Math.cos(a), d = u.down[i];
-      const wreck = d && u.how.machine, fall = wreck ? { wreck: 0.12, sink: 0.45, crash: 0.5 }[wreck] * d : d ? (d < 1 ? d * d * (2.2 - 1.2 * d) : 1) * 1.5 * (u.seat[i * 6 + 5] * 7 % 1 < 0.6 ? 1 : -1) : 0, cf = Math.cos(fall), sf = Math.sin(fall);
+      const wreck = d && u.how.machine, fall = wreck ? { wreck: 0.12, sink: 0.45, crash: 0.5 }[wreck] * d : 0, cf = Math.cos(fall), sf = Math.sin(fall);
       M[o] = cs * h; M[o + 1] = 0; M[o + 2] = -sn * h; M[o + 4] = sf * sn * h; M[o + 5] = cf * h; M[o + 6] = sf * cs * h; M[o + 8] = cf * sn * h; M[o + 9] = -sf * h; M[o + 10] = cf * cs * h;
-      M[o + 3] = M[o + 7] = M[o + 11] = 0; M[o + 12] = x; M[o + 13] = y - (u.wades && !sails && T.at(x, z) <= T.water ? h * 0.3 : 0) + (B.land.swell && u.d.kind === 'ship' ? Math.sin((x * 0.86 + z * 0.5) / 34 + Figures.clock.value * 0.5) * h * 0.22 * B.land.swell : 0) + u.up * (1 - d * d) * (0.8 + 0.4 * u.seat[i * 6 + 4]) + (wreck ? (wreck === 'sink' ? -h * 1.6 * d * d : 0) : d ? Math.abs(sf) * h * (u.how.horse ? 0.17 : 0.1) : 0); M[o + 14] = z; M[o + 15] = 1;
+      if (d && !wreck) { const e = Math.min(1, d * 1.5), gx = clamp(u.hill[i * 2], -1, 1) * e, gz = clamp(u.hill[i * 2 + 1], -1, 1) * e; M[o + 1] = (cs * gx - sn * gz) * h; M[o + 9] = (sn * gx + cs * gz) * h; M[o + 4] = -gx * h; M[o + 6] = -gz * h; } // the fallen lie along the slope
+      M[o + 3] = M[o + 7] = M[o + 11] = 0; M[o + 12] = x; M[o + 13] = y - (u.wades && !sails && T.at(x, z) <= T.water ? h * 0.3 : 0) + (B.land.swell && u.d.kind === 'ship' ? Math.sin((x * 0.86 + z * 0.5) / 34 + Figures.clock.value * 0.5) * h * 0.22 * B.land.swell : 0) + u.up * (1 - d * d) * (0.8 + 0.4 * u.seat[i * 6 + 4]) + (wreck === 'sink' ? -h * 1.6 * d * d : 0); M[o + 14] = z; M[o + 15] = 1;
       if (u.helm && !d && l !== u.hauled) { const s = Math.hypot(u.helm[i * 3], u.helm[i * 3 + 1]); if (s > 9) trail.push([x, z, u.yaw[i], h * (0.9 + s / 110), h * clamp(2 + s / 14, 2, 9)]); }
-      const c = mesh.instanceColor.array, tone = (0.84 + 0.32 * u.seat[i * 6 + 4]) * (wreck ? 1 - 0.6 * d : d ? 0.78 : 1); c[k * 3] = tone; c[k * 3 + 1] = tone * 0.99; c[k * 3 + 2] = tone * 0.97;
+      const c = mesh.instanceColor.array, tone = (0.84 + 0.32 * u.seat[i * 6 + 4]) * (wreck ? 1 - 0.6 * d : d ? 1 - 0.2 * d : 1); c[k * 3] = tone; c[k * 3 + 1] = tone * 0.99; c[k * 3 + 2] = tone * 0.97;
       const w = mesh.geometry.attributes.move.array; for (let q = 0; q < 4; q++) w[k * 4 + q] = u.move[i * 4 + q];
     }
     if (u.d.flag) fly(u, H);
@@ -772,7 +800,7 @@ const starts = [];
 function clockAt(s) { s = clamp(s, 0, total); let i = phaseAt(s); const p = B.phases[i]; return lerp(mins(p.start), mins(p.end), clamp((s - starts[i]) / p.play, 0, 1)); }
 function phaseAt(s) { let i = B.phases.length - 1; while (i > 0 && s < starts[i]) i--; return i; }
 function setTime(s, dt = 0) {
-  sec = clamp(s, 0, total); const i = phaseAt(sec), t = clockAt(sec), p = B.phases[i];
+  sec = clamp(s, 0, total); if (!dt) strikes?.clear(sec); const i = phaseAt(sec), t = clockAt(sec), p = B.phases[i];
   if (i !== phaseNow) {
     phaseNow = i; $('ptitle').textContent = p.title; $('ptext').textContent = p.text;
     $('psure').replaceChildren(...p.sure.map(sureLine), ...airNotes(mins(p.start), mins(p.end)));
@@ -1116,6 +1144,7 @@ function decay(t) {
   flames.count = n; flames.instanceMatrix.needsUpdate = true;
 }
 function blowDust(dt) {
+  if (dt && !flat) strikes.step(sec, dt, Figures.clock.value, camera, $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2)));
   if (!dust.visible || !dt) return;
   dust.material.uniforms.px.value = renderer.domElement.height / (2 * Math.tan(camera.fov * RAD / 2));
   for (let k = 0, made = 0; k < 160 && made < 9; k++) {
@@ -1204,7 +1233,7 @@ async function start() {
   sky.renderOrder = -1; sky.frustumCulled = false; scene.add(sky);
   GROUND.haze.value = new THREE.Color(); weather = window.makeWeather({ B, mins }); falling = window.makeFalling(scene, B.wind || [6, 4]);
   { const y = +(String(B.title).match(/(\d+)(?!.*\d)/) || [])[1] || 1800; PACE = [y < 1650 ? 12 : y < 1860 ? 6 : 1.5, y < 1700 ? 6 : 3.5, 0.3]; B.pace = [y < 1650 ? 2.6 : y < 1860 ? 1.6 : 1, y < 1700 ? 1.6 : 1]; }
-  buildLand(); buildPlaces(); march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); plan = window.makePlan({ B, T, units, mins, stateAt, march }); buildTags(); buildDust(); buildEffects();
+  buildLand(); buildPlaces(); march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); losses = window.makeLosses({ B, T, units, mins, stateAt, march, hash }); window.oddLosses = losses.odd; plan = window.makePlan({ B, T, units, mins, stateAt, march, losses }); buildTags(); buildDust(); buildEffects();
 
   renderer.domElement.addEventListener('webglcontextrestored', () => { dirty = true; }); // phones drop the picture of a page left in the background
   controls = new THREE.OrbitControls(camera, renderer.domElement);
@@ -1218,7 +1247,7 @@ async function start() {
   });
 
   for (const p of B.phases) { starts.push(total === 1 && !starts.length ? 0 : starts[starts.length - 1] + B.phases[starts.length - 1].play); }
-  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total;
+  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, state: { puff } });
   sound = window.makeSound?.(B, { starts, total, bar: $('menu'), speed: () => speed }) || null;
   $('marks').replaceChildren(...B.phases.map((p, i) => { const b = el('button', '', p.title); b.style.flex = `${p.play} 1 0`; b.title = p.title; b.setAttribute('aria-label', p.title); b.onclick = () => { setTime(starts[i]); setPlaying(playing); }; return b; }));
   $('doubts').replaceChildren(...B.doubts.map(sureLine), ...airNotes(-1e9, 1e9));

@@ -296,7 +296,11 @@
    "look": [
     [
      "mughal-rider",
-     1.0
+     0.5
+    ],
+    [
+     "mughal-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -464,7 +468,11 @@
    "look": [
     [
      "mughal-rider",
-     1.0
+     0.5
+    ],
+    [
+     "mughal-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -685,7 +693,11 @@
    "look": [
     [
      "mughal-rider",
-     1.0
+     0.5
+    ],
+    [
+     "mughal-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -906,7 +918,11 @@
    "look": [
     [
      "mughal-rider",
-     1.0
+     0.5
+    ],
+    [
+     "mughal-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -1974,7 +1990,11 @@
    "look": [
     [
      "afghan-rider",
-     1.0
+     0.9
+    ],
+    [
+     "afghan-bow",
+     0.1
     ]
    ],
    "fight": [
@@ -2209,7 +2229,11 @@
    "look": [
     [
      "afghan-rider",
-     1.0
+     0.9
+    ],
+    [
+     "afghan-bow",
+     0.1
     ]
    ],
    "fight": [
@@ -2444,7 +2468,11 @@
    "look": [
     [
      "afghan-rider",
-     1.0
+     0.9
+    ],
+    [
+     "afghan-bow",
+     0.1
     ]
    ],
    "fight": [

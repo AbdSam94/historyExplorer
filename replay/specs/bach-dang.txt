@@ -12,6 +12,7 @@ city Co Loa 21.113 105.871 Ngô Quyền's later capital
 city Guangzhou 23.129 113.264 Capital of Southern Han
 place water -156 723 Iron-tipped stakes :: Tree trunks driven into the river bed, hidden at high tide.
 place water 572 2780 To the sea :: The fleet came in this way.
+shoots v_1,v_2,v_3,h_1,h_2,h_3,h_4 arrow
 phase 90 06:00 A trap under water :: Southern Han sends a fleet to take northern Vietnam, led by Prince Liu Hongcao. Ngô Quyền has sharp trunks tipped with iron driven into the river bed. At high tide nobody can see them. :: attested=The iron-tipped stakes and the prince's fleet. ; approximate=The number of ships, worked out from 20,000 men at 50 in each ship.
 phase 90 The bait :: On the rising tide small Vietnamese boats row up to the big ships, start a fight and flee upstream. The prince chases them, straight over the hidden stakes. :: attested=The small boats that lured the fleet upstream at high tide.
 phase 90 The water falls :: The tide turns. Now Ngô Quyền's whole fleet comes out and attacks. The heavy ships try to get back to the sea. :: attested=The counterattack as the tide fell. ; guess=Where the Vietnamese boats waited.

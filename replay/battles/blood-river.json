@@ -939,7 +939,11 @@
    "look": [
     [
      "zulu",
-     1.0
+     0.5
+    ],
+    [
+     "zulu-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1192,7 +1196,11 @@
    "look": [
     [
      "zulu",
-     1.0
+     0.5
+    ],
+    [
+     "zulu-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1445,7 +1453,11 @@
    "look": [
     [
      "zulu",
-     1.0
+     0.5
+    ],
+    [
+     "zulu-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1698,7 +1710,11 @@
    "look": [
     [
      "zulu",
-     1.0
+     0.5
+    ],
+    [
+     "zulu-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1939,7 +1955,11 @@
    "look": [
     [
      "zulu-veteran",
-     1.0
+     0.5
+    ],
+    [
+     "zulu-veteran-javelin",
+     0.5
     ]
    ],
    "fight": [

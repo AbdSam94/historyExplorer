@@ -28,15 +28,15 @@ phase 90 Ten thousand more :: Belisarius writes a letter and offers talks, witho
 phase 60 Hidden behind a hill :: The Persian right crosses the ditch and pushes the Roman left back. Then Sunicas and his Huns hit it from one side. Pharas and his Heruli come out from behind a hill and hit it from the other side. The Persians run. :: attested=The attack and the two blows from the side.
 phase 75 The Immortals :: Now Perozes sends his best riders, the Immortals, against the other wing. The Romans fall back to the town. Belisarius throws in the Huns and his own guard and cuts the attackers in two. Baresmanas is killed, and 5,000 Persians die with him. :: attested=The attack of the Immortals, the split and the death of Baresmanas.
 phase 60 A short chase :: The Romans who had fallen back turn and beat their pursuers. Belisarius allows a chase of only a few miles and lets most of the Persians escape. A year later the Persians beat him at Callinicum, but Dara stays Roman. :: attested=The short pursuit and the defeat at Callinicum.
-unit r_i a foot 10000 late-roman 0,-150,0,1250,110 Roman foot soldiers :: They stood behind the middle ditch, within reach of the archers on the walls.
+unit r_i a foot 10000 late-roman:0.67,byzantine-foot-bow:0.33 0,-150,0,1250,110 Roman foot soldiers :: They stood behind the middle ditch, within reach of the archers on the walls.
 . | . | !. *0.985 | . | . | 0,900
-unit r_l a horse 5500 byzantine-rider -1600,500,0,1300,130 Left wing :: Roman cavalry.
+unit r_l a horse 5500 byzantine-rider:0.5,byzantine-bow:0.5 -1600,500,0,1300,130 Left wing :: Roman cavalry.
 . | . | !. *0.98 | !-1600,-250 *0.88 | . | -1500,1600,0
 unit r_h a horse 300 hun -800,600,0,180,60 Huns of Sunicas and Aigan :: Placed where the ditch turns, so that they could strike from the side.
 . | . | . | !-1000,650,-75 *0.95 @0.4-0.8 | !900,250,75 *0.9 @0.1-0.6 | 1200,2600,10
 unit r_p a horse 300 german-rider -3500,-150,60,170,70 Heruli of Pharas :: A Germanic people in Roman service.
 . | . | . | !-2350,650,70 *0.95 @0.4-0.8 | . | -2300,1800,10
-unit r_r a horse 5500 byzantine-rider 1600,500,0,1300,130 Right wing :: Roman cavalry.
+unit r_r a horse 5500 byzantine-rider:0.5,byzantine-bow:0.5 1600,500,0,1300,130 Right wing :: Roman cavalry.
 . | . | !. *0.98 | . | !1750,-450,0 *0.82 @0-0.5 | !2000,2100,0 *0.8
 unit r_s a horse 300 hun 800,600,0,180,60 Huns of Simmas and Ascan :: On the inner side of the right wing.
 . | . | . | . | !1150,350,75 *0.9 @0.3-0.7 | 1000,2500,0

@@ -865,7 +865,11 @@
    "look": [
     [
      "zhou-spear",
-     1.0
+     0.8
+    ],
+    [
+     "zhou-bow",
+     0.2
     ]
    ],
    "fight": [
@@ -1064,7 +1068,11 @@
    "look": [
     [
      "zhou-spear",
-     1.0
+     0.8
+    ],
+    [
+     "zhou-bow",
+     0.2
     ]
    ],
    "fight": [
@@ -1845,7 +1853,11 @@
    "look": [
     [
      "shang-spear",
-     1.0
+     0.8
+    ],
+    [
+     "shang-bow",
+     0.2
     ]
    ],
    "fight": [

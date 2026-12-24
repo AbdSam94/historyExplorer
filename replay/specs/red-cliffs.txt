@@ -13,6 +13,7 @@ place camp 0 -1250 Zhou Yu's camp :: On the southern bank.
 place camp 0 850 Cao Cao's camp at Wulin :: On the northern bank.
 land {"roads":[[[-150,1150],[-800,2300],[-1900,2950],[-3400,3700],[-4400,4200]]],"marsh":[[[-1050,1950],[-1900,2450],[-3400,3150],[-4400,3600],[-4400,4500],[-3300,4250],[-1900,3500],[-900,2800]]]}
 tied k_f 15:30 23:30
+shoots z_f,k_f arrow
 phase 90 14:00 The first clash :: Cao Cao rules northern China and comes down the Yangtze with a huge army. Sun Quan and Liu Bei join forces and sail up to meet him. After a short fight Cao Cao pulls back to the northern bank. :: attested=The first skirmish and the move to Wulin. ; disputed=Cao Cao claimed 800,000 men. Zhou Yu counted on 220,000 to 240,000.
 phase 120 Sick men and chained ships :: Many of Cao Cao's northern soldiers fall ill, and they are not used to boats. He has the ships tied together to stop the rolling. :: attested=The sickness and the ships chained together.
 phase 60 A false surrender :: Huang Gai, an officer of Zhou Yu, writes that he wants to change sides. His boats come over under sail, full of dry reeds and oil. :: attested=Huang Gai's false surrender with boats made ready to burn.

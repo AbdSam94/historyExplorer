@@ -13,6 +13,7 @@ river 25 -2500,500 0,500 2500,500 Asopos river :: The line between the two armie
 place water 1800 -700 Gargaphian spring :: The Greeks drank from it until Persian riders spoiled it. Position approximate.
 place camp 550 3000 Persian fort :: A wooden stockade north of the river. Position approximate.
 place hill 700 -1700 Slopes of Cithaeron :: The Greeks' first, safer position.
+put {"kind":"hurdles","line":[[500,-1095],[1360,-1095]],"r":930,"f":-1095,"height":12,"from":"16:43","until":"17:36","note":"The Persians set up their wicker shields as a fence and shot from behind it (Herodotus)."}
 phase 200 06:00 Masistius falls :: The Greeks stay on the rough lower slopes. Persian horsemen ride up in waves and throw javelins until their leader, Masistius, is thrown from his horse and killed by Athenians. :: attested=The cavalry raids and the death of Masistius (Herodotus). ; disputed=Army sizes. About 80,000 Greeks and up to 100,000 on the Persian side are used here.
 phase 200 Eight days across the river :: The Greeks move down towards the Asopos for water. Neither side wants to cross. Then Persian horsemen cut the supply road and spoil the spring the army drinks from. :: attested=The long wait and the loss of the spring. ; disputed=Whether it lasted eight, eleven or twelve days.
 phase 180 The night retreat goes wrong :: Pausanias orders a move back by night. The centre goes too far and stops by the town. A stubborn Spartan officer, Amompharetus, will not retreat at all. Dawn finds the Greeks in three separate groups. :: attested=The muddled retreat and the stubborn officer (Herodotus).
@@ -31,13 +32,15 @@ unit g_mg a foot 4000 hoplite -430,-1700,0,300,50 Megarians and Phliasians :: Th
 . | -400,-350 | -250,-1550 | . | !~-80,-750,0 @0.05-0.4 *0.85 > !~-150,-1350,180 @0.6-0.95 *0.85 | .
 unit g_at a foot 8000 hoplite -1000,-1700,0,500,50 Athenians :: Under Aristides, on the left.
 . | !-900,-350 *0.9921 | -450,-950 | !. *0.9882 | !-600,-450 *0.9764 | -200,1950 *0.9686
-unit g_lt a light 11000 light-greek -300,-1850,0,1500,50 Light troops :: Attendants of the other Greeks, and Athenian archers.
+unit g_ar a light 800 archer -1000,-1650,0,260,20 Athenian archers :: A small unit beside the Athenians. The number is an estimate.
+!-1000,-1620,0 @0.02-0.2 > -1000,-1790,0 @0.45-0.75 | -900,-440,0 *0.9921 | -450,-1040,0 | . *0.9882 | -600,-540,0 *0.9764 | -200,1860,0 *0.9686
+unit g_lt a light 10200 light-greek -300,-1850,0,1500,50 Light troops :: Attendants of the other Greeks, and Athenian archers.
 . | -200,-520 | -700,-1700 | . | -450,-900 | -100,1300
-unit p_per b foot 35000 persian-foot 1300,1900,180,900,200 Persians :: The best infantry, under Mardonius himself.
+unit p_per b foot 35000 persian-archer:.5,persian-foot:.5 1300,1900,180,900,200 Persians :: The best infantry, under Mardonius himself.
 . | 1250,850 | . | !930,-1060,180,900,220 *0.9566 | !~900,900 *0.5874 | !~400,2700,0,500,300 *0.1314
-unit p_med b foot 25000 median-foot 200,1900,180,1100,200 Medes, Bactrians, Indians and Sacae :: The middle of the line. They came up late and out of order.
+unit p_med b foot 25000 median-foot:0.67,persian-archer:0.33 200,1900,180,1100,200 Medes, Bactrians, Indians and Sacae :: The middle of the line. They came up late and out of order.
 . | 200,850 | . | 350,-100 *0.9891 | ~300,1500 *0.8371 | !~250,2750,0,600,300 *0.2942
-unit p_art b foot 20000 persian-foot -100,3300,180,900,200 Corps of Artabazus :: He had argued against fighting and led his men away.
+unit p_art b foot 20000 persian-foot:0.67,persian-archer:0.33 -100,3300,180,900,200 Corps of Artabazus :: He had argued against fighting and led his men away.
 . | . | . | -300,2300 | ~-1300,3300 | ~-2300,4600
 unit p_gr b foot 12000 hoplite -1100,1900,180,700,80 Thebans and other Greek allies :: Greeks on the king's side, facing Athens.
 . | -1050,850 | . | !-500,-820 *0.9783 | !-650,-100 *0.924 | ~-1100,2900 *0.8914

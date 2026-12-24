@@ -35,6 +35,7 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  craft UNIT BOAT                         (the boat that carries the unit while it is on the sea)
  tied UNIT FROM [UNTIL]                  (ropes and planks between the ships of the unit, clock times)
  flag UNIT #COLOUR ...                  (flags carried by some of its men)
+ shoots ID,ID,... arrow|javelin|sling     (ships and elephants whose men shoot while the unit fights)
  faceless ID,ID,...                     (units of religious figures: drawn without faces)
  extra ID,ID,...                        (units that are left out of the side's total: fled before the fight, came at the end, drawn twice)
  strength a|b TEXT                      (short words beside the side's total)
@@ -98,6 +99,7 @@ def parse(id):
         elif k=='craft':a=v.split();S.setdefault('craft',{})[a[0]]=a[1]
         elif k=='flag':a=v.split();S.setdefault('flag',{})[a[0]]=a[1:] if len(a)>2 else a[1]
         elif k=='extra':S['extra']=set(v.split(','))
+        elif k=='shoots':a=v.split();S.setdefault('shoots',{}).update({x:a[1] for x in a[0].split(',')})
         elif k=='faceless':S['faceless']=set(v.split(','))
         elif k=='strength':a=v.split(None,1);S.setdefault('strength',{})[a[0]]=a[1]
         elif k=='trees':S['trees']={a:float(x) for a,x in(y.split('=') for y in v.split())}
@@ -188,6 +190,7 @@ def build(id,ground=True):
         e=dict(id=u['id'],side=u['side'],kind=u['kind'],label=u['label'],men=u['men'],led=S.get('led',{}).get(u['id'],F[u['side']]['led']),about=u['about'],sure='approximate',source='Unit sizes split a modern total; positions are a reconstruction.',look=u['look'],fight=fight,track=[[hm(q[0])]+q[1:] for q in out])
         if u['kind']=='plane':e['altitude']=130
         if u.get('hauled'):e['hauled']=True
+        if u['id'] in S.get('shoots',{}):e['shoots']=S['shoots'][u['id']]
         if u['id'] in S.get('faceless',()):e['faceless']=True
         if u.get('bombs'):e['sortie']={'radius':u['bombs'],'bombs':True}
         if u.get('shore') or u['kind']=='ship' and not u.get('hauled'):shore.append((e,u.get('shore') or 'sea'))

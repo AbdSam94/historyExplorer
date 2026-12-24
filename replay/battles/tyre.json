@@ -314,7 +314,11 @@
    "look": [
     [
      "hypaspist",
-     1.0
+     0.83
+    ],
+    [
+     "archer",
+     0.17
     ]
    ],
    "fight": [
@@ -1912,7 +1916,11 @@
    "look": [
     [
      "phoenician",
-     1.0
+     0.83
+    ],
+    [
+     "archer",
+     0.17
     ]
    ],
    "fight": [

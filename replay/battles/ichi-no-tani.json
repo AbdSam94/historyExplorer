@@ -306,7 +306,11 @@
    "look": [
     [
      "samurai-rider",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -527,7 +531,11 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -772,7 +780,11 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -1187,7 +1199,11 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -1379,7 +1395,11 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -1573,7 +1593,11 @@
    "look": [
     [
      "samurai",
-     1.0
+     0.5
+    ],
+    [
+     "samurai-bow",
+     0.5
     ]
    ],
    "fight": [

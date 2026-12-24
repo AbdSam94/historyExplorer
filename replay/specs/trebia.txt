@@ -20,9 +20,11 @@ phase 50 The centre breaks through :: The Roman middle cuts its way through the 
 phase 60 Ten thousand get away :: About 10,000 Romans march off in good order to Placentia. The rest are killed or scattered in the snow. The Gauls of the north now join Hannibal. :: attested=The 10,000 who reached Placentia. ; disputed=How many of the others got away.
 unit c_ga a foot 8000 gaul,gaulPlaid 0,-1700,0,700,60 Gauls :: New allies from the Po valley, in the middle.
 . | 0,-420 | 0,-380 | !0,-430 *0.9022 | !~0,-600,0,900,80 *0.6285 | 0,-300 *0.6089
-unit c_al a foot 10500 spaniard,libyan -700,-1750,0,620,50 Africans and Spaniards, left :: Hannibal's old soldiers.
+unit c_sl a light 7000 slinger:.5,spaniard-javelin:.25,libyan-javelin:.25 0,-1650,0,1400,60 Slingers and javelin men :: Slingers from the Balearic Islands and light troops with javelins opened the fight. There were several thousand of them. This number is an estimate.
+. | !0,-1590,0 @0.02-0.2 > 0,-520,0 @0.45-0.75 *0.97 | 0,-480,0 | 0,-530,0 *0.96 | ~0,-720,0 | 0,-420,0
+unit c_al a foot 7000 spaniard,libyan -700,-1750,0,620,50 Africans and Spaniards, left :: Hannibal's old soldiers.
 . | -700,-420 | -700,-370 | !-680,-250,8 *0.9853 | !-600,150,15 *0.9707 | -450,900
-unit c_ar a foot 10500 libyan,spaniard 700,-1750,0,620,50 Africans and Spaniards, right :: Hannibal's old soldiers.
+unit c_ar a foot 7000 libyan,spaniard 700,-1750,0,620,50 Africans and Spaniards, right :: Hannibal's old soldiers.
 . | 700,-420 | 700,-370 | !680,-250,-8 *0.9853 | !600,150,-15 *0.9707 | 450,900
 unit c_el a elephant 15 elephant -1130,-1750,0,200,20 Elephants, left :: Half of about 30, between the foot soldiers and the riders. Most died of cold afterwards.
 . | -1130,-400,0 | . | !-1090,-260 *0.9511 | !-1010,-100 *0.8044 | -900,500

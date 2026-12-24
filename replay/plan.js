@@ -2,7 +2,7 @@
 // Everything is drawn in the battle frame: r to the right, f up the page.
 {
 const RAD = Math.PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
-window.makePlan = ({ B, T, units, mins, stateAt, march }) => {
+window.makePlan = ({ B, T, units, mins, stateAt, march, losses }) => {
   const turn = B.frame.bearing * RAD, sn = Math.sin(turn), cs = Math.cos(turn), L = B.land;
   const frame = (x, z) => [x * cs + z * sn, x * sn - z * cs]; // world to battle frame
   const ground = window.makeRelief({ B, T, sn, cs });
@@ -47,11 +47,11 @@ window.makePlan = ({ B, T, units, mins, stateAt, march }) => {
   // every: seconds between two shots of one shooter; fly: part of that time in the air; reach: metres; apart: pixels of front for one shooter; arc: how high it is drawn
   const SHOTS = { arrow: { every: 1.7, fly: 0.62, reach: 420, apart: 9, arc: 0.16 }, javelin: { every: 2, fly: 0.35, reach: 130, apart: 12, arc: 0.12 }, sling: { every: 1.6, fly: 0.45, reach: 260, apart: 11, arc: 0.1 }, stone: { every: 4, fly: 0.45, reach: 700, apart: 22, arc: 0.2 },
     shot: { every: 2.4, fly: 0.12, reach: 260, apart: 10, arc: 0 }, bullet: { every: 1.5, fly: 0.12, reach: 700, apart: 11, arc: 0 }, shell: { every: 3, fly: 0.24, reach: 1800, apart: 12, arc: 0.05 }, bomb: { every: 2.2, fly: 0, reach: 900, apart: 20, arc: 0 } };
-  const arms = new Map(units.map(u => { const m = {}, all = u.d.look.reduce((a, l) => a + l[1], 0); for (const [name, part] of u.d.look) { const a = Figures.shoots(name); if (a) m[a] = (m[a] || 0) + part / all; } if (u.d.sortie?.bombs && !m.bomb) m.bomb = 1; return [u, Object.entries(m)]; }));
+  const arms = losses.arms; // strike.js
   function shooting(g, here, k, t, now, night, Pt, sec) {
     const z0 = () => clamp(Math.sqrt(k / 0.14), 0.75, 1.7);
     const z = clamp(Math.sqrt(k / 0.14), 0.75, 1.7), px = Math.max(2 / k, 1), blow = [wind[0] / gust, -wind[1] / gust], puff = (sprite, x, y, r, a) => { g.globalAlpha = a; g.drawImage(sprite, x - r, y - r, 2 * r, 2 * r); g.globalAlpha = 1; };
-    const P0 = Pt, hit = [0, 0, 0], flying = [], stones = [], tracers = [], flashes = [];
+    const P0 = Pt, hit = [0, 0, 0], shades = [], landed = [], flying = [], stones = [], tracers = [], flashes = [];
     for (const p of B.places) if (p.fires?.length) { const [cx, cz] = p.stand, grow = Math.max(1, 30 / (k * (p.size || (p.kind === 'city' ? 840 : 230)))), every = Math.ceil(p.fires.length / 12); p.fires.forEach(([x, , z], i) => { if (i % every) return; const [a, b] = Pt(frame(cx + (x - cx) * grow, cz + (z - cz) * grow)), q = (now / 2.6 + chance(i * 3.1)) % 1; puff(SOOT, a + blow[0] * q * 26 * z0(), b + blow[1] * q * 26 * z0() - q * 8, (6 + 13 * Math.sqrt(q)) * z0(), 0.75 * (1 - q)); flashes.push([a + chance(i) * 3, b, (2.2 + Math.sin(now * 9 + i)) * z0()]); }); } // burning houses
     for (const e of B.effects || []) { if (t < e.t0 || t >= e.t1) continue; // events of the battle file, in the same places as in 3D
       const w = e.width || 300, d = e.depth || w / 3, turn = (e.face || 0) * RAD, ahead = [Math.sin(turn), Math.cos(turn)], many = clamp(Math.round(w * k / 16), 4, 14), spread = (i, j) => [e.r + (chance(i * 3.7 + 1) - 0.5) * w, e.f + (chance(i * 5.3 + j) - 0.5) * d];
@@ -84,14 +84,19 @@ window.makePlan = ({ B, T, units, mins, stateAt, march }) => {
           } else if (w < 1 && S.fly) {
             if (far < 12) continue; // hand to hand: nothing flies
             const high = v => [a[0] + dx * v, a[1] + dy * v - Math.sin(v * Math.PI) * far * S.arc], c = high(w);
-            if (kind === 'stone' || kind === 'sling') stones.push([...c, (kind === 'stone' ? 2.6 : 1.3) * z]); else { const e = high(w + 0.02), m = Math.hypot(e[0] - c[0], e[1] - c[1]) || 1, l = (kind === 'arrow' ? 7 : 8) * z; flying.push([c[0], c[1], c[0] - (e[0] - c[0]) / m * l, c[1] - (e[1] - c[1]) / m * l]); }
+            if (kind === 'stone' || kind === 'sling') stones.push([...c, (kind === 'stone' ? 2.6 : 1.3) * z]); else { const e = high(w + 0.02), m = Math.hypot(e[0] - c[0], e[1] - c[1]) || 1, l = (kind === 'arrow' ? 10 : 12) * z; flying.push([c[0], c[1], c[0] - (e[0] - c[0]) / m * l, c[1] - (e[1] - c[1]) / m * l, kind]); shades.push([a[0] + dx * w, a[1] + dy * w, a[0] + dx * w - dx / far * l * 0.8, a[1] + dy * w - dy / far * l * 0.8]); }
           }
+          if ((kind === 'arrow' || kind === 'javelin') && w >= 1 && far >= 12) landed.push([b[0], b[1], b[0] - dx / far * 4 * z, b[1] - dy / far * 4 * z - 3.5 * z, 1 - (p - S.fly) / (1 - S.fly)]); // stuck in the ground for a while
           if (kind === 'shell' || kind === 'stone' || kind === 'bomb') { const e = (p - S.fly) / 0.4; if (e > 0 && e < 1 && far > 10) { puff(DIRT, b[0], b[1], (5 + 9 * Math.sqrt(e)) * z, 0.85 * (1 - e)); if (kind !== 'stone' && e < 0.2) flashes.push([b[0], b[1], 3.4 * z]); } }
         }
       }
     }
     const strokes = (list, color, width) => { g.beginPath(); for (const [a, b, c, d] of list) { g.moveTo(a, b); g.lineTo(c, d); } g.strokeStyle = color; g.lineWidth = width; g.stroke(); }, dots = (list, color, more) => { g.beginPath(); for (const [x, y, r] of list) { g.moveTo(x + r + more, y); g.arc(x, y, r + more, 0, 7); } g.fillStyle = color; g.fill(); };
-    strokes(flying, '#ffffffb8', 3); strokes(flying, '#241b14', 1.3); strokes(tracers, '#fff3c4', 2); strokes(tracers, '#a8641c', 0.8); dots(stones, '#ffffffc0', 1); dots(stones, '#241b14', 0); dots(flashes, '#ff9a2ecc', 1.2); dots(flashes, '#fff2b0', -0.4);
+    strokes(shades, '#00000030', 1.4); for (const q of landed) { g.globalAlpha = 0.75 * q[4]; strokes([q], '#3a2a1c', 1.2); g.globalAlpha = 1; }
+    if (flying.length) { // arrows and javelins: a light edge, the shaft, the iron point and the feathers
+      strokes(flying, '#ffffffd0', 3.2); strokes(flying, '#4a3220', 1.5); const heads = [], vanes = []; for (const [a, b, c, d, kind] of flying) { const m = Math.hypot(a - c, b - d) || 1, x = (a - c) / m, y = (b - d) / m, e = 3.4 * z, f = 1.7 * z; heads.push([a + x * e, b + y * e, a - y * f, b + x * f, a + y * f, b - x * f]); if (kind === 'arrow') for (const q of [0.4, 2]) for (const v of [-1, 1]) vanes.push([c + x * (q + 1.8) * z, d + y * (q + 1.8) * z, c + x * q * z - y * v * 1.9 * z, d + y * q * z + x * v * 1.9 * z]); }
+      g.beginPath(); for (const [a, b, c, d, e, f] of heads) { g.moveTo(a, b); g.lineTo(c, d); g.lineTo(e, f); g.closePath(); } g.strokeStyle = '#ffffffd0'; g.lineWidth = 1.2; g.stroke(); g.fillStyle = '#20262b'; g.fill(); strokes(vanes, '#c23a2c', 1.2);
+    } strokes(tracers, '#fff3c4', 2); strokes(tracers, '#a8641c', 0.8); dots(stones, '#ffffffc0', 1); dots(stones, '#241b14', 0); dots(flashes, '#ff9a2ecc', 1.2); dots(flashes, '#fff2b0', -0.4);
   }
 
   // view: { r, f, k } is the middle of the picture and pixels per metre. small: the overview, without details.
@@ -104,7 +109,7 @@ window.makePlan = ({ B, T, units, mins, stateAt, march }) => {
     const dt = sec - lastSec, on = dt >= 0 && dt < 0.5, ease = 1 - Math.exp(-dt * 3); lastSec = sec; herd.length = 0;
     for (const h of here) { const { u, n, files, ranks, wide, deep, size } = h; if (u.d.duel || u.d.marker) { herd.push({ u, r: h.s[1], f: h.s[2], vr: 0, vf: 0, rad: 25, heavy: true }); continue; }
       const step = wide / files, spots = Array.from({ length: n }, (_, i) => { const row = (i / files) | 0, many = Math.min(files, n - row * files); return [2 * (i % files - (many - 1) / 2) * step / wide, (row + 0.5) / ranks]; });
-      let K = kept.get(u); if (!K || K.one.length !== n) kept.set(u, K = { one: [], at: [], files }); const seen = on && K.sec === K.last && K.at.length; march.parts(u, spots, sec, K.one, { W: wide, D: deep, keep: true });
+      let K = kept.get(u); if (!K || K.one.length !== n) kept.set(u, K = { one: [], at: [], files }); const seen = on && K.sec === K.last && K.at.length; march.parts(u, spots, sec, K.one, { W: wide, D: deep, keep: true }); for (const o of K.one) { o.r += u.drawn[0]; o.f += u.drawn[1]; }
       K.one.forEach((o, i) => { if (!seen) { o.pr = o.pf = o.er = o.ef = 0; o.fresh = true; } else if (K.files !== files) { o.gr = o.er = K.at[i][0] - o.r - o.pr; o.gf = o.ef = K.at[i][1] - o.f - o.pf; o.way = 0; } else if (o.er || o.ef) { o.way = Math.min(1, o.way + dt / 1.6); const e = 1 - o.way * o.way * (3 - 2 * o.way); o.er = o.gr * e; o.ef = o.gf * e; } if (!u.up) herd.push({ u, o, r: o.r + o.er, f: o.f + o.ef, vr: o.vr, vf: o.vf, rad: size * 0.42 * (i < h.s[8] * n ? 1 : 0.1) }); }); K.files = files; h.one = K.one; K.here = sec;
     }
     march.apart(herd); for (const { o, pr, pf } of herd) if (o) { const e = o.fresh ? 1 : ease; o.pr += (pr - o.pr) * e; o.pf += (pf - o.pf) * e; o.fresh = false; }
@@ -187,6 +192,7 @@ if (p.deck) { const [x, z, a, b, turn] = p.deck; g.fillStyle = '#efe6d2'; g.stro
       for (let i = 0; i < n; i++) {
         const o = one[i], r = o.r + o.pr + o.er, f = o.f + o.pf + o.ef, a = (o.lie + o.turn) * RAD, c = Math.cos(a), q = Math.sin(a), at = (x, y) => P([r + x * c + y * q, f - x * q + y * c]), box = v => [at(-bw, bh), at(-bw + 2 * bw * v, bh), at(-bw + 2 * bw * v, -bh), at(-bw, -bh)], full = clamp(up - i, 0, 1), P4 = box(1);
         line(g, P4, true); g.fillStyle = color; g.globalAlpha = 0.16; g.fill(); g.globalAlpha = 1; if (full > 0.04) { line(g, box(full), true); g.fill(); all.push(...P4); }
+        if (full > 0.5 && bw * k > 3 && !u.how.up) { const arm = arms.get(u).reduce((a, q) => q[1] > (a?.[1] || 0.45) ? q : a, null)?.[0], e = Math.min(bw, bh); if (arm === 'arrow') { g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.3; line(g, [[-0.75, -0.15], [-0.5, 0.25], [0, 0.45], [0.5, 0.25], [0.75, -0.15]].map(([x, y]) => at(x * e, y * e))); g.stroke(); line(g, [at(-0.75 * e, -0.15 * e), at(0.75 * e, -0.15 * e)]); g.lineWidth = 0.7; g.stroke(); line(g, [at(0, -0.55 * e), at(0, 0.8 * e)]); g.lineWidth = 1.1; g.stroke(); g.lineWidth = 1; } else if (arm === 'javelin') { g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.2; line(g, [at(0, -0.7 * e), at(0, 0.75 * e)]); g.stroke(); line(g, [at(-0.28 * e, 0.4 * e), at(0, 0.75 * e), at(0.28 * e, 0.4 * e)]); g.stroke(); g.lineWidth = 1; } } // a bow for archers, a javelin for those who throw
         if (u.how.horse && full > 0.5) { line(g, [P4[3], P4[1]]); g.strokeStyle = '#ffffffd9'; g.stroke(); } // the usual sign for cavalry
         if (u.how.up && full > 0.5) { line(g, [at(-bw * 0.6, -bh * 0.3), at(0, bh * 0.75), at(bw * 0.6, -bh * 0.3)]); g.strokeStyle = '#ffffffe6'; g.lineWidth = 1.6; g.stroke(); g.lineWidth = 1; } // aircraft: which way each group flies
         if (march.front(o.pose, o.b) < 1 / ranks && Math.abs(o.a) < 1.6 / files + 0.01 && full > 0.04) { tip[0] += r; tip[1] += f; tips++; }

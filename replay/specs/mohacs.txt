@@ -26,7 +26,7 @@ phase 45 Collapse :: Within about two hours the Hungarian army is destroyed. Mos
 phase 60 The king in the stream :: Louis drowns in his armour while crossing a stream. Hungary is soon split into three, and the Habsburgs and Ottomans will fight over it for 150 years. :: attested=The king's death near the Csele stream.
 unit o_rum a horse 12000 sipahi 0,-700,0,1300,130 Troops of Rumelia :: Ibrahim Pasha's horsemen, who took the first charge.
 0,-450 | !0,-620 *0.97 | -900,-900,20,900,200 | !-800,-500,50 *0.965 | !-650,-150,60 | -300,900,20
-unit o_jan a foot 10000 janissary 0,-1700,0,1000,60 Janissaries :: The sultan's foot soldiers, with muskets.
+unit o_jan a foot 10000 janissary:.5,janissary-bow:.5 0,-1700,0,1000,60 Janissaries :: The sultan's foot soldiers, with muskets.
 0,-1450 | 0,-1250 | . | !. *0.98 | !0,-1000 *0.97 | 0,0
 unit o_gun a gun 160 culverin@#a8493a@turban@#a8754f 0,-1650,0,1100,20 Ottoman guns :: The number at the battle is not known.
 0,-1400 | 0,-1190 | . | !. | !. | .

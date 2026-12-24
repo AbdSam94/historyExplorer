@@ -313,7 +313,11 @@
    "look": [
     [
      "late-roman",
-     1.0
+     0.83
+    ],
+    [
+     "archer",
+     0.17
     ]
    ],
    "fight": [
@@ -783,7 +787,11 @@
    "look": [
     [
      "cataphract",
-     1.0
+     0.5
+    ],
+    [
+     "horse-archer",
+     0.5
     ]
    ],
    "fight": [

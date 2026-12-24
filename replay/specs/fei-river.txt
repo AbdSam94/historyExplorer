@@ -16,9 +16,9 @@ phase 60 Give us room to cross :: Xie Xuan sends a strange request: move back a 
 phase 45 We are beaten! :: The huge army turns round to step back. Zhu Xu shouts from the rear that the battle is lost. Men who cannot see the front believe him and run. :: attested=The withdrawal and Zhu Xu's shout.
 phase 60 Panic :: The southern cavalry crosses and charges. Fu Rong rides among his men to stop them, but his horse falls and he is killed. :: attested=The death of Fu Rong.
 phase 150 The wind and the cranes :: The rout goes on for days. Men take the sound of wind and cranes for pursuers. Fu Jiān's empire breaks up within two years, and the south stays free. :: attested=The break-up of Former Qin after the battle. ; disputed=Losses of seven or eight in every ten men.
-unit j_x a foot 34000 chinese-ancient -550,-900,0,1300,110 Xie Xuan's main force :: Soldiers of the Beifu army, many of them refugees from the north.
+unit j_x a foot 34000 chinese-ancient:0.83,chinese-crossbow:0.17 -550,-900,0,1300,110 Xie Xuan's main force :: Soldiers of the Beifu army, many of them refugees from the north.
 -550,-300 | . | -550,-120 | !-520,350 @0.3-1 *0.9761 | !-450,1150 *0.9402 | -300,2300
-unit j_y a foot 30000 chinese-ancient 850,-900,0,1200,110 Xie Yan and Huan Yi :: The other half of the southern army.
+unit j_y a foot 30000 chinese-ancient:0.83,chinese-crossbow:0.17 850,-900,0,1200,110 Xie Yan and Huan Yi :: The other half of the southern army.
 850,-300 | . | 850,-120 | !830,350 @0.3-1 *0.9761 | !700,1150 *0.9402 | 500,2200
 unit j_c a horse 8000 han-rider 100,-1100,0,900,100 Southern cavalry :: The first across the river.
 100,-450 | . | 100,-220 | !100,500 *0.9641 | !150,1500 *0.9282 | !200,3000

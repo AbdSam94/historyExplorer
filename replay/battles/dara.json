@@ -321,7 +321,11 @@
    "look": [
     [
      "late-roman",
-     1.0
+     0.67
+    ],
+    [
+     "byzantine-foot-bow",
+     0.33
     ]
    ],
    "fight": [
@@ -455,7 +459,11 @@
    "look": [
     [
      "byzantine-rider",
-     1.0
+     0.5
+    ],
+    [
+     "byzantine-bow",
+     0.5
     ]
    ],
    "fight": [
@@ -975,7 +983,11 @@
    "look": [
     [
      "byzantine-rider",
-     1.0
+     0.5
+    ],
+    [
+     "byzantine-bow",
+     0.5
     ]
    ],
    "fight": [

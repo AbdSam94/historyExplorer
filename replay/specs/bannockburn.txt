@@ -32,7 +32,7 @@ unit s_r a foot 1500 scots-spear:.8,levy:.2 -1015,-1271,0,260,90 Thomas Randolph
 . | !-1137,-682,40,150,150 @0-0.4 *0.9856 | -459,-360,0,260,90 | !-389,37 *0.9711 | !-362,190 *0.9495 | !-231,608 *0.9278
 unit s_d a foot 1300 scots-spear:.8,levy:.2 -542,-1796,0,240,90 James Douglas and Walter the Steward :: Some historians doubt that they had a division of their own.
 . | . | -864,-415 | !-843,23 *0.9783 | !-756,196 *0.9567 | !-615,676 *0.935
-unit s_k a foot 1699 levy,scots-spear -302,-1712,0,300,100 King Robert's division :: With Angus Og's men from the western islands.
+unit s_k a foot 1699 levy:.38,scots-spear:.37,longbow:.25 -302,-1712,0,300,100 King Robert's division :: With Angus Og's men from the western islands.
 168,-1291 | -270,-1529 | -479,-798 | -426,-492 | !-257,-175 *0.9783 | !-89,457 *0.9567
 unit s_h a horse 500 light-spear-rider -1451,-1825,0,200,60 Robert Keith's horsemen :: On light horses.
 . | . | -1443,-817 | . | !-1249,283,10 @0-0.6 *0.9495 | -1129,640

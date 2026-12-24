@@ -18,9 +18,9 @@ unit z_ch2 a chariot 700 chinese-chariot 1000,-1200,0,700,100 Allied chariots ::
 . | 950,-300 | !900,40 *0.9691 | !700,700 *0.9226 | 800,1900
 unit z_tig a foot 3000 zhou-guard -100,-1230,0,700,60 Tiger guards :: King Wu's picked men.
 . | 0,-400 | !0,-40 *0.9691 | !0,520 *0.9072 | 50,1500
-unit z_l a foot 20000 zhou-spear -1100,-1250,0,1100,150 Zhou infantry, left :: Armoured footmen from the Wei River valley.
+unit z_l a foot 20000 zhou-spear:0.8,zhou-bow:0.2 -1100,-1250,0,1100,150 Zhou infantry, left :: Armoured footmen from the Wei River valley.
 . | -1050,-380 | !-1000,-20 *0.9845 | !-850,480 *0.9536 | -600,1400
-unit z_r a foot 20000 zhou-spear 950,-1400,0,1100,150 Zhou infantry, right :: Footmen of Zhou and its allies.
+unit z_r a foot 20000 zhou-spear:0.8,zhou-bow:0.2 950,-1400,0,1100,150 Zhou infantry, right :: Footmen of Zhou and its allies.
 . | 1000,-480 | !1000,-60 *0.9845 | !850,450 *0.9536 | 700,1300
 unit z_al a light 6000 zhou-ally -2000,-1200,10,600,120 Western allies :: Qiang, Shu, Yong and other peoples named in the king's speech.
 . | -1900,-350 | -1750,50 *0.9845 | !-1350,600,25 *0.9536 | -900,1700
@@ -28,7 +28,7 @@ unit s_sl b foot 45000 shang-levy -900,500,180,1500,200 Slaves and prisoners, ri
 . | -900,350 | !-900,250,180 *0.9229 | ~-1700,900 *0.6145 | ~-2300,1900 *0.5181
 unit s_sr b foot 45000 shang-levy 900,500,180,1500,200 Slaves and prisoners, left :: Men forced to fight for the king.
 . | 900,350 | !900,250,180 *0.9229 | ~1800,900 *0.6145 | ~2500,1900 *0.5181
-unit s_loy b foot 25000 shang-spear 0,850,180,1500,160 Loyal Shang infantry :: Soldiers from the royal clans.
+unit s_loy b foot 25000 shang-spear:0.8,shang-bow:0.2 0,850,180,1500,160 Loyal Shang infantry :: Soldiers from the royal clans.
 . | 0,750 | 0,700 | !0,820 *0.5663 | ~100,1900 *0.3736
 unit s_ch b chariot 300 chinese-chariot 0,650,180,900,60 Shang chariots :: The nobles of the old kingdom.
 . | 0,560 | !0,450 *0.9036 | !0,720 *0.47 | ~150,2100 *0.3254

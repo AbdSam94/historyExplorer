@@ -1,6 +1,6 @@
 // Builds the soldiers. Each figure is one unit tall, faces -z, and is made of parts that the shader below swings at the joints.
 {
-const J = { body: 0, thighL: 1, thighR: 2, shinL: 3, shinR: 4, arm: 5, shield: 6, horse: 10, legFL: 11, legFR: 12, legBL: 13, legBR: 14, neck: 15, tail: 16, footFL: 21, footFR: 22, footBL: 23, footBR: 24 };
+const J = { body: 0, thighL: 1, thighR: 2, shinL: 3, shinR: 4, arm: 5, shield: 6, horse: 10, legFL: 11, legFR: 12, legBL: 13, legBR: 14, neck: 15, tail: 16, footFL: 21, footFR: 22, footBL: 23, footBR: 24, string: 41, nocked: 42, upper: 43, fore: 44, bow: 45, dart: 46, seat: 50 };
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
 function builder(hi) {
@@ -149,13 +149,34 @@ function man(k, o) {
   if (k.hi && o.scabbard !== false && !o.ride) k.box(V(0.155, 0.45, 0.03), [0.03, o.scabbard || 0.3, 0.05], leather, 0.25);
   arms(k, o, s, 0.74);
 }
+// An archer has jointed arms, so that he can take an arrow, draw and loose (see "bows" in the shader). At rest both arms hang down and the bow lies along the left hand.
+const bows = { // half length, bend, how far the tips turn forward, colours of wood and grip
+  bow: { half: 0.31, bend: 0.12, tip: 0.06, wood: '#7a4a25', grip: '#3a2618' }, longbow: { half: 0.47, bend: 0.1, tip: 0, wood: '#9a6b38', grip: '#4a3320' },
+  yumi: { half: 0.6, bend: 0.13, tip: 0.05, off: -0.3, wood: '#2a1c18', grip: '#b8a27a' } }; // the Japanese bow, held a third of the way up
+function archer(k, o, s, y, sleeve, arm) {
+  const b = { off: 0, ...bows[o.weapon], ...(o.bow || {}) }, x = 0.165, low = y - 0.33, n = k.hi ? 5 : 2;
+  k.at(J.shield, y).limb(V(-x, y + 0.01, 0), V(-x, y - 0.17, 0), 0.05, 0.036, arm, 1).limb(V(-x, y + 0.015, 0), V(-x, y - 0.08, 0), 0.062, 0.054, sleeve, 1).limb(V(-x, y - 0.17, 0), V(-x, low, 0), 0.036, 0.027, arm, 1).ball(V(-x, low, 0), [0.055, 0.06, 0.06], s);
+  if (k.hi) k.limb(V(-x, y - 0.21, 0), V(-x, y - 0.3, 0), 0.04, 0.036, leather, 1); // the guard on the bow arm
+  // the bow lies along z in the left hand; "up" the arm is towards the archer once he aims
+  const at = q => { const a = Math.abs(q), e = Math.max(0, a - 0.75) / 0.25; return V(-x, low - 0.012 + b.bend * a ** 1.7 - b.tip * e * e, q * b.half * (1 + Math.sign(q) * b.off)); };
+  k.at(J.bow, y, b.off, b.half); for (let i = -n; i < n; i++) { const [p, q] = [at(i / n), at((i + 1) / n)], w = v => 0.017 * (1 - 0.55 * Math.abs(v / n)); k.limb(p, q, w(i), w(i + 1), b.wood, 1, 4); }
+  k.limb(V(-x, low - 0.012, -0.045), V(-x, low - 0.012, 0.045), 0.021, 0.021, b.grip, 1, 5);
+  const t0 = at(-0.97), t1 = at(0.97), mid = V(-x, t0.y, 0); k.at(J.string, y, b.off, b.half).limb(t0, mid, 0.0045, 0.0045, '#efe6cf', 1, 3).limb(mid, t1, 0.0045, 0.0045, '#efe6cf', 1, 3);
+  k.at(J.upper, y).limb(V(x, y + 0.01, 0), V(x, y - 0.17, 0), 0.05, 0.037, arm, 1).limb(V(x, y + 0.015, 0), V(x, y - 0.08, 0), 0.062, 0.054, sleeve, 1).at(J.fore, y).limb(V(x, y - 0.165, 0), V(x, y - 0.33, 0), 0.038, 0.027, arm, 1).ball(V(x, y - 0.335, 0), [0.055, 0.06, 0.06], s);
+  const L = o.weapon === 'bow' ? 0.5 : 0.56; k.at(J.nocked, y).limb(V(x, low, 0), V(x, low, -L), 0.008, 0.008, '#d9c08a', 1, 4).limb(V(x, low, -L), V(x, low, -L - 0.05), 0.016, 0.002, iron, 1, 4).box(V(x, low, -0.075), [0.045, 0.003, 0.09], '#f1ece0').box(V(x, low, -0.075), [0.003, 0.045, 0.09], '#f1ece0');
+  // the quiver: on the back, or at the belt of a rider
+  const q0 = o.ride ? V(0.17, 0.42, 0.08) : V(0.05, 0.52, 0.135), q1 = o.ride ? V(0.2, 0.66, 0.0) : V(0.115, 0.83, 0.135), up = q1.clone().sub(q0).normalize(); k.at(J.body).limb(q0, q1, 0.036, 0.046, o.quiver || '#6a3f22', 1, k.hi ? 7 : 4);
+  for (const [a, c] of k.hi ? [[-0.018, -0.01], [0.016, 0.012], [0.0, -0.018], [-0.008, 0.02], [0.02, -0.01]] : [[0, 0]]) { const p = q1.clone().add(V(a, 0, c)), e = p.clone().addScaledVector(up, 0.1); k.limb(p, e, 0.006, 0.006, '#d9c08a', 1, 3).limb(p.clone().addScaledVector(up, 0.045), e, k.hi ? 0.013 : 0.035, k.hi ? 0.013 : 0.035, o.fletch || '#f1ece0', 1, 3); }
+  if (k.hi && !o.ride) k.box(V(0, 0.665, -0.118), [0.026, 0.27, 0.012], leather, 0.1, 0, -0.55);
+}
 function arms(k, o, s, y) {
   const sleeve = o.sleeve || (o.mail ? mail : o.greatcoat || o.tunic || s), arm = o.greatcoat || (o.trousers && o.tunic && !o.bare ? o.steel && o.sleeve || o.tunic : o.steel && o.sleeve || s), h = V(0.2, y - 0.17, -0.17); // right hand
+  if (bows[o.weapon] && !o.aiming) return archer(k, o, s, y, sleeve, arm);
   k.at(J.arm, y).limb(V(0.165, y + 0.01, 0), V(0.19, y - 0.15, 0.015), 0.05, 0.038, arm, 1).limb(V(0.163, y + 0.015, 0), V(0.18, y - 0.075, 0.008), 0.062, 0.055, sleeve, 1).limb(V(0.19, y - 0.15, 0.015), h, 0.037, 0.028, arm, 1); if (arm !== s) k.ball(h, [0.055, 0.06, 0.06], s);
   const w = o.weapon;
   if (w === 'pilum') k.limb(V(h.x, h.y - 0.38, h.z + 0.05), V(h.x, h.y + 0.42, h.z - 0.05), 0.014, 0.014, wood, 1, 4).limb(V(h.x, h.y + 0.42, h.z - 0.05), V(h.x, h.y + 0.75, h.z - 0.09), 0.008, 0.005, iron, 1, 4);
   if (w === 'spear') k.limb(V(h.x, h.y - 0.45, h.z + 0.07), V(h.x, h.y + 0.75, h.z - 0.11), 0.013, 0.012, wood, 1, 4).limb(V(h.x, h.y + 0.75, h.z - 0.11), V(h.x, h.y + 0.88, h.z - 0.13), 0.026, 0.002, iron, 1, 4);
-  if (w === 'javelin') k.limb(V(h.x, h.y - 0.06, h.z + 0.42), V(h.x, h.y + 0.05, h.z - 0.42), 0.011, 0.011, wood, 1, 4).limb(V(h.x, h.y + 0.05, h.z - 0.42), V(h.x, h.y + 0.065, h.z - 0.53), 0.018, 0.002, iron, 1, 4);
+  if (w === 'javelin') k.at(J.dart, y).limb(V(h.x, h.y - 0.06, h.z + 0.42), V(h.x, h.y + 0.05, h.z - 0.42), 0.011, 0.011, wood, 1, 4).limb(V(h.x, h.y + 0.05, h.z - 0.42), V(h.x, h.y + 0.065, h.z - 0.53), 0.018, 0.002, iron, 1, 4);
   if (w === 'long') k.box(V(h.x, h.y + 0.27, h.z - 0.05), [0.02, 0.5, 0.045], '#b9bfc4', 0.12).box(V(h.x, h.y + 0.03, h.z - 0.01), [0.03, 0.025, 0.1], leather);
   if (w === 'short') k.box(V(h.x, h.y + 0.07, h.z - 0.17), [0.018, 0.05, 0.3], '#c3c8cc', -0.35).box(V(h.x, h.y + 0.015, h.z - 0.02), [0.028, 0.08, 0.025], leather, -0.35);
   if (w === 'pike') k.limb(V(h.x, h.y - 0.55, h.z + 0.1), V(h.x, h.y + 1.9, h.z - 0.22), 0.013, 0.01, wood, 1, 4).limb(V(h.x, h.y + 1.9, h.z - 0.22), V(h.x, h.y + 2.03, h.z - 0.24), 0.024, 0.002, iron, 1, 4);
@@ -165,10 +186,13 @@ function arms(k, o, s, y) {
     k.limb(at(-0.26), at(-0.02), 0.03, 0.017, wood, 1, 4).limb(at(-0.02), at(L * 0.8), 0.017, 0.013, wood, 1, 4).limb(at(0), at(L), 0.009, 0.008, '#4a4f54', 1, 4); if (w !== 'smg' && o.bayonet !== false) k.limb(at(L), at(L + 0.2), 0.008, 0.002, '#c3c8cc', 1, 4); else if (w === 'smg') k.box(V(h.x - 0.01, h.y + 0.08, h.z - 0.08), [0.018, 0.04, 0.12], '#2d3033'); }
   if (w === 'ak47') { const at = (d, e = 0) => V(h.x - 0.01, h.y + d, h.z - d * 0.16 - e); k.limb(at(-0.28), at(-0.04), 0.03, 0.018, '#8a4f2a', 1, 4).limb(at(-0.04), at(0.12), 0.02, 0.018, '#33373a', 1, 4).limb(at(0.12), at(0.24), 0.019, 0.016, '#8a4f2a', 1, 4).limb(at(0.24), at(0.4), 0.009, 0.008, '#33373a', 1, 4).limb(at(0.07), at(0.1, 0.09), 0.018, 0.017, '#33373a', 1.3, 4).limb(at(0.1, 0.09), at(0.17, 0.15), 0.017, 0.014, '#33373a', 1.3, 4); } // with the curved magazine
   if (w === 'handgun') { const at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16); k.limb(at(-0.42), at(0.3), 0.017, 0.017, wood, 1, 4).limb(at(0.26), at(0.52), 0.032, 0.027, o.barrel || '#4a4f54', 1, 6).limb(at(0.5), at(0.54), 0.034, 0.034, o.barrel || '#4a4f54', 1, 6); } // a short metal tube on a pole
-  if (w === 'crossbow') k.limb(V(h.x, h.y - 0.1, h.z + 0.02), V(h.x, h.y + 0.32, h.z - 0.06), 0.02, 0.016, wood, 1, 4).limb(V(h.x - 0.17, h.y + 0.22, h.z), V(h.x, h.y + 0.3, h.z - 0.06), 0.009, 0.013, '#4a4f54', 1, 4).limb(V(h.x, h.y + 0.3, h.z - 0.06), V(h.x + 0.17, h.y + 0.22, h.z), 0.013, 0.009, '#4a4f54', 1, 4);
+  if (w === 'crossbow') { const at = (d, e = 0, x = 0) => V(h.x + x, h.y + d, h.z - d * 0.16 - e); // the stock along the arm like a musket, the bow across its front end, the string drawn to the nut, a bolt in the groove
+    k.limb(at(-0.2), at(0.36), 0.026, 0.017, wood, 1, 4).box(at(-0.17), [0.03, 0.12, 0.055], wood, -0.16);
+    for (const q of [-1, 1]) k.limb(at(0.33, 0.014), at(0.29, 0.014, q * 0.13), 0.015, 0.012, '#54595e', 1, 4).limb(at(0.29, 0.014, q * 0.13), at(0.2, 0.014, q * 0.21), 0.012, 0.007, '#54595e', 1, 4).limb(at(0.2, 0.014, q * 0.21), at(0.08, 0.024), 0.004, 0.004, '#efe6cf', 1, 3);
+    k.limb(at(0.08, 0.026), at(0.37, 0.026), 0.007, 0.007, '#d9c08a', 1, 4).limb(at(0.37, 0.026), at(0.42, 0.026), 0.013, 0.002, iron, 1, 4); if (k.hi) k.limb(at(0.36, -0.03, -0.03), at(0.44, 0, -0.03), 0.005, 0.005, iron, 1, 3).limb(at(0.44, 0, -0.03), at(0.44, 0, 0.03), 0.005, 0.005, iron, 1, 3).limb(at(0.44, 0, 0.03), at(0.36, -0.03, 0.03), 0.005, 0.005, iron, 1, 3); }
   if (w === 'panzerfaust') k.limb(V(h.x, h.y - 0.24, h.z + 0.06), V(h.x, h.y + 0.34, h.z - 0.08), 0.02, 0.02, '#6b6a4a', 1, 6).limb(V(h.x, h.y + 0.34, h.z - 0.08), V(h.x, h.y + 0.46, h.z - 0.11), 0.055, 0.05, '#6b6a4a', 1, 7).limb(V(h.x, h.y + 0.46, h.z - 0.11), V(h.x, h.y + 0.54, h.z - 0.13), 0.05, 0.012, '#6b6a4a', 1, 7);
   if (w === 'axe') k.limb(V(h.x, h.y - 0.3, h.z + 0.04), V(h.x, h.y + 0.42, h.z - 0.06), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.37, h.z - 0.13), [0.016, 0.17, 0.12], '#b9bfc4', 0.12);
-  if (w === 'bow') { const q = [[-0.36, 0.09], [-0.2, -0.02], [0, -0.05], [0.2, -0.02], [0.36, 0.09]].map(([a, b]) => V(h.x, h.y + a, h.z + b)); for (let i = 1; i < 5; i++) k.limb(q[i - 1], q[i], 0.012, 0.012, wood, 1, 4); k.limb(q[0], q[4], 0.003, 0.003, '#e8dfc8', 1, 3); }
+  if (bows[w]) { const q = [[-0.36, 0.09], [-0.2, -0.02], [0, -0.05], [0.2, -0.02], [0.36, 0.09]].map(([a, b]) => V(h.x, h.y + a, h.z + b)); for (let i = 1; i < 5; i++) k.limb(q[i - 1], q[i], 0.012, 0.012, wood, 1, 4); k.limb(q[0], q[4], 0.003, 0.003, '#e8dfc8', 1, 3); }
   if (w === 'sling') k.limb(V(h.x, h.y, h.z), V(h.x + 0.02, h.y - 0.22, h.z - 0.02), 0.006, 0.006, '#d9c9a0', 1, 3).ball(V(h.x + 0.02, h.y - 0.23, h.z - 0.02), [0.05, 0.04, 0.05], '#8b8577');
   k.at(J.shield, y).limb(V(-0.165, y + 0.01, 0), V(-0.185, y - 0.16, -0.02), 0.05, 0.036, arm, 1).limb(V(-0.163, y + 0.015, 0), V(-0.178, y - 0.075, -0.008), 0.062, 0.055, sleeve, 1).limb(V(-0.185, y - 0.16, -0.02), V(-0.13, y - 0.18, -0.16), 0.035, 0.027, arm, 1); if (arm !== s) k.ball(V(-0.13, y - 0.18, -0.16), [0.055, 0.06, 0.06], s);
   const d = o.shield; if (!d) return; if (o.overhead) { k.at(J.body).box(V(0, 1.06, -0.03), [d.w * 1.15, 0.04, d.h], d.rim || leather).box(V(0, 1.085, -0.03), [d.w * 1.02, 0.03, d.h * 0.9], d.color).ball(V(0, 1.11, -0.03), [0.1, 0.07, 0.1], d.boss || iron); return; } // held over the head
@@ -221,11 +245,11 @@ function rider(k, o) {
   else steed(k, o);
   k.at(J.horse); if (!o.bareback) k.box(V(0, 0.785, 0.03), [0.25, 0.03, 0.34], o.cloth || '#7b2a23').box(V(-0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, -0.14).box(V(0.142, 0.68, 0.03), [0.02, 0.22, 0.32], o.cloth || '#7b2a23', 0, 0, 0.14);
   // the rider: the same man from the hips up, seated, with bent legs
-  const s = o.skin || '#c8946c', lift = 0.3;
+  const s = o.skin || '#c8946c', lift = 0.3; k.at(J.seat, lift);
   for (const x of [-1, 1]) k.limb(V(x * 0.08, 0.84, 0.03), V(x * 0.175, 0.7, -0.13), 0.066, 0.048, o.trousers || s, 1).limb(V(x * 0.175, 0.71, -0.13), V(x * 0.18, 0.47, -0.02), 0.045, 0.03, o.trousers || s, 1).box(V(x * 0.18, 0.45, -0.05), [0.055, 0.045, 0.14], leather);
   const seated = Object.create(k); // shift every upper-body part up on to the saddle
   const m = p => V(p.x, p.y + lift, p.z);
-  Object.assign(seated, { limb: (a, b2, ...r) => (k.limb(m(a), m(b2), ...r), seated), ball: (p, ...r) => (k.ball(m(p), ...r), seated), dome: (p, ...r) => (k.dome(m(p), ...r), seated), box: (p, ...r) => (k.box(m(p), ...r), seated), shell: (p, ...r) => (k.shell(m(p), ...r), seated), at: (t, y, ...r) => { k.at(t >= 1 && t <= 4 ? 99 : t || J.horse, (y || 0) + lift, ...r); return seated; } });
+  Object.assign(seated, { limb: (a, b2, ...r) => (k.limb(m(a), m(b2), ...r), seated), ball: (p, ...r) => (k.ball(m(p), ...r), seated), dome: (p, ...r) => (k.dome(m(p), ...r), seated), box: (p, ...r) => (k.box(m(p), ...r), seated), shell: (p, ...r) => (k.shell(m(p), ...r), seated), at: (t, y, ...r) => { k.at(t >= 1 && t <= 4 ? 99 : t || J.seat, (y || 0) + lift, ...r); return seated; } });
   const upper = { ...o, ride: true };
   // man() also draws standing legs; feed it a filter that drops them
   let skip = false; const f = Object.create(seated);
@@ -283,20 +307,37 @@ const looks = {
 // how the weapon arm fights: 1 thrust, 2 slash, 3 throw, 4 sling
 const style = { legionary: 1, legionaryMail: 1, veles: 3, velesPlain: 3, eques: 1, allyRider: 1, gaul: 2, gaulPlaid: 2, spaniard: 1, libyan: 1, slinger: 4, spearman: 3, celtRider: 1, spanishRider: 1, numidian: 3, ligurian: 1, carthaginian: 1, triarius: 1, elephant: 1, elephantPlates: 1 };
 
-// ---- the joints. move = (stride phase, how hard it walks 0..1.6, how hard it fights 0..1 or -1 when fallen, a random number)
+// ---- the joints. move = (stride phase, how hard he walks 0..1.6, how hard he fights 0..1, a random number).
+// For the fallen: move.y is how hard he was fighting when he was hit, and move.z = -(1 + way of falling + 0.98 * how far the fall has got).
+// ways of falling. On foot: 0 to his knees and forward, 1 on his back, 2 on his side, 3 to his knees and over to the side, 4 turned round and down, 5 thrown by a blast, 6 on one knee for a while and then down, 7 headlong while running, 8 on his knees and no farther: given up, taken or worn out, with no enemy striking him.
+// Riders and beasts: 0 and 1 over to one side, the rider thrown off to the other; 2 the forelegs give way first; 3 only the rider falls and the horse stays
+const DRAW = 0.4, LOOSE = 0.76; // an archer looses 0.4 arrows in a second, at this point of his round
 const glsl = `
 attribute vec4 part; attribute vec4 move; uniform float uT, uHorse, uStyle;
 void turnX(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.yz -= o; p.yz = vec2(c*p.y - s*p.z, s*p.y + c*p.z) + o; n.yz = vec2(c*n.y - s*n.z, s*n.y + c*n.z); }
+void turnY(inout vec3 p, inout vec3 n, float a){ float c = cos(a), s = sin(a); p.xz = vec2(c*p.x + s*p.z, -s*p.x + c*p.z); n.xz = vec2(c*n.x + s*n.z, -s*n.x + c*n.z); }
 void turnZ(inout vec3 p, inout vec3 n, float a, vec2 o){ float c = cos(a), s = sin(a); p.xy -= o; p.xy = vec2(c*p.x - s*p.y, s*p.x + c*p.y) + o; n.xy = vec2(c*n.x - s*n.y, s*n.x + c*n.y); }
-void act(inout vec3 p, inout vec3 n){
-  float t = part.x, ph = move.x, g = move.y, f = max(move.z, 0.), sd = move.w * 6.2832; bool dead = move.z < 0.;
-  if (dead) {
-    if (t == 5.) { turnX(p, n, 1.2 + 1.6 * move.w, part.yz); turnZ(p, n, .5, vec2(.16, part.y)); }
-    else if (t == 6.) turnZ(p, n, -.5 - move.w, vec2(-.16, part.y));
-    else if (t == 1. || t == 3.) turnX(p, n, .5 * move.w, part.yz);
-    else if (t == 2. || t == 4.) turnX(p, n, -.35 * move.w, part.yz);
-    return;
+// bows: the left arm holds the bow out, the right hand fetches an arrow, draws the string to the cheek and lets go
+void bows(inout vec3 p, inout vec3 n, float t, float ph, float g, float f){
+  float w = fract(uT * ${DRAW} + move.w * 3.), aim = f * (.55 + .45 * smoothstep(.12, .4, w) * (1. - smoothstep(.86, 1., w))), pull = smoothstep(.4, .62, w) * (1. - smoothstep(${LOOSE}, ${LOOSE + 0.015}, w)), yaw = -1.05 * f, high = .1 + .22 * move.w, y = part.y;
+  if (t == 0. || t == 50.) { float neck = smoothstep(.77, .81, p.y - y); turnY(p, n, yaw * (1. - neck)); return; }
+  float cy = cos(yaw), sy = sin(yaw); vec3 L = vec3(-.165 * cy, y, .165 * sy), R = vec3(.165 * cy, y, -.165 * sy), fd = vec3(0., sin(high), -cos(high));
+  float turn = mix(.5 + sin(ph) * .25 * min(g, 1.), 1.5708 + high, aim), a = turn - 1.5708; vec3 grip = L + .33 * vec3(0., sin(a), -cos(a));
+  if (t == 6. || t == 41. || t == 45.) {
+    float q = clamp(abs(p.z) / max(part.w * (1. + sign(p.z) * part.z), .01), 0., 1.);
+    if (t == 41.) p.y += .36 * pull * (1. - q); if (t == 45. || t == 41.) p.y += .07 * pull * q * q;
+    turnX(p, n, turn, vec2(y, 0.)); p.x += L.x + .165; p.z += L.z; return;
   }
+  // where the right hand is: by his side, at the quiver, at the string, drawn back, flung open
+  vec3 rest = vec3(.2, y - .3, -.05 - sin(ph) * .1 * min(g, 1.)), quiver = vec3(.16, y + .1, .13), nock = grip - fd * (.13 + .4 * pull), open = grip - fd * .62 + vec3(.12, .0, .06), H = mix(quiver, nock, smoothstep(.16, .36, w));
+  H = mix(H, open, smoothstep(${LOOSE}, ${LOOSE + 0.05}, w)); H = mix(H, quiver, max(1. - smoothstep(.0, .001, w), smoothstep(.86, 1., w))); H = mix(rest, H, f);
+  if (t == 42.) { float seen = step(.12, w) * step(w, ${LOOSE}) * step(.5, f); p = H + (p - vec3(.165, y - .33, 0.)) * seen; turnX(p, n, high * smoothstep(.2, .36, w), H.yz); return; }
+  vec3 d = H - R; float l = clamp(length(d), .06, .335); d = normalize(d); vec3 pole = mix(vec3(.4, -.3, .7), vec3(.55, .25, .75), pull * f); pole = normalize(pole - d * dot(pole, d));
+  vec3 E = R + d * l * .5 + pole * sqrt(max(.0286 - l * l * .25, 0.)), A = t == 43. ? R : E, along = normalize((t == 43. ? E : R + d * l) - A), bx = normalize(cross(along, vec3(.13, .21, 1.))), bz = cross(along, bx);
+  vec3 o = vec3(p.x - .165, y - (t == 43. ? 0. : .165) - p.y, p.z); p = A + along * o.y + bx * o.x + bz * o.z; n = -along * n.y + bx * n.x + bz * n.z;
+}
+void live(inout vec3 p, inout vec3 n, float ph, float g, float f){
+  float t = part.x, sd = move.w * 6.2832, H = step(.5, uHorse);
   if (uHorse > 1.5) {                              // guns, vehicles, ships and aircraft: wheels, recoil, oars and swell
     float shot = fract(uT * .23 + move.w * 7.), kick = f * smoothstep(.0, .015, shot) * (1. - smoothstep(.03, .3, shot));
     if (t == 30.) turnX(p, n, -ph, part.yz);
@@ -321,20 +362,65 @@ void act(inout vec3 p, inout vec3 n){
   }
   if (t == 15.) turnX(p, n, .1 * g * sin(ph + 1.) + .07 * sin(uT * 1.3 + sd) - .16 * max(0., g - .6), part.yz);
   if (t == 16.) turnX(p, n, -.75 * g + .12 * sin(uT * 2. + sd), part.yz);
-  if (t == 5.) {
-    float w = fract(uT * (uStyle == 3. ? .42 : .8) + move.w * 3.), hit = smoothstep(.45, .6, w) * (1. - smoothstep(.6, .95, w)), a = -sin(ph) * .32 * min(g, 1.) * (1. - f) * (1. - uHorse);
+  bool bow = uStyle == 6. && (t < 7. || t > 40.);
+  if (bow) bows(p, n, t, ph, g, f);
+  else if (t == 5. || t == 46.) {
+    float w = fract(uT * (uStyle == 3. ? .42 : .8) + move.w * 3.), hit = smoothstep(.45, .6, w) * (1. - smoothstep(.6, .95, w)), a = -sin(ph) * .32 * min(g, 1.) * (1. - f) * (1. - H);
     if (uStyle == 1.) { a += f * (-.95 - .25 * hit); turnX(p, n, a, part.yz); p.z -= f * (.26 * hit - .08); }
     else if (uStyle == 2.) turnX(p, n, a + f * mix(1.9, .15, hit), part.yz);
-    else if (uStyle == 3.) turnX(p, n, a + f * mix(2.75, 1.1, hit), part.yz);
+    else if (uStyle == 3.) { a += f * mix(2.75, 1.1, hit); vec2 hand = vec2(part.y - .17, -.17); if (t == 46.) { if (w > .54 && w < .95 && f > .5) p.yz = hand; turnX(p, n, .2 * f - a, hand); } turnX(p, n, a, part.yz); } // the javelin stays pointed at the enemy, and leaves the hand
     else if (uStyle == 5.) { turnX(p, n, a - f * (1.28 + .1 * hit), part.yz); p.z += f * .05 * hit; }
     else { turnX(p, n, a + f * 2.8, part.yz); turnZ(p, n, f * .45 * sin(uT * 13. + sd), vec2(.17, part.y)); }
   }
-  if (t == 6.) turnX(p, n, sin(ph) * .16 * min(g, 1.) * (1. - uHorse) + f * (.22 + .1 * sin(uT * 4. + sd)), part.yz);
-  if (uHorse > .5) { if (t < 11. || t == 15. || t == 16.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
-  else { turnX(p, n, -(.13 * g + .14 * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
+  else if (t == 6.) turnX(p, n, sin(ph) * .16 * min(g, 1.) * (1. - H) + f * (.22 + .1 * sin(uT * 4. + sd)), part.yz);
+  if (H > .5) { if (t < 11. || t == 15. || t == 16. || t > 40.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
+  else { turnX(p, n, -(.13 * g + (bow ? 0. : .14) * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
+}
+float drop(float k, float a, float b){ float x = clamp((k - a) / (b - a), 0., 1.); return x * x * (2.2 - 1.2 * x); }  // slow at first, then with his whole weight
+void fallen(inout vec3 p, inout vec3 n, float way, float k){
+  float t = part.x, r = move.w, r2 = fract(r * 7.31), r3 = fract(r * 13.7), side = r2 < .5 ? -1. : 1.;
+  if (uHorse > .5) {
+    if (t == 5. || t == 6. || t > 40. && t < 51.) { // the rider: out of the saddle, over in an arc, and down beside the horse
+      float q = clamp((k - .08) / .6, 0., 1.), s = way == 1. ? -1. : way == 0. ? 1. : side, high = part.y > 1. ? .24 : 0.; if (way == 0. || way == 1.) s = -s;
+      if (t == 5. || t == 46.) turnZ(p, n, (.4 + r) * q, vec2(.16, part.y)); if (t == 6.) turnZ(p, n, -(.4 + r2) * q, vec2(-.16, part.y));
+      p.y -= .78; if (way == 2.) turnX(p, n, -1.5 * drop(q, 0., 1.), vec2(0.)); else { turnX(p, n, (r3 - .5) * 1.2 * q, vec2(0.)); turnZ(p, n, -s * 1.52 * drop(q, 0., 1.), vec2(0.)); }
+      float a = q * q; p += vec3(way == 2. ? side * .25 * q : s * (.42 + .25 * r3) * q, mix(.78, .14, a) + .16 * sin(q * 3.14), way == 2. ? -.75 * q : (r3 - .3) * .5 * q); return;
+    }
+    if (way == 3.) { if (t == 15.) turnX(p, n, -(.75 + .15 * sin(uT * .9 + r * 6.)) * smoothstep(.5, 1., k), part.yz); return; } // the horse is left standing, its head down
+    float s = way == 1. ? -1. : 1., front = smoothstep(0., .4, k), b = way == 2. ? drop(k, .35, 1.) : drop(k, .12, .9), wide = (uHorse - 1.) * 1.1; if (way == 2.) s = side;
+    if (t == 11. || t == 12. || t == 21. || t == 22.) { if (t > 20.) turnX(p, n, -(way == 2. ? 1.9 * front * (1. - .6 * b) : .7 * b * r), vec2(part.w, part.z)); turnX(p, n, (way == 2. ? .5 * front : .25 * b) * (t == 11. || t == 21. ? 1. : -.4), part.yz); }
+    if (t == 13. || t == 14. || t == 23. || t == 24.) turnX(p, n, .35 * b * (t == 13. || t == 23. ? 1. : -.6) + .1 * r, part.yz);
+    if (t == 15.) turnX(p, n, (.35 * front - .75 * b) * (way == 2. ? -1. : 1.) * .6, part.yz);
+    if (way == 2.) turnX(p, n, -.34 * front * (1. - b), vec2(0., .4));
+    turnZ(p, n, -s * 1.5 * b, vec2(0.)); p.x -= s * .3 * b; p.y += (wide + .02) * sin(1.5 * b); return;
+  }
+  float knees = smoothstep(0., .38, k), b, P = 0., R = 0., Y = 0., air = 0., slide = 0., bend = .15 + .5 * r3, K = knees; bool flank = false;
+  if (way < .5) { b = drop(k, .42, .95); P = -1.52; K = knees; }
+  else if (way < 1.5) { b = drop(k, .04, .8); P = 1.5; K = .22 * knees; slide = .22 * b; bend = .3 + .9 * r3; }
+  else if (way < 2.5) { b = drop(k, .1, .85); R = 1.5; K = .5 * knees; flank = true; bend = .5 + .9 * r3; }
+  else if (way < 3.5) { b = drop(k, .5, 1.); R = 1.5; flank = true; bend = .7 + .8 * r3; }
+  else if (way < 4.5) { b = drop(k, .22, .9); P = -1.52; Y = 2.6 * smoothstep(0., .6, k); K = .3 * knees; }
+  else if (way < 5.5) { b = clamp(k / .7, 0., 1.); P = r < .6 ? 1.5 : -1.52; air = .75 * 4. * b * (1. - b); slide = (.7 + .6 * r3) * b; K = .1; bend = .3 + .8 * r3; Y = (r3 - .5) * 1.6 * b; }
+  else if (way < 6.5) { b = drop(k, .68, 1.); R = 1.5; flank = true; K = smoothstep(0., .25, k); bend = .9 + .5 * r3; }
+  else if (way > 7.5) { b = 0.; K = smoothstep(0., .6, k); }
+  else { b = drop(k, .05, .62); P = -1.52; slide = -.75 * smoothstep(0., .8, k); K = .25 * knees; }
+  if (t >= 1. && t <= 4.) {                       // knees give way, then the legs lie half bent
+    bool left = t == 1. || t == 3.; float m = left ? 1. : .35 + .6 * r2, lay = (P < 0. ? .25 : 1.) * bend * m, up = way > 5.5 && way < 6.5 && left ? 1.2 * K * (1. - b) : 0.;
+    if (t >= 3.) turnX(p, n, -mix(1.5 * K, lay * 1.25, b), vec2(part.w, 0.)); turnX(p, n, mix(up, lay * .7, b), part.yz);
+  }
+  if (t == 5. || t == 46. || t > 41. && t < 45.) { if (t == 42.) p = vec3(.16, .7, 0.); if (flank) turnX(p, n, (.5 + 1.1 * r) * b, vec2(.74, 0.)); else turnZ(p, n, (.35 + 1.5 * r) * b + .25 * knees, vec2(.16, .74)); }
+  if (t == 6. || t == 41. || t == 45.) { if (flank) turnX(p, n, (.3 + 1.2 * r2) * b, vec2(.74, 0.)); else turnZ(p, n, -(.3 + 1.4 * r2) * b - .2 * knees, vec2(-.16, .74)); }
+  if (K > .3 && (t < 1. || t > 4.)) turnX(p, n, (way < .5 || way > 7.5 ? -.35 : .12) * K * (1. - b), vec2(.5, 0.)); // he sinks in on himself
+  p.y -= .235 * K * (1. - b); if (R != 0.) { turnZ(p, n, side * R * b, vec2(0.)); p.y += .15 * b; p.x += side * .3 * b; } else { turnX(p, n, P * b, vec2(0.)); p.y += .095 * b; }
+  p.y += air; turnY(p, n, Y); p.z += slide;
+}
+void act(inout vec3 p, inout vec3 n){
+  if (move.z > -.5) { live(p, n, move.x, move.y, max(move.z, 0.)); return; }
+  float q = -move.z - 1., way = floor(q), k = clamp((q - way) / .98, 0., 1.); live(p, n, 0., 0., move.y * (1. - smoothstep(0., .3, k))); if (uHorse < 1.5) fallen(p, n, way, k);
 }`;
 const made = new Set(); // names taken by machines and ships
 const clock = { value: 0 }, rig = { elephant: 1, elephantPlates: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = { elephantPlates: 1 }, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
+const first = new Set(['legionary', 'legionaryMail']), wide = { elephant: 0.4, elephantPlates: 0.4, cattle: 0.2, cattleBlack: 0.2, cattleWhite: 0.2 }; // half the width of a beast or chariot, for how it lies
 for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
 function animate(material, horse, st) {
   material.onBeforeCompile = s => {
@@ -363,31 +449,33 @@ window.Figures = {
   clock, get looks() { return Object.keys(looks); },
   smoke,
   // what a look sends at the enemy: arrow, javelin, sling, stone, shot (musket), bullet (rifle), shell (guns, tanks, warships), bomb (aircraft) or nothing
+  loose: [DRAW, LOOSE], bow: look => style[look] === 6, mounted: look => rig[look] === 1 && !wide[look],
+  throwsFirst: look => first.has(look), // carries a pilum: one throw just before contact
   shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
-  model(name, kind, draw, puff = 0) { made.add(name); looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
-  bombs(name) { throws[name] = 'bomb'; }, // an aircraft that drops bombs
+  model(name, kind, draw, puff = 0) { made.add(name); looks[name] = draw; rig[name] = kind; if (kind === 1) wide[name] = 0.4; style[name] = 1; smoke[name] = puff; },
+  bombs(name) { throws[name] = 'bomb'; }, arrows(name) { throws[name] = 'arrow'; }, // an aircraft that drops bombs
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {
     const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };
     for (const name of Object.keys(outfits)) {
-      const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
+      const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; wide[name] = wide[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       if (made.has(name)) console.warn(`outfits.json hides the model "${name}": give one of them another name`);
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
       const fires = /musket|handgun|rifle|smg|ak47|panzerfaust/.test(o.weapon); smoke[name] = fires ? (/musket|handgun/.test(o.weapon) ? 1 : 0.4) : 0;
-      throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
-      style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
+      if (o.weapon === 'pilum') first.add(name); throws[name] = /bow|yumi/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
+      style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : bows[o.weapon] ? 6 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }
   },
   // two InstancedMeshes per look: detailed for soldiers near the camera, plain for the rest
   make(look, count, { faceless = false, accent = '' } = {}) { // accent: the colour of the side, for the flag at the stern of a ship
-    const horse = rig[look] || 0;
+    const horse = rig[look] || 0, shape = horse === 1 ? 1 + (wide[look] || 0.16) : horse;
     return [true, false].map(hi => {
       const k = builder(hi); k.faceless = faceless; k.accent = accent; (looks[look] || looks.spearman)(k); if (accent && horse === 3) ensign(k, accent); // an outfit nobody has described yet gets a plain spearman
       const g = k.done(), move = new THREE.InstancedBufferAttribute(new Float32Array(count * 4), 4); move.setUsage(THREE.DynamicDrawUsage); g.setAttribute('move', move);
-      const m = new THREE.InstancedMesh(g, animate(new THREE.MeshLambertMaterial({ vertexColors: true }), horse, style[look] || 1), count);
+      const m = new THREE.InstancedMesh(g, animate(new THREE.MeshLambertMaterial({ vertexColors: true }), shape, style[look] || 1), count);
       m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(count * 3), 3); m.instanceColor.setUsage(THREE.DynamicDrawUsage); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-      m.customDepthMaterial = animate(new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking }), horse, style[look] || 1); m.frustumCulled = false; m.castShadow = true; m.count = 0; return m;
+      m.customDepthMaterial = animate(new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking }), shape, style[look] || 1); m.frustumCulled = false; m.castShadow = true; m.count = 0; return m;
     });
   }
 };

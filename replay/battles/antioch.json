@@ -306,7 +306,11 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.9
+    ],
+    [
+     "crusader-crossbow",
+     0.1
     ]
    ],
    "fight": [
@@ -510,7 +514,11 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.9
+    ],
+    [
+     "crusader-crossbow",
+     0.1
     ]
    ],
    "fight": [
@@ -697,7 +705,11 @@
    "look": [
     [
      "norman-foot",
-     1.0
+     0.9
+    ],
+    [
+     "crusader-crossbow",
+     0.1
     ]
    ],
    "fight": [
@@ -884,11 +896,15 @@
    "look": [
     [
      "crusader-foot",
-     0.6
+     0.54
     ],
     [
      "levy",
-     0.4
+     0.36
+    ],
+    [
+     "crusader-crossbow",
+     0.1
     ]
    ],
    "fight": [
@@ -1221,7 +1237,11 @@
    "look": [
     [
      "saracen",
-     1.0
+     0.75
+    ],
+    [
+     "arab-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -1365,7 +1385,11 @@
    "look": [
     [
      "saracen-rider",
-     1.0
+     0.5
+    ],
+    [
+     "turk-bow-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -1489,7 +1513,11 @@
    "look": [
     [
      "saracen-rider",
-     1.0
+     0.5
+    ],
+    [
+     "turk-bow-rider",
+     0.5
     ]
    ],
    "fight": [
@@ -1641,7 +1669,11 @@
    "look": [
     [
      "saracen",
-     1.0
+     0.75
+    ],
+    [
+     "arab-bow",
+     0.25
     ]
    ],
    "fight": [
@@ -1793,7 +1825,11 @@
    "look": [
     [
      "saracen",
-     1.0
+     0.75
+    ],
+    [
+     "arab-bow",
+     0.25
     ]
    ],
    "fight": [],

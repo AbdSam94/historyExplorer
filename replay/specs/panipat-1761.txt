@@ -37,7 +37,7 @@ unit m_g b foot 9000 sepoy 1050,600,180,1100,80 Ibrahim Gardi's infantry :: A Mu
 . | !1050,50 *0.93 | !1050,-20 *0.82 | !1050,150 *0.5 | !*0.25 | *0.15
 unit m_c b horse 14000 maratha-rider 0,700,180,1200,150 Bhau's centre :: With the young prince Vishwasrao on an elephant.
 . | 0,400 | !0,0 *0.93 | !0,250 *0.75 | !0,700 *0.45 | ~-300,3300,0 *0.25
-unit m_f b foot 10000 maratha 0,1000,180,1200,130 Foot soldiers and followers :: 
+unit m_f b foot 10000 maratha:0.83,deccan-bow:0.17 0,1000,180,1200,130 Foot soldiers and followers :: 
 . | 0,800 | 0,450 | !0,550 *0.85 | !~0,1300 *0.55 | ~-200,3600,0 *0.3
 unit m_l b horse 9000 maratha-rider -900,650,180,700,140 Cavalry of the right centre :: 
 . | !-850,250 *0.98 | !-850,350 *0.93 | !-850,450 *0.83 | ~-1000,1500 *0.7 | ~-1500,4000,-10 *0.55

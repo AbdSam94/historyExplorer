@@ -2102,6 +2102,7 @@
      0.05
     ]
    ],
+   "shoots": "arrow",
    "each": 6
   },
   {
@@ -2117,7 +2118,11 @@
    "look": [
     [
      "persian-foot",
-     1.0
+     0.75
+    ],
+    [
+     "persian-archer",
+     0.25
     ]
    ],
    "fight": [
@@ -2374,7 +2379,11 @@
    "look": [
     [
      "persian-foot",
-     1.0
+     0.75
+    ],
+    [
+     "persian-archer",
+     0.25
     ]
    ],
    "fight": [
@@ -2641,7 +2650,11 @@
    "look": [
     [
      "persian-foot",
-     1.0
+     0.75
+    ],
+    [
+     "persian-archer",
+     0.25
     ]
    ],
    "fight": [
@@ -2903,7 +2916,11 @@
    "look": [
     [
      "persian-foot",
-     1.0
+     0.75
+    ],
+    [
+     "persian-archer",
+     0.25
     ]
    ],
    "fight": [

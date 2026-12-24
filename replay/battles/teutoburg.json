@@ -428,7 +428,11 @@
    "look": [
     [
      "german",
-     1.0
+     0.5
+    ],
+    [
+     "german-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -644,7 +648,11 @@
    "look": [
     [
      "german",
-     1.0
+     0.5
+    ],
+    [
+     "german-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -860,7 +868,11 @@
    "look": [
     [
      "german",
-     1.0
+     0.5
+    ],
+    [
+     "german-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1076,7 +1088,11 @@
    "look": [
     [
      "german",
-     1.0
+     0.5
+    ],
+    [
+     "german-javelin",
+     0.5
     ]
    ],
    "fight": [
@@ -1959,7 +1975,11 @@
    "look": [
     [
      "roman-imperial",
-     1.0
+     0.94
+    ],
+    [
+     "slinger",
+     0.06
     ]
    ],
    "fight": [

@@ -40,15 +40,15 @@ unit v_g a gun 2 field-cannon@#7a6a50@slouch 0,-155,0,60,8 Two small cannon :: O
 . | . | !. | . | . | .
 unit v_r a horse 250 boer-rider 0,-225,0,60,40 Riders with Pretorius :: Before this they had fought at the wagons.
 - | - | - | !150,250,20,250,40 @0.1-0.6 | !900,1100,30,400,50 @0-0.9 | 100,-20,180,120,40
-unit z_1 b foot 6000 zulu 900,-2300,-90,900,150 First regiments :: Young men with short stabbing spears.
+unit z_1 b foot 6000 zulu:0.5,zulu-javelin:0.5 900,-2300,-90,900,150 First regiments :: Young men with short stabbing spears.
 350,650,-120,900,150 | 150,320,190,500,120 | !60,-20,185,350,130 *0.75 | !~500,700,20 *0.68 | !~1100,1700,30 *0.55 | -
-unit z_2 b foot 6000 zulu 1600,-2300,-90,900,150 Second line :: 
+unit z_2 b foot 6000 zulu:0.5,zulu-javelin:0.5 1600,-2300,-90,900,150 Second line :: 
 -200,900,-150,900,150 | -100,560,180,600,130 | !-40,100,180,450,130 *0.88 | !~-250,900,0 *0.84 | !~-700,2300,-10 *0.76 | -
-unit z_3 b foot 5000 zulu 1700,-2800,-90,900,150 Third line ::
+unit z_3 b foot 5000 zulu:0.5,zulu-javelin:0.5 1700,-2800,-90,900,150 Third line ::
 700,1100,-130,900,150 | 500,750,200,600,130 | !250,180,215,350,120 *0.9 | !~800,900,40 *0.86 | !~1700,1500,45 *0.78 | -
-unit z_4 b foot 3000 zulu 500,-1900,-60,500,120 Men in the gully :: They tried to come up out of it at the southern side.
+unit z_4 b foot 3000 zulu:0.5,zulu-javelin:0.5 500,-1900,-60,500,120 Men in the gully :: They tried to come up out of it at the southern side.
 -300,450,170 | !-190,40,170,140,200 | !-170,-120,120,60,220 *0.75 | *0.6 | !~-500,900,-20 *0.45 | -
-unit z_v b foot 5000 zulu-veteran 300,-2600,0,900,150 Black and White Shields :: The older, best regiments, with Ndlela himself.
+unit z_v b foot 5000 zulu-veteran:0.5,zulu-veteran-javelin:0.5 300,-2600,0,900,150 Black and White Shields :: The older, best regiments, with Ndlela himself.
 . | 200,-1500 | 150,-1000 | !350,-560,0,600,120 *0.98 | !~900,-2300,150 *0.94 | ~1500,-4300
 doubt disputed How many Zulu :: The Boers wrote of 25,000 or more. Some historians think there were far fewer. The replay shows 25,000.
 doubt disputed Who tells the story :: Most detailed accounts of the fight come from the side of the Boers.

@@ -302,7 +302,11 @@
    "look": [
     [
      "zulu",
-     0.9
+     0.45
+    ],
+    [
+     "zulu-javelin",
+     0.45
     ],
     [
      "zulu-gunner",
@@ -522,7 +526,11 @@
    "look": [
     [
      "zulu",
-     0.9
+     0.45
+    ],
+    [
+     "zulu-javelin",
+     0.45
     ],
     [
      "zulu-gunner",
@@ -742,7 +750,11 @@
    "look": [
     [
      "zulu",
-     0.9
+     0.45
+    ],
+    [
+     "zulu-javelin",
+     0.45
     ],
     [
      "zulu-gunner",
@@ -952,7 +964,11 @@
    "look": [
     [
      "zulu",
-     0.9
+     0.45
+    ],
+    [
+     "zulu-javelin",
+     0.45
     ],
     [
      "zulu-gunner",

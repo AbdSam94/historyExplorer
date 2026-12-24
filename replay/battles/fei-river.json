@@ -305,7 +305,11 @@
    "look": [
     [
      "chinese-ancient",
-     1.0
+     0.83
+    ],
+    [
+     "chinese-crossbow",
+     0.17
     ]
    ],
    "fight": [
@@ -528,7 +532,11 @@
    "look": [
     [
      "chinese-ancient",
-     1.0
+     0.83
+    ],
+    [
+     "chinese-crossbow",
+     0.17
     ]
    ],
    "fight": [

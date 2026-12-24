@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -115,7 +115,7 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 Each phase has a `camera`. The viewer moves it so that the nearest unit is in sight. While a unit near it fights, the nearest enemy comes into the picture too, beside or below the card: the camera slides first and then moves back, at most to 2.6 times `dist` or 3 km.
 
 ## Movement
-`march.js` moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
+`march.js`, `strike.js` (losses, arrows) moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
 
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.
@@ -143,3 +143,13 @@ Each phase has a `camera`. The viewer moves it so that the nearest unit is in si
 Touch, on every touch screen: one finger moves the ground; two fingers zoom and turn round the spot between them; two fingers up or down together tilt; a double tap zooms in.
 
 `cover()` tells what `#dock` hides: a strip along the bottom, or, when it is narrower than 70% of `#stage`, a column at one side. The layout itself is in `phone.css` and `phone.js`.
+
+## Losses, deaths and missiles (strike.js)
+- The keyframes say how many of a unit are left. `strike.js` decides when between two keyframes men fall, who falls, and by what: a blow (an enemy in reach), an arrow, javelin, sling stone, bullet or shell (an enemy in his `fight` time and in range), gas or fire (`effects`). A man hit by an arrow falls when the arrow lands. Losses with no enemy near move to the unit's nearest fight, except when more than a fifth of the unit is lost at once: these men sink to their knees, as men who gave up. So the number shown at a keyframe can differ a little from the file; the number at the end does not.
+- Two units that fight hand to hand at the same time (`fight` on both) close a gap of up to 400 m by themselves, unless water or a wall lies between. Put them in contact in the file where you can.
+- `"shoots": "arrow"` (or `javelin`, `sling`) on a unit: men shoot from it during `fight`. For ships and elephants. Chariots with an archer shoot without it, scythed chariots do not.
+- Looks with a pilum throw it once, when the unit's first fight begins.
+- Weapons `bow` (short, curved), `longbow` and `yumi` (Japanese, held a third of the way up) have jointed arms, a quiver and a string that is drawn. `bow: { half, bend, tip, wood, grip, off }` in an outfit changes the bow, `quiver` and `fletch` its colours.
+- New looks: riders `mamluk-bow`, `qizilbash-bow`, `mughal-bow`, `afghan-bow`, `byzantine-bow`, `samurai-bow-rider`, `persian-javelin-rider`; on foot `byzantine-foot-bow`, `samurai-bow`, `zhou-bow`, `shang-bow`, `ming-bow`, `german-javelin`, `zulu-javelin`, `zulu-veteran-javelin`, `ligurian-javelin`, `spaniard-javelin`, `gaul-javelin`, `libyan-javelin`.
+- In 2D archers carry a small bow on their blocks and javelin men a small javelin.
+- `window.oddLosses` lists the losses for which no enemy is near.

@@ -30,10 +30,10 @@ unit o_az a light 10000 azap 0,-200,0,1100,60 Azaps :: Light infantry in front o
 . | 0,-520 | . | . | 0,-450 | .
 unit o_sul a horse 6000 sipahi 0,-900,0,500,100 Selim and the household cavalry :: The sultan and his guard behind the centre.
 . | . | . | !-700,-750,-20 *0.98 | -200,100 | 0,900
-unit s_r b horse 15000 qizilbash -1150,900,180,900,150 Safavid right :: Led in this replay by Ismail himself, whose charge went furthest.
+unit s_r b horse 15000 qizilbash:0.67,qizilbash-bow:0.33 -1150,900,180,900,150 Safavid right :: Led in this replay by Ismail himself, whose charge went furthest.
 . | -1150,100 | !-1180,-330 *0.95 | !-1100,-350 *0.86 | ~-700,1300 *0.84 | ~-300,3000
-unit s_l b horse 15000 qizilbash 1150,900,180,900,150 Safavid left :: Horsemen of the Qizilbash tribes.
+unit s_l b horse 15000 qizilbash:0.67,qizilbash-bow:0.33 1150,900,180,900,150 Safavid left :: Horsemen of the Qizilbash tribes.
 . | 1150,150 | !1150,30 *0.92 | !~1050,300 *0.84 | ~700,1500 *0.83 | ~300,3000
-unit s_c b horse 10000 qizilbash 0,1150,180,900,120 Safavid centre :: The reserve, which had to face the carts.
+unit s_c b horse 10000 qizilbash:0.67,qizilbash-bow:0.33 0,1150,180,900,120 Safavid centre :: The reserve, which had to face the carts.
 . | . | 0,800 | !-200,500 *0.94 | ~0,1700 *0.92 | ~0,3200
 doubt disputed Losses :: Figures run from 2,000 to 80,000 for the Safavids and from 3,000 to 40,000 for the Ottomans. The replay uses low figures.
