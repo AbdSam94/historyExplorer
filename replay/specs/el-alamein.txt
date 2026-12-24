@@ -33,9 +33,9 @@ unit a_nz a foot 45000 desert-british,anzac:.6 700,-1000,0,1200,170 New Zealande
 . | !600,1200 *0.94 | !500,1300 *0.92 | 1500,300 | !2300,2500 *0.88 | 2300,4300
 unit a_s a foot 50000 desert-british -3000,-900,0,2000,170 Southern corps :: 
 . | !-3000,150 *0.97 | !. *0.95 | . | . | -2900,1500
-unit a_t a tank;dry 700 sherman-sand:0.5,crusader:0.5 1700,-2500,0,1300,250 British armour :: With 250 new American Shermans.
+unit a_t a tank;dry 700 sherman-sand:0.5,crusader-tank:0.5 1700,-2500,0,1300,250 British armour :: With 250 new American Shermans.
 . | 1600,-600 | !1700,1200 *0.8 | 1700,400 | !2100,2700 *0.55 @0-0.8 | 2200,4700
-unit a_7 a tank 320 crusader -3200,-1900,0,900,200 7th Armoured Division :: The Desert Rats. First they feinted in the south, later they came north.
+unit a_7 a tank 320 crusader-tank -3200,-1900,0,900,200 7th Armoured Division :: The Desert Rats. First they feinted in the south, later they came north.
 . | !-3000,-300 *0.95 | *0.9 | -300,-700,20 | 1100,1000,0 | !1100,4300 @0-1
 unit a_g a gun;dry 90 25-pounder 1300,-1500,0,3600,40 British guns :: 
 . | !. | !1300,-300 | !. | !1300,600 | .

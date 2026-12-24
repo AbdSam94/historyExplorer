@@ -93,15 +93,25 @@ function hull(k, L, W, H, color, deck = '#b59a68', bow = 1) {
 }
 const sail = (k, z, y, w, h, color) => k.box(V(0, y + h * 0.25, z - 0.07), [w * 0.94, h * 0.54, 0.03], color, 0.25).box(V(0, y - h * 0.25, z - 0.07), [w, h * 0.54, 0.03], color, -0.25).limb(V(-w * 0.55, y + h * 0.5, z), V(w * 0.55, y + h * 0.5, z), 0.03, 0.03, wood, 1, 4);
 const mast = (k, z, h, r = 0.05) => k.limb(V(0, 0, z), V(0, h, z), r, r * 0.6, wood, 1, 5);
-const galley = banner => k => { hull(k, 5.6, 0.5, 0.42, '#7a4a2a'); mast(k, -0.3, 2.2); sail(k, -0.4, 1.5, 1.5, 1.1, '#e6dcc0'); k.limb(V(0, 0.05, -2.7), V(0, 0.02, -3.2), 0.08, 0.02, '#a08040', 1, 4).box(V(0, 0.75, 2.3), [0.5, 0.35, 0.5], '#8e2430');
+// rig: 'square' (ancient), 'set' (one three-cornered lateen sail) or 'furled' (the same sail rolled on its yard, for fighting under oars)
+const galley = (rig, banner) => k => { hull(k, 5.6, 0.5, 0.42, '#7a4a2a'); mast(k, -0.3, 2.2);
+  if (rig === 'square') sail(k, -0.4, 1.5, 1.5, 1.1, '#e6dcc0'); else k.limb(V(0.05, 0.95, -1.75), V(0.05, 2.75, 0.7), 0.045, 0.025, wood, 1, 5);
+  if (rig === 'set') for (const s of [true, false]) k.quad([0.07, 0.98, -1.7], [0.07, 2.7, 0.65], [0.2, 1.75, 0.95], [0.26, 0.85, 1.05], '#e6dcc0', s);
+  if (rig === 'furled') k.limb(V(0.05, 1.08, -1.6), V(0.05, 1.82, -0.55), 0.06, 0.1, '#e6dcc0', 1, 6).limb(V(0.05, 1.82, -0.55), V(0.05, 2.62, 0.55), 0.1, 0.05, '#e6dcc0', 1, 6);
+  k.limb(V(0, 0.05, -2.7), V(0, 0.02, -3.2), 0.08, 0.02, '#a08040', 1, 4).box(V(0, 0.75, 2.3), [0.5, 0.35, 0.5], '#8e2430');
   k.at(oar); const n = k.hi ? 9 : 5; for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const z = -1.8 + i * 3.4 / (n - 1); k.limb(V(s * 0.42, 0.36, z), V(s * 1.15, -0.05, z + 0.1), 0.02, 0.03, wood, 1, 3); }  if (banner) { k.at(still).box(V(0.02, 2.05, 0.42), [0.03, 0.62, 1.3], banner[0]).box(V(0.03, 2.05, 0.42), [0.035, 0.2, 0.75], banner[1]).limb(V(0, 0.8, 2.7), V(0, 1.9, 2.9), 0.03, 0.02, wood, 1, 4).box(V(0, 1.65, 3.2), [0.03, 0.4, 0.6], banner[0]); } }; // the last part: a great banner at the mast and at the stern
-Figures.model('galley', 3, galley());
+Figures.model('galley', 3, galley('set')); Figures.model('galley-rowed', 3, galley('furled')); Figures.model('trireme', 3, galley('square'));
+// a trireme cleared for battle: mast and sail left ashore, three rows of oars, bronze ram, eyes at the bow, curved stern, a few marines on deck
+Figures.model('trireme-battle', 3, k => { hull(k, 5.8, 0.48, 0.42, '#6f4527', '#b08a58', 0.35); k.at(still).box(V(0, 0.52, 0.1), [0.5, 0.05, 3.7], '#a98a5c').limb(V(0, 0.06, -2.75), V(0, 0.02, -3.45), 0.11, 0.04, '#b08d3c', 1, 5).limb(V(0, 0.55, -2.75), V(0, 1.15, -3.0), 0.07, 0.04, '#6f4527', 1, 4).limb(V(0, 0.65, 2.7), V(0, 1.25, 2.95), 0.08, 0.06, '#6f4527', 1, 4).limb(V(0, 1.25, 2.95), V(0, 1.5, 2.55), 0.06, 0.03, '#b08a58', 1, 4);
+  if (k.hi) for (const s of [-1, 1]) k.ball(V(s * 0.17, 0.4, -2.45), [0.05, 0.13, 0.16], '#efe8d8').ball(V(s * 0.195, 0.4, -2.46), [0.04, 0.06, 0.07], '#23211f');
+  men(k, { tunic: '#b8a27a', hat: '#a9823c' }, k.hi ? [[-0.12, -1.6, 0.55], [0.13, -1.1, 0.55], [-0.1, 0.1, 0.55], [0.12, 1.1, 0.55], [0, 2.1, 0.55]] : [[0, -1.3, 0.55], [0, 1.2, 0.55]], 0.45);
+  for (const [i, y] of [0.46, 0.33, 0.2].entries()) oars(k, k.hi ? 13 - i : 6, -1.95 + i * 0.06, 1.95 + i * 0.06, 0.44 - i * 0.04, y, 0.95 - i * 0.17); });
 // Octavian's light ships: small and low, two rows of oars. Antony's heavy ships: high sides, towers with fighters on deck
 Figures.model('liburnian', 3, k => { hull(k, 4.3, 0.34, 0.27, '#8a5a34'); mast(k, -0.3, 1.4, 0.035); k.box(V(0, 1.25, -0.3), [1.0, 0.09, 0.09], '#e6dcc0').limb(V(0, 0.03, -2.05), V(0, 0.0, -2.5), 0.06, 0.02, '#a08040', 1, 4).box(V(0, 0.42, 1.8), [0.3, 0.2, 0.35], '#2f5d8a'); oars(k, k.hi ? 9 : 5, -1.45, 1.35, 0.3, 0.26, 0.6); oars(k, k.hi ? 8 : 4, -1.37, 1.27, 0.28, 0.15, 0.48); });
 Figures.model('heavy-galley', 3, k => { hull(k, 6.2, 0.78, 0.8, '#6b3f26', '#a98a5c', 0.5); k.at(still).box(V(0, 0.82, 0), [1.5, 0.12, 4.3], '#8a5a34').limb(V(0, 0.1, -2.95), V(0, 0.05, -3.6), 0.12, 0.03, '#a08040', 1, 5).box(V(0, 1.15, 2.55), [0.7, 0.5, 0.6], '#8e2430'); for (const z of [-1.65, 1.3]) { k.box(V(0, 1.28, z), [0.75, 0.85, 0.75], '#9a7850').box(V(0, 1.72, z), [0.88, 0.16, 0.88], '#7a5a38'); men(k, { tunic: '#a8493a', hat: '#a08a50' }, [[-0.2, z - 0.15, 1.75], [0.2, z + 0.1, 1.75]], 0.45); } men(k, { tunic: '#a8493a', hat: '#a08a50' }, [[-0.4, -0.6, 0.86], [0.4, -0.3, 0.86], [-0.4, 0.3, 0.86], [0.4, 0.5, 0.86]], 0.45); mast(k, -0.35, 2.5, 0.06); k.box(V(0, 2.25, -0.35), [1.7, 0.14, 0.14], '#e6dcc0'); oars(k, k.hi ? 11 : 6, -2.0, 2.0, 0.7, 0.55, 0.85); oars(k, k.hi ? 10 : 5, -1.9, 1.9, 0.66, 0.32, 0.8); });
 
-Figures.model('galley-league', 3, galley(['#2c5aa0', '#f0d27a']));
-Figures.model('galley-ottoman', 3, galley(['#2e7d4a', '#f0d27a']));
+Figures.model('galley-league', 3, galley('furled', ['#2c5aa0', '#f0d27a']));
+Figures.model('galley-ottoman', 3, galley('furled', ['#2e7d4a', '#f0d27a']));
 // oars along both sides, from a deck's edge at half width x and height y
 const oars = (k, n, z0, z1, x, y, out = 0.7) => { k.at(oar); for (let i = 0; i < n; i++) for (const s of [-1, 1]) { const z = z0 + i * (z1 - z0) / (n - 1); k.limb(V(s * x, y, z), V(s * (x + out), -0.05, z + 0.1), 0.02, 0.03, wood, 1, 3); } k.at(still); };
 const junkSail = (k, z, h, color) => { mast(k, z, h); k.box(V(0.05, h * 0.62, z - 0.05), [h * 0.5, h * 0.56, 0.03], color, 0, 0.45); if (k.hi) for (let i = 0; i < 5; i++) k.box(V(0.05, h * (0.38 + i * 0.12), z - 0.07), [h * 0.52, 0.02, 0.02], '#5b3a26', 0, 0.45); };

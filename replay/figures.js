@@ -330,6 +330,7 @@ void act(inout vec3 p, inout vec3 n){
   if (uHorse > .5) { if (t < 11. || t == 15. || t == 16.) { turnX(p, n, .075 * g * sin(ph + 2.2), vec2(.6, 0.)); } p.y += .05 * g * (sin(ph * 1. + .6) * .5 + .5); }
   else { turnX(p, n, -(.13 * g + .14 * f), vec2(.48, 0.)); p.y += .03 * g * abs(cos(ph)) - .02 * f; p.x += .012 * sin(ph) * g; }
 }`;
+const made = new Set(); // names taken by machines and ships
 const clock = { value: 0 }, rig = { elephant: 1, elephantPlates: 1, cattle: 1, cattleBlack: 1, cattleWhite: 1 }, smoke = { elephantPlates: 1 }, throws = { veles: 'javelin', velesPlain: 'javelin', spearman: 'javelin', numidian: 'javelin', slinger: 'sling', catapult: 'stone', trebuchet: 'stone' }; // rig: 0 on foot, 1 horse or elephant, 2 machine, 3 ship
 for (const name of ['eques', 'allyRider', 'celtRider', 'spanishRider', 'numidian']) rig[name] = 1;
 function animate(material, horse, st) {
@@ -356,13 +357,14 @@ window.Figures = {
   // what a look sends at the enemy: arrow, javelin, sling, stone, shot (musket), bullet (rifle), shell (guns, tanks, warships), bomb (aircraft) or nothing
   shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
-  model(name, kind, draw, puff = 0) { looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
+  model(name, kind, draw, puff = 0) { made.add(name); looks[name] = draw; rig[name] = kind; style[name] = 1; smoke[name] = puff; },
   bombs(name) { throws[name] = 'bomb'; }, // an aircraft that drops bombs
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {
     const full = (name, seen = 0) => { const o = outfits[name]; return !o || seen > 5 ? {} : { ...(o.like ? full(o.like, seen + 1) : {}), ...o }; };
     for (const name of Object.keys(outfits)) {
       const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
+      if (made.has(name)) console.warn(`outfits.json hides the model "${name}": give one of them another name`);
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
       const fires = /musket|handgun|rifle|smg|ak47|panzerfaust/.test(o.weapon); smoke[name] = fires ? (/musket|handgun/.test(o.weapon) ? 1 : 0.4) : 0;
       throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;

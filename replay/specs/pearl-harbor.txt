@@ -49,6 +49,6 @@ unit u_c b ship 60 steam -350,-900,0,1100,500 Cruisers, destroyers and others ::
 . | . | !*0.95 | !*0.93 | . | .
 unit u_a b plane 200 p-40 -500,1500,180,700,300 Aircraft on the ground :: They stood close together, to protect them against sabotage.
 . | !*0.7 | !*0.4 | !*0.2 | . | .
-unit u_f b gun 30 flak-88@#6b6547 -300,900,180,1600,60 Anti-aircraft guns :: 
+unit u_f b gun 30 aa-gun-3-inch -300,900,180,1600,60 Anti-aircraft guns :: 
 . | . | !. | !. | . | .
 doubt disputed Did Washington know? :: American experts had read Japanese diplomatic messages and expected war, but nothing that named Pearl Harbor has ever been found. Nearly all historians reject the idea of a plot.

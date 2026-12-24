@@ -39,7 +39,7 @@ unit p_ar b light 2000 persian-archer -150,440,180,1300,30 Archers :: They had o
 -150,340 | . | !-150,120 *0.9852 | ~-150,700 *0.926 | ~200,1900 *0.889 | ~600,3300 *0.8151
 unit p_cv b horse 800 persian-rider 560,2700,200,300,60 Horsemen :: Whether they were still ashore is one of the puzzles of the battle.
 . | 640,3300 | . | . | . | .
-unit p_sh b ship;wet 120 galley 900,3300,130,1500,150 Persian ships :: Drawn up along the northern beach. Herodotus counts 600 in all.
+unit p_sh b ship;wet 120 trireme 900,3300,130,1500,150 Persian ships :: Drawn up along the northern beach. Herodotus counts 600 in all.
 . | . | . | . | . | !1250,3150 *0.9926
 
 doubt disputed The date :: The battle is usually placed on 12 September 490 BC. A date in August is also defended.

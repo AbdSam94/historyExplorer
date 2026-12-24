@@ -58,12 +58,12 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 - `"extra": true` on a unit leaves its men out of the total and the losses of its side. `"strengthNote"` on a side is a short text under its total.
 
 `"flag": "#1f1f1f"` (or a list of colours) on a unit: some of its men carry flags in 3D. War rockets on a stand: `rocket-stand-1813`, `rocket-stand-1879` (kind `gun`).
-Sail ships of the line: `sail`, `sail-nelson` (yellow and black), `sail-french`, `sail-spanish`. Galleys with banners: `galley-league`, `galley-ottoman`. Outfits may also have `patches` (list of colours), `armband`, `spots` (animal skin on the cloak) and the weapon `panzerfaust`.
+Sail ships of the line: `sail`, `sail-nelson` (yellow and black), `sail-french`, `sail-spanish`. Galleys: `galley` (one lateen sail set), `galley-rowed` (the sail rolled up, for a fight under oars), `galley-league` and `galley-ottoman` (the same with banners). Ancient ships: `trireme`, `trireme-battle`. Outfits may also have `patches` (list of colours), `armband`, `spots` (animal skin on the cloak) and the weapon `panzerfaust`.
 
 Named types (machines.js) come first; the plain names below them are for units without a known type.
-- tank: t-34, t-34-85, t-34-white, kv-1, panzer-iii, panzer-iv (both also -sand), panzer-iv-late, tiger, tiger-grey, sherman, sherman-sand, sherman-late, super-sherman, chaffee, chaffee-nationalist, pershing, patton, patton-sand, crusader, m13-40, chi-ha, t-54, t-55, t-62, centurion, mark-i
+- tank: t-34, t-34-85, t-34-white, kv-1, panzer-iii, panzer-iv (both also -sand), panzer-iv-late, tiger, tiger-grey, sherman, sherman-sand, sherman-late, super-sherman, chaffee, chaffee-nationalist, pershing, patton, patton-sand, crusader-tank, m13-40, chi-ha, t-54, t-55, t-62, centurion, mark-i
 - plane: stuka, bf-109, he-111, ju-88, ju-52, spitfire, hurricane, hurricane-sand, kittyhawk, p-40, boston, lancaster, flying-fortress, thunderbolt, mustang, mustang-china, dauntless, devastator, hellcat, corsair, zero, val, kate, il-2, yak-1, i-16, i-15, bearcat, invader, dakota, skyraider, phantom, phantom-israel, skyhawk, mirage, mig-17, mig-21, su-7, huey
-- gun: field-cannon (1700 to 1815), napoleon, parrott, rifled-gun, gatling, maxim-1898, siege-mortar, gun-1900, gun-75, gun-77, howitzer-heavy, howitzer-11-inch, maxim, vickers, mortar, zis-3, pak-40, flak-88, 25-pounder, howitzer-105, gun-122, katyusha. `field-cannon@#9c3b2e@tricorne` gives the men a coat colour and, if wanted, a `helmet` from the list above.
+- gun: field-cannon (1700 to 1815), napoleon, parrott, rifled-gun, gatling, maxim-1898, siege-mortar, gun-1900, gun-75, gun-77, howitzer-heavy, howitzer-11-inch, maxim, vickers, mortar, zis-3, pak-40, flak-88, aa-gun-3-inch (American, 1941), 25-pounder, howitzer-105, gun-122, katyusha. `field-cannon@#9c3b2e@tricorne` gives the men a coat colour and, if wanted, a `helmet` from the list above.
 - ship: panokseon, turtle-ship, atakebune, sekibune, galleass
 - `sortie: {radius, bombs, r, f}` on an aircraft unit: it circles in waves during its `fight` times and drops bombs. Without `r` and `f` the circle lies round the unit's own place.
 
@@ -71,7 +71,7 @@ Plain names:
 Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the viewer draws at most a few dozen and `each` overrides that. `size` scales a unit.
 - gun: field-gun, siege-gun, bombard, machine-gun, cannon, howitzer, catapult, trebuchet, siege-tower
 - chariot: chariot, scythed-chariot
-- ship: canoe, galley, brigantine, trireme, round-ship, carrack, junk, sail, frigate, steam, ironclad, battleship, carrier. Lost ships sink. `kind: ship` needs `land.water`.
+- ship: canoe, galley, galley-rowed, brigantine, trireme (under sail), trireme-battle (mast down, three rows of oars), round-ship, carrack, junk, sail, frigate, steam, ironclad, battleship, carrier. Lost ships sink. `kind: ship` needs `land.water`.
 - tank: tank, tank-grey, tank-sand, tank-ww1
 - plane: plane, plane-blue, plane-pale, biplane, bomber, jet. `altitude` in viewer metres, default 260.
 

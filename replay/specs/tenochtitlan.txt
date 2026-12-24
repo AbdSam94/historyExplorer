@@ -47,7 +47,7 @@ unit s_ol a foot 400 spanish-1520:.8,spanish-1520-gun:.1,spanish-1520-crossbow:.
 . | !200,-2600 *0.99 | !110,-1250 *0.95 | !60,-350 *0.75 | !30,350 *0.7 | 0,550
 unit s_oh a horse 86 spanish-1520-rider 520,-4750,-3,120,60 Riders :: All the horsemen of the three camps together. On the causeways they were of little use.
 . | 230,-4000,-3,60,120 | 200,-3000 | . | !40,-250,0,120,60 *0.9 | 20,150
-unit s_og a gun 3 cannon 330,-4800,-3,60,20 Cannon :: Cortés had 18 guns in all, some of them on the ships.
+unit s_og a gun 3 culverin@#7a5a3a@kettle 330,-4800,-3,60,20 Cannon :: Cortés had 18 guns in all, some of them on the ships.
 . | !240,-3000 | !130,-1450 | !80,-650 | !40,-50 | .
 unit s_os a foot 20000 tlaxcalan 420,-5200,-3,300,300 Allies from Chalco and Huexotzinco :: 
 . | 260,-3300,-3,90,900 | !130,-1600,-3,90,900 *0.97 | !80,-900,0,300,500 *0.93 | !50,100,0,900,300 *0.86 | !20,380 *0.85

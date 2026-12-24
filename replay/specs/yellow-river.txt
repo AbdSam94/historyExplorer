@@ -27,7 +27,7 @@ unit m_r a horse 14000 horse-archer 3216,-3958,350,1000,220 Right wing :: Archer
 2841,-2929 | 2392,-2346,270 | 1688,-85,0 | !1163,1682,340 *0.9521 | !1452,3326,320 *0.9361 | 1492,776
 unit m_f a foot 6000 jin-foot 1991,-4170,0,600,160 Engineers and foot :: They stay with their machines at the walls.
 1834,-3575 | !1770,-3318 *0.968 | . | . | !1706,-3062 *0.9201 | .
-unit m_t a gun 30 trebuchet 1708,-4367,0,500,50 Stone throwers :: The number is a guess.
+unit m_t a gun 30 traction-trebuchet 1708,-4367,0,500,50 Stone throwers :: The number is a guess.
 1614,-3702 | !. | !. | !. | !. | .
 unit x_c b foot 28000 jin-foot 547,5001,160,1600,300 Relief army, centre :: Foot soldiers from every town that was left.
 - | 331,4456,160 | 71,3056,170 | !-115,2755,175 *0.6409 | !~376,4332,0 *0.3267 | ~673,5140 *0.2818

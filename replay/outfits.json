@@ -1006,7 +1006,7 @@
   "model": "steam"
  },
  "trireme": {
-  "model": "galley"
+  "model": "trireme"
  },
  "frigate": {
   "model": "sail"
