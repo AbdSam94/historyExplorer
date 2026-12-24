@@ -51,3 +51,4 @@ unit o_t b horse 6000 horse-archer 2100,900,180,600,150 Tatars :: They took litt
 unit o_j b foot 12000 janissary -500,1500,150,600,150 Janissaries in the trenches :: Still attacking the city when the relief army came down.
 !. *0.98 | !. *0.96 | !. *0.94 | !. *0.92 | !*0.8 | !~600,3300,-10 *0.55
 doubt disputed Ottoman numbers :: Estimates of the siege army start at 90,000 and go far higher. The part that fought the relief army is put at 28,000 to 50,000. The replay shows 48,000.
+doubt guess The coats :: The colours of the Imperial, Saxon, Bavarian and Polish coats are assumed.

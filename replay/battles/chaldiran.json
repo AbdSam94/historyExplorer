@@ -1990,7 +1990,9 @@
    ],
    "r": -650.0,
    "f": -330.0,
-   "note": "Carts tied together in front of the guns and Janissaries. Their exact line is not known."
+   "note": "Carts tied together in front of the guns and Janissaries. Their exact line is not known.",
+   "style": "wagons",
+   "cover": false
   }
  ],
  "alternatives": [],

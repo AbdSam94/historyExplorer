@@ -25,17 +25,17 @@ unit p_l a foot 1580 militia,french-line -900,-900,-10,600,110 La Mar's Peruvian
 . | . | !-900,-950 *0.87 | !. *0.84 | !-1000,-300 *0.83 | -900,400
 unit p_r a foot 1700 french-line -100,-1700,0,600,110 Lara's reserve :: 
 . | . | !-650,-1150,-10 *0.94 | . | -500,-300 *0.92 | -300,500
-unit p_m a horse 1000 hussar,cossack -50,-1100,0,500,90 Miller's cavalry :: William Miller was an Englishman. His riders came from Colombia, Peru and Argentina.
+unit p_m a horse 1000 hussar,llanero -50,-1100,0,500,90 Miller's cavalry :: William Miller was an Englishman. His riders came from Colombia, Peru and Argentina.
 . | . | . | !150,150 *0.96 | !150,900 *0.94 | 200,1300
 unit p_g a gun 1 field-cannon@#2b3a5c@shako 200,-800,0,20,10 One gun :: The patriots had only one gun left.
 . | . | !. | !. | . | .
-unit r_v b foot 2006 royal-foot,redcoat -1700,1300,190,600,110 Valdés's vanguard :: 
+unit r_v b foot 2006 royalist-1818,spanish-line-1815 -1700,1300,190,600,110 Valdés's vanguard :: 
 -1700,900 | . | !-1050,-650,190 *0.93 | !. *0.88 | ~-1500,800 *0.72 | *0.55
-unit r_m b foot 2000 royal-foot,redcoat 0,1700,180,600,120 Monet's division :: 
+unit r_m b foot 2000 royalist-1818,spanish-line-1815 0,1700,180,600,120 Monet's division :: 
 . | . | 0,1300 | !50,600 *0.75 | ~-100,1900 *0.6 | *0.45
-unit r_vi b foot 1700 royal-foot,redcoat 800,1700,180,600,120 Villalobos's division :: 
+unit r_vi b foot 1700 royalist-1818,spanish-line-1815 800,1700,180,600,120 Villalobos's division :: 
 . | . | 800,1200 | !700,680 *0.65 | ~600,2000 *0.52 | *0.4
-unit r_c b foot 1200 royal-foot 400,2300,180,500,120 Carratalá's reserve :: 
+unit r_c b foot 1200 royalist-1818 400,2300,180,500,120 Carratalá's reserve :: 
 . | . | 400,1800 | 400,1400 | !*0.8 | *0.5
 unit r_f b horse 1300 hussar 300,2000,180,500,90 Ferraz's cavalry :: 
 . | . | 350,1600 | !300,600 *0.8 | ~300,2100 *0.65 | *0.5

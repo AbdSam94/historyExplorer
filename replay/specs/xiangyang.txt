@@ -23,7 +23,7 @@ phase 120 1272: three thousand volunteers :: About 100 paddle boats with 3,000 m
 phase 120 Early 1273: a new machine :: Two engineers from Persia build a stone thrower with a heavy counterweight. It throws bigger stones than any machine in China. :: attested=The counterweight machines. ; disputed=Who designed them. Muslim and Chinese books give different names.
 phase 90 Fancheng falls :: The walls of Fancheng break within days, and the Yuan army storms in. The bridge is gone, and Xiangyang can only watch. :: attested=The fall of Fancheng within days. ; approximate=The end of the bridge.
 phase 90 14 March 1273: the gate opens :: One stone brings down a tower in Xiangyang. Governor Lü Wenhuan, alone for years, surrenders and enters Kublai's service. Six years later the Song dynasty is gone. :: attested=The surrender on 14 March and Lü's new post.
-unit y_n a foot 30000 chinese-ancient 94,-2446,0,1300,220 Liu Zheng's northern Chinese :: Liu had once served the Song himself.
+unit y_n a foot 30000 jin-foot 94,-2446,0,1300,220 Liu Zheng's northern Chinese :: Liu had once served the Song himself.
 94,-1724 | . | . *0.9622 | !94,-1557 *0.9243 | !94,-1029,0,900,220 @0-0.5 *0.8235 | .
 unit y_w a horse 20000 mongol 3398,167,270,1000,220 Aju's horsemen, west :: Aju was the grandson of the famous general Subutai.
 1604,612 | . | . | . | . *0.9874 | 1133,723
@@ -35,11 +35,12 @@ unit y_f a ship;wet 5000 junk -1840,1557,150,300,900 The river fleet :: Built in
 . | !*0.937 | !*0.8991 | . | . | .
 unit y_t a gun 40 trebuchet 566,-1779,0,500,60 Counterweight machines :: Later called Muslim trebuchets in Chinese.
 - | - | - | !330,-1473 @0-0.4 | !. | !0,-1112 @0-0.5
-unit s_x b foot 18000 chinese-crossbow,han-foot -330,723,0,800,500 Garrison of Xiangyang :: With food for years, but no salt or cloth.
+unit s_x b foot 18000 chinese-crossbow,song-foot -330,723,0,800,500 Garrison of Xiangyang :: With food for years, but no salt or cloth.
 . | . *0.9202 | . *0.8632 | . *0.8175 | . *0.7947 | . *0.7719
-unit s_f b foot 7000 chinese-crossbow,han-foot 94,-834,180,800,240 Garrison of Fancheng :: The smaller city on the northern bank.
+unit s_f b foot 7000 chinese-crossbow,song-foot 94,-834,180,800,240 Garrison of Fancheng :: The smaller city on the northern bank.
 . | . *0.9316 | . *0.886 | !*0.7149 | !*0.02 | .
-unit s_r b foot 12000 han-foot -4153,4337,320,700,200 Relief army :: Several armies in different years.
+unit s_r b foot 12000 song-foot -4153,4337,320,700,200 Relief army :: Several armies in different years.
 - | !-3020,2335,320 @0-0.6 *0.3728 | ~-4153,4337,140 *0.3386 | - | - | -
 unit s_v b ship 100 junk -2548,4003,0,140,400 The volunteers' boats :: Boats with paddle wheels, tied three together.
 - | . | !-1321,-56,320,140,300 @0-0.8 *0.4298 | *0.02 | . | .
+doubt guess How many Song soldiers :: No total was found for the two garrisons. One summary says 8,000, but in March 1270 a commander went out with 10,000 men, so there were more. The 25,000 in the cities and the 12,000 of the relief are guesses.

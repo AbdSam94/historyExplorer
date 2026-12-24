@@ -10,6 +10,7 @@ city Athens 37.975 23.734 Burned twice by the Persians in ten months
 city Thebes 38.320 23.317 Fought on the Persian side
 place town -1500 -1500 Plataea :: The town the battle is named after.
 river 25 -2500,500 0,500 2500,500 Asopos river :: The line between the two armies for more than a week.
+place water 1800 -700 Gargaphian spring :: The Greeks drank from it until Persian riders spoiled it. Position approximate.
 place camp 550 3000 Persian fort :: A wooden stockade north of the river. Position approximate.
 place hill 700 -1700 Slopes of Cithaeron :: The Greeks' first, safer position.
 phase 200 06:00 Masistius falls :: The Greeks stay on the rough lower slopes. Persian horsemen ride up in waves and throw javelins until their leader, Masistius, is thrown from his horse and killed by Athenians. :: attested=The cavalry raids and the death of Masistius (Herodotus). ; disputed=Army sizes. About 80,000 Greeks and up to 100,000 on the Persian side are used here.
@@ -39,4 +40,4 @@ unit p_art b foot 20000 persian-foot -100,3300,180,900,200 Corps of Artabazus ::
 unit p_gr b foot 13000 hoplite -1100,1900,180,700,80 Thebans and other Greek allies :: Greeks on the king's side, facing Athens.
 . | -1050,850 | . | !-500,-820 *0.9783 | !-650,-100 *0.924 | ~-1100,2900 *0.8914
 unit p_cav b horse 5000 persian-rider 700,300,180,900,120 Persian cavalry :: It could hurt an army that stood still, but not break it.
-!300,-1450 *0.9674 | !1500,100 | 300,300 | !1700,-900,220 *0.9566 | 900,1300,180 | ~-500,3300 *0.8914
+!300,-1450 *0.9674 | !1950,-620,220,500,120 | 300,300 | !1700,-900,220 *0.9566 | 900,1300,180 | ~-500,3300 *0.8914

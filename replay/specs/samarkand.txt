@@ -31,7 +31,7 @@ unit m_e a horse 5000 mongol 2785,-1946,300,700,180 Eastern wing :: They came ro
 1928,-1205,290 | . | !928,-1297,270 *0.967 | 1428,-649,280 | . | .
 unit m_p a foot 5000 citizen -2214,-2502,45,800,160 Prisoners with banners :: From Bukhara and Otrar, forced to walk in front.
 -1428,-1575,45 | . | . | . | !0,232,0,400,90 @0.2-0.7 *0.9176 | -1000,-1205
-unit m_t a gun 20 catapult -2928,-1575,60,300,40 Machines :: For stones and burning oil. The number is a guess.
+unit m_t a gun 20 traction-trebuchet -2928,-1575,60,300,40 Machines :: For stones and burning oil. The number is a guess.
 - | - | -1000,-927,60 | -428,93,45 @0.4-1 | !-214,185,20 | .
 unit k_e b elephant 20 war-elephant 143,-602,180,400,40 War elephants :: From India, the pride of the garrison.
 . | !286,-1483,180 | !~143,-834,0 *0.6929 | 214,-463 | . | ~1714,-2224,150 *0.6161

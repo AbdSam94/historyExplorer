@@ -97,7 +97,8 @@
      "",
      ""
     ]
-   ]
+   ],
+   "strengthNote": "Part of 120,000 to 300,000"
   }
  },
  "numbers": {
@@ -2897,6 +2898,18 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "steam",
+   "r": -140,
+   "f": 120,
+   "width": 60,
+   "depth": 40,
+   "from": "08:00",
+   "until": "23:59",
+   "note": "Hot springs at the foot of the cliff."
+  }
  ],
  "sky": [
   {

@@ -51,6 +51,14 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 - `fight` (thrust, slash, throw, sling, shoot) is worked out from the weapon if left out. Muskets and rifles give off smoke when the unit fights.
 
 ## Machines
+- Ships by period: `galleon` (Spanish), `galleon-english`, `carrack`, `round-ship`, `river-boat`, `river-boat-viet`, `japan-boat` (red flag), `japan-boat-white`, `fire-boat`, `river-ironclad`, `assault-boat`, `landing-craft`. Boats that carry men: `amtrac`, `landing-boat`, `ship-boat-red`, `ship-boat-khaki`, `ship-boat-turk`.
+- `"craft": "amtrac"` on a unit: while it is on the sea, up to 16 of these boats are drawn instead of its men. Any ship model works. Tanks use `landing-craft` without being told. Foot soldiers and riders without `craft` wade, so give every unit that crosses deep water a `craft`.
+- `traction-trebuchet` (pulled by men, before about 1200 in Europe and with the Mongols), `trebuchet` (with a weight). `legionaryOverhead`: shield held over the head; any outfit can have `overhead: true`.
+- `"extra": true` on a unit leaves its men out of the total and the losses of its side. `"strengthNote"` on a side is a short text under its total.
+
+`"flag": "#1f1f1f"` (or a list of colours) on a unit: some of its men carry flags in 3D. War rockets on a stand: `rocket-stand-1813`, `rocket-stand-1879` (kind `gun`).
+Sail ships of the line: `sail`, `sail-nelson` (yellow and black), `sail-french`, `sail-spanish`. Galleys with banners: `galley-league`, `galley-ottoman`. Outfits may also have `patches` (list of colours), `armband`, `spots` (animal skin on the cloak) and the weapon `panzerfaust`.
+
 Named types (machines.js) come first; the plain names below them are for units without a known type.
 - tank: t-34, t-34-85, t-34-white, kv-1, panzer-iii, panzer-iv (both also -sand), panzer-iv-late, tiger, tiger-grey, sherman, sherman-sand, sherman-late, super-sherman, chaffee, chaffee-nationalist, pershing, patton, patton-sand, crusader, m13-40, chi-ha, t-54, t-55, t-62, centurion, mark-i
 - plane: stuka, bf-109, he-111, ju-88, ju-52, spitfire, hurricane, hurricane-sand, kittyhawk, p-40, boston, lancaster, flying-fortress, thunderbolt, mustang, mustang-china, dauntless, devastator, hellcat, corsair, zero, val, kate, il-2, yak-1, i-16, i-15, bearcat, invader, dakota, skyraider, phantom, phantom-israel, skyhawk, mirage, mig-17, mig-21, su-7, huey
@@ -82,6 +90,15 @@ Use these names in `look`. `men` counts guns, ships, tanks or aircraft; the view
 
 - `kind: "stakes"` with `line`: sharpened stakes that point to the left of the line's direction (drawn from left to right as the defenders see it). `style: "beach"` makes steel and log obstacles, `style: "abatis"` felled trees. `rows`, `from` and `until` are optional. A place without `name` gets no label.
 - `ruin: [["09:06", 0], ["12:00", 0.35]]` on a town or city: how much of it is destroyed at that time, with fire and smoke while the share grows.
+- `kind: "camels"` with `count`, `width`, `depth`: camels lying down.
+- `land.crops: [[[r, f], ...]]`: fields of tall crops. They are trampled where units walk. `land.swell` (0 to 1.3): long waves, ships rise and fall.
+- A wall with `style: "wagons"` is a line or ring of wagons tied together (`cover: false` for open carts), `style: "plain"` a low wall without towers.
+- Town styles `brick` (about 1860 to 1925) and `inca`, landmarks `inca` and `keep` (Japanese castle).
+- A wall with `style: "palisade"` is a fence of pointed logs. For earthworks open at the back use a `trench` whose `line` leaves the back out.
+
+## Effects
+`effects` in the battle file: single events that a source names, drawn in 2D and 3D. Each has `kind`, `r`, `f`, `from`, `until` (clock times), and where it fits `width`, `depth`, `face` (degrees, like units), `count` and a `note`. Use them only with a source.
+- `gas` (yellow-green cloud), `fire` (burning grass with smoke), `steam` (hot springs), `flame` (`count` flamethrowers that point to `face`), `mine` (one explosion at `from`, `width` of the crater), `searchlights` (`count` beams with `reach`, seen only at night), `rockets` (`count` a second, `to: [r, f]`).
 
 ## Ground in 2D
 `ground.js` paints it from the same terrain as 3D: colour by height, shade, height lines, fields, trees, rivers, coasts. `land.woods: [[[r, f], ...]]` are wood outlines. `land.marsh: [[[r, f], ...]]` (outlines) and `land.roads: [[[r, f], ...]]` (lines) are drawn in both views when the sources give them. `land.fields` from 0 to 1 says how much farmland there is; use 0 in deserts.

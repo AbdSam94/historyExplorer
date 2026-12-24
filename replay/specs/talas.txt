@@ -25,11 +25,11 @@ unit a_r a horse 5000 arab-rider:0.75,arab-mail-rider:0.25 950,-1000,0,600,90 Ca
 950,-450 | !850,-120 *0.9481 | !. *0.917 | !850,120,-20 *0.8651 | !600,420,-60 *0.8237 | 300,2300,0
 unit a_k a horse 6000 horse-archer -500,1300,180,900,150 Karluks :: Turkish horsemen who came with the Chinese. They are drawn in the winner's colour from the start.
 -500,900 | . | . | !-150,480 *0.9378 | !-50,520 *0.8963 | -200,2100,0
-unit t_c b foot 12000 chinese-ancient 0,900,180,1000,80 Tang infantry :: Long marches had tired them.
+unit t_c b foot 12000 tang-foot 0,900,180,1000,80 Tang infantry :: Long marches had tired them.
 0,350 | !0,70 *0.8833 | !0,90 *0.8 | !0,150 *0.4667 | !0,280,180,500,200 *0.02 | ~100,2700,0 *0.02
 unit t_x b light 3000 chinese-crossbow 0,1050,180,900,50 Crossbowmen :: Their bolts went through armour.
 0,480 | !0,200 *0.9167 | !. *0.8667 | !0,260 *0.5 | !0,300,180,400,80 *0.0333 | ~100,2850,0 *0.02
-unit t_h b horse 3000 persian-cataphract 750,1000,180,500,90 Tang cavalry :: Heavy horsemen under Li Siye.
+unit t_h b horse 3000 tang-rider 750,1000,180,500,90 Tang cavalry :: Heavy horsemen under Li Siye.
 800,420 | !780,120 *0.8833 | !. *0.8 | !700,250 *0.5833 | !300,650,180 *0.3333 | ~300,3300,0 *0.1667
 unit t_f b horse 6000 persian-rider -950,1000,180,600,90 Men of Ferghana :: Allies from a nearby valley.
 -950,420 | !-850,120 *0.9167 | !. *0.8667 | !-800,300 *0.75 | ~-500,1500,0 *0.5333 | ~0,3400,0 *0.3667

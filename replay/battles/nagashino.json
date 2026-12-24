@@ -2983,11 +2983,14 @@
  "places": [
   {
    "name": "Nagashino Castle",
-   "kind": "fort",
+   "kind": "town",
    "r": 49.0,
    "f": 3489.0,
    "note": "Five hundred defenders held it against the whole Takeda army.",
-   "size": 190
+   "size": 190,
+   "style": "asia",
+   "landmark": "keep",
+   "count": 5
   },
   {
    "name": "Mount Tobigasu",

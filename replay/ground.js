@@ -50,6 +50,7 @@ window.makeRelief = ({ B, T, sn, cs }) => {
   const shore = wetPart ? trace(T.water + 0.5) : null;
 
   const shape = (line, close) => { const p = new Path2D(); line.forEach((q, i) => i ? p.lineTo(...q) : p.moveTo(...q)); if (close) p.closePath(); return p; };
+  const crops = (L.crops || []).map(w => shape(world(w), true));
   const woods = (L.woods || []).map(w => shape(world(w), true)), roads = (L.roads || []).map(r => shape(world(r.line || r))), marsh = (L.marsh || []).map(m => { const line = world(m), xs = line.map(q => q[0]), zs = line.map(q => q[1]), in2 = (x, z) => { let on = false; for (let i = 0, j = line.length - 1; i < line.length; j = i++) if ((zs[i] > z) !== (zs[j] > z) && x < (xs[j] - xs[i]) * (z - zs[i]) / (zs[j] - zs[i]) + xs[i]) on = !on; return on; }, x0 = Math.min(...xs), x1 = Math.max(...xs), z0 = Math.min(...zs), z1 = Math.max(...zs), gap = Math.max(70, Math.sqrt((x1 - x0) * (z1 - z0) / 500)), tufts = []; for (let x = x0, n = 0; x < x1; x += gap) for (let z = z0; z < z1; z += gap, n++) { const a = x + chance(n) * gap, b = z + chance(n + 0.5) * gap; if (in2(a, b)) tufts.push([a, b]); } return { path: shape(line, true), tufts }; });
   const trees = ['oak', 'olive', 'poplar'].flatMap(n => (T.trees?.[n] || []).map(([x, z, h], i) => [x, z, h, n === 'oak' ? 0 : n === 'olive' ? 1 : 2, chance(i + h)])).sort((a, b) => a[4] - b[4]); // in a mixed order, so that any first part of the list is an even sample
 
@@ -61,6 +62,7 @@ window.makeRelief = ({ B, T, sn, cs }) => {
     for (const m of marsh) { g.fillStyle = '#8fb3a470'; g.fill(m.path); if (!small) { const p = new Path2D(), e = Math.max(14, 5 / k); for (const [x, z] of m.tufts) for (const [a, b, c, d] of [[-1, 0, 1, 0], [-0.55, 0, -0.8, -0.7], [0, 0, 0, -1], [0.55, 0, 0.8, -0.7]]) { // reeds stand upright on the page whichever way the field is turned
       const put = (u, v) => [x + (u * cs - v * -sn) * e, z + (u * sn * -1 * -1 + v * cs) * e]; p.moveTo(...put(a, b)); p.lineTo(...put(c, d)); } g.strokeStyle = '#33707a'; g.lineWidth = 1.2 / k; g.stroke(p); } }
     g.lineCap = 'butt'; for (const r of roads) { const w = Math.max(small ? 1.2 : 3.2, 12 * k) / k; g.strokeStyle = '#7a5d3a'; g.lineWidth = w; g.stroke(r); if (!small) { g.strokeStyle = '#f3e4bd'; g.lineWidth = w - 1.6 / k; g.stroke(r); } }
+    for (const c of crops) { g.fillStyle = '#d9b95c90'; g.fill(c); }
     for (const w of woods) { g.fillStyle = small ? '#6b8650b0' : '#7d975a90'; g.fill(w); }
     if (!small) { // round tree tops with a shadow on the side away from the light; from far away fewer and a little larger ones
       const near = trees.filter(([x, z]) => { const r = x * cs + z * sn - view.r, f = x * sn - z * cs - view.f; return Math.abs(r) * k < W / 2 + 20 && Math.abs(f) * k < H / 2 + 20; }), room = Math.round(clamp(W * H / 230, 1500, 6000)), some = near.slice(0, room), shade = new Path2D(), tops = [new Path2D(), new Path2D(), new Path2D()], lit = new Path2D(), least = 2.1 / k;

@@ -131,11 +131,12 @@
   "base": 0,
   "fields": 0,
   "cover": {
-   "olive": 0.5,
-   "oak": 1,
+   "olive": 0.0,
+   "oak": 0.0,
    "bush": 0.2,
    "stone": 0.3,
-   "groves": 30,
+   "groves": 0.0,
+   "poplar": 0.0,
    "open": 2000,
    "hills": 35
   }

@@ -22,6 +22,9 @@ view 3 2700,700,1500,-40,24
 view 4 -2300,650,700,-40,20
 view 5 300,1150,1000,-35,22
 view 6 -3400,1300,2800,-150,28
+flag s_k #1f1f1f
+flag s_g #2e5a3a
+flag s_a #f2efe6
 phase 60 05:00 The river behind them :: On 2 September 1898 Herbert Kitchener stands on the Nile with 25,000 British, Egyptian and Sudanese soldiers. He has machine guns and gunboats. He wants to win back Sudan, which the Mahdi's movement has ruled since 1885. :: attested=The half circle by the river, the gunboats and the size of the army.
 phase 120 A wall of bullets :: At about six the army of the Khalifa Abdullah comes over the plain, with flags and in white cotton. Shells hit it from almost three kilometres away. Nobody gets closer than fifty metres to the British line. In two hours about 4,000 men fall. :: attested=The hour, the distances and the losses of the first attack.
 phase 45 Riders in the hills :: North of the camp Broadwood's horsemen draw thousands of the attackers away with them. The slow camel riders are nearly caught. Two gunboats steam up and save them. :: attested=The retreat to the north and the help of the gunboats.

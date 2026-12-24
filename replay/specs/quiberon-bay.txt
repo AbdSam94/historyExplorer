@@ -13,6 +13,7 @@ city Nantes 47.218 -1.554 The city near the invasion camp
 view 1 -500,-2200,3200,-30,28
 side a #b8322c
 side b #1668a8
+land {"swell":1}
 phase 120 09:00 A gale and a chase :: France plans to land an army in Britain. Its fleet of 21 has slipped out of Brest to fetch the soldiers. Admiral Hawke finds it in a rising storm and signals a general chase. :: attested=The invasion plan, the chase signal at about nine and the storm.
 phase 180 Follow them in :: Admiral Conflans runs for the bay. He is sure that nobody will follow him among the rocks without pilots. Hawke has none, so he follows the French. :: attested=Conflans rounded the rocks called the Cardinals at half past two, with the first shots behind him.
 phase 90 Ships lost with all hands :: The bay is a chaos of wind, waves and guns. The Thésée and the Superbe open their lower gun ports, take in water and sink with almost everybody. The Formidable gives up. :: attested=The two sinkings and the surrender of the Formidable before four o'clock.

@@ -153,6 +153,7 @@
    "open": 2051,
    "hills": 4
   },
+  "swell": 0.7,
   "water": 0,
   "waterColor": "#3f7f92"
  },
@@ -316,7 +317,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
+     "sail-nelson",
      1.0
     ]
    ],
@@ -520,7 +521,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
+     "sail-nelson",
      1.0
     ]
    ],
@@ -753,8 +754,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
-     1.0
+     "sail-french",
+     0.5
+    ],
+    [
+     "sail-spanish",
+     0.5
     ]
    ],
    "fight": [
@@ -1019,8 +1024,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
-     1.0
+     "sail-french",
+     0.5
+    ],
+    [
+     "sail-spanish",
+     0.5
     ]
    ],
    "fight": [
@@ -1187,8 +1196,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
-     1.0
+     "sail-french",
+     0.5
+    ],
+    [
+     "sail-spanish",
+     0.5
     ]
    ],
    "fight": [

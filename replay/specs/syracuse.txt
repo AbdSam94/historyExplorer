@@ -38,7 +38,8 @@ unit s_ar b gun 60 catapult 0,-1300,180,2600,20 Machines of Archimedes :: Catapu
 !. | !. | . | *0.7967 | . | *0.695
 unit s_ort b foot 4000 greek-guard -1000,1150,180,250,150 Garrison of Ortygia :: Under Epicydes, then his officers.
 . | . | . | . | . | !*0.8305
-unit k_him b foot 12000 libyan,spaniard 3600,2600,330,900,120 Himilco's army :: Carthaginian troops and Sicilian allies.
+unit k_him b foot 23000 libyan,spaniard 3600,2600,330,900,120 Himilco's army :: Carthaginian troops and Sicilian allies.
 . | . | . | 2600,2500 | 1200,1900,20 *0.7628 | *0.7289
 unit k_fl b ship 90 quinquereme -3000,3300,340,500,350 Carthaginian ships :: They brought food, then sailed away without a battle.
 . | . | -1000,2000,350 | . | -3200,3000,150 | .
+doubt disputed The relief army :: One account read for this replay gives 23,000 men for Himilco, and the replay shows them. No total was found for the men inside the city, so their 18,000 are a guess.

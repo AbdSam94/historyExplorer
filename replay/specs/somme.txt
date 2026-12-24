@@ -27,6 +27,7 @@ ruin Beaumont-Hamel :: 1=.6 2=.8
 ruin Flers :: 1=.1 4=.4 5=.85
 side a #1668a8
 side b #4d5a52
+effect {"kind":"mine","r":-2500,"f":-560,"width":110,"from":"04:08","until":"04:24","note":"The Hawthorn Ridge mine, ten minutes before the attack."}
 phase 150 04:00 1 July 1916 :: For a week guns have fired at the German trenches. At half past seven the whistles blow. The shelters are deep, and the machine guns are still there. On this one day the British lose 57,000 men, more than 19,000 of them killed. :: attested=The attack and the British losses.
 phase 120 The south gets through :: The French, by the river, and the British next to them take nearly all their goals. On 14 July a surprise attack before dawn breaks into the second line. But the cavalry comes too late. :: attested=The success in the south and the night attack on Bazentin ridge.
 phase 150 Woods and windmills :: Summer turns into a fight for single woods and hills. South Africans hold Delville Wood for six days. Australians take the ruins of Pozières. :: attested=The fights for Delville Wood and Pozières.

@@ -233,11 +233,11 @@
     ]
    ],
    "camera": {
-    "r": -200,
-    "f": -3500,
-    "dist": 4600,
-    "turn": -15,
-    "tilt": 30
+    "r": -3100,
+    "f": -4500,
+    "dist": 2400,
+    "turn": 0,
+    "tilt": 24
    }
   },
   {
@@ -3830,6 +3830,22 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "rockets",
+   "r": -4500,
+   "f": -4700,
+   "width": 600,
+   "count": 10,
+   "to": [
+    -3000,
+    -4700
+   ],
+   "from": "10:30",
+   "until": "10:50",
+   "note": "Katyusha rockets opened the attack of 19 November."
+  }
  ],
  "river": {
   "name": "River Volga",

@@ -13,6 +13,8 @@ place hill 40 -330 Kolonos hill :: The small hill of the last stand, full of Per
 place water 330 600 Malian Gulf :: The sea once came almost to the road. It is dry land today.
 place camp 600 3300 Persian camp :: On the plain near Trachis. Position approximate.
 wall 6 -160,0 170,30 Phocian wall :: An old wall across the pass, repaired by the Greeks.
+effect {"kind":"steam","r":-140,"f":120,"width":60,"depth":40,"from":"08:00","until":"23:59","note":"Hot springs at the foot of the cliff."}
+strength b Part of 120,000 to 300,000
 phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 120,000 to 300,000.
 phase 120 Day one: the Medes attack :: Medes and men of Cissia attack in waves of about 10,000. Their spears are short and their shields light. In the narrow pass numbers do not help them. :: attested=The attacks by Medes and Cissians and their failure. ; disputed=Persian losses.
 phase 120 The Immortals fail too :: Xerxes sends his own guard. The Spartans pretend to run, then turn on the men who chase them. The second day goes no better for the Persians. :: attested=The attack by the Immortals and the false retreats (Herodotus).

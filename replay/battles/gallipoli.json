@@ -1593,7 +1593,8 @@
      0.05
     ]
    ],
-   "from": "06:00"
+   "from": "06:00",
+   "craft": "ship-boat-khaki"
   },
   {
    "id": "b_an",
@@ -1774,7 +1775,8 @@
      0.05
     ]
    ],
-   "from": "06:00"
+   "from": "06:00",
+   "craft": "ship-boat-khaki"
   },
   {
    "id": "b_9",
@@ -1897,7 +1899,8 @@
      0.05
     ]
    ],
-   "from": "11:00"
+   "from": "11:00",
+   "craft": "ship-boat-khaki"
   }
  ],
  "places": [

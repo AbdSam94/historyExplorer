@@ -34,7 +34,7 @@ unit c_c a foot 150000 chinese-1950 -3900,-500,90,1600,220 Central army :: Under
 -2500,-1500 | -200,-1900 *0.98 | !-450,-3000,130,900,200 *0.92 | !-350,-3100 *0.8 | . | .
 unit c_c2 a foot 60000 chinese-1950 -3700,-2600,90,900,200 Central army, southern group :: 
 -2500,-3000 | -1300,-3000 | !-100,-4000,0,900,180 *0.9 | !50,-3750 *0.78 | 700,-3900,170 | .
-unit c_p a foot 60000 militia 3800,5000,200,1500,400 Farmers with carts :: Here only a few of the millions.
+unit c_p a foot 60000 chinese-porter 3800,5000,200,1500,400 Farmers with carts :: Here only a few of the millions.
 . | 4600,3900 | . | 1500,-300,215 @0-1 | -1800,1600,-60 @0-1 | .
 unit c_g a gun 60 howitzer-105@#8a8a5c@cap 4000,4800,190,1500,60 Guns :: Many had been captured in earlier battles.
 4400,3900 | !4200,3100 | . | !-300,-2500,180 @0-1 | !-2600,1100,-160 | !.

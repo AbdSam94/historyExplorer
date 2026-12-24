@@ -4016,7 +4016,9 @@
    ],
    "r": -1900.0,
    "f": -700.0,
-   "note": "Carts tied together with iron chains, with gaps for the riders."
+   "note": "Carts tied together with iron chains, with gaps for the riders.",
+   "style": "wagons",
+   "cover": false
   },
   {
    "name": "Ditch, left",

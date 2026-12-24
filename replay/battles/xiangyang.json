@@ -118,7 +118,7 @@
    [
     "Strength",
     "About 100,000",
-    "About 8,000, plus relief forces"
+    "8,000 or more, plus relief forces"
    ],
    [
     "Losses",
@@ -308,7 +308,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "chinese-ancient",
+     "jin-foot",
      1.0
     ]
    ],
@@ -1200,7 +1200,7 @@
      1.0
     ],
     [
-     "han-foot",
+     "song-foot",
      1.0
     ]
    ],
@@ -1308,7 +1308,7 @@
      1.0
     ],
     [
-     "han-foot",
+     "song-foot",
      1.0
     ]
    ],
@@ -1423,7 +1423,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "han-foot",
+     "song-foot",
      1.0
     ]
    ],
@@ -1828,6 +1828,11 @@
  ],
  "alternatives": [],
  "doubts": [
+  [
+   "guess",
+   "How many Song soldiers",
+   "No total was found for the two garrisons. One summary says 8,000, but in March 1270 a commander went out with 10,000 men, so there were more. The 25,000 in the cities and the 12,000 of the relief are guesses."
+  ],
   [
    "guess",
    "How exact this replay is",

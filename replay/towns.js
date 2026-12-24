@@ -36,7 +36,7 @@ const TENTS = {
   fire: () => kit().tube(4.5, 4.5, 0.8, 0, 0, 0, '#3a322b', 9).pole([-4, 0.6, 0], [4, 2.4, 0], 0.7, '#5a4030').pole([0, 0.6, -4], [0, 2.4, 4], 0.7, '#5a4030').tube(2, 0.2, 6, 0, 1, 0, '#f08a2c', 6).done(),
 };
 const openings = (k, w, h, d, floors = 1, n = 2) => { k.box(3.4, 7, 0.6, w * 0.08, 0, d / 2, DARK).box(3.4, 7, 0.6, -w * 0.08, 0, -d / 2, DARK); for (let f = 0; f < floors; f++) for (let i = 0; i < n; i++) for (const s of [-1, 1]) k.box(2.4, 3, 0.6, s * w * (0.24 + 0.17 * i / Math.max(1, n - 1)), 4.5 + f * (h / floors), d / 2, DARK).box(2.4, 3, 0.6, s * w * (0.24 + 0.17 * i / Math.max(1, n - 1)), 4.5 + f * (h / floors), -d / 2, DARK); return k; };
-const gabled = (wall, roof, w = 28, h = 12, d = 18, rise = 11, floors = 1) => { const k = kit().box(w, h + 6, d, 0, -6, 0, wall); openings(k, w, h, d, floors); return k.roof(w + 1, rise, d + 4, 0, h - 0.8, 0, roof, 0, wall).box(3, rise * 0.75, 3, w * 0.3, h + rise * 0.4, 0, '#8d6f5c').done(); };
+const gabled = (wall, roof, w = 28, h = 12, d = 18, rise = 11, floors = 1, bare = false) => { const k = kit().box(w, h + 6, d, 0, -6, 0, wall); openings(k, w, h, d, floors); k.roof(w + 1, rise, d + 4, 0, h - 0.8, 0, roof, 0, wall); return bare ? k.done() : k.box(3, rise * 0.75, 3, w * 0.3, h + rise * 0.4, 0, '#8d6f5c').done(); };
 const flat = (wall, w, h, d) => { const k = kit().box(w, h + 6, d, 0, -6, 0, wall); openings(k, w, h, d); for (const s of [-1, 1]) k.box(w, 2, 1.4, 0, h, s * (d / 2 - 0.7), wall).box(1.4, 2, d, s * (w / 2 - 0.7), h, 0, wall); return k.box(w * 0.4, 7, d * 0.45, -w * 0.22, h, -d * 0.18, wall).done(); };
 const tiled = (wall, roof, w, h, d) => { const k = kit().box(w + 3, 7, d + 3, 0, -5, 0, '#8f8a80').box(w, h, d, 0, 0, 0, wall); openings(k, w, h, d); return k.roof(w + 9, 4, d + 10, 0, h - 1, 0, roof, 5).roof(w + 1, 8, d - 2, 0, h + 1.6, 0, roof, 3, wall).done(); };
 const block = (wall, w, h, d, floors) => { const k = kit().box(w, h + 6, d, 0, -6, 0, wall).box(w + 1, 1.6, d + 1, 0, h, 0, '#8b8680').box(5, 5, 5, w * 0.2, h, 0, '#7f7a74'); return openings(k, w, h, d, floors, 3).done(); };
@@ -47,6 +47,8 @@ const LAND = {                           // the building that everyone recognise
   ziggurat: () => kit().box(46, 12, 36, 0, -4, 0, '#c9ac7c').box(32, 9, 24, 0, 8, 0, '#cfb487').box(16, 9, 13, 0, 17, 0, '#d8c094').box(5, 7, 1, 0, 17, 6.6, DARK).done(),
   pagoda: () => { const k = kit().box(26, 6, 26, 0, -4, 0, '#8f8a80'); for (let i = 0; i < 4; i++) k.box(17 - i * 2.4, 10, 17 - i * 2.4, 0, 2 + i * 10, 0, '#a8432f').roof(27 - i * 3, 4, 27 - i * 3, 0, 10.5 + i * 10, 0, '#4a5350', 12 - i * 1.4); return k.tube(1, 0.2, 9, 0, 43, 0, '#b89a4a').done(); },
   pyramid: () => { const k = kit(); for (let i = 0; i < 5; i++) k.box(58 - i * 9, i ? 7 : 11, 58 - i * 9, 0, i ? i * 7 : -4, 0, i % 2 ? '#d8cdb4' : '#cabd9f'); for (const s of [-1, 1]) k.box(8, 9, 9, s * 6, 35, -3, s < 0 ? '#b5533c' : '#5b87a0'); for (let i = 0; i < 9; i++) k.box(14, 3.9 * (i + 1), 4, 0, 0, 34 - i * 3, '#e4dbc6'); return k.done(); },
+  inca: () => kit().box(62, 9, 22, 0, -3, 0, '#a0947f').roof(64, 17, 27, 0, 5.4, 0, '#9c8350', 0, '#a0947f').box(4, 6, 0.8, -16, 0, 11.2, DARK).box(4, 6, 0.8, 0, 0, 11.2, DARK).box(4, 6, 0.8, 16, 0, 11.2, DARK).done(),
+  keep: () => { const k = kit(); for (let i = 0; i < 4; i++) k.box(58 - i * 4, 4, 48 - i * 4, 0, -3 + i * 4, 0, '#8f8a80'); for (let i = 0; i < 3; i++) k.box(36 - i * 9, 11, 28 - i * 7, 0, 13 + i * 13, 0, '#f2ede0').box(36.6 - i * 9, 3.4, 28.6 - i * 7, 0, 13 + i * 13, 0, '#3b332b').roof(48 - i * 10, 6, 40 - i * 8, 0, 23 + i * 13, 0, '#4a5350', 12 - i * 2); return k.done(); }, // a Japanese castle of wood and white plaster
   hall: () => gabled('#cdb894', '#8f7a4c', 46, 12, 20, 16), kraal: () => kit().tube(15, 15, 8, 0, -2, 0, '#8a6c45', 14).tube(18, 1, 17, 0, 6, 0, '#a98d56', 14).done(),
   works: () => { const k = kit().box(60, 18, 34, 0, -4, 0, '#a89a8a'); for (let i = 0; i < 4; i++) k.roof(34, 7, 15, 0, 0, 0, '#6d7072'); return kit().box(62, 20, 34, 0, -4, 0, '#a5806a').roof(63, 8, 18, 0, 16, 8.5, '#6d7072', 0, '#a5806a').roof(63, 8, 18, 0, 16, -8.5, '#6d7072', 0, '#a5806a').tube(3, 2.2, 42, 24, 0, -21, '#96654f').tube(3, 2.2, 42, 12, 0, -21, '#96654f').done(); }
 };
@@ -68,6 +70,8 @@ const STYLES = {                         // two or three houses, the landmark, t
   asia: { homes: () => [tiled('#e4d8c0', '#4d5557', 26, 11, 17), tiled('#cbb28a', '#5a5a52', 22, 10, 16)], mark: 'pagoda', roof: '#4d5557' },
   africa: { homes: () => [kit().tube(9, 9, 8, 0, -2, 0, '#9a7a4e', 12).tube(12, 0.6, 12, 0, 6, 0, '#a98d56', 12).box(3, 5, 1, 0, 0, 9, DARK).done()], mark: 'kraal', roof: '#8f7442' },
   aztec: { homes: () => [flat('#eee6d4', 24, 11, 22), flat('#e3d5b8', 20, 11, 20)], mark: 'pyramid', roof: '#d9cba9' },
+  brick: { homes: () => [gabled('#b5705a', '#5e5550', 28, 24, 19, 8, 3), gabled('#d9c7a8', '#7c4334', 26, 19, 18, 9, 2), gabled('#a8624c', '#4f4a48', 32, 27, 20, 7, 3)], mark: 'church', roof: '#8a5a4a' }, // towns of about 1860 to 1925
+  inca: { homes: () => [gabled('#a89c88', '#9c8350', 30, 9, 17, 14, 1, true), gabled('#b3a791', '#8f774a', 24, 9, 16, 13, 1, true)], mark: 'inca', roof: '#8f774a' },
   modern: { homes: () => [block('#cfc4b2', 28, 34, 20, 4), block('#bda893', 34, 26, 20, 3), gabled('#d9cbb4', '#8b5442', 28, 19, 19, 9, 2)], mark: 'church', roof: '#8d7f72' }
 };
 // the landmark only where and when there were such buildings
@@ -95,7 +99,7 @@ function styleOf(B, p) {
   if (STYLES[p.style || B.style]) return p.style || B.style;
   const year = yearOf(B), [lat, lon] = B.locator.at;
   if (lon < -30 && lon > -140) return year < 1535 ? (lat > 10 ? 'aztec' : 'ancient') : lat < 30 ? 'south' : p.kind === 'city' && year > 1900 ? 'modern' : 'europe';
-  if (lon < -140 || year >= 1900 && p.kind === 'city') return 'modern';
+  if (lon < -140 || year >= 1930 && p.kind === 'city') return 'modern'; if (year >= 1900 && p.kind === 'city') return 'brick';
   if (lon > 95) return lat < 19 && lon > 117 && year > 1560 ? 'south' : 'asia';
   if (lon > 26 && lat < 38.5 || lon > 60) return lat < 5 ? 'africa' : year < 640 ? 'ancient' : 'desert';
   if (lat < 37.6 && year < 1900 && lon > -18 && lat < 36.5) return year < 640 ? 'roman' : 'desert';

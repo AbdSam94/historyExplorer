@@ -30,7 +30,7 @@ unit m_r a horse 12000 horse-archer 1668,-3069,340,1100,220 Right wing :: They h
 1513,-326,300 | !2383,976,50 @0.35-1 *0.9531 | 1394,64,310 | . | 1930,-95 | 1448,-271
 unit m_p a foot 4000 citizen 95,-153,320,400,120 People of the city :: Forced to fill the ditch and walk in front.
 - | - | 110,-136,240,300,100 | !127,-208,250,300,50 *0.8242 | . | !111,-267 *0.7656
-unit m_t a gun 25 catapult 191,-1104,0,300,40 Machines :: Stones and fire pots. The number is a guess.
+unit m_t a gun 25 traction-trebuchet 191,-1104,0,300,40 Machines :: Stones and fire pots. The number is a guess.
 - | - | 107,-671,0 | !. | !. | !110,-601
 unit k_s b horse 8000 saracen-rider 191,493,50,800,180 The garrison :: Turkish horsemen of the shah.
 . | !~1870,1697,50 *0.0433 | - | - | - | -

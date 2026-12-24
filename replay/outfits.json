@@ -514,9 +514,10 @@
   "tunic": "#a8322c",
   "trousers": "#d9b14a",
   "helmet": "spiked",
-  "cloak": "#d9b14a",
-  "weapon": "spear",
-  "cloth": "#a8322c"
+  "cloak": "#c9963f",
+  "weapon": "lance",
+  "cloth": "#a8322c",
+  "spots": "#3a2a1c"
  },
  "mughal": {
   "tunic": "#e0b85a",
@@ -766,7 +767,14 @@
   "helmet": "turban",
   "weapon": "spear",
   "shield": "round",
-  "shieldColor": "#7a5a3a"
+  "shieldColor": "#7a5a3a",
+  "patches": [
+   "#23211f",
+   "#d9b23a",
+   "#2f5fa0",
+   "#a8322c",
+   "#23211f"
+  ]
  },
  "ethiopian": {
   "tunic": "#efe8d6",
@@ -1236,7 +1244,7 @@
   "model": "chariot"
  },
  "hittite-chariot": {
-  "model": "chariot"
+  "model": "chariot-three"
  },
  "chinese-chariot": {
   "model": "chariot"
@@ -2758,7 +2766,8 @@
   "helmet": "cap",
   "cap": "#2f2e30",
   "weapon": "rifle",
-  "bayonet": false
+  "bayonet": false,
+  "armband": "#b8322c"
  },
  "italian-1942": {
   "like": "desert-german",
@@ -2811,5 +2820,205 @@
   "shield": "none",
   "helmet": "bare",
   "hair": "#19110c"
+ },
+ "oromo-rider": {
+  "mount": true,
+  "tunic": "#efe8d6",
+  "trousers": "#efe8d6",
+  "skin": "#5b3a28",
+  "hair": "#19110c",
+  "helmet": "bare",
+  "weapon": "spear",
+  "shield": "round",
+  "shieldColor": "#6b4a35"
+ },
+ "llanero": {
+  "mount": true,
+  "pony": true,
+  "tunic": "#d9cdb0",
+  "trousers": "#8a7a5e",
+  "skin": "#a8754f",
+  "helmet": "straw",
+  "cap": "#d9c27a",
+  "cloak": "#7a3f33",
+  "weapon": "lance"
+ },
+ "spanish-line-1815": {
+  "like": "redcoat",
+  "tunic": "#e2ddd0",
+  "trousers": "#e2ddd0",
+  "chest": "#8e2f2a"
+ },
+ "red-rider-1920": {
+  "mount": true,
+  "tunic": "#84794f",
+  "trousers": "#5b5640",
+  "helmet": "cone",
+  "metal": "#84794f",
+  "weapon": "sabre"
+ },
+ "cuirassier-1757": {
+  "like": "prussian-horse-1700",
+  "tunic": "#e6dfc8",
+  "armour": "cuirass"
+ },
+ "french-dragoon-1798": {
+  "like": "heavy-cavalry",
+  "tunic": "#2f5a3c",
+  "trousers": "#e9e2d2",
+  "cloth": "#2f5a3c"
+ },
+ "french-1793": {
+  "like": "french-line",
+  "helmet": "bicorne",
+  "cap": "#1f2226"
+ },
+ "prussian-cuirassier-1866": {
+  "like": "heavy-cavalry",
+  "tunic": "#efeade",
+  "trousers": "#8c8c86",
+  "armour": "cuirass",
+  "helmet": "spike",
+  "cap": "#a9adb0"
+ },
+ "austrian-cuirassier-1866": {
+  "like": "heavy-cavalry",
+  "tunic": "#efeade",
+  "trousers": "#7f9ab5",
+  "cloth": "#a8322c"
+ },
+ "austrian-1866": {
+  "like": "austrian",
+  "helmet": "kepi",
+  "cap": "#2b3038",
+  "trousers": "#7f9ab5",
+  "weapon": "rifle"
+ },
+ "light-dragoon-1776": {
+  "like": "light-dragoon",
+  "tunic": "#b8322c"
+ },
+ "chinese-porter": {
+  "tunic": "#4a5568",
+  "trousers": "#4a5568",
+  "skin": "#c99a70",
+  "helmet": "cap",
+  "cap": "#3f4656",
+  "weapon": "none"
+ },
+ "jin-foot": {
+  "like": "tang-foot",
+  "tunic": "#6b4a35",
+  "shieldColor": "#4a3d30"
+ },
+ "song-foot": {
+  "like": "tang-foot",
+  "tunic": "#8e2f2a",
+  "trousers": "#5b4a3a",
+  "shield": "round",
+  "shieldColor": "#8a6b45"
+ },
+ "peoples-storm": {
+  "like": "volkssturm",
+  "weapon": "panzerfaust"
+ },
+ "man-at-arms-1350": {
+  "tunic": "#8a8f94",
+  "armour": "mail",
+  "coif": true,
+  "helmet": "bascinet",
+  "chest": "#a8322c",
+  "weapon": "sword",
+  "shield": "heater",
+  "shieldColor": "#a8322c",
+  "legs": true,
+  "sleeve": "#8a8f94",
+  "trousers": "#8a8f94"
+ },
+ "man-at-arms-1350-rider": {
+  "like": "man-at-arms-1350",
+  "mount": true,
+  "weapon": "lance",
+  "cloth": "#3f5f9a",
+  "chest": "#3f5f9a",
+  "shieldColor": "#3f5f9a"
+ },
+ "man-at-arms-1350-french": {
+  "like": "man-at-arms-1350",
+  "chest": "#3f5f9a",
+  "shieldColor": "#3f5f9a",
+  "weapon": "spear"
+ },
+ "plate-poleaxe": {
+  "like": "plate-man",
+  "weapon": "halberd",
+  "shield": "none"
+ },
+ "sail-nelson": {
+  "model": "sail-nelson"
+ },
+ "sail-french": {
+  "model": "sail-french"
+ },
+ "sail-spanish": {
+  "model": "sail-spanish"
+ },
+ "cuirassier-dark": {
+  "like": "cuirassier-1600",
+  "metal": "#43474b"
+ },
+ "romanian-1942": {
+  "tunic": "#9a8752",
+  "trousers": "#9a8752",
+  "helmet": "steel",
+  "metal": "#7b6d45",
+  "weapon": "rifle",
+  "pack": "#5b533c",
+  "roll": "#8a7848"
+ },
+ "galley-league": {
+  "model": "galley-league"
+ },
+ "galley-ottoman": {
+  "model": "galley-ottoman"
+ },
+ "rocket-stand-1813": {
+  "model": "rocket-stand-1813"
+ },
+ "rocket-stand-1879": {
+  "model": "rocket-stand-1879"
+ },
+ "river-boat": {
+  "model": "river-boat"
+ },
+ "river-boat-viet": {
+  "model": "river-boat-viet"
+ },
+ "japan-boat": {
+  "model": "japan-boat"
+ },
+ "japan-boat-white": {
+  "model": "japan-boat-white"
+ },
+ "fire-boat": {
+  "model": "fire-boat"
+ },
+ "galleon": {
+  "model": "galleon"
+ },
+ "galleon-english": {
+  "model": "galleon-english"
+ },
+ "river-ironclad": {
+  "model": "river-ironclad"
+ },
+ "assault-boat": {
+  "model": "assault-boat"
+ },
+ "landing-craft": {
+  "model": "landing-craft"
+ },
+ "traction-trebuchet": {
+  "model": "traction-trebuchet"
  }
 }

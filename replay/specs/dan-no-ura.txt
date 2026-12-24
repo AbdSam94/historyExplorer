@@ -18,15 +18,15 @@ phase 60 A general changes sides :: Taguchi Shigeyoshi turns his ships against h
 phase 60 Under the waves :: The Taira see that it is over. Many jump into the sea. The emperor's grandmother takes the boy in her arms and jumps too. :: attested=The drowning of Antoku and many of the Taira.
 phase 60 A sword in the sea :: Divers find the mirror and the jewel, but the holy sword stays lost. The winners set up Japan's first government of warriors, in Kamakura. :: attested=The loss of the sword. ; disputed=Some sources say that the sword was found or replaced.
 flood -500,-1600 350,-1600 420,-900 380,-400 100,-50 -500,-50 -250,-400 0,-700 50,-1000
-unit m_c a ship;wet 350 junk 302,-2591,0,330,330 Yoshitsune's centre :: He had won at Ichi-no-Tani and Yashima.
+unit m_c a ship;wet 350 japan-boat-white 302,-2591,0,330,330 Yoshitsune's centre :: He had won at Ichi-no-Tani and Yashima.
 255,-1782 | !260,-2069 *0.9687 @0.3-1 | !278,-1298 *0.953 | !170,-596 *0.9452 | !3,-144 *0.9374 | .
-unit m_l a ship;wet 250 junk -358,-2992,0,260,300 Ships from the eastern shore :: Sailors who had joined the Minamoto weeks before.
+unit m_l a ship;wet 250 japan-boat-white -358,-2992,0,260,300 Ships from the eastern shore :: Sailors who had joined the Minamoto weeks before.
 -214,-2151 | !-273,-2401 *0.9687 @0.3-1 | !-70,-1381 *0.9609 | -115,-644 *0.953 | !-128,74 *0.9452 | .
-unit m_r a ship;wet 200 junk 502,-3133,0,240,300 Kumano ships :: Once pirates. Their leader chose sides by a cockfight, says the tale.
+unit m_r a ship;wet 200 japan-boat-white 502,-3133,0,240,300 Kumano ships :: Once pirates. Their leader chose sides by a cockfight, says the tale.
 458,-2468 | !366,-2628 *0.9687 @0.3-1 | !444,-1678 *0.9609 | 337,-1047 *0.953 | 265,-579 | .
-unit t_1 b ship;wet 280 junk -147,1080,180,300,300 First squadron, Yamaga :: The best archers of Kyushu, in the lead.
+unit t_1 b ship;wet 280 japan-boat -147,1080,180,300,300 First squadron, Yamaga :: The best archers of Kyushu, in the lead.
 -5,287 | !214,-1261 *0.7852 | !201,-542 *0.3557 | !-5,287 *0.02 | !~-144,936 *0.02 | *0.02
-unit t_2 b ship;wet 110 junk -442,1606,180,200,260 Taguchi Shigeyoshi :: From Shikoku. His son was a prisoner of the Minamoto.
+unit t_2 b ship;wet 110 japan-boat -442,1606,180,200,260 Taguchi Shigeyoshi :: From Shikoku. His son was a prisoner of the Minamoto.
 -144,936 | 134,-362 *0.8711 | 126,70 *0.7423 | !-75,612,0 *0.6564 | -211,1117,0 | .
-unit t_3 b ship 110 junk -705,2042,180,200,260 Taira ships with the emperor :: A large Chinese ship was a decoy. The emperor sat in a smaller one.
+unit t_3 b ship 110 japan-boat:0.7,junk:0.3 -705,2042,180,200,260 Taira ships with the emperor :: A large Chinese ship was a decoy. The emperor sat in a smaller one.
 -376,1425 | -72,468 | -111,846 *0.8282 | !-376,1425 *0.02 | !-540,1733 *0.02 | *0.02

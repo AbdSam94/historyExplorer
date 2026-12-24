@@ -11,6 +11,12 @@ city Xingtai 37.070 114.504 Old Xiangguo, where the king of Zhao was killed
 city Xingyang 34.787 113.383 Where Liu Bang held out against Xiang Yu
 place camp -654 3006 Zhao camp :: With earth walls and gates. The place is a guess.
 place hill -1940 739 Hiding place :: The hills above the Zhao camp.
+view 1 4300,-1400,1300,-35,24
+view 2 1300,-1550,1000,28,20
+view 3 1050,-1000,900,-60,20
+view 4 60,-1000,900,40,23
+view 5 60,-1050,800,-20,18
+view 6 100,420,750,55,24
 phase 100 03:00 Night: 2,000 red flags :: Han Xin comes through the mountains with 30,000 men, many of them new. In front of him waits the army of Zhao, said to be 200,000 strong. In the night he sends 2,000 riders along a goat path into the hills behind the enemy camp. :: attested=The night ride of the 2,000. ; disputed=The size of the Zhao army.
 phase 50 Their backs to the river :: Before dawn he sends 10,000 men ahead. He makes them stand with their backs to the river, where nobody can run away. The soldiers of Zhao see it and laugh. :: attested=The position by the river and the laughter.
 phase 50 Dawn: the general comes out :: Now Han Xin himself comes out of the pass, with drums and the flags of the general. Chen Yu, who leads the men of Zhao, sends his army out to catch him. :: attested=The attack at dawn.

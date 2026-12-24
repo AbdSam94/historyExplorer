@@ -22,17 +22,19 @@ view 3 0,-120,560,-60,22
 view 4 60,0,750,40,24
 view 5 500,500,1500,-30,26
 view 6 0,-200,500,-35,24
+extra v_r
+change Ring of 64 wagons :: {"style":"wagons"}
 phase 150 03:30 Mist over the river :: In February 1838 King Dingane had the Boer leader Piet Retief and his men killed. Now Andries Pretorius leads 464 Boers into Zulu country. On the night to 16 December they sit in a ring of wagons between a river and a gully. The fog is thick. They hang lamps on whips. :: attested=The deaths of Retief's party, the place of the ring, the fog and the lamps.
 phase 60 Clear light :: In the dark thousands of Zulu soldiers have crossed the river. When the sun comes up the sky is clear, and they are sitting close to the wagons, row behind row. Others are still on the far bank. :: attested=The crossing at night, the clear dawn and the part that stayed behind. ; disputed=How many there were.
 phase 90 Four attacks in two hours :: The Zulu have to come over the one open side. Boers, their servants and two small cannon fire into the crowd as fast as they can load. Again and again the men with spears get up to the wagons and fall back. :: attested=The four waves and the two hours. ; estimated=The guns each man had ready.
 phase 45 The gates open :: Pretorius sends out riders to break the crowd apart. Ndlela now brings his best regiments, the Black and the White Shields, to the river, but the men who flee run into them. :: attested=The attack on horseback and the late arrival of the veterans.
 phase 90 Red water :: Many try to hide in the river and in the gully, and are shot there. The water turns red. Boers on horseback hunt the rest for three hours. :: attested=The deaths in the water and the pursuit.
 phase 60 Two memories :: The Boers count more than 3,000 dead Zulu. Of themselves three are wounded, Pretorius among them. For Boers 16 December became a holy day, for others a day of conquest. Since 1995 South Africa has kept it as the Day of Reconciliation. :: attested=The three wounded and the Boer count. ; disputed=The Zulu dead, which Zulu tradition puts far lower. ; disputed=The vow to God before the battle: whether it was made, when, and in which words.
-unit v_w a foot 260 voortrekker -5,-165,0,120,14 Boers, open side :: Every man had more than one gun, and others loaded for him.
+unit v_w a foot 300 voortrekker -5,-165,0,120,14 Boers, open side :: Every man had more than one gun, and others loaded for him.
 . | . | !. | . | . | .
-unit v_e a foot 150 voortrekker 52,-215,90,90,14 Boers, river side ::
+unit v_e a foot 164 voortrekker 52,-215,90,90,14 Boers, river side ::
 . | . | !. | . | . | .
-unit v_s a foot 150 voortrekker-servant -30,-225,0,70,30 Servants :: Black and mixed-race helpers and drivers. Their names are mostly lost.
+unit v_s a foot 200 voortrekker-servant -30,-225,0,70,30 Servants :: Black and mixed-race helpers and drivers. Their names are mostly lost.
 . | . | !. | . | . | .
 unit v_g a gun 2 field-cannon@#7a6a50@slouch 0,-155,0,60,8 Two small cannon :: One was called Grietjie.
 . | . | !. | . | . | .

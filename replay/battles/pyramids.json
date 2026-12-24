@@ -320,7 +320,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -459,7 +459,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -598,7 +598,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -737,7 +737,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -876,7 +876,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1015,7 +1015,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1154,7 +1154,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1293,7 +1293,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1432,7 +1432,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1571,7 +1571,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1710,7 +1710,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1849,7 +1849,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -1992,8 +1992,8 @@
      1.0
     ],
     [
-     "cuirassier",
-     0.1
+     "french-dragoon-1798",
+     1.0
     ]
    ],
    "fight": [],
@@ -2120,7 +2120,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -2295,7 +2295,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],
@@ -2470,7 +2470,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "french-line",
+     "french-1793",
      1.0
     ]
    ],

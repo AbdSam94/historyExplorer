@@ -24,6 +24,7 @@ ruin Grain elevator :: 2=0 3=.4
 ruin Pavlov's House :: 2=0 3=.35 4=.5
 side a #b8322c
 side b #4d5a52
+effect {"kind":"rockets","r":-4500,"f":-4700,"width":600,"count":10,"to":[-3000,-4700],"from":"10:30","until":"10:50","note":"Katyusha rockets opened the attack of 19 November."}
 phase 130 04:00 23 August 1942 :: Hitler wants the oil in the south, and the city that has Stalin's name. On 23 August his aircraft turn Stalingrad into ruins in one day. Thousands of people are still inside. That evening the first tanks reach the Volga in the north. :: attested=The bombing and the arrival at the river. ; disputed=The number of dead, from 955 to 40,000.
 phase 130 House by house :: In September General Paulus pushes into the city. Rodimtsev's guards cross the burning river under fire, and most of them die in a few days. They fight for floors, stairs and cellars. The station changes hands five times in one day. :: attested=The attack from 13 September, the crossing and the station.
 phase 130 The factories :: On 14 October comes the hardest day. The tractor works fall while tanks are still being built in them. General Chuikov's army holds a few strips of river bank, in places only 200 metres deep. :: attested=The great attack of 14 October. ; approximate=The depth of the last strips.
@@ -69,6 +70,6 @@ unit g_m b tank 230 panzer-iv:0.6,panzer-iii:0.4 5000,-5300,-10,600,200 Manstein
 view 1 300,-50,1500,-30,24
 view 2 250,0,1200,35,22
 view 3 -1200,650,1300,-40,24
-view 4 -200,-3500,4600,-15,30
+view 4 -3100,-4500,2400,0,24
 doubt approximate Strength :: The bars count everybody who fought there from August to February, not the men present on one day.
 doubt approximate Two battles in one :: The ring was drawn far outside the city. The positions of the armies that closed it are pulled in, so that everything fits on one field.

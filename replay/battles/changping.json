@@ -263,7 +263,7 @@
    "start": "18:00",
    "end": "20:00",
    "play": 13,
-   "title": "The last charge",
+   "title": "September 260 BC: the last charge",
    "text": "Zhao Kuo leads his best men out and is shot dead. His army lays down its weapons.",
    "sure": [
     [
@@ -326,7 +326,11 @@
    "look": [
     [
      "qin-foot",
-     1.0
+     0.7
+    ],
+    [
+     "chinese-crossbow",
+     0.3
     ]
    ],
    "fight": [
@@ -636,7 +640,11 @@
    "look": [
     [
      "qin-foot",
-     1.0
+     0.7
+    ],
+    [
+     "chinese-crossbow",
+     0.3
     ]
    ],
    "fight": [
@@ -917,7 +925,11 @@
    "look": [
     [
      "qin-foot",
-     1.0
+     0.7
+    ],
+    [
+     "chinese-crossbow",
+     0.3
     ]
    ],
    "fight": [

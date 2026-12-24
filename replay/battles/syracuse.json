@@ -71,7 +71,7 @@
   "bearing": 180.0
  },
  "figure": {
-  "men": 14,
+  "men": 19,
   "height": 10
  },
  "sides": {
@@ -115,7 +115,7 @@
    [
     "Strength",
     "16,000 to 18,000",
-    "21,000 to 25,000"
+    "Uncertain; 23,000 in the relief army"
    ],
    [
     "Losses",
@@ -123,7 +123,7 @@
     "5,000 or more, and many civilians"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,060 and 30,150."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,060 and 41,150."
  },
  "clock": "days",
  "lossWord": "killed",
@@ -1760,7 +1760,7 @@
    "side": "b",
    "kind": "foot",
    "label": "Himilco's army",
-   "men": 12000,
+   "men": 23000,
    "led": "Hippocrates, Epicydes, Archimedes",
    "about": "Carthaginian troops and Sicilian allies.",
    "sure": "approximate",
@@ -2172,6 +2172,11 @@
  ],
  "alternatives": [],
  "doubts": [
+  [
+   "disputed",
+   "The relief army",
+   "One account read for this replay gives 23,000 men for Himilco, and the replay shows them. No total was found for the men inside the city, so their 18,000 are a guess."
+  ],
   [
    "guess",
    "How exact this replay is",

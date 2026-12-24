@@ -22,6 +22,9 @@ trench 2 -1450,-2650 -1000,-2600 -600,-2750 Front line at Helles ::
 trench 2 180,1300 330,1500 420,1720 Front line at Anzac :: 
 side a #b8322c
 side b #1668a8
+craft b_29 ship-boat-khaki
+craft b_an ship-boat-khaki
+craft b_9 ship-boat-khaki
 phase 120 04:00 18 March 1915: the ships fail :: Britain and France want to open the way to Russia and force the Ottoman Empire out of the war. Their battleships steam into the strait. Mines sink three of them, and the rest turn back. :: attested=The attack of 18 March and the loss of Bouvet, Irresistible and Ocean.
 phase 150 25 April: the landings :: Now soldiers have to do it. The British land at the tip, some under terrible fire. Australians and New Zealanders land further north, below steep cliffs. Mustafa Kemal throws his division at them: "I do not order you to attack. I order you to die." :: attested=The landings and Kemal's quick attack. ; tradition=The exact words of his order.
 phase 150 Stuck on the beach :: Three times the British attack the village of Krithia, and three times they fail. On 19 May thousands of Ottoman soldiers die in an attack at Anzac. Five days later both sides stop shooting to bury their dead. :: attested=The three battles, the attack of 19 May and the truce of 24 May.

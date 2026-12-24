@@ -45,14 +45,14 @@ unit e_7 a foot;dry 14000 egyptian-1973 2750,200,20,600,200 7th Division ::
 unit e_19 a foot;dry 14000 egyptian-1973 4050,300,0,600,200 19th Division :: 
 4050,650 | !4050,1150 *0.99 @0-0.8 | . | !4050,1300 *0.98 | !4000,1550 *0.97 | .
 unit e_t a tank 500 t-55:0.6,t-62:0.4 -1300,-2300,0,3300,250 Egyptian tanks of the Second Army :: 
--1300,-1800 | -1300,-1100 | !-1300,-450 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
+-1300,-1800 | -1300,-1100 | !-1300,-390,0,3300,120 @0.3-1 | !-1300,-250 *0.99 | !-1200,0 *0.98 | .
 unit e_t3 a tank 300 t-55:0.6,t-62:0.4 3400,-900,10,1700,250 Egyptian tanks of the Third Army :: 
-3400,-400 | 3400,300 | . | !3450,950 @0-0.7 | !3500,1200 *0.98 | .
+3400,-400 | 3400,300 | . | !3450,1330 @0-0.7 | !3500,1500 *0.98 | .
 unit e_g a gun 100 gun-122@#a8935f -300,-1700,0,7600,60 Egyptian guns :: 
 !. | !. | !. | !. | !. | .
 unit e_p a plane 200 mig-21:0.5,mig-17:0.25,su-7:0.25 -1000,-4300,10,2500,600 Egyptian aircraft :: Hosni Mubarak led the air force.
 !-300,2200 @0.3-0.95 | ~-1000,-3800,190 | - | - | - | -
-unit e_b a ship 80 canoe -300,-900,0,7000,120 Rubber boats :: More than a thousand of them.
+unit e_b a ship 80 assault-boat -300,-900,0,7000,120 Rubber boats :: More than a thousand of them.
 - | -300,-590 @0-0.5 | . | - | - | -
 unit i_f b foot 450 israeli -100,-430,180,8200,20 Men in the forts :: Reservists from Jerusalem.
 !*0.95 | !*0.75 | !*0.6 | *0.45 | !*0.3 | *0.2

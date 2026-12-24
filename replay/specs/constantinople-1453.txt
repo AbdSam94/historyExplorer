@@ -32,6 +32,7 @@ trench 4 -1163,332 -1218,257 -1196,241 -1113,211 -1034,193 -953,215 -871,272 -75
 trench 4 -78,-111 191,-173 375,-172 634,-85 819,-70 1149,-35 1443,114 1539,161 1719,114 1757,145 1,-38 The moat, south :: The attackers filled it in at the Lycus valley.
 side a #2f7d4f
 side b #7a2f8a
+effect {"kind":"flame","r":-185,"f":-30,"width":240,"count":4,"face":180,"from":"12:10","until":"13:50","note":"Greek fire at the wall during the last assault."}
 phase 120 06:00 April: the siege begins :: Mehmed II, 21 years old, arrives with perhaps 80,000 men and the largest cannon yet seen. Behind the walls are about 7,000 defenders, among them 2,000 foreigners, for 20 km of wall. :: attested=The siege opened on 6 April. ; disputed=Ottoman numbers. Witnesses said up to 300,000; modern estimates are 50,000 to 80,000.
 phase 120 The guns against the walls :: The bombards pound the Lycus valley week after week. Orban's giant gun needs about three hours to load. Each night the defenders fill the gaps with earth, timber and barrels. :: attested=The bombardment and the nightly repairs. ; disputed=Whether the great gun burst.
 phase 120 22 April: ships over the hill :: A chain keeps the Ottoman fleet out of the harbour. So Mehmed has some of his ships dragged on greased logs over the hill behind Galata and slid into the Golden Horn. The defenders must now man that wall too. :: attested=The ships hauled overland on 22 April. ; approximate=The route behind Galata.

@@ -11,6 +11,7 @@ place camp 0 -1500 Ottoman camp :: Position approximate.
 wall 4 -650,-330 0,-300 650,-330 Chained carts :: Carts tied together in front of the guns and Janissaries. Their exact line is not known.
 side a #2f7d4f
 side b #b8232f
+change Chained carts :: {"style":"wagons","cover":false}
 phase 90 08:00 Two empires meet :: Sultan Selim has marched across Anatolia with tired and angry troops. Shah Ismail has burned the land in front of him. The Ottomans put their guns and Janissaries behind a barrier of carts. The Safavids have cavalry but no guns. :: attested=The carts, the guns and Janissaries behind them, and the Safavid lack of artillery. ; disputed=The size of both armies.
 phase 60 Round the guns :: Ismail knows what the guns can do. His horsemen, the Qizilbash, ride at the two Ottoman wings instead of the centre. :: attested=The attack on the wings, to stay clear of the artillery.
 phase 60 One wing bends :: The charge on the Ottoman left goes deep and kills its commander, Hasan Pasha. On the other side the Safavids run into cannon fire. :: approximate=Hasan Pasha was killed. Which charge got how far is reconstructed.

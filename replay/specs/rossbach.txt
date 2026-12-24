@@ -19,7 +19,7 @@ phase 30 Seydlitz :: Guns open fire from the hill. Then 38 squadrons under Seydl
 phase 30 The infantry arrives :: Prince Henry's infantry forms a line at an angle and fires into the heads of the columns. Only seven battalions ever shoot. :: attested=Prince Henry's volleys. ; approximate=The seven battalions.
 phase 30 The second charge :: Seydlitz has gathered his riders again. They charge from the side, and the whole army runs. :: attested=The regrouping and the second charge.
 phase 60 Ninety minutes :: Frederick loses about 550 men, his enemies some 10,000. A month later he marches to Silesia and wins again at Leuthen. :: attested=The losses, with estimates that differ. ; attested=Leuthen was fought on 5 December.
-unit p_c a horse 4600 cuirassier,prussian-horse-1700 1300,-350,0,900,120 Seydlitz's cavalry :: He was 36 and the youngest general on the field.
+unit p_c a horse 4600 cuirassier-1757,prussian-horse-1700 1300,-350,0,900,120 Seydlitz's cavalry :: He was 36 and the youngest general on the field.
 . | -900,-650,-60 | !-800,500,20 *0.97 @0.2-0.8 | -1500,500,60 | !-900,1050,80 *0.95 | 300,2300,70
 unit p_i1 a foot 7000 prussian-1700 1350,-150,0,900,70 Prince Henry's infantry :: The king's brother was wounded here.
 . | 300,-450,-80 | -550,-200,-10 | !-500,250,20 *0.98 | !-350,500,30 *0.97 | 300,1300,40

@@ -2548,7 +2548,8 @@
    ],
    "r": -1191.0,
    "f": 1179.0,
-   "note": "Three zigzag walls of giant stones, one above the other."
+   "note": "Three zigzag walls of giant stones, one above the other.",
+   "style": "plain"
   },
   {
    "name": "Cusco",
@@ -2557,8 +2558,8 @@
    "f": -934.0,
    "note": "The old capital of the Inca Empire.",
    "size": 500,
-   "style": "thatch",
-   "landmark": null,
+   "style": "inca",
+   "landmark": "inca",
    "ruin": [
     [
      "07:30",

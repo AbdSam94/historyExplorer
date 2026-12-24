@@ -37,3 +37,4 @@ unit c_cv b horse;dry 3000 spanishRider,numidian -930,1050,180,260,60 Hasdrubal'
 . | -920,240 | !-920,100 *0.9119 | ~-850,1000 *0.7798 | ~-800,2000 *0.7357 | ~-700,3000
 unit c_hd b horse 200 celtRider 0,1200,180,80,30 Hasdrubal and his guard :: He rode wherever his men were giving way.
 . | 0,420 | . | . | !0,480 *0.6476 | !0,300 *0.1367
+doubt disputed Where it was fought :: The river is certain, the exact field is not. The replay shows one likely place.

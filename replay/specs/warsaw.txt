@@ -48,7 +48,7 @@ unit r_15 b foot 28000 russian-1914 300,3700,230,1100,140 Fifteenth Army ::
 -1200,2700 | !-1700,2300 *0.93 | !-1600,2500 *0.78 | !-1200,3000 *0.65 | ~!700,3600,70 *0.42 | *0.32
 unit r_4 b foot 25000 russian-1914 -1300,4800,250,1100,140 Fourth Army :: 
 -3000,4000 | -4200,3000 | -4500,2900 *0.95 | -4600,3000 | ~!-2700,4300,70 *0.45 @0-1 | ~-1300,5300 *0.1
-unit r_k b horse 7000 cossack -2600,5000,250,600,140 Gai's cavalry corps :: 
+unit r_k b horse 7000 red-rider-1920 -2600,5000,250,600,140 Gai's cavalry corps :: 
 -4300,4300 | -5000,3000 | . | . | !-3500,4600,70 *0.7 | ~-2400,5400 *0.1
 unit r_m b foot 7000 russian-1914 3600,-1500,220,1600,90 Mozyr group :: Only a few thousand men covered the wide gap in the south.
 3000,-2400 | . | . | !~3700,-1400,40 *0.45 | *0.2 | .

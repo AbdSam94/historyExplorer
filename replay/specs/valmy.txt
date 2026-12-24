@@ -20,13 +20,13 @@ phase 120 The cannonade :: About a hundred guns fire at each other all day. The 
 phase 60 "Vive la nation!" :: The Prussian infantry starts to march. Kellermann puts his hat on his sword and shouts "Long live the nation!" The whole line takes up the cry and sings. :: attested=The hat, the shout and the singing.
 phase 60 The attack stops :: The Duke of Brunswick looks at the hill, stops the attack and says that they will not fight here. :: attested=The halted attack. ; disputed=His exact words and his reasons.
 phase 120 From here and today :: Only about 500 men are lost, but ten days later the invaders go home. On the day after the battle France becomes a republic. :: attested=The retreat at the end of September. The monarchy was abolished on 21 September.
-unit f_c a foot 11000 french-line,french-1700 -100,-150,0,1500,120 Kellermann's centre :: Old regiments in white and new volunteers in blue.
+unit f_c a foot 11000 french-1793,french-1700 -100,-150,0,1500,120 Kellermann's centre :: Old regiments in white and new volunteers in blue.
 . | . | !. *0.995 | !. | !. | .
-unit f_l a foot 6000 french-line,french-1700 -1150,-300,15,800,100 Left wing :: 
+unit f_l a foot 6000 french-1793,french-1700 -1150,-300,15,800,100 Left wing :: 
 . | . | !. | . | . | .
-unit f_r a foot 6000 french-line,french-1700 1000,-300,-15,800,100 Right wing on Mont Yron :: Under Stengel.
+unit f_r a foot 6000 french-1793,french-1700 1000,-300,-15,800,100 Right wing on Mont Yron :: Under Stengel.
 . | . | !. | . | . | .
-unit f_v a foot 8000 french-line 100,-1100,0,1100,120 Reserve :: Troops lent by Dumouriez.
+unit f_v a foot 8000 french-1793 100,-1100,0,1100,120 Reserve :: Troops lent by Dumouriez.
 . | 100,-800 | . | 100,-600 | . | .
 unit f_h a horse 5000 french-horse-1700 -500,-700,0,1100,90 Cavalry :: 
 . | . | . | . | . | .
@@ -36,7 +36,7 @@ unit p_1 b foot 13000 prussian-1700 -200,4300,180,1700,120 Prussian infantry, fi
 -200,3000 | -200,2300 | !. *0.995 | !-150,1300 | !-150,1200 | -300,2800
 unit p_2 b foot 9000 prussian-1700 -200,4800,180,1500,120 Second line :: 
 -200,3500 | -200,2800 | . | -200,2000 | . | -300,3400
-unit p_h b horse 11000 prussian-horse-1700,cuirassier -1300,4600,170,1500,120 Prussian cavalry :: 
+unit p_h b horse 11000 prussian-horse-1700,cuirassier-1757 -1300,4600,170,1500,120 Prussian cavalry :: 
 -1200,3200 | -1200,2300 | !. | . | . | -1300,3200
 unit p_g b gun 54 field-cannon@#2f4168@tricorne -300,3900,180,1500,20 Prussian guns :: 
 -300,2700 | !-250,2000 | !-250,1700 | !. | !. | -300,2700

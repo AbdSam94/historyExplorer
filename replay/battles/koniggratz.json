@@ -1542,7 +1542,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cuirassier",
+     "prussian-cuirassier-1866",
      1.0
     ],
     [
@@ -1954,7 +1954,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "austrian",
+     "austrian-1866",
      1.0
     ]
    ],
@@ -2127,7 +2127,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "austrian",
+     "austrian-1866",
      1.0
     ]
    ],
@@ -2396,11 +2396,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "austrian-1700",
-     1.0
-    ],
-    [
-     "austrian",
+     "austrian-1866",
      1.0
     ]
    ],
@@ -2568,7 +2564,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "austrian",
+     "austrian-1866",
      1.0
     ]
    ],
@@ -2762,7 +2758,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "cuirassier",
+     "austrian-cuirassier-1866",
      1.0
     ],
     [

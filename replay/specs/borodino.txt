@@ -16,6 +16,7 @@ place town;size=260;landmark=null 51 260 Semyonovskaya :: Russian guns stood her
 place town;size=220;landmark=null 2122 -100 Utitsa :: On the old road to Smolensk.
 place town;size=220;landmark=null -1869 850 Gorki :: Kutuzov's place for much of the day.
 trench 9 -1220,-420 -1030,-520 -840,-420 Raevsky redoubt :: A great earthwork with 19 heavy guns, open at the back.
+wall;style=palisade 6 -1190,-400 -870,-400 Palisade of the redoubt :: Pointed logs closed the back.
 trench 7 330,0 420,-90 510,0 First flèche :: Three small earthworks in the shape of arrowheads.
 trench 7 560,70 650,-30 740,70 Second flèche ::
 trench 7 440,190 530,100 620,190 Third flèche ::

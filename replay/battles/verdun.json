@@ -2654,6 +2654,29 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "flame",
+   "r": 200,
+   "f": -900,
+   "width": 2400,
+   "count": 5,
+   "face": 0,
+   "from": "05:40",
+   "until": "06:24",
+   "note": "Flamethrowers in the first attack, February 1916."
+  },
+  {
+   "kind": "gas",
+   "r": 100,
+   "f": 1500,
+   "width": 3400,
+   "depth": 500,
+   "from": "13:06",
+   "until": "14:10",
+   "note": "Green Cross gas over the French guns, June 1916."
+  }
+ ],
  "river": {
   "name": "River Meuse",
   "note": "Its old course is approximate, and it is drawn wider than life.",

@@ -23,6 +23,8 @@ ruin Fleury :: 1=0 3=.6 5=.97
 ruin Verdun :: 1=0 6=.25
 side a #1668a8
 side b #4d5a52
+effect {"kind":"flame","r":200,"f":-900,"width":2400,"count":5,"face":0,"from":"05:40","until":"06:24","note":"Flamethrowers in the first attack, February 1916."}
+effect {"kind":"gas","r":100,"f":1500,"width":3400,"depth":500,"from":"13:06","until":"14:10","note":"Green Cross gas over the French guns, June 1916."}
 phase 150 04:00 21 February 1916 :: At a quarter past seven more than 800 German guns open fire. In ten hours a million shells fall on a few kilometres of wood. In the Bois des Caures Colonel Driant and his 1,200 men hold on for a day against a whole corps. :: attested=The shelling, the wood and Driant's stand.
 phase 120 Douaumont :: After four days the largest fort of Verdun falls to a handful of German soldiers, because almost nobody is inside. That night General Pétain takes command. One road keeps the army alive, with a truck every few seconds. :: attested=The fall of the fort on 25 February and Pétain's command. ; estimated=The truck traffic.
 phase 150 The Dead Man :: In spring the Germans attack on the other side of the river as well. For weeks they fight over two hills called Mort-Homme and Hill 304. The shells cut metres off the top. :: attested=The fight on the west bank from March to May.

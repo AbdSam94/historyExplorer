@@ -2360,6 +2360,18 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "fire",
+   "r": -450,
+   "f": 250,
+   "width": 90,
+   "depth": 600,
+   "from": "12:30",
+   "until": "14:00",
+   "note": "Dry grass burning."
+  }
+ ],
  "sky": [
   {
    "at": "06:00",

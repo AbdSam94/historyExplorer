@@ -29,37 +29,37 @@ phase 40 The charge :: At about half past three Ayyub Bey leads the great attack
 phase 45 No way in :: The French wait and then fire. The horses will not run into the bayonets. The riders stream around the squares and are shot at from two sides. Dust and smoke darken the sky. After about three quarters of an hour it is over. :: attested=The failed charges, the dust and the three quarters of an hour.
 phase 45 Embabeh :: Near the river Bon's men form columns and storm the village. The garrison breaks. Many jump into the Nile, and hundreds drown. :: attested=The storming and the drowned men.
 phase 90 Cairo :: Murad is cut on the cheek and rides away to Upper Egypt with a few thousand horsemen. The French report 29 dead and 260 wounded. Three days later Bonaparte is in Cairo. Ten days later Nelson destroys his fleet. :: attested=The French figures, Murad's escape and the dates. ; disputed=The Mamluk losses: from a few thousand to 10,000.
-unit d0 a foot 1470 french-line 3300,-3395,0,330,28 Desaix :: Louis Desaix led the right wing. It took the main charge.
+unit d0 a foot 1470 french-1793 3300,-3395,0,330,28 Desaix :: Louis Desaix led the right wing. It took the main charge.
 . | 1900,-145 @0-0.95 | !. *0.997 | !*0.99 | . | 1600,1155 @0-0.95
-unit d1 a foot 1470 french-line 3300,-3605,180,330,28 Desaix, rear :: Louis Desaix led the right wing. It took the main charge.
+unit d1 a foot 1470 french-1793 3300,-3605,180,330,28 Desaix, rear :: Louis Desaix led the right wing. It took the main charge.
 . | 1900,-355 @0-0.95 | !. *0.997 | !*0.99 | . | 1600,945 @0-0.95
-unit d2 a foot 830 french-line 3135,-3500,-90,200,26 Desaix, left side :: Louis Desaix led the right wing. It took the main charge.
+unit d2 a foot 830 french-1793 3135,-3500,-90,200,26 Desaix, left side :: Louis Desaix led the right wing. It took the main charge.
 . | 1735,-250 @0-0.95 | !. *0.997 | !*0.99 | . | 1435,1050 @0-0.95
-unit d3 a foot 830 french-line 3465,-3500,90,200,26 Desaix, right side :: Louis Desaix led the right wing. It took the main charge.
+unit d3 a foot 830 french-1793 3465,-3500,90,200,26 Desaix, right side :: Louis Desaix led the right wing. It took the main charge.
 . | 2065,-250 @0-0.95 | !. *0.997 | !*0.99 | . | 1765,1050 @0-0.95
-unit r0 a foot 1340 french-line 2700,-3795,0,330,28 Reynier :: Jean Reynier.
+unit r0 a foot 1340 french-1793 2700,-3795,0,330,28 Reynier :: Jean Reynier.
 . | 1150,-345 @0-0.95 | !. *0.997 | !*0.99 | . | 850,955 @0-0.95
-unit r1 a foot 1340 french-line 2700,-4005,180,330,28 Reynier, rear :: Jean Reynier.
+unit r1 a foot 1340 french-1793 2700,-4005,180,330,28 Reynier, rear :: Jean Reynier.
 . | 1150,-555 @0-0.95 | !. *0.997 | !*0.99 | . | 850,745 @0-0.95
-unit r2 a foot 760 french-line 2535,-3900,-90,200,26 Reynier, left side :: Jean Reynier.
+unit r2 a foot 760 french-1793 2535,-3900,-90,200,26 Reynier, left side :: Jean Reynier.
 . | 985,-450 @0-0.95 | !. *0.997 | !*0.99 | . | 685,850 @0-0.95
-unit r3 a foot 760 french-line 2865,-3900,90,200,26 Reynier, right side :: Jean Reynier.
+unit r3 a foot 760 french-1793 2865,-3900,90,200,26 Reynier, right side :: Jean Reynier.
 . | 1315,-450 @0-0.95 | !. *0.997 | !*0.99 | . | 1015,850 @0-0.95
-unit u0 a foot 1380 french-line 2100,-4295,0,330,28 Dugua :: Charles Dugua. Bonaparte stayed in this square.
+unit u0 a foot 1380 french-1793 2100,-4295,0,330,28 Dugua :: Charles Dugua. Bonaparte stayed in this square.
 . | 350,-545 @0-0.95 | !. *0.997 | !*0.99 | . | 50,755 @0-0.95
-unit u1 a foot 1380 french-line 2100,-4505,180,330,28 Dugua, rear :: Charles Dugua. Bonaparte stayed in this square.
+unit u1 a foot 1380 french-1793 2100,-4505,180,330,28 Dugua, rear :: Charles Dugua. Bonaparte stayed in this square.
 . | 350,-755 @0-0.95 | !. *0.997 | !*0.99 | . | 50,545 @0-0.95
-unit u2 a foot 770 french-line 1935,-4400,-90,200,26 Dugua, left side :: Charles Dugua. Bonaparte stayed in this square.
+unit u2 a foot 770 french-1793 1935,-4400,-90,200,26 Dugua, left side :: Charles Dugua. Bonaparte stayed in this square.
 . | 185,-650 @0-0.95 | !. *0.997 | !*0.99 | . | -115,650 @0-0.95
-unit u3 a foot 770 french-line 2265,-4400,90,200,26 Dugua, right side :: Charles Dugua. Bonaparte stayed in this square.
+unit u3 a foot 770 french-1793 2265,-4400,90,200,26 Dugua, right side :: Charles Dugua. Bonaparte stayed in this square.
 . | 515,-650 @0-0.95 | !. *0.997 | !*0.99 | . | 215,650 @0-0.95
-unit f_c a horse 2600 hussar,cuirassier:.1 2100,-4400,0,200,90 French horsemen :: They had almost no horses fit to fight, so they waited inside the squares.
+unit f_c a horse 2600 hussar,french-dragoon-1798 2100,-4400,0,200,90 French horsemen :: They had almost no horses fit to fight, so they waited inside the squares.
 . | 350,-650 @0-0.95 | . | . | . | 50,650 @0-0.95
-unit f_v a foot 3800 french-line 1500,-4600,0,330,130 Vial :: Honoré Vial's division.
+unit f_v a foot 3800 french-1793 1500,-4600,0,330,130 Vial :: Honoré Vial's division.
 . | -550,-800 @0-0.95 | !. *0.997 | . | !-1350,900,-30 *0.985 | -1500,2300,-20
-unit f_b a foot;dry 4500 french-line 1000,-4950,0,330,130 Bon :: Louis André Bon's division, next to the river.
+unit f_b a foot;dry 4500 french-1793 1000,-4950,0,330,130 Bon :: Louis André Bon's division, next to the river.
 . | -1500,-900 @0-0.95 | . | !. *0.99 | !-2250,1450,0,420,130 *0.965 @0.05-0.6 | -2350,2700
-unit f_t a foot 500 french-line 2500,-3700,20,150,50 Men sent to Biktil :: A small group from Desaix's division.
+unit f_t a foot 500 french-1793 2500,-3700,20,150,50 Men sent to Biktil :: A small group from Desaix's division.
 . | 2050,750 @0-0.95 | !. *0.98 | !*0.97 | . | .
 unit f_g a gun 40 field-cannon@#2b3a5c@bicorne 2200,-3950,0,2000,40 French guns :: At the corners of the squares.
 . | 700,-480,8,2700,40 @0-0.95 | !. | !. | . | 0,900

@@ -5486,6 +5486,25 @@
    "note": "A great earthwork with 19 heavy guns, open at the back."
   },
   {
+   "name": "Palisade of the redoubt",
+   "kind": "wall",
+   "height": 6,
+   "style": "palisade",
+   "line": [
+    [
+     -1190.0,
+     -400.0
+    ],
+    [
+     -870.0,
+     -400.0
+    ]
+   ],
+   "r": -1190.0,
+   "f": -400.0,
+   "note": "Pointed logs closed the back."
+  },
+  {
    "name": "First flèche",
    "kind": "trench",
    "height": 7,

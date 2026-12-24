@@ -21,6 +21,7 @@ view 1 200,-600,3000,-35,32
 ruin Charlestown :: 4=0 5=.9
 side a #b8322c
 side b #1668a8
+craft k_r ship-boat-red
 phase 180 11:00 A fort that was not there yesterday :: At sunrise the British in Boston see a new earth fort on the hill across the water. Colonists have dug all night. General Howe is sent over with his best troops. :: attested=The night's work and the first shots from a ship at about four in the morning.
 phase 60 Lunch on the beach :: Howe lands at the eastern point, sees more men on the hill than expected and waits for help. Colonel Stark's men close the gap down to the beach with a fence and some stones. :: attested=The wait for reinforcements and Stark's stone wall at the river.
 phase 40 The first attack :: The redcoats climb in long lines through high grass and over fences. The Americans wait until they are very close. Whole ranks fall. On the beach the light infantry is stopped cold. :: attested=The first attack was beaten off, on the beach as well. ; disputed=The famous order about the whites of their eyes.

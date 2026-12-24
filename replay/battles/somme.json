@@ -3222,6 +3222,17 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "mine",
+   "r": -2500,
+   "f": -560,
+   "width": 110,
+   "from": "04:08",
+   "until": "04:24",
+   "note": "The Hawthorn Ridge mine, ten minutes before the attack."
+  }
+ ],
  "river": {
   "name": "River Somme",
   "note": "Wide and marshy. Its old course is approximate, and it is drawn wider than life.",

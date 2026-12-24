@@ -19,6 +19,7 @@ ruin Hougoumont :: 3.43=0 5=.5
 side a #b8232f
 side b #1668a8
 road 644,-2608 235,-1148 20,200 280,1110 -1834,5297
+land {"crops":[[[-1000,60],[-60,70],[-60,640],[-950,640]],[[110,60],[640,30],[680,600],[330,980],[110,900]]]}
 phase 120 11:30 The fight for Hougoumont :: Rain has left the ground soaked. Reille's men attack the walled farm in front of Wellington's right, perhaps only to draw off his reserves. It turns into a battle of its own that lasts all day. :: disputed=The starting time. Witnesses say anything from 10:00 to 11:50. ; disputed=Whether the attack was a feint.
 phase 45 D'Erlon's great attack :: After a bombardment by massed guns, some 16,000 infantry cross the valley towards Wellington's left. They reach the crest, and General Picton is shot dead as he counter-attacks. :: attested=The attack of d'Erlon's corps at about 13:30 and Picton's death.
 phase 105 The heavy cavalry charges :: British heavy cavalry crashes through the French infantry and takes two eagles. Then the riders go too far, reach the French guns, and are cut to pieces by fresh cavalry. :: attested=The charge at about 14:00. ; disputed=How badly the British cavalry was ruined.

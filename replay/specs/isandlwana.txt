@@ -35,7 +35,7 @@ unit b_n b foot 700 natal-native:.75,natal-native-gun:.25 100,100,180,400,60 Nat
 . | -200,-300 | !-350,-480,170,300,40 *0.9 | ~250,100,40 *0.6 | ~800,700,45 *0.35 | *0.3
 unit b_d b horse 450 boer:.4,natal-carbine-rider:.6 900,1000,-60,120,100 Durnford's riders :: Mostly African horsemen from Natal, who fought very well.
 400,300 @0.5-0.95 | -1500,-300,-60 | !-1300,600,-90,400,40 *0.92 | ~0,350,80 *0.7 | ~!900,900,50 *0.45 | *0.3
-unit b_r b foot 10 rocket-1879 950,950,-60,60,30 Rocket battery :: A few men with Hale rockets, who followed Durnford and were overrun.
+unit b_r b gun 3 rocket-stand-1879 950,950,-60,60,15 Rocket battery :: A few men with Hale rockets, who followed Durnford and were overrun.
 350,250 @0.5-0.95 | -1100,-450,-60 | !. *0.2 @0-0.3 | ~!700,700,50 *0.15 | . | *0
 unit b_m b foot 70 british-colonial 200,60,180,120,60 Men of the camp :: Cooks, clerks, drivers and medical staff.
 . | . | . | . | !*0.1 | *0

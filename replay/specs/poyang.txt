@@ -30,7 +30,7 @@ unit z_r a ship 60 junk 1299,-3484,0,700,200 Right squadrons :: With fire bombs,
 1234,-2224 | !1169,-815 *0.9434 | 1689,-2150 *0.8868 | 1429,-1557 | !1299,-445 *0.8189 | !1559,-890,340 *0.7963
 unit z_m a ship 48 junk -325,-4226,0,900,160 Rear squadrons :: They took the places of the damaged ships.
 -325,-3039 | -325,-2076 | !-715,-1260 *0.9095 | -520,-2150 | -325,-1334 | !-650,-1557 *0.8642
-unit z_f a ship 12 fire-ship 0,-3929,0,500,50 Fire ships :: Old boats, set on fire and left to the wind.
+unit z_f a ship 12 fire-boat 0,-3929,0,500,50 Fire ships :: Old boats, set on fire and left to the wind.
 0,-2743 | . | . | !-130,148 @0.05-1 *0.4341 | - | -
 unit c_k b ship 30 junk -1494,1483,180,420,200 Chen Youliang :: The strongest rebel leader, and lord of the middle Yangtze.
 -1104,741 | -780,519 | -520,-148 | -715,445 *0.9015 | -845,815 *0.7044 | !-195,-222 *0.1625

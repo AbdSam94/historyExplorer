@@ -30,22 +30,26 @@ view 3 -3700,-300,1300,-60,24
 view 4 1000,0,2300,-40,26
 view 5 1800,1100,2300,-40,26
 view 6 1600,1700,1900,-60,26
-phase 60 06:00 19 February 1945: a clear morning :: The Americans want the airfields of Iwo Jima, halfway to Tokyo. General Kuribayashi knows that he cannot win. He has put 21,000 men into bunkers, caves and tunnels. At one minute before nine the first Marines land. :: attested=The minute, the clear weather and the tunnels.
+craft u_28 amtrac
+craft u_5 amtrac
+craft u_4 amtrac
+craft u_3 landing-boat
+phase 180 06:00 19 February 1945: a clear morning :: The Americans want the airfields of Iwo Jima, halfway to Tokyo. General Kuribayashi knows that he cannot win. He has put 21,000 men into bunkers, caves and tunnels. At one minute before nine the first Marines land. :: attested=The minute, the clear weather and the tunnels.
 phase 120 Black ash :: For an hour almost nothing happens. The beach fills up with men and vehicles that sink into the loose ash. Then the Japanese open fire from everywhere. By evening 30,000 Marines are on land. At the Quarry one battalion has 150 of its 900 men left. :: attested=The hour of quiet, the ash and the losses at the Quarry.
 phase 90 The flag on Suribachi :: The 28th Marines cut off the volcano on the first day. On 23 February a patrol reaches the top and raises a flag on a water pipe. Later a bigger one goes up, and Joe Rosenthal takes the most famous picture of the war. Three of the six men in it are killed before the battle ends. :: attested=The date, the two flags and the fate of the six men.
 phase 120 The Meatgrinder :: The worst part is still to come. On the plateau in the north every bunker is joined to others by tunnels. Marines take a hill, and the enemy comes up again behind them. Flamethrowers and tanks that spit fire go in front. :: attested=The tunnels, the hills and the flamethrowers.
 phase 120 Night attacks :: The 9th Marines attack in the dark without any shelling and surprise their enemy. On 8 March a Japanese officer leads 1,000 men in a charge against his general's orders. In the morning 784 of them are dead. Marines reach the north coast. :: attested=The night attack, the charge and the numbers.
 phase 120 The gorge :: Kuribayashi's last men hold a gorge in the north-west. On 26 March some 300 come out in silence and attack the soldiers near the airfield. Then it is over. Some 6,800 Americans are dead and almost all of the Japanese. Only 216 are captured. :: attested=The last attack, the numbers of dead and the 216 prisoners. ; disputed=Whether Kuribayashi led the last attack himself.
-unit u_28 a foot 5500 marine-1945 -3150,-3200,0,500,150 28th Marines :: Harry Liversedge's regiment. It cut the island in two at its narrowest point.
-- | !-3300,-150,-30 *0.93 @0-0.7 | !-4050,-250,-90,350,150 *0.83 @0-0.7 | -2000,300,30 | !400,1500,20 *0.65 | !1400,1650,30 *0.55
-unit u_5 a foot 17000 marine-1945 -2400,-3300,0,800,220 5th Marine Division :: Under Keller Rockey. It fought its way up the west coast.
-- | !-2300,-450,10 *0.94 @0-0.7 | -1500,150,40 *0.9 | !300,900,45,900,200 *0.78 @0-0.6 | !900,1300,40 *0.7 | !1000,1450,30 *0.63
-unit u_4 a foot 21000 marine-1945 -900,-3300,0,1100,240 4th Marine Division :: Under Clifton Cates. It had the Quarry and later the Meatgrinder in front of it.
-- | !-900,-700,20 *0.88 @0-0.7 | !200,-350,40 *0.82 | !1250,-450,60,900,220 *0.68 @0-0.6 | !2000,-500,70 *0.62 | 2200,-600
+unit u_28 a foot 5500 marine-1945 -3150,-2200,0,500,150 28th Marines :: Harry Liversedge's regiment. It cut the island in two at its narrowest point.
+-3150,-1000 @0.3-1 | !-3300,-150,-30 *0.93 @0-0.4 | !-4050,-250,-90,350,150 *0.83 @0-0.7 | -2000,300,30 | !400,1500,20 *0.65 | !1400,1650,30 *0.55
+unit u_5 a foot 17000 marine-1945 -2400,-2400,0,800,220 5th Marine Division :: Under Keller Rockey. It fought its way up the west coast.
+-2400,-1150 @0.3-1 | !-2300,-450,10 *0.94 @0-0.4 | -1500,150,40 *0.9 | !300,900,45,900,200 *0.78 @0-0.6 | !900,1300,40 *0.7 | !1000,1450,30 *0.63
+unit u_4 a foot 21000 marine-1945 -900,-2700,0,1100,240 4th Marine Division :: Under Clifton Cates. It had the Quarry and later the Meatgrinder in front of it.
+-900,-1450 @0.3-1 | !-900,-700,20 *0.88 @0-0.4 | !200,-350,40 *0.82 | !1250,-450,60,900,220 *0.68 @0-0.6 | !2000,-500,70 *0.62 | 2200,-600
 unit u_3 a foot 17000 marine-1945 -1700,-4300,0,900,220 3rd Marine Division :: Graves Erskine's men came as the reserve and took the middle.
 - | - | -1500,-600,20 @0-0.8 | !700,250,50,800,200 *0.88 @0-0.6 | !1900,900,45 *0.77 @0-0.7 | !2050,1350,0 *0.74
-unit u_t a tank 150 sherman-late -1700,-3500,0,900,150 Sherman tanks :: Eight of them had flamethrowers instead of a gun.
-- | !-1600,-700,20 *0.85 @0.2-0.8 | -900,-250,45 *0.8 | !700,150,45 *0.65 | !1500,700,45 *0.55 | 1700,1300
+unit u_t a tank 150 sherman-late -1450,-1650,10,700,120 Sherman tanks :: Eight of them had flamethrowers instead of a gun.
+- | !-1400,-600,20 *0.85 @0.5-0.9 | -900,-250,45 *0.8 | !700,150,45 *0.65 | !1500,700,45 *0.55 | 1700,1300
 unit u_l a ship 60 steam -1700,-3700,0,2300,500 Landing ships ::
 -1700,-2500 | -1700,-2100 | -1700,-3000 | . | . | .
 unit u_n a ship 40 battleship -1500,-4700,90,500,3800 Fleet :: More than 500 ships in all. Only the nearest are drawn.

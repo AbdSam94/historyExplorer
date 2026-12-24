@@ -386,7 +386,11 @@
    "look": [
     [
      "plate-man",
-     1.0
+     0.5
+    ],
+    [
+     "plate-poleaxe",
+     0.5
     ]
    ],
    "fight": [
@@ -1075,7 +1079,11 @@
    "look": [
     [
      "plate-man",
-     1.0
+     0.5
+    ],
+    [
+     "plate-poleaxe",
+     0.5
     ]
    ],
    "fight": [
@@ -1250,7 +1258,11 @@
    "look": [
     [
      "plate-man",
-     1.0
+     0.6
+    ],
+    [
+     "plate-poleaxe",
+     0.4
     ]
    ],
    "fight": [

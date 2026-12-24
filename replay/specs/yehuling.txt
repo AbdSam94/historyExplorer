@@ -14,6 +14,7 @@ place pass -140 -2408 Badger Mouth :: Huan'erzui in Chinese. The pass is so narr
 place town -701 -5334 Fuzhou :: Today Zhangbei.
 place town;count=30 -1263 1908 Wanquan :: The hills near this town are the usual place given for the battle.
 place fort;size=300 600 3900 Huihe fort :: The place is approximate.
+calm -900,-3350,120
 phase 90 06:00 Summer 1211: over the wall :: The Mongols once paid the emperors of the Jin. Now Genghis Khan brings 65,000 men and 10,000 allies. The tribes that should guard the border open it for him. The first forts fall. :: attested=The size of the army in modern estimates and the help of the border tribes.
 phase 90 A mountain full of soldiers :: General Wanyan Chengyu gives up three towns and spreads his army over the passes, where horses are of little use. But the valleys also part his men from each other. Messages do not get through. :: attested=The lost towns and the scattered army.
 phase 100 August: Badger Mouth :: The path is steep, so the Mongols get off their horses. Muqali leads the first men with spears straight at the centre. Genghis Khan follows with his guard. :: attested=Muqali's attack on foot in the pass.

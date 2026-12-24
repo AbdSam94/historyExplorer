@@ -34,6 +34,10 @@ view 3 200,-1900,1800,-40,24
 view 4 500,200,1600,-50,24
 view 5 -300,900,2000,30,24
 view 6 3600,1600,2700,-30,26
+extra k_r
+craft o_j ship-boat-turk
+craft o_1 ship-boat-turk
+craft o_c ship-boat-turk
 phase 60 06:00 18 May 1565: the sails :: Sultan Suleiman the Magnificent sends almost 200 ships and more than 30,000 men to Malta. The island belongs to the Knights of Saint John. Grand Master Jean de Valette is about 70 years old and has some 6,000 people who can fight. :: attested=The date, the fleet and the defenders. ; disputed=The Ottoman army: estimates go from 22,000 to 48,000.
 phase 120 The little fort :: The Ottomans first want Saint Elmo, because it closes the harbour for their fleet. They think that it needs a few days. Three dozen guns turn the walls into rubble. Every night boats bring fresh men over and take the wounded away. :: attested=The guns, the rubble and the boats at night.
 phase 90 Thirty days :: The fort falls on 23 June, after almost a month. Some 1,500 defenders are dead, but also 6,000 Ottomans, among them half of the Janissaries in the army. The old corsair Dragut is killed too. Both sides cut off the heads of prisoners. :: attested=The date, the losses on both sides and the killings. ; disputed=Who fired the shot that killed Dragut.

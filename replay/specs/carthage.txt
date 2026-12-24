@@ -15,8 +15,15 @@ place city;style=ancient;size=700 -650 250 Houses of Carthage :: Several hundred
 ruin Streets below the Byrsa :: 5=0 6=.55 7=.9
 ruin Houses of Carthage :: 5.5=0 7=.85
 place hill 0 520 Byrsa :: The citadel hill, the last quarter to fall.
-place water 850 680 The two harbours :: One for trading ships, and a round one for warships.
+place water 860 700 The two harbours :: One for trading ships, and a round one for warships.
 place camp -300 -2750 Roman camp :: Position approximate.
+flood 780,570 960,570 960,640 1500,640 1500,730 960,730 960,1000 780,1000
+trench 4 -2230,-1620 -900,-1720 760,-1615 1330,-980 Ditch :: Twenty metres wide, in front of the strongest wall.
+trench;from=3.4 6 700,850 1060,850 Scipio's dam :: Stones across the harbour mouth. Its exact line is not known.
+calm -3450,-2000,150
+calm 3800,-5000,250
+calm 3200,-2000,100
+calm 3550,-3870,150
 phase 150 06:00 149 BC: give us everything :: Rome lands an army and demands weapons and hostages. Carthage hands them over. Then Rome orders the people to leave their city. They shut the gates and make new weapons day and night. Two assaults fail. :: attested=The demands, the refusal and the failed assaults (Appian).
 phase 120 148 BC: a year of failure :: New commanders do no better. The Carthaginian general Hasdrubal raids from the south and then takes over the city. :: attested=The weak campaign of 148 BC and Hasdrubal's rise.
 phase 150 147 BC: Scipio shuts the city in :: Scipio Aemilianus, a grandson of the family that beat Hannibal, builds a wall across the land side and a stone dam across the harbour mouth. :: attested=The siege wall and the dam.
@@ -38,6 +45,8 @@ unit c_wl b foot 18000 libyan,carthaginian -600,-1400,180,2200,40 Men on the wal
 unit c_ci b foot 50000 citizen,carthaginian 100,200,180,900,300 Armed citizens :: Men and women made weapons, and women cut their hair for catapult ropes.
 . | . | . *0.9818 | *0.9545 | !200,350 *0.6814 | !50,560,180,300,200 *0.2717
 unit c_ha b foot;dry 12000 libyan,spaniard -1200,-4300,0,700,120 Hasdrubal's field army :: Based at Nepheris to the south.
-. | !-1000,-3900 *0.9545 | 600,900,180,400,150 @0-1 *0.7269 | !800,700 *0.6359 | !400,500 *0.3627 | *0.1989
-unit c_fl b ship;wet 50 quinquereme 850,700,60,120,140 New Carthaginian ships :: Built in secret from old timber.
-. | . | . | !1000,1300,120,250,150 *0.4538 | 880,750 *0.3627 | *0.1352
+. | !-1000,-3900 *0.9545 | 600,900,180,400,150 @0-1 *0.7269 | !600,650 *0.6359 | !400,500 *0.3627 | *0.1989
+unit c_fl b ship;wet 50 quinquereme 860,680,90,110,140 New Carthaginian ships :: Built in secret from old timber.
+. | . | 1300,685,90,60,160 @0.85-1 | !1000,1300,120,250,150 *0.4538 | 1350,900 *0.3627 | *0.1352
+unit c_fs b ship;wet 6 fire-ship 1500,700,60,120,60 Fire ships :: The Carthaginians set old ships on fire and let them drift into the Roman fleet.
+!1900,1050,60 @0.4-0.9 *0.1 | - | - | - | - | -

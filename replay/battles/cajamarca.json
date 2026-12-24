@@ -1563,7 +1563,7 @@
   {
    "name": "Halls, east side",
    "kind": "wall",
-   "height": 26,
+   "height": 14,
    "line": [
     [
      -520.0,
@@ -1576,12 +1576,13 @@
    ],
    "r": -520.0,
    "f": -430.0,
-   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate.",
+   "style": "plain"
   },
   {
    "name": "Halls, west side",
    "kind": "wall",
-   "height": 26,
+   "height": 14,
    "line": [
     [
      -520.0,
@@ -1594,12 +1595,13 @@
    ],
    "r": -520.0,
    "f": 430.0,
-   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate.",
+   "style": "plain"
   },
   {
    "name": "Halls, west side, north part",
    "kind": "wall",
-   "height": 26,
+   "height": 14,
    "line": [
     [
      120.0,
@@ -1612,12 +1614,13 @@
    ],
    "r": 120.0,
    "f": 430.0,
-   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate."
+   "note": "Long buildings with many doors, where the Spanish hid. Their plan is approximate.",
+   "style": "plain"
   },
   {
    "name": "South wall",
    "kind": "wall",
-   "height": 22,
+   "height": 12,
    "line": [
     [
      -520.0,
@@ -1630,12 +1633,13 @@
    ],
    "r": -520.0,
    "f": -430.0,
-   "note": "The square was closed on this side."
+   "note": "The square was closed on this side.",
+   "style": "plain"
   },
   {
    "name": "North wall",
    "kind": "wall",
-   "height": 22,
+   "height": 12,
    "line": [
     [
      520.0,
@@ -1648,7 +1652,8 @@
    ],
    "r": 520.0,
    "f": 430.0,
-   "note": "The square was closed on this side."
+   "note": "The square was closed on this side.",
+   "style": "plain"
   }
  ],
  "alternatives": [],

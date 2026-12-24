@@ -11,6 +11,7 @@ river 60 -2500,1500 0,1500 2500,1500 River Trebia :: Chest deep and icy on the d
 place camp -300 -2300 Hannibal's camp :: On higher ground west of the river. Position approximate.
 place camp 400 2700 Roman camp :: On a low hill east of the river. Position approximate.
 place water 1200 -300 Mago's hiding place :: A stream bed full of bushes, south of the field. Position approximate.
+trees olive=0 oak=0 poplar=0 groves=0
 phase 90 06:30 Out into the snow :: Before dawn Hannibal's Numidian horsemen cross the river and tease the Romans out of their camp. The consul Sempronius sends everyone after them, before breakfast, through water up to the chest. :: attested=The Numidian raid, the cold and the river crossing (Polybius).
 phase 75 Warm men and frozen men :: Hannibal's men have eaten and rubbed themselves with oil by their fires. Now they form up. His Gauls stand in the middle, Africans and Spaniards beside them, then the elephants and horsemen. :: attested=The fires, the meal and the order of the line (Polybius).
 phase 40 The horsemen give way :: Light troops trade missiles, and the Romans have few javelins left. On both wings Hannibal's 11,000 riders sweep away 4,000 Roman ones. :: attested=The rout of the Roman cavalry on both wings.

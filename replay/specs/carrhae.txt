@@ -8,6 +8,12 @@ where Near Harran, south-eastern Turkey :: Flat, open, dry country without shade
 city Carrhae 36.863 39.031 Modern Harran, where the survivors fled
 city Zeugma 37.058 37.866 Where Crassus crossed the Euphrates, position approximate
 place town 1700 900 Towards Carrhae :: The walled town where the Romans hid that night.
+view 1 0,300,900,-35,22
+view 2 0,-150,600,28,18
+view 3 0,330,800,-55,20
+view 4 -950,-1020,480,40,22
+view 5 0,250,750,-20,18
+view 6 1000,680,700,55,24
 phase 90 11:00 The square :: Crassus, the richest man in Rome, wants a victory of his own. He marches 42,000 men into the plain. When scouts report the enemy, he forms a hollow square, twelve cohorts on each side. :: attested=The square of twelve cohorts a side (Plutarch).
 phase 60 Drums and shining iron :: Surena hides his real numbers. Then drums roar, the riders drop their covers, and the sun flashes on a thousand horsemen in armour. The square is too deep to charge, so they pull back and ride around it. :: attested=The drums, the covered armour and the drawn-back charge.
 phase 90 Arrows without end :: Nine thousand horse archers shoot into the packed square from every side. Romans hope the quivers will soon be empty. Then they see camels bringing more arrows. :: attested=The camel train with spare arrows (Plutarch).
@@ -22,15 +28,15 @@ unit p_h2 a horse 3000 horse-archer 500,-1050,0,600,80 Horse archers :: Each man
 . | 700,-350,-20 | !750,100,-70 | !760,150 *0.9935 | !600,50,-75 *0.9804 | 600,700,10
 unit p_h3 a horse 3000 horse-archer 0,-1250,0,700,80 Horse archers :: Hidden behind the front at first.
 . | 0,-550 | !0,950,180 @0-0.7 | !-1100,-1000,60 *0.9804 | !0,800,180 *0.9739 | 700,1000,30
-unit p_cm a horse 300 camel -900,-1900,0,250,150 Camels with arrows :: A thousand camels in all, says Plutarch.
+unit p_cm a horse 1000 camel -900,-1900,0,400,200 Camels with arrows :: A thousand camels in all, says Plutarch.
 . | . | -500,-900 | -300,-850 | -200,-700 | .
-unit r_n b foot 8500 legionaryMail 0,120,180,440,40 Legions, front of the square :: Twelve cohorts.
+unit r_n b foot 8500 legionaryMail:.75,legionaryOverhead:.25 0,120,180,440,40 Legions, front of the square :: Twelve cohorts.
 . | . | !*0.9647 | *0.9559 | !0,100,180,380,50 *0.7351 | ~1300,700,60 *0.4879
-unit r_s b foot 8500 legionaryMail 0,560,0,440,40 Legions, back of the square :: Twelve cohorts.
+unit r_s b foot 8500 legionaryMail:.75,legionaryOverhead:.25 0,560,0,440,40 Legions, back of the square :: Twelve cohorts.
 . | . | !*0.9735 | *0.9559 | !0,480,0,380,50 *0.7351 | ~1450,850,60 *0.4879
-unit r_e b foot 8500 legionaryMail -220,340,270,440,40 Legions, left side of the square :: Twelve cohorts.
+unit r_e b foot 8500 legionaryMail:.75,legionaryOverhead:.25 -220,340,270,440,40 Legions, left side of the square :: Twelve cohorts.
 . | . | !*0.9647 | *0.947 | !-190,300,270,360,50 *0.7175 | ~1250,900,60 *0.4703
-unit r_w b foot 8500 legionaryMail 220,340,90,440,40 Legions, right side of the square :: Twelve cohorts.
+unit r_w b foot 8500 legionaryMail:.75,legionaryOverhead:.25 220,340,90,440,40 Legions, right side of the square :: Twelve cohorts.
 . | . | !*0.9735 | *0.9559 | !190,300,90,360,50 *0.7351 | ~1500,1000,60 *0.5056
 unit r_pub b horse 1300 celtRider 60,330,180,160,60 Publius and his Gauls :: Horsemen lent by Julius Caesar.
 . | . | . | !-1000,-1050,220 @0-0.6 *0.2054 | *0.1436 | .

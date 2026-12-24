@@ -29,6 +29,7 @@ view 3 -200,80,800,-40,22
 view 4 250,0,800,40,24
 view 5 200,0,750,-140,22
 view 6 100,-100,1700,110,24
+extra g_c,g_r,g_v,g_w
 phase 60 15:30 22 January 1879: bags and boxes :: At noon a Zulu army destroys the British camp at Isandlwana, 10 km away. Riders bring the news to the small post at Rorke's Drift. Lieutenants Chard and Bromhead decide to stay. Their men build walls from bags of maize and biscuit boxes. :: attested=The news, the decision and the walls.
 phase 60 Half past four: about 150 men are left :: At half past four the Zulus come round the hill, 3,000 to 4,000 men under Prince Dabulamanzi. About 100 African riders and a company of African soldiers leave when they see them. Only some 150 men stay behind the walls. :: attested=The hour, the men who left and the numbers.
 phase 120 Six o'clock: the burning hospital :: The Zulus grab at the rifles over the wall and stab with their short spears. At six Chard gives up half the yard. The hospital roof burns. Inside, a few soldiers cut holes from room to room and pull the patients out. Nine of eleven reach the yard. :: attested=The retreat behind the boxes, the fire and the rescue. ; approximate=The hour of the fire.

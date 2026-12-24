@@ -315,11 +315,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
-     1.0
-    ],
-    [
-     "knight",
+     "man-at-arms-1350",
      1.0
     ]
    ],
@@ -564,11 +560,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
-     1.0
-    ],
-    [
-     "knight",
+     "man-at-arms-1350",
      1.0
     ]
    ],
@@ -813,7 +805,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350",
      0.3
     ],
     [
@@ -1263,11 +1255,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-rider",
-     1.0
-    ],
-    [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1526,11 +1514,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-rider",
-     1.0
-    ],
-    [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1784,8 +1768,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "man-at-arms-1350-rider",
+     0.5
+    ],
+    [
      "knight",
-     1.0
+     0.5
     ]
    ],
    "fight": [
@@ -1978,11 +1966,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "knight",
-     1.0
-    ],
-    [
-     "plate-rider",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],

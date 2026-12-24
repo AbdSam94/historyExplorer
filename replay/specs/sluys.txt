@@ -31,7 +31,7 @@ unit f_1 b ship 60 round-ship -151,-748,180,1750,90 First line :: The biggest sh
 . | -169,-641 | !*0.6932 | !*0.0795 | *0.0385 | .
 unit f_2 b ship 74 round-ship -109,-258,180,1600,90 Second line :: Normans and Picards, mostly fishermen and sailors.
 . | . | . | !*0.4374 | !*0.0999 | .
-unit f_3 b ship 73 round-ship,sail 65,669,180,1400,90 Third line :: The smallest ships with the least trained men.
+unit f_3 b ship 73 round-ship 65,669,180,1400,90 Third line :: The smallest ships with the least trained men.
 . | . | . | . | !*0.3352 | *0.0999
 unit f_g b ship 6 galley 440,67,180,200,80 Barbavera's galleys :: From Genoa, fast and never chained.
 565,-134 | . | . | !880,-701,180 | !1032,-2522,150 @0-0.9 | 1458,-3731,140

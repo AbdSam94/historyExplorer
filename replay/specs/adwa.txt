@@ -34,7 +34,7 @@ unit e_mk a foot 12000 ethiopian -900,-2700,5,900,220 Makonnen of Harar ::
 . | . | -900,-1500 | !-1100,-250,0 *0.95 | !-2100,-1150,-10 *0.88 | .
 unit e_a a foot 11000 ethiopian -1900,-3000,0,900,220 Mengesha and Alula of Tigray :: They knew this land best.
 . | -2100,-2300 | -2300,-2000 | !-2400,-1600 *0.97 | !-2500,-1150,30 *0.9 | -2000,200
-unit e_h a horse 6000 cossack 1800,-3000,0,700,150 Oromo cavalry :: 
+unit e_h a horse 6000 oromo-rider 1800,-3000,0,700,150 Oromo cavalry :: 
 . | 1500,-1500 | !1000,-500,-30 *0.96 | 300,900,-30 | !-1300,300,-60 *0.94 | -300,2200
 unit e_g a gun 20 rifled-gun@#e8e0cc@turban 0,-2400,5,900,30 Ethiopian guns :: Bought in Europe. Some fired faster than the Italian guns.
 . | !200,-1700 | !200,-1500 | !-500,-500 | !-1700,-900,-30 | .

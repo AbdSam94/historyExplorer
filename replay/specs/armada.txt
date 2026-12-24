@@ -19,20 +19,20 @@ phase 300 Five against a fleet :: At dawn the Armada is scattered. The Duke of M
 phase 240 Close range :: The English have learned to come close before firing. They stay just out of reach of Spanish grappling hooks and shoot into the hulls. More Spanish ships form wings around their leader. :: attested=The close gunfire, the refusal to board and the wings on both sides of the flagship.
 phase 300 Out of shot :: The guns have fired for about eight hours. In the afternoon the English run out of ammunition. The Spanish ships are full of holes and drift towards the sandbanks. :: attested=The eight hours and the last shots at about four o'clock.
 phase 240 The long way home :: The next day the wind turns south and saves the Armada from the banks. It can only go home round Scotland and Ireland, and storms on the way sink many more ships than the English did. :: attested=The change of wind and the route home.
-unit e_h a ship 45 sail -200,-1500,0,1100,150 Howard's squadron :: The Lord Admiral in the Ark Royal.
+unit e_h a ship 45 galleon-english -200,-1500,0,1100,150 Howard's squadron :: The Lord Admiral in the Ark Royal.
 . | . | -300,-750 @0.5-1 | !-250,-330 | !-100,-120 | 0,300
-unit e_d a ship 45 sail 1000,-1500,0,900,150 Drake's squadron :: Drake in the Revenge led the attack.
+unit e_d a ship 45 galleon-english 1000,-1500,0,900,150 Drake's squadron :: Drake in the Revenge led the attack.
 . | . | !250,-450,-10 @0.5-1 | !550,-250,-15 | !700,-50 | 800,400
-unit e_s a ship 42 sail -1400,-1500,0,900,150 Seymour and Wynter :: They had guarded the Strait of Dover.
+unit e_s a ship 42 galleon-english -1400,-1500,0,900,150 Seymour and Wynter :: They had guarded the Strait of Dover.
 . | . | -1200,-700 @0.5-1 | !-950,-250,15 | !-800,-50 | -800,300
 unit e_f a ship 8 fire-ship 0,-1150,0,500,30 Fire ships :: Loaded with everything that burns, their guns left to go off in the heat.
 . | !0,500 @0.4-1 | *0.02 | . | . | .
-unit s_m b ship 5 carrack 0,600,180,220,60 Medina Sidonia's five :: The San Martín and four others.
+unit s_m b ship 5 galleon 0,600,180,220,60 Medina Sidonia's five :: The San Martín and four others.
 . | . | !0,0 @0.2-1 | !0,30 | !0,250 *0.9 | 0,900,60
-unit s_c b ship 42 carrack 0,450,0,900,350 The Armada, centre :: Warships, armed merchantmen and supply ships.
+unit s_c b ship 42 galleon:0.5,carrack:0.5 0,450,0,900,350 The Armada, centre :: Warships, armed merchantmen and supply ships.
 . | ~200,1500,60,1500,700 @0.6-1 | ~400,1700,60 | !100,300,180,900,250 @0-0.7 | !100,500 *0.95 | 100,1300,60,1200,500
-unit s_l b ship 35 carrack 900,500,0,600,400 The Armada, southern horn :: 
+unit s_l b ship 35 galleon:0.5,carrack:0.5 900,500,0,600,400 The Armada, southern horn :: 
 . | ~1100,1600,60,1000,700 @0.6-1 | ~1300,1800 | !900,300,200,600,250 @0-0.7 | !900,500 *0.94 | 900,1300,60,1000,500
-unit s_r b ship 35 carrack -900,500,0,600,400 The Armada, northern horn :: 
+unit s_r b ship 35 galleon:0.5,carrack:0.5 -900,500,0,600,400 The Armada, northern horn :: 
 . | ~-700,1500,60,1000,700 @0.6-1 | ~-500,1800 | !-800,300,160,600,250 @0-0.7 | !-800,500 *0.97 | -800,1300,60,1000,500
 doubt approximate Ships counted :: The bars count the ships near Gravelines: 117 Spanish and 140 English, eight of them burnt as fire ships. The directory gives the whole campaign, with the Dutch and all ships lost on the way home.

@@ -14,6 +14,7 @@ trench 2 2050,-700 2700,-760 3300,-900 Ditch, right :: Dug to protect the wing.
 place town -300 200 Khanwa :: A village between the armies.
 place opencamp 0 -2500 Mughal camp :: Behind the carts.
 place opencamp 0 2900 Rajput camp :: The place is a guess.
+change Carts and chains :: {"style":"wagons","cover":false}
 phase 45 09:00 Carts and iron chains :: Babur has taken Delhi and Agra. Now Rana Sanga, the strongest king in northern India, comes with almost all the Rajput princes. Babur knows he cannot beat them in the open. He ties carts together with iron chains and digs ditches. :: attested=The Rajput alliance and the line of carts.
 phase 60 16 March 1527: into the guns :: The Rajputs charge the centre. Guns and muskets fire from behind the carts. The noise drives horses and elephants mad, and they trample their own men. :: attested=The failed charge and the panic of the animals.
 phase 75 Three hours on the wings :: Sanga turns against both wings. For three hours his riders come back again and again. Babur sends one group after another to hold the line. :: attested=The long fight on both wings.

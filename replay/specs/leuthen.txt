@@ -25,9 +25,9 @@ unit p_i1 a foot 12000 prussian-1700 -2700,900,90,1500,80 First line ::
 -2100,900 | -1100,-2100,120,200,1300 @0-1 | !-150,-1450,20,1300,70 *0.95 | !-50,-20,5,1200,70 *0.86 | !0,250,0 *0.82 | 700,900,40
 unit p_i2 a foot 8000 prussian-1700 -2900,900,90,1400,80 Second line :: 
 -2350,900 | -1300,-1900,120,200,1300 | -300,-1700,20,1200,70 | !-100,-300,5,1100,70 *0.95 | !-50,50,0 *0.92 | 600,700,40
-unit p_z a horse 4500 cuirassier,prussian-horse-1700 -2700,0,90,800,110 Zieten's cavalry :: He was called Father Zieten by his men.
+unit p_z a horse 4500 cuirassier-1757,prussian-horse-1700 -2700,0,90,800,110 Zieten's cavalry :: He was called Father Zieten by his men.
 -2200,0 | -700,-2500,100,300,700 | !550,-1550,20,700,100 *0.96 | 700,-600,20 | !800,0,10 *0.94 | !1300,900,60
-unit p_d a horse 4000 cuirassier,prussian-horse-1700 -2700,1900,90,700,110 Driesen's cavalry :: 
+unit p_d a horse 4000 cuirassier-1757,prussian-horse-1700 -2700,1900,90,700,110 Driesen's cavalry :: 
 -2200,1800 | -1700,300,150 | -1300,-500,60 | -1250,100,50 | !-600,650,80 *0.93 | 300,1300,60
 unit p_v a light 4300 prussian-1700,hussar -1900,1900,90,900,80 Vanguard in the north :: It kept the Austrians looking the wrong way.
 !-1300,1900 *0.99 | . | . | -1200,1500 | . | 0,1800

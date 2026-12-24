@@ -113,7 +113,7 @@
     "Most of the city killed; about 50,000 enslaved"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,060 and 80,050."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 44,060 and 80,056."
  },
  "clock": "days",
  "lossWord": "killed",
@@ -131,8 +131,8 @@
    "oak": 0.3,
    "bush": 0.7,
    "groves": 40,
-   "open": 3458,
-   "hills": 43
+   "open": 3307,
+   "hills": 42
   },
   "water": 0,
   "waterColor": "#3f7f92"
@@ -1755,7 +1755,7 @@
     ],
     [
      "14:36",
-     800.0,
+     550.0,
      600.0,
      180.0,
      400.0,
@@ -1767,7 +1767,7 @@
     ],
     [
      "15:00",
-     800.0,
+     550.0,
      600.0,
      180.0,
      400.0,
@@ -1779,7 +1779,7 @@
     ],
     [
      "15:08",
-     800.0,
+     550.0,
      600.0,
      180.0,
      400.0,
@@ -1853,10 +1853,10 @@
    "track": [
     [
      "06:00",
-     850.0,
-     900.0,
-     60.0,
-     120.0,
+     935.0,
+     680.0,
+     90.0,
+     110.0,
      140.0,
      0,
      0,
@@ -1865,10 +1865,10 @@
     ],
     [
      "08:30",
-     850.0,
-     900.0,
-     60.0,
-     120.0,
+     935.0,
+     680.0,
+     90.0,
+     110.0,
      140.0,
      0,
      0,
@@ -1877,10 +1877,22 @@
     ],
     [
      "10:30",
-     850.0,
-     900.0,
-     60.0,
-     120.0,
+     935.0,
+     680.0,
+     90.0,
+     110.0,
+     140.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "12:38",
+     935.0,
+     680.0,
+     90.0,
+     110.0,
      140.0,
      0,
      0,
@@ -1889,11 +1901,11 @@
     ],
     [
      "13:00",
-     850.0,
-     900.0,
+     1300.0,
+     685.0,
+     90.0,
      60.0,
-     120.0,
-     140.0,
+     160.0,
      0,
      0,
      1,
@@ -1901,11 +1913,11 @@
     ],
     [
      "13:06",
-     850.0,
-     900.0,
+     1300.0,
+     685.0,
+     90.0,
      60.0,
-     120.0,
-     140.0,
+     160.0,
      0,
      0,
      1,
@@ -1949,8 +1961,8 @@
     ],
     [
      "17:00",
-     880.0,
-     875.0,
+     1350.0,
+     900.0,
      120.0,
      250.0,
      150.0,
@@ -1961,8 +1973,8 @@
     ],
     [
      "17:30",
-     880.0,
-     875.0,
+     1350.0,
+     900.0,
      120.0,
      250.0,
      150.0,
@@ -1973,8 +1985,8 @@
     ],
     [
      "19:30",
-     880.0,
-     875.0,
+     1350.0,
+     900.0,
      120.0,
      250.0,
      150.0,
@@ -1984,6 +1996,141 @@
      0.05
     ]
    ]
+  },
+  {
+   "id": "c_fs",
+   "side": "b",
+   "kind": "ship",
+   "label": "Fire ships",
+   "men": 6,
+   "led": "Hasdrubal",
+   "about": "The Carthaginians set old ships on fire and let them drift into the Roman fleet.",
+   "sure": "approximate",
+   "source": "Unit sizes split a modern total; positions are a reconstruction.",
+   "look": [
+    [
+     "fire-ship",
+     1.0
+    ]
+   ],
+   "fight": [
+    [
+     "08:08",
+     "08:29",
+     "front"
+    ]
+   ],
+   "track": [
+    [
+     "06:00",
+     1500.0,
+     700.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "07:00",
+     1500.0,
+     700.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     1,
+     0.05
+    ],
+    [
+     "08:15",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.73,
+     0.25
+    ],
+    [
+     "08:30",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.25
+    ],
+    [
+     "10:30",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ],
+    [
+     "13:00",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ],
+    [
+     "15:00",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ],
+    [
+     "17:30",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ],
+    [
+     "19:30",
+     1900.0,
+     1050.0,
+     60.0,
+     120.0,
+     60.0,
+     0,
+     0,
+     0.1,
+     0.05
+    ]
+   ],
+   "until": "08:30"
   }
  ],
  "places": [
@@ -2065,8 +2212,8 @@
   {
    "name": "The two harbours",
    "kind": "water",
-   "r": 850.0,
-   "f": 680.0,
+   "r": 860.0,
+   "f": 700.0,
    "note": "One for trading ships, and a round one for warships."
   },
   {
@@ -2075,6 +2222,51 @@
    "r": -300.0,
    "f": -2750.0,
    "note": "Position approximate."
+  },
+  {
+   "name": "Ditch",
+   "kind": "trench",
+   "height": 4,
+   "line": [
+    [
+     -2230.0,
+     -1620.0
+    ],
+    [
+     -900.0,
+     -1720.0
+    ],
+    [
+     760.0,
+     -1615.0
+    ],
+    [
+     1330.0,
+     -980.0
+    ]
+   ],
+   "r": -2230.0,
+   "f": -1620.0,
+   "note": "Twenty metres wide, in front of the strongest wall."
+  },
+  {
+   "name": "Scipio's dam",
+   "kind": "trench",
+   "from": "11:30",
+   "height": 6,
+   "line": [
+    [
+     700.0,
+     850.0
+    ],
+    [
+     1060.0,
+     850.0
+    ]
+   ],
+   "r": 700.0,
+   "f": 850.0,
+   "note": "Stones across the harbour mouth. Its exact line is not known."
   }
  ],
  "alternatives": [],
@@ -2087,7 +2279,7 @@
   [
    "approximate",
    "The ground",
-   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration."
+   "Hills are modern elevation data, drawn 2 times taller than life. Rivers, coasts, woods and buildings have changed since. Trees are decoration. The old shoreline is redrawn by hand here and is approximate."
   ],
   [
    "approximate",

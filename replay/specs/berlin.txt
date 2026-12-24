@@ -25,6 +25,7 @@ ruin Centre and Tiergarten :: 1=.4 3=.5 5=.8
 ruin Reichstag :: 1=.2 3=.25 4=.6
 side a #b8322c
 side b #4d5a52
+effect {"kind":"searchlights","r":200,"f":-4900,"width":4200,"count":14,"face":0,"reach":2000,"from":"04:00","until":"05:05","note":"143 searchlights before dawn on 16 April."}
 phase 130 04:00 16 April 1945: the heights :: Two and a half million soldiers stand 60 km from Berlin. Zhukov attacks the heights of Seelow with searchlights and a storm of shells. It takes four days and tens of thousands of lives to break through. Stalin lets Zhukov and Konev race for the city. :: attested=The four days at Seelow and the two fronts. ; estimated=The strengths.
 phase 130 The ring closes :: On 20 April, Hitler's last birthday, the first shells fall on the centre. Five days later Berlin is surrounded. Soviet and American soldiers shake hands on the Elbe. :: attested=The shelling, the ring and the meeting at Torgau on 25 April.
 phase 120 Street by street :: Old men and boys of sixteen are sent against tanks. People sit in cellars without light or water. SS men hang those who want to stop. Soviet soldiers rape great numbers of women. :: attested=The old and the very young soldiers, the hangings and the rapes. ; estimated=The number of victims is not known. Estimates for the city go up to 100,000.
@@ -53,7 +54,7 @@ unit g_3 b foot 260000 german-1944 3500,-3300,180,1600,220 Third Panzer Army :: 
 !3500,-2900 *0.9 | !3700,-1500 *0.8 | ~4400,1500,0 *0.65 | ~4600,3500 *0.45 | - | -
 unit g_b b foot 95000 german-1944 300,-900,180,1700,200 Garrison of Berlin :: 
 . | !200,-700 *0.93 | !150,100 *0.7 | !150,350 *0.45 | !100,450 *0.25 | *0.03
-unit g_v b foot 45000 volkssturm -200,-600,180,1700,150 People's Storm :: Old men and boys with an armband for a uniform.
+unit g_v b foot 45000 volkssturm:0.6,peoples-storm:0.4 -200,-600,180,1700,150 People's Storm :: Old men and boys with an armband for a uniform.
 . | . *0.95 | !-200,200 *0.65 | !0,500 *0.4 | !50,650 *0.2 | *0.03
 unit g_t b tank 60 panzer-iv-late:0.7,tiger:0.3 0,-300,180,900,100 Last tanks :: 
 . | !. *0.9 | !0,200 *0.6 | !50,450 *0.3 | *0.15 | *0

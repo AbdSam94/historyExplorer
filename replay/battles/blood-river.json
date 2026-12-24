@@ -123,7 +123,7 @@
     "About 3,000 killed by the Boer count; Zulu tradition says far fewer"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 812 and 25,000. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 916 and 25,000. Men who drop out include the wounded and captured, not only the dead."
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -302,7 +302,7 @@
    "side": "a",
    "kind": "foot",
    "label": "Boers, open side",
-   "men": 260,
+   "men": 300,
    "led": "Andries Pretorius, Sarel Cilliers",
    "about": "Every man had more than one gun, and others loaded for him.",
    "sure": "approximate",
@@ -412,7 +412,7 @@
    "side": "a",
    "kind": "foot",
    "label": "Boers, river side",
-   "men": 150,
+   "men": 164,
    "led": "Andries Pretorius, Sarel Cilliers",
    "about": "",
    "sure": "approximate",
@@ -522,7 +522,7 @@
    "side": "a",
    "kind": "foot",
    "label": "Servants",
-   "men": 150,
+   "men": 200,
    "led": "Andries Pretorius, Sarel Cilliers",
    "about": "Black and mixed-race helpers and drivers. Their names are mostly lost.",
    "sure": "approximate",
@@ -923,7 +923,8 @@
      0.05
     ]
    ],
-   "from": "08:30"
+   "from": "08:30",
+   "extra": true
   },
   {
    "id": "z_1",
@@ -2240,7 +2241,8 @@
    ],
    "r": 20.0,
    "f": -290.0,
-   "note": "Tied together, with wooden gates in the gaps."
+   "note": "Tied together, with wooden gates in the gaps.",
+   "style": "wagons"
   },
   {
    "name": "Gully",

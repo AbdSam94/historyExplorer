@@ -14,6 +14,9 @@ wall 4 -270,0 220,0 Carts, centre :: Between the carts stood shelters for the me
 wall 4 370,0 1050,20 Carts, right :: Gaps in the line let horsemen ride out.
 side a #2f7d4f
 side b #7a4a9a
+change Carts :: {"style":"wagons","cover":false}
+change Carts, centre :: {"style":"wagons","cover":false}
+change Carts, right :: {"style":"wagons","cover":false}
 phase 90 06:00 A line of carts :: Babur has only about 12,000 men. He ties 700 carts together in front of them, with gaps for horsemen and shelters for gunners. The town guards one side, and a ditch filled with branches guards the other. :: attested=The carts, the gaps, the town and the ditch (from Babur's own memoirs, as retold by modern historians). ; approximate=Between 15 and 20 cannon.
 phase 60 Ibrahim attacks :: Sultan Ibrahim Lodi comes on fast with a huge army and hundreds of elephants. The front is too narrow for it. The men in front slow down and those behind push into them. :: attested=The narrow front and the crowding. ; disputed=The numbers. Up to 100,000 men and 1,000 elephants were reported.
 phase 60 Horsemen round the back :: Babur's flying parties ride round both ends and shoot arrows into the sides and rear of the crowd. :: attested=The flanking horse archers.

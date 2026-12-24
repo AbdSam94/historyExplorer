@@ -13,6 +13,8 @@ wall 9 -1191,1179 -823,1045 -541,1156 -216,1001 -65,823 Walls of Sacsayhuamán :
 place town;size=500;style=thatch;landmark=null 108 -934 Cusco :: The old capital of the Inca Empire.
 place hill -541 734 Sacsayhuamán :: Two tall towers and three walls above the city.
 ruin Cusco :: 2=0 3=.8
+change Cusco :: {"style":"inca","landmark":"inca"}
+change Walls of Sacsayhuamán :: {"style":"plain"}
 phase 90 06:00 6 May 1536: the hills are full of men :: Manco Inca was meant to be a king who obeys the Spanish. He slips away and calls up the whole land. Now the hills round Cusco are black with warriors. In the city stand 190 Spaniards and some thousand allies. :: attested=The start of the siege and the 190 Spaniards. ; disputed=The Inca army: from 40,000 to 200,000 men.
 phase 90 Hot stones and burning roofs :: The warriors come down from the fortress of Sacsayhuamán. They wrap hot stones in cotton and throw them with slings. The straw roofs catch fire, and soon most of the city is lost. :: attested=The attack from the fortress and the fire.
 phase 90 Two halls by the square :: The Spaniards hold only two large buildings by the main square. Small groups ride out again and again. The Incas learn to stop the horses with ropes and stones. :: attested=The two halls and the raids.

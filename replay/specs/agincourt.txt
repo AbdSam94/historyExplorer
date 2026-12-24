@@ -28,15 +28,15 @@ phase 45 Through the mud on foot :: The French men-at-arms walk forward in heavy
 phase 90 Archers with hatchets :: The archers drop their bows and join in with hatchets, mallets and swords. The second French line pushes in behind the first and makes the crush worse. Men who fall cannot get up. :: attested=The archers joining the hand-to-hand fight, and the press of bodies.
 phase 60 The prisoners :: A raid strikes the English baggage and the French rear looks ready to attack. Henry orders the prisoners killed. The order is stopped once the danger passes. :: attested=The raid led by the lord of Azincourt, and Henry's order. ; disputed=When the raid came, whether it was planned, and how many prisoners died.
 phase 60 The field is Henry's :: The last French line rides away. About 6,000 French are dead, among them the Constable and three dukes. English losses run from 112 known names to several hundred. :: approximate=The French dead, from modern estimates. ; disputed=The English dead. One chronicler says 600, another 1,600.
-unit e_maa a foot 1500 plate-man 0,-900,0,520,24 English men-at-arms :: Armoured knights and squires on foot, about four deep, in three groups under York, the king and Camoys.
+unit e_maa a foot 1500 plate-man:0.5,plate-poleaxe:0.5 0,-900,0,520,24 English men-at-arms :: Armoured knights and squires on foot, about four deep, in three groups under York, the king and Camoys.
 . | 0,-420 | . | !0,-470 *.985 | !0,-440 *.95 | . | 0,-380
 unit e_arl a light 3400 longbow -510,-860,10,460,60 Archers, left wing :: Longbowmen behind sharpened stakes.
 . | !-510,-360,12 | !. *.998 | !-490,-370,30 | !-380,-300,50 *.985 | -480,-380,10 | .
 unit e_arr a light 3400 longbow 510,-860,-10,460,60 Archers, right wing :: Longbowmen behind sharpened stakes.
 . | !510,-360,-12 | !. *.998 | !490,-370,-30 | !380,-300,-50 *.985 | 480,-380,-10 | .
-unit f_van b foot 4800 plate-man 0,560,180,900,90 French vanguard :: Dismounted men-at-arms, with much of the high nobility in the front ranks.
+unit f_van b foot 4800 plate-man:0.5,plate-poleaxe:0.5 0,560,180,900,90 French vanguard :: Dismounted men-at-arms, with much of the high nobility in the front ranks.
 . | . | . | !0,-410,180,620,150 *.88 | !0,-390,180,560,170 *.3 | *.22 | *.2
-unit f_main b foot 3000 plate-man 0,760,180,900,80 French main battle :: The second line on foot.
+unit f_main b foot 3000 plate-man:0.6,plate-poleaxe:0.4 0,760,180,900,80 French main battle :: The second line on foot.
 . | . | . | 0,0,180,700,100 *.98 | !0,-200,180,600,130 *.55 | ~0,900 *.5 | ~0,2000 *.48
 unit f_cavl b horse 500 plate-rider 650,520,180,220,50 French horsemen, their left :: Picked riders sent to break the archers.
 . | . | !560,-270,195 *.7 | ~560,1200 *.65 | . | . | ~600,2200

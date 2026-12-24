@@ -378,7 +378,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350",
      1.0
     ],
     [
@@ -603,7 +603,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350",
      1.0
     ],
     [
@@ -828,12 +828,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350",
      1.0
     ],
     [
      "crossbow",
-     1.0
+     0.5
     ]
    ],
    "fight": [
@@ -1028,7 +1028,7 @@
      1.0
     ],
     [
-     "knight",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1210,7 +1210,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-rider",
+     "man-at-arms-1350-rider",
      1.0
     ]
    ],
@@ -1397,7 +1397,7 @@
      1.0
     ],
     [
-     "plate-man",
+     "man-at-arms-1350-french",
      1.0
     ]
    ],
@@ -1615,7 +1615,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350-french",
      1.0
     ]
    ],
@@ -1845,7 +1845,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350-french",
      1.0
     ]
    ],
@@ -2075,7 +2075,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "plate-man",
+     "man-at-arms-1350-french",
      1.0
     ],
     [

@@ -18,15 +18,15 @@ place town -345 4845 Orel :: In German hands until August.
 place town 172 -2144 Oboyan :: On the main road north to Kursk.
 wall 6 -2200,2480 -1000,2450 200,2420 1300,2560 2300,2700 Northern Soviet defences :: Belts of trenches, minefields and anti-tank guns, many kilometres deep.
 wall 6 -1900,-3250 -700,-3620 400,-3700 1300,-3820 2000,-4200 Southern Soviet defences :: Belts of trenches, minefields and anti-tank guns, many kilometres deep.
-view 1 0,1500,3000,-25,34
-view 2 0,2450,1500,-40,24
-view 3 100,2350,1100,35,20
-view 4 300,-3300,1500,30,24
-view 5 1150,-2900,900,-45,18
-view 6 0,2900,1700,30,26
-view 7 500,-3600,1800,-30,26
 side a #b8232f
 side b #4d5a52
+view 1 0,1500,2400,-25,32
+view 2 0,2430,850,-40,22
+view 3 100,2300,650,35,20
+view 4 300,-3150,850,30,22
+view 5 1150,-2930,600,-45,18
+view 6 0,2550,900,30,24
+view 7 400,-3750,1000,-30,24
 phase 90 A bulge in the front :: Hitler wants to cut off the bulge at Kursk from north and south. He waits for new tanks. The Red Army knows what is coming and digs in for three months, with trenches, mines and huge reserves behind the lines. :: attested=Soviet foreknowledge, the defence belts and the reserve front under Konev. ; approximate=Strengths of 1.9 million against about 780,000 men.
 phase 60 5 July: Citadel begins :: Model's Ninth Army attacks from the north, Hoth and Kempf from the south. In the north the Germans gain about 10 km on the first day and then stall. :: attested=The date and the first gains.
 phase 60 Ponyri and Olkhovatka :: For five days men and tanks fight over a railway village and a low ridge. By 10 July the northern attack has been stopped. :: attested=The fighting at Ponyri and the end of the northern advance by 10 July.

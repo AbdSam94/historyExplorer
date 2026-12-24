@@ -11,6 +11,7 @@ city Messina 38.194 15.556 Where the League fleet gathered
 city Corfu 39.624 19.922 A Venetian stronghold on the way
 side a #1668a8
 side b #2f7d4f
+view 6 600,300,900,55,22
 phase 90 09:00 Two fleets at sunrise :: The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 280. Together they carry well over 100,000 men, many of them chained to the oars. :: attested=The four divisions of the League in a line from north to south, and the names of the commanders.
 phase 90 The floating batteries :: Six heavy Venetian ships, the galleasses, lie ahead of the line. Their guns tear holes in the Ottoman formation as it rows past. The wind, which had helped the Ottomans, turns. :: attested=The fire of the galleasses and the change of wind around noon.
 phase 30 The northern wing :: Close to the shore Mehmed Siroco tries to slip round the Venetians. Barbarigo turns to meet him and is killed by an arrow. Then the Ottoman wing is pushed on to the shallows, and Siroco dies too. :: attested=The death of both commanders. ; approximate=How the ships turned towards the shore.
@@ -19,7 +20,7 @@ phase 60 The southern gap :: In the south Doria drifts away to avoid being surro
 phase 60 The end of the day :: Uluç Ali escapes with part of his wing. Nearly 200 Ottoman ships are taken or destroyed, and thousands of rowers are freed. The Ottomans build a new fleet within a year. :: attested=The scale of the losses and the freed rowers.
 unit l_l a ship 53 galley -1050,-900,0,850,60 Left wing :: Venetian galleys under Agostino Barbarigo.
 -1050,-450 | -1050,-130 | !-1080,60,-25 *0.96 | !-1150,120,-30 *0.94 | . | .
-unit l_c a ship 62 galley 0,-900,0,950,60 Centre :: John of Austria in the Real, with Colonna of the Pope and Venier of Venice beside him.
+unit l_c a ship 62 galley:0.95,galley-league:0.05 0,-900,0,950,60 Centre :: John of Austria in the Real, with Colonna of the Pope and Venier of Venice beside him.
 0,-450 | 0,-150 | !0,0 *0.98 | !0,60 *0.95 | !. *0.94 | 0,150
 unit l_r a ship 53 galley 1050,-900,0,850,60 Right wing :: Under Gianandrea Doria of Genoa.
 1050,-450 | 1300,-200 | 1650,-100 | 1800,0 | !1500,150,-40 *0.93 | 1300,300
@@ -29,7 +30,7 @@ unit l_g a ship 6 galleass 0,-560,0,2400,20 Galleasses :: Big rowing ships with 
 0,-50 | !. | !. | !. | . | .
 unit o_r b ship 56 galley -1050,1600,180,850,70 Right wing :: Under Mehmed Siroco, governor of Alexandria.
 -1050,850 | !-1080,280 *0.9 | !-1150,140,160 *0.5 | *0.2 | *0.12 | .
-unit o_c b ship 96 galley 0,1600,180,1000,110 Centre :: Under Ali Pasha in the Sultana.
+unit o_c b ship 96 galley:0.95,galley-ottoman:0.05 0,1600,180,1000,110 Centre :: Under Ali Pasha in the Sultana.
 0,850 | !0,280 *0.92 | !0,90 *0.75 | !0,120 *0.35 | *0.18 | .
 unit o_l b ship 93 galley 1100,1600,180,1000,110 Left wing :: Under Uluç Ali, a former Christian captive from Calabria.
 1150,850 | 1450,500 | 1700,350 | 1500,300,210 | !850,130,215 *0.7 | 300,1700,20 *0.45

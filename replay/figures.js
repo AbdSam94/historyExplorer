@@ -109,8 +109,11 @@ function man(k, o) {
   }
   if (o.belts) k.box(V(0, 0.665, -0.115), [0.034, 0.27, 0.012], o.belts, 0.1, 0, 0.55).box(V(0, 0.665, -0.118), [0.034, 0.27, 0.012], o.belts, 0.1, 0, -0.55);
   if (o.greatcoat) { const c = o.greatcoat; k.limb(V(0, 0.2, 0), V(0, 0.6, 0), 0.2, 0.135, c, 0.8).limb(V(0, 0.55, 0), V(0, 0.775, 0), 0.128, 0.168, c, 0.74).limb(V(0, 0.765, 0), V(0, 0.81, 0), 0.085, 0.09, o.collar || c); if (k.hi) k.limb(V(0, 0.545, 0), V(0, 0.575, 0), 0.146, 0.144, leather, 0.82); }
+  if (o.patches) o.patches.forEach((c, i) => { const [x, y, z] = [[-0.06, 0.68, -0.113], [0.07, 0.5, -0.125], [-0.07, 0.42, -0.13], [0.05, 0.7, 0.113], [-0.06, 0.48, 0.125]][i % 5]; k.box(V(x, y, z), [0.075, 0.075, 0.012], c); }); // cloth squares sewn on
+  if (o.armband) k.limb(V(-0.172, 0.74 - 0.05, -0.004), V(-0.176, 0.655, -0.01), 0.064, 0.06, o.armband, 1);
   if (o.sash) k.limb(V(0, 0.545, 0), V(0, 0.59, 0), 0.136, 0.134, o.sash, 0.82);
   if (o.pack) k.box(V(0, 0.68, 0.15), [0.2, 0.17, 0.09], o.pack).limb(V(-0.1, 0.785, 0.15), V(0.1, 0.785, 0.15), 0.032, 0.032, o.roll || '#8c8c86');
+  if (o.spots && o.cloak) for (let i = 0; i < 7; i++) k.box(V(-0.1 + 0.1 * (i % 3), 0.47 + 0.095 * ((i / 2) | 0), 0.137 - 0.016 * ((i / 2) | 0)), [0.034, 0.045, 0.02], o.spots, -0.16); // the skin of a leopard or wolf
   if (o.cloak) k.box(V(0, 0.6, 0.118), [0.29, 0.36, 0.028], o.cloak, -0.16).limb(V(-0.13, 0.76, 0.02), V(0.13, 0.76, 0.02), 0.06, 0.06, o.cloak, 1);
   k.limb(V(0, 0.75, 0), V(0, 0.83, 0), 0.05, 0.045, s, 1).ball(V(0, 0.88, 0), [0.135, 0.17, 0.155], s);
   if (k.hi) k.box(V(0, 0.872, -0.08), [0.026, 0.045, 0.03], s).box(V(-0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12').box(V(0.03, 0.895, -0.072), [0.022, 0.012, 0.012], '#2a1c12');
@@ -145,11 +148,12 @@ function arms(k, o, s, y) {
   if (w === 'musket' || w === 'rifle' || w === 'smg') { const L = w === 'musket' ? 0.62 : w === 'rifle' ? 0.45 : 0.22, at = d => V(h.x - 0.01, h.y + d, h.z - d * 0.16);
     k.limb(at(-0.26), at(-0.02), 0.03, 0.017, wood, 1, 4).limb(at(-0.02), at(L * 0.8), 0.017, 0.013, wood, 1, 4).limb(at(0), at(L), 0.009, 0.008, '#4a4f54', 1, 4); if (w !== 'smg' && o.bayonet !== false) k.limb(at(L), at(L + 0.2), 0.008, 0.002, '#c3c8cc', 1, 4); else if (w === 'smg') k.box(V(h.x - 0.01, h.y + 0.08, h.z - 0.08), [0.018, 0.04, 0.12], '#2d3033'); }
   if (w === 'crossbow') k.limb(V(h.x, h.y - 0.1, h.z + 0.02), V(h.x, h.y + 0.32, h.z - 0.06), 0.02, 0.016, wood, 1, 4).limb(V(h.x - 0.17, h.y + 0.22, h.z), V(h.x, h.y + 0.3, h.z - 0.06), 0.009, 0.013, '#4a4f54', 1, 4).limb(V(h.x, h.y + 0.3, h.z - 0.06), V(h.x + 0.17, h.y + 0.22, h.z), 0.013, 0.009, '#4a4f54', 1, 4);
+  if (w === 'panzerfaust') k.limb(V(h.x, h.y - 0.24, h.z + 0.06), V(h.x, h.y + 0.34, h.z - 0.08), 0.02, 0.02, '#6b6a4a', 1, 6).limb(V(h.x, h.y + 0.34, h.z - 0.08), V(h.x, h.y + 0.46, h.z - 0.11), 0.055, 0.05, '#6b6a4a', 1, 7).limb(V(h.x, h.y + 0.46, h.z - 0.11), V(h.x, h.y + 0.54, h.z - 0.13), 0.05, 0.012, '#6b6a4a', 1, 7);
   if (w === 'axe') k.limb(V(h.x, h.y - 0.3, h.z + 0.04), V(h.x, h.y + 0.42, h.z - 0.06), 0.014, 0.013, wood, 1, 4).box(V(h.x, h.y + 0.37, h.z - 0.13), [0.016, 0.17, 0.12], '#b9bfc4', 0.12);
   if (w === 'bow') { const q = [[-0.36, 0.09], [-0.2, -0.02], [0, -0.05], [0.2, -0.02], [0.36, 0.09]].map(([a, b]) => V(h.x, h.y + a, h.z + b)); for (let i = 1; i < 5; i++) k.limb(q[i - 1], q[i], 0.012, 0.012, wood, 1, 4); k.limb(q[0], q[4], 0.003, 0.003, '#e8dfc8', 1, 3); }
   if (w === 'sling') k.limb(V(h.x, h.y, h.z), V(h.x + 0.02, h.y - 0.22, h.z - 0.02), 0.006, 0.006, '#d9c9a0', 1, 3).ball(V(h.x + 0.02, h.y - 0.23, h.z - 0.02), [0.05, 0.04, 0.05], '#8b8577');
   k.at(J.shield, y).limb(V(-0.165, y + 0.01, 0), V(-0.185, y - 0.16, -0.02), 0.05, 0.036, arm, 1).limb(V(-0.163, y + 0.015, 0), V(-0.178, y - 0.075, -0.008), 0.062, 0.055, sleeve, 1).limb(V(-0.185, y - 0.16, -0.02), V(-0.13, y - 0.18, -0.16), 0.035, 0.027, arm, 1); if (arm !== s) k.ball(V(-0.13, y - 0.18, -0.16), [0.055, 0.06, 0.06], s);
-  const d = o.shield; if (!d) return;
+  const d = o.shield; if (!d) return; if (o.overhead) { k.at(J.body).box(V(0, 1.06, -0.03), [d.w * 1.15, 0.04, d.h], d.rim || leather).box(V(0, 1.085, -0.03), [d.w * 1.02, 0.03, d.h * 0.9], d.color).ball(V(0, 1.11, -0.03), [0.1, 0.07, 0.1], d.boss || iron); return; } // held over the head
   const p = V(-0.12, y - (d.drop || 0.2), -0.2);
   if (d.kite) { // round top, long point
     const g = (s, z) => { const e = [], n = k.hi ? 14 : 6; for (let i = 0; i <= n; i++) { const a = Math.PI * i / n; e.push([Math.cos(a) * d.w / 2 * s, d.h * 0.28 + Math.sin(a) * d.w / 2 * s]); } e.push([0, d.h * 0.28 - (d.h - d.w / 2) * s]); return [e, z]; };
@@ -231,6 +235,7 @@ const oval = (color, spine, mark) => ({ w: 0.4, h: 0.66, color, spine, mark });
 const round = (color, w = 0.32, boss = bronze) => ({ w, h: w, color, boss, drop: 0.16 });
 const looks = {
   legionary: k => man(k, { tunic: '#9c3b2e', plate: true, greaves: true, head: 'helmet', feathers: true, weapon: 'pilum', shield: oval(R, bone, '#d9b14a') }),
+  legionaryOverhead: k => man(k, { tunic: '#9c3b2e', plate: true, greaves: true, head: 'helmet', feathers: true, weapon: 'pilum', shield: oval(R, bone, '#d9b14a') , overhead: true }),
   legionaryMail: k => man(k, { tunic: '#c8b48f', mail: true, chest: mail, greaves: true, head: 'helmet', feathers: true, weapon: 'pilum', shield: oval(Rd, bone, '#d9b14a') }),
   veles: k => man(k, { tunic: '#d8ccae', head: 'wolf', weapon: 'javelin', shield: round(R, 0.34) }),
   velesPlain: k => man(k, { tunic: '#a8493a', head: 'cap', cap: '#8a6b45', weapon: 'javelin', shield: round(Rd, 0.34) }),
@@ -338,7 +343,7 @@ window.Figures = {
     for (const name of Object.keys(outfits)) {
       const { like, mount, fight, ...o } = plain(full(name)); if (o.model) { if (looks[o.model]) { looks[name] = looks[o.model]; rig[name] = rig[o.model]; style[name] = 1; smoke[name] = smoke[o.model]; throws[name] = throws[o.model]; } continue; }
       looks[name] = k => (mount ? rider : man)(k, o); rig[name] = mount ? 1 : 0;
-      const fires = /musket|rifle|smg/.test(o.weapon); smoke[name] = fires ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
+      const fires = /musket|rifle|smg|panzerfaust/.test(o.weapon); smoke[name] = fires ? (o.weapon === 'musket' ? 1 : 0.4) : 0;
       throws[name] = /bow/.test(o.weapon) ? 'arrow' : /javelin|sling/.test(o.weapon) ? o.weapon : undefined;
       style[name] = { thrust: 1, slash: 2, throw: 3, sling: 4, shoot: 5 }[fight] || (fires || o.weapon === 'crossbow' ? 5 : /long|curved|axe|halberd/.test(o.weapon) ? 2 : o.weapon === 'javelin' ? 3 : o.weapon === 'sling' ? 4 : 1);
     }

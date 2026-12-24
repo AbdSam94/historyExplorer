@@ -12,13 +12,15 @@ city Hirado 33.370 129.550 Where the two fleets met
 city Busan 35.180 129.075 The eastern fleet sailed from Korea
 city Ningbo 29.870 121.540 The southern fleet sailed from China
 place hill 1033 -665 Takashima :: The last camp of the invasion.
+craft j_1 japan-boat
+craft j_2 japan-boat
 phase 150 05:00 June 1281: stopped at Hakata :: Kublai Khan sends two fleets against Japan. The first, from Korea, reaches Hakata Bay in June. Samurai fight it on the beaches for days, and it cannot get off the shore. It pulls back to the islands in the west. :: attested=The fighting around Hakata from 23 June and the withdrawal. ; approximate=The totals: 40,000 and 100,000 men, from other sources.
 phase 120 Boats in the night :: Again and again samurai row out in small boats, climb onto the big ships, fight and set fires. :: attested=A Japanese night attack on 26 June and the attack on Iki island in July. ; guess=The raids shown here in Imari Bay.
 phase 120 August: two fleets, one bay :: At last the huge fleet from southern China arrives. Together they have thousands of ships, packed close around the island of Takashima. :: attested=The fleets in this bay. ; disputed=The number of ships, about 4,000 in Japanese accounts.
 phase 90 15 August: the storm :: A typhoon hits the bay. Ships crash into each other and onto the rocks. Most of the fleet is destroyed in one night. The Japanese call it kamikaze, the wind of the gods. :: attested=The typhoon of 15 August and the loss of most of the fleet.
 phase 90 Left on the island :: The commanders get away in the ships that still float. Tens of thousands of soldiers stay behind on Takashima without food or boats. :: attested=The stranded army. The page read gives about 100,000 men.
 phase 120 22 August: the last attack :: The samurai land on the island. They kill most of the men and take 20,000 to 30,000 prisoners. The Mongols never come back. :: attested=The attacks of 20 and 22 August and the prisoners.
-unit j_b a ship 300 galley 1033,2269,180,400,140 Small boats :: Each with ten to fifteen men.
+unit j_b a ship 300 japan-boat 1033,2269,180,400,140 Small boats :: Each with ten to fifteen men.
 . | !495,1032,180 @0-0.6 *0.8994 | 1013,2215 | . *0.7126 | . | 668,338,180
 unit j_1 a foot 15000 samurai -26,3115,180,700,160 Men of Hizen :: Local clans, the Matsura and the Ryuzoji.
 . | . *0.9713 | . | . | . | !1259,127,180 @0-0.9 *0.8851

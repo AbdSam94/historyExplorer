@@ -71,7 +71,7 @@
   "bearing": 285.0
  },
  "figure": {
-  "men": 8,
+  "men": 13,
   "height": 10
  },
  "sides": {
@@ -113,7 +113,7 @@
     "About 8,000 killed, 13,000 to 30,000 enslaved"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 18,253 and 14,081."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 29,253 and 14,081."
  },
  "clock": "days",
  "lossWord": "killed",
@@ -152,9 +152,9 @@
     ]
    ],
    "camera": {
-    "r": 27,
-    "f": -416,
-    "dist": 1728,
+    "r": 33,
+    "f": -447,
+    "dist": 1779,
     "turn": -35,
     "tilt": 24
    }
@@ -186,7 +186,7 @@
   {
    "start": "10:00",
    "end": "11:30",
-   "play": 16,
+   "play": 19,
    "title": "The fire ship",
    "text": "The Tyrians fill an old horse transport with pitch and sulphur and sail it burning into the causeway. Both towers go up in flames.",
    "sure": [
@@ -196,9 +196,9 @@
     ]
    ],
    "camera": {
-    "r": -5,
-    "f": -212,
-    "dist": 627,
+    "r": -1,
+    "f": -219,
+    "dist": 600,
     "turn": -55,
     "tilt": 20
    }
@@ -216,8 +216,8 @@
     ]
    ],
    "camera": {
-    "r": -2,
-    "f": -151,
+    "r": 0,
+    "f": -156,
     "dist": 1250,
     "turn": 40,
     "tilt": 23
@@ -260,9 +260,9 @@
     ]
    ],
    "camera": {
-    "r": -117,
-    "f": 591,
-    "dist": 1124,
+    "r": -109,
+    "f": 571,
+    "dist": 1135,
     "turn": 55,
     "tilt": 26
    }
@@ -280,8 +280,8 @@
     ]
    ],
    "camera": {
-    "r": 47,
-    "f": 880,
+    "r": 54,
+    "f": 869,
     "dist": 600,
     "turn": -35,
     "tilt": 24
@@ -498,14 +498,15 @@
      0.9649,
      0.25
     ]
-   ]
+   ],
+   "craft": "trireme"
   },
   {
    "id": "m_ph",
    "side": "a",
    "kind": "foot",
    "label": "Phalanx infantry",
-   "men": 9000,
+   "men": 14000,
    "led": "Alexander the Great",
    "about": "Soldiers who also dug and carried stone.",
    "sure": "approximate",
@@ -776,7 +777,7 @@
    "side": "a",
    "kind": "foot",
    "label": "Builders",
-   "men": 6000,
+   "men": 12000,
    "led": "Alexander the Great",
    "about": "Local men pressed into the work.",
    "sure": "approximate",
@@ -2702,10 +2703,22 @@
      0.05
     ],
     [
+     "10:37",
+     -525.3,
+     221.6,
+     99.7,
+     40.0,
+     20.0,
+     0.0,
+     0.0,
+     0.8706,
+     0.1466
+    ],
+    [
      "11:12",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2715,9 +2728,9 @@
     ],
     [
      "11:30",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2727,9 +2740,9 @@
     ],
     [
      "13:30",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2739,9 +2752,9 @@
     ],
     [
      "15:30",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2751,9 +2764,9 @@
     ],
     [
      "17:00",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2763,9 +2776,9 @@
     ],
     [
      "18:30",
-     -450.0,
-     -40.0,
-     120.0,
+     -90.0,
+     110.0,
+     110.0,
      40.0,
      20.0,
      0,
@@ -2869,6 +2882,18 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "fire",
+   "r": 0,
+   "f": 130,
+   "width": 50,
+   "depth": 40,
+   "from": "11:12",
+   "until": "11:45",
+   "note": "The fire ship burned both towers."
+  }
  ],
  "sky": [
   {

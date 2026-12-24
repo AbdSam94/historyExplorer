@@ -2452,7 +2452,9 @@
    ],
    "r": -900.0,
    "f": 20.0,
-   "note": "Part of a line of 700 carts tied together with ropes."
+   "note": "Part of a line of 700 carts tied together with ropes.",
+   "style": "wagons",
+   "cover": false
   },
   {
    "name": "Carts, centre",
@@ -2470,7 +2472,9 @@
    ],
    "r": -270.0,
    "f": 0.0,
-   "note": "Between the carts stood shelters for the men with matchlocks."
+   "note": "Between the carts stood shelters for the men with matchlocks.",
+   "style": "wagons",
+   "cover": false
   },
   {
    "name": "Carts, right",
@@ -2488,7 +2492,9 @@
    ],
    "r": 370.0,
    "f": 0.0,
-   "note": "Gaps in the line let horsemen ride out."
+   "note": "Gaps in the line let horsemen ride out.",
+   "style": "wagons",
+   "cover": false
   }
  ],
  "alternatives": [],

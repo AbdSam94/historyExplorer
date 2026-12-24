@@ -23,6 +23,7 @@ view 3 700,150,2300,-60,24
 view 4 500,0,1000,-60,18
 view 5 700,100,1500,-120,20
 view 6 600,900,2700,-60,28
+change Nagashino Castle :: {"kind":"town","style":"asia","landmark":"keep","count":5}
 phase 60 00:30 The army in the hollow :: Takeda Katsuyori has besieged Nagashino Castle with 15,000 men. In June 1575 Oda Nobunaga and Tokugawa Ieyasu come to help with 38,000. They stop behind a small stream, build wooden fences and hide how many they are. :: attested=The siege, the fences and the army hidden in low ground.
 phase 270 Out of the dark :: In the night Sakai Tadatsugu leads 4,000 men round through the hills. At dawn they storm the Takeda fort behind the castle and join the garrison. Katsuyori now has enemies in his back. :: attested=The night march with about 4,000 men and 500 guns, and the fall of the fort.
 phase 90 Forward, across the stream :: Katsuyori can only go forward. His generals attack one after the other over the stream and up to the fences. Nobunaga has placed about 1,000 gunners under five officers in the front line. :: attested=The attacks one after the other and the gunners under five officers. ; disputed=Some copies of the chronicle say 3,000 guns.

@@ -38,7 +38,7 @@ unit h_l b foot 480 prussian-1700 -620,200,180,150,250 Lossberg regiment :: In r
 . | !. *0.99 | !~-1200,150,90 *0.97 | !-850,50,290,300,50 *0.88 | !-1150,150 *0.86 | .
 unit h_k b foot 430 prussian-1700 -450,750,180,150,200 Knyphausen regiment :: 
 . | . | -900,700,90 | !-1050,1150,150 *0.97 | !-1000,1350 *0.96 | .
-unit h_o b foot 60 hussar 200,900,90,100,40 Riders and guards :: Some got away over the bridge.
+unit h_o b foot 60 light-dragoon-1776 200,900,90,100,40 Riders and guards :: Some got away over the bridge.
 . | . | ~-600,1500,-100 | ~-900,2700,180 | ~-1000,4000 | .
 unit h_g b gun 6 field-cannon@#2f4168@tricorne -400,-350,180,100,40 Hessian guns :: 
 . | !. | !. *0.5 | !-900,700,290 *0.4 | *0.3 | .

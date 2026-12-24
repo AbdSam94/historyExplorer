@@ -23,6 +23,7 @@ place bridge;until=6.4 -1213 998 The Elster bridge :: The only way out to the we
 river 60 -1300,-5500 -1500,-2500 -1650,-1300 -1350,200 -1150,900 -1700,2200 -2700,3000 White Elster and Pleisse :: Two rivers and many ditches. One bridge led out.
 side a #8a5a1f
 side b #1668a8
+effect {"kind":"rockets","r":1300,"f":1450,"width":120,"count":5,"to":[500,900],"from":"14:20","until":"15:24","note":"One British rocket company with the army of Bernadotte, 18 October."}
 phase 150 05:00 16 October 1813: Wachau :: After the disaster in Russia, half of Europe has joined against Napoleon. The armies of Russia, Austria and Prussia attack from the south. The villages change hands again and again. :: attested=The attack on Wachau, Liebertwolkwitz and Markkleeberg.
 phase 120 Murat's charge :: In the afternoon thousands of French horsemen ride at the middle of the enemy line and nearly reach the watching monarchs. Fresh Russian and Prussian troops stop them. :: attested=The great cavalry charge and its failure.
 phase 120 Möckern :: On the same day, north of the city, Blücher's Prussians storm the village of Möckern, house by house. The French lose it by night. :: attested=The fight between Marmont and Blücher at Möckern.
@@ -43,8 +44,8 @@ unit c_bl a foot 54000 prussian,russian -1600,4200,170,1300,250 Blücher's army 
 -1500,3600 | . | !-1200,2650 *0.84 | . | !-700,1800,165 *0.8 | !-750,1250 *0.77
 unit c_be a foot 58000 swede-1813,russian,prussian 3600,3200,230,1700,200 Bernadotte's army :: Swedes, Russians and Prussians. Their leader had once been one of Napoleon's marshals.
 - | - | - | 2600,2100 | !1000,1250,240 *0.93 | !-300,1000,250 *0.91
-unit c_ro a foot 200 rocket-1813 3000,2800,230,250,60 British rocket company :: Captain Bogue's company of the Rocket Brigade fought beside the Swedes.
-- | - | - | 2000,1900 | !450,1050,240 *0.93 | .
+unit c_ro a gun 6 rocket-stand-1813 3000,2800,230,250,60 British rocket company :: Captain Bogue's company of the Rocket Brigade fought beside the Swedes.
+- | - | - | 2000,1900 | !1300,1450,230 *0.95 @0-0.7 | .
 unit c_bn a foot 50000 russian,austrian 4300,-1200,280,1500,200 Bennigsen's army :: 
 - | - | - | 2800,-700 | !1350,200,275 *0.92 | !-200,700,280 *0.9
 unit c_gun a gun 60 field-cannon@#3f5a3c@shako 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.

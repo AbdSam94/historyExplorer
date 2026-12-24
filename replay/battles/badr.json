@@ -161,11 +161,11 @@
     ]
    ],
    "camera": {
-    "r": -5,
-    "f": 538,
-    "dist": 1187,
+    "r": 20,
+    "f": -100,
+    "dist": 500,
     "turn": -35,
-    "tilt": 24
+    "tilt": 22
    }
   },
   {
@@ -185,9 +185,9 @@
     ]
    ],
    "camera": {
-    "r": -20,
-    "f": 513,
-    "dist": 1250,
+    "r": 20,
+    "f": 100,
+    "dist": 900,
     "turn": 28,
     "tilt": 18
    }
@@ -230,10 +230,10 @@
    ],
    "camera": {
     "r": 3,
-    "f": -118,
-    "dist": 600,
+    "f": -70,
+    "dist": 450,
     "turn": 40,
-    "tilt": 23
+    "tilt": 22
    }
   },
   {
@@ -249,11 +249,11 @@
     ]
    ],
    "camera": {
-    "r": 4,
-    "f": 761,
-    "dist": 728,
+    "r": 20,
+    "f": 330,
+    "dist": 550,
     "turn": -20,
-    "tilt": 17
+    "tilt": 18
    }
   },
   {
@@ -269,11 +269,11 @@
     ]
    ],
    "camera": {
-    "r": 55,
-    "f": 2064,
-    "dist": 1250,
-    "turn": 55,
-    "tilt": 26
+    "r": 20,
+    "f": 760,
+    "dist": 600,
+    "turn": 20,
+    "tilt": 20
    }
   }
  ],
@@ -2203,6 +2203,15 @@
    "r": 100.0,
    "f": 1500.0,
    "note": "The Quraysh came over it."
+  },
+  {
+   "kind": "camels",
+   "r": 20,
+   "f": -620,
+   "width": 320,
+   "depth": 70,
+   "count": 70,
+   "note": "The seventy camels of the Muslim army, resting behind the line."
   }
  ],
  "alternatives": [],

@@ -32,7 +32,7 @@ unit j_n a gun 1 siege-tower -568,-1557,0,30,30 Godfrey's tower :: Three floors 
 - | - | . | -511,-1156 | -492,-1068 | .
 unit j_s a gun 1 siege-tower 549,1846,180,30,30 Raymond's tower :: Built by sailors from Genoa.
 - | - | . | 587,1601 *0.02 @0-0.9 | . | .
-unit j_c a gun 12 catapult -246,-1512,0,300,30 Stone throwers :: Made from the wood of the ships.
+unit j_c a gun 12 traction-trebuchet -246,-1512,0,300,30 Stone throwers :: Made from the wood of the ships.
 - | - | . | !. | !. | .
 unit f_n b foot 1400 archer -189,-845,180,800,20 Men on the northern wall :: Archers and men with stones and fire pots.
 . | !*0.9682 | . | !*0.8411 | !~-511,-67,0,200,80 @0.4-1 *0.2583 | *0.02

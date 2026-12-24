@@ -23,6 +23,11 @@ place pass -3988 526 Pegasus Bridge ::
 ruin Caen :: 2=0 3=.1 6=.35
 side a #1668a8
 side b #4d5a52
+put {"kind":"stakes","style":"beach","line":[[3290.0,-395],[3710.0,-395]],"until":"08:40"}
+put {"kind":"stakes","style":"beach","line":[[665.0,-300],[1365.0,-300]],"until":"08:40"}
+put {"kind":"stakes","style":"beach","line":[[-1680.0,-390],[-1160.0,-390]],"until":"08:40"}
+put {"kind":"stakes","style":"beach","line":[[-3030.0,-530],[-2550.0,-530]],"until":"08:40"}
+put {"kind":"stakes","style":"beach","line":[[-3970.0,-265],[-3510.0,-265]],"until":"08:40"}
 phase 300 00:10 6 June 1944: from the sky :: Shortly after midnight gliders land beside a bridge near Caen, and the British take it in ten minutes. Some 13,000 American paratroopers jump in the west. Wind and clouds scatter them over half the country. :: attested=The bridge and the scattered jump. ; approximate=The ten minutes.
 phase 90 The greatest fleet :: At dawn German soldiers see ships as far as the eye can reach, nearly 7,000 of them. The guns of the warships open fire. Bombers fly over in endless rows, but at Omaha their bombs fall too far inland. :: attested=The fleet, the shelling and the missed bombs.
 phase 120 Omaha :: At half past six the Americans land. At Utah the current brings them to the wrong place, and it is lucky. At Omaha almost every tank sinks, and machine guns fire from the cliffs. Whole companies are gone in minutes. :: attested=The landing at 6:30, the current and the lost tanks.
@@ -45,8 +50,8 @@ unit a_ju a foot 21400 british-1944 -2790,-470,0,450,150 Juno beach :: Canadians
 - | - | - | !-2750,-150 *0.97 | !-2700,500 *0.955 | .
 unit a_sw a foot 28800 british-1944 -3740,-210,0,450,150 Sword beach :: With 177 French commandos.
 - | - | - | !-3750,50 *0.98 | !-3700,700 *0.965 | .
-unit a_t a tank 300 sherman -2600,-420,0,2400,80 Tanks on the beaches :: Some could swim, others carried chains to beat the ground for mines.
-- | - | - | !-2600,-150 *0.85 | !-2500,350 *0.75 | .
+unit a_t a tank 300 sherman -2600,-720,0,2400,80 Tanks on the beaches :: Some could swim, others carried chains to beat the ground for mines.
+- | - | - | !-2600,-150 *0.85 @0.1-0.8 | !-2500,350 *0.75 | .
 unit a_f a ship 200 steam 0,-3900,0,7600,900 Landing fleet :: Nearly 7,000 ships and boats in all. Each one here stands for many.
 . | 0,-2000 | 0,-1250 | . | . | .
 unit a_w a ship 7 battleship 500,-3300,0,5200,200 Battleships :: With cruisers and destroyers they fired at the coast.

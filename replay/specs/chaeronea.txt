@@ -36,3 +36,4 @@ unit g_sb b foot 300 sacred-band -1290,250,180,60,14 Sacred Band :: 150 pairs of
 . | -1290,40 | . | !. *0.7827 | !*0.4838 | *0.4675
 unit g_lt b light 2000 peltast 1350,300,190,250,50 Light troops :: On the slopes by the town.
 . | 1300,100 | 1250,-100 | . | ~1150,500 | ~1000,1600
+doubt disputed Alexander on horseback :: No ancient writer says that Alexander led riders here. He may have led pikemen on foot.

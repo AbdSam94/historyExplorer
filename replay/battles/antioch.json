@@ -883,8 +883,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "german",
-     1.0
+     "crusader-foot",
+     0.6
+    ],
+    [
+     "levy",
+     0.4
     ]
    ],
    "fight": [

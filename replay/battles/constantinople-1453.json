@@ -3501,6 +3501,19 @@
    "https://registry.opendata.aws/terrain-tiles"
   ]
  ],
+ "effects": [
+  {
+   "kind": "flame",
+   "r": -185,
+   "f": -30,
+   "width": 240,
+   "count": 4,
+   "face": 180,
+   "from": "12:10",
+   "until": "13:50",
+   "note": "Greek fire at the wall during the last assault."
+  }
+ ],
  "sky": [
   {
    "at": "06:00",

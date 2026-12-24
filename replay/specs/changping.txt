@@ -16,13 +16,13 @@ phase 120 A rumour does its work :: Qin agents spread word in the Zhao court tha
 phase 120 July 260 BC: the attack :: Zhao Kuo leaves the walls and attacks over the river. The Qin front falls back as if beaten and draws him to its hill forts, which he cannot break. :: attested=The pretended retreat.
 phase 120 The trap closes :: A Qin force slips round to the north and takes the walls behind him. Horsemen cut the Zhao army in two. Its food road is gone. :: attested=The encirclement and the cut supply line. ; approximate=The route of the flanking force.
 phase 180 Forty-six days :: The Zhao army digs in on the hills and starves. The king of Qin sends every man over fifteen to block help from the east. :: attested=46 days without food, and the call-up. ; disputed=Reports of cannibalism.
-phase 120 The last charge :: Zhao Kuo leads his best men out and is shot dead. His army lays down its weapons. :: attested=Zhao Kuo's death and the surrender.
+phase 120 September 260 BC: the last charge :: Zhao Kuo leads his best men out and is shot dead. His army lays down its weapons. :: attested=Zhao Kuo's death and the surrender.
 phase 120 The prisoners :: Bai Qi has the prisoners killed. The old history says 400,000 died and 240 of the youngest were sent home to tell. Zhao never recovers. :: disputed=The number, and whether they were buried alive. Pits with bones have been found near Gaoping.
-unit q_c a foot 200000 qin-foot 0,-700,0,1300,200 Qin centre :: Crossbowmen, spearmen and men with halberds.
+unit q_c a foot 200000 qin-foot:.7,chinese-crossbow:.3 0,-700,0,1300,200 Qin centre :: Crossbowmen, spearmen and men with halberds.
 !0,-250 *0.9015 | 0,-450 | !0,-1050 *0.7635 | !0,-650 *0.6847 | !0,-250 *0.6058 | !0,-150 *0.4088 | 0,100 *0.4088
-unit q_l a foot 110000 qin-foot -1200,-800,10,800,200 Qin left :: On the northern side.
+unit q_l a foot 110000 qin-foot:.7,chinese-crossbow:.3 -1200,-800,10,800,200 Qin left :: On the northern side.
 !-1150,-300,0 *0.9015 | -1150,-450 | -1200,-900,20 *0.8818 | !-950,-300,40 *0.7635 | !-850,150,60 *0.6453 | !-750,250,70 *0.4482 | .
-unit q_r a foot 110000 qin-foot 1200,-800,-10,800,200 Qin right :: On the southern side.
+unit q_r a foot 110000 qin-foot:.7,chinese-crossbow:.3 1200,-800,-10,800,200 Qin right :: On the southern side.
 !1150,-300,0 *0.9015 | 1150,-450 | 1200,-900,-20 *0.8818 | !950,-300,-40 *0.7635 | !850,150,-60 *0.6453 | !750,250,-70 *0.4482 | .
 unit q_fl a foot 25000 qin-foot -2300,-1300,20,300,150 Flanking force :: 25,000 men sent round behind the enemy.
 . | . | -2300,-200 | !-300,1300,180,900,120 @0-0.9 *0.9409 | !*0.8029 | !*0.6058 | .

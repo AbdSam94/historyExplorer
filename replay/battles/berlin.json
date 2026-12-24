@@ -2750,7 +2750,11 @@
    "look": [
     [
      "volkssturm",
-     1.0
+     0.6
+    ],
+    [
+     "peoples-storm",
+     0.4
     ]
    ],
    "fight": [
@@ -3371,6 +3375,20 @@
    "Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data",
    "https://registry.opendata.aws/terrain-tiles"
   ]
+ ],
+ "effects": [
+  {
+   "kind": "searchlights",
+   "r": 200,
+   "f": -4900,
+   "width": 4200,
+   "count": 14,
+   "face": 0,
+   "reach": 2000,
+   "from": "04:00",
+   "until": "05:05",
+   "note": "143 searchlights before dawn on 16 April."
+  }
  ],
  "river": {
   "name": "River Spree",

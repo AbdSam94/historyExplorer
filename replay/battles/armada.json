@@ -311,7 +311,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
+     "galleon-english",
      1.0
     ]
    ],
@@ -510,7 +510,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
+     "galleon-english",
      1.0
     ]
    ],
@@ -714,7 +714,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "sail",
+     "galleon-english",
      1.0
     ]
    ],
@@ -1035,7 +1035,7 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
-     "carrack",
+     "galleon",
      1.0
     ]
    ],
@@ -1251,8 +1251,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "galleon",
+     0.5
+    ],
+    [
      "carrack",
-     1.0
+     0.5
     ]
    ],
    "fight": [
@@ -1486,8 +1490,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "galleon",
+     0.5
+    ],
+    [
      "carrack",
-     1.0
+     0.5
     ]
    ],
    "fight": [
@@ -1721,8 +1729,12 @@
    "source": "Unit sizes split a modern total; positions are a reconstruction.",
    "look": [
     [
+     "galleon",
+     0.5
+    ],
+    [
      "carrack",
-     1.0
+     0.5
     ]
    ],
    "fight": [
