@@ -10,8 +10,11 @@ city Samarkand 39.655 66.960 The shah's army waited here, 220 km to the east
 city Otrar 42.852 68.303 Two of his sons still besieged it
 city Merv 37.660 62.190 The next great city across the Oxus
 wall 9 -381,-987 -1031,-297 -825,547 12,1079 840,602 1043,-222 504,-931 -381,-987 Town wall :: Mud brick, with several gates.
+open gate 563,750,40 2
+open gate 160,-950,40 3
 wall 18 275,-564 65,-388 222,-201 432,-377 275,-564 The Ark :: The citadel, on a mound as high as a house of six floors.
 breach 144,-294,90 6 6.5
+open gate 170,-476,30 1 1.5
 place town 248 -383 The Ark :: Citadel and palace. It has been rebuilt many times.
 place town 116 5 Kalyan Minaret :: Built in 1127, 46 m high. It survived the fire.
 place city 51 393 Bukhara :: A city of scholars and one of the richest in Asia.
@@ -29,7 +32,7 @@ unit m_l a horse 12000 mongol-lancer -1715,-2843,30,1100,220 Left wing :: Riders
 unit m_r a horse 12000 horse-archer 1668,-3069,340,1100,220 Right wing :: They hunted the garrison to the Oxus.
 1513,-326,300 | !2383,976,50 @0.35-1 *0.9531 | 1394,64,310 | . | 1930,-95 | 1448,-271
 unit m_p a foot 4000 citizen 95,-153,320,400,120 People of the city :: Forced to fill the ditch and walk in front.
-- | - | 110,-136,240,300,100 | !127,-208,250,300,50 *0.8242 | . | !111,-267 *0.7656
+- | - | 110,-136,240,300,100 | !127,-208,250,300,50 *0.8242 | . | !111,-267 @0.05-0.45 > !225,-330,130,150,90 @0.55-0.92 *0.7656
 unit m_t a gun 25 traction-trebuchet 191,-1104,0,300,40 Machines :: Stones and fire pots. The number is a guess.
 - | - | 107,-671,0 | !. | !. | !110,-601
 unit k_s b horse 8000 saracen-rider 191,493,50,800,180 The garrison :: Turkish horsemen of the shah.

@@ -18,6 +18,7 @@ marsh 700,1850 1650,1700 1800,2400 800,2550
 marsh 1500,-600 1950,-450 1850,700 1400,500
 marsh -2250,700 -1550,800 -1650,1500 -2350,1400
 land {"streams":[{"name":"Csele","width":30,"line":[[-900,3300],[-100,2750],[700,2300],[1300,2120],[1950,2000]]}]}
+yield 6:h_c
 phase 90 13:00 Waiting on the plain :: King Louis of Hungary is twenty. He has about 25,000 men and has not waited for more. The Ottoman army is still coming down from the ridge and setting up its guns. :: attested=The two Hungarian lines, with foot and guns in the middle and heavy cavalry on both sides. ; disputed=The size of the Ottoman army, 50,000 or 100,000.
 phase 45 Tomori's charge :: In the afternoon Archbishop Tomori leads the armoured horsemen forward. They break the first Ottoman troops, who are making camp. :: attested=Tomori's charge and its first success.
 phase 45 Into the crescent :: Ibrahim Pasha's centre draws back in a curve. King Louis sees a victory and sends in the second line. :: attested=The withdrawal and the advance of the king. ; disputed=Whether the retreat was planned.

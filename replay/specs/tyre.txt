@@ -20,6 +20,8 @@ place water -700 560 Egyptian harbour :: The southern harbour.
 place camp 100 -1500 Alexander's camp :: On the mainland by Old Tyre. Position approximate.
 effect {"kind":"fire","r":0,"f":130,"width":50,"depth":40,"from":"11:12","until":"11:45","note":"The fire ship burned both towers."}
 craft m_hyp trireme
+dead 400 7900
+shoots m_fl1,m_fl2,t_shn,t_shs arrow
 phase 120 06:00 January 332 BC: a road into the sea :: Tyre will not let Alexander in and kills his envoys. He has no fleet, so he orders a causeway built to the island from the stones and timber of the old town. :: attested=The murdered envoys and the causeway.
 phase 120 Two towers at its end :: Near the walls the water is deep and arrows rain down on the workers. Alexander pushes two siege towers, 50 m high, with catapults to the end of the causeway. :: attested=The towers and catapults. ; approximate=Their height.
 phase 90 The fire ship :: The Tyrians fill an old horse transport with pitch and sulphur and sail it burning into the causeway. Both towers go up in flames. :: attested=The fire ship destroyed the towers.

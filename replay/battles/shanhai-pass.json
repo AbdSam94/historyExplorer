@@ -118,7 +118,11 @@
     "Heavy"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 110,000 and 85,000. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 110,000 and 85,000. Men who drop out include the wounded and captured, not only the dead.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -184,7 +188,7 @@
   {
    "start": "10:30",
    "end": "16:00",
-   "play": 23,
+   "play": 32,
    "title": "Nearly beaten",
    "text": "By the afternoon Wu's men are close to collapse.",
    "sure": [
@@ -317,6 +321,11 @@
     [
      "16:02",
      "16:44",
+     "front"
+    ],
+    [
+     "16:51",
+     "17:15",
      "front"
     ],
     [
@@ -562,6 +571,11 @@
     [
      "16:02",
      "16:44",
+     "front"
+    ],
+    [
+     "16:52",
+     "17:13",
      "front"
     ],
     [
@@ -958,7 +972,7 @@
      "front"
     ],
     [
-     "17:30",
+     "17:02",
      "17:44",
      "front"
     ]
@@ -986,6 +1000,54 @@
      0,
      0,
      1,
+     0.05
+    ],
+    [
+     "05:16",
+     900.0,
+     -2900.0,
+     7.1,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:41",
+     748.1,
+     -2370.1,
+     7.1,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "05:50",
+     772.4,
+     -2175.6,
+     7.1,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "06:00",
+     900.0,
+     -2000.0,
+     36.0,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
      0.05
     ],
     [
@@ -1181,7 +1243,7 @@
      "front"
     ],
     [
-     "17:30",
+     "17:19",
      "17:44",
      "front"
     ]
@@ -1257,6 +1319,66 @@
      0,
      0,
      1,
+     0.05
+    ],
+    [
+     "11:16",
+     0.0,
+     -2700.0,
+     68.2,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:26",
+     600,
+     -2460,
+     68.2,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "12:45",
+     748.1,
+     -2370.1,
+     7.1,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "13:07",
+     772.4,
+     -2175.6,
+     7.1,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
+     0.05
+    ],
+    [
+     "14:24",
+     1300.0,
+     -1700.0,
+     48.0,
+     48.0,
+     170,
+     0,
+     0,
+     1.0,
      0.05
     ],
     [
@@ -2344,7 +2466,15 @@
    ],
    "r": 2900.0,
    "f": -3300.0,
-   "note": "From the mountains to the sea. This line is simplified."
+   "note": "From the mountains to the sea. This line is simplified.",
+   "crossings": [
+    {
+     "kind": "gate",
+     "r": 749.8,
+     "f": -2356.2,
+     "width": 60.0
+    }
+   ]
   },
   {
    "name": "Shanhaiguan",

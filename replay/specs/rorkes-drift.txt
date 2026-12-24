@@ -20,6 +20,8 @@ trench 6 -330,75 -335,-50 -180,-65 South wall :: Bags of maize and two wagons.
 trench 6 -160,-65 100,-70 South wall by the store ::
 trench 5 60,75 60,-65 Biscuit boxes :: The second line, built in a hurry.
 wall 7 330,60 440,50 450,-50 330,-60 330,60 Cattle kraal :: A stone pen.
+open gate 330,0,30
+open over 445,0,70 4
 ruin Hospital :: 3=0 4=.9
 side a #b8322c
 side b #3a5f8a

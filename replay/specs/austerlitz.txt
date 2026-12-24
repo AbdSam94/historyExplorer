@@ -17,8 +17,10 @@ place hill -2990 -594 Santon :: The hill that held the French left.
 place hill -2270 -1295 Žuráň :: Napoleon's first command post.
 place town -1607 3881 Austerlitz :: Today Slavkov u Brna.
 flood 2500,80 3300,60 3450,400 3000,560 2450,420
+land {"lakes": [{"name": "Satschan ponds", "ice": true, "breaks": 6.55, "line": [[2500, 80], [3300, 60], [3450, 400], [3000, 560], [2450, 420]]}]}
 side a #1668a8
 side b #2f7d4f
+crew stay f_gun
 phase 60 06:30 Mist :: On 2 December 1805, one year after his coronation, Napoleon waits behind a stream. He has left the Pratzen heights empty and made his right wing look weak. He wants the emperors of Russia and Austria to attack it. :: attested=The weak right and the empty heights were a plan. ; estimated=65,000 to 75,000 French, 73,000 to 89,000 allies.
 phase 75 Telnitz and Sokolnitz :: The allies fall for it. Four long columns go down from the heights and storm the villages in the south. Davout's men, who have marched from Vienna, arrive just in time to hold them. :: attested=The attack from about eight o'clock, and Davout's forced march.
 phase 195 The heights :: At about a quarter to nine the sun breaks through. Marshal Soult sends 16,000 men up the Pratzen, into the gap. The last allied column is taken by surprise and fights hard, but loses the hill. :: attested=Soult's attack, its time and its strength.
@@ -46,7 +48,7 @@ unit f_mur a horse 7500 cuirassier,hussar -2050,-900,0,900,120 Murat's cavalry :
 unit f_gun a gun 30 field-cannon@#2b3a5c@shako -1000,-1150,0,3600,40 French guns :: 
 . | . | !-800,-300 | !-800,100 | !. | !700,300,60,1600,40
 unit r_k b foot 5000 austrian 2900,500,200,700,150 Kienmayer's vanguard :: Austrians, leading the way.
-2850,-300 | !2800,-950 *0.85 | !. *0.8 | . | !. *0.72 | ~3000,1500 *0.55
+2850,-300 | !2800,-950 *0.85 | !. *0.8 | . | !. *0.72 | ~2950,330,20,260,380 @0-0.5 > ~3000,1500 @0.6-0.95 *0.55
 unit r_1 b foot 13500 russian 2200,900,200,900,220 Dokhturov's column :: Under General Buxhöwden.
 2500,0 | !2600,-750 *0.94 | !. *0.9 | . | !. *0.82 | ~2800,1700,30 *0.55
 unit r_2 b foot 11500 russian 1300,800,200,800,200 Langeron's column :: 

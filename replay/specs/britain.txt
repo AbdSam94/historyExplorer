@@ -31,23 +31,23 @@ phase 120 The airfields :: For two weeks the bombers hit the airfields round Lon
 phase 100 7 September: London :: Now Hitler wants to break the city instead. Hundreds of bombers set the docks on fire. For London it is terrible, but the airfields get time to breathe. :: attested=The change to London on 7 September.
 phase 120 15 September :: Two great raids come on one Sunday. Squadrons meet them over Kent, and a big formation from Duxford waits over the city. In the bunker Churchill asks what reserves there are. "There are none," says Park. Some 58 German aircraft do not come back. :: attested=The two raids, the losses and the answer to Churchill.
 phase 90 The few :: Two days later Hitler puts off the invasion. The bombing goes on by night until May. It is the first time that Hitler's plans have failed. :: attested=The delay on 17 September and the night bombing until May 1941.
-unit r_11 a plane 700 hurricane:0.6,spitfire:0.4 700,700,160,1300,300 11 Group, Park :: Hurricanes and Spitfires round London. Keith Park came from New Zealand.
+unit r_11 a plane 1070 hurricane:0.6,spitfire:0.4 700,700,160,1300,300 11 Group, Park :: Hurricanes and Spitfires round London. Keith Park came from New Zealand.
 !1400,-900,155 *0.9 | !1100,-500,155 *0.74 | !200,700,155 *0.45 | !300,900,155 *0.35 | !700,300,155 *0.22 | 0,1200 *0.2
-unit r_12 a plane 400 hurricane:0.6,spitfire:0.4 1100,4600,175,900,300 12 Group, Leigh-Mallory :: The wing from Duxford was led by Douglas Bader, who had lost both legs.
+unit r_12 a plane 610 hurricane:0.6,spitfire:0.4 1100,4600,175,900,300 12 Group, Leigh-Mallory :: The wing from Duxford was led by Douglas Bader, who had lost both legs.
 . | . | !300,1750 *0.75 | !200,2300,160 *0.6 | !-200,1900,150 *0.42 | 1000,4000 *0.4
-unit r_10 a plane 450 hurricane:0.6,spitfire:0.4 -4300,1500,150,900,300 10 Group, Brand :: 
+unit r_10 a plane 690 hurricane:0.6,spitfire:0.4 -4300,1500,150,900,300 10 Group, Brand :: 
 . | !-3900,-300,160 *0.8 | !-3500,300 *0.6 | -3300,900 | !-3500,-200 *0.45 | -4000,1200 *0.42
-unit r_13 a plane 413 hurricane:0.6,spitfire:0.4 3400,4800,150,900,300 Squadrons from the north :: Tired squadrons went north to rest, and fresh ones came south.
+unit r_13 a plane 630 hurricane:0.6,spitfire:0.4 3400,4800,150,900,300 Squadrons from the north :: Tired squadrons went north to rest, and fresh ones came south.
 . | 3000,4300 *0.85 | 1900,2600 *0.6 | . *0.45 | !1500,900 *0.3 | 2500,3500 *0.28
-unit l_2b b plane;bombs=700 900 he-111:0.35,ju-88:0.35,do-17:0.3 3000,-3700,-25,1100,500 Bombers of Air Fleet 2 :: Heinkels, Dorniers and Junkers under Albert Kesselring.
+unit l_2b b plane;bombs=700 1060 he-111:0.35,ju-88:0.35,do-17:0.3 3000,-3700,-25,1100,500 Bombers of Air Fleet 2 :: Heinkels, Dorniers and Junkers under Albert Kesselring.
 !2000,-1700 *0.93 | !1500,-300 *0.78 | !-500,1000 *0.55 | !-700,1900 *0.42 | !-600,1900 *0.24 | ~2600,-3500,150 *0.2
-unit l_2f b plane 700 bf-109 2300,-3300,-25,1200,300 Fighters, Messerschmitt 109 :: Over London they had fuel for only about ten minutes.
+unit l_2f b plane 830 bf-109 2300,-3300,-25,1200,300 Fighters, Messerschmitt 109 :: Over London they had fuel for only about ten minutes.
 !1600,-1300 *0.92 | !1200,-100 *0.76 | !0,1100 *0.52 | !-300,1700 *0.4 | !200,1100 *0.24 | ~2500,-3200,150 *0.2
-unit l_3b b plane;bombs=700 700 he-111:0.5,ju-88:0.5 -3300,-4600,-10,1000,500 Air Fleet 3, Sperrle :: It flew from Normandy.
+unit l_3b b plane;bombs=700 830 he-111:0.5,ju-88:0.5 -3300,-4600,-10,1000,500 Air Fleet 3, Sperrle :: It flew from Normandy.
 !-3300,-2600 *0.93 | !-3700,-500 *0.75 | !-3200,0 *0.55 | -3000,-3000,-5 *0.5 | !-3600,-900 *0.3 | ~-3300,-4600,175 *0.26
-unit l_s b plane;bombs=500 130 stuka 700,-3600,-15,400,250 Stukas :: They were so slow that they were taken out of the battle in August.
+unit l_s b plane;bombs=500 150 stuka 700,-3600,-15,400,250 Stukas :: They were so slow that they were taken out of the battle in August.
 !500,-2000 *0.8 | !300,-900 *0.4 | ~500,-3600,170 *0.35 | . | . | .
-unit l_z b plane 120 bf-110 1200,-3600,-15,400,250 Heavy fighters, Messerschmitt 110 :: Two engines and two men. The Hurricanes and Spitfires turned faster. The division of the numbers between these and the Stukas is an estimate.
+unit l_z b plane 130 bf-110 1200,-3600,-15,400,250 Heavy fighters, Messerschmitt 110 :: Two engines and two men. The Hurricanes and Spitfires turned faster. The division of the numbers between these and the Stukas is an estimate.
 !1000,-2000 *0.9 | !800,-900 *0.7 | !600,300 *0.5 | . | . | .
-doubt approximate Strength :: The bars count down from the aircraft that each side had at the start. In truth factories sent new ones all the time, and the British ended the battle with more fighters than before.
+doubt approximate Strength :: The bars count all aircraft that served, about 3,000 on each side by our own estimate. They were never all there at one time. Factories sent new ones all the time, and the British ended the battle with more fighters than before.
 doubt disputed How close was it? :: The old story says that the RAF was nearly beaten when the bombers turned to London. Newer studies show that British factories built more fighters than the German ones and that the Luftwaffe was wearing out faster.

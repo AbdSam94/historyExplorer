@@ -13,13 +13,20 @@ river 160 1700,-4500 1900,-2300 2035,-500 2500,1200 3100,2800 3300,4800 Hudson R
 place town;count=1 -140 900 Freeman's Farm :: A clearing of about 15 acres, with one house.
 place hill 350 -1900 Bemis Heights :: The American camp, laid out by the Polish engineer Kościuszko.
 wall 6 -500,-1500 200,-1300 900,-1500 1450,-2100 American works :: Earth walls on the heights.
-wall 6 -500,1250 -250,1100 100,1150 Balcarres redoubt :: Built by the British after the first battle.
-wall 6 -900,1500 -650,1400 Breymann redoubt :: Held by German troops.
+open gate 215,-1305,60
+open gate -79,-1380,60
+open gate 1150,-1770,60
+wall;from=2.97 6 -500,1250 -250,1100 100,1150 Balcarres redoubt :: Built by the British after the first battle.
+open gate 0,1135,100
+open over 0,1135,200 5
+open gate -400,1190,60
+wall;from=2.97 6 -900,1500 -650,1400 Breymann redoubt :: Held by German troops.
 wood -2600,-1100 -700,-1000 -600,500 -1000,1200 -2600,1200
 wood 300,-900 1300,-900 1400,400 400,500
 wood 600,1000 1500,900 1700,2200 700,2300
 side a #1668a8
 side b #b8322c
+yield 6:k_b
 phase 150 08:00 19 September: into the woods :: General Burgoyne is marching from Canada to cut the rebel states in two. The Americans block the road by the river. He sends his army forward in three columns, through trees where nobody can see far. :: attested=The three columns and the American position on the heights.
 phase 180 Freeman's Farm :: Daniel Morgan's riflemen shoot the British officers first. All afternoon the two sides fight across one clearing, and the guns change hands again and again. German troops come up from the river and save the day for Burgoyne. :: attested=Morgan's marksmen, the guns that changed hands and Riedesel's arrival.
 phase 90 Waiting and hunger :: The British hold the field but have lost nearly 600 men. For three weeks they dig in and wait for help from New York. It does not come, and the American army doubles. :: attested=The losses and the growing American army.
@@ -28,8 +35,8 @@ phase 90 Arnold's ride :: Benedict Arnold has lost his command after a quarrel, 
 phase 120 An army gives up :: Burgoyne retreats in the rain and is surrounded. On 17 October he surrenders with about 6,000 men. France enters the war on the American side. :: attested=The surrender. The French alliance followed in February 1778.
 unit u_m a light 700 militia -300,-900,0,400,60 Morgan's riflemen :: Hunters from the frontier with long rifles.
 -250,300 | !-300,700 *0.93 | -500,-1100 | !-750,650,40 *0.9 | !-1000,1150,30 *0.87 | -700,1700
-unit u_p a foot 2200 continental -200,-1400,0,700,80 Poor's brigade :: New Hampshire and New York men.
--200,-500 | !-150,620 *0.9 | -100,-1400 | !50,450,-5 *0.88 | !-150,950 *0.85 | 0,1700
+unit u_p a foot 2200 continental -150,-1490,0,500,60 Poor's brigade :: New Hampshire and New York men.
+-200,-500 | !-150,620 *0.9 | -150,-1490 | !50,450,-5 *0.88 | !-150,950 *0.85 | 0,1700
 unit u_l a foot 2000 continental 300,-1500,0,600,80 Learned's brigade :: 
 . | !-600,600,20 *0.96 | 300,-1500 | !-300,500,10 *0.94 | !-780,1250 *0.9 | -500,1700
 unit u_b a foot 3000 militia 200,-2300,0,700,100 Ten Broeck's militia :: They came in for the second battle.
@@ -39,7 +46,7 @@ unit u_r a foot 4000 continental 1200,-2000,0,700,100 Troops above the river :: 
 unit u_g a gun 22 field-cannon@#5a4a38@tricorne 300,-1330,0,1600,20 American guns :: 
 . | . | . | . | . | .
 unit k_f b foot 2000 redcoat-1700 -900,2700,170,250,500 Fraser's column :: Grenadiers and light infantry on high ground in the west.
--800,1500,150 | !-600,1050,160,500,60 *0.93 | -300,1250,180,500,60 | !-500,850,190 *0.75 | !-250,1200 *0.68 | ~900,3300,20
+-800,1500,150 | !-600,1050,160,500,60 *0.93 | -380,1320,180,300,100 | !-500,850,190 *0.75 | !-250,1200 *0.68 | ~900,3300,20
 unit k_h b foot 1100 redcoat-1700 0,2700,180,200,300 Hamilton's column :: The 62nd lost four men out of five.
 0,1500 | !-50,950,180,450,50 *0.62 | -100,1500 | !100,820 *0.58 | !0,1250 *0.55 | ~1000,3200,20
 unit k_r b foot 1800 prussian-1700 1700,2700,180,150,500 Riedesel's Germans :: Mostly from Brunswick, on the river road.

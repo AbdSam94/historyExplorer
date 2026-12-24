@@ -24,7 +24,7 @@ phase 120 Early 1273: a new machine :: Two engineers from Persia build a stone t
 phase 90 Fancheng falls :: The walls of Fancheng break within days, and the Yuan army storms in. The bridge is gone, and Xiangyang can only watch. :: attested=The fall of Fancheng within days. ; approximate=The end of the bridge.
 phase 90 14 March 1273: the gate opens :: One stone brings down a tower in Xiangyang. Governor Lü Wenhuan, alone for years, surrenders and enters Kublai's service. Six years later the Song dynasty is gone. :: attested=The surrender on 14 March and Lü's new post.
 unit y_n a foot 30000 jin-foot 94,-2446,0,1300,220 Liu Zheng's northern Chinese :: Liu had once served the Song himself.
-94,-1724 | . | . *0.9622 | !94,-1557 *0.9243 | !94,-1029,0,900,220 @0-0.5 *0.8235 | .
+94,-1724 | . | . *0.9622 | !94,-1557 *0.9243 | !94,-1080,0,900,220 @0-0.3 > !100,-880,0,380,160 @0.42-0.85 *0.8235 | .
 unit y_w a horse 20000 mongol 3398,167,270,1000,220 Aju's horsemen, west :: Aju was the grandson of the famous general Subutai.
 1604,612 | . | . | . | . *0.9874 | 1133,723
 unit y_s a horse 18000 mongol -378,4337,180,1000,220 Forts in the south :: On the roads through the hills.

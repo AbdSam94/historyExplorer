@@ -9,8 +9,12 @@ city Lima -12.046 -77.043 Founded by Pizarro three years later
 city Cusco -13.517 -71.978 The Inca capital
 city Quito -0.220 -78.512 Atahualpa's northern base
 wall 26 -520,-430 520,-430 Halls, east side :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
+open gate 0,-430,40 4
+open gate -312,-430,40 4
+open gate 312,-430,40 4
 wall 26 -520,430 -120,430 Halls, west side :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
 breach -230,430,32 4.3 4.55
+open gate -362,430,40 4
 wall 26 120,430 520,430 Halls, west side, north part :: Long buildings with many doors, where the Spanish hid. Their plan is approximate.
 wall 22 -520,-430 -520,430 South wall :: The square was closed on this side.
 wall 22 520,430 520,-430 North wall :: The square was closed on this side.

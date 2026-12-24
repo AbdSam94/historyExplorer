@@ -4,6 +4,7 @@ scale 3.5
 exag 1
 sea
 cover sea
+keep r_1 r_2 r_3
 dead 3 21
 count a ships
 count b ships
@@ -34,7 +35,7 @@ unit j_t a ship 40 steam -3600,2500,160,900,900 Destroyers and torpedo boats ::
 unit r_1 b ship 4 battleship -100,-3000,0,80,700 First division :: The newest ships: Suvorov, Alexander III, Borodino and Oryol.
 100,-300,0 | !120,250,5 | !500,700,60 *0.95 | !900,1300,40 *0.25 | 500,2300,0 | 100,3100,0
 unit r_2 b ship 4 battleship -100,-3800,0,80,700 Second division :: Led by the Oslyabya. Its admiral, Fölkersam, had died four days earlier. The crews were not told.
--20,-1200,0 | !40,-600,0 | !250,-100,40 *0.75 | !700,500,30 *0.75 | !400,1300,0 *0.25 | *0
+-20,-1200,0 | !40,-600,0 | !250,-100,40 *0.75 | !700,500,30 *0.75 | !400,1300,0 *0.25 | 
 unit r_3 b ship 4 ironclad -100,-4600,0,80,700 Nebogatov's division :: One old battleship and three small coast defence ships.
 100,-2000,0 | 100,-1400,0 | !200,-900,30 | !550,-250,20 | 250,1700,0 | 0,2900,0
 unit r_c b ship 9 steam 350,-4000,0,200,900 Cruisers :: Three of them escaped to Manila.

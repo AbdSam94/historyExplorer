@@ -24,6 +24,7 @@ side a #b8322c
 side b #2f6f4f
 effect {"kind":"searchlights","r":-700,"f":-150,"face":180,"width":1900,"count":7,"reach":1300,"from":"04:55","until":"06:05","note":"The forts lit up the night attacks. The hour is a guess."}
 put {"name":"Barbed wire","kind":"stakes","style":"wire","line":[[-1620,60],[-1134,-300],[-760,-380],[-404,-560],[1,-600],[420,-560]],"r":-404,"f":-560,"note":"Belts of barbed wire before the forts."}
+yield 6:r_n
 phase 120 04:00 August 1904: the first assault :: Japan and Russia fight over Manchuria and Korea. General Nogi, who took this town in one day ten years before, storms the forts. In six days about 16,000 of his men fall. :: attested=The assault of 19 to 24 August and its cost.
 phase 120 Autumn: digging :: Nogi's men dig towards the forts, as in old sieges. Guns are brought from Japan that throw shells of 220 kilograms. Machine guns, searchlights and barbed wire make every attack a slaughter. :: attested=The trenches and the 11-inch howitzers from October.
 phase 150 203 Metre Hill :: On 27 November the attack turns to a bare hill in the west. For nine days it is taken, lost and taken again. About 8,000 Japanese die or are wounded there. One of the dead is Nogi's second son. :: attested=The nine days, the hill and the death of Nogi's son. ; estimated=The losses.
@@ -31,15 +32,15 @@ phase 90 The fleet dies :: On 5 December the hill is Japanese. From the top a fe
 phase 120 Under the forts :: Miners dig below the forts and blow them up. Fort after fort falls between 18 December and New Year's Day. :: attested=The mines at Chikuan, Erhlung and Sungshu.
 phase 90 Surrender :: On 1 January 1905 General Stessel asks for terms, to the surprise of his own officers. About 33,000 men go into captivity. Ten years later all of Europe learns what trenches and machine guns can do. :: attested=The offer to surrender and the anger of his officers. ; estimated=The number of prisoners, given as 24,000 to 33,000.
 unit j_11 a foot 32000 japanese-1904 -1900,-2300,10,900,250 11th Division :: From Shikoku.
-!-1250,-420,10 *0.82 | -1300,-600 | . | . | !-1130,-230 *0.72 | .
+!-1250,-420,10 *0.875 | -1300,-600 | . | . | !-1130,-230 *0.72 | .
 unit j_9 a foot 32000 japanese-1904 -600,-2400,5,900,250 9th Division :: From Kanazawa.
-!-650,-600,5 *0.78 | -550,-750 | !-450,-620 *0.72 | . | !-420,-450 *0.66 | -300,300
+!-650,-600,5 *0.85 | !-600,-620 *0.8 | !-450,-620 *0.745 | . | !-420,-450 *0.63 | -300,300
 unit j_1 a foot 32000 japanese-1904 1500,-2300,0,1000,250 1st Division :: From Tokyo.
-!1900,0,0 *0.86 | 1950,-150 | !2050,500,0,800,250 *0.62 | 2050,700 | . | 1200,1100
+!1900,0,0 *0.9 | !1990,220 *0.78 | !2050,500,0,800,250 *0.7 | 2050,700 | . | 1200,1100
 unit j_7 a foot 18000 japanese-1904 2600,-3400,0,700,250 7th Division :: From Hokkaido, sent in November.
 - | - | !2300,450,-10 *0.66 | 2250,650 | . | 1700,1200
 unit j_re a foot 34000 japanese-1904 200,-2900,0,1200,250 Reserve brigades :: 
-200,-1500 *0.96 | 200,-1100 | . | . | !20,-600 *0.85 | 50,200
+200,-1500 *0.976 | !150,-700 *0.935 | . | . | !20,-600 *0.81 | 50,200
 unit j_g a gun 60 howitzer-heavy@#3a3f52:0.6,gun-1900@#3a3f52:0.4 -200,-2300,5,2600,40 Siege guns :: 
 !. | !-200,-1900 | !. | !. | !. | .
 unit j_h a gun 18 howitzer-11-inch@#3a3f52 300,-2600,0,900,40 11-inch howitzers :: Taken from the coast forts of Japan.

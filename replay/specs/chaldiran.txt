@@ -9,6 +9,8 @@ city Tabriz 38.080 46.292 The Safavid capital, taken by Selim two weeks later
 city Van 38.501 43.373 A city on the road from Anatolia
 place camp 0 -1500 Ottoman camp :: Position approximate.
 wall 4 -650,-330 0,-300 650,-330 Chained carts :: Carts tied together in front of the guns and Janissaries. Their exact line is not known.
+open gate 0,-300,60
+open gate -400,-318,60
 side a #2f7d4f
 side b #b8232f
 change Chained carts :: {"style":"wagons","cover":false}
@@ -29,7 +31,7 @@ unit o_r a horse 14000 sipahi 1150,-300,0,850,140 Right wing :: Horsemen from An
 unit o_az a light 10000 azap 0,-200,0,1100,60 Azaps :: Light infantry in front of the carts, who drew aside to let the guns fire.
 . | 0,-520 | . | . | 0,-450 | .
 unit o_sul a horse 6000 sipahi 0,-900,0,500,100 Selim and the household cavalry :: The sultan and his guard behind the centre.
-. | . | . | !-700,-750,-20 *0.98 | -200,100 | 0,900
+. | . | . | !-450,-750,-20 *0.98 | -200,100 | 0,900
 unit s_r b horse 15000 qizilbash:0.67,qizilbash-bow:0.33 -1150,900,180,900,150 Safavid right :: Led in this replay by Ismail himself, whose charge went furthest.
 . | -1150,100 | !-1180,-330 *0.95 | !-1100,-350 *0.86 | ~-700,1300 *0.84 | ~-300,3000
 unit s_l b horse 15000 qizilbash:0.67,qizilbash-bow:0.33 1150,900,180,900,150 Safavid left :: Horsemen of the Qizilbash tribes.

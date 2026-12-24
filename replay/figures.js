@@ -447,6 +447,7 @@ function plain(o) {
   if (typeof o.shield === 'string') { const c = { color: o.shieldColor || o.tunic, rim: o.shieldRim }; o.shield = { round: { w: 0.36, h: 0.36, drop: 0.16 }, big: { w: 0.46, h: 0.46, drop: 0.18 }, oval: { w: 0.38, h: 0.6 }, tall: { w: 0.36, h: 0.72 }, kite: { w: 0.3, h: 0.74, kite: true }, heater: { w: 0.3, h: 0.42, kite: true } }[o.shield]; if (o.shield) Object.assign(o.shield, c); }
   return o;
 }
+let alone = null; const bared = new Map();
 window.Figures = {
   clock, get looks() { return Object.keys(looks); },
   smoke, pace, // pace: shots a second of a gun
@@ -456,6 +457,13 @@ window.Figures = {
   shoots: look => throws[look] || (smoke[look] > 2 ? 'shell' : smoke[look] >= 1 ? 'shot' : smoke[look] > 0 ? 'bullet' : null), kit: { J, V, man, steed, cow, dromedary, elephant, wood, iron, steel },
   // a gun, vehicle or ship from models.js. Everything it draws goes through the builder k.
   model(name, kind, draw, puff = 0) { made.add(name); looks[name] = draw; rig[name] = kind; if (kind === 1) wide[name] = 0.4; style[name] = 1; smoke[name] = puff; },
+  // the same gun without its men, and one of these men by himself, for crews that run (crews.js). null where a machine has no crew that could leave it
+  leave(coat, spots, f) { if (!alone) return false; alone.coat ||= coat; alone.spots.push(...spots.map(([x, z]) => [x * f, z * f])); return true; },
+  crewless(name) {
+    if (bared.has(name)) return bared.get(name); this.dressed(name); let out = null; const draw = looks[name];
+    if (rig[name] === 2 && !/tower|platform|camel|zamburak/.test(name)) { const seen = { coat: null, spots: [] }, none = { hi: true }, self = new Proxy(none, { get: (o, q) => q === 'hi' ? true : () => self }); alone = seen; try { draw(self); } catch { seen.coat = null; } alone = null;
+      if (seen.coat) { const gun = name + '~', men = name + '~men'; this.model(gun, 2, k => { alone = { spots: [] }; try { draw(k); } finally { alone = null; } }); this.model(men, 0, k => man(k, { scabbard: false, hair: '#3a281b', head: 'bare', ...seen.coat })); out = { gun, men, spots: seen.spots.slice(0, 5) }; } }
+    bared.set(name, out); return out; },
   bombs(name) { throws[name] = 'bomb'; }, guns(name) { throws[name] = 'bullet'; }, arrows(name) { throws[name] = 'arrow'; }, // an aircraft that drops bombs
   // outfits from outfits.json or a battle file: { name: { like: 'other', mount: true, fight: 'thrust', ...what he wears } }
   add(outfits) {

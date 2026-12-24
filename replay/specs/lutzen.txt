@@ -14,6 +14,7 @@ ruin Lützen :: 1.5=0 3=.5 5=.6
 side a #1668a8
 side b #b8232f
 ruin Lützen :: 1=.15 3=.5 6=.7
+crew stay s_g
 phase 90 09:30 Fog :: Winter is coming and Wallenstein has sent part of his army away. Gustavus Adolphus sees his chance, but a stream and thick fog cost him the morning. Couriers ride to call Pappenheim back. :: attested=The delay at the canal, the mist and the recall of Pappenheim.
 phase 60 Over the ditch :: At eleven the Swedes attack. The king's horsemen on the right cross the ditch and push the imperial left back. :: attested=The attack at eleven and the success against the imperial left.
 phase 60 Pappenheim arrives :: Pappenheim comes up at a gallop with 2,300 riders and throws the Swedes back. A cannonball kills him. :: attested=The 2,300 horsemen and the push against the Swedish infantry.

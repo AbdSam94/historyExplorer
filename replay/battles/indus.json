@@ -136,7 +136,10 @@
     "Most of the army; about 4,000 men crossed the river"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 48,000 and 29,700."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 48,000 and 29,700.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -345,6 +348,11 @@
     [
      "11:45",
      "11:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:21",
      "front"
     ]
    ],
@@ -881,8 +889,18 @@
      "front"
     ],
     [
+     "11:20",
+     "11:25",
+     "front"
+    ],
+    [
      "11:45",
      "11:59",
+     "front"
+    ],
+    [
+     "12:15",
+     "12:45",
      "front"
     ]
    ],
@@ -1125,6 +1143,11 @@
     [
      "10:45",
      "10:59",
+     "front"
+    ],
+    [
+     "11:04",
+     "11:07",
      "front"
     ],
     [
@@ -1375,6 +1398,11 @@
     [
      "11:45",
      "11:59",
+     "front"
+    ],
+    [
+     "12:08",
+     "12:19",
      "front"
     ]
    ],
@@ -1906,8 +1934,18 @@
      "front"
     ],
     [
+     "11:20",
+     "11:25",
+     "front"
+    ],
+    [
      "11:45",
      "11:59",
+     "front"
+    ],
+    [
+     "12:15",
+     "12:45",
      "front"
     ]
    ],

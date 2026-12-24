@@ -121,7 +121,10 @@
     "About 700 knights and men-at-arms, up to 11,000 foot soldiers"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 6,500 and 16,001."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 6,500 and 16,001.",
+  "estimated": [
+   "a"
+  ]
  },
  "clock": "days",
  "lossWord": "killed",
@@ -583,8 +586,8 @@
      "front"
     ],
     [
-     "18:45",
-     "18:59",
+     "18:28",
+     "19:21",
      "front"
     ],
     [
@@ -1039,6 +1042,11 @@
      "front"
     ],
     [
+     "19:25",
+     "19:40",
+     "front"
+    ],
+    [
      "19:45",
      "19:59",
      "front"
@@ -1293,8 +1301,13 @@
    ],
    "fight": [
     [
-     "18:51",
-     "18:59",
+     "18:35",
+     "19:04",
+     "front"
+    ],
+    [
+     "19:26",
+     "19:29",
      "front"
     ]
    ],
@@ -1473,7 +1486,7 @@
      "front"
     ],
     [
-     "19:02",
+     "18:28",
      "19:59",
      "front"
     ]
@@ -2144,8 +2157,13 @@
    ],
    "fight": [
     [
+     "18:35",
+     "18:37",
+     "front"
+    ],
+    [
      "18:57",
-     "18:59",
+     "19:03",
      "front"
     ]
    ],
@@ -2411,7 +2429,7 @@
    "fight": [
     [
      "19:02",
-     "19:30",
+     "19:45",
      "front"
     ]
    ],

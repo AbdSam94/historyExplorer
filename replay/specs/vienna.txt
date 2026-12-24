@@ -37,7 +37,7 @@ unit c_w a horse 3000 winged-hussar 1000,-2900,0,700,70 Winged hussars :: With K
 unit c_k a horse 13000 pancerny,cuirassier-1600 1400,-3000,0,1200,150 Polish and German cavalry :: 
 1400,-2600 | 1400,-2000 | 1350,-1150 | . | !1050,850,-10 *0.98 | 600,1800,-20
 unit c_g a foot 10000 imperial-1683 -700,2100,-20,500,200 Garrison :: Under Count Starhemberg.
-!. *0.99 | !. *0.98 | !. *0.97 | !. | !. | !-250,1900,60,400,120
+!. *0.99 | !. *0.98 | !. *0.97 | !. | !. | !-440,1665,160,400,120 @0-0.4
 unit c_v a gun 100 culverin@#8a7a62@slouch 100,-1950,0,2200,20 Guns of the relief army :: Most of them could not be brought over the hills in time.
 100,-1300 | !100,-700 | !100,-350 | !. | . | .
 unit o_v b foot 10000 azap,janissary -850,-700,180,1000,120 Troops by the Danube :: 
@@ -49,6 +49,6 @@ unit o_h b horse 11000 sipahi 1000,300,180,1300,150 Cavalry of the vizier :: Kar
 unit o_t b horse 6000 horse-archer 2100,900,180,600,150 Tatars :: They took little part and rode off first.
 . | . | . | . | ~2100,2600,0 | ~2200,4800
 unit o_j b foot 12000 janissary -500,1500,150,600,150 Janissaries in the trenches :: Still attacking the city when the relief army came down.
-!. *0.98 | !. *0.96 | !. *0.94 | !. *0.92 | !*0.8 | !~600,3300,-10 *0.55
+!. *0.98 | !. *0.96 | !. *0.94 | !. *0.92 | !*0.8 | !. @0-0.6 *0.6 > ~600,3300,-10 @0.62-1 *0.55
 doubt disputed Ottoman numbers :: Estimates of the siege army start at 90,000 and go far higher. The part that fought the relief army is put at 28,000 to 50,000. The replay shows 48,000.
 doubt guess The coats :: The colours of the Imperial, Saxon, Bavarian and Polish coats are assumed.

@@ -131,9 +131,13 @@
     "Most of the army; many captives killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 18,200 and 17,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 18,200 and 17,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
- "lossWord": "killed",
+ "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
   "soil": "#a5985f",
@@ -313,6 +317,11 @@
     ]
    ],
    "fight": [
+    [
+     "11:02",
+     "11:08",
+     "front"
+    ],
     [
      "11:27",
      "11:29",
@@ -518,8 +527,13 @@
      "front"
     ],
     [
-     "12:38",
-     "12:59",
+     "12:22",
+     "13:03",
+     "front"
+    ],
+    [
+     "13:48",
+     "14:04",
      "front"
     ]
    ],
@@ -701,12 +715,17 @@
    "fight": [
     [
      "13:28",
-     "13:59",
+     "14:34",
      "front"
     ],
     [
-     "14:51",
+     "14:45",
      "15:29",
+     "front"
+    ],
+    [
+     "15:37",
+     "16:09",
      "front"
     ]
    ],
@@ -1031,7 +1050,18 @@
      1.0
     ]
    ],
-   "fight": [],
+   "fight": [
+    [
+     "14:51",
+     "15:05",
+     "front"
+    ],
+    [
+     "15:45",
+     "15:50",
+     "front"
+    ]
+   ],
    "track": [
     [
      "09:00",
@@ -1198,7 +1228,12 @@
    "fight": [
     [
      "15:25",
-     "15:29",
+     "15:35",
+     "front"
+    ],
+    [
+     "16:04",
+     "16:11",
      "front"
     ]
    ],
@@ -1371,18 +1406,28 @@
    ],
    "fight": [
     [
+     "11:02",
+     "11:08",
+     "front"
+    ],
+    [
      "11:27",
      "11:29",
      "front"
     ],
     [
      "12:21",
-     "12:59",
+     "13:24",
      "front"
     ],
     [
      "13:28",
-     "13:59",
+     "14:14",
+     "front"
+    ],
+    [
+     "14:51",
+     "15:05",
      "front"
     ]
    ],
@@ -1557,6 +1602,11 @@
     [
      "13:45",
      "13:59",
+     "front"
+    ],
+    [
+     "14:15",
+     "14:35",
      "front"
     ]
    ],
@@ -1826,7 +1876,7 @@
    "fight": [
     [
      "15:08",
-     "15:29",
+     "15:54",
      "front"
     ]
    ],
@@ -2097,6 +2147,11 @@
     [
      "15:08",
      "15:29",
+     "front"
+    ],
+    [
+     "15:41",
+     "15:45",
      "front"
     ]
    ],

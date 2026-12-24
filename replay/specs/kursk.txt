@@ -17,7 +17,10 @@ place town 960 -4567 Belgorod :: In German hands until August.
 place town -345 4845 Orel :: In German hands until August.
 place town 172 -2144 Oboyan :: On the main road north to Kursk.
 wall 6 -2200,2480 -1000,2450 200,2420 1300,2560 2300,2700 Northern Soviet defences :: Belts of trenches, minefields and anti-tank guns, many kilometres deep.
+open over 100,2430,500 2
 wall 6 -1900,-3250 -700,-3620 400,-3700 1300,-3820 2000,-4200 Southern Soviet defences :: Belts of trenches, minefields and anti-tank guns, many kilometres deep.
+open over 300,-3690,500 2
+open over 1550,-3960,400 2
 side a #b8232f
 side b #4d5a52
 view 1 0,1500,2400,-25,32

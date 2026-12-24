@@ -11,10 +11,18 @@ city Bukhara 39.775 64.415 Fallen in February
 city Otrar 42.852 68.303 Fallen in February
 city Balkh 36.758 66.897 The shah had fled this way
 wall 11 -71,853 678,649 964,0 500,-602 -71,-788 -714,-463 -750,278 -71,853 City wall :: Made stronger in the months before the siege, with iron gates.
+open gate 230,-677,40 2
+open gate 0,-765,40 2
+open gate -730,-150,40 4
+open gate 720,-316,40 4
+open gate -180,820,40 5
 wall 15 -179,723 179,686 179,445 -179,445 -179,723 Citadel :: On the northern edge of the hill.
+open gate 50,705,30 5
 place town 0 575 Citadel :: The last place to fall.
 place city 71 -93 Samarkand :: Capital of the shah, famous for its paper and its gardens.
 place opencamp -2542 -1405 Camp of Genghis Khan :: In the suburbs, west of the walls. The place is approximate.
+crew stay m_t
+lossword lost
 phase 90 06:00 March 1220: more banners than men :: Genghis Khan comes from Bukhara, and his sons come from Otrar. Among their men walk thousands of prisoners. Every group of ten carries a banner, so that the army looks far larger than it is. :: attested=The meeting of the armies and the prisoners. ; approximate=The banners, from Juvayni.
 phase 90 The elephants come out :: The garrison opens the gates and attacks with 20 war elephants in front. For a while the Mongols give ground. :: attested=The sortie with elephants. ; disputed=The size of the garrison, from 40,000 to more than 100,000.
 phase 90 Back through the gate :: The Mongols close in from the sides. About 1,000 defenders are cut down. The elephants turn and trample their own men. :: attested=The failed sortie and about 1,000 dead. ; approximate=The panic of the elephants.
@@ -47,3 +55,4 @@ unit k_b b horse 1000 mamluk 71,537,180,250,90 Alp Er Khan's men :: They broke o
 . | . | . | . | !-428,1390,330 @0.5-1 *0.9232 | -3300,-900,200 @0.02-1
 doubt disputed How many defended the city :: Medieval writers give from 40,000 to 110,000 men. One count has 30,000 Turks and 50,000 townsmen. This replay shows about 40,000.
 doubt approximate The night escape :: Juvayni gives 1,000 men under Alp Er Khan. They got away over the Amu Darya, far to the south. Which way they left the city is a guess.
+doubt disputed Losses :: Old books tell of 50,000 killed outside the walls and 30,000 executed. Low modern counts have about 1,000 and 3,000.

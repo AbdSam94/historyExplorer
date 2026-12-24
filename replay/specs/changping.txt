@@ -11,6 +11,7 @@ city Qinyang 35.090 112.930 Taken by Qin first, which cut the region off
 river 30 -2500,100 0,100 2500,100 Dan River :: The line between the two armies.
 place hill -700 -1300 Qin forts :: Fortified hills west of the river. Position approximate.
 place town 200 700 Changping :: The town the battle is named after.
+yield 7:z_cv
 phase 180 06:00 Two years of waiting :: Qin and Zhao fight for the hill country of Shangdang. The old Zhao general Lian Po loses his first line, then sits tight behind walls east of the Dan River. Qin cannot get past him. :: attested=Lian Po's defensive line (Sima Qian). ; disputed=The army sizes, 550,000 and 450,000, which many historians doubt.
 phase 120 A rumour does its work :: Qin agents spread word in the Zhao court that only young Zhao Kuo is feared. The king replaces Lian Po with him. In secret, Qin sends its best general, Bai Qi. :: attested=The rumour and both changes of command.
 phase 120 July 260 BC: the attack :: Zhao Kuo leaves the walls and attacks over the river. The Qin front falls back as if beaten and draws him to its hill forts, which he cannot break. :: attested=The pretended retreat.

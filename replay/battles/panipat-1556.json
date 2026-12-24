@@ -118,7 +118,10 @@
     "About 5,000 killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 10,000 and 30,500. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 10,000 and 30,500. Men who drop out include the wounded and captured, not only the dead.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -927,18 +930,28 @@
    ],
    "fight": [
     [
+     "10:39",
+     "10:48",
+     "front"
+    ],
+    [
      "10:53",
      "11:04",
      "front"
     ],
     [
-     "12:33",
-     "12:44",
+     "11:10",
+     "11:24",
      "front"
     ],
     [
-     "12:46",
+     "12:33",
      "13:14",
+     "front"
+    ],
+    [
+     "13:30",
+     "13:48",
      "front"
     ]
    ],
@@ -1274,6 +1287,11 @@
     ]
    ],
    "fight": [
+    [
+     "10:39",
+     "10:48",
+     "front"
+    ],
     [
      "10:53",
      "11:04",
@@ -2476,6 +2494,11 @@
     ]
    ],
    "fight": [
+    [
+     "11:10",
+     "11:24",
+     "front"
+    ],
     [
      "11:43",
      "11:54",

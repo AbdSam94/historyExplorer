@@ -148,7 +148,7 @@
   ],
   "note": "Figures are the ones in the battle directory. Units in the replay add up to about 18,250 and 15,000."
  },
- "lossWord": "killed",
+ "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
   "soil": "#bfa266",
@@ -343,8 +343,8 @@
      "front"
     ],
     [
-     "18:09",
-     "18:19",
+     "18:05",
+     "18:20",
      "front"
     ]
    ],
@@ -562,7 +562,7 @@
    "fight": [
     [
      "16:41",
-     "16:44",
+     "16:49",
      "front"
     ],
     [
@@ -790,7 +790,7 @@
    "fight": [
     [
      "16:41",
-     "16:44",
+     "16:50",
      "front"
     ],
     [
@@ -2260,7 +2260,7 @@
    "fight": [
     [
      "16:30",
-     "16:44",
+     "16:50",
      "front"
     ],
     [
@@ -3262,8 +3262,8 @@
    ],
    "fight": [
     [
-     "18:09",
-     "18:19",
+     "18:05",
+     "18:20",
      "front"
     ]
    ],

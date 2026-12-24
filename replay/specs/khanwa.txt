@@ -9,6 +9,8 @@ city Agra 27.176 78.008 Babur's new capital
 city Chittorgarh 24.888 74.645 The great fort of Mewar, home of Rana Sanga
 city Panipat 29.391 76.970 Babur's victory of the year before
 wall 2 -1900,-700 -950,-660 0,-650 950,-660 1900,-700 Carts and chains :: Carts tied together with iron chains, with gaps for the riders.
+open gate 0,-650,80
+open gate 1300,-675,80
 trench 2 -3300,-900 -2700,-760 -2050,-700 Ditch, left :: Dug to protect the wing.
 trench 2 2050,-700 2700,-760 3300,-900 Ditch, right :: Dug to protect the wing.
 place town -300 200 Khanwa :: A village between the armies.

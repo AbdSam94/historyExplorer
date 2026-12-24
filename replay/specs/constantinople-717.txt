@@ -16,9 +16,12 @@ wall 10 142,-1327 131,-1217 120,-1108 177,-923 231,-739 327,-641 444,-544 586,-4
 wall 10 -1084,809 -986,661 -897,584 -791,487 -662,419 -571,345 -510,261 -471,191 -435,62 -400,-67 -393,-201 -386,-335 -411,-487 -435,-638 -444,-755 -453,-873 -462,-971 -471,-1068 -448,-1199 -400,-1246 -283,-1360 -173,-1404 -4,-1407 80,-1407 142,-1327 Sea walls on the Sea of Marmara :: The line between the parts that are left is approximate.
 chain;from=2.8 168,-1125 391,-1095 The harbour chain :: Closed on the night after the fight at sea.
 wall 5 1557,1243 756,1747 -44,2016 -1156,2184 Arab siege wall :: A double wall of stones, one face to the city and one to the open country.
+open gate 467,1837,50
+open gate -537,2092,50
 place town -196 -1176 Hagia Sophia :: The great church near the tip of the city.
 place camp 0 2470 Maslama's camp :: Between the two siege walls.
 place water 445 -773 The Golden Horn :: Closed with a chain.
+play 1 21
 phase 150 06:00 August 717: the city is closed in :: Maslama, brother of the caliph, brings a huge army over the Hellespont and builds a wall right across the land side. Inside is Leo, emperor for only a few months. :: attested=The siege wall and the start in the summer of 717. ; disputed=Arab numbers. Al-Mas'udi gives 120,000 men, and Theophanes gives 1,800 ships.
 phase 120 3 September: fire on the sea :: The fleet arrives and sails for the Bosphorus. The wind drops, and Leo's ships come out with Greek fire, a burning liquid blown from pipes. That night a chain closes the harbour. :: attested=The attack with Greek fire on the rearguard and the chain.
 phase 150 The winter :: Snow lies on the ground for more than three months. The army outside runs out of food and eats its horses and camels. Sickness follows. :: attested=The harsh winter, hunger and disease in the camp.
@@ -35,10 +38,10 @@ unit b_s a ship 100 galley 285,-1247,205,240,120 Leo's fire ships :: They blew b
 . | !-489,-1714,230,240,140 *0.9611 | 262,-1253,202,160,160 | !-2535,-3024,240,300,160 @0.2-0.9 *0.9222 | . | -311,-2117,270
 unit b_b a horse 12000 horse-archer 2980,3696,240,900,160 Tervel's Bulgars :: Horsemen from north of the Balkans.
 . | . | . | 2091,3360,240 | !575,2710,222,900,160 @0-0.8 *0.8184 | 1423,3192
-unit a_1 b foot 36000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 400,1882,190,1100,200 Maslama's army, north :: Syrians, the best troops of the caliphate.
-!356,1000 *0.966 | 400,1882 | . *0.6825 | . *0.5691 | !445,2560,35 *0.3877 | ~-356,4032,350 *0.3423
-unit a_2 b foot 34000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -623,2016,180,1000,200 Maslama's army, south :: Close to the shore and the supply ships.
-!-578,1060 *0.966 | -623,2016 | . *0.6825 | . *0.5691 | . *0.4897 | ~-934,4200,350 *0.433
+unit a_1 b foot 36000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 400,1560,190,800,200 Maslama's army, north :: Syrians, the best troops of the caliphate.
+!356,1000 *0.966 | 400,1560 | . *0.6825 | . *0.5691 | !445,2560,35 *0.3877 | ~-356,4032,350 *0.3423
+unit a_2 b foot 34000 arab-foot:0.35,arab-spear:0.35,arab-bow:0.15,arab-mail:0.15 -623,1810,180,800,200 Maslama's army, south :: Close to the shore and the supply ships.
+!-578,1060 *0.966 | -623,1810 | . *0.6825 | . *0.5691 | . *0.4897 | ~-934,4200,350 *0.433
 unit a_c b horse 10000 arab-rider:0.75,arab-mail-rider:0.25 -133,2688,180,1000,120 Arab cavalry :: Most of the horses were eaten in the winter.
 . | . | . *0.433 | . *0.3764 | !445,2789,40 *0.2063 | ~-667,4368,350 *0.1723
 unit a_f b ship 700 galley -2180,1512,190,900,500 The Arab fleet :: Large transports and warships.

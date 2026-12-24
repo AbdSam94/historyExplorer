@@ -113,7 +113,11 @@
     "Unknown; many chariots lost"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 16,150 and 23,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 16,150 and 23,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -702,7 +706,12 @@
    "fight": [
     [
      "11:04",
-     "11:14",
+     "11:17",
+     "front"
+    ],
+    [
+     "11:47",
+     "11:57",
      "front"
     ]
    ],
@@ -909,6 +918,11 @@
     [
      "11:04",
      "11:14",
+     "front"
+    ],
+    [
+     "11:47",
+     "12:02",
      "front"
     ],
     [
@@ -1662,8 +1676,8 @@
      "front"
     ],
     [
-     "11:45",
-     "11:54",
+     "11:35",
+     "11:57",
      "front"
     ],
     [
@@ -1922,12 +1936,7 @@
    "fight": [
     [
      "11:04",
-     "11:14",
-     "front"
-    ],
-    [
-     "11:45",
-     "11:54",
+     "11:57",
      "front"
     ],
     [

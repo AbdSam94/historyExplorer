@@ -18,6 +18,8 @@ place town 359 -1914 Suxian :: Today Suzhou in Anhui.
 place town 2155 -3890 Guzhen :: 
 side a #b8322c
 side b #1668a8
+quiet 4:c_p 5:c_p 6:c_p 3:c_p
+crew stay c_g
 phase 120 04:00 November 1948: the plain :: China's civil war has lasted for years. Chiang Kai-shek has more men, tanks and aircraft. The Communists have the villages. Su Yu proposes to destroy the armies round Xuzhou, one after the other. :: attested=Su Yu's plan and the strengths of about 660,000 and 800,000.
 phase 130 Nianzhuang :: An army under Huang Baitao loses days at a single bridge over the Grand Canal. On the way 23,000 of its neighbours change sides. It is surrounded in a few villages and destroyed. Huang shoots himself. :: attested=The delay, the change of sides and the end on 22 November. ; approximate=The number who changed sides.
 phase 130 The second ring :: Liu Bocheng and Deng Xiaoping cut the railway at Suxian. Another army comes to help and walks into a ring of its own at Shuangduiji. :: attested=The fall of Suxian on 16 November and the second ring.

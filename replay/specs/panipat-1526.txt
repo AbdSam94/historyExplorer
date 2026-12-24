@@ -10,13 +10,16 @@ city Kabul 34.528 69.172 Babur's base
 place town 1500 -100 Panipat :: The town covered Babur's right.
 place camp 0 -1500 Babur's camp :: Position approximate.
 wall 4 -900,20 -420,0 Carts :: Part of a line of 700 carts tied together with ropes.
+open gate -660,10,80 3
 wall 4 -270,0 220,0 Carts, centre :: Between the carts stood shelters for the men with matchlocks.
+open gate 0,0,60 4
 wall 4 370,0 1050,20 Carts, right :: Gaps in the line let horsemen ride out.
 side a #2f7d4f
 side b #7a4a9a
 change Carts :: {"style":"wagons","cover":false}
 change Carts, centre :: {"style":"wagons","cover":false}
 change Carts, right :: {"style":"wagons","cover":false}
+dead 270 18000
 phase 90 06:00 A line of carts :: Babur has only about 12,000 men. He ties 700 carts together in front of them, with gaps for horsemen and shelters for gunners. The town guards one side, and a ditch filled with branches guards the other. :: attested=The carts, the gaps, the town and the ditch (from Babur's own memoirs, as retold by modern historians). ; approximate=Between 15 and 20 cannon.
 phase 60 Ibrahim attacks :: Sultan Ibrahim Lodi comes on fast with a huge army and hundreds of elephants. The front is too narrow for it. The men in front slow down and those behind push into them. :: attested=The narrow front and the crowding. ; disputed=The numbers. Up to 100,000 men and 1,000 elephants were reported.
 phase 60 Horsemen round the back :: Babur's flying parties ride round both ends and shoot arrows into the sides and rear of the crowd. :: attested=The flanking horse archers.
@@ -46,3 +49,4 @@ unit l_r b horse 10000 afghan-rider -1000,1650,180,600,140 Lodi horsemen, right 
 . | -780,350 | !-740,260 *0.95 | !-700,300 *0.8 | ~-700,1900 *0.72
 unit l_s b horse 5000 afghan-rider 0,2000,180,400,120 Ibrahim Lodi's guard :: The sultan died fighting here.
 . | 0,800 | 0,750 | !0,650 *0.6 | !*0.25
+doubt disputed The dead of the sultan's army :: Babur's men counted 15,000 to 16,000, other books 20,000, and people of Agra told him 40,000 to 50,000. Babur also speaks of 1,000 elephants. Modern counts are lower.

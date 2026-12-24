@@ -121,7 +121,10 @@
     "2,000 to 8,000 killed, about 4,000 captured"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 37,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 37,000.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -316,6 +319,11 @@
     [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:08",
+     "16:17",
      "front"
     ],
     [
@@ -557,8 +565,18 @@
      "front"
     ],
     [
+     "16:20",
+     "16:37",
+     "front"
+    ],
+    [
      "16:45",
      "16:59",
+     "front"
+    ],
+    [
+     "17:10",
+     "17:55",
      "front"
     ],
     [
@@ -774,12 +792,7 @@
     ],
     [
      "18:08",
-     "18:29",
-     "front"
-    ],
-    [
-     "18:32",
-     "19:29",
+     "19:30",
      "front"
     ]
    ],
@@ -1629,12 +1642,7 @@
     ],
     [
      "18:08",
-     "18:29",
-     "front"
-    ],
-    [
-     "18:32",
-     "19:29",
+     "19:30",
      "front"
     ]
    ],
@@ -1870,6 +1878,16 @@
     [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:20",
+     "16:37",
+     "front"
+    ],
+    [
+     "17:10",
+     "17:17",
      "front"
     ],
     [
@@ -2134,6 +2152,11 @@
     [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:08",
+     "16:17",
      "front"
     ],
     [

@@ -10,12 +10,16 @@ where Eastern Sicily :: A great Greek city on an island, a shore quarter and a h
 city Agrigentum 37.290 13.589 Taken by the Carthaginians during the siege
 city Lilybaeum 37.800 12.435 Roman base in western Sicily
 wall 12 -900,-1450 550,-1500 1500,-1150 2700,-700 2500,-250 1300,350 -100,700 City walls :: More than 20 km long in all, running along the edge of the plateau.
+open ladders 722,-1436,60 4.35 for=r_esc
+open gate 1000,-1335,40 4.55
+open gate 628,527,40 6.3
 place town -1000 1100 Ortygia :: The old island city and its citadel.
 place town -600 350 Achradina :: The richest quarter, by the sea.
 place hill 1200 -500 Epipolae :: The high plateau inside the walls.
 place fort 2650 -650 Euryalus fort :: The strongest point of the wall, at the western tip.
 place water -300 2000 Great Harbour :: Wide and sheltered.
 place camp 1700 -2250 Roman camp :: Position approximate.
+shoots r_fl,k_fl arrow
 phase 120 06:00 Spring 213 BC: by land and sea :: Syracuse has left Rome for Carthage. Marcellus brings 60 ships against the sea wall while Appius Claudius attacks by land. They expect to be inside within days. :: attested=The attack from both sides. ; disputed=The sizes of both armies.
 phase 120 The machines of Archimedes :: Stones and bolts hit the Romans at every distance. Iron claws on beams lift the bows of ships and drop them. After a while the soldiers run whenever a rope appears on the wall. :: attested=The machines, described by Polybius, Livy and Plutarch. ; disputed=The burning mirrors are a later legend.
 phase 150 The long blockade :: Marcellus stops attacking and tries to starve the city. Carthaginian ships still slip in with food, and an army under Himilco marches about Sicily. :: attested=The blockade and Himilco's army.

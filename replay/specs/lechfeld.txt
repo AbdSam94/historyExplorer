@@ -36,3 +36,4 @@ unit m_f b horse 1500 horse-archer -809,1084,220,400,160 The flanking force :: S
 . | 1614,-1184,150 | !-148,-3007,270 @0-0.6 *0.9611 | !~1587,-2572 @0.35-1 *0.4654 | ~2723,-978 *0.4168 | ~3269,1584 *0.3197
 unit m_i b foot 800 levy -2151,871,180,260,90 Foot with siege machines :: Driven forward with whips, says one writer.
 !-2180,624 *0.8542 | 1180,2123,180 @0-1 | . | . | . | ~1309,3233 *0.3197
+doubt approximate The defenders of Augsburg :: The people who held the town against the storm are not counted, so the count of Otto's side stays at zero until the field battle.

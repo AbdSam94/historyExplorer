@@ -12,6 +12,7 @@ city Dijon 47.322 5.041 Home of John of Nevers
 place town -579 1996 Nicopolis :: An Ottoman fortress on the cliff.
 place camp 79 2052 Crusader camp :: They had been waiting there for two weeks.
 place hill 554 -1719 The hill :: Bayezid hid his best cavalry behind it.
+lossword lost
 phase 90 09:00 25 September 1396: who goes first? :: Knights from France, Hungary and Germany besiege Nicopolis. Sultan Bayezid arrives much sooner than they expect. King Sigismund wants light troops to go first. The French demand the place of honour. :: attested=The siege, Bayezid's fast march and the quarrel. ; disputed=Army sizes, from 16,000 to 400,000 in old books.
 phase 60 The French charge :: The French knights ride off alone. They scatter the light troops in front of the Ottoman line. :: attested=The charge and the collapse of the first line.
 phase 90 A fence of stakes :: Behind them stand rows of sharpened stakes, and behind the stakes archers. Many knights get off their horses to pull the stakes out. They still beat the foot soldiers. :: attested=The stakes and the knights who dismounted.

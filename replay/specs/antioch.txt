@@ -11,12 +11,18 @@ city Aleppo 36.202 37.134 Home of Ridwan, who tried to help
 city Mosul 36.340 43.130 Home of Kerbogha
 city Saint Symeon 36.115 35.930 The port, where a few ships brought food
 wall 14 986,-200 363,80 -295,0 -1100,-215 -1272,-510 -712,-966 137,-1133 647,-962 936,-673 986,-200 City walls :: Said to have 400 towers.
+open ladders -1190,-370,40 3.25 4 for=c_b
+open gate 975,-290,40 3.55 4
+open gate -640,-90,40 3.55 4
+open gate 363,75,40 3.55 4
+open gate -640,-90,40 6 7
 place hill 432 -1008 Citadel :: High above the city on Mount Silpius.
 place town 22 -232 Antioch :: One of the great cities of the East.
 place bridge;length=110;turn=-16 -700 -45 Fortified bridge :: The road to the sea crossed the Orontes here.
 place fort;size=110;from=2 1330 -650 Malregard :: A small fort of the crusaders, built in the winter.
 place fort;size=110;from=2.6 -790 170 Fort before the bridge gate :: Built in March 1098. The place is approximate.
 place fort;size=110;from=2.8 -1480 -560 Tancred's fort :: Built in March 1098 before the gate of Saint George. The place is approximate.
+lossword lost
 phase 150 07:00 October 1097: walls too long :: About 40,000 people of the First Crusade reach Antioch. They camp before the northern gates, but the wall is too long to close every gate. Governor Yaghi-Siyan has about 5,000 men. :: attested=The camps before the gates. ; approximate=The numbers.
 phase 150 Winter: hunger :: The food runs out, and many people starve or leave. Two armies come to save the city, on 31 December and 9 February. Horsemen led by Bohemond help to beat them both. Three small forts are built to close the gates. :: attested=The famine and the two defeated relief armies.
 phase 90 Night of 2 June 1098: a ladder :: Bohemond has a friend inside: Firouz, who guards a tower. Crusaders climb in at night and open the gates. They kill Muslims and Christians alike. Only the citadel holds out. :: attested=Firouz, the climb at the Tower of the Two Sisters and the killing.
@@ -24,11 +30,11 @@ phase 90 5 June: locked in :: Now Kerbogha of Mosul arrives with a much larger a
 phase 60 The Holy Lance :: A poor man, Peter Bartholomew, says that a saint showed him where the lance lies that wounded Jesus. They dig and find a piece of iron. Many doubt it, but the army takes heart. :: attested=The find and the doubts about it.
 phase 120 28 June: out of the gate :: The crusaders march out, most of them on foot. Kerbogha lets them all come out. Then his emirs begin to leave him, and his army breaks. The citadel gives up. Bohemond keeps the city. :: attested=The sortie, the desertion of the emirs and the surrender of the citadel.
 unit c_b a foot 5000 norman-foot:0.9,crusader-crossbow:0.1 1291,-191,225,420,130 Bohemond's Normans :: From southern Italy. They camped at Saint Paul's Gate.
-. | *0.8223 | !330,-830,135 @0-0.8 *0.8026 | !288,-813,135 *0.7236 | *0.7039 | !185,863,0 *0.6644
+. | -1500,-190,90 @0.1-0.97 *0.8223 | !330,-830,135 @0-0.9 *0.8026 | !288,-813,135 *0.7236 | *0.7039 | !185,863,0 *0.6644
 unit c_n a foot 9000 norman-foot:0.9,crusader-crossbow:0.1 847,254,180,560,150 Northern French, Normans and Flemings :: Under Hugh, Stephen of Blois and two Roberts.
-. | *0.7631 | 179,-75,0 @0.6-1 *0.7533 | !216,46,0,560,90 *0.7039 | *0.6842 | !440,1240,0,560,150 @0-0.45 *0.6447
+. | *0.7631 | 179,-75,0 @0.6-1 *0.7533 | !216,46,0,560,90 *0.7039 | *0.6842 | !440,1240,0,560,150 @0-0.8 *0.6447
 unit c_r a foot 8000 norman-foot:0.9,crusader-crossbow:0.1 230,399,180,560,150 Raymond and Bishop Adhemar :: From the south of France, before the Dog Gate.
-. | *0.7631 | -389,-135,0 @0.6-1 *0.7533 | !-384,-88,0,560,90 *0.7039 | *0.6842 | !-331,1240,0,560,150 @0-0.45 *0.6447
+. | *0.7631 | -389,-135,0 @0.6-1 *0.7533 | !-384,-88,0,560,90 *0.7039 | *0.6842 | !-331,1240,0,560,150 @0-0.7 *0.6447
 unit c_g a foot 6500 crusader-foot:0.54,levy:0.36,crusader-crossbow:0.1 -234,444,160,480,140 Godfrey's Lorrainers :: At the Duke's Gate, close to the river.
 . | *0.7631 | -852,-301,0 @0.6-1 *0.7533 | !*0.7039 | *0.6842 | -456,561,0,480,140 *0.6546
 unit c_k a horse 1500 norman-knight 1379,193,200,300,120 Knights :: By the end most of them had no horse left.
@@ -38,9 +44,9 @@ unit y_g b foot 5000 saracen:0.75,arab-bow:0.25 349,-244,0,900,140 Yaghi-Siyan's
 unit y_r b horse 9000 saracen-rider:0.5,turk-bow-rider:0.5 4551,62,180,800,180 Armies of Damascus and Aleppo :: They came one after the other and never together.
 - | !2935,26,275 @0-0.6 *0.7998 | - | - | - | -
 unit y_1 b horse 12000 saracen-rider:0.5,turk-bow-rider:0.5 3970,328,180,900,200 Kerbogha's cavalry :: From Mosul and Mesopotamia.
-- | - | . | !415,480,180 *0.98 | 415,1262,180 | !. @0-0.45 *0.7998 > ~2016,1339 @0.5-1
+- | - | . | !415,480,180 *0.98 | 415,1262,180 | . @0-0.58 > !. @0.6-0.72 *0.7998 > ~2016,1339 @0.74-1
 unit y_2 b foot 12000 saracen:0.75,arab-bow:0.25 2440,915,180,900,200 Kerbogha's foot :: They camped across the river.
-- | - | . | !-640,60,190,700,200 *0.98 | -333,1276,150,900,200 | !. @0-0.45 *0.7397 > ~855,1871 @0.5-1
+- | - | . | !-640,60,190,700,200 *0.98 | -333,1276,150,900,200 | . @0-0.58 > !. @0.6-0.72 *0.7397 > ~855,1871 @0.74-1
 unit y_3 b foot 11000 saracen:0.75,arab-bow:0.25 4549,484,180,800,200 Emirs who came with him :: Many feared that Kerbogha would become too strong.
 - | - | . | 1186,1016,180 | . | ~3228,1280 @0.1-1 *0.9299
 doubt approximate The attack on the walls :: The writers of the time speak of fighting at the citadel and at the fort before the bridge. The attack on the northern wall in this replay is a guess.

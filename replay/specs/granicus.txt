@@ -19,6 +19,7 @@ view 3 1900,-250,900,-40,20
 view 4 1300,0,1000,-30,20
 view 5 700,300,2300,-35,28
 view 6 400,1700,1300,-40,24
+lossword lost
 phase 40 15:30 A river in the way :: In May 334 BC Alexander, 21 years old, has just crossed into Asia. At the little river Granicus the Persian governors wait for him on the far bank. Their horsemen stand in front, and their Greek mercenaries wait far behind. :: attested=The river, the horsemen on the bank and the mercenaries behind them. ; approximate=The hour of the day.
 phase 20 The advice of Memnon :: Memnon, a Greek in Persian service, had warned them to burn the land and avoid a battle. The governors did not want to ruin their people's fields. Now they see Alexander opposite their left wing and move more riders there. :: attested=Memnon's advice, the refusal and the riders moved to the left wing.
 phase 15 The first riders go in :: After a moment of silence Alexander sends Amyntas into the river with one squadron, light horsemen and some foot soldiers. Javelins rain down on them from the high bank. They are pushed back with losses. :: attested=The silence, the first attack and its failure. ; disputed=Whether it was a trick to draw the Persians out of their line.

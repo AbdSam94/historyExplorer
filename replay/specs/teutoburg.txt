@@ -14,6 +14,8 @@ city Aliso 51.660 7.150 Roman fort; its exact place is debated
 place hill 100 -1150 Kalkriese Hill :: Wooded slopes south of the path.
 place water -100 650 The Great Bog :: Wet ground that closed the northern side.
 wall 5 -900,-190 -640,-260 -380,-170 -120,-250 140,-160 400,-230 660,-170 Turf wall :: A zig-zag bank along the foot of the hill, 400 m of it dug up.
+open over 273,-190,100
+open over -473,-210,100
 marsh 720,250 520,50 250,-10 -100,-30 -500,-30 -900,30 -1300,200 -1500,600 -1350,1150 -650,1400 200,1460 900,1400 1200,1000 950,600
 phase 150 06:00 A column 15 kilometres long :: Three legions, with wagons and families, march through the forest on narrow, muddy tracks. Arminius, a German officer in Roman service, has told Governor Varus of a small revolt. It is a trap. :: attested=Arminius's false report and a column of 15 to 20 km.
 phase 150 The forest attacks :: Rain pours down. Germans throw spears from the trees on all sides, and the stretched-out column cannot form a line. :: attested=The attack from all sides in heavy rain. ; approximate=Units are drawn closer together than they really were.
@@ -22,17 +24,17 @@ phase 180 The wall at the bog :: The path squeezes between the hill and the bog.
 phase 120 Every man for himself :: Vala rides off with the cavalry, but they are caught. Varus, wounded, falls on his sword. Whole units die where they stand or give up. :: attested=The flight and death of Vala, and the death of Varus.
 phase 120 Three legions gone :: Hardly anyone gets back to the Rhine. Augustus is said to cry: "Varus, give me back my legions!" Rome never makes the land beyond the Rhine a province again. :: attested=The loss of all three legions. ; disputed=The words of Augustus come from Suetonius, a century later.
 unit g_1 a foot 7000 german:0.5,german-javelin:0.5 2800,-900,0,900,60 Cherusci :: The tribe of Arminius himself.
-. | !2500,-150,0,1200,50 *0.9811 | 1700,-700 | !350,-230,0,900,40 *0.9434 | !300,40 *0.9245 | .
+. | !2500,-150,0,1200,50 *0.9811 | 1700,-700 | 350,-230,0,900,40 @0.05-0.5 > !220,-65,0,380,60 @0.52-0.75 *0.9434 | !300,40 *0.9245 | .
 unit g_2 a foot 6000 german:0.5,german-javelin:0.5 1700,-1100,0,900,60 Bructeri and Marsi :: Neighbours who joined the revolt.
-. | !1500,-150,0,1000,50 *0.9811 | 600,-700 | !-550,-250,0,900,40 *0.9434 | !-500,30 *0.9245 | .
+. | !1500,-150,0,1000,50 *0.9811 | 600,-700 | -550,-250,0,900,40 @0.05-0.5 > !-190,-65,0,380,60 @0.52-0.75 *0.9434 | !-500,30 *0.9245 | .
 unit g_3 a foot 5000 german:0.5,german-javelin:0.5 3400,1300,180,800,60 Germans in the woods to the north :: They knew the ways through the wet ground.
 . | !2900,560,180,900,50 *0.9811 | 2300,900,190 | !1200,170,255,360,60 *0.9528 | !900,150,265 *0.934 | .
 unit g_4 a foot 4000 german:0.5,german-javelin:0.5 -2300,-700,60,500,60 Germans ahead of the column :: They closed the way west.
-. | . | . | !-1350,-150,80,400,60 *0.9717 | !-1050,50,90 *0.9528 | .
+. | . | . | !-1020,-60,80,300,60 *0.9717 | !-1050,50,90 *0.9528 | .
 unit r_17 b foot 5000 legionary 1900,200,270,60,900 Seventeenth Legion :: Its number was never used again.
 1500,200 | !1400,200 *0.8624 | 800,250,270,200,300 | !-450,-60,180,600,60 *0.5415 | !~-700,60,270,300,150 *0.193 | *0.1013
 unit r_18 b foot 5000 legionary 2900,220,270,60,900 Eighteenth Legion :: One of its centurions, Marcus Caelius, has a gravestone in Xanten.
-2500,220 | !2350,220 *0.8624 | 1300,300,270,200,300 | !100,-30,180,500,60 *0.5415 | !~-100,120,270,300,150 *0.193 | *0.1013
+2500,220 | !2350,220 *0.8624 | 1300,300,270,200,300 | 100,-30,180,500,60 @0.05-0.6 *0.84 > !. @0.65-0.8 *0.5415 | !~-100,120,270,300,150 *0.193 | *0.1013
 unit r_19 b foot 5000 legionary 4000,240,270,60,900 Nineteenth Legion :: An iron bolt with its number was found in the area of the campaign.
 3600,240 | !3300,240 *0.8624 | 1750,330,270,200,300 | !640,-20,180,440,60 *0.5415 | !~400,150,270,300,150 *0.193 | *0.1013
 unit r_a b foot 3600 roman-imperial:0.94,slinger:0.06 1000,190,270,60,600 Auxiliaries :: Soldiers from allied peoples, at the head of the march.

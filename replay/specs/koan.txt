@@ -16,6 +16,7 @@ craft j_1 japan-boat
 craft j_2 japan-boat
 tied m_s 09:30 11:45
 shoots j_b,m_e,m_s arrow
+lossword lost
 phase 150 05:00 June 1281: stopped at Hakata :: Kublai Khan sends two fleets against Japan. The first, from Korea, reaches Hakata Bay in June. Samurai fight it on the beaches for days, and a stone wall about 20 km long keeps it off the beach. It pulls back to the islands in the west. :: attested=The fighting around Hakata from 23 June and the withdrawal. ; approximate=The totals: 40,000 and 100,000 men, from other sources.
 phase 120 Boats in the night :: Again and again samurai row out in small boats, climb onto the big ships, fight and set fires. :: attested=A Japanese night attack on 26 June and the attack on Iki island in July. ; guess=The raids shown here in Imari Bay.
 phase 120 August: two fleets, one bay :: At last the huge fleet from southern China arrives. Together they have thousands of ships, tied together with ropes and planks, around the island of Takashima. :: attested=The fleets in this bay. ; disputed=The number of ships, about 4,000 in Japanese accounts.

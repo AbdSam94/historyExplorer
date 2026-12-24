@@ -25,6 +25,7 @@ ruin Hue :: 4=0 5=.7
 ruin Ben Tre :: 2=0 3=.4
 side a #1668a8
 side b #b8322c
+quiet 1:n_co 6:n_co
 phase 120 04:00 January 1968: eyes on Khe Sanh :: Half a million Americans are fighting in Vietnam, and their general says that the end comes into view. On 21 January a siege begins at Khe Sanh, far in the north. That is where everybody looks. :: attested=The optimism of General Westmoreland and the siege. ; disputed=Whether Khe Sanh was only a trick.
 phase 120 New Year :: Tet is the greatest festival of the year, and both sides have promised a truce. Many South Vietnamese soldiers have gone home. In the night of 31 January some 80,000 fighters attack almost every large town at once. :: attested=The truce, the date and the attack on more than 100 towns.
 phase 120 Saigon :: Nineteen men blow a hole in the wall of the American embassy and fight in its garden for six hours. Millions see it on television. The general rising that the attackers hoped for does not come. :: attested=The attack on the embassy and the missing rising.

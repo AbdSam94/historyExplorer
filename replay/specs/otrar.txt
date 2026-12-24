@@ -10,8 +10,14 @@ city Samarkand 39.655 66.960 The shah's great city, his army waited there
 city Bukhara 39.775 64.415 The next goal of Genghis Khan
 city Karakorum 47.197 102.824 Later capital of the Mongols, 2,700 km away
 wall 9 -326,778 408,723 775,222 653,-500 0,-778 -612,-556 -775,56 -326,778 Outer wall :: Mud brick, with a ditch in front.
+open gate -150,-723,40 4.1
+open gate 240,745,40 4.45
+open gate 760,140,40 4.45
+open gate -520,660,40 4.45
 wall 14 -245,300 212,300 343,-56 147,-278 -261,-245 -245,300 Citadel :: On the mound in the middle.
 breach -252,60,110 4.6 5
+open gate 100,300,30 4 5
+open gate 325,-13,30 4 5
 place town 0 22 Citadel :: The seat of the governor.
 place town -82 500 Outer town :: Markets, workshops and baths on the road to China.
 place opencamp -1143 1835 Camp of the brothers :: Chagatai and Ogedei. The place is a guess.

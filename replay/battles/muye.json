@@ -110,7 +110,11 @@
     "Heavy"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 50,000 and 117,300."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 50,000 and 117,300.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -279,7 +283,12 @@
     ],
     [
      "09:19",
-     "09:29",
+     "09:38",
+     "front"
+    ],
+    [
+     "09:52",
+     "10:30",
      "front"
     ]
    ],
@@ -479,6 +488,11 @@
     [
      "09:19",
      "09:29",
+     "front"
+    ],
+    [
+     "10:08",
+     "10:30",
      "front"
     ]
    ],
@@ -1865,6 +1879,11 @@
      "09:19",
      "09:29",
      "front"
+    ],
+    [
+     "10:18",
+     "10:30",
+     "front"
     ]
    ],
    "track": [
@@ -2062,7 +2081,7 @@
     ],
     [
      "09:19",
-     "09:29",
+     "09:33",
      "front"
     ]
    ],

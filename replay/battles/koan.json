@@ -129,10 +129,13 @@
     "Very heavy; perhaps 100,000 or more, many drowned"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 140,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 140,000.",
+  "estimated": [
+   "a"
+  ]
  },
  "clock": "days",
- "lossWord": "killed",
+ "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
  "land": {
   "soil": "#8f8a5c",

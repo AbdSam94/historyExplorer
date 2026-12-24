@@ -13,6 +13,7 @@ city Ulundi -28.335 31.417 King Dingane's capital was not far from here
 place hill -1500 2150 Vechtkop :: 
 place water -130 -330 Hippo pool :: A deep part of the river below a bank eight metres high.
 wall 9 20,-290 55,-260 65,-215 45,-170 5,-150 -40,-155 -75,-185 -80,-230 -60,-270 -20,-292 20,-290 Ring of 64 wagons :: Tied together, with wooden gates in the gaps.
+open gate 25,-160,30 4
 trench 6 -120,-360 -130,-270 -125,-190 -120,-80 -160,60 Gully :: Steep, and too deep to jump over.
 side a #c98a1a
 side b #7a2f2f
@@ -24,6 +25,7 @@ view 5 500,500,1500,-30,26
 view 6 0,-200,500,-35,24
 extra v_r
 change Ring of 64 wagons :: {"style":"wagons"}
+crew stay v_g
 phase 150 03:30 Mist over the river :: In February 1838 King Dingane had the Boer leader Piet Retief and his men killed. Now Andries Pretorius leads 464 Boers into Zulu country. On the night to 16 December they sit in a ring of wagons between a river and a gully. The fog is thick. They hang lamps on whips. :: attested=The deaths of Retief's party, the place of the ring, the fog and the lamps.
 phase 60 Clear light :: In the dark thousands of Zulu soldiers have crossed the river. When the sun comes up the sky is clear, and they are sitting close to the wagons, row behind row. Others are still on the far bank. :: attested=The crossing at night, the clear dawn and the part that stayed behind. ; disputed=How many there were.
 phase 90 Four attacks in two hours :: The Zulu have to come over the one open side. Boers, their servants and two small cannon fire into the crowd as fast as they can load. Again and again the men with spears get up to the wagons and fall back. :: attested=The four waves and the two hours. ; estimated=The guns each man had ready.
@@ -39,7 +41,7 @@ unit v_s a foot 200 voortrekker-servant -30,-225,0,70,30 Servants :: Black and m
 unit v_g a gun 2 field-cannon@#7a6a50@slouch 0,-155,0,60,8 Two small cannon :: One was called Grietjie.
 . | . | !. | . | . | .
 unit v_r a horse 250 boer-rider 0,-225,0,60,40 Riders with Pretorius :: Before this they had fought at the wagons.
-- | - | - | !150,250,20,250,40 @0.1-0.6 | !900,1100,30,400,50 @0-0.9 | 100,-20,180,120,40
+- | - | - | !150,250,20,250,40 @0.1-0.6 | !900,1100,30,400,50 *0.988 @0-0.9 | 100,-20,180,120,40
 unit z_1 b foot 6000 zulu:0.5,zulu-javelin:0.5 900,-2300,-90,900,150 First regiments :: Young men with short stabbing spears.
 350,650,-120,900,150 | 150,320,190,500,120 | !60,-20,185,350,130 *0.75 | !~500,700,20 *0.68 | !~1100,1700,30 *0.55 | -
 unit z_2 b foot 6000 zulu:0.5,zulu-javelin:0.5 1600,-2300,-90,900,150 Second line :: 

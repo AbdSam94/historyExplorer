@@ -26,6 +26,8 @@ wood -1800,1200 600,1300 500,2300 -1900,2200
 side a #2f7d4f
 side b #1668a8
 play 4 25
+yield 6:s_h2
+crew stay s_g
 phase 90 02:30 Before dawn :: Charles XII has invaded Russia, and the worst winter in memory has halved his army. He is wounded and is carried on a litter. His men have little powder left. In the dark they form up in front of a row of small Russian forts. :: attested=The night march, the king's wound and the line of redoubts.
 phase 75 The redoubts :: The plan is to rush past the forts without stopping. Most columns do. General Roos stays behind and attacks one fort again and again. :: attested=Roos took the first two forts and stuck at the third.
 phase 120 Roos is lost :: The Swedes gather in the open beyond the forts and wait for Roos. A third of their infantry is missing. Russian troops surround him in the woods, and he surrenders. :: attested=The two hours of waiting and Roos's surrender at half past nine.
@@ -60,3 +62,4 @@ unit s_g b gun 4 field-cannon@#3f5f9a@tricorne -2350,520,90,120,20 Swedish guns 
 -2100,520 | -500,820,90 | 300,850,180 | 330,400,180 | !. *0.5 | .
 unit s_k b horse 500 swede-horse-1700 -2600,650,90,200,60 Charles XII and his guard :: The king had been shot in the foot. The men who carried his litter were hit one after another.
 -2300,650 | -500,1100 | 200,1000,180 | 200,600 | !200,250 *0.6 | ~-800,2600,-70 *0.4
+doubt approximate The Russian strength :: About 42,000 men took part in the last battle. The count here also holds the men in the redoubts and a brigade that hunted the cut off Swedes.

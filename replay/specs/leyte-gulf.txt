@@ -5,7 +5,6 @@ exag 2
 sea
 cover sea
 clock days
-dead 6 26
 count a ships and aircraft
 count b ships and aircraft
 lossword lost
@@ -30,7 +29,7 @@ phase 130 Halsey goes north :: Admiral Halsey takes the bait and races north wit
 phase 130 Samar :: At dawn Kurita's battleships find six small escort carriers with a few destroyers. The destroyers attack the giants. Three of them sink. After two and a half hours Kurita breaks off, though the way to Leyte is open. :: attested=The fight off Samar and Kurita's retreat. ; disputed=Why he turned back.
 phase 120 The divine wind :: In the north all four of Ozawa's carriers sink. On the same day pilots crash their aircraft into American ships on purpose: the kamikaze. The Japanese navy never fights a great battle again. :: attested=The four carriers and the first organised suicide attacks.
 unit u_3c a ship 17 carrier 3300,200,-100,500,500 Halsey's carriers :: 
-2300,100 | !2100,-300,-110 | 2200,-200 | 2400,2300,0 @0-1 | !2100,2700,-5 | 2200,2600
+2300,100 | !2100,-300,-110 *0.941 | 2200,-200 | 2400,2300,0 @0-1 | !2100,2700,-5 | 2200,2600
 unit u_3b a ship 90 steam 3000,600,-100,900,600 Third Fleet escorts and fast battleships :: 
 2000,500 | !1800,0 | 1900,100 | 2100,2700,0 @0-1 | !1900,3100 *0.99 | 1800,2400,180
 unit u_7 a ship 6 battleship 2300,-2700,180,300,80 Oldendorf's battleships :: Five of the six had been hit at Pearl Harbor.
@@ -48,7 +47,7 @@ unit u_l a ship 100 steam 1600,-2700,-90,400,500 Landing fleet off Leyte ::
 unit j_k b ship;wet 5 battleship -3900,-3300,30,150,500 Kurita's battleships :: Five, with the Yamato and the Musashi.
 !-2700,-2100,40 | !-1000,-1300,60 *0.8 | -1500,-1000,-60 | 500,-1500,95 @0-1 | !1850,-1850,160 @0-0.8 | ~200,-1350,-70
 unit j_kc b ship;wet 27 steam -4000,-3400,30,400,700 Kurita's cruisers and destroyers :: Twelve cruisers and fifteen destroyers.
-!-2800,-2200,40 *0.93 | !-1100,-1400,60 *0.9 | -1600,-1100,-60 *0.88 | 400,-1600,95 @0-1 | !1750,-1950,160 *0.74 @0-0.8 | ~100,-1450,-70 *0.66
+!-2800,-2200,40 *0.93 | !-1100,-1400,60 *0.9 | -1600,-1100,-60 *0.88 | 400,-1600,95 @0-1 | !1750,-1950,160 @0-0.8 *0.67 | ~100,-1450,-70 *0.585
 unit j_n b ship 2 battleship -3900,-4300,60,80,200 Nishimura's battleships :: The Yamashiro and the Fusō.
 -2300,-4500,80 | -500,-4400,80 | !1200,-3600,15 *0.02 | . | - | -
 unit j_nd b ship 5 steam -3850,-4200,60,120,200 Nishimura's cruiser and destroyers :: One cruiser and four destroyers.

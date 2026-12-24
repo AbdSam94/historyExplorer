@@ -139,7 +139,11 @@
     "Unknown; heavy in the retreat"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,062 and 24,003. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,062 and 24,003. Men who drop out include the wounded and captured, not only the dead.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -322,17 +326,12 @@
    ],
    "fight": [
     [
-     "09:38",
+     "09:33",
      "09:44",
      "front"
     ],
     [
-     "10:07",
-     "10:14",
-     "front"
-    ],
-    [
-     "10:17",
+     "10:05",
      "11:14",
      "front"
     ]
@@ -544,12 +543,12 @@
     ],
     [
      "09:02",
-     "09:44",
+     "10:14",
      "front"
     ],
     [
-     "09:46",
-     "10:14",
+     "10:20",
+     "10:47",
      "front"
     ],
     [
@@ -758,6 +757,11 @@
     ]
    ],
    "fight": [
+    [
+     "10:27",
+     "10:42",
+     "front"
+    ],
     [
      "11:00",
      "11:14",
@@ -982,6 +986,11 @@
      "front"
     ],
     [
+     "10:23",
+     "10:46",
+     "front"
+    ],
+    [
      "11:00",
      "11:14",
      "front"
@@ -1200,8 +1209,8 @@
    ],
    "fight": [
     [
-     "11:00",
-     "11:14",
+     "10:32",
+     "11:16",
      "front"
     ]
    ],
@@ -1418,8 +1427,8 @@
    ],
    "fight": [
     [
-     "11:00",
-     "11:14",
+     "10:32",
+     "11:16",
      "front"
     ]
    ],
@@ -1636,8 +1645,13 @@
    ],
    "fight": [
     [
-     "11:00",
-     "11:14",
+     "10:21",
+     "10:39",
+     "front"
+    ],
+    [
+     "10:44",
+     "11:16",
      "front"
     ]
    ],
@@ -2068,17 +2082,17 @@
     ],
     [
      "09:02",
-     "09:44",
-     "front"
-    ],
-    [
-     "09:46",
      "10:14",
      "front"
     ],
     [
+     "10:20",
+     "10:40",
+     "front"
+    ],
+    [
      "11:00",
-     "11:14",
+     "11:15",
      "front"
     ]
    ],
@@ -2277,7 +2291,7 @@
     ],
     [
      "09:46",
-     "10:14",
+     "10:40",
      "front"
     ],
     [
@@ -2716,8 +2730,13 @@
      "front"
     ],
     [
+     "10:32",
+     "10:38",
+     "front"
+    ],
+    [
      "11:00",
-     "11:14",
+     "11:15",
      "front"
     ]
    ],
@@ -2939,8 +2958,13 @@
      "front"
     ],
     [
+     "10:32",
+     "10:38",
+     "front"
+    ],
+    [
      "11:00",
-     "11:14",
+     "11:15",
      "front"
     ]
    ],

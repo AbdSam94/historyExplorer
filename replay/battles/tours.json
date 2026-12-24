@@ -126,7 +126,11 @@
     "Unknown; the commander was killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,000 and 24,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 20,000 and 24,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -330,6 +334,11 @@
     [
      "13:02",
      "13:59",
+     "front"
+    ],
+    [
+     "14:12",
+     "14:15",
      "front"
     ],
     [
@@ -679,6 +688,11 @@
      "front"
     ],
     [
+     "14:12",
+     "14:19",
+     "front"
+    ],
+    [
      "14:45",
      "14:59",
      "front"
@@ -839,6 +853,11 @@
     [
      "13:57",
      "13:59",
+     "front"
+    ],
+    [
+     "14:06",
+     "14:10",
      "front"
     ]
    ],
@@ -1047,6 +1066,11 @@
     [
      "13:45",
      "13:59",
+     "front"
+    ],
+    [
+     "14:12",
+     "14:19",
      "front"
     ]
    ],
@@ -1310,6 +1334,16 @@
     [
      "11:34",
      "12:59",
+     "front"
+    ],
+    [
+     "13:17",
+     "13:27",
+     "front"
+    ],
+    [
+     "14:06",
+     "14:10",
      "front"
     ],
     [
@@ -1590,6 +1624,11 @@
     [
      "13:45",
      "13:59",
+     "front"
+    ],
+    [
+     "14:12",
+     "14:15",
      "front"
     ]
    ],

@@ -123,7 +123,10 @@
     "Most of the army; Chen Youliang was killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 220 and 290."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 220 and 290.",
+  "estimated": [
+   "b"
+  ]
  },
  "clock": "days",
  "lossWord": "lost",

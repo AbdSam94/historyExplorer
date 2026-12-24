@@ -34,6 +34,7 @@ ruin Sacred square :: 3=0 6=.6
 side a #a8322c
 side b #2f8f6a
 shoots m_c arrow
+yield 6:m_r 6:m_s 6:m_w 6:m_n
 phase 60 06:00 Cutting the water :: A year after his flight Cortés is back, with some 900 Spaniards and tens of thousands of allies who want to be free of the Mexica. Smallpox has already killed much of the city. The first act is to break the pipe that brings fresh water. :: attested=The three Spanish camps and the cut water supply. ; disputed=The number of allies, from 50,000 to 200,000.
 phase 60 Ships on the lake :: Thirteen small warships have been built in the mountains and carried to the lake in pieces. A wind comes up, and they run down hundreds of canoes. :: attested=The 13 ships and their victory over the canoes.
 phase 75 Along the causeways :: Every day the attackers fight along the causeways and fill the gaps with rubble. Every night the Mexica open them again. :: attested=The daily fight for the gaps.

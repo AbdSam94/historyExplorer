@@ -31,7 +31,9 @@ unit m_l b horse 2000 allyRider 850,1500,180,360,80 Maxentius's cavalry, left ::
 . | 720,120,180 | !~640,230,10 *0.8077 | ~250,560,20 *0.6795 | ~150,720,30 *0.5513 | *0.4872
 unit m_r b horse 3000 numidian -500,1600,180,360,80 Maxentius's cavalry, right :: Light horsemen, many of them from North Africa.
 . | -800,150,180 | !~-700,290,340 *0.8077 | ~-300,560,340 *0.6795 | ~20,700,0 *0.5513 | *0.4872
-unit m_1 b foot 9000 late-roman:0.93,archer:0.07 -250,1500,180,560,70 Infantry of Maxentius, right :: Many of them new recruits from Italy.
+unit m_b b foot 1500 late-roman:0.93,archer:0.07 -250,1580,180,300,50 Maxentius and the men on the bridge :: He tried to get back to Rome with the crowd and fell into the river in his armour.
+. | -330,220,180,300,50 | . | -250,390 | ~28,660,322,40,220 @0-0.16 > ~-50,758,322,22,260 @0.2-0.39 *0.95 > ~15,672,322,90,100 @0.46-0.65 *0.3 | *0.28
+unit m_1 b foot 7500 late-roman:0.93,archer:0.07 -250,1500,180,560,70 Infantry of Maxentius, right :: Many of them new recruits from Italy.
 . | -330,130,180,620,70 | . | !-260,300 *0.9231 | !~0,560,0,300,150 *0.7564 | ~60,1100,0 *0.7115
 unit m_2 b foot 9000 late-roman:0.93,archer:0.07 350,1500,180,560,70 Infantry of Maxentius, left :: They had beaten off two earlier attacks on Rome.
 . | 330,130,180,620,70 | . | !270,290 *0.9231 | !~150,560,0,300,150 *0.7564 | ~150,1150,0 *0.7115

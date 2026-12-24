@@ -128,7 +128,10 @@
     "Over 1,000 Athenians killed and 2,000 captured; Thebans similar"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 31,800 and 36,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 31,800 and 36,000.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -1192,8 +1195,13 @@
    ],
    "fight": [
     [
-     "10:15",
+     "09:58",
      "10:29",
+     "front"
+    ],
+    [
+     "10:34",
+     "11:05",
      "front"
     ],
     [
@@ -1844,7 +1852,7 @@
    ],
    "fight": [
     [
-     "10:15",
+     "10:03",
      "10:29",
      "front"
     ]

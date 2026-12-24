@@ -40,9 +40,10 @@ unit s_h b horse 90 spanish-1520-rider 0,-1520,0,60,120 Horsemen :: Horses were 
 0,-720 | !0,-60 *0.9 | !0,680 *0.6 | 0,1550 *0.35 | 0,2200,0,150,60 *0.27
 unit s_c b foot 400 spanish-1520 0,-1660,0,90,160 Centre with Cortés :: With the treasure, the guns and the captives.
 0,-860 | !0,-200 *0.9 | !0,450 *0.6 | !0,1350 *0.45 | 0,2100,0,200,100
-unit s_t b foot 5000 tlaxcalan 0,-1850,0,110,500 Tlaxcalan allies :: 
+unit s_t b foot 8000 tlaxcalan 0,-1850,0,110,500 Tlaxcalan allies :: 
 0,-1050 | !0,-420 *0.95 | !0,200 *0.75 | !0,1000 *0.5 | ~0,1900,0,200,300 *0.42
 unit s_r b foot 300 spanish-1520 0,-2380,0,90,150 Rearguard :: Under Pedro de Alvarado.
 0,-1580 | !0,-950 *0.9 | !0,-350 *0.45 | !~0,450 *0.15 | ~0,1500 *0.1
 doubt disputed Losses :: Early writers give between 150 and 1,170 Spanish dead and between 1,000 and 4,000 allies.
 doubt approximate The causeway :: It is drawn far wider than it was, and the gaps in it are too small to show. The Mexica bar adds canoes and warriors.
+doubt disputed How many were there :: Books give 1,100 to 2,000 Spaniards and up to 12,000 allies.

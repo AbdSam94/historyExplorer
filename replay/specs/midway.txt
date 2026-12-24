@@ -59,3 +59,5 @@ unit j_h1 b plane 24 val -1500,1800,80,300,200 Hiryū's dive bombers :: 18 dive 
 unit j_h2 b plane 16 kate -1500,1800,80,250,150 Hiryū's torpedo aircraft :: 10 torpedo aircraft and 6 fighters.
 - | - | - | - | !2850,2750 @0.45-0.8 *0.56 | - | -
 doubt approximate What is left out :: Fighters over the carriers, submarines, the invasion force and Yamamoto's battleships far behind are not shown. The aircraft shown are the main strikes, not every aircraft on board.
+doubt approximate The cruiser Mikuma :: Japan also lost this heavy cruiser two days later, far to the west of the field.
+doubt approximate Aircraft :: Japan lost 248 aircraft and the United States about 150. Aircraft that went down with the carriers are not counted here.

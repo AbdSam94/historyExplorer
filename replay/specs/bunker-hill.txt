@@ -14,8 +14,12 @@ island -1596,-1681 -1031,-2660 -2767,-4375 -5276,-5586 -5600,-5500 -5600,-2200 -
 place town -942 -591 Charlestown :: Set on fire during the battle.
 place hill 390 1602 Bunker Hill :: The higher hill that gave the battle its name.
 wall 9 -150,-130 170,-130 170,190 -150,190 -150,-130 Redoubt :: An earth fort about 40 m wide on Breed's Hill, dug in one night. Drawn larger than life.
+open gate 10,190,50
+open over 10,190,160 6
+open over 0,-130,200 5.6
 wall 5 170,-60 480,30 Breastwork :: A bank of earth beside the fort.
 wall 4 560,330 900,330 1330,360 Rail fence :: A fence stuffed with hay, down to the beach.
+open over 1036,339,160 6
 place water 1700 -1500 Mystic River :: 
 view 1 200,-600,3000,-35,32
 ruin Charlestown :: 4=0 5=.9

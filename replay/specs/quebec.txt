@@ -11,10 +11,13 @@ city Montréal 45.509 -73.554 The next French stronghold, taken a year later
 city Louisbourg 45.892 -59.986 Fortress taken by the British in 1758
 place town 300 2300 Québec :: The capital of New France, behind its walls.
 wall 24 1300,1750 700,1500 0,1500 -700,1700 City walls :: Their line is approximate.
+open gate 20,1500,40
+open gate 725,1510,40
 place pass 650 -2000 L'Anse-au-Foulon :: The cove where the British climbed up. Position approximate.
 wood -1500,-600 -800,-500 -850,800 -1500,900
 side a #b8322c
 side b #1668a8
+crew stay b_g
 phase 180 04:00 Up the cliff at night :: For three months General Wolfe has failed to take Québec. In the night his boats drift down the river. A French-speaking officer answers the guards. Twenty-four volunteers climb the cliff and take the post at the top. :: attested=The answered challenge and the 24 volunteers.
 phase 180 A red line at sunrise :: By morning about 4,400 British soldiers stand on the plateau, only two ranks deep. Militia and Indigenous warriors shoot at them from the bushes. :: attested=The two ranks and the marksmen in the bushes.
 phase 15 Montcalm cannot wait :: General Montcalm could wait for 1,500 good troops who are close behind the British. He attacks at ten without them. On the rough ground his lines lose their shape. :: attested=The attack at about ten and Bougainville's force upriver. ; disputed=Whether he should have waited.

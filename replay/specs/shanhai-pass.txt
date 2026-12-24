@@ -9,6 +9,7 @@ where Shanhai Pass, on the coast of north-east China :: The Great Wall comes dow
 city Beijing 39.904 116.407 Taken by the rebels a month earlier
 city Shenyang 41.796 123.429 The Manchu capital, then called Mukden
 wall 26 2900,-3300 2300,-2700 1500,-2450 700,-2350 0,-2300 -900,-2350 -1700,-2450 Great Wall :: From the mountains to the sea. This line is simplified.
+open gate 750,-2355,60
 place town 300 -2050 Shanhaiguan :: The walled town at the pass.
 river 60 4000,700 1800,300 0,150 -1500,250 -3500,500 Sha River :: A shallow, stony river. Its course is approximate.
 side a #c79a18

@@ -36,7 +36,7 @@ unit n_e b elephant 10 war-elephant 200,745,180,1100,40 Elephants :: They pushed
 unit n_fr b gun 4 field-cannon@#d8d4c6@tricorne -250,560,180,120,20 French guns at the tank :: Served by about 50 Frenchmen under St. Frais.
 . | !. | !. | !. | !-300,1050 | *0.5
 unit n_m b foot 7000 afghan-foot:0.4,afghan-musket:0.3,nawab-bow:0.3 -150,900,180,700,140 Mir Madan's men :: The Nawab's loyal troops.
-. | . | !-200,250 *0.96 | ~-250,1100 *0.95 | !. *0.93 | ~-200,2800,0
+. | *0.9945 | !-200,250 *0.96 | ~-250,1100 *0.95 | !. *0.93 | ~-200,2800,0
 unit n_mc b horse 5000 afghan-rider 450,950,180,500,130 Mohan Lal's horsemen :: 
 . | . | !200,300 *0.97 | 350,1200 | . | ~200,3000,0
 unit n_r b foot 12000 afghan-foot:0.6,nawab-bow:0.4 1100,850,200,800,200 Rai Durlabh's division :: 

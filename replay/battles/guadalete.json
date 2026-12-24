@@ -121,7 +121,10 @@
     "Heavy; the king was killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 9,000 and 15,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 9,000 and 15,000.",
+  "estimated": [
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -319,6 +322,11 @@
     [
      "14:15",
      "14:29",
+     "front"
+    ],
+    [
+     "14:37",
+     "15:28",
      "front"
     ],
     [
@@ -590,6 +598,11 @@
      "front"
     ],
     [
+     "15:12",
+     "15:22",
+     "front"
+    ],
+    [
      "15:38",
      "15:59",
      "front"
@@ -849,8 +862,18 @@
      "front"
     ],
     [
+     "15:15",
+     "15:34",
+     "front"
+    ],
+    [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:31",
      "front"
     ]
    ],
@@ -1101,8 +1124,18 @@
      "front"
     ],
     [
+     "14:42",
+     "15:17",
+     "front"
+    ],
+    [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:31",
+     "16:50",
      "front"
     ]
    ],
@@ -1338,6 +1371,11 @@
     [
      "13:32",
      "14:29",
+     "front"
+    ],
+    [
+     "14:37",
+     "15:08",
      "front"
     ],
     [
@@ -1614,6 +1652,11 @@
     [
      "14:15",
      "14:29",
+     "front"
+    ],
+    [
+     "14:42",
+     "15:05",
      "front"
     ],
     [
@@ -2132,6 +2175,11 @@
     [
      "15:38",
      "15:59",
+     "front"
+    ],
+    [
+     "16:15",
+     "16:50",
      "front"
     ]
    ],

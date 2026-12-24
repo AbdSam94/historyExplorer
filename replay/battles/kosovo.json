@@ -121,7 +121,11 @@
     "Very heavy; Sultan Murad I killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,000 and 28,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 17,000 and 28,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -882,13 +886,13 @@
      "front"
     ],
     [
-     "09:38",
-     "09:59",
+     "08:40",
+     "10:59",
      "front"
     ],
     [
-     "10:45",
-     "10:59",
+     "11:07",
+     "11:31",
      "front"
     ]
    ],
@@ -1167,6 +1171,11 @@
      "front"
     ],
     [
+     "11:10",
+     "11:38",
+     "front"
+    ],
+    [
      "12:08",
      "12:29",
      "front"
@@ -1435,6 +1444,11 @@
     [
      "08:15",
      "08:29",
+     "front"
+    ],
+    [
+     "09:00",
+     "09:11",
      "front"
     ],
     [
@@ -1938,6 +1952,16 @@
      "07:32",
      "08:29",
      "front"
+    ],
+    [
+     "10:15",
+     "10:46",
+     "front"
+    ],
+    [
+     "11:07",
+     "11:37",
+     "front"
     ]
    ],
    "track": [
@@ -2289,8 +2313,13 @@
      "front"
     ],
     [
+     "08:40",
+     "09:08",
+     "front"
+    ],
+    [
      "09:38",
-     "09:59",
+     "10:18",
      "front"
     ],
     [
@@ -2558,6 +2587,11 @@
      "front"
     ],
     [
+     "11:10",
+     "12:02",
+     "front"
+    ],
+    [
      "12:08",
      "12:29",
      "front"
@@ -2789,12 +2823,22 @@
    "fight": [
     [
      "09:38",
-     "09:59",
+     "10:07",
      "front"
     ],
     [
      "10:45",
      "10:59",
+     "front"
+    ],
+    [
+     "11:13",
+     "11:16",
+     "front"
+    ],
+    [
+     "11:28",
+     "11:35",
      "front"
     ]
    ],

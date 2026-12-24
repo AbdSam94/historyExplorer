@@ -25,6 +25,7 @@ trench;from=3.5;until=6 2 525,-462 413,-657 301,-852 Breastworks on Culp's Hill 
 side a #1668a8
 side b #7d6a55
 road -1806,1381 -622,611 972,-171
+dead 23050 23900
 phase 120 07:30 1 July, morning: the first shots :: Confederate infantry marches on Gettysburg and meets Union cavalry on the ridges west of town. The Union First Corps hurries up to help, and its commander, General Reynolds, is killed almost at once. :: attested=The start at about 7:30, the arrival of the First Corps and the death of Reynolds.
 phase 100 1 July, afternoon: through the town :: Two more Confederate divisions arrive from the north and hit the Union flank. Both Union corps are driven back through the streets to Cemetery Hill. Ewell decides not to attack the hill. :: attested=The retreat through the town. ; disputed=Whether Ewell should have attacked. Lee's order said to take the hill if practicable.
 phase 100 2 July: the Union left in danger :: The Union army now holds the ridge. General Sickles pushes his corps out to the Peach Orchard against orders, and Longstreet's men smash into it. The fighting spreads through the Wheatfield and Devil's Den. :: attested=Sickles's move and Longstreet's attack after about 4 in the afternoon. ; disputed=Whether Longstreet was to blame for the late start.
@@ -86,3 +87,4 @@ led c_and Richard H. Anderson, under A. P. Hill
 led c_pick George Pickett
 led c_g Robert E. Lee
 led c_stu J. E. B. Stuart
+doubt approximate The size of the armies :: The Union had 94,000 to 104,000 men and the South 65,000 to 75,000. The replay leaves some Union brigades out.

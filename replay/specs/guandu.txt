@@ -14,6 +14,7 @@ place camp -400 1650 Yuan Shao's camp :: Position approximate.
 place camp 3550 2200 Wuchao :: Where Yuan Shao kept his grain. In truth it was about 16 km away.
 trench;from=2 4 -850,-650 -300,-640 300,-640 900,-650 Ditch inside the camp :: Cao Cao dug it to stop the tunnels.
 put {"kind":"platforms","name":"Archers' platforms","line":[[-240,-70],[240,-70]],"count":4,"from":"08:30","until":"14:20","r":0,"f":-70,"note":"Yuan Shao had high platforms built, from which archers shot into Cao Cao's camp."}
+yield 6:y_3
 phase 150 06:00 Yuan Shao comes south :: Yuan Shao, the strongest warlord of the north, crosses the Yellow River with 110,000 men. Cao Cao has far fewer. He has already killed two enemy generals in earlier fights and falls back to Guandu. :: attested=The deaths of Yan Liang and Wen Chou before the main battle. ; disputed=The size of both armies. Chinese histories tend to make Cao Cao's smaller.
 phase 180 Months behind earthworks :: Both sides dig in. Yuan Shao raises mounds and digs towards the camp. Cao Cao answers in kind. His food is running out. :: attested=The long stalemate behind earthworks.
 phase 90 A deserter with a secret :: Xu You, an adviser of Yuan Shao, changes sides. He tells Cao Cao that the enemy's grain is at Wuchao, badly guarded. Cao Cao leaves the same night with picked men. :: attested=Xu You's change of side and the night march. ; approximate=The number of raiders, given as 5,000 in the histories.

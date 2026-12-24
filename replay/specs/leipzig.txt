@@ -50,8 +50,10 @@ unit c_bn a foot 50000 russian,austrian 4300,-1200,280,1500,200 Bennigsen's army
 - | - | - | 2800,-700 | !1350,200,275 *0.92 | !-200,700,280 *0.9
 unit c_gun a gun 60 field-cannon@#3f5a3c@shako 0,-3000,0,3000,40 Allied guns :: More than a thousand in all by the third day.
 !0,-2500 | !. | . | . | !100,-1450 | 0,-600
-unit f_v b foot;dry 40000 french-line -500,-1750,175,1800,200 Victor's, Poniatowski's and Lauriston's corps :: The Poles of Poniatowski held the river bank.
-!. *0.88 | !-500,-1850 *0.82 | . | . | !-450,-750 *0.66 | ~-1300,900,300,700,300 *0.45
+unit f_v b foot;dry 32000 french-line -300,-1750,175,1400,200 Victor's and Lauriston's corps :: They held the middle of the southern front.
+!. *0.88 | !-300,-1850 *0.82 | . | . | !-250,-750 *0.66 | ~-950,900,300,600,300 *0.45
+unit f_p b foot;dry 8000 french-line -1200,-1750,175,360,200 Poniatowski's Poles :: They held the river bank and covered the retreat. Their leader drowned in the Elster.
+!. *0.88 | !-1200,-1850 *0.82 | . | . | !-1150,-750 *0.66 | ~-1060,1080,242,60,320 @0-0.22 > ~-1256,975,242,24,420 @0.26-0.39 *0.64 > ~-1135,1040,242,220,200 @0.44-0.6 *0.45
 unit f_m b foot 25000 french-line 500,-1500,175,1000,200 Macdonald's corps :: 
 !700,-1750 *0.93 | !. *0.9 | . | . | !850,-150,120 *0.76 | ~-1200,1000,280,700,250 *0.5
 unit f_c b horse 10000 cuirassier,hussar -100,-900,180,1000,150 Murat's cavalry :: 

@@ -14,6 +14,7 @@ place town -200 -750 Casa de Teja :: The tiled house where the vanguard stopped 
 place bridge;length=70 0 -52 Bridge of Boyacá :: 
 side a #b88a1e
 side b #b8322c
+yield 6:r_m
 phase 75 12:30 A race for the bridge :: In the rainy season Simón Bolívar has led his army over the freezing Andes. Now a Spanish army under Barreiro hurries to Bogotá to defend it. Both must pass this bridge. :: attested=The crossing of the Andes and the race. ; estimated=About 2,850 patriots and 2,670 royalists.
 phase 60 Cut in two :: At two o'clock on 7 August 1819 the royalist vanguard is resting by the tiled house. Santander's men surprise it and drive it over the bridge. The main body is still half a mile behind. :: attested=The time, the house and the split between vanguard and main body.
 phase 60 Two battles :: Now there are two fights. Santander tries to cross the bridge under fire. Anzoátegui attacks Barreiro's main body on a low hill. :: attested=The two separate fights and their leaders.

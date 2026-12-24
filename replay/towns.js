@@ -160,7 +160,7 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
     if (p.pontoon) { // a row of boats with planks across
       const k = kit(), boats = Math.max(3, Math.round(len / 13)), rnd = i => Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1; k.box(len, 0.9, 9, 0, 1.6, 0, '#a98c62'); for (const s of [-1, 1]) k.box(len, 0.7, 0.7, 0, 2.6, s * 4.4, '#6f5638');
       for (let i = 0; i < Math.round(len / 3); i++) k.box(0.35, 0.25, 9, (i + 0.5) * 3 - len / 2, 2.2, 0, rnd(i) < 0.5 ? '#8a6c48' : '#7b603f'); for (let i = 0; i < boats; i++) { const u = ((i + 0.5) / boats - 0.5) * len; k.box(4.6, 2.6, 17, u, -0.6, 0, '#5d4630').box(3, 2, 4, u, -0.1, 10, '#6b5238').box(3, 2, 4, u, -0.1, -10, '#6b5238'); }
-      p.things = [place(paintIt(k), groundY(x, z) + 0.4)]; p.deck = [x, z, len, 12, a]; p.stand = [x, z]; p.boats = boats; if (!p.until) continue;
+      p.things = [place(paintIt(k), groundY(x, z) + 0.4)]; p.deck = [x, z, len, 12, a]; p.floor = groundY(x, z) + 2.9; p.stand = [x, z]; p.boats = boats; if (!p.until) continue;
       const w = kit(); for (const s of [-1, 1]) w.box(len * 0.16, 0.9, 9, s * len * 0.42, 1.2, 0, '#a98c62').box(4.6, 2.6, 17, s * len * 0.38, -0.8, 0, '#5d4630'); p.stumps = place(paintIt(w), groundY(x, z) + 0.4); continue;
     }
     const stone = p.style !== 'wood', k = kit(), color = stone ? '#b9ab90' : '#8a6c48', arches = Math.max(2, Math.round(len / 34)); k.box(len, 3, 22, 0, -0.6, 0, color).box(len, 5, 1.6, 0, 1, 10.4, color).box(len, 5, 1.6, 0, 1, -10.4, color); for (let i = 1; i < arches; i++) k.box(stone ? 7 : 2.5, 26, 20, (i / arches - 0.5) * len, -26, 0, stone ? '#a3967c' : '#6f5638');
@@ -170,7 +170,7 @@ window.buildTowns = ({ B, T, scene, groundY, clamp }) => {
       for (let i = 1; i < arches; i++) { const drop = 6 + 7 * ((i * 0.618) % 1); w.box(stone ? 7 : 2.5, 26 - drop, 18, (i / arches - 0.5) * len, -26, 0, pier); }
       p.stumps = place(paintIt(w), top + 0.5);
     }
-    p.deck = [x, z, len, 22, a]; p.stand = [x, z];
+    p.deck = [x, z, len, 22, a]; p.floor = top + 1.5; p.stand = [x, z];
   }
   const o = new THREE.Object3D(), c = new THREE.Color(), paint = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide });
   for (const [key, { make, at }] of Object.entries(made)) {

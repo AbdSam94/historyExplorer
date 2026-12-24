@@ -11,7 +11,7 @@ const moved = (k, dx, dy, dz, fixed) => {
   t.limb = (a, b, ...r) => { k.limb(m(a), m(b), ...r); return t; };
   return t;
 };
-const crew = (k, o, spots) => { for (const [x, z, y = 0] of spots) man(moved(k, x, y, z, still), { scabbard: false, hair: '#3a281b', head: 'bare', ...o }); };
+const crew = (k, o, spots) => { if (Figures.leave(o, spots, 1)) return; for (const [x, z, y = 0] of spots) man(moved(k, x, y, z, still), { scabbard: false, hair: '#3a281b', head: 'bare', ...o }); };
 function wheels(k, x, y, z, r, color = wood) {
   for (const s of [-1, 1]) { k.at(wheel, y, z); const a = V(s * x, y, z), n = k.hi ? 10 : 6;
     for (let i = 0; i < n; i++) { const p = i / n * 6.283, q = (i + 1) / n * 6.283; k.limb(V(s * x, y + Math.cos(p) * r, z + Math.sin(p) * r), V(s * x, y + Math.cos(q) * r, z + Math.sin(q) * r), 0.035, 0.035, color, 1, 4); if (k.hi || i % 2) k.limb(a, V(s * x, y + Math.cos(p) * r, z + Math.sin(p) * r), 0.02, 0.02, color, 1, 3); }

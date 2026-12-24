@@ -126,7 +126,10 @@
     "Heavy; 100,000 by one chronicler"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 98,300."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 40,000 and 98,300.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -598,8 +601,23 @@
      "front"
     ],
     [
-     "12:45",
+     "12:30",
      "12:59",
+     "front"
+    ],
+    [
+     "13:04",
+     "13:22",
+     "front"
+    ],
+    [
+     "13:30",
+     "13:35",
+     "front"
+    ],
+    [
+     "13:49",
+     "14:29",
      "front"
     ]
    ],
@@ -870,6 +888,11 @@
      "12:45",
      "12:59",
      "front"
+    ],
+    [
+     "14:01",
+     "14:03",
+     "front"
     ]
    ],
    "track": [
@@ -1139,6 +1162,11 @@
      "12:45",
      "12:59",
      "front"
+    ],
+    [
+     "13:22",
+     "13:47",
+     "front"
     ]
    ],
    "track": [
@@ -1402,8 +1430,8 @@
    ],
    "fight": [
     [
-     "12:45",
-     "12:59",
+     "12:44",
+     "14:07",
      "front"
     ]
    ],
@@ -1752,7 +1780,12 @@
     ],
     [
      "12:02",
-     "12:59",
+     "13:25",
+     "front"
+    ],
+    [
+     "14:12",
+     "14:29",
      "front"
     ]
    ],
@@ -1982,6 +2015,11 @@
      "12:02",
      "12:59",
      "front"
+    ],
+    [
+     "13:09",
+     "13:28",
+     "front"
     ]
    ],
    "track": [
@@ -2172,6 +2210,11 @@
     [
      "12:45",
      "12:59",
+     "front"
+    ],
+    [
+     "13:09",
+     "13:38",
      "front"
     ]
    ],

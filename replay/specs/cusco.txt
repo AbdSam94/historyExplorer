@@ -10,6 +10,9 @@ city Lima -12.046 -77.043 The new Spanish capital on the coast
 city Ollantaytambo -13.258 -72.263 Where Manco beat the Spanish
 city Vilcabamba -12.903 -73.206 The last city of the Incas
 wall 9 -1191,1179 -823,1045 -541,1156 -216,1001 -65,823 Walls of Sacsayhuamán :: Three zigzag walls of giant stones, one above the other.
+open gate -800,1053,40
+open gate -441,1108,40
+open ladders -675,1102,80 5.3
 place town;size=500;style=thatch;landmark=null 108 -934 Cusco :: The old capital of the Inca Empire.
 place hill -541 734 Sacsayhuamán :: Two tall towers and three walls above the city.
 ruin Cusco :: 2=0 3=.8

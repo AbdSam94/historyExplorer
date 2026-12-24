@@ -126,7 +126,11 @@
     "Nearly the whole army killed or captured"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 18,500."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 18,500.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "clock": "days",
  "lossWord": "lost",
@@ -316,6 +320,11 @@
     [
      "09:54",
      "10:29",
+     "front"
+    ],
+    [
+     "13:24",
+     "13:46",
      "front"
     ],
     [
@@ -1222,6 +1231,11 @@
    ],
    "fight": [
     [
+     "13:24",
+     "13:46",
+     "front"
+    ],
+    [
      "13:55",
      "13:59",
      "front"
@@ -2060,6 +2074,11 @@
     [
      "13:38",
      "13:59",
+     "front"
+    ],
+    [
+     "15:00",
+     "15:02",
      "front"
     ],
     [

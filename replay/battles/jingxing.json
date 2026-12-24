@@ -131,7 +131,11 @@
     "The army was destroyed; Chen Yu was killed"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 80,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 30,000 and 80,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -315,8 +319,8 @@
      "front"
     ],
     [
-     "08:50",
-     "09:04",
+     "08:35",
+     "09:05",
      "front"
     ]
    ],
@@ -515,12 +519,7 @@
     ],
     [
      "06:48",
-     "07:19",
-     "front"
-    ],
-    [
-     "07:22",
-     "08:04",
+     "08:09",
      "front"
     ],
     [
@@ -887,12 +886,7 @@
    "fight": [
     [
      "06:22",
-     "07:19",
-     "front"
-    ],
-    [
-     "07:22",
-     "08:04",
+     "08:09",
      "front"
     ]
    ],
@@ -1050,7 +1044,7 @@
    "fight": [
     [
      "07:58",
-     "08:04",
+     "08:05",
      "front"
     ],
     [
@@ -1230,12 +1224,7 @@
     ],
     [
      "07:05",
-     "07:19",
-     "front"
-    ],
-    [
-     "07:22",
-     "08:04",
+     "08:08",
      "front"
     ]
    ],
@@ -1417,12 +1406,7 @@
    "fight": [
     [
      "07:05",
-     "07:19",
-     "front"
-    ],
-    [
-     "07:22",
-     "08:04",
+     "08:08",
      "front"
     ]
    ],
@@ -1610,6 +1594,11 @@
     [
      "07:22",
      "08:04",
+     "front"
+    ],
+    [
+     "08:53",
+     "09:05",
      "front"
     ]
    ],

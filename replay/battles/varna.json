@@ -126,7 +126,11 @@
     "About half the army"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 50,000 and 19,100."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 50,000 and 19,100.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -352,7 +356,7 @@
    "fight": [
     [
      "14:02",
-     "14:59",
+     "16:00",
      "front"
     ]
    ],
@@ -511,6 +515,11 @@
     [
      "14:02",
      "14:59",
+     "front"
+    ],
+    [
+     "15:21",
+     "15:40",
      "front"
     ]
    ],
@@ -703,6 +712,11 @@
     [
      "14:45",
      "14:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:33",
      "front"
     ],
     [
@@ -936,13 +950,13 @@
    ],
    "fight": [
     [
-     "12:15",
+     "11:47",
      "12:29",
      "front"
     ],
     [
      "13:12",
-     "13:59",
+     "14:25",
      "front"
     ],
     [
@@ -951,8 +965,13 @@
      "front"
     ],
     [
-     "15:39",
-     "15:59",
+     "15:08",
+     "15:26",
+     "front"
+    ],
+    [
+     "15:36",
+     "16:00",
      "front"
     ]
    ],
@@ -1367,6 +1386,11 @@
     [
      "11:15",
      "11:29",
+     "front"
+    ],
+    [
+     "11:35",
+     "11:56",
      "front"
     ],
     [
@@ -1792,7 +1816,7 @@
    "fight": [
     [
      "14:39",
-     "14:59",
+     "16:00",
      "front"
     ]
    ],
@@ -1941,6 +1965,11 @@
     [
      "14:45",
      "14:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:24",
      "front"
     ]
    ],
@@ -2158,12 +2187,17 @@
    "fight": [
     [
      "13:29",
-     "13:59",
+     "14:25",
      "front"
     ],
     [
      "14:45",
      "14:59",
+     "front"
+    ],
+    [
+     "15:08",
+     "15:15",
      "front"
     ]
    ],
@@ -2369,7 +2403,7 @@
    "fight": [
     [
      "15:02",
-     "15:59",
+     "16:00",
      "front"
     ]
    ],

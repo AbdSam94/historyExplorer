@@ -16,6 +16,7 @@ view 3 0,330,800,-55,20
 view 4 -950,-1020,480,40,22
 view 5 0,250,750,-20,18
 view 6 1000,680,700,55,24
+lossword lost
 phase 90 11:00 The square :: Crassus, the richest man in Rome, wants a victory of his own. He marches 42,000 men into the plain. When scouts report the enemy, he forms a hollow square, twelve cohorts on each side. :: attested=The square of twelve cohorts a side (Plutarch).
 phase 60 Drums and shining iron :: Surena hides his real numbers. Then drums roar, the riders drop their covers, and the sun flashes on a thousand horsemen in armour. The square is too deep to charge, so they pull back and ride around it. :: attested=The drums, the covered armour and the drawn-back charge.
 phase 90 Arrows without end :: Nine thousand horse archers shoot into the packed square from every side. Romans hope the quivers will soon be empty. Then they see camels bringing more arrows. :: attested=The camel train with spare arrows (Plutarch).
@@ -48,3 +49,4 @@ unit r_cv b horse 2700 eques,allyRider 0,300,180,240,80 Cavalry in the square ::
 . | . | *0.9559 | *0.9294 | *0.7351 | ~1700,700,60 *0.6027
 unit r_lt b light 4000 veles 0,250,180,300,60 Light troops :: They ran out to fight and were driven back at once.
 . | !0,-60 *0.9382 | 0,260 *0.8676 | *0.8234 | *0.6027 | ~1300,950,60 *0.4261
+doubt approximate Parthian losses :: No source we read gives a number. Plutarch tells of no Parthian losses before the charge of Publius, and says that the later Roman charges did little damage. The 300 in the replay is an estimate.

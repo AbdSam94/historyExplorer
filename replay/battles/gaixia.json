@@ -118,7 +118,10 @@
     "About 80,000 killed, 20,000 captured, as recorded"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 295,000 and 100,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 295,000 and 100,000.",
+  "estimated": [
+   "a"
+  ]
  },
  "clock": "days",
  "lossWord": "killed",
@@ -298,6 +301,11 @@
     [
      "15:31",
      "15:59",
+     "front"
+    ],
+    [
+     "17:55",
+     "18:28",
      "front"
     ]
    ],
@@ -753,6 +761,11 @@
      "15:31",
      "15:59",
      "front"
+    ],
+    [
+     "16:45",
+     "18:28",
+     "front"
     ]
    ],
    "track": [
@@ -970,7 +983,18 @@
      0.2
     ]
    ],
-   "fight": [],
+   "fight": [
+    [
+     "13:20",
+     "13:33",
+     "front"
+    ],
+    [
+     "15:26",
+     "15:37",
+     "front"
+    ]
+   ],
    "track": [
     [
      "07:00",
@@ -1349,8 +1373,18 @@
      "front"
     ],
     [
+     "13:20",
+     "13:31",
+     "front"
+    ],
+    [
      "15:31",
      "15:59",
+     "front"
+    ],
+    [
+     "17:55",
+     "18:28",
      "front"
     ]
    ],
@@ -1552,8 +1586,18 @@
      "front"
     ],
     [
+     "13:22",
+     "13:33",
+     "front"
+    ],
+    [
      "14:05",
      "15:59",
+     "front"
+    ],
+    [
+     "18:00",
+     "18:28",
      "front"
     ]
    ],
@@ -1765,6 +1809,11 @@
     [
      "11:01",
      "11:29",
+     "front"
+    ],
+    [
+     "13:22",
+     "13:28",
      "front"
     ],
     [

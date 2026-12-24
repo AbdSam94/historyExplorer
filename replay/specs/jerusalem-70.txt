@@ -14,14 +14,18 @@ breach 307,-797,120 2 2.8
 wall 11 744,397 379,-79 27,-254 Second Wall :: Its exact line is not known.
 breach 200,-165,36 3 3.05
 breach 200,-165,120 3.36 3.46
+open gate 560,162,40 4
 wall 16 27,-254 -324,-318 -419,508 -135,508 27,-254 Temple Mount :: Herod's great platform.
-breach -62,-270,100 4.5 5.6
+breach -62,-270,100 3.8 4.35
+open gate -250,508,40 5.6
 place town;landmark=temple -189 159 The Temple :: Rebuilt by Herod and still new.
 place town -27 -286 Antonia fortress :: It looked down into the Temple courts.
 place hill -1487 127 Mount of Olives :: Camp of the Tenth Legion.
 place water -703 -159 Kidron valley :: Too steep for siege machines.
 ruin The Temple :: 5=0 6=.9
 wall;style=plain;from=3.3 5 520,-600 760,-1000 1250,-900 1560,-420 1600,300 1560,1050 1150,1750 350,2150 -500,2080 -1050,1500 -1290,700 -1300,-250 -1050,-780 -520,-640 -160,-600 Siege wall of Titus :: A rough stone wall right round the city, about 8 km long, built in three days. Its line follows Josephus, but it is approximate.
+open gate 1552,-227,40
+open gate 766,-999,40
 trees olive=0.15
 effect {"kind":"fire","r":0,"f":-375,"width":90,"depth":50,"from":"12:00","until":"12:45","note":"The defenders burned a ramp and its machines."}
 land {"cleared":[{"r":200,"f":200,"radius":2600,"from":"11:00"}]}
@@ -34,7 +38,7 @@ phase 120 The last quarter :: Simon's men hold the Upper City for another month.
 unit r_5 a foot 9000 legionary 135,-1827,0,900,90 Fifth and Fifteenth Legions :: They came from the camp on Mount Scopus.
 406,-1144,0,700,90 | !297,-874,0,560,80 *0.9674 | !203,-508,-20,420,90 *0.9239 | !27,-397,-10,300,120 *0.8913 | !-100,60,0,220,120 @0.1-0.6 *0.8587 | !250,940,10,350,100 @0-0.6 *0.8261
 unit r_pk a foot 1000 legionary 250,-1700,0,220,50 Picked men with Titus :: They went in through the second wall by a narrow gap, were driven out again, and came back four days later when the gap was wider.
-250,-1050 | 230,-520 *0.98 | !210,-20,0,90,80 @0.05-0.2 *0.95 > ~215,-400,0 @0.24-0.36 *0.9 > !190,-10,10,150,60 @0.47-0.62 *0.88 | !-60,-215,0,110,50 @0-0.3 | !-190,200,0,110,50 @0.1-0.6 | !-135,770,0 @0-0.6 *0.82
+250,-1050 | 230,-520 *0.98 @0.3-0.97 | !210,-20,0,90,80 @0.05-0.2 *0.95 > ~215,-400,0 @0.24-0.36 *0.9 > !190,-10,10,150,60 @0.47-0.62 *0.88 | !-60,-205,0,110,50 @0-0.5 | !-190,200,0,110,50 @0.3-0.97 | !-135,770,0 @0-0.6 *0.82
 unit r_12 a foot 5000 legionary 946,-1827,0,500,90 Twelfth Legion :: Beaten by the rebels four years earlier, and keen to make up for it.
 1054,-1144,-20,420,90 | !771,-874,-20,360,80 *0.9674 | 541,-238,0,300,90 *0.9457 | . | . | !600,940,-20,320,90 @0-0.6 *0.8913
 unit r_10 a foot 5000 legionary -1419,79,90,600,80 Tenth Legion :: On the Mount of Olives. It stayed on as the garrison.

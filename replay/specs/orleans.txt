@@ -11,11 +11,15 @@ city Paris 48.857 2.352 In English hands
 city Chinon 47.167 0.243 Where Joan met the Dauphin
 city Reims 49.258 4.032 Where the king was crowned in July
 wall 12 663,-62 663,-741 -539,-803 -539,-161 City walls :: Closed on the river side too.
+open gate -539,-600,40 3
+open gate 663,-400,40 6
 place town 41 -432 Orléans :: The last big city loyal to the Dauphin on this river.
 place hill 456 556 Les Tourelles :: The fort at the end of the bridge.
 place fort;size=260 456 927 The Augustins :: A ruined monastery, turned into a fort.
 place fort;size=240 -2488 -680 Saint-Loup :: The English fort in the east.
-place bridge;length=400 409 214 The bridge :: A stone bridge with the fort of the Tourelles at its southern end.
+place bridge;style=wood;free=1;turn=2;length=50;until=5.72 409 408 The drawbridge :: It joined the bridge to the fort of the Tourelles. It broke under the captain Glasdale and his men.
+place bridge;length=370 409 199 The bridge :: A stone bridge with the fort of the Tourelles at its southern end.
+lossword lost
 phase 120 07:00 October 1428: the bridge is lost :: The English want the city that opens the way to southern France. On 24 October they storm the fort at the end of the bridge. Their leader Salisbury is killed soon after by a cannon shot. :: attested=The capture of the Tourelles on 24 October and Salisbury's death.
 phase 150 Winter: a ring with gaps :: There are too few English to close the whole circle. They build forts and wait for hunger. In February a French attack on a supply train fails. The city loses hope. :: attested=The forts and the lost Battle of the Herrings, 12 February 1429.
 phase 90 29 April 1429: Joan :: Joan of Arc is about 17, a farmer's daughter who says that God has sent her. She rides into the city with food and soldiers. People crowd round to touch her. :: attested=Her arrival on 29 April. ; approximate=The crowds.
@@ -34,7 +38,9 @@ unit e_p b foot 1200 longbow,plate-man 1161,-2595,180,400,120 Northern forts, Ta
 580,-1730,180 | . *0.7216 | . | 415,-1730 | . | 1244,-1915,180 *0.652
 unit e_s b foot 200 longbow -3732,-1359,270,120,90 Saint-Loup :: Two kilometres from any help.
 -2471,-680,90 | . | . | !*0.02 | . | .
-unit e_t b foot 800 plate-man,longbow 498,2100,180,240,120 Tourelles and Augustins, Glasdale :: He had sworn to kill everybody in the city.
+unit e_d b foot 60 plate-man,longbow 498,2060,180,60,60 Captain Glasdale and his men :: He tried to get back over the drawbridge. It broke, and he drowned in his armour.
+456,620,180,60,40 @0-0.6 | . | . | . | !440,520,0,60,40 @0-0.4 > ~409,383,180,10,60 @0.5-0.68 > ~409,383,180,10,60 @0.74-0.8 *0.05 | .
+unit e_t b foot 740 plate-man,longbow 498,2100,180,240,120 Tourelles and Augustins, Glasdale :: He had sworn to kill everybody in the city.
 !456,680 @0-0.6 *0.652 | . *0.4432 | . | . | !456,593,0,120,100 @0-0.5 *0.02 | .
 unit e_b b foot 1500 foot-1400 -995,-2348,180,300,120 Burgundians :: Their duke called them home in April.
 - | -829,-1606,180 | ~-1576,-3212,0 | - | - | -

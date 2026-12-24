@@ -21,6 +21,7 @@ view 1 -900,-1600,2300,150,26
 view 3 -350,-300,900,140,20
 view 4 -500,-200,1200,-145,24
 view 5 -1200,-300,1300,40,22
+crew stay m_f
 phase 90 10:30 The best army in the world :: Mexico cannot pay its debts, and Napoleon III of France wants to put an emperor there. General Lorencez believes the city will welcome him. On 5 May 1862 some 5,700 French soldiers stand before Puebla. Ignacio Zaragoza has fewer than 4,000. :: attested=The debts, the plans of Napoleon III and the French confidence.
 phase 90 Shells on the hill :: Lorencez goes straight for the strongest point, the two forts on the hill. His guns fire for almost two hours and do little harm. They stand too far away and too low. :: attested=The shelling and its small effect.
 phase 60 Up the slope :: The Zouaves run up towards Guadalupe. Guns from both forts and foot soldiers between them drive them back. More Mexicans, with cavalry beside them, fire from a field of agaves. :: attested=The first attack, the crossfire and the men in the agaves.
@@ -47,7 +48,7 @@ unit f_m b foot 1000 french-marine-1862 -2100,-2300,0,350,60 Marines and sailors
 -300,-2300 | -200,-1700 | -150,-1000 | !-100,-480 *0.8 | ~-1100,-2100,180 *0.77 | ~-2900,-2000,-100
 unit f_c b foot 550 french-1870 -2400,-2100,0,250,60 Light infantry :: Chasseurs. They formed the column on the plain.
 -1500,-2000 | -1500,-1500 | -1500,-900 | !-1350,350,-50 *0.85 | ~-2000,-1300,180 *0.8 | ~-3200,-1900,-100
-unit f_r b foot 2100 french-1870 -2700,-2500,0,600,70 Reserve and guard of the wagons :: Men of the 99th regiment and others.
+unit f_r b foot 2900 french-1870 -2700,-2500,0,600,70 Reserve and guard of the wagons :: Men of the 99th regiment and others.
 -1700,-2700 | . | -1300,-2200 | -1200,-1600 | !-1300,-1500 *0.97 | -3000,-2200
 unit f_h b horse 170 chasseur-afrique -2500,-1700,0,200,40 Mounted hunters ::
 -2000,-1600 | . | . | -1700,-900 | !. *0.9 | -3100,-1600

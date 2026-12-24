@@ -128,7 +128,11 @@
     "Heavy; many killed in the pursuit"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 9,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,000 and 9,000.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "clock": "days",
  "lossWord": "killed",
@@ -317,7 +321,7 @@
    "fight": [
     [
      "15:38",
-     "15:59",
+     "16:08",
      "front"
     ]
    ],
@@ -487,7 +491,7 @@
    "fight": [
     [
      "15:38",
-     "15:59",
+     "16:08",
      "front"
     ]
    ],
@@ -657,12 +661,12 @@
    "fight": [
     [
      "14:21",
-     "14:29",
+     "14:38",
      "front"
     ],
     [
      "15:38",
-     "15:59",
+     "16:08",
      "front"
     ]
    ],
@@ -1213,7 +1217,7 @@
     ],
     [
      "15:38",
-     "15:59",
+     "16:08",
      "front"
     ]
    ],
@@ -1400,7 +1404,7 @@
     ],
     [
      "15:38",
-     "15:59",
+     "16:08",
      "front"
     ]
    ],
@@ -1587,7 +1591,7 @@
     ],
     [
      "14:27",
-     "14:29",
+     "14:34",
      "front"
     ]
    ],
@@ -1970,6 +1974,11 @@
  ],
  "alternatives": [],
  "doubts": [
+  [
+   "approximate",
+   "The defenders of Augsburg",
+   "The people who held the town against the storm are not counted, so the count of Otto's side stays at zero until the field battle."
+  ],
   [
    "guess",
    "How exact this replay is",

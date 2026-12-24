@@ -3,7 +3,7 @@ bearing 350
 scale 1
 exag 2
 cover fields
-dead 735 5500
+dead 400 5500
 level outline
 where Naseby, Northamptonshire, England :: Two low ridges with a shallow valley called Broad Moor between them, and a thick hedge along one side. :: The field is certain. Finds of musket balls show where the fighting moved.
 city Leicester 52.637 -1.140 Taken by the king two weeks earlier
@@ -14,6 +14,7 @@ marsh -1000,-60 -300,-80 300,-60 350,50 -300,90 -1000,80
 side a #b8232f
 side b #1668a8
 put {"name":"Bushes and rabbit holes","kind":"bushes","line":[[620,-150],[1120,-130]],"width":190,"count":70,"burrows":45,"r":870,"f":-140,"note":"Rough ground with rabbit holes in front of Cromwell's riders. The exact place is a guess."}
+crew stay p_g
 phase 90 08:30 The New Model Army :: Parliament has built a new kind of army, paid, trained and led by officers chosen for skill. King Charles has about half as many men. Fairfax waits on one ridge, with Cromwell on his right. :: attested=The two ridges and the strength of both sides. ; approximate=The hour.
 phase 40 Rupert's charge :: Prince Rupert breaks part of Ireton's wing and rides on towards the baggage at Naseby. He is gone for an hour. Dragoons shoot from behind the hedge. :: attested=Rupert's charge, Ireton's capture and Okey's dragoons in the Sulby Hedges.
 phase 40 Push of pike :: In the middle the king's veterans fire once and then fight hand to hand. Parliament's first line gives way. Skippon is badly wounded but stays. :: attested=The single volley, the retreat of the first line and Skippon's wound.

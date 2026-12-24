@@ -120,7 +120,11 @@
     "Nearly the whole fleet"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 800 and 500."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 800 and 500.",
+  "estimated": [
+   "a",
+   "b"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",

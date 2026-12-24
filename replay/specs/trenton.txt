@@ -23,11 +23,11 @@ phase 25 Rall turns back :: Colonel Rall gathers his men in a field outside the 
 phase 25 The orchard :: Two regiments give up in an orchard. The third tries to reach the bridge, but Sullivan is already there. :: attested=The surrender of the regiments and the blocked bridge.
 phase 60 The war goes on :: Around 900 prisoners cross the river with Washington. No American has been killed in the fight. New soldiers sign up, and the revolution lives. :: attested=The prisoners, and that the only American dead had frozen on the march.
 unit a_g a foot 1000 continental:0.3,continental-worn:0.4,continental-blanket:0.3 -300,-3200,0,120,700 Greene's column :: Washington rode with it.
--450,-2100 | !-500,-1450,0,500,80 | !-450,-1000 | !-650,-700 | !-900,-350,-10 | .
+-450,-2100 | !-500,-1450,0,500,80 | !-450,-1000 | !-650,-700 *0.998 | !-900,-350,-10 | .
 unit a_s2 a foot 350 continental:0.3,continental-worn:0.4,continental-blanket:0.3 -900,-3300,-5,100,300 Fermoy's brigade :: Sent to close the road to Princeton.
 -1200,-2200 | -1500,-1300 | -1700,-500,-60,300,60 | !-1750,0,-60 | . | .
 unit a_s a foot 1050 continental:0.3,continental-worn:0.4,continental-blanket:0.3 3200,-700,-60,120,700 Sullivan's column :: Along the river road.
-2200,150 | !1200,750,-75,120,600 | !150,950,-80 | !-500,1400,-30,300,120 | !-900,1200,-60 | .
+2200,150 | !1200,750,-75,120,600 | !150,950,-80 | !-500,1400,-30,300,120 *0.9971 | !-900,1200,-60 | .
 unit a_k a gun 18 field-cannon@#5a4a38@tricorne -400,-3400,0,100,500 Knox's guns :: Henry Knox was a bookseller who had learned about guns from books.
 -480,-2300 | !-530,-1350,0,350,30 | !. | !. | !-700,-700 | .
 unit h_p b foot 50 prussian-1700 -500,-1700,180,80,30 Outpost :: At a cooper's shop on the road.

@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `calm.js` and `calm.css` (panels that fade while a battle plays), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `walls.js` (ways over and through walls), `crews.js` (gun crews), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `calm.js` and `calm.css` (panels that fade while a battle plays), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -21,7 +21,8 @@ The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots
 - `figure`: `{men, height}`. A unit can set `each` (men per figure), such as 1 for elephants.
 - `sides.<id>`: `name`, `short`, `color`, `leaders: [[name, role, fate]]`. Side ids are your choice (letters only); `color` must be dark enough for white text.
 - `numbers`: `{table: rows of cells, first row is the heading, note}`. `dress`: a sentence on where the clothing comes from.
-- `sides.<id>.countWord` (optional): what the number counts, such as "ships". Sides that start below 3,000 are shown exactly, larger ones to the nearest hundred.
+- `sides.<id>.countWord` (optional): what the number counts, such as "ships". It also stands in the losses ("18 ships lost"). Sides that start below 3,000 are shown exactly, larger ones to the nearest hundred.
+- `numbers.estimated` (optional): the sides for whose losses no source gives a number, such as `["a"]`. The count then reads "about 300 killed" and explains itself when pressed.
 - `clock: "days"` (optional): for sieges and long battles squeezed into one replay. Shows "Time shortened" instead of a clock time.
 - `when` on a phase (optional): a short text such as `"The next morning"`, shown instead of the clock time while that phase plays.
 - `month` (1 to 12, optional): with the latitude it gives the real path of the sun. Without `sky` the light just follows the clock.
@@ -116,6 +117,8 @@ Each phase has a `camera`. The viewer moves it so that the nearest unit is in si
 
 ## Movement
 `march.js`, `strike.js` (losses, arrows) moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
+- `walls.js`: walls, breaches, gates, ladders and ramps, who may pass where and when
+- `crews.js`: gun crews that leave their guns, bridges and who is on them when they break
 
 ## Sound
 `sound.js` (optional) defines `window.makeSound(battle, {starts, total, bar, speed})` and returns `{limit(now, next), tick(state)}`. The viewer works without it.
@@ -161,6 +164,20 @@ Little stands on the screen and more comes on a press. Do not add lines, buttons
 ## Progress bar
 
 `#marks` has one button per phase with its title; `viewer.js` fills it and sets `done` and `aria-current`. `titles.js` gives each section the width its title needs: one line where all fit, else two lines (14 down to 12 px letters), on a phone one line that scrolls with the story. In the Hide view only the coloured lines stay. A phase title should stay short: two lines in a window of 760 px are enough for ten phases of about 25 letters.
+
+## Walls and how to cross them
+walls.js keeps every man in 3D and every block in 2D from walking through a wall. It looks at places of kind `wall`, `fort` and `palisade` that have a `line` and are more than 5 m high, at `style: "wagons"`, and at anything lower that has `crossings`. Trenches, stakes and banks do not stop anybody.
+- A man whose way crosses a standing wall goes to the nearest opening that is open at that time, waits for his turn, squeezes through or climbs, and spreads out again behind it. If nothing is open he stops at the wall. Men who stand on the wall from the start stay on it. A short wall can be passed round its free ends (within about 400 m, not through water or another wall).
+- An open breach (`breaches`, open from `open`) is an opening by itself.
+- Other openings: `"crossings": [{ "kind": "gate", "r": 0, "f": 0, "width": 40, "from": "08:00", "until": "10:00", "side": 1 }]`. `from` is the time when the first man may pass, without times the opening is always there. `gate`: two leaves that swing open and shut. `ladders`: they lean on the wall, men climb over. `tower`: a siege tower (drawn only when no unit is one). `ramp`: earth up to the top of the wall. `over`: a low fence or carts, climbed along the whole width. `side` 1 or -1, seen along the line, is the side the attackers come from; without it the viewer takes the side of the first unit that crosses.
+- A track may still lead straight through the wall, the men go round by themselves, but they need time: give the opening at least 40 m and the unit 10 seconds of replay or more.
+
+## Guns that are taken, bridges that break
+crews.js works these out for every battle, nothing has to be marked.
+- A gun with a crew (kind `gun`) is taken when an enemy unit on foot, on horse or in tanks comes within 25 m of it, with no standing wall between. When part of a battery is lost and none of its own foot is near, the next guns give up sooner. From then on the gun is silent and stays where it is without men; about four in ten of its men fall, the others run to the nearest own unit away from the enemy, or kneel down and give up if there is none. When the enemy has gone and own troops stand there, they come back (Waterloo). A gun hit by fire loses its crew too. In 2D the blocks of a battery fade as its guns are lost. The men of the crews are not counted anywhere.
+- Where a source says something else, on the gun unit: `"taken": "15:20"` (when), `"crew": "run"`, `"fall"`, `"surrender"` or `"stay"` (they never leave).
+- Bridges (place of kind `bridge`): units on foot and on horse whose way crosses the river within about 100 m of a bridge go over it in a narrow column. The bridge is drawn at the point of the river nearest to its `r`, `f`. Elsewhere men wade.
+- At `until` the bridge breaks: the deck falls in pieces and whoever is on it falls with it. They are taken from the losses which the same unit has after that time, so the totals stay. To show a disaster give a unit a narrow, deep formation on the bridge at `until`, and a loss after it.
 
 ## Losses, deaths and missiles (strike.js)
 - The keyframes say how many of a unit are left. `strike.js` decides when between two keyframes men fall, who falls, and by what: a blow (an enemy in reach), an arrow, javelin, sling stone, bullet or shell (an enemy in his `fight` time and in range), gas or fire (`effects`). A man hit by an arrow falls when the arrow lands. Losses with no enemy near move to the unit's nearest fight, except when more than a fifth of the unit is lost at once: these men sink to their knees, as men who gave up. So the number shown at a keyframe can differ a little from the file; the number at the end does not.

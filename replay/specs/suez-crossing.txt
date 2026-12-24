@@ -19,8 +19,14 @@ place town 4207 850 Suez ::
 wall 9 -5400,-690 -2818,-560 -1469,-480 -700,-560 700,-350 Bar-Lev Line, north :: A sand wall up to 25 metres high, with small forts.
 breach -2795,-559,200 3 3.5
 breach -1305,-497,200 3 3.4
+open ladders -1645,-503,110 2
+open ladders -240,-490,120 2
+open ladders -2650,-552,100 2
+breach -55,-455,150 3 3.5
 wall 9 2650,850 3175,1020 4150,1060 Bar-Lev Line, south :: 
 breach 4058,1056,200 3 3.6
+open ladders 3700,1040,110 2
+breach 2930,940,150 3 3.5
 place bridge;style=wood;pontoon=1;from=3.7 -2830 -762 Pontoon bridge 1 :: Laid during the first night.
 place bridge;style=wood;pontoon=1;from=3.7 -1512 -679 Pontoon bridge 2 :: Laid during the first night.
 place bridge;style=wood;pontoon=1;from=3.7 -55 -651 Pontoon bridge 3 :: Laid during the first night.
@@ -35,6 +41,7 @@ effect {"kind":"jets","r":2942,"f":880,"width":70,"count":4,"to":[2942,940],"fro
 put {"name":"Rope ladders 1","kind":"ladders","line":[[-1700,-505],[-1590,-500]],"height":17,"lean":-1,"r":-1645,"f":-503,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
 put {"name":"Rope ladders 2","kind":"ladders","line":[[-300,-510],[-180,-492]],"height":17,"lean":-1,"r":-240,"f":-501,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
 put {"name":"Rope ladders 3","kind":"ladders","line":[[-2700,-568],[-2600,-563]],"height":17,"lean":-1,"r":-2650,"f":-566,"from":"14:25","note":"Rope ladders with wooden steps, laid up the sand wall by the first men across."}
+quiet 6:i_x 6:i_f
 phase 90 13:00 6 October 1973 :: Since the war of 1967 Israel has held the Sinai, up to the canal. It is Yom Kippur, the quietest day of the Jewish year, and also Ramadan. At two in the afternoon 200 Egyptian aircraft fly over, and 2,000 guns open fire. :: attested=The date, the air attack and the guns.
 phase 90 Rubber boats :: Twenty minutes later the first 4,000 men row across, with ladders and rockets against tanks. In front of them stand some 450 Israeli reserve soldiers in a few small forts. By evening 32,000 men are over. :: attested=The first wave at 14:20 and the numbers.
 phase 120 Water against sand :: Nobody can blow a way through the sand wall fast enough. An Egyptian engineer had a simple idea: pumps. They wash some 60 gaps into the wall in a few hours. At night tanks roll over the first bridges. :: attested=The pumps and the bridges by about midnight. ; attested=The idea is credited to the officer Baki Zaki Yousef.

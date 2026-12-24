@@ -13,6 +13,9 @@ place town -250 1050 Megiddo :: The walled city on its mound. Its gates were shu
 place camp 0 -1500 Egyptian camp :: By the brook Qina, position approximate.
 place hill -1500 -1600 End of the Aruna pass :: The narrow road through the ridge comes out here, position approximate.
 wall 14 -37,1126 -161,1234 -337,1234 -462,1127 -462,973 -338,865 -162,865 -37,972 -37,1126 Walls of Megiddo :: The exact line is approximate.
+open ladders -250,865,90 4.2
+open ladders -462,1000,90 4.2
+open ladders -37,1040,60 4.2
 phase 120 10:00 Out of the narrow pass :: Thutmose III takes the direct road through the Aruna ravine, against his generals' advice. His men have to march in single file. The king of Kadesh has guarded the two easier roads, so the Egyptians reach the valley almost unopposed. :: attested=Three roads, the generals' advice and the choice of Aruna (Annals of Thutmose III at Karnak). ; disputed=Every detail comes from the Egyptian side only.
 phase 120 Night by the brook :: The army camps in front of Megiddo and moves into place in the dark, in three wings that threaten both ends of the Canaanite line. The Canaanites wait on the high ground beside the city. :: attested=The camp, the night move and the three wings. ; guess=The exact spots of the wings.
 phase 60 Attack at dawn :: The pharaoh leads the centre from his chariot. Chariots with archers drive at the Canaanite line while the wings close in from both sides. :: attested=Thutmose led from the centre in the morning. ; approximate=About 1,000 chariots and 10,000 foot on each side, a modern estimate.

@@ -10,7 +10,7 @@ where Stirling Bridge, Scotland :: A narrow wooden bridge over the river Forth. 
 city Dundee 56.462 -2.970 From here Wallace and Moray marched
 city Berwick 55.771 -2.007 Surrey fled to this town
 city Edinburgh 55.953 -3.188
-place bridge;style=wood;length=230;turn=0 135 1330 Stirling Bridge :: Only two riders could cross side by side.
+place bridge;style=wood;length=230;turn=0;until=6.3 135 1330 Stirling Bridge :: Only two riders could cross side by side.
 place fort;size=320 436 3703 Stirling Castle :: On its rock above the river.
 place town;size=500;landmark=church -500 4100 Stirling ::
 place hill -431 -2500 Abbey Craig :: The Scots waited here by tradition. A recent find points to another hill farther west.
@@ -57,3 +57,4 @@ unit e_c b horse 1800 knight 900,2900,180,900,110 Surrey's horsemen :: John de W
 doubt approximate Stewart and Lennox :: The 900 men of these two lords came with the English and changed sides at the end. They are drawn on the Scottish side and come on top of its 6,300 men.
 doubt disputed Losses :: The English chronicler Walter of Guisborough counts 100 horsemen and 5,000 foot soldiers dead. If only about 2,000 had crossed, many of them must have died on the retreat, or the number is too high. The replay follows the chronicler and shares the losses between both places.
 doubt disputed Where the Scots waited :: Tradition says on the Abbey Craig. A road found recently suggests Spittal Hill, farther west.
+doubt disputed A lower count :: One modern estimate has about 1,650 English dead.

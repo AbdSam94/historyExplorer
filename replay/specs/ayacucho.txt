@@ -13,6 +13,7 @@ place town 1389 -1356 Quinua ::
 place hill -300 1500 Condorcunca :: The mountain where the royalists had camped.
 side a #b8322c
 side b #b88a1e
+yield 6:r_c
 phase 75 08:00 Under the mountain :: On 9 December 1824 the last Spanish viceroy in South America, José de la Serna, holds the heights. His men have food for less than five days. Antonio José de Sucre waits for him on the plain below. :: attested=The hungry royalists on the heights. ; estimated=5,800 to 8,500 patriots and 6,900 to 9,300 royalists.
 phase 60 Friends say goodbye :: Before the fight, officers and brothers from both armies meet between the lines and embrace. Most of the royalist soldiers were born in Peru. :: attested=The meeting before the battle. ; attested=Few of the royalists came from Spain.
 phase 60 Valdés attacks :: The royalist general Valdés comes round through a valley and strikes the patriot left, held by La Mar's Peruvians. They bend but do not break, and get help from the reserve. :: attested=The attack of Valdés on La Mar.

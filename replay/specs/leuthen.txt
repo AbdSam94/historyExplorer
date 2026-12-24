@@ -15,6 +15,7 @@ place hill -1300 -400 Low hills :: They hid the Prussian march.
 view 1 -300,300,4600,-40,34
 side a #26406e
 side b #c79a18
+crew stay p_g
 phase 150 09:30 A line too long :: The Austrians have twice as many men. Their line faces west and is about 8 km long. Frederick knows the ground, because his army used to train here. His vanguard appears in front of the northern end. :: attested=The long line facing west and the Prussian feint in the north. ; approximate=The training ground.
 phase 90 Behind the hills :: The rest of the army turns right and marches south behind low hills, in perfect columns. The Austrians see it leave and think it is retreating. They send their reserves to the wrong end. :: attested=The hidden march and the reserves sent north.
 phase 60 The hammer :: At one the Prussians attack the southern end from the side, one battalion a little behind the next. The Austrian left falls apart. :: attested=The attack in steps on the left wing. ; approximate=The hour.

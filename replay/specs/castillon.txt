@@ -13,6 +13,9 @@ place town 2053 2342 Castillon :: Held by a small English garrison.
 place camp -57 -1156 French camp :: A wall of earth and tree trunks with a ditch, about 600 m long.
 place hill 2043 752 The priory :: French archers slept here.
 wall 5 1072,-41 537,150 159,-228 -376,-150 -701,-604 -972,-1133 Camp wall :: Built in a zigzag, so that the guns could shoot along it.
+open gate 970,-5,40 2 3
+open gate 90,-210,40 5.5
+open gate 316,-70,40 5.5
 extra e_t
 land {"streams":[{"name":"Lidoire","width":36,"line":[[2313,-1644],[1778,-1703],[1266,-1806],[770,-1619],[402,-1420],[24,-1497],[-465,-1747],[-1009,-2004],[-1661,-1843],[-2390,-1328],[-2810,-647],[-3027,-28]]}]}
 phase 60 05:30 17 July 1453: a bad start for the archers :: The French besiege Castillon to win back the south-west. Old John Talbot rides through the night with 1,300 horsemen, surprises the archers in the priory and drives them out. :: attested=The night ride and the fight at the priory.

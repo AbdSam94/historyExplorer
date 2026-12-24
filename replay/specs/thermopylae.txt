@@ -14,8 +14,11 @@ place water 330 600 Malian Gulf :: The sea once came almost to the road. It is d
 place camp 600 3300 Persian camp :: On the plain near Trachis. Position approximate.
 wall 6 -160,0 170,30 Phocian wall :: An old wall across the pass, repaired by the Greeks. Xerxes had part of it torn down on the last day.
 breach -20,13,90 6.8 7.1
+open gate -105,5,60
+open gate 90,23,40
 effect {"kind":"steam","r":-140,"f":120,"width":60,"depth":40,"from":"08:00","until":"23:59","note":"Hot springs at the foot of the cliff."}
 strength b Part of 120,000 to 300,000
+play 7 31
 phase 180 08:00 Four days of waiting :: Leonidas of Sparta holds the pass with about 7,000 Greeks. Xerxes waits four days for them to run away. A thousand Phocians guard the mountain path that leads round behind. :: attested=The wait and the guard on the path (Herodotus). ; disputed=The size of the Persian army. Modern estimates run from 120,000 to 300,000.
 phase 120 Day one: the Medes attack :: Medes and men of Cissia attack in waves of about 10,000. Their spears are short and their shields light. In the narrow pass numbers do not help them. :: attested=The attacks by Medes and Cissians and their failure. ; disputed=Persian losses.
 phase 120 The Immortals fail too :: Xerxes sends his own guard. The Spartans pretend to run, then turn on the men who chase them. The second day goes no better for the Persians. :: attested=The attack by the Immortals and the false retreats (Herodotus).
@@ -39,13 +42,13 @@ unit g_lo a foot 1000 hoplite 40,-290,0,180,30 Locrians :: Local men from the co
 unit g_ph a foot 1000 hoplite -1500,-700,-60,120,40 Phocians on the path :: The guard on the mountain track.
 . | . | . | !-1500,-700,-60 @0-0.7 *0.95 > ~-1750,-950 @0.75-1 | . | . | .
 unit p_me b foot 12000 median-foot 0,2300,180,300,500 Medes and Cissians :: The first to be sent in.
-0,1300 | !0,95,180,200,500 @0-0.5 *0.72 | 0,1500 | . | 0,900 | !0,350,180,240,500 *0.6 | !-85,-200,180,120,500 *0.55
+0,1300 | !0,95,180,200,500 @0-0.5 *0.625 | 0,1500 | . | 0,900 | !-65,350,180,110,500 *0.3 | !-85,-200,180,120,500 *0.25
 unit p_im b foot 8000 immortal 120,2700,180,300,300 The Immortals :: The king's guard, always 10,000 strong.
-. | 60,1500 | !0,120,180,200,400 @0-0.5 *0.8 | !-1560,-330,170,60,900 @0.02-0.5 | -1500,-1300,110 | -500,-1500,60,200,300 | !30,-440,0,240,200 *0.7
+. | 60,1500 | !0,120,180,200,400 @0-0.5 *0.6875 | !-1560,-330,170,60,900 @0.02-0.5 | -1500,-1300,110 | -500,-1500,60,200,300 | !30,-440,0,240,200 *0.5
 unit p_lv b foot 30000 persian-foot 0,3400,180,700,600 The main army :: Men from every part of the empire.
-. | 0,2600 | . | . | 0,2100 | 0,1100,180,300,800 | !80,-200,180,150,600 @0-0.7 *0.6
+. | 0,2600 | . | . | 0,2100 | !60,350,180,130,800 *0.85 | !80,-200,180,150,600 @0-0.7 *0.79
 unit p_ar b light 4000 persian-archer 150,2100,180,240,120 Archers :: Their arrows did little against big shields.
-60,700 | !40,420 | 60,700 | . | 40,650 | !20,560 | !20,-130 *0.8752
+60,700 | !40,420 | 60,700 | . | 40,650 | !20,560 *0.85 | !20,-130 *0.75
 unit p_xe b foot 1000 persian-guard 200,3000,180,160,50 Xerxes and his court :: The king watched from a throne and is said to have jumped up three times in fear for his army.
 . | 150,2050 | . | . | . | . | 80,900
 doubt approximate The size of the Persian army :: The replay shows about 55,000 of the king's men, fewer than half of the lowest modern estimate. Most of the army waited outside the pass.

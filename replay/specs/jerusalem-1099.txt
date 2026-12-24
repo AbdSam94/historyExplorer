@@ -10,6 +10,10 @@ city Jaffa 32.054 34.752 Six ships landed here with timber and tools
 city Ascalon 31.669 34.571 Where an Egyptian army was expected
 city Bethlehem 31.705 35.202
 wall 14 -890,-934 -284,-1001 416,-823 1192,-334 927,334 795,1423 511,1179 -284,734 -852,445 -890,-934 City walls :: About 4 km long.
+open tower -497,-977,40 5.35 for=j_g
+open ladders 0,-930,60 5.5 for=j_f
+open gate 105,-902,40 5.55
+open gate 511,1179,40 6
 place town -549 0 Dome of the Rock :: Built four centuries earlier by the caliph Abd al-Malik.
 place city;landmark=church 530 -111 Church of the Holy Sepulchre :: The place the crusaders had come for.
 place hill 852 334 Tower of David :: The fortress by the western gate.
@@ -34,7 +38,7 @@ unit j_t a horse 700 norman-knight 1703,-1223,310,260,100 Tancred :: A young Nor
 unit j_r a foot 4300 norman-foot:0.83,norman-archer:0.1,crusader-crossbow:0.07 1893,334,270,520,140 Raymond of Toulouse :: The richest leader, with the men of southern France.
 662,2002,180 | !400,1390,200 @0-0.5 *0.9576 | 662,2002 *0.9364 | !400,1390,200 @0-0.4 *0.735 | . @0-0.1 *0.682 | 473,778 @0-0.4 *0.6714
 unit j_n a gun 1 siege-tower -568,-1557,0,30,30 Godfrey's tower :: Three floors high, covered with hides.
-- | - | . | -511,-1156 | -492,-1068 | .
+- | - | . | -511,-1156 | -497,-994 | .
 unit j_s a gun 1 siege-tower 549,1846,180,30,30 Raymond's tower :: Built by sailors from Genoa.
 - | - | . | 587,1601 *0.02 @0-0.9 | . | .
 unit j_c a gun 12 traction-trebuchet -246,-1512,0,300,30 Stone throwers :: Made from the wood of the ships.

@@ -26,6 +26,7 @@ ruin Reichstag :: 1=.2 3=.25 4=.6
 side a #b8322c
 side b #4d5a52
 effect {"kind":"searchlights","r":200,"f":-4900,"width":4200,"count":14,"face":0,"reach":2000,"from":"04:00","until":"05:05","note":"143 searchlights before dawn on 16 April."}
+yield 6:g_b 6:g_t 6:g_v
 phase 130 04:00 16 April 1945: the heights :: Two and a half million soldiers stand 60 km from Berlin. Zhukov attacks the heights of Seelow with searchlights and a storm of shells. It takes four days and tens of thousands of lives to break through. Stalin lets Zhukov and Konev race for the city. :: attested=The four days at Seelow and the two fronts. ; estimated=The strengths.
 phase 130 The ring closes :: On 20 April, Hitler's last birthday, the first shells fall on the centre. Five days later Berlin is surrounded. Soviet and American soldiers shake hands on the Elbe. :: attested=The shelling, the ring and the meeting at Torgau on 25 April.
 phase 120 Street by street :: Old men and boys of sixteen are sent against tanks. People sit in cellars without light or water. SS men hang those who want to stop. Soviet soldiers rape great numbers of women. :: attested=The old and the very young soldiers, the hangings and the rapes. ; estimated=The number of victims is not known. Estimates for the city go up to 100,000.

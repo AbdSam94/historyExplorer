@@ -424,6 +424,16 @@ function closeUp(dt) {
     else if (ahead >= 0 && u.near) { g[a] = g[ahead * 2] * 0.7; g[a + 1] = g[ahead * 2 + 1] * 0.7; } else g[a] = g[a + 1] = 0;
   }
 }
+// Walls (walls.js): each man of a unit that comes near one keeps track of where he is, because he cannot always go straight to his place
+let walls = null; const guardPose = {};
+function guard(u) {
+  u.walk = Array.from({ length: u.n }, () => ({ x: 0, z: 0, lift: 0, slow: 1 })); u.pace = u.how.horse ? 95 : u.how.machine ? 40 : 62;
+  const t0 = Math.max(u.track[0][0], u.from), p = march.pose(u, t0, guardPose); u.shore = shoreOf(u, t0, 1); if (!u.how.machine && !u.how.horse) u.walk.forEach((st, i) => { const [x, z] = standAt(u, i, p); for (const W of walls.walls) if (W.high >= B.figure.height && !/palisade|wagons/.test(W.p.style || '') && walls.nearest(W, x, z).d < 8) st.top = W; });
+}
+// after a jump on the timeline: the last seconds are gone through quickly, so that whoever is still on his way through the wall is there
+function settleWalls(s) {
+  walls.free(); const near = units.filter(u => u.walk); for (let k = 12; k >= 1; k--) { const sec = s - k, t = clockAt(Math.max(0, sec)); for (const u of near) { if (t < u.from || t >= u.until) { u.walk.fresh = true; continue; } const p = march.pose(u, t, guardPose); u.shore = shoreOf(u, t, 1); for (let i = 0; i < u.n; i++) { if (u.died[i] <= t) continue; const [x, z] = standAt(u, i, p), st = u.walk[i]; if (k === 12 || u.walk.fresh) { st.x = x; st.z = z; st.busy = st.on = st.near = false; st.o = null; } else walls.step(st, x, z, t, sec, 1, u.pace, u.seat[i * 6 + 4], u.seat[i * 6 + 5]); } u.walk.fresh = false; } }
+}
 // The companies of every unit at playback second s, kept from walking through each other
 let march = null; const herd = [];
 function moveCompanies(s, dt) {
@@ -463,7 +473,7 @@ function buildUnit(d) {
   const boat = d.craft || (d.kind === 'tank' ? 'landing-craft' : ''), few = d.craft ? clamp(Math.round(Math.min(n / 14, form[4] * form[5] / 2500)), 2, 16) : n;
   const afloat = boat && B.land.water !== undefined && (d.craft || d.track.some(q => inSea(...T.world(q[1], q[2])))) ? meshes.push(Figures.make(boat, n)) - 1 : 0;
   meshes.flat().forEach(m => scene.add(m));
-  const u = { d, hauled, afloat, ferry: afloat && d.craft ? few / n : 0, wades: /^(foot|light|horse)$/.test(d.kind || 'foot') && B.land.water !== undefined, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), arms: d.look.map(l => Figures.shoots(l[0])), throws: d.look.map(l => /arrow|javelin|sling/.test(Figures.shoots(l[0]))), files, ranks, step: new Float32Array(n), lean: new Float32Array(n * 2), goal: new Float32Array(n * 2), drawn: [0, 0], fall: new Uint8Array(n), hill: new Float32Array(n * 2), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
+  const u = { d, hauled, afloat, fords: /^(foot|light|horse|cattle|elephant)$/.test(d.kind || 'foot'), ferry: afloat && d.craft ? few / n : 0, wades: /^(foot|light|horse)$/.test(d.kind || 'foot') && B.land.water !== undefined, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), arms: d.look.map(l => Figures.shoots(l[0])), throws: d.look.map(l => /arrow|javelin|sling/.test(Figures.shoots(l[0]))), files, ranks, step: new Float32Array(n), lean: new Float32Array(n * 2), goal: new Float32Array(n * 2), drawn: [0, 0], fall: new Uint8Array(n), hill: new Float32Array(n * 2), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
     down: new Float32Array(n), pos: new Float32Array(n * 3), yaw: new Float32Array(n).fill(NaN), move: new Float32Array(n * 4), size: new Float32Array(n), fell: 0, mid: new THREE.Vector3() };
   for (let i = 0; i < n; i++) { u.move[i * 4] = seat[i * 6 + 4] * 6.28; u.move[i * 4 + 3] = seat[i * 6 + 4]; u.size[i] = B.figure.height * (d.size || 1) * (how.machine === 'sink' && n > 1 ? 0.93 + 0.14 * hash(i * 7.7 + seed) : how.machine ? 1 : 0.94 + 0.13 * hash(i * 7.7 + seed)); }
   u.oars = d.look.some(l => /trireme|galley|galleass|liburnian|quinquereme|panokseon|turtle|bune|ram-ship|canoe|boat|brigantine/.test(l[0])); // ships that can row backwards
@@ -475,7 +485,7 @@ function buildUnit(d) {
   u.companies = { cx, cy, spots, one: [], two: [], state: [], fresh: true };
   units.push(u); return u;
 }
-const spot = [0, 0], fallPose = {}, standAt = (u, i, p0, c) => { const p = dryFeet(T.world(...spotOf(u, i, p0, c, spot)), u); return u.how.machine === 'sink' ? keepAfloat(p, u, i) : solidCount && !u.up ? clearOf(p, u.seat[i * 6 + 4]) : p; };
+const spot = [0, 0], fallPose = {}, standAt = (u, i, p0, c) => { const p = dryFeet(T.world(...spotOf(u, i, p0, c, spot)), u); if (decks?.any && u.fords) decks.funnel(p, clockAt(sec), sec); return u.how.machine === 'sink' ? keepAfloat(p, u, i) : solidCount && !u.up ? clearOf(p, u.seat[i * 6 + 4]) : p; };
 let drift = 1; // how much of the way to open water a ship makes up in this step
 function keepAfloat(p, u, i) {
   if (B.land.water === undefined || u.d.hauled) return p; const w = T.at(p[0], p[1]) > T.water - 0.3 ? nearestWater(p[0], p[1]) : null, k = (u.keel ||= new Float32Array(u.n * 2)); if (!w && !k[i * 2] && !k[i * 2 + 1]) return p;
@@ -504,9 +514,9 @@ function wayToFall(u, i, speed) {
 function poseUnits(s, dt) {
   const t = clockAt(s), pace = (clockAt(s + 0.05) - clockAt(s - 0.05)) / (Math.min(total, s + 0.05) - Math.max(0, s - 0.05) || 1); // battle minutes per second
   const ease = dt ? 1 - Math.exp(-dt * 7) : 1; drift = dt ? 1 - Math.exp(-dt * 1.5) : 1;
-  moveCompanies(s, dt);
+  if (!dt && walls.any) settleWalls(s); moveCompanies(s, dt);
   for (const u of units) {
-    if (t < u.from || t >= u.until) { u.gone = true; u.shown = false; u.yaw.fill(NaN); continue; }
+    if (t < u.from || t >= u.until) { u.gone = true; u.shown = false; u.yaw.fill(NaN); if (u.walk) u.walk.fresh = true; continue; }
     u.shore = shoreOf(u, t, pace);
     const horse = u.how.horse, { pos, yaw, move, seat } = u; let sx = 0, sz = 0, live = 0, fell = 0;
     let front = 0, edges = 0, rear = 0, all = 0; for (const [a, b, who] of u.fights) { const w = clamp(Math.min(t - a, b - t) / 2 + 0.5, 0, 1); if (who === 'front') front = Math.max(front, w); if (who === 'edges') edges = Math.max(edges, w); if (who === 'rear') rear = Math.max(rear, w); if (who === 'all') all = Math.max(all, w); }
@@ -516,12 +526,14 @@ function poseUnits(s, dt) {
       if (dead) {
         if (dt > 0 && u.down[i] === 1) { fell++; gaps[i % u.files]++; continue; } // he lies where he fell
         fell++; gaps[i % u.files]++; const fresh = !(u.down[i] > 0) || !dt, k0 = (t - u.died[i]) / pace; if (fresh) { u.fall[i] = wayToFall(u, i, dt ? move[m + 1] : 0); if (!u.how.machine) { move[m + 1] = dt ? Math.max(0, move[m + 2]) : 0; } } const k = clamp(k0 / (u.how.machine ? 0.75 : (u.how.horse ? RIDERS : TAKES)[u.fall[i]] * (0.85 + 0.3 * seat[o + 4])), 0, 1); if (u.down[i] === 1 && k === 1) continue;
-        if (fresh) { const at = march.pose(u, u.died[i], fallPose), st = at.s, w = standAt(u, i, at); if (dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); u.hill[i * 2] = (groundY(w[0] + 5, w[1]) - groundY(w[0] - 5, w[1])) / 10; u.hill[i * 2 + 1] = (groundY(w[0], w[1] + 5) - groundY(w[0], w[1] - 5)) / 10; }
+        if (fresh) { const at = march.pose(u, u.lost ? Math.min(u.died[i], u.lost[i]) : u.died[i], fallPose), st = at.s, w = standAt(u, i, at); if (dt) { w[0] = pos[p]; w[2 - 1] = pos[p + 2]; } else yaw[i] = B.frame.bearing + st[3] + seat[o + 2] * 40; pos[p] = w[0]; pos[p + 2] = w[1]; pos[p + 1] = groundY(w[0], w[1]); u.hill[i * 2] = (groundY(w[0] + 5, w[1]) - groundY(w[0] - 5, w[1])) / 10; u.hill[i * 2 + 1] = (groundY(w[0], w[1] + 5) - groundY(w[0], w[1] - 5)) / 10; }
         u.down[i] = Math.max(k, 0.001); move[m + 2] = u.how.machine ? 0 : -(1 + u.fall[i] + 0.98 * k); if (u.how.machine) move[m + 1] *= 0.8; continue;
       }
       u.down[i] = 0; live++;
+      if (u.lost && u.lost[i] <= t && t < u.back[i]) { if (!dt || !(u.still[i] === 1)) { const at = march.pose(u, u.lost[i], fallPose), w = standAt(u, i, at); pos[p] = w[0]; pos[p + 1] = groundY(w[0], w[1]); pos[p + 2] = w[1]; yaw[i] = B.frame.bearing + at.s[3] + seat[o + 2] * 4; move[m + 1] = move[m + 2] = 0; u.still[i] = 1; } sx += pos[p]; sz += pos[p + 2]; continue; } else if (u.still) u.still[i] = 0; // a gun that was taken stays where it is
       const c = u.companies.one[u.companyOf[i]], st = c.pose.s; if (closes) { const want = c.pose.odd ? 0 : Math.min(gaps[i % u.files], (i / u.files) | 0) * clamp(1.6 - st[9] * 2, 0, 1); u.step[i] = dt ? u.step[i] + clamp(want - u.step[i], -dt * 1.2, dt * 1.2) : want; } // whoever stands behind a fallen man steps up
       const back0 = march.front(c.pose, Math.max(0, seat[o + 1] - u.step[i] / Math.max(1, u.ranks - 1))), at0 = standAt(u, i, c.pose, c), face = B.frame.bearing + (u.up ? c.face : st[3]) + seat[o + 2] * (4 + st[9] * 22), helm = steers(u); let [x, z] = helm ? steer(u, i, at0[0], at0[1], face, c, dt) : at0; if (u.melee) { const a = i * 2, gx = u.goal[a] - u.lean[a], gz = u.goal[a + 1] - u.lean[a + 1], l = Math.hypot(gx, gz), q = l > 0.4 ? Math.min(1, 34 * dt / l, dt * 3) : 0; u.lean[a] += gx * q; u.lean[a + 1] += gz * q; x += u.lean[a]; z += u.lean[a + 1]; }
+      let lift = 0; if (u.walk) { const st = u.walk[i]; if (u.walk.fresh || st.x !== st.x) { st.x = x; st.z = z; st.busy = false; st.o = null; } walls.step(st, x, z, t, s, dt || 0.04, u.pace, seat[o + 4], seat[o + 5]); x = st.x; z = st.z; lift = st.lift; }
       const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (back0 < 0.12), edges * (a > 0.86), rear * (back0 > 0.86), all, u.throws[u.look[i]] ? Math.max(front, edges, rear) : 0) - (seat[o + 4] > 0.88 && u.n > 1 ? 0.7 : 0), 0, 1);
       // speed over the ground drives the stride, so feet push off instead of sliding
       let dx = 0, dz = 0; if (dt) { dx = (x - pos[p]) / dt; dz = (z - pos[p + 2]) / dt; }
@@ -533,8 +545,8 @@ function poseUnits(s, dt) {
       if (!helm) yaw[i] = dt && yaw[i] === yaw[i] ? turnTo(yaw[i], turn, ease) : turn;
       const g = move[m + 1], stride = u.size[i] * (horse ? 2.6 : 1.15) * Math.max(g, 0.25) * (g > 1 ? 1.35 : 1); move[m] = (move[m] + back * Math.min(v / stride, horse ? 3 : 3.3) * dt * 6.283) % 62.83;
       move[m + 2] += (fight - move[m + 2]) * ease; if (move[m + 2] < 0) move[m + 2] = 0;
-      pos[p] = x; pos[p + 1] = groundY(x, z); pos[p + 2] = z; sx += x; sz += z;
-    }
+      pos[p] = x; pos[p + 1] = (decks.any && u.fords ? decks.height(x, z, t, s) : null) ?? groundY(x, z) + lift; pos[p + 2] = z; sx += x; sz += z;
+    } if (u.walk) u.walk.fresh = false;
     if (live) { sx /= live; sz /= live; } else if (u.n === 1) { sx = pos[0]; sz = pos[2]; } u.fell = fell; u.mid.set(sx, groundY(sx, sz) + u.up + B.figure.height * (u.how.machine === 'sink' ? 4 : u.d.duel || u.d.marker ? 1.35 * u.d.size : 2.3), sz);
     u.gone = t < u.from || t >= u.until;  u.shown = !u.gone && (live > u.n * 0.06 || !!(u.d.duel || u.d.marker)) && Math.abs(sx) < T.half && Math.abs(sz) < T.half && !(u.d.labelFrom && t < mins(u.d.labelFrom));
   }
@@ -556,22 +568,35 @@ function drawWakes() {
   const o = new THREE.Object3D(); trail.forEach(([x, z, yaw, wide, long], i) => { o.position.set(x, T.water * EXAG + 0.25, z); o.rotation.set(0, -yaw * RAD, 0); o.scale.set(wide, 1, long); o.updateMatrix(); wakes.setMatrixAt(i, o.matrix); }); wakes.count = trail.length; wakes.instanceMatrix.needsUpdate = true; wakes.visible = trail.length > 0; wakes.material.color.set('#e9f3f4').multiplyScalar(1 - 0.65 * night); trail.length = 0;
 }
 const SEEN = PHONE ? 19 : 15;                         // how tall, in pixels, a figure should at least look
+// a bridge that breaks: the middle of the deck comes down in pieces and drifts off
+const breaks = []; let decks = null; // the bridges, crews.js
+function buildBreaks() {
+  for (const p of B.places) { if (p.kind !== 'bridge' || p.broke === undefined) continue; const [x, z, len, wide, a] = p.deck; let lo = 0, hi = total; for (let i = 0; i < 26; i++) { const q = (lo + hi) / 2; clockAt(q) < p.broke ? lo = q : hi = q; }
+    const mat = new THREE.MeshLambertMaterial({ color: p.style === 'wood' || p.pontoon ? '#8a6c48' : '#b9ab90' }), n = 9, top = p.things[0].position.y, list = Array.from({ length: n }, (_, i) => { const l = ((i + 0.5) / n - 0.5) * len * 0.68, m = new THREE.Mesh(new THREE.BoxGeometry(len * 0.68 / n * 0.95, 2.4, p.pontoon ? 9 : 20), mat); m.visible = false; m.castShadow = true; scene.add(m); return { m, x: x + Math.cos(a) * l, z: z - Math.sin(a) * l, wait: Math.abs(i - (n - 1) / 2) * 0.13 + hash(i * 3.3) * 0.15, roll: hash(i * 7.1) - 0.5, tip: hash(i * 5.7) - 0.5 }; });
+    decks.list.find(d => d.p === p).sec = hi; breaks.push({ p, sec: hi, list, top, a, x, z, len, wide, water: groundY(x, z), wet: -1 }); }
+}
+const overBreak = (x, z) => breaks.some(b => { const dx = x - b.x, dz = z - b.z; return sec >= b.sec && Math.abs(dx * Math.cos(b.a) - dz * Math.sin(b.a)) < b.len * 0.36 && Math.abs(dx * Math.sin(b.a) + dz * Math.cos(b.a)) < b.wide / 2 + 14; });
+function breakBridges(dt) {
+  for (const b of breaks) { const s = sec - b.sec; b.list.forEach((q, i) => { q.m.visible = s >= 0 && s < 14; if (!q.m.visible) return; const k = Math.max(0, s - q.wait), drop = 60 * k * k, low = b.water - 1 - Math.max(0, k - 2) * 0.5, y = Math.max(b.top - drop, low), in1 = y <= low + 0.01, turn = Math.min(1, k * 1.6); q.m.position.set(q.x + Math.sin(b.a) * (in1 ? k * 5 : 0), y, q.z + Math.cos(b.a) * (in1 ? k * 5 : 0)); q.m.rotation.set(q.roll * 0.9 * turn, b.a + q.tip * 0.7 * turn, q.tip * 0.8 * turn, 'YXZ');
+      if (dt && k > 0.1 && k < 1.6 && Math.random() < dt * 6) puff(q.x + (Math.random() - 0.5) * 24, b.water + 4, q.z + (Math.random() - 0.5) * 24, { size: 12 + Math.random() * 14, life: 0.7 + Math.random() * 0.6, rise: 20, smoke: 1 }); }); }
+}
+let gangs = null; // crews.js: the men who left their guns
 function fillMeshes() {                 // write the figures into the detailed or the plain mesh, by distance from the camera
   const near = PHONE ? 240 : innerWidth > 600 ? 520 : 300, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2)), least = SEEN / tall, cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
   const crowd = PHONE ? clamp(Math.sqrt(units.reduce((a, u) => a + (u.gone || u.how.machine ? 0 : u.n), 0) / 3500), 1, 2) : 1; // a phone draws at most about 3,500 men, a little larger
-  for (const u of units) {
+  for (const u of gangs ? units.concat(gangs.gangs) : units) {
     if (u.d.tied) tieShips(u, clockAt(sec));
     const fill = u.meshes.map(() => [0, 0]), H = B.figure.height * (u.d.size || 1), most = u.how.machine ? 2.2 : 4.5, few = Math.min(1, 6 / u.n);
     const grow = q => clamp(q * least / H, 1, most); u.big = grow(u.mid.distanceTo(camera.position));
     for (let i = 0; i < u.n && !u.gone; i++) {
-      const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : crowd > 1 ? Math.max(grow(away), lerp(1, crowd, clamp((away - 240) / 500, 0, 1))) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
+      if (u.off && u.off[i]) continue; const p = i * 3, x = u.pos[p], y = u.pos[p + 1], z = u.pos[p + 2], l = u.bareAt && (u.down[i] || u.still[i]) ? u.bareAt[u.look[i]] : u.hauled && !u.down[i] && T.at(x, z) > T.water + 0.5 ? u.hauled : u.afloat && T.at(x, z) <= T.water + 0.45 ? u.afloat : u.look[i], away = Math.sqrt((x - cx) ** 2 + (y - cy) ** 2 + (z - cz) ** 2), big = u.bound ? Math.min(1.3, grow(away)) : crowd > 1 ? Math.max(grow(away), lerp(1, crowd, clamp((away - 240) / 500, 0, 1))) : grow(away), keep = Math.max(few, 1 / (big * big)), sails = u.ferry && l === u.afloat, come = sails ? (u.stay[i] < u.ferry && !u.down[i] ? 1 : 0) : u.bound ? 1 : big > 1 ? clamp((keep * 1.06 - u.stay[i]) / (keep * 0.06), 0, 1) : 1, show = 0.6 + 0.4 * come; // never drawn tiny
       if (!come) continue;
       const far = away > near ? 1 : 0, mesh = u.meshes[l][far], k = fill[l][far]++; // larger than life when far away, so an army stays visible
       const M = mesh.instanceMatrix.array, o = k * 16, h = u.size[i] * big * show, a = -u.yaw[i] * RAD, sn = Math.sin(a), cs = Math.cos(a), d = u.down[i];
-      const wreck = d && u.how.machine, fall = wreck ? { wreck: 0.12, sink: 0.45, crash: 0.5 }[wreck] * d : 0, cf = Math.cos(fall), sf = Math.sin(fall);
+      const wreck = d && !(u.lost && u.lost[i] < u.died[i]) && u.how.machine, fall = wreck ? { wreck: 0.12, sink: 0.45, crash: 0.5 }[wreck] * d : 0, cf = Math.cos(fall), sf = Math.sin(fall);
       M[o] = cs * h; M[o + 1] = 0; M[o + 2] = -sn * h; M[o + 4] = sf * sn * h; M[o + 5] = cf * h; M[o + 6] = sf * cs * h; M[o + 8] = cf * sn * h; M[o + 9] = -sf * h; M[o + 10] = cf * cs * h;
       if (d && !wreck) { const e = Math.min(1, d * 1.5), gx = clamp(u.hill[i * 2], -1, 1) * e, gz = clamp(u.hill[i * 2 + 1], -1, 1) * e; M[o + 1] = (cs * gx - sn * gz) * h; M[o + 9] = (sn * gx + cs * gz) * h; M[o + 4] = -gx * h; M[o + 6] = -gz * h; } // the fallen lie along the slope
-      M[o + 3] = M[o + 7] = M[o + 11] = 0; M[o + 12] = x; M[o + 13] = y - (u.wades && !sails && T.at(x, z) <= T.water ? h * 0.3 : 0) + (B.land.swell && u.d.kind === 'ship' ? Math.sin((x * 0.86 + z * 0.5) / 34 + Figures.clock.value * 0.5) * h * 0.22 * B.land.swell : 0) + u.up * (1 - d * d) * (0.8 + 0.4 * u.seat[i * 6 + 4]) + (wreck === 'sink' ? -h * 1.6 * d * d : 0); M[o + 14] = z; M[o + 15] = 1;
+      M[o + 3] = M[o + 7] = M[o + 11] = 0; M[o + 12] = x; M[o + 13] = y - (u.fords && !(sky3?.ice > 0.5) && (bed && inRiver(x, z) && !(decks.any && decks.height(x, z, clockAt(sec), sec) !== null) || breaks.length && overBreak(x, z)) ? h * (u.cause?.[i] === 'drown' && d ? d < 0.35 ? (y - breaks[0].p.floor) / h * (1 - (d / 0.35) ** 2) : 1.4 * (d - 0.35) / 0.65 : 0.42 + 0.6 * d) : 0) - (u.wades && !sails && T.at(x, z) <= T.water ? h * 0.3 : 0) + (B.land.swell && u.d.kind === 'ship' ? Math.sin((x * 0.86 + z * 0.5) / 34 + Figures.clock.value * 0.5) * h * 0.22 * B.land.swell : 0) + u.up * (1 - d * d) * (0.8 + 0.4 * u.seat[i * 6 + 4]) + (wreck === 'sink' ? -h * 1.6 * d * d : 0); M[o + 14] = z; M[o + 15] = 1;
       if (u.helm && !d && l !== u.hauled) { const s = Math.hypot(u.helm[i * 3], u.helm[i * 3 + 1]); if (s > 9) trail.push([x, z, u.yaw[i], h * (0.9 + s / 110), h * clamp(2 + s / 14, 2, 9)]); }
       const c = mesh.instanceColor.array, tone = (0.84 + 0.32 * u.seat[i * 6 + 4]) * (wreck ? 1 - 0.6 * d : d ? 1 - 0.2 * d : 1); c[k * 3] = tone; c[k * 3 + 1] = tone * 0.99; c[k * 3 + 2] = tone * 0.97;
       const w = mesh.geometry.attributes.move.array; for (let q = 0; q < 4; q++) w[k * 4 + q] = u.move[i * 4 + q];
@@ -605,18 +630,19 @@ function buildPlaces() {
 }
 // a wall with towers and battlements, or a trench with its bank of earth, along a line of [r, f] points
 function buildLine(p, dryAt) {
-  const trench = p.kind === 'trench', high = p.height || (trench ? 5 : 24), breaches = trench ? [] : (p.breaches || []).map(b => ({ ...b, at: field(b.r, b.f), t0: mins(b.from), t1: b.open || b.until ? mins(b.open || b.until) : mins(b.from) + 2, half: (b.width || 80) / 2 })), step = trench ? 14 : breaches.length ? 9 : 20, spots = [], towers = [];
+  const holes = p.kind === 'trench' ? [] : walls.walls.find(W => W.p === p)?.holes.filter(o => !/breach|end/.test(o.kind)) || [], gates = holes.filter(o => o.kind === 'gate'); for (const o of holes) buildCrossing(o, p);
+  const trench = p.kind === 'trench', high = p.height || (trench ? 5 : 24), breaches = trench ? [] : (p.breaches || []).map(b => ({ ...b, at: field(b.r, b.f), t0: mins(b.from), t1: b.open || b.until ? mins(b.open || b.until) : mins(b.from) + 2, half: (b.width || 80) / 2 })), step = trench ? 14 : breaches.length || holes.length ? 9 : 20, spots = [], towers = [];
   for (let k = 1; k < p.line.length; k++) {
     const [a, b] = [p.line[k - 1], p.line[k]], len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(len / step));
-    for (let i = 0; i < n; i++) { const at = q => field(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), v = at(i), w = at(i + 1); if (T.at(v.x, v.z) <= T.water - 1 || (B.river && !dryAt(v) && T.at(v.x, v.z) > T.water)) continue; spots.push([v, w]); if (i % (step === 9 ? 15 : 7) === 0) towers.push([v, w]); }
+    for (let i = 0; i < n; i++) { const at = q => field(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), v = at(i), w = at(i + 1); if (gates.some(o => Math.abs(walls.nearest(o.W, (v.x + w.x) / 2, (v.z + w.z) / 2).s - o.s) < o.half + 1)) continue; if (T.at(v.x, v.z) <= T.water - 1 || (B.river && !dryAt(v) && T.at(v.x, v.z) > T.water)) continue; spots.push([v, w]); if (i % (step === 9 ? 15 : 7) === 0 && !holes.some(o => Math.abs(walls.nearest(o.W, v.x, v.z).s - o.s) < o.half + 16)) towers.push([v, w]); }
     if (k === p.line.length - 1) towers.push([field(...b), field(...a)]);
   }
   const plainWall = p.style === 'plain', stone = new THREE.MeshLambertMaterial({ color: p.color || (trench ? '#7d6846' : '#c3b08c') }), o = new THREE.Object3D();
   const lay = (list, geo, size, up, side = 0) => { const m = new THREE.InstancedMesh(geo, stone, list.length); m.castShadow = m.receiveShadow = true; list.forEach(([v, w], i) => { const len = Math.hypot(w.x - v.x, w.z - v.z), dx = (w.z - v.z) / (len || 1), dz = -(w.x - v.x) / (len || 1); o.position.set((v.x + w.x) / 2 + dx * side, (v.y + w.y) / 2 + up, (v.z + w.z) / 2 + dz * side); o.rotation.set(0, Math.atan2(w.x - v.x, w.z - v.z), 0); o.scale.set(size[0], size[1], size[2] || len * 1.04); o.updateMatrix(); m.setMatrixAt(i, o.matrix); if (breaches.length) { const b = breaches.find(b => Math.hypot(o.position.x - b.at.x, o.position.z - b.at.z) < b.half + 7); if (b) falls3.push({ m, i, b, pos: o.position.clone(), turn: o.rotation.y, size: o.scale.clone(), base: (v.y + w.y) / 2 - 7, off: Math.hypot(o.position.x - b.at.x, o.position.z - b.at.z) / b.half, was: -1 }); } }); m.frustumCulled = false; scene.add(m); };
-  if (p.style === 'wagons') return ringWagons(p, breaches);
+  if (p.style === 'wagons') return ringWagons(p, gates);
   if (p.style === 'palisade') { // a fence of pointed logs
     const logs = spots.flatMap(([v, w], i) => { const n = Math.max(1, Math.round(Math.hypot(w.x - v.x, w.z - v.z) / 3.4)); return Array.from({ length: n }, (_, q) => [lerp(v.x, w.x, q / n), lerp(v.z, w.z, q / n), i * 31 + q]); }), geo = new THREE.CylinderGeometry(1.5, 1.7, 1, 6).translate(0, 0.5, 0), tip = geo.attributes.position; for (let i = 0; i < tip.count; i++) if (tip.getY(i) > 0.9) tip.setXYZ(i, tip.getX(i) * 0.25, 1.12, tip.getZ(i) * 0.25);
-    const m = new THREE.InstancedMesh(geo, new THREE.MeshLambertMaterial({ color: p.color || '#7a5a3a' }), logs.length); m.castShadow = true; m.frustumCulled = false; const h = p.height || B.figure.height * 1.5; logs.forEach(([x, z, k], i) => { o.position.set(x, groundY(x, z) - 1, z); o.rotation.set((hash(k) - 0.5) * 0.08, hash(k + 3) * 6, (hash(k + 5) - 0.5) * 0.08); o.scale.set(1, h * (0.9 + 0.2 * hash(k + 9)), 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); scene.add(m); return;
+    const m = new THREE.InstancedMesh(geo, new THREE.MeshLambertMaterial({ color: p.color || '#7a5a3a' }), logs.length); m.castShadow = true; m.frustumCulled = false; const h = m.userData.high = p.height || B.figure.height * 1.5; m.userData.logs = breaches.map(b => ({ b, was: -1, list: logs.flatMap(([x, z, k], i) => Math.hypot(x - b.at.x, z - b.at.z) < b.half ? [[i, x, z, k]] : []) })); if (breaches.length) fences.push(m); logs.forEach(([x, z, k], i) => { o.position.set(x, groundY(x, z) - 1, z); o.rotation.set((hash(k) - 0.5) * 0.08, hash(k + 3) * 6, (hash(k + 5) - 0.5) * 0.08); o.scale.set(1, h * (0.9 + 0.2 * hash(k + 9)), 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); scene.add(m); return;
   }
   for (const b of breaches) buildRubble(b, stone, p.line);
   const box = new THREE.BoxGeometry(1, 1, 1);
@@ -631,8 +657,25 @@ function buildChain(p) {
   pts.forEach(([x, z], i) => { const q = pts[Math.min(i + 1, pts.length - 1)], r = pts[Math.max(0, i - 1)], turn = Math.atan2(q[0] - r[0], q[1] - r[1]); o.position.set(x, y + 0.8, z); o.rotation.set(0, turn + Math.PI / 2, 0); o.scale.setScalar(1); o.updateMatrix(); log.setMatrixAt(i, o.matrix); if (q !== pts[i]) { o.position.set((x + q[0]) / 2, y + 4, (z + q[1]) / 2); o.rotation.set(0, Math.atan2(q[0] - x, q[1] - z), 0); o.scale.set(1, 1, Math.hypot(q[0] - x, q[1] - z) + 2); o.updateMatrix(); iron.setMatrixAt(i, o.matrix); } });
   log.castShadow = iron.castShadow = true; log.frustumCulled = iron.frustumCulled = false; scene.add(log, iron);
 }
+// ---- ways through or over a wall: "crossings" in the battle file (walls.js)
+function buildCrossing(o, p) {
+  const { W } = o, H = B.figure.height, side = o.from || 1, high = W.high, mid = walls.place(W, o.s, 0, [0, 0]), e1 = walls.place(W, o.s - o.half, 0, [0, 0]), e2 = walls.place(W, o.s + o.half, 0, [0, 0]), dx = e2[0] - e1[0], dz = e2[1] - e1[1], len = Math.hypot(dx, dz) || 1, ux = dx / len, uz = dz / len, turn = Math.atan2(-uz, ux), nx = -uz * side, nz = ux * side, had = scene.children.length;
+  const wood = new THREE.MeshLambertMaterial({ color: '#7a5836' }), stone = new THREE.MeshLambertMaterial({ color: p.color || (/palisade|wagons/.test(p.style) ? '#7a5a3a' : '#b9a581') }), box = (w, h, d, x, y, z, mat, a = turn) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); m.rotation.y = a; m.castShadow = m.receiveShadow = true; scene.add(m); return m; };
+  if (o.kind === 'gate') { // two posts or towers, a lintel over it when the wall is high enough, two leaves that swing inwards
+    if (p.style === 'wagons') return; const post = /palisade|plain/.test(p.style || '') ? 5 : 16, tall = post > 5 ? Math.max(high * 1.35, H * 1.7) : high * 1.15; for (const [x, z, s] of [[...e1, -1], [...e2, 1]]) { box(post, tall + 14, post, x + ux * s * post * 0.4, groundY(x, z) + tall / 2 - 7, z + uz * s * post * 0.4, stone); if (post > 5) box(post + 4, 4, post + 4, x + ux * s * post * 0.4, groundY(x, z) + tall + 1, z + uz * s * post * 0.4, stone); }
+    const door = Math.min(Math.max(high * 0.9, H * 1.1), tall); if (tall > H * 1.4 && post > 5) box(len, Math.max(3, tall - H * 1.3), 9, mid[0], groundY(...mid) + H * 1.3 + Math.max(3, tall - H * 1.3) / 2, mid[1], stone);
+    for (const [x, z, s] of [[...e1, 1], [...e2, -1]]) { const g = new THREE.BoxGeometry(len / 2, Math.min(door, H * 1.35), 1.6).translate(len / 4 * s, Math.min(door, H * 1.35) / 2, 0), leaf = new THREE.Mesh(g, wood); leaf.position.set(x, groundY(x, z), z); leaf.rotation.y = turn; leaf.castShadow = true; scene.add(leaf); doors.push({ leaf, turn, way: s * side, o, was: -1 }); }
+    return;
+  }
+  if (o.kind === 'ladders' && !B.places.some(q => q.kind === 'ladders' && q.line?.some(v => walls.nearest(W, ...T.world(...v)).d < 40 && Math.hypot(v[0] - o.c.r, v[1] - o.c.f) < o.half + 80))) { const off = (k, d) => T.world ? [k[0] + nx * d, k[1] + nz * d] : k, a = off(e1, 4.5 + high * 0.17), b = off(e2, 4.5 + high * 0.17), [r0, f0] = framed(a), [r1, f1] = framed(b); buildAlong({ kind: 'ladders', line: [[r0, f0], [r1, f1]], height: high * 1.22, lean: -side }); }
+  if (o.kind === 'tower' && !B.units.some(u => u.look.some(l => /siege-tower/.test(l[0])))) { const x = mid[0] + nx * 13, z = mid[1] + nz * 13, y = groundY(x, z), up = high + H * 0.3; box(15, up, 15, x, y + up / 2 + 2, z, wood); for (const a of [-6, 6]) for (const b of [-6, 6]) box(1.6, H * 1.3, 1.6, x + ux * a + nx * b, y + up + H * 0.65, z + uz * a + nz * b, wood); box(17, 1.5, 17, x, y + up + H * 1.3, z, wood); box(13, 1.4, 14, mid[0] + nx * 2, y + high + 2.5, mid[1] + nz * 2, wood); }
+  if (o.kind === 'ramp') { const L = high * 2.6, wide = len / 2, at = (a, b) => { const x = mid[0] + ux * a + nx * b, z = mid[1] + uz * a + nz * b; return [x, groundY(x, z), z]; }, V = [], add = (...q) => V.push(...q.flat()); const top = groundY(...mid) + high + 0.5, A = at(-wide, 0), C = at(wide, 0), D = at(-wide, L), E = at(wide, L), A0 = at(-wide * 1.4 - high * 0.5, 0), C0 = at(wide * 1.4 + high * 0.5, 0); A[1] = C[1] = top; D[1] += 0.4; E[1] += 0.4; add(A, D, E, A, E, C, A, A0, D, C, E, C0); // the slope and both flanks
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(V, 3)); g.computeVertexNormals(); const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ color: new THREE.Color(B.land.soil).multiplyScalar(0.8), side: THREE.DoubleSide })); m.receiveShadow = true; scene.add(m); }
+  const list = scene.children.slice(had); if (o.c.from && o.kind !== 'ramp' || o.c.until && o.kind !== 'ramp') passing.push({ list, o });
+}
+const passing = [], framed = ([x, z]) => { const a = B.frame.bearing * RAD, sn = Math.sin(a), cs = Math.cos(a); return [x * cs + z * sn, x * sn - z * cs]; };
 // ---- walls that fall: the pieces of a wall inside a breach, and the rubble that grows as they come down
-const falls3 = [], rubble = [];
+const falls3 = [], rubble = [], fences = [], doors = [];
 function buildRubble(b, stone, line) {
   let best = 1e9, dir = [1, 0]; for (let k = 1; k < line.length; k++) { const d = segDist(b.r, b.f, line[k - 1], line[k]); if (d < best) { best = d; const [x0, z0] = T.world(...line[k - 1]), [x1, z1] = T.world(...line[k]), l = Math.hypot(x1 - x0, z1 - z0) || 1; dir = [(x1 - x0) / l, (z1 - z0) / l]; } }
   const n = Math.round(b.half * 6), m = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1, 0), stone, n), at = []; m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m);
@@ -642,8 +685,10 @@ function buildRubble(b, stone, line) {
 const fallen = (b, t) => clamp((t - b.t0) / (b.t1 - b.t0), 0, 1);
 // places that are only there for a while: "from" and "until" are clock times. A bridge leaves its stumps behind
 const standing = (p, t) => (!p.from || t >= mins(p.from)) && (!p.until || t < mins(p.until));
-function comeAndGo(t) { for (const f of floods) f.m.visible = t >= f.t; fellTrees(t); wreckCamps(t); for (const p of B.places) if (p.from || p.until) { const on = standing(p, t), was = p.until && t >= mins(p.until); p.there = on || was && !!p.stumps; for (const m of p.things || []) m.visible = on; if (p.stumps) p.stumps.visible = was; } }
+function comeAndGo(t) { for (const q of passing) { const on = t >= q.o.t0 - 6 && t < q.o.t1 + 6; for (const m of q.list) m.visible = on; } for (const f of floods) f.m.visible = t >= f.t; fellTrees(t); wreckCamps(t); for (const p of B.places) if (p.from || p.until) { const on = standing(p, t), was = p.until && t >= mins(p.until); p.there = on || was && !!p.stumps; for (const m of p.things || []) m.visible = on; if (p.stumps) p.stumps.visible = was; } }
 function crumble(t) {
+  for (const d of doors) { const near = Math.min(t - d.o.t0, d.o.t1 - t), k = clamp(near / 1.5 + 1, 0, 1); if (k === d.was) continue; d.was = k; d.leaf.rotation.y = d.turn + d.way * k * 1.75; }
+  for (const m of fences) for (const f of m.userData.logs) { const k = fallen(f.b, t); if (k === f.was) continue; f.was = k; const o = new THREE.Object3D(), h = m.userData.high; for (const [i, x, z, q] of f.list) { const g = clamp((k - hash(q + 1) * 0.6) / 0.4, 0, 1); o.position.set(x, groundY(x, z) - 1, z); o.rotation.set(g * 1.45 * (hash(q) < 0.5 ? 1 : -1), hash(q + 3) * 6 * g, 0); o.scale.set(1, h * (0.9 + 0.2 * hash(q + 9)) * (1 - 0.4 * g), 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); } m.instanceMatrix.needsUpdate = true; }
   if (!rubble.length) return; const o = new THREE.Object3D();
   for (const f of falls3) {
     const k = fallen(f.b, t); if (k === f.was) continue; f.was = k; const h = hash(f.i * 4.3 + f.b.r), part = clamp((k - 0.55 * h * (0.4 + f.off * 0.6)) / 0.4, 0, 1), left = f.off > 1 ? 0.45 + 0.3 * h : 0.04 + 0.16 * h + 0.3 * Math.max(0, f.off - 0.7), s = lerp(1, left, part * part);
@@ -658,13 +703,13 @@ function buildLogs(p) {
   pts.forEach(([x, z, turn], i) => { o.position.set(x, groundY(x, z) + 0.7, z); o.rotation.set(0, turn + (hash(i) - 0.5) * 0.12, 0); o.scale.set((p.width || 30) * (0.9 + 0.2 * hash(i + 0.5)), 1, 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.setScalar(0.8 + 0.4 * hash(i * 1.7))); }); scene.add(m);
 }
 // sharpened stakes that point at the enemy, who is on the left of the line; "beach" makes them crossed steel bars and logs against landing craft, "abatis" felled trees
-function ringWagons(p) { // carts or covered wagons end to end, tied together with chains or ropes
+function ringWagons(p, gates) { // carts or covered wagons end to end, tied together with chains or ropes
   const H = B.figure.height, L = H * 2.3, list = [], covered = p.cover ?? true, parts = [], c = new THREE.Color(), put = (g, color) => { c.set(color); const q = g.index ? g.toNonIndexed() : g; parts.push([q, [c.r, c.g, c.b]]); }, wood = '#7d5c3a';
   put(new THREE.BoxGeometry(L * 0.78, H * 0.12, H * 0.6).translate(0, H * 0.45, 0), wood); for (const s of [-1, 1]) put(new THREE.BoxGeometry(L * 0.78, H * 0.28, H * 0.05).translate(0, H * 0.6, s * H * 0.3), '#8f6c45');
   for (const x of covered ? [-L * 0.27, L * 0.27] : [0]) for (const s of [-1, 1]) put(new THREE.CylinderGeometry(H * 0.36, H * 0.36, H * 0.07, 12).rotateX(Math.PI / 2).translate(x, H * 0.36, s * H * 0.38), '#4f3a26');
   if (covered) put(new THREE.CylinderGeometry(H * 0.36, H * 0.36, L * 0.76, 10, 1, false, 0, Math.PI).rotateZ(Math.PI / 2).translate(0, H * 0.68, 0), '#efe7d4'); put(new THREE.CylinderGeometry(H * 0.02, H * 0.02, L * 0.34, 4).rotateZ(Math.PI / 2).translate(L * 0.5, H * 0.42, 0), covered ? '#cdb98c' : '#4a4f54');
   const g = new THREE.BufferGeometry(); for (const n of ['position', 'normal']) g.setAttribute(n, new THREE.Float32BufferAttribute(parts.flatMap(([q]) => [...q.attributes[n].array]), 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(parts.flatMap(([q, k]) => Array.from({ length: q.attributes.position.count }, () => k).flat()), 3));
-  for (let k = 1; k < p.line.length; k++) { const a = p.line[k - 1], b = p.line[k], len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(len / L)); for (let i = 0; i < n; i++) { const at = q => T.world(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), [x, z] = at(i + 0.5), [x1, z1] = at(i), [x2, z2] = at(i + 1); list.push([x, z, Math.atan2(-(z2 - z1), x2 - x1)]); } }
+  for (let k = 1; k < p.line.length; k++) { const a = p.line[k - 1], b = p.line[k], len = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(len / L)); for (let i = 0; i < n; i++) { const at = q => T.world(lerp(a[0], b[0], q / n), lerp(a[1], b[1], q / n)), [x, z] = at(i + 0.5), [x1, z1] = at(i), [x2, z2] = at(i + 1); if (!gates.some(o => Math.abs(walls.nearest(o.W, x, z).s - o.s) < o.half)) list.push([x, z, Math.atan2(-(z2 - z1), x2 - x1)]); } }
   const m = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), list.length), o = new THREE.Object3D(); m.castShadow = true; m.frustumCulled = false; list.forEach(([x, z, turn], i) => { o.position.set(x, groundY(x, z), z); o.rotation.set(0, turn + (hash(i) - 0.5) * 0.12, 0); o.updateMatrix(); m.setMatrixAt(i, o.matrix); }); scene.add(m);
 }
 function buildStakes(p) {
@@ -756,13 +801,15 @@ function info(title, lines, small) {
 }
 const v3 = new THREE.Vector3();
 const solidAreas = () => ['bar', 'tools', 'menu', 'info', 'over', 'unitkey'].map(i => $(i)).filter(e => !e.hidden && e.offsetWidth).map(e => [e.offsetLeft, e.offsetTop, e.offsetWidth, e.offsetHeight]);
+let hover = null; // where the mouse is, for the names of small units
+if (!PHONE) { $('stage').addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || e.buttons) return; const b = $('stage').getBoundingClientRect(), p = [e.clientX - b.left, e.clientY - b.top]; if (hover && Math.hypot(p[0] - hover[0], p[1] - hover[1]) < 18) return; hover = p; dirty = true; }); $('stage').addEventListener('pointerleave', () => { hover = null; dirty = true; }); }
 function placeTags() {
   const W = $('stage').clientWidth, H = $('stage').clientHeight, used = solidAreas(), top = 4, free = cover(), low = H - free.low, left = free.x0 + 2, right = free.x1 - 2;
-  // on a phone only the most important names: who fights now, large units, and whoever already has a name, so that names do not flicker
-  const t0 = clockAt(sec), big = Math.max(...units.map(u => u.d.men)), worth = t => !PHONE ? t.rank : t.u ? 10 + (t.u.d.duel || t.u.d.marker ? 20 : 0) + (t.u.fights.some(([a, b]) => t0 >= a && t0 < b) ? 6 : 0) + 5 * Math.sqrt(t.u.d.men / big) + (t.on ? 2 : 0) : t.rank;
-  let room = PHONE ? clamp(Math.round((right - left) * low / (flat ? 21000 : 30000)), 3, 9) : 1e9, spare = PHONE ? 2 : 1e9;
+  // only the most important names, fewer on a phone: who fights now, large units, and whoever already has a name, so that names do not flicker
+  const t0 = clockAt(sec), big = Math.max(...units.map(u => u.d.men)), worth = t => t.u ? 10 + (t.u.d.duel || t.u.d.marker ? 20 : 0) + (t.u.fights.some(([a, b]) => t0 >= a && t0 < b) ? 6 : 0) + 5 * Math.sqrt(t.u.d.men / big) + (t.on ? 2 : 0) : t.rank;
+  let room = PHONE ? clamp(Math.round((right - left) * low / (flat ? 21000 : 30000)), 3, 9) : clamp(Math.round((right - left) * low / 42000), 5, 16), spare = PHONE ? 2 : 1e9; const by = (x, y) => hover && Math.abs(x - hover[0]) < 110 && Math.abs(y - hover[1]) < 70; // the other names come up near the pointer
   for (const t of [...tags].map(t => [worth(t), t]).sort((a, b) => b[0] - a[0]).map(q => q[1])) {
-    let ok = t.show() && (t.u ? room : spare) > 0; t.on = false;
+    const spot = (t.u ? room : spare) > 0; let ok = t.show() && (spot || !!hover); t.on = false;
     if (ok) {
       let x, y;
       if (flat) {
@@ -787,8 +834,8 @@ function placeTags() {
       if (ok) {
         let yy = y; const hit = () => used.find(q => x < q[0] + q[2] + 4 && x + t.w + 4 > q[0] && yy < q[1] + q[3] + 3 && yy + tall + 1 > q[1]);
         for (let k = 0, q; k < 4 && (q = hit()); k++) yy = q[1] - 28;
-        ok = !hit() && y - yy < (PHONE ? 34 : 90) && yy > top;
-        if (ok) { t.on = true; if (t.u) room--; else spare--; used.push([x, yy, t.w, tall]); t.b.style.transform = `translate(${x.toFixed(1)}px,${yy.toFixed(1)}px)`; }
+        ok = !hit() && y - yy < (PHONE ? 34 : 90) && yy > top && (spot || by(x + t.w / 2, yy + 10));
+        if (ok) { t.on = spot; if (!spot); else if (t.u) room--; else spare--; used.push([x, yy, t.w, tall]); t.b.style.transform = `translate(${x.toFixed(1)}px,${yy.toFixed(1)}px)`; }
       }
     }
     t.b.style.visibility = ok ? 'visible' : 'hidden';
@@ -810,6 +857,7 @@ function setTime(s, dt = 0) {
   const five = Math.round(t / 5) * 5; $('clock').textContent = p.when ? p.when : B.clock === 'days' ? 'Time shortened' : `About ${(five / 60) | 0}:${String(five % 60).padStart(2, '0')}, estimated`;
   $('scrub').value = sec; $('scrub').setAttribute('aria-valuetext', `${$('clock').textContent}. ${p.title}`);
   if (!dt) { poseUnits(Math.max(0, sec - 0.05), 0); poseUnits(sec, 0.05); poseUnits(sec, 0); settleGait(); } else poseUnits(sec, dt);
+  gangs?.step(sec, dt); breakBridges(dt);
   crumble(t); comeAndGo(t); decay(t); light(t); showEffects(t); $('air').textContent = sky3.entry ? WEATHER.words[sky3.entry.weather] : ''; if (tally) tally(); renderer.shadowMap.needsUpdate = true; dirty = true;
 }
 // after a jump on the timeline, show each figure in the stride it would be in
@@ -1155,11 +1203,11 @@ function blowDust(dt) {
   if (!dust.visible || !dt) return;
   dust.material.uniforms.px.value = renderer.domElement.height / (2 * Math.tan(camera.fov * RAD / 2));
   for (let k = 0, made = 0; k < 160 && made < 9; k++) {
-    const u = units[(Math.random() * units.length) | 0], i = (Math.random() * u.n) | 0, g = u.move[i * 4 + 1]; if (u.gone || u.down[i] || g < 0.55 || (u.how.machine && !u.how.dust) || B.land.water !== undefined && T.at(u.pos[i * 3], u.pos[i * 3 + 2]) <= T.water) continue;
+    const u = units[(Math.random() * units.length) | 0], i = (Math.random() * u.n) | 0, g = u.move[i * 4 + 1]; if (u.gone || u.down[i] || g < 0.55 || (u.how.machine && !u.how.dust) || bed && inRiver(u.pos[i * 3], u.pos[i * 3 + 2]) || B.land.water !== undefined && T.at(u.pos[i * 3], u.pos[i * 3 + 2]) <= T.water) continue;
     const p = puffs[puffNext = (puffNext + 1) % puffs.length]; made++;
     Object.assign(p, { age: 0, rise: 5, smoke: 0, life: 1 + Math.random(), x: u.pos[i * 3], y: u.pos[i * 3 + 1] + 3, z: u.pos[i * 3 + 2], size: (u.how.horse ? 30 : 18) * (0.6 + g * 0.5) });
   }
-  for (const { b } of rubble) { const k = fallen(b, clockAt(sec)); if (k > 0 && k < 1) for (let q = 0; q < 2; q++) { const p = puffs[puffNext = (puffNext + 1) % puffs.length], a = (Math.random() * 2 - 1) * b.half; Object.assign(p, { age: 0, rise: 5, smoke: 0.4, life: 1.5 + Math.random() * 1.5, x: b.at.x + b.dir[0] * a, y: b.at.y + 6 + Math.random() * 10, z: b.at.z + b.dir[1] * a, size: 40 + Math.random() * 30 }); } } // dust of a falling wall
+  for (const { b } of rubble) { const k = fallen(b, clockAt(sec)); if (k > 0 && k < 1) for (let q = 0; q < (k > 0.5 ? 4 : 2); q++) { const p = puffs[puffNext = (puffNext + 1) % puffs.length], a = (Math.random() * 2 - 1) * b.half; Object.assign(p, { age: 0, rise: 5, smoke: 0.4, life: 1.5 + Math.random() * 1.5, x: b.at.x + b.dir[0] * a, y: b.at.y + 6 + Math.random() * 10, z: b.at.z + b.dir[1] * a, size: 45 + 45 * k + Math.random() * 40 }); } } // dust of a falling wall
   stepEffects(dt, clockAt(sec)); dropBombs(dt); for (const p of B.places) if (p.fires?.length) for (let k = 0; k < 2; k++) if (Math.random() < dt * 14) { const [x, y, z] = p.fires[(Math.random() * p.fires.length) | 0]; puff(x, y + 14, z, { smoke: 2, life: 3 + Math.random() * 3, size: 60 + Math.random() * 50, rise: 26 }); } // burning houses
   const P = dust.geometry.attributes.position, Q = dust.geometry.attributes.puff;
   puffs.forEach((p, i) => { p.age += dt; const k = p.age / p.life; p.x += ((B.wind || [0, 0])[0] + (p.vx || 0)) * dt; p.z -= ((B.wind || [0, 0])[1] - (p.vz || 0)) * dt; p.y += (p.rise || 5) * dt; P.setXYZ(i, p.x, p.y, p.z); Q.setXYZ(i, p.size * (0.6 + 1.5 * k), k < 1 ? (p.smoke > 3.5 ? 0.75 : p.smoke > 2.5 ? 0.95 : p.smoke ? 0.62 : 0.34) * Math.sin(Math.PI * Math.min(1, k * 0.85 + 0.12)) : 0, p.smoke || 0); });
@@ -1233,7 +1281,7 @@ async function start() {
   sky.renderOrder = -1; sky.frustumCulled = false; scene.add(sky);
   GROUND.haze.value = new THREE.Color(); weather = window.makeWeather({ B, mins }); falling = window.makeFalling(scene, B.wind || [6, 4]);
   { const y = +(String(B.title).match(/(\d+)(?!.*\d)/) || [])[1] || 1800; B.year = y; B.pace = [y < 1650 ? 2.6 : y < 1860 ? 1.6 : 1, y < 1700 ? 1.6 : 1]; Figures.pace.value = y < 1650 ? 0.13 : y < 1860 ? 0.2 : 0.36; } // old guns were slow to load
-  buildLand(); buildPlaces(); for (const m of scene.children) m.userData.ground = m !== sky && m !== tufts; march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); losses = window.makeLosses({ B, T, units, mins, stateAt, march, hash }); window.oddLosses = losses.odd; plan = window.makePlan({ B, T, units, mins, stateAt, march, losses, photo }); buildTags(); buildDust(); buildEffects();
+  buildLand(); walls = window.makeWalls({ B, T, mins, stateAt, inSea }); if (walls.any) walls.sides(B.units.map(d => ({ d, track: smoothTrack(d.track), up: d.kind === 'plane' }))); buildPlaces(); for (const m of scene.children) m.userData.ground = m !== sky && m !== tufts; march = window.makeMarch({ mins, stateAt, clockAt }); B.units.forEach(buildUnit); if (walls.any) for (const u of units) if (walls.mark(u)) guard(u); losses = window.makeLosses({ B, T, units, mins, stateAt, march, hash }); decks = window.makeDecks({ B, mins }); window.makeDrowned({ B, T, units, mins, march, decks }); window.oddLosses = losses.odd; plan = window.makePlan({ B, T, units, mins, stateAt, clockAt, march, losses, photo, walls, inSea }); buildTags(); buildDust(); buildEffects();
 
   renderer.domElement.addEventListener('webglcontextrestored', () => { dirty = true; }); // phones drop the picture of a page left in the background
   controls = new THREE.OrbitControls(camera, renderer.domElement);
@@ -1247,7 +1295,8 @@ async function start() {
   });
 
   for (const p of B.phases) { starts.push(total === 1 && !starts.length ? 0 : starts[starts.length - 1] + B.phases[starts.length - 1].play); }
-  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, year: B.year, state: { puff } });
+  total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; window.makeTaken({ B, T, units, mins, stateAt, march, clockAt, total, walls }); for (const u of units) if (u.lost) { u.still = new Uint8Array(u.n); u.bareAt = u.bare.map((b, l) => b ? u.meshes.push(Figures.make(b.gun, u.look.reduce((a, v) => a + (v === l), 0))) - 1 : l); u.meshes.slice(u.d.look.length).flat().forEach(m => scene.add(m)); }
+  gangs = window.makeGangs({ B, T, scene, units, stateAt, march, clockAt, total, groundY, walls, inSea, decks }); buildBreaks(); strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, year: B.year, state: { puff } });
   sound = window.makeSound?.(B, { starts, total, bar: $('menu'), speed: () => speed }) || null;
   $('marks').replaceChildren(...B.phases.map((p, i) => { const b = el('button', '', p.title); b.style.flex = `${p.play} 1 0`; b.title = p.title; b.setAttribute('aria-label', p.title); b.onclick = () => { setTime(starts[i]); setPlaying(playing); }; return b; }));
   $('doubts').replaceChildren(...B.doubts.map(sureLine), ...airNotes(-1e9, 1e9));
@@ -1278,10 +1327,11 @@ async function start() {
   const links = await fetch('leaders.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), wiki = v => { const url = typeof v === 'string' ? v : v?.[document.documentElement.lang] || v?.en; return /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(url) ? url : null; }, named = name => { const link = links[`${B.id}:${name}`] || links[name], url = wiki(link); if (!url) return el('span', '', name); const a = el('a', '', name); a.href = url; addEventListener('language', () => { a.href = wiki(link); }); a.target = '_blank'; a.rel = 'noopener'; a.title = 'Read about this leader on Wikipedia'; return a; };
   // strength and losses of both sides, counted from the figures on the field
   const rows = Object.entries(B.sides).map(([id, side]) => {
-    const mine = units.filter(u => u.d.side === id && u.d.kind !== 'cattle' && !u.d.extra), start = mine.reduce((a, u) => a + u.d.men, 0), row = el('div', id), left = el('b'), lost = el('span'), bar = el('i'), one = Math.max(...Object.values({ men: plan.worth.men || Math.max(...Object.values(plan.worth)) })), count = Math.max(1, Math.round(start / one)); bar.append(...Array.from({ length: count }, () => el('u')));
-    row.append(el('strong', '', side.short), left, bar, lost, el('small')); if (side.strengthNote) row.insertBefore(el('small', 'note', side.strengthNote), row.lastChild); (side.leaders || []).forEach((l, i) => { if (i) row.lastChild.append(', '); row.lastChild.append(named(l[0])); }); $('forces').append(row);
+    const mine = units.filter(u => u.d.side === id && u.d.kind !== 'cattle' && !u.d.extra), start = mine.reduce((a, u) => a + u.d.men, 0), row = el('div', id), left = el('b'), guess = !!B.numbers?.estimated?.includes(id), lost = el(guess ? 'button' : 'span', guess ? 'guess' : ''), cell = guess ? el('span') : lost, bar = el('i'), one = Math.max(...Object.values({ men: plan.worth.men || Math.max(...Object.values(plan.worth)) })), count = Math.max(1, Math.round(start / one)); bar.append(...Array.from({ length: count }, () => el('u')));
+    row.append(el('strong', '', side.short), left, bar, cell, el('small')); if (guess) cell.append(lost); if (side.strengthNote) row.insertBefore(el('small', 'note', side.strengthNote), row.lastChild); (side.leaders || []).forEach((l, i) => { if (i) row.lastChild.append(', '); row.lastChild.append(named(l[0])); }); $('forces').append(row);
+    if (guess) { const why = el('small', 'note', 'No source gives a number. This is an estimate.'); why.hidden = true; lost.type = 'button'; lost.setAttribute('aria-expanded', 'false'); cell.after(why); lost.onclick = e => { e.stopPropagation(); why.hidden = !why.hidden; lost.setAttribute('aria-expanded', !why.hidden); dirty = true; }; } // no source has a number for this side
     const few = start < 3000, men = n => (few ? Math.round(n) : Math.round(n / 100) * 100).toLocaleString('en'), st = []; // small forces are counted one by one, large ones to the nearest hundred
-    return () => { const now = clockAt(sec), fell = Math.min(start, few ? mine.reduce((a, u) => a + Math.round(u.d.men * (1 - clamp(stateAt(u.track, now, st)[COL.alive], 0, 1))), 0) : mine.reduce((a, u) => a + u.fell * u.each, 0)); left.textContent = men(start - fell); if (side.countWord) left.append(el('em', '', ' ' + side.countWord)); lost.textContent = `${men(fell)} ${B.lossWord || 'killed'}`; const up = (start - fell) / one; [...bar.children].forEach((b, i) => { const full = clamp(up - i, 0, 1); b.className = full >= 0.5 ? '' : 'gone'; }); };
+    return () => { const now = clockAt(sec), fell = Math.min(start, few ? mine.reduce((a, u) => a + Math.round(u.d.men * (1 - clamp(stateAt(u.track, now, st)[COL.alive], 0, 1))), 0) : mine.reduce((a, u) => a + u.fell * u.each, 0)); left.textContent = men(start - fell); if (side.countWord) left.append(el('em', '', ' ' + side.countWord)); lost.textContent = `${guess && fell ? 'about ' : ''}${men(fell)} ${side.countWord ? side.countWord + ' ' : ''}${B.lossWord || 'killed'}`; const up = (start - fell) / one; [...bar.children].forEach((b, i) => { const full = clamp(up - i, 0, 1); b.className = full >= 0.5 ? '' : 'gone'; }); };
   });
   // what one block stands for
   const things = { men: 'men', gun: 'guns', ship: 'ships', tank: 'tanks', plane: 'aircraft', elephant: 'elephants', cattle: 'cattle', chariot: 'chariots' }, single = { gun: 'gun', ship: 'ship', tank: 'tank', plane: 'aircraft', elephant: 'elephant', chariot: 'chariot' }, line = Object.entries(plan.worth).map(([k, n]) => `${n.toLocaleString('en')} ${n === 1 ? single[k] || 'man' : things[k]}`);

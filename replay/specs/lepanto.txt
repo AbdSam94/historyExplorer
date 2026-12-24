@@ -13,6 +13,7 @@ side a #1668a8
 side b #2f7d4f
 view 6 600,300,900,55,22
 shoots o_r,o_c,o_l,o_v arrow
+shoots l_l,l_c,l_r,l_v,l_g shell
 phase 90 09:00 Two fleets at sunrise :: The Holy League brings 212 ships from Spain, Venice, Genoa, Malta and the Pope. Ali Pasha comes out of Lepanto with about 280. Together they carry well over 100,000 men, many of them chained to the oars. :: attested=The four divisions of the League in a line from north to south, and the names of the commanders.
 phase 90 The floating batteries :: Six heavy Venetian ships, the galleasses, lie ahead of the line. Their guns tear holes in the Ottoman formation as it rows past. The wind, which had helped the Ottomans, turns. :: attested=The fire of the galleasses and the change of wind around noon.
 phase 30 The northern wing :: Close to the shore Mehmed Siroco tries to slip round the Venetians. Barbarigo turns to meet him and is killed by an arrow. Then the Ottoman wing is pushed on to the shallows, and Siroco dies too. :: attested=The death of both commanders. ; approximate=How the ships turned towards the shore.

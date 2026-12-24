@@ -15,6 +15,8 @@ city Nanjing 32.060 118.797 Taken by Japan in December 1937
 city Wuhan 30.593 114.305 Where the Chinese government had gone
 place town;size=800;style=asia 0 -170 Taierzhuang :: Stone houses, narrow lanes and many temples.
 wall 16 -520,-420 -560,-150 -420,140 60,190 520,120 620,-150 560,-440 100,-540 -520,-420 Town wall :: A low wall of brick and earth.
+breach 300,157,90 2 2.6
+open gate -20,-500,40
 place town;count=1 -950 800 North station :: On a small branch railway.
 ruin Taierzhuang :: 1.5=0 3=.35 5=.7
 side a #3f6fae

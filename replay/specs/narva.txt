@@ -3,7 +3,7 @@ bearing 90
 scale 1.4
 exag 1.5
 cover snow
-dead 1900 9500
+dead 1900 8600
 level outline
 where Narva, on today's border of Estonia and Russia :: Snowy fields west of the fortress town, inside a bend of the Narva river. :: The town and the river are certain. The line of the Russian works is approximate.
 city Tallinn 59.437 24.754 Swedish base, then called Reval
@@ -11,6 +11,8 @@ city Novgorod 58.522 31.275 Where Tsar Peter had gone the day before
 river 170 -4500,2700 -1500,1900 0,1650 1200,1500 2300,700 4500,300 Narva :: The river closed the back of the Russian camp. Its line is approximate here.
 place town -150 1330 Narva :: The besieged Swedish fortress.
 wall 6 1900,250 1300,0 600,-60 0,-40 -700,40 -1300,300 -1750,900 Outer rampart :: About 6 km of earth walls and ditches. The line is approximate.
+open over -696,38,110 3.3
+open over 678,-55,110 3.3
 place hill 0 60 Goldenhof hill :: The strongest point of the Russian line.
 place bridge;style=wood;until=4.6 -1208 1801 The bridge :: The only bridge behind the Russian lines. It broke under the crowd. Position approximate.
 side a #1668a8
@@ -24,18 +26,20 @@ phase 45 Two holes :: Within a quarter of an hour the Swedes are inside in two p
 phase 60 The bridge breaks :: The Russian cavalry swims away. The infantry runs for the only bridge, which breaks under the weight. Hundreds drown. :: attested=The broken bridge at Kamperholm.
 phase 60 Two regiments :: Two young guard regiments make a fort of wagons and hold until dark. In the south General Weide's men also stand. But they cannot reach each other. :: attested=The stand of the Preobrazhensky and Semyonovsky regiments and of Weide's division.
 phase 60 A lesson :: In the night the Russians give up. They may go home, but without their guns. Peter builds a new army, and nine years later it beats Charles at Poltava. :: attested=The surrender of about 20,000 men and all the guns.
-unit s_v a foot 5000 swede-1700 650,-1500,0,500,90 Vellingk's column :: The right wing.
+unit s_v a foot 3250 swede-1700 650,-1500,0,500,90 Vellingk's column :: The right wing.
 650,-650 | !650,-60 *0.98 | !850,180,45 *0.95 | !980,320,45 *0.90 | !. *0.86 | 950,300
-unit s_r a foot 4000 swede-1700 -650,-1500,0,450,90 Rehnskiöld's column :: The left wing. The king was with it.
+unit s_r a foot 2950 swede-1700 -650,-1500,0,450,90 Rehnskiöld's column :: The left wing. The king was with it.
 -650,-650 | !-650,0 *0.98 | !-850,330,-35 *0.95 | !-1000,700,-20 *0.86 | !-880,930,20 *0.75 | -900,850
-unit s_h1 a horse 1300 swede-horse-1700 1400,-1500,0,350,80 Cavalry, right :: 
+unit s_h1 a horse 2150 swede-horse-1700 1400,-1500,0,350,80 Cavalry, right :: 
 1500,-700 | . | 1500,-300 | !1500,-60,10 *0.98 | . | .
-unit s_h2 a horse 1200 swede-horse-1700 -1500,-1500,0,350,80 Cavalry, left :: 
+unit s_h2 a horse 2150 swede-horse-1700 -1500,-1500,0,350,80 Cavalry, left :: 
 -1700,-700 | . | -1950,-100 | . | . | .
 unit s_g a gun 37 field-cannon@#3f5f9a@tricorne 0,-1300,0,700,20 Swedish guns :: On a small rise in front of the camp.
 !0,-700 | !. | . | . | . | .
-unit r_n b foot 12000 russian-1700-early:0.6,russian-1700-early-red:0.4 -1100,480,180,1000,90 Golovin's division :: The northern part of the line.
+unit r_n b foot 10500 russian-1700-early:0.6,russian-1700-early-red:0.4 -1100,480,180,1000,90 Golovin's division :: The northern part of the line.
 !. | !-1100,390 *0.97 | !~-1300,900,-10 *0.86 | !~-1330,1520,-10,400,250 *0.72 | *0.68 | .
+unit r_b b foot 1500 russian-1700-early:0.6,russian-1700-early-red:0.4 -1250,600,180,300,70 Men on the bridge :: They ran for the only bridge. One report speaks of about 1,000 drowned.
+. | . | ~-1290,1100,-10,200,120 *0.95 | ~-1240,1610,9,50,260 @0.02-0.3 > ~-1208,1880,9,24,330 @0.34-0.58 *0.93 > ~-1238,1700,9,90,120 @0.63-0.75 *0.36 | *0.35 | .
 unit r_g b foot 3000 russian-1700-early -1000,900,180,350,80 Guard regiments :: Preobrazhensky and Semyonovsky, founded by Peter as a boy.
 . | . | -800,1250,190 | !-800,1300,190 *0.96 | !-800,1300,190,250,200 *0.86 | *0.84
 unit r_t b foot 8000 russian-1700-early:0.6,russian-1700-early-red:0.4 0,130,180,1000,80 Trubetskoy's division :: The thinnest part of the line.
@@ -46,5 +50,7 @@ unit r_c1 b gun 80 culverin@#4f6b45@slouch -950,220,180,900,20 Russian guns, nor
 !. | !. *0.9 | *0.3 | *0.1 | . | .
 unit r_c2 b gun 60 culverin@#4f6b45@slouch 700,40,180,900,20 Russian guns, south ::
 !. | !. *0.9 | *0.4 | *0.3 | . | *0.1
-unit r_h b horse 5000 russian-noble-1700 1500,700,180,500,120 Sheremetev's cavalry :: On the southern side. They fled across the river, and many drowned.
+unit r_h b horse 5000 russian-noble-1700 1500,700,180,500,120 Sheremetev's cavalry :: On the southern side. They fled to the south. Some accounts say that many drowned in the river, others that they crossed on a bridge at Syrensk.
 . | . | ~1750,850,60 | ~2700,1500,60 *0.86 | - | -
+doubt disputed How the cavalry got away :: One account says that it swam across the river and many drowned. Another says that Sheremetev rode south along the bank and crossed on a bridge at Syrensk.
+doubt estimated The men who gave up :: About 20,000 Russians laid down their arms. They are not counted as losses here.

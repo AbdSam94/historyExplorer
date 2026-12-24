@@ -14,6 +14,7 @@ place hill -1900 -4600 Mount Nangū :: The Mōri army stood here and never came 
 place hill -200 -1500 Momokubari :: Ieyasu's first post.
 side a #c79a18
 side b #4b3a8a
+quiet 6:i_wa
 phase 90 07:00 Fog in the valley :: Two halves of Japan meet to decide who will rule in place of a seven-year-old boy. Ishida Mitsunari's army holds the slopes in the west. Tokugawa Ieyasu comes up the road from the east. Nobody can see anything. :: attested=The dense fog and the first accidental contact of the two armies.
 phase 60 The red devils :: The fog lifts. Ii Naomasa's men, all in red armour, open the attack. Fukushima Masanori throws himself at the big force of Ukita Hideie. :: attested=Ii Naomasa's opening attack and the fight between Fukushima and Ukita. ; disputed=The hour. Eight o'clock is traditional, ten is a recent proposal.
 phase 90 No decision :: For hours the lines push each other back and forth. On the hills behind Ieyasu, 28,000 western soldiers do nothing, because Kikkawa Hiroie has made a secret deal. :: attested=The deadlock, and Kikkawa blocking the Mōri troops.

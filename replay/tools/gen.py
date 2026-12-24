@@ -12,6 +12,11 @@ Spec lines (positions are viewer metres; one viewer metre is `scale` real metres
  trench DEPTH R,F R,F ... NAME :: NOTE (the same, drawn as a ditch with its bank)
  chain R,F R,F ... NAME :: NOTE           (a harbour chain on floats)
  logroad R,F R,F ... NAME :: NOTE         (a road of logs)
+ open KIND R,F,WIDTH [FROM [UNTIL]] [for=ID,ID]   (a way through the wall named just before, KIND gate, ladders, tower, ramp or over; for= only these units use it, and nothing else in that wall;
+                                        through.py leads every unit that would cross the wall to an open one. `nowall ID` leaves a unit alone)
+ keep ID ID                               (these units keep their own losses when `dead` stretches the rest; aircraft and ships beside men do so anyway)
+ crew stay|run|fall|surrender ID ID          (what the crew of a gun does when the enemy reaches it; without a line the viewer decides)
+ quiet 6:ID 5:ID | yield 6:ID        (units that touch the enemy without a fight in that phase; yield: they give up then. All others fight on touch, see meet.py)
  breach R,F,WIDTH FROM OPEN               (in the wall named just before: damaged from phase FROM on, open from phase OPEN on; 4.5 is the middle of phase 4)
  ruin NAME :: PHASE=SHARE PHASE=SHARE ... (share of the houses of this town that are destroyed at that time, even steps in between; the end of the last phase is its number + 1)
  duel K A-B R,F,H :: SIDE ID LOOK NAME dies|lives :: SIDE ID LOOK NAME dies|lives :: ABOUT
@@ -59,7 +64,7 @@ lossword WORD                          (optional; killed or lost, when the usual
 """
 import sys,re,json,math,os
 from mk import *
-import sky
+import sky,through,meet
 D=json.load(open('../data/battles.json'));D=D if isinstance(D,list) else D['battles'];D={x['id']:x for x in D}
 if os.path.exists('extra.json'):D={**json.load(open('extra.json')),**D} # facts of battles that are not in the directory yet, for trials only
 # tree cover: olive, oak, poplar, bush, stone are shares 0 to 1, groves is a count; open (radius) and hills (height) are metres and come from the battle itself
@@ -71,6 +76,7 @@ NAMED+=['bf-110', 'biplane', 'brigantine', 'canoe', 'carrier', 'catapult', 'catt
 NAMED+=['siege-tower-hides']
 KNOWN=set(json.load(open('outfits.json')))|set(MACHINES)|set(NAMED)|set(re.findall(r"^  ([a-zA-Z]+): k =>",open('figures.js').read(),re.M))
 hm=lambda t:f'{int(t)//60%24:02}:{int(t)%60:02}'
+EST=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'estimated.json'))) # sides whose losses no source gives
 def parse(id):
     S=dict(scale=1,exag=1.5,cover='fields',level='outline',cities=[],places=[],phases=[],units=[],doubts=[],sources=[],views={},woods=[],flood=[],island=[],level_ground=[],calm=[],mound=[],river=None,color={'a':'#1668a8','b':'#b8232f'},t0=360,unit='hours')
     L=[l.rstrip() for l in open(f'specs/{id}.txt') if l.strip() and not l.startswith('#')];i=0
@@ -105,6 +111,11 @@ def parse(id):
         elif k=='trees':S['trees']={a:float(x) for a,x in(y.split('=') for y in v.split())}
         elif k in('marsh','road'):S.setdefault(k,[]).append([[float(y) for y in x.split(',')] for x in v.split()])
         elif k=='breach':a=v.split();q=[float(x) for x in a[0].split(',')];S['places'][-1].setdefault('breaches',[]).append(dict(r=q[0],f=q[1],width=q[2],**{'from':float(a[1]),'open':float(a[2])}))
+        elif k=='keep':S['keep']=S.get('keep',[])+v.split()
+        elif k=='crew':a=v.split();S.setdefault('crew',{}).update({x:a[0] for x in a[1:]})
+        elif k in('quiet','yield'):S[k]=S.get(k,[])+v.split()
+        elif k=='nowall':S['nowall']=v.split()
+        elif k=='open':a=v.split();who=[x[4:].split(',') for x in a if x.startswith('for=')];a=[x for x in a if not x.startswith('for=')];q=[float(x) for x in a[1].split(',')];S['places'][-1].setdefault('crossings',[]).append({'kind':a[0],'r':q[0],'f':q[1],'width':q[2] if len(q)>2 else 40,**({'side':int(q[3])} if len(q)>3 else {}),**({'from':float(a[2])} if len(a)>2 else {}),**({'until':float(a[3])} if len(a)>3 else {}),**({'who':who[0]} if who else {})})
         elif k=='view':a=v.split();S['views'][int(a[0])-1]=[float(x) for x in a[1].split(',')]
         elif k in('calm','mound'):S[k].append([float(x) for x in v.split(',')])
         elif k in('flood','island','level_ground'):S[k].append([[float(y) for y in x.split(',')] for x in v.split()])
@@ -143,8 +154,14 @@ def build(id,ground=True):
     for p in S['places']:
         for q in p.get('breaches',[]):
             for k in('from','open'):i=int(q[k]);q[k]=hm(t[i-1]+(q[k]-i)*ph[i-1]['min'])
+        for q in p.get('crossings',[]):
+            for k in('from','until'):
+                if k in q:i=int(q[k]);q[k]=hm(t[i-1]+(q[k]-i)*ph[i-1]['min']) if i<=n else hm(t[n])
         for k in('from','until'):
             if k in p:i=int(p[k]);p[k]=hm(t[i-1]+(p[k]-i)*ph[i-1]['min'])
+    for x in S.get('land',[]):
+        for q in x.get('lakes',[]):
+            if 'breaks' in q:i=int(q['breaks']);q['breaks']=hm(t[i-1]+(q['breaks']-i)*ph[i-1]['min'])
     at=lambda x:(lambda i:hm(t[i-1]+(x-i)*ph[i-1]['min']) if i<=n else hm(t[n]))(int(x))
     for name,q in S.get('ruin',[]):
         P_=[p for p in S['places'] if p.get('name')==name and p['kind'] in('town','city')];assert P_,(id,'no town for ruin',name);P_[0]['ruin']=[[at(x),y] for x,y in q]
@@ -202,7 +219,10 @@ def build(id,ground=True):
     if S.get('dead'): # stretch or shrink all losses of a side, so that the total comes out right
         for x,want in zip('ab',S['dead']):
             want-=sum(w['side']==x and w['dies'] for d in S.get('duels',[]) for w in d['who'])
-            U=[u for u in units if u['side']==x];g=1
+            U=[u for u in units if u['side']==x];g=1;K_={u['kind'] for u in U}
+            # aircraft beside ships or men, and ships beside men, keep the losses of the spec; so do the units of a `keep` line
+            own=[u for u in U if u['id'] in S.get('keep',()) or u['kind']=='plane' and K_!={'plane'} or u['kind']=='ship' and K_-{'plane','ship'}]
+            if len(own)<len(U):U=[u for u in U if u not in own];want-=sum(u['men']*(1-u['track'][-1][8]) for u in own)
             tot=lambda g:sum(u['men']*min(.98,(1-u['track'][-1][8])*g) for u in U)
             if tot(1):
                 for _ in range(40):g*=want/tot(g) if tot(g) else 1
@@ -263,7 +283,7 @@ def build(id,ground=True):
      locator=dict(title='Where it happened',short=w[0],text=w[1],note=w[2] if len(w)>2 else (F['placeNote'] or ''),at=S['at'],label=F['name'],views=[['Region',la,lo,max(1,round(6/span,1))],['Battlefield',la,lo,round(max(1.5,min(160,55/K)),1)]],images=im,places=S['cities']),
      terrain=f'battles/{id}-terrain.json',exaggeration=S['exag'],scale=K,frame=dict(about='Positions are metres from the middle of the field'+(f', each standing for {K:g} real metres' if K!=1 else '')+'. f = forward along the bearing, r = right of it. h = the way a unit faces, in degrees clockwise from f.',bearing=S.get('bearing',0)),
      figure=dict(men=fig,height=10),sides={x:dict(name=F[x]['name'],short=F[x]['name'],color=S['color'][x],leaders=[[y.strip(),'',''] for y in F[x]['led'].split(',')]) for x in 'ab'},
-     numbers=dict(table=[['Strength',F['a']['force'],F['b']['force']],['Losses',F['a']['losses'],F['b']['losses']]],note='Figures are the ones in the battle directory. Units in the replay add up to about '+f"{tot['a']:,} and {tot['b']:,}."+(' Men who drop out include the wounded and captured, not only the dead.' if F['year']>1500 else '')),
+     numbers=dict(table=[['Strength',F['a']['force'],F['b']['force']],['Losses',F['a']['losses'],F['b']['losses']]],note='Figures are the ones in the battle directory. Units in the replay add up to about '+f"{tot['a']:,} and {tot['b']:,}."+(' Men who drop out include the wounded and captured, not only the dead.' if F['year']>1500 else ''),**({'estimated':EST[id]} if EST.get(id) else {})),
      **({'clock':'days'} if S.get('clock')=='days' else {}),lossWord=S['lossword'] if S.get('lossword') else 'lost' if F['year']>1500 or all(u['kind'] in('ship','plane') for u in units) else 'killed',dress='Clothing is a simplified reconstruction for the period.',land=land,clockNote='Clock times are estimates.' if S.get('clock')!='days' else 'The clock is compressed: the real events took far longer than shown.',phases=phases,trackColumns=["time","r","f","h","width","depth","bendFront","bendRear","alive","loose"],units=units,places=S['places'],alternatives=[],doubts=S['doubts']+d0,
      sources=[[F['name']+', Wikipedia','Numbers, commanders and course',F['source']]]+S['sources']+[['Terrain Tiles on AWS','Elevation from SRTM, GMTED2010, ETOPO1, EU-DEM and other public data','https://registry.opendata.aws/terrain-tiles']])
     for x in 'ab':
@@ -282,7 +302,21 @@ def build(id,ground=True):
         if u['men']>=4 and not u.get('duel') and round(u['men']/fig)<k:u['each']=max(1,math.ceil(u['men']/k))
     if id in sky.table():sky.add(B,F['date'])
     else:print(id,'has no line in sky.txt')
+    for u in units:
+        if u['id'] in S.get('crew',{}):u['crew']=S['crew'][u['id']]
+    through.route(B,wetcells(id,B),S.get('nowall',()));meet.meet(B,S.get('quiet',()),S.get('yield',()))
     json.dump(B,open(f'battles/{id}.json','w'),ensure_ascii=False,indent=1);print(id,lv,tot,'seconds',sum(p['play'] for p in phases),'figures',sum(round(u['men']/fig) for u in units))
+def wetcells(id,B):
+    # cells of 60 m (r,f) that lie in water, for through.py
+    import base64
+    T=json.load(open(f'battles/{id}-terrain.json'));n=T['size'];H=np.frombuffer(base64.b64decode(T['heights']),'<i2').reshape(n,n)/10;b=math.radians(B['frame']['bearing']);wl=B['land'].get('water')
+    if wl is None:return set()
+    out=set()
+    for u in range(-88,89):
+        for v in range(-88,89):
+            r,f_=u*60,v*60;e=r*math.cos(b)+f_*math.sin(b);o=-r*math.sin(b)+f_*math.cos(b);i=round((n-1)/2-o/50);j=round((n-1)/2+e/50)
+            if 0<=i<n and 0<=j<n and H[i,j]<=wl:out.add((u,v))
+    return out
 def keep_in(track,b,edge=5330):
     # nobody stands past the edge of the measured ground: a block that would is pushed straight back in
     c,s=math.cos(b),math.sin(b)

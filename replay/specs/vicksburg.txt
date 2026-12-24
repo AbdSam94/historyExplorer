@@ -22,6 +22,7 @@ wood -3400,-900 -2400,-900 -2300,500 -3300,600
 ruin Vicksburg :: 3=0 6=.12
 side a #2b4f9a
 side b #8a7a4a
+yield 6:c_sm 6:c_st 6:c_fo 6:c_bo
 phase 120 06:00 18 May 1863: the ring :: Ulysses S. Grant has crossed the Mississippi, won five battles in three weeks and driven General Pemberton back into Vicksburg. It is the last great fortress on the river. :: attested=The campaign and the arrival on 18 May.
 phase 90 22 May: the assault :: Two attacks fail. On 22 May Grant's whole army storms a front of five kilometres. Men with ladders reach the ditches and are shot down. A few flags stand on the walls. A dozen men get into one fort, but no further. :: attested=The assaults of 19 and 22 May, their failure, and the men of the 22nd Iowa inside the Railroad Redoubt.
 phase 150 The siege :: Now the soldiers dig. Trenches creep closer every night. Gunboats and heavy guns fire day and night, and the townspeople move into caves. :: attested=The siege from 25 May, the caves and the bombardment.

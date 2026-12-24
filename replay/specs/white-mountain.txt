@@ -8,6 +8,10 @@ where White Mountain, on the edge of Prague :: A low, flat hill west of the city
 city Prague 50.087 14.421 Capital of Bohemia, two hours' walk away
 city Vienna 48.208 16.373 Seat of Emperor Ferdinand II
 wall 12 100,1050 900,900 1100,1600 Park wall :: The wall of the Star game park. Its line is approximate.
+open over 180,1035,240 3 4
+open gate 400,993,60
+open gate 1000,1250,60
+open gate 740,930,60
 place hill 0 450 White Mountain :: A plateau of chalky stone.
 wood 200,1150 900,1020 1050,1600 350,1700
 land {"streams":[{"name":"Šárka","width":8,"line":[[-800,-1700],[-730,-800],[-760,-500],[-700,-330],[-620,-50],[-610,250],[-610,550],[-560,800],[-560,1500]]}]}
@@ -44,7 +48,7 @@ unit b_h1 b horse 3000 cuirassier-1600 900,500,180,400,80 Bohemian cavalry, left
 . | ~850,900,0 *0.95 | ~700,1300 | ~600,1900 | ~600,2600 *0.9 | .
 unit b_ha b horse 1500 cuirassier-1600 200,800,180,250,70 Young Anhalt's riders :: Led by the commander's 21-year-old son.
 . | . | !450,290 *0.9 | !~400,700 *0.6 | ~400,1500 | ~500,2800
-unit b_hu b horse 3500 hungarian-rider 300,1000,180,600,80 Hungarian horsemen :: Allies from Transylvania. Most rode off early.
+unit b_hu b horse 3500 hungarian-rider 250,880,180,560,80 Hungarian horsemen :: Allies from Transylvania. Most rode off early.
 . | . | ~200,1600,20 | ~200,2300 *0.96 | ~300,3200 | .
 unit b_g b gun 10 culverin@#5b6f8c@slouch 0,470,180,900,20 Bohemian guns :: 
 !. | !. | !. | . *0.6 | *0.1 | .

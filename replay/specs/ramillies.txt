@@ -54,3 +54,4 @@ unit f_t b foot 3500 redcoat-1700 -1520,-650,180,400,80 Garrison of Taviers :: S
 !. | !~-1400,-100,0 *0.7 | *0.55 | . | ~-900,900 *0.5 | ~0,3000
 unit f_g b gun 62 field-cannon@#8f8c84@tricorne 300,120,180,2400,20 French guns :: 
 !. | !. | !. | !. | *0.4 | *0.16
+crew stay a_g

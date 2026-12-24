@@ -118,7 +118,7 @@
     "1,000 to 4,000 or more"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,800 and 11,800."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 8,300 and 11,800."
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -158,9 +158,9 @@
     ]
    ],
    "camera": {
-    "r": -40,
-    "f": 193,
-    "dist": 1232,
+    "r": -49,
+    "f": 210,
+    "dist": 1248,
     "turn": -35,
     "tilt": 24
    }
@@ -286,8 +286,8 @@
      "front"
     ],
     [
-     "13:21",
-     "13:29",
+     "13:05",
+     "13:38",
      "front"
     ]
    ],
@@ -457,12 +457,17 @@
    "fight": [
     [
      "12:39",
-     "12:54",
+     "13:17",
      "front"
     ],
     [
      "13:21",
      "13:29",
+     "front"
+    ],
+    [
+     "13:34",
+     "13:41",
      "front"
     ]
    ],
@@ -1128,7 +1133,7 @@
    "side": "a",
    "kind": "light",
    "label": "Light troops",
-   "men": 800,
+   "men": 300,
    "led": "Epaminondas, Pelopidas",
    "about": "Javelin men and camp servants.",
    "sure": "approximate",
@@ -1281,13 +1286,8 @@
    ],
    "fight": [
     [
-     "12:47",
-     "12:54",
-     "front"
-    ],
-    [
-     "13:21",
-     "13:29",
+     "12:40",
+     "13:32",
      "front"
     ]
    ],

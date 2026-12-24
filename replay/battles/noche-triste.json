@@ -113,7 +113,10 @@
     "450 to 1,200 Spaniards and 1,000 to 4,000 allies"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 14,400 and 6,390. Men who drop out include the wounded and captured, not only the dead."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 14,400 and 9,390. Men who drop out include the wounded and captured, not only the dead.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "lost",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -285,6 +288,11 @@
     ]
    ],
    "fight": [
+    [
+     "00:00",
+     "00:40",
+     "front"
+    ],
     [
      "02:18",
      "02:29",
@@ -1715,7 +1723,7 @@
    "side": "b",
    "kind": "foot",
    "label": "Tlaxcalan allies",
-   "men": 5000,
+   "men": 8000,
    "led": "Hernán Cortés",
    "about": "",
    "sure": "approximate",
@@ -1727,6 +1735,11 @@
     ]
    ],
    "fight": [
+    [
+     "00:00",
+     "00:30",
+     "front"
+    ],
     [
      "01:30",
      "01:39",
@@ -1955,6 +1968,11 @@
     ]
    ],
    "fight": [
+    [
+     "00:18",
+     "00:40",
+     "front"
+    ],
     [
      "01:30",
      "01:39",
@@ -2194,6 +2212,11 @@
    "approximate",
    "The causeway",
    "It is drawn far wider than it was, and the gaps in it are too small to show. The Mexica bar adds canoes and warriors."
+  ],
+  [
+   "disputed",
+   "How many were there",
+   "Books give 1,100 to 2,000 Spaniards and up to 12,000 allies."
   ],
   [
    "guess",

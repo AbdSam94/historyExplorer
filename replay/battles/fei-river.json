@@ -123,7 +123,10 @@
     "Very heavy; over 700,000 as recorded"
    ]
   ],
-  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 77,000 and 200,000."
+  "note": "Figures are the ones in the battle directory. Units in the replay add up to about 77,000 and 200,000.",
+  "estimated": [
+   "a"
+  ]
  },
  "lossWord": "killed",
  "dress": "Clothing is a simplified reconstruction for the period.",
@@ -314,13 +317,18 @@
    ],
    "fight": [
     [
+     "12:38",
+     "12:46",
+     "front"
+    ],
+    [
      "13:12",
      "13:14",
      "front"
     ],
     [
      "14:00",
-     "14:14",
+     "14:23",
      "front"
     ]
    ],
@@ -541,13 +549,18 @@
    ],
    "fight": [
     [
+     "12:38",
+     "12:46",
+     "front"
+    ],
+    [
      "13:12",
      "13:14",
      "front"
     ],
     [
      "14:00",
-     "14:14",
+     "14:23",
      "front"
     ]
    ],
@@ -763,6 +776,16 @@
     ]
    ],
    "fight": [
+    [
+     "12:38",
+     "12:40",
+     "front"
+    ],
+    [
+     "12:45",
+     "12:49",
+     "front"
+    ],
     [
      "13:04",
      "13:14",
@@ -1005,7 +1028,7 @@
    "fight": [
     [
      "11:08",
-     "11:29",
+     "11:34",
      "front"
     ],
     [
@@ -1240,7 +1263,7 @@
    "fight": [
     [
      "11:08",
-     "11:29",
+     "11:34",
      "front"
     ]
    ],
@@ -1433,13 +1456,18 @@
    ],
    "fight": [
     [
+     "12:38",
+     "12:49",
+     "front"
+    ],
+    [
      "13:04",
      "13:14",
      "front"
     ],
     [
      "14:00",
-     "14:14",
+     "14:21",
      "front"
     ]
    ],
@@ -1632,13 +1660,18 @@
    ],
    "fight": [
     [
+     "12:38",
+     "12:46",
+     "front"
+    ],
+    [
      "13:04",
      "13:14",
      "front"
     ],
     [
      "14:00",
-     "14:14",
+     "14:21",
      "front"
     ]
    ],

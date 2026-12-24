@@ -22,6 +22,7 @@ wood 1350,250 1700,300 1600,700 1300,600
 trench 2 -260,-20 -120,-90 60,-80 230,60 Sunken Road :: A farm lane, worn down by wagons, that made a ready trench.
 side a #2b4f9a
 side b #8a7a4a
+quiet 6:c_j 6:c_l
 phase 90 05:30 The Cornfield :: On 17 September 1862 Robert E. Lee has carried the war into the North. At first light Hooker's corps attacks through a field of high corn. Both sides are cut down in rows. :: attested=The attack at dawn and the fight in the corn.
 phase 105 Back and forth :: Hood's Texans throw Hooker back and lose more than half their men. Mansfield's corps comes up. Mansfield is killed. In the West Woods, 2,200 of Sedgwick's men fall in less than half an hour. :: attested=Hood's attack, Mansfield's death and Sedgwick's losses.
 phase 255 Bloody Lane :: In the middle, Confederates under D. H. Hill hold a sunken road. For more than three hours wave after wave comes on. Then the lane is taken from the side, and the dead lie in it in heaps. :: attested=The time, from about 9:30 to 13:00, and about 5,600 losses here.

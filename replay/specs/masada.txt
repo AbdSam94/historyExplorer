@@ -9,6 +9,8 @@ where Masada, by the Dead Sea :: A flat-topped rock 400 m above the shore, with 
 city Jerusalem 31.778 35.235 Fell to Titus three years earlier
 city En Gedi 31.461 35.392 Town raided by the rebels for food
 wall 4 -1520,-174 -1334,856 -500,1411 797,1331 1631,618 1446,-412 890,-1014 -222,-919 -964,-729 -1520,-174 Siege wall :: A stone wall right round the rock, so that nobody could slip away.
+open gate 4,-938,40
+open gate -278,-904,40
 wall 5 -556,-95 -315,254 241,254 649,-16 426,-222 -130,-222 -556,-95 Herod's wall :: The wall round the edge of the summit.
 breach -19,-222,80 4 4.9
 place town -463 -63 Northern palace :: Built by Herod on three ledges.

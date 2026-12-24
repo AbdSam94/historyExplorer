@@ -9,7 +9,9 @@ where Burgundy, eastern France :: The flat-topped hill of Mont Auxois above Alis
 city Bibracte 46.923 4.037 Where the tribes chose Vercingetorix
 city Gergovia 45.710 3.120 Caesar's defeat earlier that year
 wall 7 0,850 700,700 1100,150 900,-500 200,-750 -600,-650 -1050,-250 -1000,350 -500,750 0,850 Inner line :: About 16 km long, facing the town.
-wall 7 100,1350 1100,1100 1600,250 1350,-800 300,-1200 -900,-1050 -1550,-350 -1500,450 -1000,850 -500,1250 100,1350 Outer line :: About 21 km long, facing the relief army.
+wall;from=2.9 7 100,1350 1100,1100 1600,250 1350,-800 300,-1200 -900,-1050 -1550,-350 -1500,450 -1000,850 -500,1250 100,1350 Outer line :: About 21 km long, facing the relief army.
+open gate -1525,40,40
+open gate -1250,650,40
 place town 0 0 Alesia :: The town on the hill, crowded with 80,000 men.
 place hill -950 1050 Mont Réa :: The weak spot. The hill was too wide to include in the lines.
 place camp -2050 -1200 Gallic relief camp :: On a hill about a mile from the Roman lines.
@@ -52,6 +54,6 @@ unit g_cv b horse 10000 celtRider -1500,60,90,420,100 Gallic horsemen :: Sent aw
 unit g_lf b light 3000 archer:.5,gaul-javelin:.5 -2750,40,90,400,60 Archers and light foot :: Placed among the horsemen. When the riders fled, they were left behind and cut down (Caesar). The number is an estimate.
 - | - | !-2060,10,90 @0-0.45 *0.75 | ~-2500,-250,250 *0.7 | . | ~-3000,-950,250 *0.65 | ~-3700,-1450 *0.545
 unit g_r1 b foot 42000 gaul:0.42,gaulPlaid:0.42,archer:0.08,slinger:0.08 -3600,-900,90,900,250 Relief army :: Men from some forty tribes.
-. | . | -2650,-20,90,680,320 | !-1480,0 *0.8635 | !-1490,20 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
+. | . | -2650,-20,90,680,320 | !-1560,0 *0.8635 | !-1565,20 *0.7953 | ~-2700,-700,250 *0.6815 | ~-3700,-1500 *0.545
 unit g_r2 b foot 40000 gaul:0.42,gaulPlaid:0.42,archer:0.08,slinger:0.08 -3700,500,90,700,250 Vercassivellaunus's picked men :: They marched round by night to the hill.
 . | . | -2650,900 | -1250,1800,150 @0-1 | !-1020,980,135,600,200 *0.8294 | !~-1600,1900,310 *0.4313 | ~-2700,2400,280 *0.2607
