@@ -1,0 +1,48 @@
+/* Calm replays: little on the screen, more on a press, and panels that step aside while the battle plays. The switching is in calm.js. */
+
+/* top card: the battle, the size of both armies in one line, and Info for the rest */
+#foldbar{flex:none;min-height:36px;padding:0 14px;font-size:15px;font-weight:500}#foldbar[aria-expanded=true]{background:var(--ink);color:var(--bg)}
+#bar:has(#cardbody[hidden]){width:auto;max-width:min(520px,calc(100% - 2*var(--gap) - 66px))}
+#cardbody[hidden]{display:block!important;padding-block:0 6px}
+#cardbody[hidden] :is(.where,.unit,#proof,small,i,span){display:none}
+#cardbody[hidden] #forces{display:flex;gap:2px 16px;flex-wrap:wrap;padding:0}
+#cardbody[hidden] #forces>div{display:flex;align-items:baseline;gap:6px;font-size:15px;line-height:1.25;border-inline-start:4px solid var(--side);padding-inline-start:7px;min-width:0}
+#cardbody[hidden] #forces strong{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:280px}
+#cardbody[hidden] #forces b{font-size:16px;flex:none}
+#cardbody:not([hidden]){max-height:calc(100vh - var(--dock) - 90px);overflow-y:auto}
+#proof{border-top:1px solid var(--line);padding-top:8px}#proof .link{min-height:36px;font-size:15px;padding:0 12px;margin-inline-end:6px}#proof [aria-expanded=true]{background:var(--ink);color:var(--bg)}#proof .sure{margin-top:10px}
+
+/* one button changes between 3D and 2D, one opens the menu */
+#tools :is(#to3d,#to2d)[aria-pressed=true]{display:none}
+#menu{width:236px}
+#menu .pill[aria-pressed]{display:flex;align-items:center;justify-content:space-between;gap:10px;line-height:1.2;background:none;color:inherit}
+#menu .pill[aria-pressed]::after{content:"";flex:none;width:34px;height:20px;border-radius:10px;background:radial-gradient(circle at 10px 10px,var(--bg) 7px,#0000 7.5px),light-dark(#93a3a8,#5d747d)}
+#menu .pill[aria-pressed=true]::after{background:radial-gradient(circle at 24px 10px,var(--bg) 7px,#0000 7.5px),light-dark(#b8232f,#ff8f8c)}
+#menu .pill:hover{background:var(--tint)}
+.pick{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding-inline:12px 6px;font-size:15px;font-weight:500}.pick select{min-height:36px;padding:0 8px;max-width:120px}
+#sounds{order:-1}#menu:has(#sounds:not([hidden])) #views{border-top:1px solid var(--line);padding-top:6px}#menu #sounds{border:0;padding:0}
+#menu{max-height:calc(100% - 2*var(--gap))}#menu #bare{background:var(--tint);text-align:center;margin-top:2px}
+#over:has(#overmap[hidden]){display:none}
+.flat #menu #overs,#menu:has(#mapviews:not([hidden])) :is(#overs,#calm,#bare){display:none}.flat .turn:not(.round){grid-template-columns:1fr}
+
+/* story: one line with its beginning, the rest on a press */
+#cap{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}
+#capline{flex:1 1 0;order:0}#clock{flex:none}#follow{order:1;flex:none}#foldcap{order:2}#captext{order:3;flex:1 1 100%}
+#cap:has(#captext[hidden]){flex-wrap:nowrap;cursor:pointer}
+#cap:has(#captext[hidden]) #air{display:none}
+#cap:has(#captext[hidden]) #capline{flex:0 1 auto;max-width:64%}
+#captext[hidden]{display:block!important;order:0;flex:1 1 0;overflow:hidden;padding:0}
+#captext[hidden] #ptext{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--soft)}
+
+/* while the battle plays: only the play bar with the title of the moment stays */
+#line{position:relative}
+#now{position:absolute;inset:-3px 0 auto;font-size:15px;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none}
+:is(#bar,#tools,#over){transition:opacity .3s}#now,#scrub{transition:opacity .3s,transform .3s}
+#dock{clip-path:inset(-20px 0 0 0);transition:clip-path .35s}
+.quiet :is(#tools,#over),.quiet #bar:has(#cardbody[hidden]){opacity:0;pointer-events:none}
+.quiet #dock:has(#captext[hidden]){clip-path:inset(calc(100% - var(--slim,54px)) 0 0 0)}
+.quiet #dock:has(#captext[hidden]) #now{opacity:1}.quiet #dock:has(#captext[hidden]) #scrub{transform:translateY(10px)}
+/* the first words of a new part of the story, for as long as they take to read */
+#lead{position:absolute;left:50%;bottom:calc(var(--slim,54px) + 14px);transform:translateX(-50%);width:max-content;max-width:min(660px,calc(100% - 2*var(--gap)));min-height:0;padding:7px 16px;border-radius:8px;background:#0d1a20d9;color:#fff;font-size:17px;line-height:1.35;text-align:center;text-wrap:balance;opacity:0;pointer-events:none;transition:opacity .4s;z-index:1}
+.quiet #lead.on{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){:is(#bar,#tools,#over,#now,#scrub,#dock,#lead){transition:none}}

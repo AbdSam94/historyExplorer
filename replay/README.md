@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `calm.js` and `calm.css` (panels that fade while a battle plays), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -11,7 +11,7 @@
 - `lib/`: three.js 0.147.0 (MIT).
 
 ## Panels
-One card at the top left (title, both armies), the story inside the play bar, one View menu and a Hide button (H key). Folding is kept in localStorage under `panels` (`replayCard`, `replayStory`, `replayMap`, `replayOverview`), shared with the world map. Inside a frame the card shows a back button that posts `{type: 'back-to-map'}` to the parent.
+One card at the top left (title, both armies, the rest behind Info), the story inside the play bar, and one Menu, where Hide everything (H key) stands too. They step aside while a battle plays: see "Calm view". Folding is kept in localStorage under `panels` (`replayCard`, `replayStory`, `replayMap`, `replayOverview`), shared with the world map. Inside a frame the card shows a back button that posts `{type: 'back-to-map'}` to the parent.
 
 ## 2D and 3D
 The 2D plan also shows the weather and light of `sky`, and arrows, stones, shots, smoke and bombs for units that are in a `fight`, by the weapon of their `look` (`Figures.shoots` in `figures.js`). It draws each unit as equal blocks, each a round number of men (guns, ships and other machines have their own number). `men` gives the number of blocks, `track` the front, bend and heading, and `alive` the pale blocks. No extra data is needed. The strength bars use the same blocks. In 3D, figures that would look smaller than 15 pixels are drawn larger, and fewer of them. The last choice is kept in localStorage under `replayMode` (`2d` or `3d`); keys 2 and 3 switch.
@@ -143,6 +143,20 @@ Each phase has a `camera`. The viewer moves it so that the nearest unit is in si
 Touch, on every touch screen: one finger moves the ground; two fingers zoom and turn round the spot between them; two fingers up or down together tilt; a double tap zooms in.
 
 `cover()` tells what `#dock` hides: a strip along the bottom, or, when it is narrower than 70% of `#stage`, a column at one side. The layout itself is in `phone.css` and `phone.js`.
+
+## Calm view (calm.js, calm.css)
+
+Little stands on the screen and more comes on a press. Do not add lines, buttons or panels that are always there: details belong behind Info, switches in the Menu.
+
+- Always there: the battle's name with both armies' numbers and the Info button, one button for 2D or 3D, + and − (not on phones), Menu, and the play bar with the title, the first line of the story and the section titles.
+- Info (`#foldbar`) opens the card: place and Map, both sides with leaders and losses, Numbers and leaders, How sure is this?, Sources. It starts folded in every battle.
+- The story (`#captext`) is one line (three on a phone held sideways) and opens on a press. An opened story stays open in the next battles too.
+- Menu: battle sounds, narration, views, unit names, the legend in 2D (`#key`, `#unitkey`), Overview map, Hide panels while playing, speed (phones only, on the Mac it is in the play bar), language, Hide everything (key H).
+- While the battle plays, `body` gets the class `quiet` after 4 seconds without a mouse move, key or press. The panels then only fade and the play bar is cut to its lowest line with `clip-path`, so the layout, `cover()` and the story camera do not change. The slim bar shows Play, the title of the moment (`#now`), the slider, Narration and, on the Mac, the speed.
+- Moving the mouse, a tap on the field, a key, a press or a pause ends `quiet`. On a phone a second tap hides the panels at once. Turning the wheel, dragging and two fingers do not count. What somebody opened (Info, story, a unit's card) stays open; the Menu, a page or the map keeps everything open.
+- When a new part begins in `quiet`, its first sentence stands above the bar (`#lead`) for as long as it takes to read, unless narration is on.
+- A tap or click on the empty field closes the card of a unit.
+- Kept in localStorage `panels`: `calm` (false when the hiding is switched off) and `short` (the story was folded once for everybody).
 
 ## Progress bar
 

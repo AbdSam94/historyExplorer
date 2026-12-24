@@ -17,15 +17,15 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   const pill = (text, press) => { const b = document.createElement('button'); b.className = 'pill'; b.textContent = text; b.setAttribute('aria-pressed', false); b.onclick = press; box.append(b); return b; };
   const fx = pill('Battle sounds', async () => { soundsOn = !soundsOn; keep(); fx.setAttribute('aria-pressed', soundsOn); if (soundsOn) await openMixer(); });
   fx.setAttribute('aria-pressed', soundsOn);
-  // Narration has its place in the play bar, where it is seen; on a small screen only its picture shows
+  // Narration has its place in the play bar, where it is seen, always with its word
   const say = pill('', () => { voiceOn = !voiceOn; keep(); told(); spoken = -1; if (voiceOn) unlock(); else voice.pause(); }), dock = document.getElementById('dock');
   say.id = 'say'; say.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9zM14.5 8.2v7.6a4.2 4.2 0 0 0 0-7.6zM14.5 4.6v2.2a5.6 5.6 0 0 1 0 10.4v2.2a7.7 7.7 0 0 0 0-14.8z"/></svg><span>Narration</span>';
   const word = say.lastChild; say.setAttribute('aria-label', 'Narration'); say.hidden = true;
-  const also = pill('Narration', () => say.click()); also.id = 'say2'; also.hidden = true; // the same switch once more beside the battle sounds, shown on phones only (phone.css)
+  const also = pill('Narration', () => say.click()); also.id = 'say2'; also.hidden = true; // the same switch once more in the menu
   function told() { for (const b of [say, also]) b.setAttribute('aria-pressed', voiceOn); } told();
   if (dock) {
-    const look = document.createElement('style'); look.textContent = '#say2{display:none}#dock{grid-template-columns:auto minmax(0,1fr) auto auto}#say{display:flex;align-items:center;gap:6px;width:auto;min-height:44px;white-space:nowrap}#say[hidden]{display:none}@media(max-width:600px){#say{padding:0 10px}#say span{display:none}}';
-    document.head.append(look); document.getElementById('speed').before(say);
+    const look = document.createElement('style'); look.textContent = '#dock{grid-template-columns:auto minmax(0,1fr) auto auto}#say{display:flex;align-items:center;gap:6px;width:auto;min-height:44px;white-space:nowrap}#say[hidden]{display:none}';
+    document.head.append(look); const speed = document.getElementById('speed'); if (speed.parentNode === dock) speed.before(say); else dock.append(say); // on a phone the speed stands in the menu (calm.js)
   }
   const named = () => { word.textContent = window.lang && window.lang.now !== 'en' && !lines?.from.code ? 'Narration in English' : 'Narration'; };
   function choose() { // the recording in the chosen language, or the English one

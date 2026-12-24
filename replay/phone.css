@@ -2,41 +2,36 @@
 .phone{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;--gap:8px}
 .phone body{overscroll-behavior:none}
 .phone :is(button,select,label,canvas){-webkit-tap-highlight-color:transparent}
-.phone :is(#stage,#tags,#map,#tools,#head,#capline,#play){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.phone :is(#stage,#tags,#map,#tools,#head,#capline,#play,#lead){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .phone select{font-size:16px}
 /* top card: one line for the battle and one for the size of both armies, which stays when the card is folded */
 .phone #bar{width:calc(100% - 2*var(--gap) - 62px);padding-block:2px;padding-inline:6px 2px}
 .phone #head{gap:4px;min-height:44px}.phone #head h1{font-size:clamp(14px,4.1vw,16px);line-height:1.15;overflow-wrap:anywhere}.phone #back{padding:0;margin:0;width:32px;min-height:44px;font-size:22px;background:none}.phone #back span{display:none}
-.phone .seg button{min-height:36px;padding:0 10px}.phone .fold{width:40px}
+.phone #foldbar{min-height:36px;padding:0 11px}.phone .fold{width:40px}
 .phone #cardbody{padding-inline:8px 10px}
-.phone #cardbody[hidden]{display:block!important;padding-block:0 6px}
-.phone #cardbody[hidden] :is(.where,.unit,small,i,span){display:none}
-.phone #cardbody[hidden] #forces{display:flex;gap:2px 12px;flex-wrap:wrap;padding:0}
-.phone #cardbody[hidden] #forces>div{display:flex;align-items:baseline;gap:5px;font-size:13.5px;line-height:1.25;border-inline-start:4px solid var(--side);padding-inline-start:6px;min-width:0}
-.phone #cardbody[hidden] #forces strong{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:140px}
+.phone #bar:has(#cardbody[hidden]){max-width:calc(100% - 2*var(--gap) - 60px)}
+.phone #cardbody[hidden] #forces{gap:2px 12px}.phone #cardbody[hidden] #forces>div{gap:5px;font-size:13.5px;padding-inline-start:6px}.phone #cardbody[hidden] #forces strong{max-width:200px}
 .phone #cardbody[hidden] #forces b{font-size:15px}.phone #cardbody[hidden] #forces em{font-size:13px}
 .phone #forces div{grid-template-columns:minmax(0,1fr) auto auto;font-size:14px}.phone #forces b{font-size:16px}.phone #forces i{grid-column:1/-1;grid-row:2}
 .phone #cardbody:not([hidden]){max-height:calc(100dvh - var(--dock) - 90px);overflow-y:auto}
-/* buttons: two fingers and a double tap zoom, and one button changes between 3D and 2D */
-.phone #tools{width:48px}.phone :is(#zin,#zout),.phone #tools :is(#to3d,#to2d)[aria-pressed=true]{display:none}.phone .lang select{font-size:16px}
-.phone #menu{inset-inline-end:calc(var(--gap) + 56px);width:min(230px,calc(100% - 80px))}.phone .pill,.phone .turn button{min-height:44px}
-.phone #unitkey{font-size:12px;line-height:1.3;padding:3px 8px;border-radius:6px}.phone #unitkey br,.phone #unitkey br+span{display:none}
+/* buttons: two fingers and a double tap zoom */
+.phone #tools{width:52px}.phone :is(#zin,#zout){display:none}
+.phone #menu{inset-inline-end:calc(var(--gap) + 60px);width:min(250px,calc(100% - 80px))}.phone #menu .pill,.phone .turn button,.phone .pick{min-height:42px}.phone #menu{gap:4px}.phone .pills{gap:2px}
 .phone #over .fold{width:44px}
-/* story and play bar */
-.phone #dock{padding:0 10px 8px;gap:0 8px;grid-template-columns:auto minmax(0,1fr) auto auto}
-.phone #cap{padding-bottom:4px;touch-action:none}.phone #captext{touch-action:pan-y}
-.phone #capline{position:relative;flex-wrap:wrap;gap:0 8px;min-height:0;padding-block:8px 2px;padding-inline:0 48px}
-.phone #capline .fold{position:absolute;inset-inline-end:-4px;top:2px;width:44px}
-.phone #clock{flex:none;font-size:14px;line-height:1.3}.phone #air{flex:1;font-size:14px;line-height:1.3}.phone #cap h2{flex:1 1 100%;font-size:18px;line-height:1.25}
-.phone #follow{order:5;min-height:36px;margin-block:4px}
-.phone #captext{max-height:26vh;overscroll-behavior:contain;padding-bottom:0}.phone #ptext{font-size:15px;line-height:1.36}
-.phone #cap .link{min-height:34px;font-size:14px;margin-block:4px 0}
+/* story and play bar: the title, one line of the story, and the rest on a press */
+.phone #dock{padding:0 10px 8px;gap:0 8px;grid-template-columns:auto minmax(0,1fr) auto}
+.phone #cap{position:relative;padding:8px 40px 6px 0;padding-inline:0 40px;touch-action:none;display:block}.phone #cap:has(#captext:not([hidden])) #captext{touch-action:pan-y}
+.phone #capline,.phone #cap:has(#captext[hidden]) #capline{max-width:none;min-height:0;gap:0 8px;align-items:baseline;flex-wrap:wrap}
+.phone #clock{font-size:14px;line-height:1.3}.phone #air{font-size:14px;line-height:1.3}.phone #cap h2{font-size:18px;line-height:1.25;flex:1 1 100%}
+.phone #cap .fold{position:absolute;inset-inline-end:-6px;top:4px;width:44px}
+.phone #follow{min-height:36px;margin-block:4px 2px}
+.phone #captext:not([hidden]){max-height:30vh;overscroll-behavior:contain;padding:4px 0 0;margin-inline-end:-36px}.phone #ptext{font-size:15px;line-height:1.36}
 .phone #play{width:48px;padding:0;font-size:0;display:flex;align-items:center;justify-content:center;border-radius:50%;min-height:48px}
 .phone #play::before{content:"";width:0;height:0;border:solid transparent;border-width:9px 0 9px 15px;border-left-color:#fff;margin-left:4px}
 .phone #play[data-now=on]::before{width:15px;height:17px;border:solid #fff;border-width:0 5px;margin:0}
 .phone #play[data-now=again]::before{width:17px;height:17px;border:3px solid #fff;border-right-color:transparent;border-radius:50%;margin:0;transform:rotate(45deg)}
-.phone #scrub{height:32px}.phone #marks{margin-bottom:4px}.phone #marks button{min-height:30px;padding:4px 8px 4px 0;font-size:13.5px}.phone .bare #marks button{font-size:0;min-height:12px;padding:0}
-.phone #speed{width:58px;padding:0 4px;min-height:44px}.phone #say{flex-direction:column;justify-content:center;gap:0;min-width:60px;padding:3px 6px;font-size:12px;line-height:1.15;font-weight:500;white-space:normal}.phone #say:not([aria-pressed=true]){background:var(--tint)}.phone #say span{display:block;max-width:76px}.phone #say[hidden],.phone #say2[hidden]{display:none}.phone #say2{display:block}
+.phone #scrub{height:32px}.phone #now{font-size:14px}.phone #marks{margin-bottom:4px}.phone #marks button{min-height:30px;padding:4px 8px 4px 0;font-size:13.5px}.phone .bare #marks button{font-size:0;min-height:12px;padding:0}
+.phone{--slim:58px}.phone #say{flex-direction:column;justify-content:center;gap:0;min-width:60px;padding:3px 6px;font-size:12px;line-height:1.15;font-weight:500;white-space:normal}.phone #say:not([aria-pressed=true]){background:var(--tint)}.phone #say span{display:block;max-width:76px}.phone #say[hidden]{display:none}
 /* cards and pages over the picture */
 .phone #info{width:calc(100% - 2*var(--gap))}
 .phone dialog{width:100%;max-width:100%;max-height:min(88dvh,calc(100% - 32px));margin:auto 0 0;border-radius:16px 16px 0 0;overscroll-behavior:contain}.phone dialog>div{padding:18px 16px 28px}.phone .shut{margin-bottom:-44px}
@@ -45,16 +40,17 @@
 /* held sideways: story and play bar stand in a column at the side, the field has the rest */
 @media(min-width:601px){
 .phone{--side-w:min(300px,38%)}.phone #head h1{font-size:15px}
-.phone #bar{width:calc(var(--side-w) - 2*var(--gap));box-shadow:none;border:0;z-index:2;background:none}
-.phone #dock{inset-block:0;inset-inline:0 auto;width:var(--side-w);padding:var(--bar,80px) 10px 8px;display:grid;grid-template-rows:minmax(0,1fr) auto auto auto;align-items:center;box-shadow:2px 0 14px #0a171c38}
-.phone #cap{align-self:stretch;display:flex;flex-direction:column;min-height:0}.phone #captext{max-height:none;flex:1;min-height:0}.phone #foldcap{display:none}.phone #capline{padding-inline-end:0;padding-top:2px}
+.phone #bar,.phone #bar:has(#cardbody[hidden]){width:calc(var(--side-w) - 2*var(--gap));box-shadow:none;border:0;z-index:2;background:none}
+.phone #dock{inset-block:0;inset-inline:0 auto;width:var(--side-w);padding:var(--bar,80px) 10px 8px;display:grid;grid-template-rows:minmax(0,1fr) auto auto;align-items:center;box-shadow:2px 0 14px #0a171c38}
+.phone #cap{align-self:stretch;display:flex;flex-flow:column;align-items:stretch;min-height:0;padding:2px 0 6px}.phone #cap :is(#capline,#follow,#foldcap){flex:none}
+.phone #captext:not([hidden]){max-height:none;flex:1;min-height:0;margin:0}.phone #captext[hidden]{flex:0 1 auto}.phone #captext[hidden] #ptext{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3}.phone #cap .fold{inset-inline-end:-8px;top:-8px}.phone #capline{padding-inline-end:38px}
+.phone #lead{left:auto;right:auto;inset-inline:calc(var(--side-w) + var(--gap)) var(--gap);bottom:10px;transform:none;width:auto;max-width:none}
 .phone #cardbody[hidden]{padding:0 4px}
 .phone #cardbody:not([hidden]){background:var(--bg);border-radius:10px;box-shadow:0 2px 14px #0a171c38;padding:8px 10px;max-height:calc(100dvh - 66px)}
-.phone :is(#over,#info,#unitkey){bottom:var(--gap)}.phone #unitkey,.phone #info{inset-inline-start:calc(var(--side-w) + var(--gap))}.phone #info{width:min(320px,calc(100% - var(--side-w) - 90px))}
-.phone #over{inset-inline-end:calc(var(--gap) + 56px)}
-.phone #menu{max-height:calc(100% - 2*var(--gap))}
-.phone #marks{grid-area:2/1/3/-1}.phone #line{grid-area:3/1/4/-1}.phone #play{grid-area:4/1}.phone #say{grid-area:4/3}.phone #speed{grid-area:4/4}.phone #say{flex-direction:row;gap:6px;font-size:15px;padding:0 12px}.phone #say span{max-width:none}
+.phone :is(#over,#info){bottom:var(--gap)}.phone #info{inset-inline-start:calc(var(--side-w) + var(--gap))}.phone #info{width:min(320px,calc(100% - var(--side-w) - 90px))}
+.phone #over{inset-inline-end:calc(var(--gap) + 60px)}
+.phone #marks{grid-area:2/1/3/-1}
 .phone #mapcap{width:var(--side-w);inset-inline:0 auto;inset-block:0;border-radius:0;padding-top:58px;overflow-y:auto;align-content:start}.phone #mhead .fold{display:none}.phone #mbody[hidden]{display:grid!important}
 .phone dialog{width:min(640px,calc(100% - 24px));margin:auto auto 0}
 }
-@media(min-width:601px) and (max-width:760px){.phone #head h1{font-size:13.5px}.phone .seg button{padding:0 7px}}
+@media(min-width:601px) and (max-width:760px){.phone #head h1{font-size:13.5px}.phone #foldbar{padding:0 8px}}

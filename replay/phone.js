@@ -9,7 +9,7 @@
   new ResizeObserver(() => { if (body.hidden && bar.offsetHeight) root.style.setProperty('--bar', bar.offsetTop + bar.offsetHeight + 'px'); }).observe(bar);
   // over the story: a swipe to the side goes to the phase before or after, up and down opens and folds the text
   let from = null; const cap = $('cap');
-  cap.addEventListener('touchstart', e => { from = root.classList.contains('phone') && e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, text: e.target.closest('#captext') } : null; }, { passive: true });
+  cap.addEventListener('touchstart', e => { from = root.classList.contains('phone') && e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, text: !$('captext').hidden && e.target.closest('#captext') } : null; }, { passive: true });
   cap.addEventListener('touchend', e => {
     if (!from) return; const { clientX, clientY } = e.changedTouches[0], dx = clientX - from.x, dy = clientY - from.y, side = Math.abs(dx) > 50 && Math.abs(dx) > 1.6 * Math.abs(dy);
     if (side) { const all = [...$('marks').children], now = all.findIndex(b => b.getAttribute('aria-current') === 'true'); all[now + (dx < 0 ? 1 : -1)]?.click(); }

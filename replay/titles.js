@@ -1,7 +1,7 @@
 // The titles on the sections of the progress bar. viewer.js fills #marks with one button per phase and marks the ones played and the current one.
 // Here each section gets the room its title needs: one line where all of them fit, else two; on a phone one line in a row that moves with the story.
 {
-  const marks = document.getElementById('marks'), pen = document.createElement('canvas').getContext('2d'); let hands = 0;
+  const marks = document.getElementById('marks'), pen = document.createElement('canvas').getContext('2d'); let hands = -9999;
   const wide = t => pen.measureText(t).width, half = t => { const w = t.split(' '); return Math.min(wide(t), ...w.slice(1).map((_, i) => Math.max(wide(w.slice(0, i + 1).join(' ')), wide(w.slice(i + 1).join(' '))))); };
   function centre(calm) { // the current section stays in sight, except while somebody moves the row by hand
     const now = marks.querySelector('[aria-current=true]'); if (!now || performance.now() - hands < 4000 || marks.scrollWidth <= marks.clientWidth) return;
@@ -18,5 +18,5 @@
   new MutationObserver(list => list.some(m => m.type !== 'attributes') ? fit() : centre()).observe(marks, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-current'] });
   new ResizeObserver(fit).observe(marks); document.fonts?.ready.then(fit);
   for (const t of ['touchmove', 'wheel']) marks.addEventListener(t, () => { hands = performance.now(); }, { passive: true });
-  marks.addEventListener('click', () => { hands = 0; centre(); });
+  marks.addEventListener('click', () => { hands = -9999; centre(); });
 }
