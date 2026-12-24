@@ -44,6 +44,7 @@ function builder(hi) {
       for (const [v, colour] of z ? [[a, color]] : [[a, color], [b, '#6b4f33']]) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.computeVertexNormals(); put(g.rotateY(turn).translate(p.x, p.y, p.z), colour); }
       return k;
     },
+    reach() { const m = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; for (let i = 0; i < pos.length; i++) { const a = i % 3; m[a] = Math.min(m[a], pos[i]); m[a + 3] = Math.max(m[a + 3], pos[i]); } return m; }, // how far everything drawn so far extends
     done() {
       const g = new THREE.BufferGeometry(); for (const [n, a, s] of [['position', pos, 3], ['normal', nor, 3], ['color', col, 3], ['part', part, 4]]) g.setAttribute(n, new THREE.Float32BufferAttribute(a, s)); return g;
     }
@@ -345,6 +346,11 @@ function animate(material, horse, st) {
   material.customProgramCacheKey = () => 'soldier'; return material;
 }
 // Turns the plain words an outfit may use (armour, helmet, shield names) into the parts above.
+// a flag in the colour of the side on a staff at the stern, so that two fleets of the same build can be told apart. Rowing boats have none
+function ensign(k, c) {
+  const [, , , , , z1] = k.reach(); if (z1 < 1.9) return; const z = Math.min(z1, 3.4) - 0.35, y = 1.75;
+  k.at(99).limb(V(0, 0.3, z), V(0, y, z + 0.12), 0.035, 0.025, wood, 1, 4).box(V(0, y - 0.24, z + 0.62), [0.03, 0.46, 0.95], c, 0.05).box(V(0, y - 0.24, z + 0.14), [0.034, 0.46, 0.07], '#f2ecdc', 0.05);
+}
 function plain(o) {
   o = { ...o };
   if (o.armour === 'mail') Object.assign(o, { mail: o.mail || 'long', chest: o.chest || mail }); if (o.armour === 'plate') Object.assign(o, { steel: o.metal || steel, legs: o.legs ?? true, sleeve: o.metal || steel });
@@ -374,10 +380,10 @@ window.Figures = {
     }
   },
   // two InstancedMeshes per look: detailed for soldiers near the camera, plain for the rest
-  make(look, count, faceless = false) {
+  make(look, count, { faceless = false, accent = '' } = {}) { // accent: the colour of the side, for the flag at the stern of a ship
     const horse = rig[look] || 0;
     return [true, false].map(hi => {
-      const k = builder(hi); k.faceless = faceless; (looks[look] || looks.spearman)(k); // an outfit nobody has described yet gets a plain spearman
+      const k = builder(hi); k.faceless = faceless; k.accent = accent; (looks[look] || looks.spearman)(k); if (accent && horse === 3) ensign(k, accent); // an outfit nobody has described yet gets a plain spearman
       const g = k.done(), move = new THREE.InstancedBufferAttribute(new Float32Array(count * 4), 4); move.setUsage(THREE.DynamicDrawUsage); g.setAttribute('move', move);
       const m = new THREE.InstancedMesh(g, animate(new THREE.MeshLambertMaterial({ vertexColors: true }), horse, style[look] || 1), count);
       m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(count * 3), 3); m.instanceColor.setUsage(THREE.DynamicDrawUsage); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);

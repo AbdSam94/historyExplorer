@@ -417,7 +417,7 @@ function moveCompanies(s, dt) {
       herd.push({ u, c, r: c.r, f: c.f, vr: c.vr, vf: c.vf, heavy: !!u.d.duel, rad: Math.sqrt(S[4] / C.cx * S[5] / C.cy) * 0.46 * Math.sqrt(clamp(alive, 0.2, 1)) }); });
     C.fresh = false;
   }
-  march.apart(herd); for (const h of herd) { const c = h.c, e = c.fresh ? 1 : ease; c.pr = lerp(c.pr || 0, h.pr, e); c.pf = lerp(c.pf || 0, h.pf, e); c.fresh = false; }
+  march.apart(herd); for (const h of herd) { const c = h.c, e = c.fresh ? 1 : h.u.how.machine === 'sink' ? ease * 0.25 : ease; c.pr = lerp(c.pr || 0, h.pr, e); c.pf = lerp(c.pf || 0, h.pf, e); c.fresh = false; }
 }
 // how each kind of unit behaves: horse = strides like one; ratio = length over width of its space; machines never fall over like men
 const KINDS = { foot: {}, light: {}, horse: { horse: true, ratio: 1.7 }, elephant: { horse: true, ratio: 6 }, cattle: { horse: true, ratio: 1.7, few: 250, loose: 3 }, chariot: { horse: true, ratio: 2, few: 40 }, gun: { machine: 'wreck', ratio: 1.5, few: 24 }, tank: { machine: 'wreck', ratio: 2, few: 40, dust: true }, ship: { machine: 'sink', ratio: 2.5, few: 36 }, plane: { machine: 'crash', ratio: 1, few: 24, up: 260 } };
@@ -440,7 +440,7 @@ function buildUnit(d) {
   // From far away fewer, larger figures stand for the unit. This is the order in which they give way: every fourth man of every fourth rank stays longest.
   const stay = new Float32Array(n); for (let i = 0; i < n; i++) { const a = i % files, b = (i / files) | 0, h = hash(i * 9.7 + seed); stay[i] = a % 4 === 1 % files && b % 4 === 0 ? h / 16 : a % 2 === 1 % files && b % 2 === 0 ? 1 / 16 + h * 3 / 16 : 1 / 4 + h * 3 / 4; }
   const order = [...stay.keys()].sort((a, b) => stay[a] - stay[b]); order.forEach((i, q) => { stay[i] = (q + 0.5) / n; });
-  const meshes = d.look.map(([name], l) => Figures.make(Figures.dressed(name), look.reduce((a, v) => a + (v === l), 0), d.faceless));
+  const meshes = d.look.map(([name], l) => Figures.make(Figures.dressed(name), look.reduce((a, v) => a + (v === l), 0), { faceless: d.faceless, accent: d.kind === 'ship' && !d.tied ? B.sides[d.side]?.color : '' }));
   const hauled = d.kind === 'ship' && d.hauled ? meshes.push(Figures.make('hauled-ship', n)) - 1 : 0; // the same ships without sail and oars, for the way over land
   // the way over the sea: tanks stand on landing craft, and "craft" names the boat that carries other troops, one for many figures
   const boat = d.craft || (d.kind === 'tank' ? 'landing-craft' : ''), few = d.craft ? clamp(Math.round(Math.min(n / 14, form[4] * form[5] / 2500)), 2, 16) : n;
@@ -448,7 +448,8 @@ function buildUnit(d) {
   meshes.flat().forEach(m => scene.add(m));
   const u = { d, hauled, afloat, ferry: afloat && d.craft ? few / n : 0, wades: /^(foot|light|horse)$/.test(d.kind || 'foot') && B.land.water !== undefined, from: d.from ? mins(d.from) : -1e9, until: d.until ? mins(d.until) : 1e9, gone: false, how, up: how.up ? (d.altitude ?? how.up) : 0, smoke: d.look.map(l => Figures.smoke[l[0]] || 0), each, track, n, seat, stay, died, look, meshes, fights: (d.fight || []).map(([a, b, who]) => [mins(a), mins(b), who]),
     down: new Float32Array(n), pos: new Float32Array(n * 3), yaw: new Float32Array(n).fill(NaN), move: new Float32Array(n * 4), size: new Float32Array(n), fell: 0, mid: new THREE.Vector3() };
-  for (let i = 0; i < n; i++) { u.move[i * 4] = seat[i * 6 + 4] * 6.28; u.move[i * 4 + 3] = seat[i * 6 + 4]; u.size[i] = B.figure.height * (d.size || 1) * (how.machine ? 1 : 0.94 + 0.13 * hash(i * 7.7 + seed)); }
+  for (let i = 0; i < n; i++) { u.move[i * 4] = seat[i * 6 + 4] * 6.28; u.move[i * 4 + 3] = seat[i * 6 + 4]; u.size[i] = B.figure.height * (d.size || 1) * (how.machine === 'sink' && n > 1 ? 0.93 + 0.14 * hash(i * 7.7 + seed) : how.machine ? 1 : 0.94 + 0.13 * hash(i * 7.7 + seed)); }
+  u.oars = d.look.some(l => /trireme|galley|galleass|liburnian|quinquereme|panokseon|turtle|bune|ram-ship|canoe|boat|brigantine/.test(l[0])); // ships that can row backwards
   u.bombs = !!how.up && (!!d.sortie?.bombs || d.look.some(l => Figures.shoots(l[0]) === 'bomb'));
   // companies: roughly square groups of files and ranks, or the blocks the battle file asks for
   const cy = how.up ? Math.min(ranks, 3) : clamp(Math.round(ranks / 5), 1, 4), cx = how.up ? clamp(Math.round(files / 3), 1, 5) : d.lanes ? Math.min(d.lanes.count, 16) : clamp(Math.round(form[4] / form[5] * cy), 1, Math.max(1, Math.min(14, Math.round(files / 3)))), of = u.companyOf = new Uint8Array(n), spots = [];
@@ -462,6 +463,18 @@ let drift = 1; // how much of the way to open water a ship makes up in this step
 function keepAfloat(p, u, i) {
   if (B.land.water === undefined || u.d.hauled) return p; const w = T.at(p[0], p[1]) > T.water - 0.3 ? nearestWater(p[0], p[1]) : null, k = (u.keel ||= new Float32Array(u.n * 2)); if (!w && !k[i * 2] && !k[i * 2 + 1]) return p;
   for (const q of [0, 1]) { const goal = w ? w[q] - p[q] : 0; k[i * 2 + q] += (goal - k[i * 2 + q]) * drift; if (!w && Math.abs(k[i * 2 + q]) < 0.5) k[i * 2 + q] = 0; p[q] += k[i * 2 + q]; } return p;
+}
+// A ship has a rudder: it goes where its bow points, swings round slowly and gathers and loses way. Close to its place it only drifts, and it can back water.
+const steers = u => u.how.machine === 'sink' && !u.d.hauled && !u.d.tied && B.land.water !== undefined;
+function steer(u, i, x, z, face, c, dt) { // follows its place in the fleet like a weight on a soft spring that never overshoots, and turns its bow to where it really goes
+  const p = i * 3, o = i * 3, h = (u.helm ||= new Float32Array(u.n * 3)), b = B.frame.bearing * RAD, cx = c.vf * Math.sin(b) + c.vr * Math.cos(b), cz = -(c.vf * Math.cos(b) - c.vr * Math.sin(b)), pace = Math.hypot(cx, cz); // h: speed east, speed south, turning
+  if (!dt || !(u.yaw[i] === u.yaw[i])) { h[o] = cx; h[o + 1] = cz; h[o + 2] = 0; u.yaw[i] = pace > 14 ? Math.atan2(cx, -cz) / RAD : face; return [x, z]; }
+  const W = 1.5, ex = x - u.pos[p], ez = z - u.pos[p + 2]; let vx = h[o] + (W * W * ex - 2 * W * (h[o] - cx)) * dt, vz = h[o + 1] + (W * W * ez - 2 * W * (h[o + 1] - cz)) * dt, v = Math.hypot(vx, vz);
+  const way = Math.atan2(vx, -vz) / RAD, back = Math.abs(turnTo(0, way - face, 1)) > 100, astern = back && u.oars && v < 24, off = turnTo(0, (astern || v < 8 ? face : way) - u.yaw[i], 1), slow = u.oars ? 8 : 4;
+  const free = astern ? 24 : Math.max(slow, (pace * 1.6 + 60) * Math.max(0, Math.cos(clamp(Math.abs(off) - 15, 0, 90) * RAD))); if (v > free) { const k = Math.max(free / v, 1 - 4 * dt); vx *= k; vz *= k; v *= k; } // first the bow comes round, then the ship gathers way
+  h[o] = vx; h[o + 1] = vz; h[o + 2] += (clamp(off * 1.8, -55, 55) - h[o + 2]) * (1 - Math.exp(-dt * 5)); u.yaw[i] += h[o + 2] * dt; let nx = u.pos[p] + vx * dt, nz = u.pos[p + 2] + vz * dt;
+  if (T.at(nx, nz) > T.water - 0.3) { const w = nearestWater(nx, nz), k = 1 - Math.exp(-dt * 3); if (w) { const wx = w[0] - nx, wz = w[1] - nz, d = Math.hypot(wx, wz) || 1, q = Math.min(d * k, 55 * dt) / d; nx += wx * q; nz += wz * q; } }
+  return [nx, nz];
 }
 // Places every figure at playback second s. dt is the time since the last call, or 0 after a jump on the timeline.
 function poseUnits(s, dt) {
@@ -481,7 +494,7 @@ function poseUnits(s, dt) {
         u.down[i] = Math.max(k, 0.001); move[m + 1] *= 0.8; move[m + 2] = k > 0.25 && !u.how.machine ? -1 : 0; continue;
       }
       u.down[i] = 0; live++;
-      const c = u.companies.one[u.companyOf[i]], st = c.pose.s, back0 = march.front(c.pose, seat[o + 1]), [x, z] = standAt(u, i, c.pose, c), face = B.frame.bearing + (u.up ? c.face : st[3]) + seat[o + 2] * (4 + st[9] * 22);
+      const c = u.companies.one[u.companyOf[i]], st = c.pose.s, back0 = march.front(c.pose, seat[o + 1]), at0 = standAt(u, i, c.pose, c), face = B.frame.bearing + (u.up ? c.face : st[3]) + seat[o + 2] * (4 + st[9] * 22), helm = steers(u), [x, z] = helm ? steer(u, i, at0[0], at0[1], face, c, dt) : at0;
       const a = Math.abs(seat[o]), fight = clamp(Math.max(front * (back0 < 0.12), edges * (a > 0.86), rear * (back0 > 0.86), all) - (seat[o + 4] > 0.88 && u.n > 1 ? 0.7 : 0), 0, 1);
       // speed over the ground drives the stride, so feet push off instead of sliding
       let dx = 0, dz = 0; if (dt) { dx = (x - pos[p]) / dt; dz = (z - pos[p + 2]) / dt; }
@@ -490,7 +503,7 @@ function poseUnits(s, dt) {
       let turn = face, back = 1; if (v > 2) { const way = Math.atan2(dx, -dz) / RAD, off = turnTo(0, way - face, 1); if (fight > 0.3 || v < 9) back = Math.abs(off) > 100 ? -1 : 1; else turn = way; }
       // men side by side in a fight turn to the enemy on their own side
       if (edges && a > 0.86 && v < 14) turn = turnTo(face, face + ((c.pose.odd ? -seat[o] : seat[o]) > 0 ? 90 : -90), edges); if (rear && back0 > 0.86 && v < 14) turn = turnTo(face, face + 180, rear);
-      yaw[i] = dt && yaw[i] === yaw[i] ? turnTo(yaw[i], turn, ease) : turn;
+      if (!helm) yaw[i] = dt && yaw[i] === yaw[i] ? turnTo(yaw[i], turn, ease) : turn;
       const g = move[m + 1], stride = u.size[i] * (horse ? 2.6 : 1.15) * Math.max(g, 0.25) * (g > 1 ? 1.35 : 1); move[m] = (move[m] + back * Math.min(v / stride, horse ? 3 : 3.3) * dt * 6.283) % 62.83;
       move[m + 2] += (fight - move[m + 2]) * ease; if (move[m + 2] < 0) move[m + 2] = 0;
       pos[p] = x; pos[p + 1] = groundY(x, z); pos[p + 2] = z; sx += x; sz += z;
@@ -505,6 +518,15 @@ function fly(u, H) {
     const poles = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.02, 0.025, 2, 5).translate(0, 1.25, 0), new THREE.MeshLambertMaterial({ color: '#6b4f33' }), n), cloths = new THREE.InstancedMesh(cloth, new THREE.MeshLambertMaterial({ side: THREE.DoubleSide }), n); men.forEach((_, i) => cloths.setColorAt(i, new THREE.Color(cols[i % cols.length]))); for (const m of [poles, cloths]) { m.frustumCulled = false; scene.add(m); } u.flags = { men, meshes: [poles, cloths] }; }
   const M = new THREE.Matrix4(), P = new THREE.Vector3(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), E = new THREE.Vector3(), near = camera.position, tall = $('stage').clientHeight / (2 * Math.tan(camera.fov * RAD / 2));
   u.flags.men.forEach((from, i) => { let k = from; for (let q = 0; q < 30 && u.down[k] > 0; q++) k = (k + 1) % u.n; P.set(u.pos[k * 3], u.pos[k * 3 + 1], u.pos[k * 3 + 2]); const size = u.gone || u.down[k] > 0 ? 0 : H * clamp(P.distanceTo(near) * SEEN / tall / H, 1, 4.5); P.x += Math.cos(u.yaw[k] * RAD) * size * 0.2; P.z += Math.sin(u.yaw[k] * RAD) * size * 0.2; M.compose(P, Q.setFromAxisAngle(Y, Math.atan2(-(B.wind?.[1] || 3), B.wind?.[0] || 6) + Math.sin(Figures.clock.value * 1.7 + i) * 0.2), E.setScalar(size)); for (const m of u.flags.meshes) m.setMatrixAt(i, M); }); for (const m of u.flags.meshes) m.instanceMatrix.needsUpdate = true;
+}
+// the white water behind ships under way
+let wakes = null; const trail = [];
+function drawWakes() {
+  if (!trail.length && !wakes) return; if (!wakes) {
+    const c = document.createElement('canvas'); c.width = 64; c.height = 128; const q = c.getContext('2d'), I = q.createImageData(64, 128); for (let y = 0; y < 128; y++) for (let x = 0; x < 64; x++) { const l = y / 127, u = Math.abs(x - 31.5) / 32, edge = 0.16 + 0.8 * l, arm = Math.exp(-(((u - edge) / 0.09) ** 2)), mid = Math.exp(-((u / (0.12 + 0.16 * l)) ** 2)) * 0.8, a = Math.max(arm * 0.8, mid) * (1 - l) ** 1.3 * (0.65 + 0.35 * hash(x * 1.3 + y * 71)), o = (y * 64 + x) * 4; I.data[o] = I.data[o + 1] = I.data[o + 2] = 255; I.data[o + 3] = 255 * Math.min(1, a) * (u > 0.97 ? 0 : 1); } q.putImageData(I, 0, 0);
+    wakes = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2).translate(0, 0, 0.5), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, opacity: 0.6, depthWrite: false, color: '#e9f3f4' }), Math.max(1, units.reduce((a, u) => a + (u.d.kind === 'ship' ? u.n : 0), 0))); wakes.material.map.flipY = false; wakes.frustumCulled = false; scene.add(wakes);
+  }
+  const o = new THREE.Object3D(); trail.forEach(([x, z, yaw, wide, long], i) => { o.position.set(x, T.water * EXAG + 0.25, z); o.rotation.set(0, -yaw * RAD, 0); o.scale.set(wide, 1, long); o.updateMatrix(); wakes.setMatrixAt(i, o.matrix); }); wakes.count = trail.length; wakes.instanceMatrix.needsUpdate = true; wakes.visible = trail.length > 0; wakes.material.color.set('#e9f3f4').multiplyScalar(1 - 0.65 * night); trail.length = 0;
 }
 const SEEN = PHONE ? 19 : 15;                         // how tall, in pixels, a figure should at least look
 function fillMeshes() {                 // write the figures into the detailed or the plain mesh, by distance from the camera
@@ -522,12 +544,14 @@ function fillMeshes() {                 // write the figures into the detailed o
       const wreck = d && u.how.machine, fall = wreck ? { wreck: 0.12, sink: 0.45, crash: 0.5 }[wreck] * d : d ? (d < 1 ? d * d * (2.2 - 1.2 * d) : 1) * 1.5 * (u.seat[i * 6 + 5] * 7 % 1 < 0.6 ? 1 : -1) : 0, cf = Math.cos(fall), sf = Math.sin(fall);
       M[o] = cs * h; M[o + 1] = 0; M[o + 2] = -sn * h; M[o + 4] = sf * sn * h; M[o + 5] = cf * h; M[o + 6] = sf * cs * h; M[o + 8] = cf * sn * h; M[o + 9] = -sf * h; M[o + 10] = cf * cs * h;
       M[o + 3] = M[o + 7] = M[o + 11] = 0; M[o + 12] = x; M[o + 13] = y - (u.wades && !sails && T.at(x, z) <= T.water ? h * 0.3 : 0) + (B.land.swell && u.d.kind === 'ship' ? Math.sin((x * 0.86 + z * 0.5) / 34 + Figures.clock.value * 0.5) * h * 0.22 * B.land.swell : 0) + u.up * (1 - d * d) * (0.8 + 0.4 * u.seat[i * 6 + 4]) + (wreck ? (wreck === 'sink' ? -h * 1.6 * d * d : 0) : d ? Math.abs(sf) * h * (u.how.horse ? 0.17 : 0.1) : 0); M[o + 14] = z; M[o + 15] = 1;
+      if (u.helm && !d && l !== u.hauled) { const s = Math.hypot(u.helm[i * 3], u.helm[i * 3 + 1]); if (s > 9) trail.push([x, z, u.yaw[i], h * (0.9 + s / 110), h * clamp(2 + s / 14, 2, 9)]); }
       const c = mesh.instanceColor.array, tone = (0.84 + 0.32 * u.seat[i * 6 + 4]) * (wreck ? 1 - 0.6 * d : d ? 0.78 : 1); c[k * 3] = tone; c[k * 3 + 1] = tone * 0.99; c[k * 3 + 2] = tone * 0.97;
       const w = mesh.geometry.attributes.move.array; for (let q = 0; q < 4; q++) w[k * 4 + q] = u.move[i * 4 + q];
     }
     if (u.d.flag) fly(u, H);
     u.meshes.forEach((pair, l) => pair.forEach((m, f) => { m.count = fill[l][f]; m.visible = m.count > 0; if (!m.count) return; for (const [a, z] of [[m.instanceMatrix, 16], [m.instanceColor, 3], [m.geometry.attributes.move, 4]]) { a.updateRange.count = m.count * z; a.needsUpdate = true; } }));
   }
+  drawWakes();
 }
 
 // ---------- camps, town, labels ----------

@@ -48,10 +48,11 @@ window.makeMarch = ({ mins, stateAt, clockAt }) => {
       let r = A[0] * 0.25 + M[0] * 0.5 + C[0] * 0.25, f = A[1] * 0.25 + M[1] * 0.5 + C[1] * 0.25; const vr = (C[0] - A[0]) / (2 * span), vf = (C[1] - A[1]) / (2 * span), speed = Math.hypot(vr, vf), q = poses[1], way = speed > 1 ? Math.atan2(vr, vf) / RAD : 0, base = lie(q);
       // on the way each part follows its own nose: it lines up with where it goes, wavers a little, and dresses the line when it halts
       const go = smooth(4, 26, speed); let turn = speed > 1 ? ((way - base) % 180 + 270) % 180 - 90 : 0; turn = clamp(turn, -75, 75) * go * (machine === 'sink' || u.how?.horse ? 1 : 0.85);
-      const wave = Math.sin(sec * (0.9 + 0.5 * c) + c2 * 6.28), wave2 = Math.sin(sec * (0.7 + 0.4 * c2) + c * 6.28), stray = size * (0.05 + 0.3 * free) * go, h = q.s[3] * RAD, sn = Math.sin(h), cs = Math.cos(h);
+      const calm = machine === 'sink' ? 0.3 : 1, wave = Math.sin(sec * calm * (0.9 + 0.5 * c) + c2 * 6.28), wave2 = Math.sin(sec * calm * (0.7 + 0.4 * c2) + c * 6.28), stray = size * (0.05 + 0.3 * free) * go * calm * calm, // ships hold a course
+         h = q.s[3] * RAD, sn = Math.sin(h), cs = Math.cos(h);
       let ahead = stray * wave, aside = stray * 0.6 * wave2;
       // in a fight the front bends: one part presses on, the next gives way
-      const near = 1 - clamp(front(q, b) * 1.6, 0, 1), push = fight * near * Math.min(size * (0.1 + 0.22 * free), 26); ahead += push * (0.75 * Math.sin(sec * (0.42 + 0.3 * c) + c2 * 6.28) - 0.35); turn += fight * near * (5 + 14 * free) * wave2;
+      const near = 1 - clamp(front(q, b) * 1.6, 0, 1), push = fight * near * Math.min(size * (0.1 + 0.22 * free), 26) * (calm < 1 ? 0.6 : 1); ahead += push * (0.75 * Math.sin(sec * (calm < 1 ? 0.5 : 1) * (0.42 + 0.3 * c) + c2 * 6.28) - 0.35); turn += fight * near * (5 + 14 * free) * wave2;
       // when order is lost the parts run apart
       if (gone.run > 0) { const out2 = q.odd ? -a : a; aside += gone.run * (out2 * 0.35 * w + (c - 0.5) * size * 1.5); ahead += gone.run * (c2 - 0.5) * size * 2.2; turn += gone.run * (c - 0.5) * 70; }
       if (lost > 0) turn += lost * (c2 - 0.5) * 24;
