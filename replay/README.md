@@ -2,7 +2,7 @@
 
 `index.html#<id>` opens one battle. Start a web server in the folder above, see the [main README](../README.md).
 
-- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `walls.js` (ways over and through walls), `crews.js` (gun crews), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `calm.js` and `calm.css` (panels that fade while a battle plays), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
+- `viewer.js`, `figures.js` (people and horses), `models.js` (guns, chariots, ships, tanks, planes), `outfits.json`, `map.js` (where it happened), `machines.js` (tanks, aircraft and guns by type), `march.js` (how units move), `strike.js` (how men shoot, fight and fall), `walls.js` (ways over and through walls), `crews.js` (gun crews), `cinema.js` (the cinematic camera), `plan.js` and `ground.js` (the 2D plan and its ground), `towns.js` (houses, forts, bridges), `weather.js` (sun, sky, rain, snow), `titles.js` (the titles on the time bar), `calm.js` and `calm.css` (panels that fade while a battle plays), `sound.js`, `phone.js` and `phone.css` (the layout and touch on phones): the viewer. Nothing in them is specific to a battle.
 - `battles/index.json`: list of battles. `battles/<id>.json` and `battles/<id>-terrain.json`: one battle. `battles/cannae.json` is the reference example.
 - `maps/`: relief images for the location map.
 - `lang/`: Arabic and Turkish texts, one file per battle. `leaders.json`: Wikipedia pages of the leaders.
@@ -115,9 +115,17 @@ It is the 3D ground seen from above (see "The ground in 2D"). `land.woods: [[[r,
 ## Story camera
 Each phase has a `camera`. The viewer moves it so that the nearest unit is in sight. While a unit near it fights, the nearest enemy comes into the picture too, beside or below the card: the camera slides first and then moves back, at most to 2.6 times `dist` or 3 km.
 
+## Cinematic camera (cinema.js)
+A switch in the Menu (key C) lets the camera film the battle by itself: it shows the whole field, flies down to the most important thing that happens, and pulls back again. It is off at first, the choice is kept in localStorage `replayCamera`, and a drag, zoom or turn stops it at once. The button that then appears in the play bar starts it again.
+- The shots come from the battle file, nothing has to be marked: walls that break and gates (when somebody is near), bridges and ice, duels, units that begin to fight, lose men, charge or flee. Units seen before count less. `plan` makes the list, `choose` weighs what happens.
+- A close shot lasts about 8 seconds and is followed by the whole field for about 5. Only a wall, bridge or lake that breaks right afterwards may follow a close shot directly. At a higher playing speed the shots stay as long for the viewer.
+- The camera stays on the side from which the phase's `camera` looks, as far as possible, and rises until no hill, house or wall stands in the way.
+- With "reduce motion" switched on in the system it cuts instead of flying. In 2D nothing changes, and switching it on in 2D goes to 3D.
+
 ## Movement
 `march.js`, `strike.js` (losses, arrows) moves the companies of a unit (3D) and its blocks (2D) one by one: they set off, turn and arrive at slightly different times, close up, and keep clear of other units. `order: "tidy"` or `"loose"` on a unit changes how much they stray. The track stays the unit's true place.
 - `walls.js`: walls, breaches, gates, ladders and ramps, who may pass where and when
+- `cinema.js`: the cinematic camera
 - `crews.js`: gun crews that leave their guns, bridges and who is on them when they break
 
 ## Sound
@@ -154,7 +162,7 @@ Little stands on the screen and more comes on a press. Do not add lines, buttons
 - Always there: the battle's name with both armies' numbers and the Info button, one button for 2D or 3D, + and − (not on phones), Menu, and the play bar with the title, the first line of the story and the section titles.
 - Info (`#foldbar`) opens the card: place and Map, both sides with leaders and losses, Numbers and leaders, How sure is this?, Sources. It starts folded in every battle.
 - The story (`#captext`) is one line (three on a phone held sideways) and opens on a press. An opened story stays open in the next battles too.
-- Menu: battle sounds, narration, views, unit names, the legend in 2D (`#key`, `#unitkey`), Overview map, Hide panels while playing, speed (phones only, on the Mac it is in the play bar), language, Hide everything (key H).
+- Menu: battle sounds, narration, Follow the story or Cinematic camera, views, unit names, the legend in 2D (`#key`, `#unitkey`), Overview map, Hide panels while playing, speed (phones only, on the Mac it is in the play bar), language, Hide everything (key H).
 - While the battle plays, `body` gets the class `quiet` after 4 seconds without a mouse move, key or press. The panels then only fade and the play bar is cut to its lowest line with `clip-path`, so the layout, `cover()` and the story camera do not change. The slim bar shows Play, the title of the moment (`#now`), the slider, Narration and, on the Mac, the speed.
 - Moving the mouse, a tap on the field, a key, a press or a pause ends `quiet`. On a phone a second tap hides the panels at once. Turning the wheel, dragging and two fingers do not count. What somebody opened (Info, story, a unit's card) stays open; the Menu, a page or the map keeps everything open.
 - When a new part begins in `quiet`, its first sentence stands above the bar (`#lead`) for as long as it takes to read, unless narration is on.

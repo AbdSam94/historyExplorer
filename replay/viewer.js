@@ -129,7 +129,7 @@ function buildLand() {
     col.set([c.r, c.g, c.b], k * 3);
   }
   geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.setAttribute('plots', new THREE.BufferAttribute(plots, 1)); geo.computeVertexNormals();
-  const land = new THREE.Mesh(geo, farmland()); land.receiveShadow = true; scene.add(land);
+  const land = new THREE.Mesh(geo, fades(farmland())); land.receiveShadow = true; scene.add(land);
 
   for (const r of [...L.roads || [], ...(L.streams || []).flatMap(s => [{ ...s, width: (s.width || 40) * 1.7, bank: true }, { ...s, width: s.width || 40, stream: true }])]) {       // a trodden road or a small stream between its banks, laid over the ground
     const brook = r.bank || r.stream, way = brook ? new THREE.CatmullRomCurve3(r.line.map(q => { const [x, z] = T.world(...q); return new THREE.Vector3(x, 0, z); })).getPoints(r.line.length * 10).map(q => [q.x, q.z]) : (r.line || r).map(q => T.world(...q)), pos = [], idx = []; let n = 0;
@@ -138,7 +138,7 @@ function buildLand() {
   }
 
   // beyond the measured ground: plain land and open sea, fading into haze
-  const water = ripples(new THREE.MeshPhongMaterial({ color: L.waterColor || '#5f8f99', specular: '#2f3836', shininess: 70 }));
+  const water = fades(ripples(new THREE.MeshPhongMaterial({ color: L.waterColor || '#5f8f99', specular: '#2f3836', shininess: 70 })));
   const wide = straw.clone().lerp(olive, clamp((T.level - (L.cover?.hills ?? 26) + 4) / 60, 0, 0.55)).lerp(lime, clamp(rough * 8 - 0.3, 0, 0.75)), far = 60000, R = T.half, plain = land.material, outside = (x0, z0, x1, z1, sea) => {
     const g = new THREE.PlaneGeometry(x1 - x0, z1 - z0).rotateX(-Math.PI / 2).translate((x0 + x1) / 2, 0, (z0 + z1) / 2), m = new THREE.Mesh(g, sea ? water : plain); m.position.y = sea ? T.water * EXAG - 0.5 : T.level * EXAG;
     g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(Array(4).fill([wide.r, wide.g, wide.b]).flat()), 3)); g.setAttribute('plots', new THREE.BufferAttribute(new Float32Array(4), 1)); scene.add(m);
@@ -146,13 +146,13 @@ function buildLand() {
   for (const [side, a, b, sea] of T.rim) if (side === 'corner') outside(a < 0 ? -far : R, b < 0 ? -far : R, a < 0 ? -R : far, b < 0 ? -R : far, sea); else if (side === 'n') outside(a, -far, b, -R, sea); else if (side === 's') outside(a, R, b, far, sea); else if (side === 'w') outside(-far, a, -R, b, sea); else outside(R, a, far, b, sea);
   if (L.water != null) { const sheet = new THREE.Mesh(new THREE.PlaneGeometry(2 * T.half, 2 * T.half).rotateX(-Math.PI / 2), water); sheet.position.y = T.water * EXAG - 0.5; scene.add(sheet); }
   if (Array.isArray(L.sea)) {           // water past the measured square, as a polygon of [east, north] metres
-    const g = new THREE.ShapeGeometry(new THREE.Shape(L.sea.map(([e, n]) => new THREE.Vector2(e, n)))).rotateX(-Math.PI / 2), m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide })); m.position.y = Math.max(T.water, T.level) * EXAG + 1; scene.add(m);
+    const g = new THREE.ShapeGeometry(new THREE.Shape(L.sea.map(([e, n]) => new THREE.Vector2(e, n)))).rotateX(-Math.PI / 2), m = new THREE.Mesh(g, fades(new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide }))); m.position.y = Math.max(T.water, T.level) * EXAG + 1; scene.add(m);
   } else if (L.sea) {                          // carry the sea on past the edge of the measured ground, beyond the line where the coast leaves it on the north and east sides
     let west = n - 1, south = 0; while (west > 0 && T.raw(west - 1, 0) < T.water) west--; while (south < n - 1 && T.raw(n - 1, south + 1) < T.water) south++;
     const A = [(west - (n - 1) / 2) * T.spacing, -T.half], C = [T.half, (south - (n - 1) / 2) * T.spacing], ux = C[0] - A[0], uz = C[1] - A[1], ul = Math.hypot(ux, uz), P = (a, o) => [A[0] + ux / ul * a + uz / ul * o, A[1] + uz / ul * a - ux / ul * o];
     const open = new THREE.BufferGeometry(), pts = [A, P(-far, 0), P(-far, far), P(far, far), P(far, 0), C, [T.half, -T.half]];
     open.setAttribute('position', new THREE.Float32BufferAttribute(pts.flatMap(([x, z]) => [x, Math.max(T.water, T.level) * EXAG + 1, z]), 3)); open.setIndex([6, 0, 1, 6, 1, 2, 6, 2, 3, 6, 3, 4, 6, 4, 5]);
-    scene.add(new THREE.Mesh(open, new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide })));
+    scene.add(new THREE.Mesh(open, fades(new THREE.MeshBasicMaterial({ color: L.waterColor, side: THREE.DoubleSide }))));
   }
 
   // river ribbon, laid over the ground
@@ -282,6 +282,15 @@ const NOISE = `
   float h2(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }
   float ns(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1,0)), f.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), f.x), f.y); }
   float fbm(vec2 p){ float a = .5, v = 0.; for (int i = 0; i < 4; i++) { v += a * ns(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p; a *= .5; } return v; }`;
+// Outside the measured square the ground is only a flat continuation: it fades into the haze, so that no straight edges run to the horizon. Not in the plan, which switches the fog off.
+function fades(m) {
+  const before = m.onBeforeCompile; m.onBeforeCompile = (s, r) => {
+    before.call(m, s, r); s.uniforms.uEdge = { value: T.half };
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vOut;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvOut = position.xz;');
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform float uEdge; varying vec2 vOut;').replace('#include <fog_fragment>', '#include <fog_fragment>\n#ifdef USE_FOG\nif (fogNear < 1e6) gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor, .88 * smoothstep(0., 3600., length(max(abs(vOut) - uEdge, 0.))));\n#endif');
+  };
+  return m;
+}
 function farmland() {                   // soil, stubble, rock and cloud shadow come from the shader, so the ground stays sharp at any zoom
   const m = new THREE.MeshLambertMaterial({ vertexColors: true });
   m.onBeforeCompile = s => {
@@ -321,7 +330,8 @@ function ripples(m) {
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform float uT, uIce, uSwell; varying vec2 vXZ;' + NOISE)
       .replace('#include <color_fragment>', '#include <color_fragment>\nfloat roll = sin(dot(vXZ, vec2(.86, .5)) / 34. + uT * .5 + 9. * fbm(vXZ / 420.)) * (1. - smoothstep(4., 22., fwidth(vXZ.x) + fwidth(vXZ.y))) * (.4 + 1.1 * fbm(vXZ / 160. + 5.)); diffuseColor.rgb *= (.8 + .45 * fbm(vXZ / 120. + uT * .02)) * (1. + .2 * uSwell * roll);\nif (uIce > 0.) { float a = fbm(vXZ / 45.), b = abs(fbm(vXZ / 30. + 9.) - .47), crack = (1. - smoothstep(.0, .012, b)) * .5; vec3 frozen = mix(vec3(.5, .64, .72), vec3(.86, .9, .94), smoothstep(.35, .6, a)); diffuseColor.rgb = mix(diffuseColor.rgb, frozen - crack * vec3(.3, .22, .16), uIce); } // ice with cracks and drifted snow')
       .replace('#include <normal_fragment_begin>', `vec3 normal = normalize((viewMatrix * vec4(0., 1., 0., 0.)).xyz); vec3 geometryNormal = normal; float faceDirection = 1.;
-      { float q = fwidth(vXZ.x) + fwidth(vXZ.y), k = 1. - smoothstep(4., 60., q); vec2 a = vXZ / 7. + uT * vec2(.5, .3); normal = normalize(normal + (viewMatrix * vec4(ns(a) - ns(a + vec2(.4, 0.)), 0., ns(a) - ns(a + vec2(0., .4)), 0.)).xyz * .5 * k * (1. - uIce)); normal = normalize(normal + (viewMatrix * vec4(vec3(.86, 0., .5) * roll * .3 * uSwell, 0.)).xyz); }`);
+      { float q = fwidth(vXZ.x) + fwidth(vXZ.y), k = 1. - smoothstep(4., 60., q); vec2 a = vXZ / 7. + uT * vec2(.5, .3); normal = normalize(normal + (viewMatrix * vec4(ns(a) - ns(a + vec2(.4, 0.)), 0., ns(a) - ns(a + vec2(0., .4)), 0.)).xyz * .5 * k * (1. - uIce)); normal = normalize(normal + (viewMatrix * vec4(vec3(.86, 0., .5) * roll * .3 * uSwell, 0.)).xyz); }`)
+      .replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directSpecular *= mix(.22, 1., 1. - smoothstep(3., 45., fwidth(vXZ.x) + fwidth(vXZ.y)));'); // far away the waves are too small to see: a soft glint instead of a white mirror
   };
   return m;
 }
@@ -572,11 +582,11 @@ function drawWakes() {
 const SEEN = PHONE ? 19 : 15;                         // how tall, in pixels, a figure should at least look
 // a bridge that breaks: the middle of the deck comes down in pieces and drifts off
 let holes = []; // in the ice of a lake
-const breaks = []; let decks = null; // the bridges, crews.js
+const breaks = [], cracks = []; let decks = null; // the bridges and the holes in the ice, crews.js
+const secAt = t => { let lo = 0, hi = total; for (let i = 0; i < 26; i++) { const q = (lo + hi) / 2; clockAt(q) < t ? lo = q : hi = q; } return hi; }; // the second of play at a clock time
 function buildBreaks() {
-  const secAt = t => { let lo = 0, hi = total; for (let i = 0; i < 26; i++) { const q = (lo + hi) / 2; clockAt(q) < t ? lo = q : hi = q; } return hi; };
   for (const u of units) if (u.d.yields) u.yieldSec = secAt(u.gaveUp = mins(u.d.yields));
-  for (const h of holes) { h.sec = secAt(h.t) + hash(h.at) * 1.6; h.y = Math.max(groundY(h.x, h.z), T.lakeY?.find((_, n) => T.inLake(h.x, h.z, n)) ?? -1e9); h.g = new THREE.Group(); h.g.userData.ground = true; const edge = Array.from({ length: 13 }, (_, i) => { const a = i / 13 * 6.283, r = h.r * (0.75 + 0.45 * hash(h.at + i * 2.3)); return new THREE.Vector2(Math.cos(a) * r, Math.sin(a) * r); }), rim = edge.map(v => v.clone().multiplyScalar(1.14)); [[rim, '#eef5f8', 1], [edge, '#1f3d4c', 1.25]].forEach(([l, color, y]) => { const m = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(l)).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide })); m.position.y = y; h.g.add(m); });
+  cracks.push(...holes); for (const h of holes) { h.sec = secAt(h.t) + hash(h.at) * 1.6; h.y = Math.max(groundY(h.x, h.z), T.lakeY?.find((_, n) => T.inLake(h.x, h.z, n)) ?? -1e9); h.g = new THREE.Group(); h.g.userData.ground = true; const edge = Array.from({ length: 13 }, (_, i) => { const a = i / 13 * 6.283, r = h.r * (0.75 + 0.45 * hash(h.at + i * 2.3)); return new THREE.Vector2(Math.cos(a) * r, Math.sin(a) * r); }), rim = edge.map(v => v.clone().multiplyScalar(1.14)); [[rim, '#eef5f8', 1], [edge, '#1f3d4c', 1.25]].forEach(([l, color, y]) => { const m = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(l)).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide })); m.position.y = y; h.g.add(m); });
     const ice = new THREE.MeshLambertMaterial({ color: '#d5e4ea' }); h.floes = Array.from({ length: 7 }, (_, i) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 5), ice), a = i * 0.9 + h.at, d = h.r * (0.25 + 0.5 * hash(i * 3.7 + h.at)), s = h.r * (0.14 + 0.14 * hash(i * 1.9)); m.scale.set(s, 1.6, s * 0.8); m.position.set(Math.cos(a) * d, 1.4, Math.sin(a) * d); h.g.add(m); return m; }); h.g.position.set(h.x, h.y, h.z); h.g.visible = false; scene.add(h.g); }
   for (const p of B.places) { if (p.kind !== 'bridge' || p.broke === undefined) continue; const [x, z, len, wide, a] = p.deck; let lo = 0, hi = total; for (let i = 0; i < 26; i++) { const q = (lo + hi) / 2; clockAt(q) < p.broke ? lo = q : hi = q; }
     const mat = new THREE.MeshLambertMaterial({ color: p.style === 'wood' || p.pontoon ? '#8a6c48' : '#b9ab90' }), n = 9, top = p.things[0].position.y, list = Array.from({ length: n }, (_, i) => { const l = ((i + 0.5) / n - 0.5) * len * 0.68, m = new THREE.Mesh(new THREE.BoxGeometry(len * 0.68 / n * 0.95, 2.4, p.pontoon ? 9 : 20), mat); m.visible = false; m.castShadow = true; scene.add(m); return { m, x: x + Math.cos(a) * l, z: z - Math.sin(a) * l, wait: Math.abs(i - (n - 1) / 2) * 0.13 + hash(i * 3.3) * 0.15, roll: hash(i * 7.1) - 0.5, tip: hash(i * 5.7) - 0.5 }; });
@@ -951,7 +961,17 @@ function overview(name) {
   return { r: (lo(0) + hi(0)) / 2, f: (lo(1) + hi(1)) / 2, dist: clamp(wide * (name === 'top' ? 1.35 : 1.9), 1200, 11000), turn: name === 'top' ? 0 : -20, tilt: name === 'top' ? 88 : 24 };
 }
 let goal = null, sound = null; // sound comes from sound.js, when that file is there
-function setGuided(on) { guided = on; $('guide').setAttribute('aria-pressed', on); $('follow').hidden = on; goal = null; dirty = true; }
+let cinema = null, cine = false;        // the cinematic camera (cinema.js): `cine` says which of the two moving cameras is chosen, `guided` whether one of them is moving now
+function setGuided(on) { guided = on; $('guide').setAttribute('aria-pressed', on && !cine); $('cine').setAttribute('aria-pressed', on && cine); $('follow').hidden = on; goal = null; cinema?.stop(); dirty = true; }
+function setCine(on) {
+  cine = on; try { localStorage.setItem('replayCamera', on ? 'cinema' : 'story'); } catch {} $('follow').textContent = on ? 'Cinematic camera' : 'Follow the story'; $('more').getAttribute('aria-expanded') === 'true' && on && $('more').click(); if (on && flat) setFlat(false); zoomLeft = 0; setGuided(true);
+}
+function film(dt) {
+  const t = controls.target, arm = new THREE.Spherical().setFromVector3(camera.position.clone().sub(t)), one = shot({ r: 0, f: 0, dist: 1, turn: 0, tilt: 0 }), fit = one.pos.distanceTo(one.target), // a narrow picture needs more distance
+    g = cinema.pose(sec, dt, speed, { x: t.x, y: t.y, z: t.z, dist: arm.radius / fit, turn: -arm.theta / RAD - B.frame.bearing, tilt: 90 - arm.phi / RAD }, fit);
+  if (!Number.isFinite(g.x + g.y + g.z + g.dist + g.turn + g.tilt)) return cinema.stop(); const far = clamp(g.dist * fit, controls.minDistance, controls.maxDistance), b = (B.frame.bearing + g.turn) * RAD, e = clamp(g.tilt, 4, 88) * RAD;
+  const from = [camera.position.clone(), t.clone()]; t.set(g.x, g.y, g.z); camera.position.set(t.x - Math.sin(b) * Math.cos(e) * far, t.y + Math.sin(e) * far, t.z + Math.cos(b) * Math.cos(e) * far); if (from[0].distanceTo(camera.position) + from[1].distanceTo(t) > 0.02) dirty = true;
+}
 // Zoom towards the ground under the pointer, so whatever is there stays there.
 const ray = new THREE.Raycaster();
 function groundHit(o, d, far) {         // first place where a line from o along d meets the ground, or null
@@ -1061,6 +1081,7 @@ function aim() {                        // put the subject in the part of the wi
 }
 function moveCamera(dt) {
   applyZoom(dt);
+  if (guided && cine && cinema) return film(dt);
   if (guided) goal = shot(withTroops(B.phases[phaseNow].camera));
   if (!goal) return;
   // swing round the target rather than cutting straight across it
@@ -1305,6 +1326,7 @@ async function start() {
   for (const p of B.phases) { starts.push(total === 1 && !starts.length ? 0 : starts[starts.length - 1] + B.phases[starts.length - 1].play); }
   total = starts[starts.length - 1] + B.phases[B.phases.length - 1].play; $('scrub').max = total; window.makeTaken({ B, T, units, mins, stateAt, march, clockAt, total, walls }); for (const u of units) if (u.lost) { u.still = new Uint8Array(u.n); u.bareAt = u.bare.map((b, l) => b ? u.meshes.push(Figures.make(b.gun, u.look.reduce((a, v) => a + (v === l), 0))) - 1 : l); u.meshes.slice(u.d.look.length).flat().forEach(m => scene.add(m)); }
   gangs = window.makeGangs({ B, T, scene, units, stateAt, march, clockAt, total, groundY, walls, inSea, decks }); buildBreaks(); strikes = window.makeStrikes({ B, T, scene, units, losses, clockAt, total, groundY, few: PHONE, year: B.year, state: { puff } });
+  cinema = window.makeCinema?.({ B, T, units, stateAt, clockAt, secAt, starts, total, groundY, mins, frame: plan.frame, breaks, holes: () => cracks, still: calm }) || null; $('cine').hidden = !cinema;
   sound = window.makeSound?.(B, { starts, total, bar: $('menu'), speed: () => speed }) || null;
   $('marks').replaceChildren(...B.phases.map((p, i) => { const b = el('button', '', p.title); b.style.flex = `${p.play} 1 0`; b.title = p.title; b.setAttribute('aria-label', p.title); b.onclick = () => { setTime(starts[i]); setPlaying(playing); }; return b; }));
   $('doubts').replaceChildren(...B.doubts.map(sureLine), ...airNotes(-1e9, 1e9));
@@ -1317,7 +1339,8 @@ async function start() {
   $('speed').onchange = e => { speed = +e.target.value; };
   $('views').addEventListener('click', () => { $('info').hidden = true; });
   $('follow').onclick = () => setGuided(true);
-  $('guide').onclick = () => setGuided(!guided);
+  $('guide').onclick = () => cine || !guided ? setCine(false) : setGuided(false);
+  $('cine').onclick = () => { if (cine && guided) setCine(false); else setCine(true); };
   $('wide').onclick = () => { setGuided(false); if (flat) flatGoal = fitFlat(true); else goal = shot(overview('wide')); };
   $('top').onclick = () => { setGuided(false); goal = shot(overview('top')); };
   $('tleft').onclick = () => turnBy(-30 * RAD); $('tright').onclick = () => turnBy(30 * RAD);
@@ -1369,6 +1392,7 @@ async function start() {
   addEventListener('keydown', e => {
     if ($('sheet').open || $('numbers').open || e.target.closest('select')) return;
     if (e.key.toLowerCase() === 'h' && !e.metaKey && !e.ctrlKey && !e.altKey) return $('bare').click(); if (e.key === 'Escape') { $('info').hidden = true; if (!$('menu').hidden) $('more').click(); return; }
+    if (e.key.toLowerCase() === 'c' && !e.metaKey && !e.ctrlKey && !e.altKey && !onMap && cinema) return $('cine').click();
     if (e.key === '+' || e.key === '=') return $('zin').click(); if (e.key === '-') return $('zout').click();
     if (onMap) return; if (e.key === '2' || e.key === '3') return setFlat(e.key === '2');
     if (e.code === 'Space' && !e.target.closest('button')) { e.preventDefault(); setPlaying(!playing); }
@@ -1376,6 +1400,7 @@ async function start() {
   });
   const ro = new ResizeObserver(resize); ro.observe($('stage')); ro.observe($('dock')); resize(); setTime(0); let mode = null; try { mode = localStorage.getItem('replayMode'); } catch {}
   goal = shot(B.phases[0].camera); camera.position.copy(goal.pos); controls.target.copy(goal.target); controls.update();
+  try { if (cinema && localStorage.getItem('replayCamera') === 'cinema') { cine = true; $('follow').textContent = 'Cinematic camera'; setGuided(true); } } catch {}
   if (mode === '2d') setFlat(true, true);
   $('load').hidden = true; document.fonts?.ready.then(() => { tags.forEach(t => t.w = 0); dirty = true; });
   window.explorer = { relabel() { tags.forEach(t => t.w = 0); map.relabel(); dirty = true; }, look(c) { setGuided(false); const g = shot(c); camera.position.copy(g.pos); controls.target.copy(g.target); controls.update(); dirty = true; step(0, 0); }, step, settle(quiet) { for (let i = 0; i < 60; i++) { if (flat) { glideFlat(0.1); continue; } applyZoom(0.1); moveCamera(0.1); controls.update(); } dirty = true; if (!quiet) step(0, 0); }, setTime, setPlaying, setFlat, get flat() { return flat && flatView; }, get map() { return map.state; }, get seen() { camera.updateMatrixWorld(); const low = -1 + 2 * cover().low / $('stage').clientHeight; return units.filter(u => { if (!u.shown) return false; for (let i = 0; i < u.n; i += Math.max(1, u.n >> 5)) { if (u.down[i]) continue; v3.set(u.pos[i * 3], u.pos[i * 3 + 1], u.pos[i * 3 + 2]).project(camera); if (v3.z < 1 && Math.abs(v3.x) < 0.95 && v3.y > low && v3.y < 0.95) return true; } return false; }).length; }, get places() { const RW = B.river?.width || 0; return B.places.map(p => ({ name: p.name, kind: p.kind, homes: p.homes?.length, wet: p.homes?.filter(q => T.at(q[0], q[1]) <= T.water || (RW && T.river.some((r, i) => i && segDist(q[0], q[1], T.river[i - 1], r) < RW * 0.72 + 9))).length, moved: p.stand && p.homes ? Math.round(Math.hypot(...T.world(p.r, p.f).map((n, i) => n - p.stand[i]))) : 0 })); }, get state() { return { sec, total, playing, guided, phase: phaseNow, camera: camera.position.toArray(), target: controls.target.toArray(), units: Object.fromEntries(units.map(u => [u.d.id, { mid: u.mid.toArray(), fallen: u.fell * u.each, gait: +(u.move.filter((v, i) => i % 4 === 1 && !u.down[i >> 2]).reduce((a, b) => a + b, 0) / Math.max(1, u.n - u.fell)).toFixed(2) }])) }; } };

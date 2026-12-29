@@ -25,6 +25,8 @@
 #over:has(#overmap[hidden]){display:none}
 .flat #menu #overs,#menu:has(#mapviews:not([hidden])) :is(#overs,#calm,#bare){display:none}.flat .turn:not(.round){grid-template-columns:1fr}
 
+@media(max-height:560px){:root:not(.phone) #menu{gap:3px;padding:6px}:root:not(.phone) #menu :is(.pill,.turn button,.pick){min-height:34px}:root:not(.phone) #menu .pick select{min-height:32px}:root:not(.phone) .pills{gap:2px}}
+
 /* story: one line with its beginning, the rest on a press */
 #cap{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}
 #capline{flex:1 1 0;order:0}#clock{flex:none}#follow{order:1;flex:none}#foldcap{order:2}#captext{order:3;flex:1 1 100%}
