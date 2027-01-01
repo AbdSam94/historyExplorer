@@ -35,31 +35,31 @@
   "Yusuf sends in his black guard. One of them stabs Alfonso in the thigh, and the king limps for the rest of his life. In the dark, he escapes, with a small group of men. The Arabs call the place the slippery ground, because of the blood."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.48
+    18.38
    ],
    [
-    23.08,
-    19.65
+    19.98,
+    16.12
    ],
    [
-    43.53,
-    16.8
+    36.9,
+    15.21
    ],
    [
-    61.13,
-    15.31
+    52.9,
+    11.91
    ],
    [
-    77.25,
-    16.37
+    65.61,
+    14.01
    ],
    [
-    94.41,
-    17.18
+    80.43,
+    15.25
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.58
+    16.42
    ],
    [
-    19.18,
-    17.27
+    18.02,
+    15.72
    ],
    [
-    37.25,
-    15.74
+    34.54,
+    14.26
    ],
    [
-    53.79,
-    12.36
+    49.6,
+    11.54
    ],
    [
-    66.95,
-    15.77
+    61.94,
+    14.02
    ],
    [
-    83.52,
-    14.86
+    76.76,
+    14.15
    ]
   ],
   "lines": [

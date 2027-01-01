@@ -35,31 +35,31 @@
   "The Hungarians get away over the river Lech. But rain has filled the rivers, and the crossings are guarded. Most of them are caught there, and their leaders are hanged. The great raids are over. Seven years later, Otto becomes emperor."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.56
+    14.84
    ],
    [
-    19.16,
-    15.12
+    16.44,
+    14.48
    ],
    [
-    35.08,
-    12.04
+    31.72,
+    9.39
    ],
    [
-    47.92,
-    6.26
+    41.91,
+    5.07
    ],
    [
-    54.98,
-    12.18
+    47.78,
+    10.6
    ],
    [
-    67.97,
-    17.73
+    59.18,
+    15.63
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.91
+    14.1
    ],
    [
-    15.51,
-    13.86
+    15.7,
+    13.92
    ],
    [
-    30.17,
-    11.55
+    30.42,
+    11.01
    ],
    [
-    42.52,
-    5.33
+    42.23,
+    6.04
    ],
    [
-    48.65,
-    8.75
+    49.07,
+    8.91
    ],
    [
-    58.2,
-    14.45
+    58.77,
+    13.18
    ]
   ],
   "lines": [

@@ -40,35 +40,35 @@
   "Bai Qi has the prisoners killed. The old histories say four hundred thousand men died. Historians doubt the number. But Zhao never recovers."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.69
+    15.07
    ],
    [
-    18.29,
-    12.3
+    16.67,
+    11.53
    ],
    [
-    31.38,
-    11.89
+    29.0,
+    11.48
    ],
    [
-    44.07,
-    9.63
+    41.28,
+    9.81
    ],
    [
-    54.5,
-    8.93
+    51.9,
+    9.31
    ],
    [
-    64.22,
-    7.44
+    62.0,
+    6.28
    ],
    [
-    72.46,
-    14.49
+    69.09,
+    10.91
    ]
   ],
   "lines": [
@@ -82,35 +82,35 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.59
+    15.18
    ],
    [
-    16.19,
-    10.37
+    16.78,
+    11.31
    ],
    [
-    27.35,
-    8.62
+    28.9,
+    8.1
    ],
    [
-    36.77,
-    8.72
+    37.79,
+    8.95
    ],
    [
-    46.29,
-    8.71
+    47.54,
+    9.75
    ],
    [
-    55.81,
-    5.95
+    58.09,
+    5.9
    ],
    [
-    62.56,
-    12.62
+    64.78,
+    11.94
    ]
   ],
   "lines": [

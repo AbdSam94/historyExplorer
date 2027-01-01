@@ -35,31 +35,31 @@
   "Hardly anyone gets back to the Rhine. The emperor Augustus, it is said, cries out: Varus, give me back my legions! The land beyond the Rhine will never be a Roman province again."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.55
+    14.18
    ],
    [
-    17.15,
-    9.99
+    15.78,
+    9.61
    ],
    [
-    27.94,
-    11.41
+    26.19,
+    8.76
    ],
    [
-    40.15,
-    11.01
+    35.75,
+    7.97
    ],
    [
-    51.96,
-    11.03
+    44.52,
+    10.71
    ],
    [
-    63.78,
-    13.05
+    56.04,
+    10.63
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.92
+    14.39
    ],
    [
-    15.52,
-    6.74
+    15.99,
+    6.58
    ],
    [
-    23.05,
-    8.3
+    23.37,
+    7.53
    ],
    [
-    32.16,
-    9.63
+    31.7,
+    8.84
    ],
    [
-    42.59,
-    9.92
+    41.35,
+    9.15
    ],
    [
-    53.31,
-    11.01
+    51.29,
+    10.51
    ]
   ],
   "lines": [

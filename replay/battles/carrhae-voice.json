@@ -35,31 +35,31 @@
   "In the night, Crassus slips away, and leaves four thousand wounded men behind. In the morning, they are killed. Some days later he goes to a meeting, to talk about a truce, and is cut down there. Twenty thousand Romans are dead. Ten thousand are prisoners. Seven of the golden eagles of the legions are lost."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.41
+    16.98
    ],
    [
-    20.01,
-    15.41
+    18.58,
+    13.09
    ],
    [
-    36.22,
-    13.26
+    32.47,
+    9.55
    ],
    [
-    50.28,
-    15.65
+    42.83,
+    13.46
    ],
    [
-    66.73,
-    12.66
+    57.09,
+    10.56
    ],
    [
-    80.19,
-    11.27
+    68.45,
+    10.27
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.25
+    13.44
    ],
    [
-    15.85,
-    13.83
+    15.04,
+    13.35
    ],
    [
-    30.48,
-    10.96
+    29.18,
+    10.21
    ],
    [
-    42.24,
-    12.21
+    40.19,
+    12.57
    ],
    [
-    55.25,
-    9.33
+    53.56,
+    9.03
    ],
    [
-    65.38,
-    11.27
+    63.39,
+    10.89
    ]
   ],
   "lines": [

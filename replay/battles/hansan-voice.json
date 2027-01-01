@@ -30,27 +30,27 @@
   "Fourteen Japanese ships, which had stayed back, escape. Their commander, Wakizaka, gets away too. Two days later, Yi smashes another fleet."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.96
+    15.1
    ],
    [
-    18.56,
-    9.14
+    16.7,
+    7.3
    ],
    [
-    28.5,
-    11.63
+    24.79,
+    10.12
    ],
    [
-    40.93,
-    8.74
+    35.71,
+    7.57
    ],
    [
-    50.47,
-    11.0
+    44.08,
+    10.8
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.85
+    12.43
    ],
    [
-    15.45,
-    6.37
+    14.03,
+    6.04
    ],
    [
-    22.62,
-    10.47
+    20.87,
+    9.63
    ],
    [
-    33.88,
-    6.94
+    31.29,
+    6.87
    ],
    [
-    41.63,
-    8.29
+    38.97,
+    8.21
    ]
   ],
   "lines": [

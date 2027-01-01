@@ -35,31 +35,31 @@
   "Some of the Songhai soldiers will not run. They sit down on their shields, and wait for the enemy, who kills them there. In about two hours, the largest empire of West Africa is lost."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.94
+    15.87
    ],
    [
-    18.54,
-    12.89
+    17.47,
+    11.79
    ],
    [
-    32.23,
-    13.41
+    30.07,
+    12.16
    ],
    [
-    46.43,
-    9.91
+    43.03,
+    8.93
    ],
    [
-    57.14,
-    11.12
+    52.76,
+    9.93
    ],
    [
-    69.06,
-    13.33
+    63.48,
+    11.82
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.64
+    14.49
    ],
    [
-    17.24,
-    9.76
+    16.09,
+    9.93
    ],
    [
-    27.81,
-    13.43
+    26.81,
+    11.85
    ],
    [
-    42.04,
-    8.21
+    39.46,
+    8.39
    ],
    [
-    51.05,
-    8.79
+    48.66,
+    8.53
    ],
    [
-    60.64,
-    13.27
+    57.98,
+    11.78
    ]
   ],
   "lines": [

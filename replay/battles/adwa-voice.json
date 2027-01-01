@@ -35,31 +35,31 @@
   "More than half of the Italian army is lost. Italy has to sign a treaty, which recognises Ethiopia as an independent country. All over Africa, the name of Adwa becomes a sign of hope."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.23
+    13.43
    ],
    [
-    17.83,
-    16.53
+    15.03,
+    14.21
    ],
    [
-    35.16,
-    13.19
+    30.04,
+    10.91
    ],
    [
-    49.16,
-    14.01
+    41.75,
+    10.74
    ],
    [
-    63.97,
-    10.47
+    53.29,
+    9.09
    ],
    [
-    75.23,
-    14.12
+    63.18,
+    12.0
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.21
+    12.31
    ],
    [
-    14.81,
-    13.32
+    13.91,
+    12.11
    ],
    [
-    28.93,
-    11.07
+    26.82,
+    10.01
    ],
    [
-    40.8,
-    10.58
-   ],
-   [
-    52.18,
+    37.63,
     10.02
    ],
    [
-    63.0,
-    14.04
+    48.45,
+    10.31
+   ],
+   [
+    59.56,
+    12.82
    ]
   ],
   "lines": [

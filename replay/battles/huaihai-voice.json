@@ -35,31 +35,31 @@
   "In January, it is over. The Nationalists have lost five hundred and fifty thousand men. On the first of October, Mao Zedong proclaims the People's Republic of China. Chiang goes to Taiwan."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.31
+    15.9
    ],
    [
-    18.91,
-    18.34
+    17.5,
+    18.32
    ],
    [
-    38.05,
-    10.9
+    36.62,
+    10.33
    ],
    [
-    49.75,
-    12.75
+    47.75,
+    10.45
    ],
    [
-    63.3,
-    14.13
+    58.99,
+    12.05
    ],
    [
-    78.24,
-    17.71
+    71.84,
+    15.09
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.87
+    14.85
    ],
    [
-    16.47,
-    12.59
+    16.45,
+    11.49
    ],
    [
-    29.85,
-    8.5
+    28.75,
+    8.77
    ],
    [
-    39.15,
-    9.4
+    38.32,
+    8.51
    ],
    [
-    49.35,
-    11.6
+    47.63,
+    11.93
    ],
    [
-    61.75,
-    10.82
+    60.36,
+    11.25
    ]
   ],
   "lines": [

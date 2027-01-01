@@ -35,31 +35,31 @@
   "One regiment, the whitecoats, refuses to give up. Under the moon, it dies, almost to the last man. The king has lost the north of England."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.08
+    17.92
    ],
    [
-    22.68,
-    13.88
+    19.52,
+    11.24
    ],
    [
-    37.35,
-    12.8
+    31.57,
+    11.45
    ],
    [
-    50.95,
-    11.22
+    43.82,
+    9.74
    ],
    [
-    62.97,
-    9.59
+    54.36,
+    9.09
    ],
    [
-    73.36,
-    11.55
+    64.25,
+    9.62
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    20.4
+    19.28
    ],
    [
-    22.0,
-    11.37
+    20.88,
+    11.25
    ],
    [
-    34.16,
-    10.36
+    32.93,
+    10.67
    ],
    [
-    45.32,
-    7.91
+    44.39,
+    7.81
    ],
    [
-    54.03,
-    7.25
+    53.01,
+    6.83
    ],
    [
-    62.08,
-    9.04
+    60.64,
+    8.58
    ]
   ],
   "lines": [

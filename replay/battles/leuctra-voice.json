@@ -30,27 +30,27 @@
   "Sparta's allies have hardly fought. When they see the right give way, they leave. Seven hundred full citizens of Sparta stood here. About four hundred of them are dead. There are too few left to replace them. Sparta never recovers."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.81
+    16.74
    ],
    [
-    22.41,
-    10.55
+    18.34,
+    9.24
    ],
    [
-    33.77,
-    13.1
+    28.38,
+    11.71
    ],
    [
-    47.67,
-    13.59
+    40.89,
+    11.06
    ],
    [
-    62.06,
-    14.95
+    52.76,
+    13.29
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.44
+    15.15
    ],
    [
-    18.04,
-    8.85
+    16.75,
+    8.23
    ],
    [
-    27.69,
-    9.4
+    25.78,
+    9.5
    ],
    [
-    37.89,
-    11.02
+    36.08,
+    10.66
    ],
    [
-    49.71,
-    14.34
+    47.54,
+    12.8
    ]
   ],
   "lines": [

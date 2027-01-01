@@ -35,31 +35,31 @@
   "The king of Hungary escapes, by boat. The next day, Bayezid has a great many prisoners killed. Rich lords are kept, for ransom. No such crusade will come again for nearly fifty years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.16
+    16.82
    ],
    [
-    20.76,
-    7.65
+    18.42,
+    6.79
    ],
    [
-    29.21,
-    11.78
+    26.01,
+    10.2
    ],
    [
-    41.79,
-    10.75
+    37.01,
+    7.76
    ],
    [
-    53.34,
-    12.73
+    45.57,
+    10.44
    ],
    [
-    66.87,
-    14.52
+    56.81,
+    11.95
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.3
+    16.34
    ],
    [
-    18.9,
-    6.83
+    17.94,
+    5.93
    ],
    [
-    26.54,
-    11.06
+    24.68,
+    10.28
    ],
    [
-    38.39,
-    6.81
+    35.76,
+    7.25
    ],
    [
-    46.0,
-    10.36
+    43.81,
+    9.39
    ],
    [
-    57.16,
-    11.03
+    54.0,
+    10.47
    ]
   ],
   "lines": [

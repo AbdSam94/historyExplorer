@@ -30,27 +30,27 @@
   "By noon, it is over. Sultan Ibrahim lies dead, among thousands of his men. Babur takes Delhi, and Agra. The empire that begins here is called Mughal. One day, his descendants will build the Taj Mahal."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.69
+    17.43
    ],
    [
-    21.29,
-    13.49
+    19.03,
+    10.96
    ],
    [
-    35.57,
-    7.47
+    30.79,
+    6.76
    ],
    [
-    43.84,
-    10.16
+    38.35,
+    8.46
    ],
    [
-    54.8,
-    11.79
+    47.61,
+    10.69
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.24
+    16.08
    ],
    [
-    18.84,
-    10.13
+    17.68,
+    10.5
    ],
    [
-    29.77,
-    5.5
+    28.98,
+    5.33
    ],
    [
-    36.07,
-    9.48
+    35.11,
+    8.96
    ],
    [
-    46.35,
-    8.2
+    44.87,
+    8.38
    ]
   ],
   "lines": [

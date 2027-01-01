@@ -50,43 +50,43 @@
   "Some thousands cut their way out to the camps. Varro reaches the town of Venusia with a few dozen riders. Hannibal has lost roughly six to eight thousand men. It was one of the worst days in the history of Rome."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.0
+    16.88
    ],
    [
-    22.6,
-    16.2
+    18.48,
+    13.74
    ],
    [
-    39.6,
-    14.73
+    33.02,
+    12.23
    ],
    [
-    55.13,
-    15.26
+    46.04,
+    12.78
    ],
    [
-    71.19,
-    14.32
+    59.62,
+    11.85
    ],
    [
-    86.31,
-    14.24
+    72.27,
+    11.56
    ],
    [
-    101.35,
-    13.05
+    84.63,
+    9.85
    ],
    [
-    115.2,
-    10.34
+    95.28,
+    8.26
    ],
    [
-    126.34,
-    21.6
+    104.34,
+    18.06
    ]
   ],
   "lines": [
@@ -102,43 +102,43 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    18.32
+    16.4
    ],
    [
-    19.92,
-    14.55
+    18.0,
+    13.43
    ],
    [
-    35.27,
-    13.25
+    32.23,
+    12.49
    ],
    [
-    49.32,
-    14.22
+    45.52,
+    12.66
    ],
    [
-    64.33,
-    12.85
+    58.97,
+    12.04
    ],
    [
-    77.98,
-    12.59
+    71.82,
+    11.74
    ],
    [
-    91.37,
-    9.42
+    84.36,
+    9.07
    ],
    [
-    101.58,
-    7.0
+    94.23,
+    7.27
    ],
    [
-    109.39,
-    16.97
+    102.29,
+    15.85
    ]
   ],
   "lines": [

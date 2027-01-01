@@ -35,31 +35,31 @@
   "What is left of the fleet turns and flees for its harbour. Outside the straits, the ships of Aegina are waiting for them. About three hundred Persian ships are lost, and about forty Greek. Winter is coming, and without a fleet, Xerxes cannot feed such an army. He takes most of it home. But he leaves a strong force behind in Greece. There will be one more battle."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.22
+    15.8
    ],
    [
-    20.82,
-    16.76
+    17.4,
+    13.47
    ],
    [
-    38.38,
-    13.06
+    31.67,
+    10.96
    ],
    [
-    52.24,
+    43.43,
+    12.38
+   ],
+   [
+    56.61,
     13.37
    ],
    [
-    66.41,
-    14.14
-   ],
-   [
-    81.36,
-    15.14
+    70.78,
+    13.83
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.29
+    15.55
    ],
    [
-    17.89,
-    12.26
+    17.15,
+    12.0
    ],
    [
-    30.95,
-    9.46
+    29.95,
+    9.73
    ],
    [
-    41.21,
-    12.03
+    40.48,
+    11.57
    ],
    [
-    54.04,
-    13.31
+    52.85,
+    12.05
    ],
    [
-    68.15,
-    14.13
+    65.7,
+    12.46
    ]
   ],
   "lines": [

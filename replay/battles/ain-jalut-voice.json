@@ -35,31 +35,31 @@
   "Near Beisan, they turn once more, and are beaten again. The Mongols will never take Egypt. On the way home, Qutuz is murdered, and Baybars becomes sultan."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.54
+    12.93
    ],
    [
-    17.14,
-    6.88
+    14.53,
+    7.05
    ],
    [
-    24.82,
-    9.48
+    22.39,
+    7.34
    ],
    [
-    35.1,
-    12.68
+    30.53,
+    10.87
    ],
    [
-    48.58,
-    5.22
+    42.2,
+    4.32
    ],
    [
-    54.6,
-    12.57
+    47.33,
+    9.84
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.15
+    12.68
    ],
    [
-    14.75,
-    4.94
+    14.28,
+    5.41
    ],
    [
     20.49,
-    8.35
+    8.63
    ],
    [
-    29.64,
-    12.84
+    29.92,
+    12.04
    ],
    [
-    43.28,
-    4.11
+    42.77,
+    4.87
    ],
    [
-    48.19,
-    9.41
+    48.44,
+    9.27
    ]
   ],
   "lines": [

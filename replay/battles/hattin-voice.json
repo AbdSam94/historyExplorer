@@ -35,31 +35,31 @@
   "The red tent falls, and the king is taken. Saladin gives him water. But one lord, Raynald, he kills himself. In October, Jerusalem opens its gates to him."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.24
+    19.72
    ],
    [
-    19.84,
-    11.63
+    21.32,
+    10.18
    ],
    [
-    32.27,
-    12.21
+    32.3,
+    9.79
    ],
    [
-    45.28,
-    14.22
+    42.89,
+    12.8
    ],
    [
-    60.3,
-    12.09
+    56.49,
+    10.61
    ],
    [
-    73.19,
-    13.18
+    67.9,
+    11.01
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.76
+    14.52
    ],
    [
-    17.36,
-    10.54
+    16.12,
+    9.42
    ],
    [
-    28.71,
+    26.34,
     10.47
    ],
    [
-    39.97,
-    14.33
+    37.61,
+    13.51
    ],
    [
-    55.1,
-    9.7
+    51.93,
+    9.67
    ],
    [
-    65.6,
-    12.56
+    62.39,
+    11.89
    ]
   ],
   "lines": [

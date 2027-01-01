@@ -35,31 +35,31 @@
   "A hundred and sixty of them have ridden round the hill. They hit the French from behind, and the French break. King John is caught, with his youngest son. The price of his freedom almost ruins France."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.39
+    18.36
    ],
    [
-    19.99,
-    12.46
+    19.96,
+    10.12
    ],
    [
-    33.25,
-    12.06
+    30.88,
+    8.33
    ],
    [
-    46.11,
-    10.42
+    40.01,
+    8.87
    ],
    [
-    57.33,
-    12.9
+    49.69,
+    10.25
    ],
    [
-    71.03,
-    13.3
+    60.73,
+    11.24
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.6
+    14.13
    ],
    [
-    16.2,
-    11.47
+    15.73,
+    10.79
    ],
    [
-    28.47,
-    9.64
+    27.32,
+    9.05
    ],
    [
-    38.91,
-    8.51
+    37.17,
+    7.75
    ],
    [
-    48.22,
-    9.24
+    45.72,
+    8.4
    ],
    [
-    58.26,
-    12.27
+    54.92,
+    11.88
    ]
   ],
   "lines": [

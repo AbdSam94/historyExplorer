@@ -35,31 +35,31 @@
   "The upper city holds out for another month. In September, it falls too. Survivors are sold as slaves, and the treasures of the Temple are carried through the streets of Rome."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.37
+    19.18
    ],
    [
-    17.97,
-    10.78
+    20.78,
+    7.62
    ],
    [
-    29.54,
-    16.11
+    29.2,
+    12.7
    ],
    [
-    46.46,
-    10.66
+    42.69,
+    8.52
    ],
    [
-    57.91,
-    11.59
+    52.02,
+    9.58
    ],
    [
-    70.3,
-    12.71
+    62.4,
+    10.79
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.26
+    12.73
    ],
    [
-    14.86,
-    8.46
+    14.33,
+    7.47
    ],
    [
-    24.12,
-    13.32
+    22.6,
+    12.68
    ],
    [
-    38.24,
-    8.1
+    36.07,
+    8.13
    ],
    [
-    47.14,
-    9.09
+    45.01,
+    8.31
    ],
    [
-    57.03,
-    10.69
+    54.12,
+    9.71
    ]
   ],
   "lines": [

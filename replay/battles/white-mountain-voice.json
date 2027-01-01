@@ -35,31 +35,31 @@
   "The king flees the same night. People call him the Winter King, because he ruled for one winter. Bohemia loses its rights for three hundred years, and the war spreads over all of Germany."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.55
+    16.98
    ],
    [
-    20.15,
-    12.45
+    18.58,
+    15.12
    ],
    [
-    33.41,
-    9.6
+    34.5,
+    7.51
    ],
    [
-    43.8,
-    8.53
+    42.81,
+    7.75
    ],
    [
-    53.13,
-    6.59
+    51.37,
+    6.45
    ],
    [
-    60.52,
-    9.72
+    58.62,
+    8.22
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.99
+    14.88
    ],
    [
-    17.59,
-    9.4
+    16.48,
+    8.83
    ],
    [
-    27.78,
-    8.06
+    26.11,
+    8.02
    ],
    [
-    36.64,
-    6.77
+    34.94,
+    6.9
    ],
    [
-    44.21,
-    5.67
+    42.64,
+    5.6
    ],
    [
-    50.68,
-    6.83
+    49.04,
+    7.23
    ]
   ],
   "lines": [

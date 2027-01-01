@@ -35,31 +35,31 @@
   "The prince plants his flags on the cliff, behind the enemy, and their army falls apart. Fifty thousand are taken, and Dou himself is one of them. A week later, Luoyang gives up too. The young prince will become one of China's most famous emperors."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.71
-   ],
-   [
-    21.31,
-    12.69
-   ],
-   [
-    34.8,
-    11.66
-   ],
-   [
-    47.26,
-    13.76
-   ],
-   [
-    61.82,
     17.67
    ],
    [
-    80.29,
-    16.11
+    19.27,
+    11.09
+   ],
+   [
+    31.16,
+    8.77
+   ],
+   [
+    40.73,
+    11.49
+   ],
+   [
+    53.02,
+    14.5
+   ],
+   [
+    68.31,
+    13.16
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.27
+    15.33
    ],
    [
-    17.87,
-    10.17
+    16.93,
+    10.09
    ],
    [
-    28.84,
-    9.07
+    27.82,
+    9.02
    ],
    [
-    38.7,
-    11.94
+    37.65,
+    12.55
    ],
    [
-    51.45,
-    14.81
+    51.0,
+    14.29
    ],
    [
-    67.06,
-    14.49
+    66.08,
+    13.69
    ]
   ],
   "lines": [

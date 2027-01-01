@@ -35,31 +35,31 @@
   "By four, it is over. About six thousand Paraguayans are dead, and seven thousand wounded. It is the bloodiest battle in the history of South America. The war goes on for four more years, and kills a great part of Paraguay's people."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    24.11
+    18.23
    ],
    [
-    25.71,
-    17.08
+    19.83,
+    12.98
    ],
    [
-    43.6,
-    16.4
+    33.61,
+    18.15
    ],
    [
-    60.79,
-    14.98
+    52.56,
+    11.99
    ],
    [
-    76.57,
-    10.37
+    65.36,
+    8.91
    ],
    [
-    87.75,
-    18.08
+    75.07,
+    15.92
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    20.2
+    17.42
    ],
    [
-    21.8,
-    11.27
+    19.02,
+    11.24
    ],
    [
-    33.87,
-    13.75
+    31.06,
+    13.98
    ],
    [
-    48.43,
-    11.99
+    45.84,
+    11.41
    ],
    [
-    61.21,
-    9.43
+    58.06,
+    8.99
    ],
    [
-    71.44,
-    13.46
+    67.85,
+    13.39
    ]
   ],
   "lines": [

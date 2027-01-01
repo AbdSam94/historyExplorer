@@ -45,39 +45,39 @@
   "The survivors run for the forest, with horsemen behind them. In the dusk, some riders plunge into a hidden ditch, and the English turn on them there. Perhaps six thousand men have died today. On Christmas Day, William is crowned king of England."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.51
+    15.49
    ],
    [
-    23.11,
-    15.75
+    17.09,
+    12.48
    ],
    [
-    39.66,
-    16.73
+    30.37,
+    14.26
    ],
    [
-    57.19,
-    13.74
+    45.43,
+    12.78
    ],
    [
-    71.72,
-    10.85
+    59.01,
+    11.85
    ],
    [
-    83.37,
-    18.43
+    71.66,
+    13.46
    ],
    [
-    102.6,
-    13.28
+    85.92,
+    11.8
    ],
    [
-    116.68,
-    21.04
+    98.52,
+    16.49
    ]
   ],
   "lines": [
@@ -92,39 +92,39 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.44
+    15.58
    ],
    [
-    18.04,
-    11.46
+    17.18,
+    10.71
    ],
    [
-    30.3,
-    12.76
+    28.7,
+    11.55
    ],
    [
-    43.85,
-    12.0
+    41.05,
+    10.83
    ],
    [
-    56.66,
-    8.28
+    52.68,
+    7.91
    ],
    [
-    65.73,
-    12.63
+    61.39,
+    12.08
    ],
    [
-    79.16,
-    13.02
+    74.27,
+    11.29
    ],
    [
-    92.98,
-    17.77
+    86.36,
+    16.46
    ]
   ],
   "lines": [

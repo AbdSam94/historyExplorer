@@ -30,27 +30,27 @@
   "The last Shang king flees to his palace. By tradition, he puts on his jewels, and sets fire to the building around him. The Zhou dynasty begins. In name at least, it will last for almost eight hundred years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    14.46
+    16.09
    ],
    [
-    16.06,
-    12.84
+    17.69,
+    11.87
    ],
    [
-    29.7,
-    10.49
+    30.36,
+    8.3
    ],
    [
-    41.0,
-    13.62
+    39.45,
+    12.18
    ],
    [
-    55.42,
-    10.95
+    52.44,
+    9.7
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.09
+    12.68
    ],
    [
-    14.69,
-    10.51
+    14.28,
+    10.55
    ],
    [
-    26.0,
-    7.64
+    25.62,
+    7.18
    ],
    [
-    34.44,
-    12.46
+    33.6,
+    11.9
    ],
    [
-    47.7,
-    10.74
+    46.31,
+    10.36
    ]
   ],
   "lines": [

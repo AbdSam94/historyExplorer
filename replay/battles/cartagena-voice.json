@@ -35,31 +35,31 @@
   "After sixty-seven days, the British sail away. Some eighteen thousand of them are dead, or too sick to serve. Lezo dies, less than four months later. Spain keeps its empire in America, for about eighty more years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    27.77
+    26.96
    ],
    [
-    29.37,
-    17.63
+    28.56,
+    14.9
    ],
    [
-    47.8,
-    15.95
+    44.26,
+    17.18
    ],
    [
-    64.55,
-    22.58
+    62.24,
+    17.1
    ],
    [
-    87.93,
-    13.92
+    80.14,
+    10.74
    ],
    [
-    102.65,
-    25.99
+    91.68,
+    20.24
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    26.63
+    23.18
    ],
    [
-    28.23,
-    13.73
+    24.78,
+    12.89
    ],
    [
-    42.76,
-    12.05
+    38.47,
+    11.2
    ],
    [
-    55.61,
-    18.44
+    50.47,
+    16.93
    ],
    [
-    74.85,
-    11.59
+    68.2,
+    10.14
    ],
    [
-    87.25,
-    20.07
+    79.14,
+    18.28
    ]
   ],
   "lines": [

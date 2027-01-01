@@ -35,31 +35,31 @@
   "Prithviraj is caught as he flees, and is later killed. Muhammad's general goes on to Delhi. A few years later, that city is the capital of a sultanate, which will last for more than three hundred years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.06
+    17.0
    ],
    [
-    19.66,
-    11.47
+    18.6,
+    9.09
    ],
    [
-    31.93,
-    15.23
+    28.48,
+    11.84
    ],
    [
-    47.96,
-    9.15
+    41.12,
+    8.05
    ],
    [
-    57.91,
-    10.85
+    49.97,
+    9.45
    ],
    [
-    69.56,
-    14.04
+    60.22,
+    11.27
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.94
+    14.47
    ],
    [
-    16.54,
-    7.85
+    16.07,
+    7.91
    ],
    [
-    25.19,
-    10.8
+    24.78,
+    11.12
    ],
    [
-    36.79,
-    6.58
+    36.7,
+    6.38
    ],
    [
-    44.17,
-    8.65
+    43.88,
+    8.55
    ],
    [
-    53.62,
-    9.76
+    53.23,
+    10.5
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "Both sides have had enough. The emperor accepts Genghis Khan as his lord, and gives him his daughter, with camels, falcons, and cloth. The road into China is open."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.98
+    13.44
    ],
    [
-    17.58,
-    11.84
+    15.04,
+    9.31
    ],
    [
-    30.21,
-    10.66
+    25.15,
+    9.55
    ],
    [
-    41.67,
-    13.89
+    35.5,
+    12.25
    ],
    [
-    56.37,
-    9.73
+    48.55,
+    8.32
    ],
    [
-    66.9,
-    12.42
+    57.67,
+    9.42
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.0
+    14.16
    ],
    [
-    15.6,
-    9.55
+    15.76,
+    9.1
    ],
    [
-    25.95,
-    7.49
+    25.66,
+    7.42
    ],
    [
-    34.23,
-    10.07
+    33.88,
+    10.1
    ],
    [
-    45.11,
-    6.35
+    44.78,
+    6.54
    ],
    [
-    52.26,
-    9.85
+    52.13,
+    10.02
    ]
   ],
   "lines": [

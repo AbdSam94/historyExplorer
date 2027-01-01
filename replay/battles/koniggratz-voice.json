@@ -35,31 +35,31 @@
   "Austrian horsemen and gunners stay behind, and let the army escape, over the river. Seven weeks after it began, the war is over. Prussia now leads Germany."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.62
+    13.87
    ],
    [
-    17.22,
-    15.01
+    15.47,
+    13.87
    ],
    [
-    33.03,
-    13.52
+    30.14,
+    10.47
    ],
    [
-    47.35,
-    14.73
+    41.41,
+    12.14
    ],
    [
-    62.88,
-    13.96
+    54.35,
+    10.42
    ],
    [
-    77.64,
-    14.26
+    65.57,
+    10.28
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.44
+    11.75
    ],
    [
-    14.04,
-    14.36
+    13.35,
+    11.49
    ],
    [
-    29.2,
-    11.97
+    25.64,
+    10.73
    ],
    [
-    41.96,
-    11.32
+    37.17,
+    10.54
    ],
    [
-    54.08,
-    11.96
+    48.51,
+    11.36
    ],
    [
-    66.84,
-    11.2
+    60.67,
+    10.44
    ]
   ],
   "lines": [

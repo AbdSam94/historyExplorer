@@ -35,31 +35,31 @@
   "The chronicle counts ten thousand dead on the Takeda side. That number is disputed. Katsuyori escapes, and holds out for seven more years. But Nobunaga is now the strongest man in Japan."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.26
+    18.73
    ],
    [
-    22.86,
-    15.45
+    20.33,
+    12.81
    ],
    [
-    39.11,
-    16.1
+    33.94,
+    11.66
    ],
    [
-    56.01,
-    18.74
+    46.4,
+    16.93
    ],
    [
-    75.55,
-    13.64
+    64.14,
+    9.7
    ],
    [
-    89.98,
-    16.46
+    74.64,
+    14.88
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.53
+    15.87
    ],
    [
-    19.13,
-    12.95
+    17.47,
+    11.73
    ],
    [
-    32.88,
-    12.59
+    30.0,
+    10.94
    ],
    [
-    46.26,
-    15.64
+    41.73,
+    13.15
    ],
    [
-    62.7,
-    12.37
+    55.69,
+    11.03
    ],
    [
-    75.87,
-    13.16
+    67.52,
+    12.42
    ]
   ],
   "lines": [

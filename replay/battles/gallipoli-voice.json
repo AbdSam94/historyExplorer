@@ -35,31 +35,31 @@
   "In the winter, the allies slip away, by night, almost without a loss. Each side has lost about two hundred and fifty thousand men. Mustafa Kemal becomes the first president of Turkey. Australia and New Zealand still remember the twenty-fifth of April."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.74
+    12.87
    ],
    [
-    18.34,
-    21.23
+    14.47,
+    24.19
    ],
    [
-    40.37,
-    18.42
+    39.46,
+    15.51
    ],
    [
-    59.59,
-    14.34
+    55.77,
+    13.59
    ],
    [
-    74.72,
-    12.35
+    70.16,
+    11.5
    ],
    [
-    87.87,
-    21.3
+    82.46,
+    19.11
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.7
+    12.58
    ],
    [
-    14.3,
-    20.08
+    14.18,
+    17.75
    ],
    [
-    35.18,
-    14.37
+    32.73,
+    13.69
    ],
    [
-    50.35,
-    12.66
+    47.22,
+    11.7
    ],
    [
-    63.8,
-    10.84
+    59.72,
+    9.87
    ],
    [
-    75.45,
-    17.58
+    70.39,
+    16.33
    ]
   ],
   "lines": [

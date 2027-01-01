@@ -40,35 +40,35 @@
   "Wellington waves his whole army forward. The Prussians storm Plancenoit. In the dusk, the French army comes apart. Close to fifty thousand men, from both sides, have been killed or wounded in a single day. Four days later, Napoleon gives up his throne."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.95
+    15.85
    ],
    [
-    19.55,
-    14.05
+    17.45,
+    13.02
    ],
    [
-    34.4,
-    14.78
+    31.27,
+    12.08
    ],
    [
-    49.99,
-    15.95
+    44.14,
+    14.14
    ],
    [
-    66.73,
-    14.76
+    59.08,
+    10.89
    ],
    [
-    82.29,
-    18.17
+    70.77,
+    14.23
    ],
    [
-    101.26,
-    13.18
+    85.8,
+    10.98
    ]
   ],
   "lines": [
@@ -82,35 +82,35 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.23
+    14.34
    ],
    [
-    16.83,
-    11.01
+    15.94,
+    10.9
    ],
    [
-    28.65,
-    11.68
+    27.64,
+    10.61
    ],
    [
-    41.13,
-    15.37
+    39.05,
+    14.14
    ],
    [
-    57.3,
-    13.6
+    53.99,
+    13.89
    ],
    [
-    71.7,
-    15.9
+    68.68,
+    14.36
    ],
    [
-    88.4,
-    11.67
+    83.83,
+    10.27
    ]
   ],
   "lines": [

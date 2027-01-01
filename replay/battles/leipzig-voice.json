@@ -35,31 +35,31 @@
   "Napoleon retreats, through the city. The only bridge is blown up too early, while thousands of his men are still on the wrong side. In spring, he gives up his throne."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.42
+    13.97
    ],
    [
-    17.02,
-    12.89
+    15.57,
+    12.5
    ],
    [
-    30.71,
-    10.25
+    28.87,
+    8.51
    ],
    [
-    41.76,
-    10.13
+    38.17,
+    8.82
    ],
    [
-    52.69,
-    13.1
+    47.8,
+    11.78
    ],
    [
-    66.59,
-    16.67
+    60.37,
+    13.58
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.79
+    13.41
    ],
    [
-    15.39,
-    11.19
+    15.01,
+    9.85
    ],
    [
-    27.38,
-    7.73
+    25.66,
+    7.21
    ],
    [
-    35.9,
-    7.97
+    33.67,
+    8.0
    ],
    [
-    44.67,
-    9.77
+    42.47,
+    9.23
    ],
    [
-    55.24,
-    12.78
+    52.5,
+    12.12
    ]
   ],
   "lines": [

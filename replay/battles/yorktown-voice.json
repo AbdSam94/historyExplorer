@@ -35,31 +35,31 @@
   "Some eight thousand men march out, and lay down their arms. Cornwallis says that he is ill, and sends his deputy. The war is not over yet. But Britain has lost it."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.68
+    16.13
    ],
    [
-    19.28,
-    12.74
+    17.73,
+    11.47
    ],
    [
-    32.82,
-    15.68
+    30.0,
+    14.13
    ],
    [
-    49.29,
-    10.27
+    44.93,
+    9.06
    ],
    [
-    60.36,
-    8.03
+    54.79,
+    7.17
    ],
    [
-    69.19,
-    12.31
+    62.76,
+    11.17
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.21
+    12.76
    ],
    [
-    15.81,
-    9.7
+    14.36,
+    9.29
    ],
    [
-    26.31,
-    12.04
+    24.45,
+    11.23
    ],
    [
-    39.15,
-    9.48
+    36.48,
+    8.71
    ],
    [
-    49.43,
-    6.42
+    45.99,
+    6.11
    ],
    [
-    56.65,
-    10.12
+    52.9,
+    10.03
    ]
   ],
   "lines": [

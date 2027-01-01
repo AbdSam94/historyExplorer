@@ -35,31 +35,31 @@
   "Fifty thousand people come out, and are sold as slaves. Carthage is gone. Scipio watches it burn, and weeps. He is thinking that one day, this could happen to Rome."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.49
+    15.63
    ],
    [
-    20.09,
-    9.76
+    17.23,
+    8.55
    ],
    [
-    30.65,
-    10.86
+    26.57,
+    9.5
    ],
    [
-    42.31,
-    13.09
+    36.88,
+    11.34
    ],
    [
-    56.2,
-    13.84
+    49.02,
+    13.38
    ],
    [
-    70.83,
-    15.68
+    63.19,
+    18.1
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.34
+    15.2
    ],
    [
-    17.94,
-    8.38
+    16.8,
+    7.58
    ],
    [
-    27.13,
-    6.5
+    25.18,
+    6.26
    ],
    [
-    34.43,
-    9.68
+    32.24,
+    9.13
    ],
    [
-    44.91,
-    10.17
+    42.16,
+    10.53
    ],
    [
-    55.89,
-    12.76
+    53.5,
+    11.97
    ]
   ],
   "lines": [

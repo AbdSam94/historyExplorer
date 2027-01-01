@@ -35,31 +35,31 @@
   "The Romans enter, and pull the fortress down. Their riders catch up with Decebalus, who kills himself, rather than be captured. His treasure is found, hidden under a river. And Dacia becomes a Roman province."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.08
+    15.77
    ],
    [
-    19.68,
-    12.85
+    17.37,
+    11.07
    ],
    [
-    33.34,
-    11.08
+    29.24,
+    8.86
    ],
    [
-    45.22,
-    9.73
+    38.89,
+    7.83
    ],
    [
-    55.75,
-    10.65
+    47.52,
+    9.91
    ],
    [
-    67.19,
-    14.24
+    58.24,
+    11.45
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.33
+    13.44
    ],
    [
-    16.93,
-    11.32
+    15.04,
+    10.98
    ],
    [
-    29.05,
-    8.74
+    26.82,
+    8.58
    ],
    [
-    38.59,
-    6.87
+    36.19,
+    6.34
    ],
    [
-    46.25,
-    10.16
+    43.33,
+    9.21
    ],
    [
-    57.21,
-    12.73
+    53.34,
+    12.26
    ]
   ],
   "lines": [

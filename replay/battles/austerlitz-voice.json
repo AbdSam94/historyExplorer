@@ -35,31 +35,31 @@
   "Soult turns south, and falls on the back of the allied columns. Many men flee across frozen ponds, and French guns break the ice. How many drowned is still disputed. Eight months later, the Holy Roman Empire comes to an end, after some eight hundred years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.28
+    14.81
    ],
    [
-    19.88,
-    14.88
+    16.41,
+    12.65
    ],
    [
-    35.56,
-    15.95
+    29.86,
+    13.5
    ],
    [
-    52.31,
-    10.78
+    44.17,
+    9.07
    ],
    [
-    63.88,
-    10.17
+    54.04,
+    7.99
    ],
    [
-    74.85,
-    15.07
+    62.82,
+    13.19
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.12
+    14.47
    ],
    [
-    17.72,
-    9.81
+    16.07,
+    9.85
    ],
    [
-    28.32,
-    11.07
+    26.72,
+    11.46
    ],
    [
-    40.2,
-    10.75
+    38.98,
+    9.67
    ],
    [
-    51.74,
-    8.76
+    49.45,
+    8.06
    ],
    [
-    61.3,
-    12.93
+    58.31,
+    11.23
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "Twice, Richard stops his knights, so that nobody rides into a trap. Then the sultan's guards strike back. After a third charge, Saladin's army vanishes, in the hills. The crusaders now hold the coast."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    25.36
+    18.75
    ],
    [
-    26.96,
-    17.16
+    20.35,
+    14.33
    ],
    [
-    44.92,
-    19.71
+    35.47,
+    15.99
    ],
    [
-    65.43,
-    15.91
+    52.26,
+    13.48
    ],
    [
-    82.14,
-    17.38
+    66.53,
+    15.07
    ],
    [
-    100.33,
-    20.18
+    82.41,
+    18.54
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    19.93
+    16.83
    ],
    [
-    21.53,
-    13.12
+    18.43,
+    12.47
    ],
    [
-    35.45,
-    18.7
+    31.7,
+    16.33
    ],
    [
-    54.95,
-    16.63
+    48.83,
+    14.48
    ],
    [
-    72.38,
-    14.13
+    64.11,
+    13.91
    ],
    [
-    87.31,
-    18.97
+    78.82,
+    17.01
    ]
   ],
   "lines": [

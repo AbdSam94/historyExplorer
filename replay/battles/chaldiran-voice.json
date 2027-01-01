@@ -35,31 +35,31 @@
   "Selim enters Tabriz, the capital of Persia. But he cannot stay, because his soldiers refuse to go any further. The border that was drawn in these years still runs close to the one between Turkey and Iran."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.25
+    20.02
    ],
    [
-    21.85,
-    9.39
+    21.62,
+    8.17
    ],
    [
-    32.04,
-    10.32
+    30.59,
+    9.16
    ],
    [
-    43.16,
-    9.24
+    40.55,
+    8.04
    ],
    [
-    53.2,
-    7.45
+    49.39,
+    7.51
    ],
    [
-    61.45,
-    15.52
+    57.7,
+    12.75
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.9
+    15.9
    ],
    [
-    19.5,
-    7.6
+    17.5,
+    6.91
    ],
    [
-    27.9,
-    8.03
+    25.21,
+    7.62
    ],
    [
-    36.73,
-    7.53
+    33.63,
+    7.26
    ],
    [
-    45.05,
-    6.88
+    41.69,
+    7.12
    ],
    [
-    52.74,
-    10.96
+    49.61,
+    10.34
    ]
   ],
   "lines": [

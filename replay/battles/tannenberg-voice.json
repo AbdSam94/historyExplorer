@@ -35,31 +35,31 @@
   "Hindenburg reports ninety-two thousand prisoners. He becomes a national hero, and later, president. In nineteen thirty-three, he makes Hitler chancellor."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.25
+    16.58
    ],
    [
-    21.85,
-    11.37
+    18.18,
+    9.97
    ],
    [
-    34.02,
-    18.02
+    28.95,
+    16.73
    ],
    [
-    52.84,
-    15.37
+    46.48,
+    10.59
    ],
    [
-    69.01,
-    10.55
+    57.88,
+    9.23
    ],
    [
-    80.36,
-    12.19
+    67.91,
+    10.26
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.23
+    15.94
    ],
    [
-    18.83,
-    9.96
+    17.54,
+    9.43
    ],
    [
-    29.59,
-    13.34
+    27.76,
+    12.03
    ],
    [
-    43.73,
-    10.56
+    40.59,
+    10.38
    ],
    [
-    55.09,
-    8.45
+    51.77,
+    8.05
    ],
    [
-    64.34,
-    9.42
+    60.62,
+    9.85
    ]
   ],
   "lines": [

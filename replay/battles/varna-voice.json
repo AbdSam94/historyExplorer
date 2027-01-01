@@ -35,31 +35,31 @@
   "Without him, the army falls apart. Hunyadi escapes, in the dark. The body of the king is never found. Nine years later, Constantinople falls."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.33
+    17.31
    ],
    [
-    20.93,
-    8.47
+    18.91,
+    8.61
    ],
    [
-    30.21,
-    12.67
+    28.32,
+    8.76
    ],
    [
-    43.68,
-    11.08
+    37.88,
+    11.02
    ],
    [
-    55.55,
-    12.31
+    49.7,
+    9.36
    ],
    [
-    68.66,
-    7.8
+    59.86,
+    6.58
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.86
+    15.87
    ],
    [
-    18.46,
-    6.57
+    17.47,
+    5.94
    ],
    [
-    25.82,
-    9.25
+    24.21,
+    9.05
    ],
    [
-    35.88,
-    8.69
+    34.06,
+    8.53
    ],
    [
-    45.37,
-    10.79
+    43.39,
+    10.43
    ],
    [
-    56.95,
-    6.49
+    54.62,
+    6.15
    ]
   ],
   "lines": [

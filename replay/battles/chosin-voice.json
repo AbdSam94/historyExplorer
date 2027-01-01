@@ -35,31 +35,31 @@
   "By Christmas, a hundred and five thousand soldiers, and almost as many Korean refugees, have left by ship. China has pushed its enemies out of the north, at a terrible price. The war goes on, until nineteen fifty-three."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.82
+    28.62
    ],
    [
-    23.42,
+    30.22,
+    10.54
+   ],
+   [
+    41.56,
     13.35
    ],
    [
-    37.57,
-    14.97
+    55.71,
+    11.59
    ],
    [
-    53.34,
-    15.12
+    68.1,
+    14.38
    ],
    [
-    69.26,
-    15.69
-   ],
-   [
-    85.75,
-    17.94
+    83.29,
+    15.88
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.62
+    16.41
    ],
    [
-    18.22,
-    10.02
+    18.01,
+    10.1
    ],
    [
-    29.04,
-    12.13
+    28.92,
+    11.4
    ],
    [
-    41.97,
-    10.2
+    41.12,
+    8.86
    ],
    [
-    52.98,
-    13.86
+    50.78,
+    12.87
    ],
    [
-    67.63,
-    11.98
+    64.45,
+    12.39
    ]
   ],
   "lines": [

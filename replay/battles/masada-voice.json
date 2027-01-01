@@ -35,31 +35,31 @@
   "Josephus says that two women and five children were found alive. The Great Revolt against Rome is over. The ramp is still there today."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    14.13
+    13.29
    ],
    [
-    15.73,
-    12.13
+    14.89,
+    8.98
    ],
    [
-    28.67,
-    10.38
+    24.67,
+    8.47
    ],
    [
-    39.85,
-    12.48
+    33.94,
+    10.67
    ],
    [
-    53.13,
-    12.48
+    45.41,
+    16.62
    ],
    [
-    66.41,
-    12.26
+    62.83,
+    9.74
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    11.12
+    12.01
    ],
    [
-    12.72,
-    9.74
+    13.61,
+    8.54
    ],
    [
-    23.27,
-    7.81
+    22.95,
+    7.73
    ],
    [
-    31.88,
-    10.73
+    31.49,
+    10.35
    ],
    [
-    43.41,
-    11.58
+    42.63,
+    11.09
    ],
    [
-    55.78,
-    8.59
+    54.52,
+    8.74
    ]
   ],
   "lines": [

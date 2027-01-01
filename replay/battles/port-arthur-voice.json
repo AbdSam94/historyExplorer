@@ -35,31 +35,31 @@
   "On New Year's Day, the Russian general asks for terms, to the surprise of his own officers. Tens of thousands of men go into captivity. Ten years later, all of Europe learns what trenches and machine guns can do."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.04
+    15.97
    ],
    [
-    19.64,
-    17.08
+    17.57,
+    18.4
    ],
    [
-    37.52,
-    17.66
+    36.76,
+    14.25
    ],
    [
-    55.98,
-    12.69
+    51.81,
+    10.59
    ],
    [
-    69.47,
-    10.56
+    63.2,
+    8.52
    ],
    [
-    80.82,
-    18.94
+    72.52,
+    17.07
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.63
+    12.94
    ],
    [
-    15.23,
-    14.93
+    14.54,
+    14.38
    ],
    [
-    30.96,
-    15.09
+    29.72,
+    14.24
    ],
    [
-    46.86,
-    9.17
+    44.77,
+    8.7
    ],
    [
-    56.82,
-    8.16
+    54.27,
+    6.92
    ],
    [
-    65.78,
-    16.06
+    61.99,
+    14.96
    ]
   ],
   "lines": [

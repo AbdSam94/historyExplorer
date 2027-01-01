@@ -35,31 +35,31 @@
   "The others reach the boats, and leave their dead behind. Five ships had left Spain. In September, fifteen twenty-two, one of them comes home, the first to sail round the world. The Philippines honour Lapulapu as a national hero."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.48
+    20.44
    ],
    [
-    22.08,
-    15.39
+    22.04,
+    13.4
    ],
    [
-    38.26,
-    16.02
+    36.24,
+    12.92
    ],
    [
-    55.08,
-    13.81
+    49.96,
+    11.52
    ],
    [
-    69.69,
-    14.41
+    62.29,
+    11.63
    ],
    [
-    84.9,
-    19.69
+    74.72,
+    15.5
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.29
+    16.71
    ],
    [
-    18.89,
-    12.49
+    18.31,
+    11.22
    ],
    [
-    32.18,
-    11.59
+    30.33,
+    11.7
    ],
    [
-    44.57,
-    11.89
+    42.83,
+    11.13
    ],
    [
-    57.26,
-    13.41
+    54.76,
+    12.79
    ],
    [
-    71.46,
-    16.77
+    68.35,
+    14.89
    ]
   ],
   "lines": [

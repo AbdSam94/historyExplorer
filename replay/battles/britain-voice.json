@@ -35,31 +35,31 @@
   "Two days later, Hitler puts off the invasion. The bombing goes on, by night, until May. But for the first time, Hitler's plans have failed. Never, says Churchill, was so much owed by so many to so few."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.59
+    14.78
    ],
    [
-    17.19,
-    15.95
+    16.38,
+    14.45
    ],
    [
-    33.94,
-    19.65
+    31.63,
+    21.19
    ],
    [
-    54.38,
-    11.85
+    53.62,
+    11.89
    ],
    [
-    67.03,
-    19.3
+    66.31,
+    15.79
    ],
    [
-    87.13,
-    9.6
+    82.9,
+    8.94
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.39
+    11.29
    ],
    [
-    13.99,
-    12.8
+    12.89,
+    12.41
    ],
    [
-    27.58,
-    18.91
+    26.09,
+    17.15
    ],
    [
-    47.3,
-    10.86
+    44.05,
+    9.92
    ],
    [
-    58.96,
-    17.1
+    54.76,
+    15.49
    ],
    [
-    76.86,
-    8.74
+    71.05,
+    8.01
    ]
   ],
   "lines": [

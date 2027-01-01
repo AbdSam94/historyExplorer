@@ -35,31 +35,31 @@
   "At the bottom, the Tenth Legion stands firm, and stops the pursuit. Caesar admits to seven hundred and forty-six dead. The true number may be higher. He gives up the siege, and most of the tribes of Gaul now join Vercingetorix."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.87
+    13.42
    ],
    [
-    18.47,
-    14.75
+    15.02,
+    12.18
    ],
    [
-    34.02,
-    14.74
+    28.0,
+    13.11
    ],
    [
-    49.56,
-    12.76
+    41.91,
+    11.12
    ],
    [
-    63.12,
-    11.46
+    53.84,
+    10.69
    ],
    [
-    75.38,
-    16.11
+    65.33,
+    13.46
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.18
+    15.41
    ],
    [
-    16.78,
-    11.87
+    17.01,
+    11.98
    ],
    [
-    29.45,
-    9.4
+    29.79,
+    9.32
    ],
    [
-    39.65,
-    11.41
+    39.91,
+    10.34
    ],
    [
-    51.86,
-    9.55
+    51.05,
+    9.43
    ],
    [
-    62.21,
-    13.6
+    61.28,
+    12.59
    ]
   ],
   "lines": [

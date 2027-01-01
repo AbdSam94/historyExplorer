@@ -35,31 +35,31 @@
   "On the second of February, starving and frozen, the last men give up. Ninety-one thousand go into captivity. About six thousand ever come home. From now on, the war in the east goes the other way."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    23.38
+    20.62
    ],
    [
-    24.98,
-    19.5
+    22.22,
+    16.43
    ],
    [
-    45.28,
-    17.49
+    39.45,
+    17.27
    ],
    [
-    63.57,
-    16.79
+    57.52,
+    14.09
    ],
    [
-    81.16,
-    16.58
+    72.41,
+    13.11
    ],
    [
-    98.54,
-    13.56
+    86.32,
+    11.59
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.79
+    15.77
    ],
    [
-    18.39,
-    14.89
+    17.37,
+    14.47
    ],
    [
-    34.09,
-    13.09
+    32.64,
+    12.7
    ],
    [
-    47.97,
-    15.15
+    46.13,
+    13.49
    ],
    [
-    63.92,
-    14.95
+    60.42,
+    12.98
    ],
    [
-    79.67,
-    9.42
+    74.2,
+    9.45
    ]
   ],
   "lines": [

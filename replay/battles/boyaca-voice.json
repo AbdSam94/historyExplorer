@@ -35,31 +35,31 @@
   "By half past four, it is over. A boy soldier catches the Spanish commander, hiding among the rocks. He offers the boy gold, people say, and the boy refuses. Three days later, Bolívar rides into Bogotá."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.81
+    16.42
    ],
    [
-    19.41,
-    17.56
+    18.02,
+    14.7
    ],
    [
-    37.77,
-    11.03
+    33.53,
+    9.28
    ],
    [
-    49.6,
-    12.09
+    43.61,
+    11.52
    ],
    [
-    62.49,
-    7.67
+    55.92,
+    7.41
    ],
    [
-    70.96,
-    14.94
+    64.13,
+    13.08
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.24
+    14.43
    ],
    [
-    16.84,
-    14.33
+    16.03,
+    13.25
    ],
    [
-    31.96,
-    10.24
+    30.08,
+    9.42
    ],
    [
-    43.01,
-    10.65
+    40.31,
+    9.45
    ],
    [
-    54.46,
-    6.96
+    50.56,
+    6.81
    ],
    [
-    62.22,
-    12.16
+    58.17,
+    11.86
    ]
   ],
   "lines": [

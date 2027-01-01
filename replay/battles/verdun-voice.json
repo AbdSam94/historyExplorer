@@ -35,31 +35,31 @@
   "In October, the French take Douaumont back, in one day. In December, the front is almost where it began. Some seven hundred thousand men are dead, wounded, or missing. In nineteen eighty-four, a French and a German leader stand here, hand in hand."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.18
+    18.09
    ],
    [
-    22.78,
-    16.59
+    19.69,
+    15.94
    ],
    [
-    40.18,
-    15.34
+    36.43,
+    12.08
    ],
    [
-    56.32,
-    11.06
+    49.31,
+    9.18
    ],
    [
-    68.18,
-    15.9
+    59.28,
+    13.09
    ],
    [
-    84.87,
-    20.68
+    73.17,
+    17.53
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.1
+    16.44
    ],
    [
-    18.7,
-    15.01
+    18.04,
+    14.75
    ],
    [
-    34.5,
-    12.73
+    33.59,
+    11.78
    ],
    [
-    48.03,
-    10.79
+    46.17,
+    9.04
    ],
    [
-    59.63,
-    11.09
+    56.01,
+    10.99
    ],
    [
-    71.51,
-    15.67
+    67.8,
+    15.27
    ]
   ],
   "lines": [

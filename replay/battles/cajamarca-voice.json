@@ -30,27 +30,27 @@
   "Pizarro himself pulls Atahualpa from his litter. About two thousand people are dead, nearly all of them Inca. The army outside scatters, without a fight. For his freedom, Atahualpa offers to fill a room with gold. And he does it. From every corner of the empire, the gold is brought. The Spanish take it. And the next year, they kill him."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.81
+    19.61
    ],
    [
-    22.41,
-    14.67
+    21.21,
+    12.68
    ],
    [
-    37.87,
-    11.51
+    34.69,
+    9.21
    ],
    [
-    50.18,
-    13.5
+    44.7,
+    11.22
    ],
    [
-    64.49,
-    16.29
+    56.72,
+    13.92
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.06
+    15.5
    ],
    [
-    17.66,
-    11.66
+    17.1,
+    10.75
    ],
    [
-    30.12,
-    10.78
+    28.65,
+    10.66
    ],
    [
-    41.7,
-    10.41
+    40.11,
+    10.31
    ],
    [
-    52.91,
-    15.28
+    51.21,
+    13.75
    ]
   ],
   "lines": [

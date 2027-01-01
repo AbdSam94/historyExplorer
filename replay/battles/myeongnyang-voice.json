@@ -30,27 +30,27 @@
   "About thirty-one Japanese ships are smashed, and the fleet turns back. Not one Korean ship is lost. Nobody had expected this."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.35
+    16.8
    ],
    [
-    20.95,
-    9.64
+    18.4,
+    10.73
    ],
    [
-    31.39,
-    11.87
+    29.93,
+    9.65
    ],
    [
-    44.06,
-    10.56
+    40.38,
+    9.57
    ],
    [
-    55.42,
-    8.92
+    50.75,
+    7.82
    ]
   ],
   "lines": [
@@ -62,27 +62,27 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.46
+    15.06
    ],
    [
-    16.06,
-    7.93
+    16.66,
+    8.06
    ],
    [
-    24.79,
-    8.53
+    25.52,
+    9.83
    ],
    [
-    34.12,
-    7.99
+    36.15,
+    7.66
    ],
    [
-    42.91,
-    6.54
+    44.61,
+    6.48
    ]
   ],
   "lines": [

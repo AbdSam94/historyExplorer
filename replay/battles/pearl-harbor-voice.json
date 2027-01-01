@@ -35,31 +35,31 @@
   "More than two thousand four hundred Americans are dead. The next day, the United States is at war with Japan. Three days later, it is at war with Germany and Italy too. And at home, a hundred and twenty thousand people of Japanese descent will be locked up."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.45
+    19.51
    ],
    [
-    23.05,
-    16.19
+    21.11,
+    12.82
    ],
    [
-    40.05,
-    15.7
+    34.73,
+    13.11
    ],
    [
-    56.55,
-    11.57
+    48.63,
+    10.63
    ],
    [
-    68.92,
-    14.92
+    60.07,
+    11.69
    ],
    [
-    84.64,
-    20.36
+    72.56,
+    18.32
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.1
+    16.7
    ],
    [
-    18.7,
-    12.53
+    18.3,
+    12.44
    ],
    [
-    32.03,
-    13.14
+    31.53,
+    11.15
    ],
    [
-    45.97,
-    11.12
+    43.48,
+    11.02
    ],
    [
-    57.89,
-    11.4
+    55.3,
+    11.2
    ],
    [
-    70.09,
-    15.55
+    67.31,
+    13.9
    ]
   ],
   "lines": [

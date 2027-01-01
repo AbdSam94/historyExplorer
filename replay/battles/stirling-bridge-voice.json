@@ -35,31 +35,31 @@
   "The English commander still has most of his army, but no courage. He has the bridge destroyed, and flees. Moray is badly wounded, and dies within weeks. Wallace becomes Guardian of Scotland."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.63
+    19.13
    ],
    [
-    23.23,
-    17.53
+    20.73,
+    15.41
    ],
    [
-    41.56,
-    16.18
+    36.94,
+    13.27
    ],
    [
-    58.54,
+    51.02,
     14.12
    ],
    [
-    73.45,
-    14.1
+    65.94,
+    12.05
    ],
    [
-    88.36,
-    19.24
+    78.79,
+    16.11
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    20.62
+    17.52
    ],
    [
-    22.22,
-    15.37
+    19.12,
+    14.26
    ],
    [
-    38.39,
-    11.69
+    34.19,
+    9.79
    ],
    [
-    50.89,
-    11.42
+    44.78,
+    11.54
    ],
    [
-    63.1,
-    12.42
+    57.12,
+    11.13
    ],
    [
-    76.32,
-    16.86
+    69.05,
+    15.29
    ]
   ],
   "lines": [

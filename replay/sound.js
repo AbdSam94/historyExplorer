@@ -35,7 +35,7 @@ window.makeSound = (B, { starts, total, bar, speed }) => {
   }
   (B.voice ? Promise.resolve(B.voice) : fetch(`battles/${B.id}-voice.json`).then(r => r.ok ? r.json() : null)).then(v => { takes = v; choose(); }).catch(() => {});
   const sheet = document.getElementById('sheet'); // the credit stands with the sources
-  if (sheet) { const p = document.createElement('p'); p.id = 'voices'; p.textContent = 'The narration is spoken by computer voices. English: Kokoro 82M. Arabic and Turkish: Supertonic 3 by Supertone.'; (sheet.firstElementChild || sheet).append(p); }
+  if (sheet) { const p = document.createElement('p'); p.id = 'voices'; p.textContent = 'The narration is spoken by computer voices. English: Kokoro 82M. Arabic: Chatterbox by Resemble AI (MIT license). Turkish: VoxCPM2 by OpenBMB (Apache 2.0 license).'; (sheet.firstElementChild || sheet).append(p); }
   addEventListener('language', choose);
   for (const t of ['click', 'keydown']) addEventListener(t, () => { if (voiceOn && lines && !ready) unlock(); if (soundsOn) wake(); }, true); // narration kept on from the last battle: the first press lets it start
 

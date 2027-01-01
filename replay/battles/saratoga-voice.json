@@ -35,31 +35,31 @@
   "Burgoyne retreats, in the rain, and is surrounded. On the seventeenth of October, he surrenders, with about six thousand men. And France enters the war, on the American side."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.47
+    19.25
    ],
    [
-    19.07,
-    17.99
+    20.85,
+    16.61
    ],
    [
-    37.86,
-    13.41
+    38.25,
+    12.29
    ],
    [
-    52.07,
-    12.09
+    51.34,
+    10.44
    ],
    [
-    64.96,
-    14.33
+    62.58,
+    13.01
    ],
    [
-    80.09,
-    13.28
+    76.39,
+    9.58
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.14
+    14.75
    ],
    [
-    17.74,
-    14.92
+    16.35,
+    13.18
    ],
    [
-    33.46,
-    11.94
+    30.33,
+    10.64
    ],
    [
-    46.2,
-    9.72
+    41.77,
+    9.84
    ],
    [
-    56.72,
-    13.33
+    52.41,
+    11.89
    ],
    [
-    70.85,
-    9.5
+    65.1,
+    9.14
    ]
   ],
   "lines": [

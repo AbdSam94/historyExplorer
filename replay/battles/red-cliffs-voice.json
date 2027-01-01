@@ -35,31 +35,31 @@
   "Heavy rain has fallen. Cao Cao flees to the west, on a road so deep in mud that the horses sink. Sick men carry straw to lay under them, and are trampled where they fall. He gets home. But he will never rule the south. China stays divided, and soon there will be three kingdoms."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.66
+    14.74
    ],
    [
-    19.26,
-    12.2
+    16.34,
+    10.74
    ],
    [
-    32.26,
-    10.75
+    27.88,
+    9.05
    ],
    [
-    43.81,
-    11.97
+    37.73,
+    8.93
    ],
    [
-    56.58,
-    6.78
+    47.46,
+    6.52
    ],
    [
-    64.16,
-    16.44
+    54.78,
+    16.54
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.57
+    14.83
    ],
    [
-    16.17,
-    9.29
+    16.43,
+    8.67
    ],
    [
-    26.26,
-    8.23
+    25.91,
+    7.51
    ],
    [
-    35.3,
-    9.23
+    34.22,
+    8.78
    ],
    [
-    45.33,
-    6.15
+    43.81,
+    6.06
    ],
    [
-    52.28,
-    12.67
+    50.66,
+    13.57
    ]
   ],
   "lines": [

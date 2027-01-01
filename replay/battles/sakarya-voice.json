@@ -35,31 +35,31 @@
   "After twenty-one days, the Greeks go back, across the Sakarya. They blow up bridges, and railways, and burn villages behind them. Kemal gets the title Gazi, and the rank of marshal. A year later, the Turks attack, and the war ends, at the sea."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.85
+    15.23
    ],
    [
-    19.45,
-    15.6
+    16.83,
+    14.3
    ],
    [
-    35.84,
-    18.19
+    31.93,
+    15.16
    ],
    [
-    54.83,
-    18.12
+    47.89,
+    14.38
    ],
    [
-    73.75,
-    20.86
+    63.07,
+    16.72
    ],
    [
-    95.4,
-    16.94
+    80.59,
+    14.89
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.09
+    13.96
    ],
    [
-    16.69,
-    11.85
+    15.56,
+    11.12
    ],
    [
-    29.34,
-    16.18
+    27.48,
+    15.73
    ],
    [
-    46.33,
-    13.3
+    44.01,
+    12.88
    ],
    [
-    60.43,
-    16.99
+    57.69,
+    15.27
    ],
    [
-    78.22,
-    17.46
+    73.77,
+    15.54
    ]
   ],
   "lines": [

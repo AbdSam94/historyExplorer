@@ -35,31 +35,31 @@
   "A few days later, the rebels give up Beijing. The Manchus enter it, as the Qing dynasty. They will rule China until nineteen twelve."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.48
+    17.06
    ],
    [
-    21.08,
-    8.27
+    18.66,
+    8.42
    ],
    [
-    30.15,
-    2.64
+    27.88,
+    2.72
    ],
    [
-    33.59,
-    9.85
+    31.41,
+    8.53
    ],
    [
-    44.24,
-    7.54
+    40.73,
+    6.66
    ],
    [
-    52.58,
-    8.08
+    48.2,
+    7.3
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.82
+    15.8
    ],
    [
-    17.42,
-    6.84
+    17.4,
+    7.59
    ],
    [
-    25.06,
-    2.96
+    25.78,
+    3.39
    ],
    [
-    28.82,
-    7.71
+    29.98,
+    7.02
    ],
    [
-    37.33,
-    5.36
+    37.8,
+    5.33
    ],
    [
-    43.49,
-    5.65
+    43.93,
+    6.55
    ]
   ],
   "lines": [

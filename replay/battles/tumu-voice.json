@@ -35,31 +35,31 @@
   "One of his own officers kills Wang Zhen. The emperor is caught, and led away. But Beijing puts his brother on the throne, closes its gates, and holds out. A year later, the Mongols send the emperor home."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    23.8
+    21.34
    ],
    [
-    25.4,
-    16.13
+    22.94,
+    12.96
    ],
    [
-    42.33,
-    11.81
+    36.7,
+    11.57
    ],
    [
-    54.94,
-    9.84
+    49.08,
+    7.75
    ],
    [
-    65.59,
-    13.25
+    57.63,
+    11.46
    ],
    [
-    79.64,
-    15.45
+    69.89,
+    14.11
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    18.08
+    16.91
    ],
    [
-    19.68,
-    12.91
+    18.51,
+    12.79
    ],
    [
-    33.39,
-    8.99
+    32.11,
+    8.5
    ],
    [
-    43.18,
-    8.31
+    41.4,
+    7.3
    ],
    [
-    52.29,
-    12.28
+    49.5,
+    11.75
    ],
    [
-    65.38,
-    14.21
+    62.05,
+    12.84
    ]
   ],
   "lines": [

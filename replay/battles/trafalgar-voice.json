@@ -35,31 +35,31 @@
   "At half past four, Nelson dies. He knows that he has won. Not one British ship has been lost. The French ship Achille burns, and blows up. That night, a great storm begins. The damaged ships are driven towards the rocks, and most of those that the British captured are lost. Napoleon will not challenge Britain at sea like this again."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.1
+    20.79
    ],
    [
-    21.7,
-    17.16
+    22.39,
+    14.52
    ],
    [
-    39.66,
-    16.38
+    37.71,
+    13.1
    ],
    [
-    56.84,
-    14.31
+    51.6,
+    12.38
    ],
    [
-    71.95,
-    11.82
+    64.78,
+    9.89
    ],
    [
-    84.57,
-    13.03
+    75.48,
+    12.04
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.86
+    15.25
    ],
    [
-    18.46,
-    14.1
+    16.85,
+    12.2
    ],
    [
-    33.36,
-    13.01
+    29.85,
+    13.71
    ],
    [
-    47.17,
-    13.78
+    44.36,
+    13.06
    ],
    [
-    61.75,
-    9.99
+    58.22,
+    10.02
    ],
    [
-    72.54,
-    9.96
+    69.04,
+    9.23
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "It goes on until dark. Two thirds of the army are dead. Somewhere among them is Valens himself. His body is never found. The Goths will not leave the empire again. A hundred years later, there will be no emperor in the west."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.0
+    13.98
    ],
    [
-    19.6,
-    9.4
+    15.58,
+    8.52
    ],
    [
-    29.8,
-    7.59
+    24.9,
+    7.6
    ],
    [
-    38.18,
-    10.47
+    33.3,
+    8.1
    ],
    [
-    49.45,
-    7.82
+    42.2,
+    8.2
    ],
    [
-    58.07,
-    12.25
+    51.2,
+    10.9
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.25
+    15.01
    ],
    [
-    16.85,
-    7.47
+    16.61,
+    7.09
    ],
    [
-    25.12,
-    7.65
+    24.51,
+    7.73
    ],
    [
-    33.57,
-    8.25
+    33.03,
+    7.75
    ],
    [
-    42.62,
-    4.89
+    41.58,
+    5.26
    ],
    [
-    48.31,
-    10.2
+    47.64,
+    9.74
    ]
   ],
   "lines": [

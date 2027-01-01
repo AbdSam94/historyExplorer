@@ -35,31 +35,31 @@
   "On the twenty-eighth of June, the crusaders march out, most of them on foot. Kerbogha lets them all come out. Then his emirs begin to leave him, and his army breaks. The citadel gives up. And Bohemond keeps the city."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.69
+    17.01
    ],
    [
-    20.29,
-    19.78
+    18.61,
+    16.33
    ],
    [
-    40.87,
-    15.94
+    35.74,
+    12.9
    ],
    [
-    57.61,
-    13.62
+    49.45,
+    11.02
    ],
    [
-    72.03,
-    14.99
+    61.27,
+    13.22
    ],
    [
-    87.82,
-    15.3
+    75.29,
+    11.18
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.24
+    14.65
    ],
    [
-    16.84,
-    15.51
+    16.25,
+    14.94
    ],
    [
-    33.15,
-    13.54
+    31.99,
+    11.97
    ],
    [
-    47.49,
-    10.91
+    44.76,
+    10.16
    ],
    [
-    59.21,
-    12.68
+    55.71,
+    12.25
    ],
    [
-    72.69,
-    12.91
+    68.76,
+    11.6
    ]
   ],
   "lines": [

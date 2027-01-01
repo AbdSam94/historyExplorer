@@ -35,31 +35,31 @@
   "Only about five hundred men are lost. But ten days later, the invaders go home. And on the day after the battle, France becomes a republic."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.42
+    18.86
    ],
    [
-    21.02,
-    10.6
+    20.46,
+    9.01
    ],
    [
-    32.42,
-    13.56
+    30.26,
+    12.77
    ],
    [
-    46.78,
-    11.57
+    43.83,
+    9.88
    ],
    [
-    59.15,
-    7.82
+    54.51,
+    5.9
    ],
    [
-    67.77,
-    11.33
+    61.22,
+    10.18
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.59
+    14.57
    ],
    [
-    18.19,
-    10.24
+    16.17,
+    9.46
    ],
    [
-    29.23,
-    11.48
+    26.43,
+    11.99
    ],
    [
-    41.51,
-    10.93
+    39.22,
+    10.61
    ],
    [
-    53.24,
-    5.41
+    50.63,
+    5.27
    ],
    [
-    59.45,
-    8.32
+    56.69,
+    7.83
    ]
   ],
   "lines": [

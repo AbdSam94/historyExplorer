@@ -35,31 +35,31 @@
   "The fighting lasts into the night. The ships he left behind are burned, or sunk, or they surrender. Within a year, Antony and Cleopatra are both dead. Octavian rules alone. Rome will call him Augustus, its first emperor."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.78
+    17.11
    ],
    [
-    20.38,
-    15.12
+    18.71,
+    13.46
    ],
    [
-    36.3,
-    12.27
+    32.97,
+    12.2
    ],
    [
-    49.36,
-    12.08
+    45.97,
+    9.03
    ],
    [
-    62.24,
-    11.23
+    55.8,
+    10.41
    ],
    [
-    74.27,
-    12.78
+    67.01,
+    9.53
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.51
+    12.8
    ],
    [
-    15.11,
-    12.63
+    14.4,
+    12.73
    ],
    [
-    28.55,
-    10.82
+    27.93,
+    11.39
    ],
    [
-    40.16,
-    6.91
+    40.12,
+    7.37
    ],
    [
-    47.87,
-    7.69
+    48.3,
+    7.66
    ],
    [
-    56.36,
-    10.55
+    56.75,
+    10.18
    ]
   ],
   "lines": [

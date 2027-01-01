@@ -35,31 +35,31 @@
   "Until dark, the squares are shot to pieces. Tilly escapes, wounded. Protestant Germany has its first great victory."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.94
+    19.52
    ],
    [
-    22.54,
-    9.36
+    21.12,
+    7.31
    ],
    [
-    32.7,
-    10.66
+    29.24,
+    9.73
    ],
    [
-    44.15,
-    11.26
+    39.77,
+    10.94
    ],
    [
-    56.22,
-    10.26
+    51.51,
+    8.25
    ],
    [
-    67.27,
-    10.21
+    60.56,
+    8.06
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.81
+    16.52
    ],
    [
-    17.41,
-    8.81
+    18.12,
+    8.09
    ],
    [
     27.02,
-    9.23
+    8.38
    ],
    [
-    37.06,
-    10.3
+    36.19,
+    10.13
    ],
    [
-    48.16,
-    7.59
+    47.12,
+    7.87
    ],
    [
-    56.55,
-    8.25
+    55.79,
+    8.11
    ]
   ],
   "lines": [

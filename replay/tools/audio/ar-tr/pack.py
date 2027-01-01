@@ -2,11 +2,11 @@
 import json,sys,os,subprocess,hashlib,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 P=os.environ.get('P','../../..');OUT=os.environ.get('OUT',P);SR,GAP=24000,.8;O=json.load(open('spoken.json'))
-V={'ar':'صوت حاسوبي (Supertonic 3)','tr':'Bilgisayar sesi (Supertonic 3)'}
+V={'ar':'صوت حاسوبي (Chatterbox)','tr':'Bilgisayar sesi (VoxCPM2)'}
 key=lambda l,x:f"rec/{l}/{hashlib.md5(x.encode()).hexdigest()[:16]}.wav"
 def line(f):
   import soundfile as sf                                            # trim silence here: ffmpeg's areverse can hang after loudnorm
-  w,sr=sf.read(f,dtype='float32');k=np.where(np.abs(w)>.004)[0];w=w[max(0,k[0]-int(.03*sr)):k[-1]+int(.12*sr)]
+  w,sr=sf.read(f,dtype='float32');k=np.where(np.abs(w)>.004)[0];w=w[max(0,k[0]-int(.03*sr)):k[-1]+int(.12*sr)].copy();z=int(.015*sr);w[-z:]*=np.linspace(1,0,z,dtype=np.float32)
   r=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af','loudnorm=I=-16:TP=-1.5','-ac','1','-ar',str(SR),'-f','s16le','-'],input=w.tobytes(),capture_output=True,check=True,timeout=60);return np.frombuffer(r.stdout,np.int16)
 def join(b):
   f=f'{P}/battles/{b}-voice.json';J=json.load(open(f));n=len(json.load(open(f'{P}/battles/{b}.json'))['phases'])

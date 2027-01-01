@@ -35,31 +35,31 @@
   "Romanos is wounded, and taken prisoner. Alp Arslan treats him well, and lets him go, for a ransom. But civil war breaks out in the empire. Within twenty years, most of Anatolia is Turkish."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.92
+    14.91
    ],
    [
-    18.52,
-    14.08
+    16.51,
+    13.66
    ],
    [
-    33.39,
-    10.27
+    30.97,
+    7.76
    ],
    [
-    44.47,
-    14.56
+    39.53,
+    11.37
    ],
    [
-    59.82,
-    11.43
+    51.71,
+    9.74
    ],
    [
-    72.06,
-    15.27
+    62.25,
+    16.38
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.35
+    14.56
    ],
    [
-    16.95,
-    11.86
+    16.16,
+    11.47
    ],
    [
-    29.61,
-    7.34
+    28.43,
+    6.58
    ],
    [
-    37.75,
-    10.96
+    35.81,
+    10.55
    ],
    [
-    49.52,
-    8.67
+    47.16,
+    8.39
    ],
    [
-    58.98,
-    12.15
+    56.35,
+    11.33
    ]
   ],
   "lines": [

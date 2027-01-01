@@ -35,31 +35,31 @@
   "Some sixty-five thousand men are taken prisoner. People call it the miracle on the Vistula. Poland keeps its freedom, for nineteen years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.59
+    15.67
    ],
    [
-    19.19,
-    17.11
+    17.27,
+    14.31
    ],
    [
-    37.11,
-    13.73
+    32.38,
+    12.55
    ],
    [
-    51.64,
-    11.67
+    45.72,
+    8.84
    ],
    [
-    64.11,
-    15.24
+    55.36,
+    12.8
    ],
    [
-    80.15,
-    10.93
+    68.96,
+    10.54
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.26
+    14.88
    ],
    [
-    17.86,
-    14.72
+    16.48,
+    13.77
    ],
    [
-    33.37,
-    12.95
+    31.05,
+    12.33
    ],
    [
-    47.13,
-    10.91
+    44.19,
+    10.33
    ],
    [
-    58.83,
-    11.57
+    55.32,
+    11.0
    ],
    [
-    71.2,
-    9.17
+    67.12,
+    8.97
    ]
   ],
   "lines": [

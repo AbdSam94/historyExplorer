@@ -35,31 +35,31 @@
   "The Nawab is caught, and killed. Mir Jafar takes his place, and pays. And a trading company, the East India Company, starts to turn into the ruler of India."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.18
+    17.88
    ],
    [
-    19.78,
-    9.72
+    19.48,
+    8.37
    ],
    [
-    30.3,
-    12.36
+    28.65,
+    11.28
    ],
    [
-    43.46,
-    10.87
+    40.73,
+    13.39
    ],
    [
-    55.14,
-    8.29
+    54.92,
+    8.85
    ],
    [
-    64.23,
-    10.4
+    64.57,
+    9.18
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.47
+    14.93
    ],
    [
-    17.07,
-    8.84
+    16.53,
+    8.1
    ],
    [
-    26.71,
-    11.26
+    25.43,
+    10.42
    ],
    [
-    38.77,
-    8.2
+    36.65,
+    7.75
    ],
    [
-    47.78,
+    45.19,
     6.02
    ],
    [
-    54.6,
-    8.48
+    52.01,
+    8.7
    ]
   ],
   "lines": [

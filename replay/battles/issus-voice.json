@@ -35,31 +35,31 @@
   "Alexander hunts Darius until dark, but does not catch him. Then he goes back to the Persian camp. In it he finds the mother of Darius, his wife, and his children. They expect the worst. He treats them with respect. Two years later, the two kings will meet again, at Gaugamela."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.59
+    13.75
    ],
    [
-    18.19,
-    15.48
+    15.35,
+    12.2
    ],
    [
-    34.47,
-    14.04
+    28.35,
+    10.94
    ],
    [
-    49.31,
-    11.45
+    40.09,
+    9.34
    ],
    [
-    61.56,
-    12.07
+    50.23,
+    12.53
    ],
    [
-    74.43,
-    10.97
+    63.56,
+    8.49
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.32
+    12.86
    ],
    [
-    14.92,
-    12.81
+    14.46,
+    11.42
    ],
    [
-    28.53,
-    11.18
+    26.68,
+    10.0
    ],
    [
-    40.51,
-    8.4
+    37.48,
+    8.27
    ],
    [
-    49.71,
-    10.16
+    46.55,
+    9.07
    ],
    [
-    60.67,
-    9.86
+    56.42,
+    9.05
    ]
   ],
   "lines": [

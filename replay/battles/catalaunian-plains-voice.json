@@ -35,31 +35,31 @@
   "In the morning, nobody attacks. The Visigoths hurry home, to choose their new king. Aetius lets the Huns go. A year later, they invade Italy."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.82
+    14.22
    ],
    [
-    18.42,
-    10.91
+    15.82,
+    9.03
    ],
    [
-    30.13,
-    11.51
+    25.65,
+    9.2
    ],
    [
-    42.44,
-    11.54
+    35.65,
+    10.1
    ],
    [
-    54.78,
-    12.98
+    46.55,
+    10.71
    ],
    [
-    68.56,
-    12.11
+    58.05,
+    10.47
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.97
+    12.2
    ],
    [
-    14.57,
-    7.55
+    13.8,
+    7.74
    ],
    [
-    22.92,
-    8.25
+    22.35,
+    8.46
    ],
    [
-    31.97,
-    10.22
+    31.6,
+    10.46
    ],
    [
-    42.99,
-    10.56
+    42.86,
+    9.9
    ],
    [
-    54.35,
-    11.13
+    53.55,
+    9.99
    ]
   ],
   "lines": [

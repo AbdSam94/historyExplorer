@@ -40,35 +40,35 @@
   "The Persian army breaks up and runs. How many died, nobody knows. The ancient numbers cannot be trusted. Darius escapes to the east. The next year he is murdered, by Bessus, the man who led his horsemen here. Alexander is now master of Persia."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.52
+    16.59
    ],
    [
-    21.12,
-    12.64
+    18.18,
+    10.93
    ],
    [
-    34.56,
-    9.65
+    29.91,
+    9.47
    ],
    [
-    45.0,
-    12.78
+    40.18,
+    10.24
    ],
    [
-    58.59,
-    13.31
+    51.22,
+    11.06
    ],
    [
-    72.7,
-    16.06
+    63.08,
+    13.78
    ],
    [
-    89.56,
-    9.9
+    77.65,
+    9.37
    ]
   ],
   "lines": [
@@ -82,35 +82,35 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.55
+    15.72
    ],
    [
-    18.15,
-    11.92
+    17.32,
+    11.27
    ],
    [
-    30.87,
-    9.03
+    29.38,
+    7.4
    ],
    [
-    40.7,
-    8.74
+    37.58,
+    9.21
    ],
    [
-    50.24,
-    11.67
+    47.59,
+    10.99
    ],
    [
-    62.71,
-    13.07
+    59.38,
+    12.82
    ],
    [
-    76.58,
-    9.27
+    73.01,
+    9.31
    ]
   ],
   "lines": [

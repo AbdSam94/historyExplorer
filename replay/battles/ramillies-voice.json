@@ -35,31 +35,31 @@
   "The retreat becomes a rout, and the British cavalry chases it until midnight. Within weeks, Brussels, Antwerp, and Ghent open their gates."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    13.45
+    13.28
    ],
    [
-    15.05,
-    17.14
+    14.88,
+    12.86
    ],
    [
-    33.0,
-    15.73
+    28.54,
+    13.54
    ],
    [
-    49.53,
-    12.01
+    42.88,
+    8.63
    ],
    [
-    62.34,
-    10.8
+    52.31,
+    9.69
    ],
    [
-    73.93,
-    12.1
+    62.8,
+    9.44
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.26
+    12.19
    ],
    [
-    14.86,
-    12.8
+    13.79,
+    11.6
    ],
    [
-    28.47,
-    12.4
+    26.2,
+    11.73
    ],
    [
-    41.67,
-    9.99
+    38.73,
+    9.15
    ],
    [
-    52.46,
-    8.98
+    48.68,
+    7.76
    ],
    [
-    62.24,
-    8.56
+    57.24,
+    8.61
    ]
   ],
   "lines": [

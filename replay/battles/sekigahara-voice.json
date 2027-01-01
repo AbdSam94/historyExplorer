@@ -35,31 +35,31 @@
   "One clan, the Shimazu, is alone among its enemies. It fights its way out to the front, right past Ieyasu himself. Ieyasu becomes shogun. His family will rule Japan for more than two hundred and fifty years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.17
+    15.38
    ],
    [
-    17.77,
-    13.14
+    16.98,
+    12.04
    ],
    [
-    31.71,
-    13.96
+    29.82,
+    16.32
    ],
    [
-    46.47,
-    11.3
+    46.94,
+    11.57
    ],
    [
-    58.57,
-    7.14
+    59.31,
+    7.61
    ],
    [
-    66.51,
-    14.93
+    67.72,
+    11.79
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.58
+    15.35
    ],
    [
-    18.18,
-    9.95
+    16.95,
+    9.75
    ],
    [
-    28.93,
-    12.22
+    27.5,
+    11.9
    ],
    [
-    41.95,
-    9.3
+    40.2,
+    9.37
    ],
    [
-    52.05,
-    6.76
+    50.37,
+    7.07
    ],
    [
-    59.61,
-    12.79
+    58.23,
+    12.15
    ]
   ],
   "lines": [

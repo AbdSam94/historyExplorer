@@ -35,31 +35,31 @@
   "It is cold, and wet, and food runs out. A strong wind blows over tents, and fires. In the night, the attackers go home. The Banu Qurayza are then besieged. By the early Muslim accounts, they give up, their men are killed, and the women and children are made slaves. Some modern writers doubt that account."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.14
+    16.69
    ],
    [
-    19.74,
-    15.08
+    18.29,
+    17.08
    ],
    [
-    35.61,
-    10.46
+    36.17,
+    8.33
    ],
    [
-    46.87,
-    12.57
+    45.29,
+    12.14
    ],
    [
-    60.24,
-    16.09
+    58.23,
+    13.57
    ],
    [
-    77.13,
-    18.93
+    72.61,
+    16.08
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.71
+    16.21
    ],
    [
-    17.31,
-    10.86
+    17.81,
+    10.38
    ],
    [
-    28.97,
-    8.21
+    28.99,
+    7.97
    ],
    [
-    37.99,
-    10.83
+    37.76,
+    10.94
    ],
    [
-    49.62,
-    14.85
+    49.5,
+    13.5
    ],
    [
-    65.27,
-    19.41
+    63.8,
+    17.65
    ]
   ],
   "lines": [

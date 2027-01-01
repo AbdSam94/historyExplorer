@@ -35,31 +35,31 @@
   "Within half an hour, it is over. Charles escapes to the Ottomans, with about fifteen hundred men. Three days later, the rest surrender. From now on, Russia is the great power of the north."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.93
+    18.14
    ],
    [
-    21.53,
-    13.38
+    19.74,
+    11.7
    ],
    [
-    35.71,
-    11.31
+    32.24,
+    9.13
    ],
    [
-    47.81,
-    13.75
+    42.16,
+    12.72
    ],
    [
-    62.36,
-    12.11
+    55.68,
+    11.04
    ],
    [
-    75.27,
-    14.56
+    67.53,
+    11.14
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.39
+    15.09
    ],
    [
-    17.99,
-    8.7
+    16.69,
+    8.82
    ],
    [
-    27.49,
-    10.66
+    26.31,
+    10.15
    ],
    [
-    38.94,
-    9.25
+    37.26,
+    9.58
    ],
    [
-    48.99,
-    10.11
+    47.63,
+    9.35
    ],
    [
-    59.9,
-    10.82
+    57.79,
+    10.06
    ]
   ],
   "lines": [

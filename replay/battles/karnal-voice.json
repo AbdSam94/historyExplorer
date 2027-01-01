@@ -35,31 +35,31 @@
   "Nader does not attack the camp. He lets it go hungry, until the emperor comes to him. In March, he enters Delhi. After a riot, his soldiers kill thousands there. He leaves with the Peacock Throne, and the Koh-i-Noor diamond. The Mughal empire never recovers."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.55
+    13.41
    ],
    [
-    18.15,
-    12.27
+    15.01,
+    10.55
    ],
    [
-    31.22,
-    17.92
+    26.36,
+    14.45
    ],
    [
-    49.94,
-    17.41
+    41.61,
+    15.67
    ],
    [
-    68.14,
-    14.2
+    58.08,
+    11.39
    ],
    [
-    83.14,
-    18.68
+    70.27,
+    15.61
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.18
+    12.14
    ],
    [
-    14.78,
-    11.09
+    13.74,
+    9.64
    ],
    [
-    26.67,
-    14.2
+    24.18,
+    13.11
    ],
    [
-    41.67,
-    16.2
+    38.09,
+    14.51
    ],
    [
-    58.67,
-    12.77
+    53.4,
+    11.82
    ],
    [
-    72.24,
-    18.87
+    66.03,
+    17.75
    ]
   ],
   "lines": [

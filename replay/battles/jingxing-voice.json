@@ -35,31 +35,31 @@
   "Tired, the men of Zhao turn back, and see red flags on their own walls. They panic. Han Xin attacks from the front, and the great army is gone. In China, people still speak of fighting with your back to the river."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.26
+    16.57
    ],
    [
-    20.86,
-    13.2
+    18.17,
+    10.93
    ],
    [
-    34.86,
-    10.05
+    29.9,
+    9.4
    ],
    [
-    45.71,
-    17.18
+    40.1,
+    15.31
    ],
    [
-    63.69,
-    9.63
+    56.21,
+    8.85
    ],
    [
-    74.12,
-    18.26
+    65.85,
+    14.18
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.39
+    16.6
    ],
    [
-    17.99,
-    10.66
+    18.2,
+    10.16
    ],
    [
-    29.45,
-    9.62
+    29.16,
+    8.96
    ],
    [
-    39.87,
-    17.17
+    38.92,
+    15.5
    ],
    [
-    57.84,
-    7.99
+    55.22,
+    7.51
    ],
    [
-    66.63,
-    16.24
+    63.53,
+    15.45
    ]
   ],
   "lines": [

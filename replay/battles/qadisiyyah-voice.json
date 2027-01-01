@@ -35,31 +35,31 @@
   "At the river crossing, one Persian general holds on for a while, so that others can get away. Within months, their capital has fallen. Fifteen years later, the Persian empire comes to its end."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.01
+    12.73
    ],
    [
-    18.61,
-    12.33
+    14.33,
+    11.16
    ],
    [
-    31.74,
-    10.48
+    26.29,
+    10.43
    ],
    [
-    43.02,
-    6.29
+    37.52,
+    5.65
    ],
    [
-    50.11,
-    10.1
+    43.97,
+    8.98
    ],
    [
-    61.01,
-    12.68
+    53.75,
+    10.57
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.0
+    13.08
    ],
    [
-    14.6,
-    9.84
+    14.68,
+    10.46
    ],
    [
-    25.23,
-    8.9
+    25.93,
+    8.55
    ],
    [
-    34.94,
-    4.77
+    35.29,
+    5.01
    ],
    [
-    40.51,
-    8.21
+    41.1,
+    7.71
    ],
    [
-    49.52,
-    10.63
+    49.6,
+    10.57
    ]
   ],
   "lines": [

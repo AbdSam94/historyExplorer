@@ -35,31 +35,31 @@
   "In the dark, and the snow, the Austrian army runs. Prussia keeps Silesia. A famous story says that the soldiers stood in the snow, and sang a hymn. It may be a legend."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.0
+    16.56
    ],
    [
-    19.6,
-    14.32
+    18.16,
+    12.38
    ],
    [
-    34.72,
-    10.34
+    31.34,
+    8.62
    ],
    [
-    45.85,
-    12.51
+    40.75,
+    11.09
    ],
    [
-    59.16,
-    13.19
+    52.64,
+    11.48
    ],
    [
-    73.15,
-    12.68
+    64.92,
+    11.08
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.78
+    14.98
    ],
    [
-    18.38,
-    12.22
+    16.58,
+    11.42
    ],
    [
-    31.4,
-    8.33
+    28.81,
+    7.86
    ],
    [
-    40.53,
-    10.81
+    37.47,
+    9.78
    ],
    [
-    52.14,
-    8.81
+    48.05,
+    9.37
    ],
    [
-    61.75,
-    9.55
+    58.22,
+    8.72
    ]
   ],
   "lines": [

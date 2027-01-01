@@ -35,31 +35,31 @@
   "The last of Kuribayashi's men hold a gorge, in the north-west. On the twenty-sixth of March, some three hundred come out, in silence, and attack the soldiers near the airfield. Then it is over. Some six thousand eight hundred Americans are dead, and almost all of the Japanese. Only two hundred and sixteen are captured."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    23.38
+    20.38
    ],
    [
-    24.98,
-    20.13
+    21.98,
+    20.71
    ],
    [
-    45.91,
-    23.82
+    43.49,
+    17.82
    ],
    [
-    70.52,
-    16.01
+    62.11,
+    14.52
    ],
    [
-    87.34,
-    21.79
+    77.42,
+    17.55
    ],
    [
-    109.92,
-    24.22
+    95.78,
+    19.26
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    20.45
+    17.68
    ],
    [
-    22.05,
-    17.83
+    19.28,
+    16.55
    ],
    [
-    40.68,
-    20.01
+    36.63,
+    18.11
    ],
    [
-    61.49,
-    15.27
+    55.54,
+    14.31
    ],
    [
-    77.56,
-    17.6
+    70.66,
+    16.53
    ],
    [
-    95.96,
-    20.53
+    87.99,
+    18.24
    ]
   ],
   "lines": [

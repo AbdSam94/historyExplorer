@@ -35,31 +35,31 @@
   "On the thirteenth of August, Cuauhtémoc, the last emperor, is caught in a canoe on the lake. The city that ruled Mexico is a ruin. Mexico City will be built on top of it."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.1
+    19.55
    ],
    [
-    22.7,
-    10.21
+    21.15,
+    9.58
    ],
    [
-    33.7,
-    9.57
+    31.52,
+    8.19
    ],
    [
-    44.08,
-    16.19
+    40.51,
+    12.76
    ],
    [
-    61.06,
-    10.27
+    54.07,
+    8.85
    ],
    [
-    72.14,
-    11.69
+    63.72,
+    9.83
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.41
+    15.43
    ],
    [
-    19.01,
-    8.32
+    17.03,
+    8.54
    ],
    [
-    28.13,
-    7.62
+    26.38,
+    7.27
    ],
    [
-    36.55,
-    10.79
+    34.44,
+    10.5
    ],
    [
-    48.14,
-    9.15
+    45.75,
+    9.39
    ],
    [
-    58.09,
-    7.62
+    55.94,
+    7.92
    ]
   ],
   "lines": [

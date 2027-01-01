@@ -35,31 +35,31 @@
   "Around nine hundred prisoners cross the river, with Washington. New soldiers sign up. The revolution lives."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.49
+    23.62
    ],
    [
-    21.09,
-    9.69
+    25.22,
+    7.79
    ],
    [
-    31.58,
-    13.62
+    33.82,
+    12.84
    ],
    [
-    46.0,
-    11.99
+    47.46,
+    9.78
    ],
    [
-    58.79,
-    8.2
+    58.04,
+    6.35
    ],
    [
-    67.79,
-    9.9
+    65.19,
+    9.18
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.85
+    13.85
    ],
    [
-    16.45,
-    6.44
+    15.45,
+    6.95
    ],
    [
-    23.69,
-    10.48
+    23.19,
+    9.92
    ],
    [
-    34.98,
-    8.53
+    33.92,
+    8.33
    ],
    [
-    44.3,
-    7.07
+    43.05,
+    6.22
    ],
    [
-    52.18,
-    8.58
+    50.07,
+    8.39
    ]
   ],
   "lines": [

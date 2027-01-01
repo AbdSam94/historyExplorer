@@ -35,31 +35,31 @@
   "Belisarius allows a chase of only a few miles, and lets most of the Persians escape. A year later, they beat him. But Dara stays Roman."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.13
+    17.06
    ],
    [
-    21.73,
-    16.73
+    18.66,
+    14.45
    ],
    [
-    39.26,
-    16.89
+    33.91,
+    14.24
    ],
    [
-    56.94,
-    16.55
+    48.95,
+    14.29
    ],
    [
-    74.3,
-    18.43
+    64.03,
+    14.46
    ],
    [
-    93.52,
-    17.4
+    79.29,
+    16.77
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.42
+    15.55
    ],
    [
-    18.02,
-    14.99
+    17.15,
+    13.66
    ],
    [
-    33.81,
-    14.33
+    31.61,
+    13.98
    ],
    [
-    48.94,
-    13.46
+    46.38,
+    12.71
    ],
    [
-    63.19,
-    17.54
+    59.9,
+    15.74
    ],
    [
-    81.53,
-    14.81
+    76.44,
+    13.87
    ]
   ],
   "lines": [

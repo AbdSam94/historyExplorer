@@ -40,35 +40,35 @@
   "About four thousand five hundred of the defenders and citizens are dead. Thirty to fifty thousand are enslaved. Mehmed makes the city his capital. The Roman empire of the east, after more than a thousand years, is gone."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    21.63
+    19.37
    ],
    [
-    23.23,
-    14.96
+    20.97,
+    12.83
    ],
    [
-    38.99,
-    17.26
+    34.59,
+    13.53
    ],
    [
-    57.05,
-    13.93
+    48.92,
+    11.4
    ],
    [
-    71.78,
-    13.05
+    61.12,
+    10.68
    ],
    [
-    85.63,
-    15.49
+    72.6,
+    12.76
    ],
    [
-    101.92,
-    13.16
+    86.16,
+    10.84
    ]
   ],
   "lines": [
@@ -82,35 +82,35 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.98
+    14.96
    ],
    [
-    16.58,
-    11.99
-   ],
-   [
-    29.37,
-    14.95
-   ],
-   [
-    45.12,
+    16.56,
     12.16
    ],
    [
-    58.07,
+    29.52,
+    13.82
+   ],
+   [
+    44.13,
     10.79
    ],
    [
-    69.67,
-    12.61
+    55.72,
+    9.77
    ],
    [
-    83.08,
-    9.22
+    66.29,
+    11.04
+   ],
+   [
+    78.13,
+    9.12
    ]
   ],
   "lines": [

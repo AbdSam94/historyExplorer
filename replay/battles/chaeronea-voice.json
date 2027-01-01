@@ -35,31 +35,31 @@
   "The Sacred Band lies dead where it stood. A stone lion still marks a grave here, and it is probably theirs. Philip now leads all of Greece. In two years he will be dead, and Alexander will be king."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.04
+    18.71
    ],
    [
-    20.64,
-    14.65
+    20.31,
+    12.31
    ],
    [
-    36.09,
-    12.5
+    33.43,
+    10.98
    ],
    [
-    49.39,
-    8.27
+    45.21,
+    7.56
    ],
    [
-    58.46,
-    12.1
+    53.57,
+    9.63
    ],
    [
-    71.36,
-    13.35
+    64.01,
+    11.78
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.99
+    14.52
    ],
    [
-    16.59,
-    12.1
+    16.12,
+    10.96
    ],
    [
-    29.49,
-    9.8
+    27.89,
+    9.35
    ],
    [
-    40.09,
-    6.31
+    38.04,
+    6.21
    ],
    [
-    47.21,
-    9.75
+    45.05,
+    9.3
    ],
    [
-    57.76,
-    11.07
+    55.15,
+    11.09
    ]
   ],
   "lines": [

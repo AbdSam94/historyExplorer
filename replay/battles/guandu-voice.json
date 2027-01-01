@@ -35,31 +35,31 @@
   "Yuan Shao's great army falls apart. He escapes across the river, with about eight hundred horsemen. Tens of thousands of his men are dead, and many of them were prisoners, killed afterwards. Cao Cao will go on to unite the north of China. But when he turns to the south, eight years later, he will find a wider river in his way."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.5
+    15.74
    ],
    [
-    19.1,
-    10.23
+    17.34,
+    9.93
    ],
    [
-    30.14,
-    13.81
+    28.07,
+    13.47
    ],
    [
-    44.75,
-    14.31
+    42.35,
+    13.19
    ],
    [
-    59.86,
-    12.39
+    56.34,
+    13.98
    ],
    [
-    73.04,
-    8.69
+    71.12,
+    8.86
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.31
+    14.89
    ],
    [
-    15.91,
+    16.49,
     10.21
    ],
    [
-    26.92,
-    10.6
+    27.5,
+    10.96
    ],
    [
-    38.32,
-    9.9
+    39.26,
+    10.37
    ],
    [
-    49.02,
-    8.14
+    50.43,
+    8.17
    ],
    [
-    57.96,
-    8.72
+    59.4,
+    8.88
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "Hasdrubal sees that everything is lost. He rides into the Roman ranks, to die. Nero has his head thrown into Hannibal's camp. That is how Hannibal learns that no help is coming."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.7
+    16.13
    ],
    [
-    20.3,
-    13.0
+    17.73,
+    13.09
    ],
    [
-    34.09,
-    10.82
+    31.61,
+    8.37
    ],
    [
-    45.72,
-    11.45
+    40.78,
+    9.68
    ],
    [
-    57.97,
-    10.56
+    51.26,
+    8.32
    ],
    [
-    69.33,
-    12.2
+    60.39,
+    11.76
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.5
+    15.59
    ],
    [
-    18.1,
-    11.02
+    17.19,
+    10.01
    ],
    [
-    29.91,
-    7.81
+    28.01,
+    7.33
    ],
    [
-    38.53,
-    9.78
+    36.14,
+    8.97
    ],
    [
-    49.11,
-    7.68
+    45.91,
+    7.75
    ],
    [
-    57.59,
-    11.82
+    54.46,
+    11.13
    ]
   ],
   "lines": [

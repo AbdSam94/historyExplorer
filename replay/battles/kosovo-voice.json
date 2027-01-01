@@ -35,31 +35,31 @@
   "Prince Lazar is captured, and killed. Bayezid has his own brother strangled, and becomes sultan. Both armies are ruined. But the Ottomans have another one."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.22
+    14.51
    ],
    [
-    18.82,
-    8.19
+    16.11,
+    6.56
    ],
    [
-    27.81,
-    11.76
+    23.46,
+    8.94
    ],
    [
-    40.37,
-    7.12
+    33.2,
+    6.68
    ],
    [
-    48.3,
-    10.24
+    40.68,
+    9.34
    ],
    [
-    59.33,
-    11.8
+    50.82,
+    10.19
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.4
+    13.84
    ],
    [
-    16.0,
-    5.38
+    15.44,
+    4.95
    ],
    [
-    22.18,
-    8.26
+    21.19,
+    8.62
    ],
    [
-    31.24,
-    6.57
+    30.62,
+    7.45
    ],
    [
-    38.61,
-    8.41
+    38.87,
+    7.29
    ],
    [
-    47.82,
-    10.57
+    46.96,
+    9.71
    ]
   ],
   "lines": [

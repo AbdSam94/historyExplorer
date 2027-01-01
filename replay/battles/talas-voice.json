@@ -35,31 +35,31 @@
   "An officer, Li Siye, cuts a way through a mountain pass that is crowded with fleeing allies. About two thousand men get home. Soon, China has a civil war, and it never comes back this far. An old story says that prisoners from this battle brought the art of making paper to the west. It is probably only a legend."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    20.47
+    17.23
    ],
    [
-    22.07,
-    10.25
+    18.83,
+    9.23
    ],
    [
-    33.12,
-    7.56
+    28.86,
+    6.84
    ],
    [
-    41.48,
-    16.18
+    36.51,
+    12.68
    ],
    [
-    58.46,
-    10.98
+    49.99,
+    8.45
    ],
    [
-    70.25,
-    14.02
+    59.23,
+    11.68
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    17.13
+    15.7
    ],
    [
-    18.73,
-    7.38
+    17.3,
+    6.97
    ],
    [
-    26.91,
-    5.22
+    25.07,
+    4.62
    ],
    [
-    32.93,
-    12.56
+    30.49,
+    11.11
    ],
    [
-    46.29,
-    6.89
+    42.4,
+    7.12
    ],
    [
-    53.98,
-    12.3
+    50.31,
+    12.04
    ]
   ],
   "lines": [

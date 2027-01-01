@@ -35,31 +35,31 @@
   "The women and the children are taken away, to Damascus. Every year, on this day, Ashura, Shia Muslims mourn for Husayn. Millions visit his shrine at Karbala."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.92
+    16.14
    ],
    [
-    17.52,
-    10.0
+    17.74,
+    8.67
    ],
    [
-    28.32,
-    9.63
+    27.21,
+    9.33
    ],
    [
-    38.75,
-    11.78
+    37.34,
+    9.02
    ],
    [
-    51.33,
-    6.53
+    47.16,
+    6.26
    ],
    [
-    58.66,
-    12.27
+    54.22,
+    10.86
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.1
+    14.08
    ],
    [
-    15.7,
+    15.68,
     6.97
    ],
    [
-    23.48,
-    9.6
+    23.45,
+    9.03
    ],
    [
-    33.87,
-    9.24
+    33.28,
+    9.93
    ],
    [
-    43.92,
-    6.22
+    44.01,
+    6.09
    ],
    [
-    50.93,
-    9.47
+    50.9,
+    10.04
    ]
   ],
   "lines": [

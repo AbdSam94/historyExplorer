@@ -35,31 +35,31 @@
   "On the third of July, the day that Lee loses at Gettysburg, Pemberton asks for terms. On Independence Day, twenty-nine thousand five hundred men lay down their arms. The Confederacy is cut in two."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.73
+    15.23
    ],
    [
-    18.33,
-    20.57
+    16.83,
+    20.19
    ],
    [
-    39.7,
-    13.04
+    37.82,
+    10.17
    ],
    [
-    53.53,
-    12.46
+    48.79,
+    10.76
    ],
    [
-    66.8,
-    8.73
+    60.35,
+    7.39
    ],
    [
-    76.32,
-    15.14
+    68.54,
+    12.63
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    11.97
+    11.89
    ],
    [
-    13.57,
-    18.39
+    13.49,
+    16.16
    ],
    [
-    32.76,
-    9.87
+    30.45,
+    9.77
    ],
    [
-    43.44,
-    9.71
+    41.02,
+    9.26
    ],
    [
-    53.94,
-    7.82
+    51.07,
+    8.0
    ],
    [
-    62.57,
-    11.76
+    59.87,
+    11.22
    ]
   ],
   "lines": [

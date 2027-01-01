@@ -35,31 +35,31 @@
   "In the north, all four of Ozawa's carriers sink. On the same day, pilots crash their aircraft into American ships, on purpose. They are called kamikaze, the divine wind. The Japanese navy will never fight a great battle again."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    24.26
+    22.72
    ],
    [
-    25.86,
-    15.32
+    24.32,
+    13.47
    ],
    [
-    41.98,
-    16.34
+    38.59,
+    14.33
    ],
    [
-    59.12,
-    15.11
+    53.72,
+    12.69
    ],
    [
-    75.03,
-    17.14
+    67.21,
+    15.23
    ],
    [
-    92.97,
-    16.25
+    83.24,
+    14.19
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    19.52
+    17.68
    ],
    [
-    21.12,
-    15.13
+    19.28,
+    13.88
    ],
    [
-    37.05,
-    15.22
+    33.95,
+    14.77
    ],
    [
-    53.07,
-    12.06
+    49.53,
+    11.84
    ],
    [
-    65.93,
-    14.03
+    62.17,
+    13.5
    ],
    [
-    80.76,
-    12.63
+    76.47,
+    11.3
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "Nearly twenty-three thousand men are dead, wounded, or missing. It is the bloodiest day in American history. The next night, Lee goes home. And Lincoln announces freedom, for the slaves of the rebel states."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.61
+    12.6
    ],
    [
-    17.21,
-    16.45
+    14.2,
+    15.21
    ],
    [
-    34.47,
-    14.83
+    30.21,
+    13.35
    ],
    [
-    50.1,
-    12.13
+    44.36,
+    9.78
    ],
    [
-    63.03,
-    13.47
+    54.94,
+    10.84
    ],
    [
-    77.3,
-    14.47
+    66.58,
+    12.64
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.92
+    11.52
    ],
    [
-    14.52,
-    14.93
+    13.12,
+    14.56
    ],
    [
-    30.25,
-    12.13
+    28.48,
+    11.16
    ],
    [
-    43.18,
-    9.64
+    40.44,
+    8.82
    ],
    [
-    53.62,
-    13.59
+    50.06,
+    12.49
    ],
    [
-    68.01,
-    13.07
+    63.35,
+    13.58
    ]
   ],
   "lines": [

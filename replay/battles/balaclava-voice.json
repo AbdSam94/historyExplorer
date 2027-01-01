@@ -40,35 +40,35 @@
   "The survivors reach the guns, drive off the horsemen behind them, and then have to ride back, through the same fire. French riders silence the guns on the left. A hundred and ten men are dead, and about a hundred and sixty are wounded, or captured. The Russians keep the ridge, and the forts."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    24.81
+    19.18
    ],
    [
-    26.41,
-    18.37
+    20.78,
+    23.35
    ],
    [
-    45.59,
-    19.9
+    44.94,
+    25.0
    ],
    [
-    66.28,
-    19.76
+    70.73,
+    15.77
    ],
    [
-    86.84,
-    22.17
+    87.3,
+    17.91
    ],
    [
-    109.81,
-    17.52
+    106.01,
+    22.31
    ],
    [
-    128.13,
-    21.64
+    129.12,
+    26.07
    ]
   ],
   "lines": [
@@ -82,35 +82,35 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    19.56
+    17.08
    ],
    [
-    21.16,
-    15.66
+    18.68,
+    14.65
    ],
    [
-    37.63,
-    18.26
+    34.12,
+    16.26
    ],
    [
-    56.69,
-    18.79
+    51.18,
+    16.43
    ],
    [
-    76.28,
-    18.19
+    68.41,
+    16.71
    ],
    [
-    95.27,
-    15.47
+    85.91,
+    13.68
    ],
    [
-    111.54,
-    20.73
+    100.4,
+    18.35
    ]
   ],
   "lines": [

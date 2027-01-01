@@ -35,31 +35,31 @@
   "The Grand Master is killed, with most of the leaders of his Order. The rest run to the wagons, and are caught there. The Teutonic Order never gets its old power back."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    15.6
+    17.42
    ],
    [
-    17.2,
-    11.93
+    19.02,
+    11.08
    ],
    [
-    29.94,
-    11.83
+    30.89,
+    9.56
    ],
    [
-    42.56,
-    12.34
+    41.26,
+    15.23
    ],
    [
-    55.7,
-    12.93
+    57.28,
+    11.04
    ],
    [
-    69.43,
-    13.21
+    69.12,
+    13.91
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    12.3
+    12.36
    ],
    [
-    13.9,
-    8.6
+    13.96,
+    8.51
    ],
    [
-    23.3,
-    10.76
+    23.28,
+    10.31
    ],
    [
-    34.85,
-    10.7
+    34.39,
+    10.14
    ],
    [
-    46.35,
-    12.09
+    45.32,
+    11.26
    ],
    [
-    59.24,
-    9.64
+    57.38,
+    9.13
    ]
   ],
   "lines": [

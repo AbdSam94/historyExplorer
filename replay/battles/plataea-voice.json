@@ -35,31 +35,31 @@
   "The Persians crowd into their wooden fort. The men of Tegea are the first over the wall. Few of those inside survive. One Persian general has kept out of the battle, and he leads tens of thousands of men on the long road home. No Persian army will ever invade Greece again."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.69
+    13.04
    ],
    [
-    19.29,
-    14.01
+    14.64,
+    12.4
    ],
    [
-    34.11,
-    17.92
+    27.85,
+    16.01
    ],
    [
-    52.82,
-    15.57
+    44.66,
+    12.93
    ],
    [
-    69.19,
-    16.68
+    58.39,
+    14.43
    ],
    [
-    86.67,
-    15.62
+    73.62,
+    13.96
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    14.24
+    13.31
    ],
    [
-    15.84,
-    9.7
+    14.91,
+    9.96
    ],
    [
-    26.34,
-    14.06
+    25.67,
+    14.12
    ],
    [
-    41.2,
-    14.33
+    40.6,
+    12.69
    ],
    [
-    56.32,
-    15.57
+    54.09,
+    14.38
    ],
    [
-    72.69,
-    13.6
+    69.27,
+    12.71
    ]
   ],
   "lines": [

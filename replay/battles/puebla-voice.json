@@ -35,31 +35,31 @@
   "The French have lost almost five hundred men. A year later, they come again, with a far larger army, and take the city. But the fifth of May, Cinco de Mayo, stays a feast day, above all among Mexicans in the United States."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    26.62
+    24.49
    ],
    [
-    28.22,
-    13.77
+    26.09,
+    11.7
    ],
    [
-    42.79,
-    13.13
+    38.59,
+    11.39
    ],
    [
-    56.72,
-    14.06
+    50.78,
+    12.72
    ],
    [
-    71.58,
-    12.81
+    64.3,
+    9.94
    ],
    [
-    85.19,
-    16.81
+    75.04,
+    14.15
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    22.34
+    18.9
    ],
    [
-    23.94,
-    11.95
+    20.5,
+    11.5
    ],
    [
-    36.69,
-    12.86
+    32.8,
+    11.53
    ],
    [
-    50.36,
-    13.01
+    45.13,
+    11.78
    ],
    [
-    64.16,
-    9.95
+    57.72,
+    8.88
    ],
    [
-    74.91,
-    14.9
+    67.4,
+    13.53
    ]
   ],
   "lines": [

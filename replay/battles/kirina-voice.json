@@ -35,31 +35,31 @@
   "Sundiata marches on, and destroys the city of Sosso. The empire that he founds is called Mali. It will rule most of West Africa, for the next two hundred years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.69
+    17.15
    ],
    [
-    19.29,
-    7.67
+    18.75,
+    7.22
    ],
    [
-    27.77,
-    13.23
+    26.77,
+    11.04
    ],
    [
-    41.8,
-    11.03
+    38.61,
+    9.36
    ],
    [
-    53.63,
-    10.12
+    48.77,
+    8.07
    ],
    [
-    64.55,
-    11.8
+    57.64,
+    10.06
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.54
+    14.55
    ],
    [
-    18.14,
-    6.95
+    16.15,
+    6.75
    ],
    [
-    25.89,
-    10.43
+    23.7,
+    10.34
    ],
    [
-    37.12,
-    12.06
+    34.84,
+    11.63
    ],
    [
-    49.98,
-    8.36
+    47.27,
+    8.71
    ],
    [
-    59.14,
-    8.87
+    56.78,
+    7.99
    ]
   ],
   "lines": [

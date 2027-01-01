@@ -35,31 +35,31 @@
   "On the second of May, the city surrenders. Six days later, the war in Europe is over. Berlin will be divided, for forty-five years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    25.02
+    22.62
    ],
    [
-    26.62,
-    15.48
+    24.22,
+    12.34
    ],
    [
-    42.9,
-    15.51
+    37.35,
+    13.71
    ],
    [
-    59.21,
-    11.43
+    51.86,
+    8.72
    ],
    [
-    71.44,
-    13.43
+    61.38,
+    11.01
    ],
    [
-    85.67,
-    11.23
+    73.19,
+    8.82
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.95
+    17.79
    ],
    [
-    18.55,
-    10.63
+    19.39,
+    12.44
    ],
    [
-    29.98,
-    14.23
+    32.63,
+    12.64
    ],
    [
-    45.01,
-    7.97
+    46.07,
+    7.9
    ],
    [
-    53.78,
-    10.12
+    54.77,
+    10.08
    ],
    [
-    64.7,
-    7.78
+    65.65,
+    8.14
    ]
   ],
   "lines": [

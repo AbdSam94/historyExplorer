@@ -35,31 +35,31 @@
   "Some thirteen hundred of the soldiers, and their African allies, are dead. It is the worst defeat of the empire by an African army. The British come back, with more men. By July, they burn the Zulu capital."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.05
+    16.45
    ],
    [
-    20.65,
-    11.66
+    18.05,
+    10.48
    ],
    [
-    33.1,
-    13.86
+    29.33,
+    12.53
    ],
    [
-    47.77,
-    12.1
+    42.65,
+    11.83
    ],
    [
-    60.66,
-    11.63
+    55.29,
+    9.34
    ],
    [
-    73.1,
-    16.77
+    65.43,
+    13.94
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.28
+    13.62
    ],
    [
-    17.88,
-    11.12
+    15.22,
+    10.38
    ],
    [
-    29.81,
-    11.38
+    26.4,
+    10.72
    ],
    [
-    41.99,
-    9.17
+    37.92,
+    8.78
    ],
    [
-    51.96,
-    10.0
+    47.5,
+    9.39
    ],
    [
-    62.75,
-    14.33
+    57.7,
+    13.76
    ]
   ],
   "lines": [

@@ -35,31 +35,31 @@
   "But many Americans no longer believe what they are told. In March, President Johnson says that he will not stand again. Five years later, the last American soldiers leave."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.69
+    17.28
    ],
    [
-    20.29,
-    19.21
+    18.88,
+    15.26
    ],
    [
-    40.3,
-    14.83
+    34.94,
+    13.58
    ],
    [
-    55.93,
-    16.77
+    49.32,
+    14.23
    ],
    [
-    73.5,
-    9.04
+    64.35,
+    6.99
    ],
    [
-    83.34,
-    16.47
+    72.14,
+    12.23
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.74
+    13.17
    ],
    [
-    15.34,
-    15.15
+    14.77,
+    14.39
    ],
    [
-    31.29,
-    13.03
+    29.96,
+    10.87
    ],
    [
-    45.12,
-    13.16
+    41.63,
+    13.02
    ],
    [
-    59.08,
-    8.03
+    55.44,
+    7.35
    ],
    [
-    67.91,
-    14.13
+    63.59,
+    12.33
    ]
   ],
   "lines": [

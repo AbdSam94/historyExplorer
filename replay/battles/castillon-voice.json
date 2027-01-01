@@ -35,31 +35,31 @@
   "The English run for the river. In October, Bordeaux gives up. After a hundred and sixteen years, the Hundred Years' War is over. And guns have decided its last battle."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    16.54
+    14.99
    ],
    [
-    18.14,
-    12.79
+    16.59,
+    10.77
    ],
    [
-    31.73,
-    16.73
+    28.16,
+    14.24
    ],
    [
-    49.26,
-    9.35
+    43.2,
+    8.74
    ],
    [
-    59.42,
-    12.55
+    52.74,
+    10.32
    ],
    [
-    72.76,
-    13.02
+    63.86,
+    10.4
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    13.1
+    13.47
    ],
    [
-    14.7,
-    12.22
+    15.07,
+    10.14
    ],
    [
-    27.71,
-    13.68
+    26.01,
+    12.34
    ],
    [
-    42.2,
-    7.82
+    39.16,
+    6.8
    ],
    [
-    50.82,
-    9.6
+    46.76,
+    9.18
    ],
    [
-    61.21,
-    10.81
+    56.73,
+    9.7
    ]
   ],
   "lines": [

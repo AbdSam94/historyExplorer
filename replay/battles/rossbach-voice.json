@@ -35,31 +35,31 @@
   "It has taken about ninety minutes. Frederick has lost some five hundred and fifty men, his enemies about ten thousand. A month later, he marches to Silesia, and wins again, at Leuthen."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    18.25
+    15.62
    ],
    [
-    19.85,
-    11.95
+    17.22,
+    10.58
    ],
    [
-    32.6,
-    14.11
+    28.6,
+    11.08
    ],
    [
-    47.5,
-    8.81
+    40.48,
+    7.34
    ],
    [
-    57.11,
-    6.18
+    48.62,
+    5.02
    ],
    [
-    64.09,
-    11.88
+    54.43,
+    10.78
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.18
+    15.56
    ],
    [
-    17.78,
-    10.16
+    17.16,
+    9.63
    ],
    [
-    28.75,
-    9.29
+    27.59,
+    8.67
    ],
    [
-    38.84,
-    6.82
+    37.06,
+    6.44
    ],
    [
-    46.46,
-    5.46
+    44.3,
+    5.64
    ],
    [
-    52.72,
-    8.68
+    50.74,
+    8.44
    ]
   ],
   "lines": [

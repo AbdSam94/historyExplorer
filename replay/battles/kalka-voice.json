@@ -35,31 +35,31 @@
   "The prince of Kiev has watched it all from a hill. He holds his camp for three days, and gives up, when his life is promised. The Mongols lay the princes under boards, and hold their feast on top. Then they vanish, for fourteen years."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    17.59
+    15.8
    ],
    [
-    19.19,
-    12.61
+    17.4,
+    9.13
    ],
    [
-    32.6,
-    8.86
+    27.33,
+    8.95
    ],
    [
-    42.26,
-    10.35
+    37.07,
+    9.69
    ],
    [
-    53.42,
-    11.7
+    47.56,
+    10.45
    ],
    [
-    65.92,
-    16.6
+    58.81,
+    13.91
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    15.07
+    14.84
    ],
    [
-    16.67,
-    9.61
+    16.44,
+    10.33
    ],
    [
-    27.08,
-    10.15
+    27.58,
+    11.02
    ],
    [
-    38.03,
-    8.81
+    39.4,
+    8.56
    ],
    [
-    47.64,
-    9.42
+    48.76,
+    9.83
    ],
    [
-    57.86,
-    15.41
+    59.4,
+    14.05
    ]
   ],
   "lines": [

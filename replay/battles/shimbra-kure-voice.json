@@ -35,31 +35,31 @@
   "The Ethiopians are pushed back, into the men behind them, and thousands die. Ahmad has won. But his own people want to go home. Two years later, he comes back, and the war lasts until fifteen forty-three."
  ],
  "ar": {
-  "voice": "صوت حاسوبي (Supertonic 3)",
+  "voice": "صوت حاسوبي (Chatterbox)",
   "at": [
    [
     0.8,
-    19.28
+    23.11
    ],
    [
-    20.88,
-    14.61
+    24.71,
+    12.12
    ],
    [
-    36.29,
-    9.71
+    37.63,
+    8.05
    ],
    [
-    46.8,
-    12.11
+    46.48,
+    10.04
    ],
    [
-    59.7,
-    12.79
+    57.32,
+    15.5
    ],
    [
-    73.29,
-    17.53
+    73.63,
+    13.43
    ]
   ],
   "lines": [
@@ -72,31 +72,31 @@
   ]
  },
  "tr": {
-  "voice": "Bilgisayar sesi (Supertonic 3)",
+  "voice": "Bilgisayar sesi (VoxCPM2)",
   "at": [
    [
     0.8,
-    16.48
+    15.17
    ],
    [
-    18.08,
-    13.53
+    16.77,
+    11.64
    ],
    [
-    32.41,
-    8.11
+    29.21,
+    8.13
    ],
    [
-    41.32,
-    9.32
+    38.15,
+    8.41
    ],
    [
-    51.43,
-    11.31
+    47.35,
+    10.66
    ],
    [
-    63.54,
-    14.11
+    58.81,
+    12.22
    ]
   ],
   "lines": [
